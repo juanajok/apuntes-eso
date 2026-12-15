@@ -5,6 +5,15 @@ cuadernos, 140 solucionarios y 96 figuras de Matemáticas, Física y Química
 y Biología y Geología. Se puede publicar sin centro o con los perfiles
 de San Gabriel e IES La Fortuna.
 
+## Para docentes · Abrir con doble clic
+
+Abre [Crear apuntes.html](Crear%20apuntes.html) en un navegador moderno.
+Puedes llevarte solo ese archivo. Elige asignatura, curso y tema, ajusta las
+sesiones y pulsa **Copiar mensaje**. Pégalo en el chat de IA que prefieras.
+El formulario funciona sin internet y los enlaces a los chats necesitan conexión.
+Revisa la respuesta antes de pasarla a Word. En Más opciones puedes solicitar
+el formato de entrada del generador QMD.
+
 ## Generar Word y PDF
 
 Desde la raíz del repositorio, con Python 3.10 o posterior y Quarto
@@ -126,3 +135,13 @@ enlaces de anexos y la descripción de la figura de Boyle. El repositorio de
 presentaciones HTML es independiente y puede leer la carpeta `apuntes/`.
 Consulta la licencia de cada ficha y las condiciones de sus recursos antes
 de distribuirlos. Los logotipos y las plantillas son específicos de cada centro.
+
+## Mantenimiento del asistente
+
+Al cambiar el temario, los criterios o el prompt del redactor, ejecuta
+`python scripts/actualizar_asistente.py` para regenerar los datos dentro del HTML.
+La [especificación](specs/003-asistente.md) describe el flujo. Para probarlo en
+Linux con Python 3, venv, Node.js y acceso a internet, ejecuta
+`bash scripts/probar_asistente.sh`. El script instala los motores de Playwright
+en el proyecto. Las capturas se guardan en `capturas/`. La integración continua
+instala también las bibliotecas de sistema necesarias en Ubuntu.
