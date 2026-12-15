@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Los animales"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/09-animales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El gran corte: con columna o sin ella
+
+1. Un invertebrado, en general, no tiene esqueleto interno con columna vertebral; en su lugar, muchos tienen un **esqueleto externo (exoesqueleto)** o carecen de esqueleto duro.
+
+2. Aproximadamente el **95 %** de las especies animales descritas son invertebrados; solo alrededor de un 5 % son vertebrados.
+
+3. Porque el exoesqueleto es una armadura rígida que no crece junto con el animal. Para poder aumentar de tamaño, el animal tiene que desprenderse de esa armadura vieja y fabricar una nueva más grande, y mientras la nueva capa todavía está blanda, el animal queda sin protección frente a los depredadores.
+
+4. Porque el esqueleto interno crece junto con el propio animal, sin necesidad de sustituirlo, así que no limita el tamaño que puede alcanzar. El exoesqueleto, en cambio, es rígido y hay que mudarlo entero para crecer, lo que hace mucho más difícil, arriesgado y costoso llegar a tamaños grandes.
+
+5. Es muy probable que se trate de un **exoesqueleto abandonado tras una muda**, no el resultado de que el cangrejo haya muerto. Los artrópodos, como los cangrejos, desprenden su vieja armadura rígida cuando ya les queda pequeña y fabrican una nueva para poder seguir creciendo; el caparazón vacío es solo el resto de esa muda, y el cangrejo puede seguir perfectamente vivo con su nuevo exoesqueleto.
+
+## Soluciones — 2. Los invertebrados
+
+6. La estrella de mar pertenece al grupo de los **equinodermos** (simetría radial de cinco, piel con espinas). La lombriz de tierra pertenece al grupo de los **gusanos** (cuerpo blando y alargado).
+
+7. El grupo más numeroso de invertebrados, con muchísima diferencia, es el de los **artrópodos**.
+
+8. Los cnidarios tienen **células urticantes**, que usan para paralizar o defenderse de otros animales, por ejemplo al capturar pequeñas presas o al defenderse de un posible depredador.
+
+9. Ambos pertenecen al grupo de los **moluscos**. Lo que comparten, aunque su aspecto sea muy distinto, es tener el cuerpo blando y un pie musculoso, aunque en el caso del calamar ese pie se haya transformado en tentáculos y haya perdido la concha externa por el camino, igual que le ocurre al pulpo.
+
+10. Pertenece al grupo de los **poríferos**. La tabla del apartado 2 confirma que este grupo se caracteriza precisamente por tener el cuerpo lleno de poros y por vivir fijo al fondo, dos rasgos que coinciden exactamente con lo descrito.
+
+## Soluciones — 3. Los cuatro artrópodos
+
+11. Un crustáceo tiene **10 o más** patas. Un miriápodo tiene **muchísimas** patas (un par por cada segmento de su cuerpo).
+
+12. El grupo de los **insectos** tiene el cuerpo dividido en cabeza, tórax y abdomen (tres partes).
+
+13. Pertenece al grupo de los **crustáceos**: diez patas y dos partes del cuerpo (cefalotórax y abdomen) son justo los rasgos de ese grupo en la tabla del apartado 3.
+
+14. Tres razones: la araña tiene **ocho patas**, no seis; tiene el cuerpo dividido en **dos partes** (cefalotórax y abdomen), no en tres; y **no tiene antenas**, mientras que los insectos siempre tienen un par.
+
+15. La **avispa** es un insecto: tiene seis patas, el cuerpo dividido en tres partes (cabeza, tórax y abdomen), dos antenas y, además, alas. El **ciempiés** es un miriápodo: tiene muchísimas patas, el cuerpo dividido en solo dos partes (cabeza y tronco) y dos antenas, pero nunca alas.
+
+## Soluciones — 4. Los vertebrados
+
+16. Todas las aves, y ningún otro animal, tienen **plumas**.
+
+17. Un pez adulto respira por **branquias**.
+
+18. Porque las aves y los mamíferos mantienen su temperatura corporal **constante**, y eso requiere gastar mucha energía continuamente; para obtener esa energía necesitan comer más que un reptil de su mismo tamaño, cuya temperatura varía con la del ambiente y que, por tanto, gasta mucha menos energía en mantenerse caliente.
+
+19. De renacuajo, el anfibio vive en el agua, tiene cola y respira por **branquias**. Al pasar a la etapa adulta pierde la cola, le crecen patas y comienza a respirar por **pulmones** (y también algo por la piel), lo que le permite vivir fuera del agua.
+
+20. Se equivoca por dos razones al menos: el murciélago tiene **pelo**, no plumas, y el pelo es un rasgo exclusivo de los mamíferos; además, **amamanta a sus crías**, otro rasgo exclusivo de los mamíferos que ningún ave tiene. Que vuele no lo convierte en ave: volar es solo una forma de desplazarse que han desarrollado de manera independiente grupos muy distintos (aves, murciélagos e incluso algunos insectos).
+
+## Soluciones — 5. Identificar un animal del entorno
+
+21. Paso 1: ¿columna vertebral? **Sí** → paso 2. Paso 2: ¿plumas? **Sí** → **ave**.
+
+22. Paso 1: ¿columna vertebral? **No** → paso 6. Paso 6: ¿patas articuladas? **Sí** → paso 7. Paso 7: ¿cuántas patas? Diez → **crustáceo**.
+
+23. Porque muchos animales pequeños pueden resultar dañados con solo cogerlos, y capturarlos no es necesario: una fotografía permite mirar con calma después todos los detalles que hacían falta para identificarlo, sin necesidad de manipular ni de estresar al animal.
+
+24. Paso 1: ¿columna vertebral? Sí → paso 2. Paso 2: ¿plumas? No → paso 3. Paso 3: ¿pelo? No → paso 4. Paso 4: ¿piel desnuda y húmeda? No, tiene escamas secas → paso 5. Paso 5: ¿vive en el agua y tiene branquias? No → **reptil**. Por su forma alargada y sin patas, probablemente se trate de una serpiente.
+
+## Soluciones — 6. Animales que sienten
+
+25. Significa que muchos animales tienen sistema nervioso y receptores del dolor, y que no se limitan a reaccionar de forma mecánica ante los estímulos, sino que **experimentan** sensaciones como dolor, miedo o malestar de una forma medible científicamente.
+
+26. Una planta responde a un estímulo (por ejemplo, girando hacia la luz) de forma automática, sin sistema nervioso y sin experimentar nada al hacerlo. Un animal con sistema nervioso, en cambio, capta el estímulo a través de receptores, lo procesa y puede además sentir la experiencia asociada —por ejemplo, dolor ante una agresión—, algo que una planta no hace.
+
+27. Por ejemplo, el **lince ibérico**, que está amenazado principalmente por la pérdida y fragmentación de su hábitat natural, además de por la escasez de su presa principal, el conejo de monte. (Cualquier otra especie amenazada real del entorno español, con la causa correctamente razonada, es igualmente válida.)
+
+28. No, no basta por sí sola. La ciencia puede demostrar el **dato** de que los animales sienten dolor, miedo o malestar, pero de ese dato no se deduce automáticamente **qué debemos hacer** al respecto: decidir cómo tratamos a los animales de compañía, cómo se cría el ganado o qué espectáculos consideramos aceptables es una **decisión de la sociedad**, que puede apoyarse en el dato científico pero que implica además valores y prioridades que la ciencia, por sí misma, no proporciona.
+
+## Soluciones — Reto final
+
+29. Se trata de un **anfibio**: piel desnuda y húmeda, y un cambio de respiración por branquias a pulmones típico de la metamorfosis. Como el resto de su clase, tiene la temperatura corporal **variable** (depende del ambiente) y se reproduce siendo **ovíparo**.
+
+30. Los dos rasgos que no fallan son: **plumas → ave** y **pelo con glándulas mamarias → mamífero**. El pingüino tiene plumas (aunque estén muy apretadas y parezcan casi un pelaje) y ningún mamífero tiene plumas, así que, por ese único rasgo exclusivo, el pingüino es necesariamente un **ave**, por mucho que nade en vez de volar y tenga grasa bajo la piel como una foca.
+
+31. Los artrópodos tienen **exoesqueleto**, una armadura externa rígida que hay que mudar entera cada vez que el animal crece. Ese proceso de muda limita mucho el tamaño máximo que puede alcanzar un artrópodo, porque cuanto más grande y pesado sea el animal, más difícil, lenta y arriesgada resulta la muda. Los grandes vertebrados, en cambio, tienen un esqueleto interno que crece junto con ellos sin necesidad de sustituirlo, lo que les permite alcanzar tamaños mucho mayores sin ese límite.

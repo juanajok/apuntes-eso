@@ -1,0 +1,380 @@
+---
+title: "Números racionales e irracionales: notación científica y precisión"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 1
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Números enteros, fraccionarios, irracionales, decimales y raíces en la
+  expresión de cantidades. Intervalos numéricos y representación sobre la
+  recta real. Obtención de la fracción generatriz correspondiente a
+  diferentes tipos de números decimales. Introducción al concepto de error
+  asociado al redondeo de un número decimal: cifras significativas y cálculo
+  de los errores absoluto y relativo.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar los enunciados de problemas matemáticos con variedad de datos y preguntas encadenadas, organizando y estableciendo las relaciones entre los datos dados y aquellos que se deben obtener, categorizando y comprendiendo las diferentes preguntas formuladas y estableciendo una secuencia adecuada para la resolución completa del problema."
+    donde: "Apartado 1: clasificar un número como racional o irracional es categorizar antes de decidir qué herramienta usar con él."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema y expresarla de forma adecuada al contexto, empleando las unidades y la forma de escribir el resultado más conveniente."
+    donde: "Apartado 3: comprobar una fracción generatriz volviendo a dividir, y apartado 5: expresar una medida con el error que le corresponde según su precisión real."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático apropiado, utilizando diferentes medios, incluidos los digitales, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartados 2 y 4: la notación de intervalos y el recuento de cifras significativas son formas de comunicar con precisión creciente, la exigencia propia de 3º ESO."
+objetivos:
+  - "Clasificar un número como racional o irracional"
+  - "Expresar y representar un intervalo numérico en la recta real"
+  - "Obtener la fracción generatriz de un número decimal exacto o periódico"
+  - "Determinar el número de cifras significativas de una cantidad"
+  - "Calcular el error absoluto y el error relativo de una aproximación"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/01 Racionales 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales de racionales/irracionales, intervalos, fracción generatriz y errores de redondeo en 3º de ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Clasificar un número como racional o irracional"
+    actividades: "Apartado 1 (De los racionales a los irracionales), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Expresar y representar un intervalo numérico en la recta real"
+    actividades: "Apartado 2 (Intervalos numéricos), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Obtener la fracción generatriz de un número decimal exacto o periódico"
+    actividades: "Apartado 3 (La fracción generatriz), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+  - objetivo: "Determinar el número de cifras significativas de una cantidad"
+    actividades: "Apartado 4 (Cifras significativas), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Calcular el error absoluto y el error relativo de una aproximación"
+    actividades: "Apartado 5 (Errores de redondeo), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, diagramas de conjuntos numéricos y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho compara dos medidas con el mismo error absoluto y muy distinta precisión relativa, para mostrar antes de la teoría por qué hace falta algo más que \"cuánto se falla\"."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Fracciones y decimales (temas 5 y 6, 1º ESO); notación científica (tema 1, 2º ESO); raíces cuadradas (tema 2, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** un número como racional o irracional.
+2. **Expresar y representar** un intervalo numérico en la recta real.
+3. **Obtener** la fracción generatriz de un decimal exacto o periódico.
+4. **Determinar** el número de cifras significativas de una cantidad.
+5. **Calcular** el error absoluto y el error relativo de una aproximación.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5 (1º ESO): ¿qué fracción representa $0{,}5$?
+2. Del tema 2 (2º ESO): calcula $\sqrt{16}$ y $\sqrt{17}$ (aproxima la segunda con la calculadora).
+3. Del tema 6 (1º ESO): ¿qué tipo de decimal da $\frac{1}{3}$?
+4. ¿Qué significa redondear un número a las centésimas?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\frac{1}{2}$.
+2. $\sqrt{16}=4$ (exacta); $\sqrt{17}\approx4{,}123$ (no es exacta).
+3. Un decimal **periódico puro**: $0{,}\widehat{3}$.
+4. Quedarse con dos cifras después de la coma, mirando la tercera para decidir si se sube o no.
+
+La 2 anticipa este tema: $\sqrt{16}$ y $\sqrt{17}$ se comportan de forma
+completamente distinta, y hoy le pones nombre a esa diferencia.
+:::
+
+## Un error de medio centímetro, dos historias distintas
+
+Un carpintero mide una tabla de 10 cm y comete un error de 0,5 cm. Un
+topógrafo mide una parcela de 1000 cm (10 m) de largo y comete el mismo
+error, 0,5 cm.
+
+**El mismo error absoluto.** Pero nadie diría que las dos medidas son igual
+de malas: el error del carpintero es el 5 % de la longitud real, y el del
+topógrafo es el 0,05 %. El error absoluto no cuenta toda la historia; hace
+falta compararlo con la cantidad medida.
+
+Este tema construye las herramientas para hablar con precisión de números
+(racionales, irracionales, en intervalos) y de la precisión misma: cifras
+significativas y error relativo.
+
+## 1. De los racionales a los irracionales
+
+Un número es **racional** si se puede escribir como fracción $\frac{a}{b}$
+(con $a,b$ enteros y $b\neq0$). Esto incluye a los enteros, y a todos los
+decimales exactos o periódicos (tema 6, 1º ESO).
+
+Un número es **irracional** si **no** se puede escribir como fracción: su
+expresión decimal tiene infinitas cifras que **no** se repiten con ningún
+periodo. Los ejemplos más conocidos son $\pi$ (la razón entre la longitud de
+una circunferencia y su diámetro) y las raíces no exactas, como $\sqrt{2}$.
+
+$$\mathbb{R} = \mathbb{Q} \cup \text{Irracionales}$$
+
+Juntos, racionales e irracionales forman los **números reales** ($\mathbb{R}$),
+que llenan por completo la recta numérica sin dejar ningún hueco.
+
+### Ejemplo resuelto
+
+*Clasifica en racional o irracional: $\frac{3}{4}$; $\sqrt{16}$; $\sqrt{7}$;
+$0{,}\widehat{3}$; $\pi$.*
+
+- $\frac{3}{4}$: **racional** (ya es una fracción).
+- $\sqrt{16}=4$: **racional** (es un entero, y todo entero es racional).
+- $\sqrt{7}\approx 2{,}6457513\ldots$: **irracional** (7 no es un cuadrado perfecto, y su decimal no muestra periodo).
+- $0{,}\widehat{3}$: **racional** (es periódico, y todo periódico tiene fracción generatriz: apartado 3).
+- $\pi = 3{,}14159265\ldots$: **irracional**.
+
+::: {.callout-note title="Vocabulario"}
+- **Número racional** ($\mathbb{Q}$): se escribe como fracción de enteros.
+- **Número irracional**: no se puede escribir como fracción de enteros.
+- **Número real** ($\mathbb{R}$): racional o irracional; llena toda la recta numérica.
+:::
+
+### Ejercicios
+
+1. ● Clasifica en racional o irracional: $5$; $-\frac{3}{7}$; $\sqrt{9}$; $\sqrt{10}$.
+2. ● Clasifica: $0{,}25$; $0{,}1\widehat{6}$; $\pi$; $\sqrt{2}$.
+3. ●● Explica por qué $\sqrt{16}$ es racional pero $\sqrt{17}$ no lo es.
+4. ●● Investiga qué es el número áureo ($\phi \approx 1{,}618\ldots$) y por qué se clasifica como irracional.
+
+## 2. Intervalos numéricos
+
+Un **intervalo** es el conjunto de todos los números reales comprendidos
+entre dos valores, los **extremos**.
+
+| Notación | Significado | Extremos |
+|---|---|---|
+| $[a,b]$ | $a \le x \le b$ | Cerrado: incluye los dos |
+| $(a,b)$ | $a < x < b$ | Abierto: no incluye ninguno |
+| $[a,b)$ | $a \le x < b$ | Semiabierto por la derecha |
+| $(a,b]$ | $a < x \le b$ | Semiabierto por la izquierda |
+
+En la recta real, un extremo incluido se marca con un punto relleno, y uno
+excluido con un círculo vacío.
+
+### Ejemplo resuelto
+
+*Representa el intervalo $[-1,3)$ y escríbelo con desigualdades.*
+
+$$-1 \le x < 3$$
+
+En la recta: un punto **relleno** en $-1$ (incluido) y un círculo **vacío**
+en $3$ (excluido), con el trazo continuo entre ambos.
+
+### Ejercicios
+
+1. ● Escribe con notación de intervalo: «todos los números entre 3 y 7, ambos incluidos».
+2. ● Escribe con desigualdades el intervalo $(-2,4]$.
+3. ●● Representa en la recta real el intervalo $(0,5]$.
+4. ●● ¿Pertenece el número 5 al intervalo $(2,5)$? ¿Y al intervalo $(2,5]$? Razona cada respuesta.
+
+## 3. La fracción generatriz
+
+Toda fracción da un decimal exacto o periódico (tema 6, 1º ESO), y el camino
+**inverso** también existe: a partir de un decimal se puede reconstruir su
+fracción, llamada **fracción generatriz**.
+
+**Decimal exacto**: se escribe directamente como fracción y se simplifica.
+
+$$0{,}75 = \frac{75}{100} = \frac{3}{4}$$
+
+**Decimal periódico**: se despeja usando una ecuación. La idea es multiplicar
+por una potencia de 10 para desplazar el periodo y restar para cancelarlo.
+
+### Ejemplo resuelto
+
+*Halla la fracción generatriz de $0{,}4\widehat{5}$ (periódico mixto:
+$0{,}4555\ldots$).*
+
+Llamo $x=0{,}4555\ldots$ Multiplico para desplazar la coma hasta después de
+la parte no periódica, y otra vez hasta el final del primer periodo:
+
+$$10x = 4{,}555\ldots \qquad\qquad 100x = 45{,}555\ldots$$
+
+Resto las dos ecuaciones para que el periodo se cancele:
+
+$$100x - 10x = 45{,}555\ldots - 4{,}555\ldots \;\Longrightarrow\; 90x = 41
+\;\Longrightarrow\; x = \frac{41}{90}$$
+
+**Comprobación**: $41 : 90 = 0{,}4555\ldots$ ✓
+
+::: {.callout-tip title="Recuerda"}
+Cuántas veces multiplicar por 10 depende de cuántas cifras hay que desplazar:
+una vez por cada cifra **no periódica** tras la coma, y una vez más por cada
+cifra del **periodo**.
+:::
+
+### Ejercicios
+
+1. ● Halla la fracción generatriz de $0{,}\widehat{7}$ (periódico puro).
+2. ● Halla la fracción generatriz de $0{,}45$ (decimal exacto).
+3. ●● Halla la fracción generatriz de $0{,}\widehat{27}$ (periódico puro, dos cifras).
+4. ●● Halla la fracción generatriz de $0{,}2\widehat{3}$ (periódico mixto).
+5. ●●● Comprueba con la calculadora que $\frac{7}{30}$ da exactamente $0{,}2\widehat{3}$, y explica con tus palabras por qué el método de multiplicar y restar funciona siempre.
+
+### Ejemplo a medias
+
+*Halla la fracción generatriz de $0{,}\widehat{6}$.*
+
+$$x = 0{,}666\ldots \qquad 10x = \underline{\phantom{6{,}666\ldots}}$$
+
+$$10x - x = \underline{\phantom{6}} \;\Longrightarrow\; \underline{\phantom{9}}x = 6
+\;\Longrightarrow\; x = \frac{6}{\underline{\phantom{9}}} = \frac{\underline{\phantom{2}}}{\underline{\phantom{3}}}$$
+
+## 4. Cifras significativas
+
+Las **cifras significativas** de un número son todas las que aportan
+información real sobre su precisión, contando desde la primera distinta de
+cero.
+
+| Regla | Ejemplo |
+|---|---|
+| Los ceros a la izquierda **no** cuentan | $0{,}0072$ tiene 2 cifras significativas (7 y 2) |
+| Los ceros **entre** cifras significativas **sí** cuentan | $305$ tiene 3 cifras significativas |
+| Los ceros finales tras la coma **sí** cuentan | $0{,}00340$ tiene 3 cifras significativas (3, 4 y 0) |
+
+En números enteros terminados en ceros, la cantidad de cifras significativas
+es ambigua salvo que se use notación científica: $4{,}00 \times 10^2$ deja
+claro que las **tres** cifras (incluidos los dos ceros) son significativas.
+
+### Ejercicios
+
+1. ● ¿Cuántas cifras significativas tiene $305$?
+2. ● ¿Cuántas cifras significativas tiene $0{,}0072$?
+3. ●● ¿Cuántas cifras significativas tiene $4{,}00 \times 10^2$?
+4. ●● Escribe $30\,000$ en notación científica de forma que quede claro que tiene 3 cifras significativas.
+
+## 5. Errores de redondeo: absoluto y relativo
+
+Al aproximar un valor real, se cometen dos tipos de error:
+
+$$\text{Error absoluto} = |\text{valor real} - \text{valor aproximado}|$$
+
+$$\text{Error relativo} = \frac{\text{Error absoluto}}{\text{valor real}}
+\quad \text{(a menudo expresado en \%)}$$
+
+El error absoluto lleva las mismas unidades que la magnitud medida; el
+relativo no tiene unidades, y por eso es el que permite comparar precisiones
+entre medidas muy distintas, como las del gancho inicial.
+
+### Ejemplo resuelto
+
+*El valor de $\pi$ se aproxima a $3{,}14$. Calcula el error absoluto y el
+relativo, sabiendo que $\pi = 3{,}14159265\ldots$*
+
+$$\text{Error absoluto} = |3{,}14159265-3{,}14| = 0{,}00159265 \approx 0{,}0016$$
+
+$$\text{Error relativo} = \frac{0{,}0016}{3{,}14159} \approx 0{,}00051 = 0{,}051\ \%$$
+
+Un error relativo de apenas medio milésimo por ciento: la aproximación
+$3{,}14$ es, para la mayoría de los usos, extraordinariamente buena.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Comparar dos medidas **solo** por su error absoluto, como en el gancho del
+carpintero y el topógrafo. Sin el error relativo, 0,5 cm parece «lo mismo»
+en los dos casos, y no lo es en absoluto: es cien veces más grave en la
+tabla que en la parcela.
+:::
+
+### Ejercicios
+
+1. ● Un valor real es 25 y se aproxima a 24,8. Calcula el error absoluto.
+2. ● Con los datos del ejercicio 1, calcula el error relativo (en tanto por uno y en porcentaje).
+3. ●● Al medir una mesa de 1,80 m de largo se obtiene 1,75 m. Calcula el error absoluto y el error relativo.
+4. ●● Dos medidas cometen el mismo error absoluto, 0,5 cm: una sobre una longitud real de 10 cm y otra sobre 1000 cm. Calcula ambos errores relativos y di cuál es relativamente más precisa.
+
+## Resumen visual
+
+**Los conjuntos numéricos**
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}
+\qquad\qquad \mathbb{R} = \mathbb{Q} \cup \text{Irracionales}$$
+
+**Intervalos**
+
+| $[a,b]$ | $(a,b)$ | $[a,b)$ | $(a,b]$ |
+|---|---|---|---|
+| Cerrado | Abierto | Semiabierto dcha. | Semiabierto izda. |
+
+**Fracción generatriz**: multiplicar por potencias de 10 para desplazar el
+periodo, y restar para cancelarlo.
+
+**Errores**
+
+$$\text{Absoluto} = |\text{real}-\text{aproximado}| \qquad\qquad
+\text{Relativo} = \frac{\text{Absoluto}}{\text{real}}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un número racional se escribe como fracción; uno irracional, nunca.
+2. Los corchetes incluyen el extremo del intervalo; los paréntesis lo excluyen.
+3. Toda fracción generatriz se obtiene multiplicando por potencias de 10 y restando para cancelar el periodo.
+4. Las cifras significativas cuentan la precisión real de un número, y los ceros no siempre cuentan igual.
+5. El error relativo, no el absoluto, es el que permite comparar la precisión de medidas de tamaños distintos.
+:::
+
+## Autoevaluación
+
+1. Clasifica en racional o irracional: $\sqrt{25}$; $\sqrt{20}$; $-\frac{5}{8}$; $0{,}1\widehat{2}$.
+2. Escribe con notación de intervalo: «todos los números mayores que 2 y menores o iguales que 6».
+3. Representa en la recta real el intervalo $[-3,1)$.
+4. Halla la fracción generatriz de $0{,}\widehat{4}$.
+5. Halla la fracción generatriz de $0{,}3\widehat{2}$.
+6. ¿Cuántas cifras significativas tiene $0{,}0500$?
+7. Escribe $60\,000$ en notación científica dejando claro que tiene 2 cifras significativas.
+8. Un valor real es 40 y se aproxima a 39,6. Calcula el error absoluto y el relativo.
+9. **Verdadero o falso, justificando:** «Si dos medidas tienen el mismo error absoluto, son igual de precisas».
+10. **Encuentra el error.** Un alumno dice que $\sqrt{20}$ es racional porque «se puede calcular con la calculadora». ¿Dónde falla su razonamiento?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\sqrt{25}=5$: **racional**. $\sqrt{20}\approx4{,}47\ldots$: **irracional** (20 no es cuadrado perfecto). $-\frac{5}{8}$: **racional**. $0{,}1\widehat{2}$: **racional** (periódico).
+
+2. $(2,6]$.
+
+3. Punto relleno en $-3$, círculo vacío en $1$, trazo continuo entre ambos.
+
+4. $x=0{,}444\ldots$; $10x=4{,}444\ldots$; $9x=4$; $x=\frac{4}{9}$.
+
+5. $x=0{,}3222\ldots$; $10x=3{,}222\ldots$; $100x=32{,}222\ldots$; $90x=29$; $x=\frac{29}{90}$.
+
+6. **3** cifras significativas (5, 0, 0: los dos ceros están tras la coma y después de una cifra significativa).
+
+7. $6{,}0 \times 10^4$.
+
+8. Error absoluto: $|40-39{,}6|=0{,}4$. Error relativo: $\frac{0{,}4}{40}=0{,}01=1\ \%$.
+
+9. **Falso.** El error absoluto no dice nada sobre la magnitud medida; el mismo error absoluto puede ser insignificante en una medida grande y grave en una pequeña. Hace falta el error relativo para comparar.
+
+10. Que la calculadora dé un valor decimal no significa que ese número sea exacto ni que tenga fracción generatriz: la calculadora solo muestra una **aproximación** truncada de un número irracional. $\sqrt{20}$ es irracional porque 20 no es un cuadrado perfecto.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar racional/irracional | | | |
+| Escribir y representar intervalos | | | |
+| Hallar la fracción generatriz | | | |
+| Contar cifras significativas | | | |
+| Calcular errores absoluto y relativo | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Recta numérica"** — PhET Interactive Simulations, Universidad de Colorado. Útil para representar intervalos y números irracionales sobre la recta real. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/number-line-distance>
+- **Números racionales e irracionales — Proyecto Descartes (RED Descartes)** — Escenas interactivas de clasificación e intervalos con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

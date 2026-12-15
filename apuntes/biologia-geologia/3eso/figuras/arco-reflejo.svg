@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">La neurona y el arco reflejo</title>
+  <desc id="desc">Arriba, una neurona con sus dendritas ramificadas a la izquierda, el cuerpo celular en el centro y un axón largo hacia la derecha. Una flecha indica que el impulso viaja siempre en ese sentido, de dendritas a axón, y al final del axón se señala la sinapsis, donde el mensaje pasa a ser químico. Abajo, el arco reflejo: un estímulo actúa sobre un receptor de la piel de la mano; una neurona sensitiva lleva la señal hasta la médula espinal; allí conecta con una neurona motora que vuelve al músculo y provoca la retirada. Una flecha discontinua muestra que la información sube al cerebro después, y por eso el dolor se percibe cuando la mano ya se ha apartado.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ner" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <marker id="ner2" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#7b8794"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Por qué la mano se aparta antes de que duela</text>
+  <text x="360" y="62" class="et" text-anchor="middle">La neurona: el impulso va siempre en un sentido</text>
+  <line x1="190" y1="118" x2="157.8" y2="145.0" stroke="#3d6b8c" stroke-width="2.4"/>
+  <line x1="190" y1="118" x2="149.2" y2="128.2" stroke="#3d6b8c" stroke-width="2.4"/>
+  <line x1="190" y1="118" x2="148.9" y2="109.3" stroke="#3d6b8c" stroke-width="2.4"/>
+  <line x1="190" y1="118" x2="156.9" y2="92.1" stroke="#3d6b8c" stroke-width="2.4"/>
+  <text x="138" y="84" class="pq" text-anchor="end">dendritas</text>
+  <circle cx="190" cy="118" r="20" fill="#3d6b8c" fill-opacity="0.35" stroke="#3d6b8c" stroke-width="2"/>
+  <text x="190" y="158" class="pq" text-anchor="middle">soma</text>
+  <line x1="210" y1="118" x2="440" y2="118" stroke="#3d6b8c" stroke-width="5"/>
+  <text x="320" y="104" class="pq" text-anchor="middle">axón</text>
+  <ellipse cx="250" cy="118" rx="16" ry="9" fill="#ffffff" stroke="#3d6b8c" stroke-width="1.6"/>
+  <ellipse cx="306" cy="118" rx="16" ry="9" fill="#ffffff" stroke="#3d6b8c" stroke-width="1.6"/>
+  <ellipse cx="362" cy="118" rx="16" ry="9" fill="#ffffff" stroke="#3d6b8c" stroke-width="1.6"/>
+  <ellipse cx="418" cy="118" rx="16" ry="9" fill="#ffffff" stroke="#3d6b8c" stroke-width="1.6"/>
+  <line x1="224" y1="148" x2="430" y2="148" stroke="#c0563a" stroke-width="2.4" marker-end="url(#ner)"/>
+  <text x="327" y="166" class="pq" text-anchor="middle">sentido del impulso</text>
+  <circle cx="456" cy="118" r="8" fill="#c0563a"/>
+  <text x="486" y="122" class="pq" text-anchor="start">sinapsis: aquí el</text>
+  <text x="486" y="138" class="pq" text-anchor="start">mensaje es QUÍMICO</text>
+  <line x1="40" y1="188" x2="680" y2="188" stroke="#7b8794" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="360" y="214" class="et" text-anchor="middle">El arco reflejo: la médula decide sin el cerebro</text>
+  <ellipse cx="560" cy="300" rx="52" ry="40" fill="#e8e2ef" stroke="#52606d" stroke-width="2"/>
+  <path d="M 542 284 q 18 -8 36 0 q 8 18 0 32 q -18 8 -36 0 q -8 -14 0 -32 z" fill="#b9a7cc"/>
+  <text x="560" y="358" class="pq" text-anchor="middle">médula espinal</text>
+  <circle cx="130" cy="300" r="26" fill="#f0d6c4" stroke="#52606d" stroke-width="2"/>
+  <text x="96" y="298" class="pq" text-anchor="end">receptor</text>
+  <text x="96" y="314" class="pq" text-anchor="end">(piel)</text>
+  <path d="M 106 266 l -8 -16 l 16 6 l 4 -18 l 10 16 l 14 -8 l -6 18" fill="#c0563a"/>
+  <text x="130" y="238" class="pq" text-anchor="middle">estímulo</text>
+  <line x1="160" y1="288" x2="504" y2="288" stroke="#c0563a" stroke-width="2.4" marker-end="url(#ner)"/>
+  <text x="350" y="280" class="pq" text-anchor="middle">1. neurona sensitiva</text>
+  <line x1="504" y1="314" x2="160" y2="314" stroke="#c0563a" stroke-width="2.4" marker-end="url(#ner)"/>
+  <text x="350" y="332" class="pq" text-anchor="middle">2. neurona motora</text>
+  <rect x="94" y="334" width="72" height="26" rx="5" fill="#c0563a" fill-opacity="0.18" stroke="#c0563a" stroke-width="1.6"/>
+  <text x="130" y="352" class="pq" text-anchor="middle">músculo</text>
+  <path d="M 590 270 Q 630 250 656 244" fill="none" stroke="#7b8794" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ner2)"/>
+  <text x="664" y="240" class="pq" text-anchor="end">al cerebro:</text>
+  <text x="690" y="256" class="pq" text-anchor="end">llega DESPUÉS</text>
+  <text x="40" y="384" class="pq" text-anchor="start">La médula ordena retirar y luego avisa al cerebro: por eso apartas antes de que duela.</text>
+</svg>

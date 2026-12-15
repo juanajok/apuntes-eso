@@ -1,0 +1,69 @@
+---
+title: "Cuaderno de ejercicios — Figuras planas"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/11-figuras-planas.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/11-figuras-planas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`11-figuras-planas-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Ángulos
+
+1. ● Clasifica: 30°, 90°, 150°, 180°.
+2. ● Halla el complementario de 40° y el suplementario de 100°.
+3. ●● Un ángulo es el triple de grande que el que le falta para llegar a 90°. Plantea una ecuación con esa condición y averigua cuánto mide.
+4. ●●● Al cruzarse dos rectas queda formado, entre otros, un ángulo de 50°. Deduce cuánto miden los tres restantes.
+
+## 2. Triángulos
+
+5. ● Un triángulo tiene sus tres ángulos de 60°. Indica cómo se clasifica según sus lados y cómo según sus ángulos.
+6. ● Dos ángulos de un triángulo miden 55° y 65°. Halla el tercero.
+7. ●● ¿Puede un triángulo tener dos ángulos obtusos a la vez? Justifícalo apoyándote en la suma de los ángulos.
+8. ●● ¿Forman triángulo los lados 5, 6 y 11? ¿Y los lados 8, 9 y 10?
+9. ●●● En un triángulo isósceles, el ángulo desigual mide 70°. Halla los otros dos ángulos.
+
+## 3. Cuadriláteros
+
+10. ● Nombra tres objetos del aula con forma de cuadrado o de rombo.
+11. ●● Tres ángulos de un cuadrilátero miden 75°, 100° y 120°. Halla el cuarto.
+12. ●● ¿Es cierto que todo rectángulo es un paralelogramo? ¿Y que todo paralelogramo es un rectángulo?
+13. ●●● Dibuja un trapecio isósceles y explica con tus palabras qué lo distingue de un trapecio escaleno.
+
+## 4. Polígonos regulares
+
+14. ● ¿Cuántos ejes de simetría tiene un heptágono regular (7 lados)?
+15. ●● ¿Cuántas diagonales tiene un eneágono (9 lados)?
+16. ●● ¿Cuánto mide cada ángulo interior de un decágono regular (10 lados)?
+17. ●● ¿Cuánto mide el ángulo central de un dodecágono regular (12 lados)?
+18. ●●● ¿Existe un polígono regular cuyo ángulo interior mida 160°? Plantea la ecuación correspondiente y averigua cuántos lados tendría.
+
+## 5. Circunferencia y círculo
+
+19. ● Explica con tus propias palabras qué diferencia a una cuerda de un diámetro.
+20. ● Si el radio de una circunferencia mide 9 cm, ¿cuánto mide su diámetro?
+21. ●● Si el diámetro de una circunferencia mide 26 cm, ¿cuánto mide su radio?
+22. ●●● ¿Puede el radio de una circunferencia ser más largo que su diámetro? Justifícalo.
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 3: al trazar una diagonal, un cuadrilátero queda dividido en dos triángulos. Uno de ellos tiene ángulos de 40°, 70° y 70°, y el otro tiene ángulos de 50°, 60° y 70°. Comprueba que la suma de los ángulos del cuadrilátero completo es 360°.
+24. ●●● Une lo aprendido en los apartados 4 y 1: en un polígono regular, el ángulo central mide 40°. ¿Cuántos lados tiene el polígono? ¿Ese ángulo central es agudo, recto u obtuso?
+25. ●●● Une lo aprendido en los apartados 1 y 2: en un triángulo, un ángulo es el doble de otro, y el tercero mide 20° más que el primero. Halla los tres ángulos.

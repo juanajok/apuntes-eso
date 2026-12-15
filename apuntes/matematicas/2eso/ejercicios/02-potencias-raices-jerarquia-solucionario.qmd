@@ -1,0 +1,96 @@
+---
+title: "Solucionario — Potencias, raíces y jerarquía"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/02-potencias-raices-jerarquia-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Repaso exprés: las propiedades de las potencias
+
+1. $5^3 \cdot 5^2 = 5^{5} = 3\,125$.
+
+2. $7^6 : 7^4 = 7^{2} = 49$.
+
+3. $(3^2)^3 = 3^{6} = 729$.
+
+4. $3^3 + 3^2 = 27 + 9 = 36$. No coincide con $3^5 = 243$: no existe una
+   propiedad para sumar potencias, así que cada una se calcula por separado
+   antes de sumar.
+
+## Soluciones — 2. Potencias de exponente negativo
+
+5. $3^{-3} = \dfrac{1}{27} \approx 0{,}037$ y $10^{-3} = 0{,}001$.
+
+6. $6^{-2}$ representa la fracción $\dfrac{1}{36}$.
+
+7. $2^{-1} + 2^{0} = 0{,}5 + 1 = 1{,}5$.
+
+8. Por definición, $10^{-5} = \dfrac{1}{10^{5}} = \dfrac{1}{100\,000} =
+   0{,}00001$, que es justo el valor que había que comprobar.
+
+9. $3^{4} \cdot 3^{-6} = 3^{4+(-6)} = 3^{-2} = \dfrac{1}{9}$.
+
+## Soluciones — 3. Raíces cuadradas: exactas y aproximadas
+
+10. $5^2=25$ y $6^2=36$, y $25<30<36$, así que $\sqrt{30}$ está entre 5 y 6.
+
+11. $9^2=81$ y $10^2=100$, y $81<85<100$, así que $\sqrt{85}$ está entre 9 y 10.
+
+12. $9^2=81$ y $10^2=100$. La distancia de 95 a 100 es de solo 5 unidades,
+    mientras que a 81 hay 14, así que el resultado quedará mucho más
+    próximo a 10 que a 9: $\sqrt{95} \approx 9{,}7$. (Con calculadora:
+    $9{,}7467\ldots$)
+
+13. $\sqrt{48} \approx 6{,}93$.
+
+14. $\sqrt{3} = 1{,}7320508\ldots$: las cifras no se repiten en ningún bloque
+    reconocible ni el número termina, así que corresponde a un número
+    **irracional**, a diferencia de los decimales periódicos (que sí son
+    racionales) del tema 6 de 1º ESO.
+
+## Soluciones — 4. Patrones con cuadrados y triangulares
+
+15. Los cuadrados de 7 a 12 son 49, 64, 81, 100, 121 y 144. Sus diferencias
+    con el cuadrado anterior son $15, 17, 19, 21, 23$: en efecto, impares
+    consecutivos.
+
+16. Las diferencias entre términos consecutivos son $5-1=4$, $12-5=7$,
+    $22-12=10$ y $35-22=13$: aumentan de 3 en 3. Siguiendo esa regularidad,
+    la diferencia que sigue a 13 debería ser $13+3=16$.
+
+17. Aplicando esa diferencia de 16: el término que sigue a 35 es
+    $35+16=51$.
+
+18. Comparando, por ejemplo, $3^2=9$ y $5^2=25$: la diferencia es 16. Y con
+    $4^2=16$ y $6^2=36$: la diferencia es 20. En general,
+    $(n+2)^2 - n^2 = n^2+4n+4-n^2 = 4n+4$, un múltiplo de 4 que crece con
+    $n$; se comprueba con $n=3$: $4 \cdot 3 + 4 = 16$, que coincide con la
+    diferencia calculada entre $3^2$ y $5^2$.
+
+## Soluciones — 5. Jerarquía, ahora con todo junto
+
+19. $4^2 + \sqrt{25} = 16 + 5 = 21$.
+
+20. $(6-2)^2 - \sqrt{16} = 4^2 - 4 = 16 - 4 = 12$.
+
+21. $3 \cdot 2^2 - \sqrt{36} : 3 = 3 \cdot 4 - 6:3 = 12 - 2 = 10$.
+
+22. $(2{,}5+0{,}5)^2 \cdot 2 - \sqrt{9} = 3^2 \cdot 2 - 3 = 9 \cdot 2 - 3 =
+    18-3 = 15$.
+
+23. $(4+3) \cdot 2^3 = 7 \cdot 8 = 56$.
+
+## Reto final
+
+24. $2^{-2} + 3^{0} \cdot 5 = \dfrac{1}{4} + 1 \cdot 5 = 0{,}25 + 5 = 5{,}25$.
+
+25. $\sqrt{81}=9$ y $\sqrt{64}=8$. La diferencia entre sus cuadrados es
+    $9^2-8^2 = 81-64=17$, que es efectivamente un número impar, tal como
+    predice el patrón $(n+1)^2-n^2=2n+1$ del apartado 4 (con $n=8$:
+    $2 \cdot 8+1=17$).
+
+26. $6^{3} \cdot 6^{-5} = 6^{3+(-5)} = 6^{-2} = \dfrac{1}{36}$.

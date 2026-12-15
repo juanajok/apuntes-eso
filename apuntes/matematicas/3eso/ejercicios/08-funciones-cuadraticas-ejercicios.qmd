@@ -1,0 +1,64 @@
+---
+title: "Cuaderno de ejercicios — Funciones cuadráticas"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/08-funciones-cuadraticas.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/08-funciones-cuadraticas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "7.2"
+    texto: "Elaborar representaciones matemáticas cada vez más complejas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "5.2"
+    texto: "Realizar conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`08-funciones-cuadraticas-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Vértice y cortes con los ejes
+
+1. ● La parábola $y=x^2-6x+5$ tiene un vértice: encuéntralo.
+2. ● Localiza los puntos donde $y=x^2+3x-10$ corta al eje X.
+3. ●● De $y=x^2-2x-15$, obtén tres datos: su vértice, su eje de simetría y sus puntos de corte con ambos ejes.
+4. ●●● Con coeficiente principal distinto de 1, calcula el vértice de $y=3x^2-12x+7$.
+
+## 2. Concavidad y número de cortes con el eje X
+
+1. ● Con $y=-x^2+7$, decide su concavidad (¿cóncava o convexa?) y di si el vértice corresponde a un máximo o a un mínimo.
+2. ● Obtén el discriminante de $y=x^2+10x+25$ y, a partir de él, el número de cortes con el eje X.
+3. ●● Obtén el discriminante de $y=3x^2-2x+1$ y, a partir de él, el número de cortes con el eje X.
+4. ●●● Determina, sin resolver la ecuación, cuántas veces corta al eje X la parábola $y=-x^2+6x-9$, y justifica tu respuesta con el discriminante.
+
+## 3. Crecimiento y decrecimiento
+
+1. ● Con el vértice que calculaste en el ejercicio 1 del apartado 1, indica dónde crece y dónde decrece $y=x^2-6x+5$.
+2. ● Con el vértice del ejercicio 1 del apartado 2, indica dónde crece y dónde decrece $y=-x^2+7$.
+3. ●● A partir del vértice que obtuviste en el ejercicio 4 del apartado 1, indica en qué intervalo decrece $y=3x^2-12x+7$, sin representar la gráfica.
+4. ●●● El vértice de una parábola convexa está en $(-2,5)$. Sin conocer el resto de su ecuación, indica sus intervalos de crecimiento y decrecimiento.
+
+## 4. Traslaciones de la parábola $y=x^2$
+
+1. ● Escribe la ecuación que resulta de trasladar $y=x^2$ seis unidades hacia abajo.
+2. ● Escribe la ecuación que resulta de trasladar $y=x^2$ tres unidades hacia la derecha.
+3. ●● Con vértice en $(2,-5)$, escribe la ecuación de esa parábola trasladada a partir de $y=x^2$, desarróllala, y usa la fórmula $x_v=-b/2a$ como contraste final.
+4. ●●● Partiendo de $y=x^2-10x+21$, una traslación de $y=x^2$, obtén su vértice y exprésala en la forma $y=(x-p)^2+q$.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: calcula el vértice de $y=x^2+2x-24$ y, sin resolver la ecuación, indica cuántos cortes tiene con el eje X.
+2. ●●● Une lo aprendido en los apartados 2 y 3: obtén el discriminante de $y=-x^2+4x-3$ y, a partir de su concavidad, indica sus intervalos de crecimiento y decrecimiento.
+3. ●●● Une lo aprendido en los apartados 3 y 4: la parábola $y=x^2-4x-5$ procede de trasladar $y=x^2$; calcula su vértice, exprésala en la forma $y=(x-p)^2+q$, e indica sus intervalos de crecimiento y decrecimiento.
+4. ●●● Une lo aprendido en los apartados 1 y 4: calcula el vértice de $y=x^2+6x+2$ y, a partir de él, escribe la ecuación equivalente en la forma $y=(x-p)^2+q$.
+5. ●●● Une lo aprendido en los apartados 2 y 4: la parábola con vértice en $(-3,4)$ procede de trasladar $y=x^2$. Escribe su ecuación, desarróllala, y decide, sin resolver la ecuación de segundo grado resultante, cuántos cortes tiene con el eje X.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las dos gráficas de un movimiento rectilíneo uniformemente acelerado</title>
+  <desc id="desc">A la izquierda, la gráfica espacio-tiempo de un cuerpo que acelera: no es una recta, sino una curva que empieza casi plana y se va empinando cada vez más, porque cada segundo se recorre más espacio que el anterior. A la derecha, la gráfica velocidad-tiempo del mismo movimiento: aquí sí es una recta, pero inclinada hacia arriba, no horizontal, con un triángulo punteado que marca el incremento de tiempo y el de velocidad, porque la pendiente de esa recta es la aceleración. A diferencia del movimiento a velocidad constante, aquí ninguna de las dos gráficas es una línea horizontal.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="mrua" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="190" y="34" class="tt" text-anchor="middle">Espacio – tiempo</text>
+  <line x1="90" y1="258" x2="90" y2="66" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mrua)"/>
+  <line x1="82" y1="250" x2="304" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mrua)"/>
+  <text x="84" y="58" class="et" text-anchor="middle">e (m)</text>
+  <text x="302" y="240" class="et" text-anchor="end">t (s)</text>
+  <line x1="85" y1="250" x2="90" y2="250" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="79" y="255" class="num" text-anchor="end">0</text>
+  <line x1="85" y1="182" x2="90" y2="182" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="79" y="187" class="num" text-anchor="end">10</text>
+  <line x1="85" y1="114" x2="90" y2="114" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="79" y="119" class="num" text-anchor="end">20</text>
+  <path d="M 90 250 Q 210 220, 270 90" fill="none" stroke="#c0563a" stroke-width="3"/>
+  <text x="190" y="288" class="et" text-anchor="middle">La curva se empina cada vez más</text>
+  <text x="190" y="306" class="pq" text-anchor="middle">porque la velocidad va aumentando</text>
+  <text x="570" y="34" class="tt" text-anchor="middle">Velocidad – tiempo</text>
+  <line x1="470" y1="258" x2="470" y2="66" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mrua)"/>
+  <line x1="462" y1="250" x2="684" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mrua)"/>
+  <text x="464" y="58" class="et" text-anchor="middle">v (m/s)</text>
+  <text x="682" y="240" class="et" text-anchor="end">t (s)</text>
+  <line x1="465" y1="250" x2="470" y2="250" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="459" y="255" class="num" text-anchor="end">0</text>
+  <line x1="465" y1="182" x2="470" y2="182" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="459" y="187" class="num" text-anchor="end">5</text>
+  <line x1="465" y1="114" x2="470" y2="114" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="459" y="119" class="num" text-anchor="end">10</text>
+  <line x1="470" y1="250" x2="650" y2="97" stroke="#c0563a" stroke-width="3"/>
+  <path d="M 560 173.5 H 650 V 97" fill="none" stroke="#3d7ea6" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="605" y="188" class="pq" text-anchor="middle">Δt</text>
+  <text x="668" y="134" class="pq" text-anchor="middle">Δv</text>
+  <text x="570" y="288" class="et" text-anchor="middle">La pendiente ES la aceleración</text>
+  <text x="570" y="306" class="pq" text-anchor="middle">recta que sube = cada vez más rápido</text>
+  <text x="60" y="332" class="pq" text-anchor="start">Compara con el MRU: allí la posición era una recta y la velocidad,</text>
+  <text x="60" y="350" class="pq" text-anchor="start">horizontal. Aquí ambas cambian porque la velocidad va aumentando.</text>
+</svg>

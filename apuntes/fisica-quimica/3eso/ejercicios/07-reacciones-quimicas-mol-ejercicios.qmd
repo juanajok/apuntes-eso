@@ -1,0 +1,82 @@
+---
+title: "Cuaderno de ejercicios — Las reacciones químicas, el mol y las leyes ponderales"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/07-reacciones-quimicas-mol.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/07-reacciones-quimicas-mol-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+reacciones, sustancias y cifras de este cuaderno son distintas de las que
+aparecen resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`07-reacciones-quimicas-mol-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+
+Si necesitas masas atómicas para algún cálculo, redondéalas así: hidrógeno,
+1 u; carbono, 12 u; nitrógeno, 14 u; oxígeno, 16 u; sodio, 23 u; magnesio,
+24 u; aluminio, 27 u; fósforo, 31 u; azufre, 32 u; cloro, 35,5 u; potasio,
+39 u; hierro, 56 u.
+:::
+
+## 1. Qué es una reacción química
+
+1. ● Clasifica en físico o químico: congelar zumo, oxidarse una llave, rallar queso, arder una vela.
+2. ● Identifica reactivos y productos en $2 \ \text{Ag}_2\text{O} \rightarrow 4 \ \text{Ag} + \text{O}_2$.
+3. ●● Al triturar una tiza con un martillo se obtiene polvo blanco. ¿Es un cambio físico o químico? Justifícalo.
+4. ●●● Estás observando una mezcla en un vaso de precipitados y notas que empieza a desprender burbujas y a calentarse por sí sola. Indica qué dos señales de las citadas en este apartado estás observando, y explica por qué apuntan a un cambio químico.
+
+## 2. Las dos leyes ponderales
+
+5. ● Al quemar 6 g de magnesio con 4 g de oxígeno se forman 10 g de óxido de magnesio. Comprueba la ley de Lavoisier.
+6. ●● En un recipiente cerrado reaccionan 18 g de C con 24 g de D. ¿Cuánta masa habrá de productos?
+7. ●● En el sulfuro de hierro se combinan siempre 7 g de hierro por cada 4 g de azufre. ¿Cuánto azufre necesitan 21 g de hierro?
+8. ●● Se mezclan 20 g de hierro con 20 g de azufre para formar sulfuro de hierro, sabiendo que la proporción es la del ejercicio anterior. ¿Cuánto sobra y de qué elemento?
+9. ●●● Al calentar 50 g de carbonato de calcio en un recipiente abierto, la masa del sólido que queda es menor que 50 g. Explica, sin contradecir la ley de Lavoisier, a dónde ha ido la masa que falta.
+
+## 3. Ajustar una ecuación química
+
+10. ● Ajusta: $\text{K} + \text{O}_2 \rightarrow \text{K}_2\text{O}$.
+11. ● Ajusta: $\text{Mg} + \text{N}_2 \rightarrow \text{Mg}_3\text{N}_2$.
+12. ●● Ajusta: $\text{Al} + \text{Cl}_2 \rightarrow \text{AlCl}_3$.
+13. ●● Ajusta: $\text{P} + \text{O}_2 \rightarrow \text{P}_2\text{O}_5$.
+14. ●●● Ajusta la reducción del mineral de hierro en un alto horno: $\text{Fe}_2\text{O}_3 + \text{C} \rightarrow \text{Fe} + \text{CO}_2$.
+
+## 4. El mol
+
+15. ● ¿Cuál es la masa molar del $\text{MgO}$? ¿Y la del $\text{KCl}$?
+16. ● ¿Cuántos moles hay en 80 g de $\text{NaOH}$?
+17. ●● ¿Cuánto pesan 2 mol de amoniaco ($\text{NH}_3$)?
+18. ●● ¿Cuántas moléculas hay en 0,1 mol de oxígeno ($\text{O}_2$)?
+19. ●●● ¿Cuál de estas dos cantidades pesa más: un mol de cloro molecular ($\text{Cl}_2$) o un mol de dióxido de carbono? Indica también cuál de las dos tiene mayor número de partículas.
+
+## 5. Qué dice realmente una ecuación ajustada
+
+20. ● En la reacción ajustada del ejercicio 11, indica en qué proporción de moles reaccionan el magnesio y el nitrógeno.
+21. ●● Explica por qué, en esa misma reacción, la proporción en gramos entre magnesio y nitrógeno no es la proporción 3:1 que marcan los coeficientes.
+22. ●●● Un compañero afirma que, como los coeficientes de $2 \ \text{Mg} + \text{O}_2 \rightarrow 2 \ \text{MgO}$ son 2, 1 y 2, entonces 2 gramos de magnesio reaccionan siempre con 1 gramo de oxígeno. Explica en qué se equivoca.
+
+## 6. Cálculos estequiométricos
+
+23. ●● En $2 \ \text{Al} + 3 \ \text{S} \rightarrow \text{Al}_2\text{S}_3$, ¿cuántos moles de sulfuro de aluminio se obtienen a partir de 3 mol de azufre?
+24. ●● ¿Cuántos gramos de sulfuro de aluminio son esos?
+25. ●● En $\text{S} + \text{O}_2 \rightarrow \text{SO}_2$, ¿cuánto dióxido de azufre se obtiene a partir de 16 g de azufre?
+26. ●●● En la descomposición $\text{MgCO}_3 \rightarrow \text{MgO} + \text{CO}_2$, ¿cuántos gramos de dióxido de carbono se desprenden a partir de 42 g de carbonato de magnesio? Comprueba el resultado con Lavoisier.
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 3 y 6: la reacción ajustada del ejercicio 11 es $3 \ \text{Mg} + \text{N}_2 \rightarrow \text{Mg}_3\text{N}_2$. Calcula cuántos gramos de nitruro de magnesio se obtienen a partir de 36 g de magnesio, y comprueba tu resultado aplicando la ley de Lavoisier.
+28. ●●● Une lo aprendido en los apartados 2 y 4: si en el sulfuro de hierro se combinan siempre 7 g de hierro por cada 4 g de azufre, calcula cuántos moles de hierro (masa molar 56 g/mol) hacen falta para combinarse exactamente con 12 g de azufre.

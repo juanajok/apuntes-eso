@@ -1,0 +1,527 @@
+---
+title: "Hábitos saludables y salud mental"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 12
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Hábitos saludables"
+saberes_basicos: >
+  Valoración y análisis de la importancia del desarrollo de hábitos saludables
+  encaminados a la conservación de la salud física, mental y social:
+  alimentación saludable y actividad física, higiene del sueño, hábitos
+  posturales, uso responsable de las nuevas tecnologías, ejercicio físico y
+  control del estrés. Trastornos y alteraciones más frecuentes: conducta
+  alimentaria, adicciones, trastornos del sueño. Prevención.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "5.2"
+    texto: "Proponer y adoptar hábitos sostenibles, analizando de una manera crítica las actividades propias y ajenas a partir de los propios razonamientos, de los conocimientos adquiridos y de la información disponible."
+    donde: "Apartado 6: los hábitos personales analizados también por su efecto colectivo y ambiental, no solo por el propio."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartados 1 a 4: cada recomendación se justifica con el mecanismo fisiológico que la sostiene, y el apartado 5 pide analizar los hábitos propios de una semana real."
+objetivos:
+  - "Justificar con fisiología las recomendaciones sobre sueño y actividad física"
+  - "Explicar qué es el estrés y distinguir el adaptativo del crónico"
+  - "Reconocer los hábitos posturales y de uso de pantallas que protegen"
+  - "Identificar cuándo un malestar deja de ser normal y pedir ayuda"
+  - "Analizar críticamente los propios hábitos y proponer un cambio realista"
+fuentes:
+  - id: edia
+    documento: "biologia_geologia/investigando_saludables"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del alcance y del enfoque con que se plantean los hábitos saludables en secundaria. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta de la secuencia del bloque de hábitos saludables en 3º ESO. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Justificar con fisiología las recomendaciones sobre sueño y actividad física"
+    actividades: "Apartado 1 (El sueño), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Explicar qué es el estrés y distinguir el adaptativo del crónico"
+    actividades: "Apartado 4 (El estrés), ejercicios de esa sección"
+    criterio: "5.3" # inferido, no citado en `donde`
+  - objetivo: "Reconocer los hábitos posturales y de uso de pantallas que protegen"
+    actividades: "Apartado 3 (Postura y pantallas), ejercicios de esa sección"
+    criterio: "5.3" # inferido, no citado en `donde`
+  - objetivo: "Identificar cuándo un malestar deja de ser normal y pedir ayuda"
+    actividades: "Apartado 5 (Cuando algo deja de ser normal), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Analizar críticamente los propios hábitos y proponer un cambio realista"
+    actividades: "Apartado 6 (Los hábitos también son colectivos), ejercicios de esa sección"
+    criterio: "5.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La misma recomendación, dos veces\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | E · Hábitos saludables |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Sistema nervioso y endocrino (tema 7); adolescencia (tema 8); nutrición (temas 5 y 6) |
+| **Licencia** | CC BY-SA 4.0 |
+
+::: {.callout-note title="Antes de empezar"}
+Este tema habla de sueño, alimentación, estrés y adicciones. Son asuntos que a
+veces tocan de cerca.
+
+Si algo de lo que leas te preocupa por ti o por alguien, hay puertas abiertas: tu
+**familia**, el **departamento de orientación** del centro y tu **médico o
+médica**. Pedir ayuda pronto no es exagerar; es lo que mejor funciona.
+:::
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Justificar** con fisiología las recomendaciones de sueño y actividad.
+2. **Explicar** qué es el estrés y cuándo deja de ser útil.
+3. **Reconocer** los hábitos posturales y de pantallas que protegen.
+4. **Identificar** cuándo un malestar deja de ser normal.
+5. **Analizar** tus propios hábitos y proponer un cambio realista.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7: ¿qué hace el sistema nervioso mientras duermes?
+2. Del tema 7: ¿dónde actúan las sustancias que alteran la conducta?
+3. Del tema 8: ¿por qué cuesta más dormirse pronto en la adolescencia?
+4. Del tema 1: ¿cómo se detecta un bulo sobre salud?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. **Consolida** lo aprendido durante el día.
+2. En la **sinapsis**, alterando los neurotransmisores.
+3. Porque la señal natural de sueño **se retrasa** en esta etapa.
+4. Buscando la fuente original, quién la firma, si vende algo y qué dicen los
+   organismos oficiales.
+:::
+
+## La misma recomendación, dos veces
+
+«Duerme más.» «Muévete más.» «No estés todo el día con el móvil.»
+
+Es probable que hayas oído estas tres frases muchas veces, y también es probable
+que no hayan servido de gran cosa. Repetidas así, son órdenes sin explicación, y
+las órdenes sin explicación se ignoran.
+
+Este tema hace lo contrario: cada recomendación viene con **el mecanismo
+fisiológico que la sostiene**. No para que obedezcas, sino para que puedas
+decidir con criterio.
+
+**Porque una recomendación que entiendes es una recomendación que puedes discutir,
+adaptar o rechazar con argumentos.** Y eso es exactamente lo que pide el criterio
+de evaluación de este bloque.
+
+## 1. El sueño
+
+### 1.1 Qué pasa mientras duermes
+
+No es tiempo perdido. Durante el sueño:
+
+- Se **consolida la memoria**: lo aprendido durante el día se reorganiza y se
+  fija. Estudiar y no dormir es dejar el trabajo a medias.
+- Se libera la **hormona del crecimiento**, sobre todo en las primeras horas.
+- El **sistema inmunitario** se repone. Dormir poco baja las defensas de forma
+  medible.
+- El cerebro **retira productos de desecho** acumulados durante la vigilia.
+
+A tu edad hacen falta del orden de **ocho o nueve horas**.
+
+### 1.2 Por qué cuesta tanto
+
+Recuerda el tema 8: en la adolescencia la señal de sueño **se retrasa de forma
+natural**. No es vaguería ni mala costumbre: es fisiología.
+
+El problema es que el horario escolar no se retrasa con ella. Resultado: se duerme
+tarde y hay que levantarse pronto, y el desajuste se acumula.
+
+Y hay un agravante evitable: **la luz de las pantallas retrasa todavía más esa
+señal**. El cerebro interpreta la luz como «aún es de día» y aplaza la
+somnolencia.
+
+### 1.3 Qué funciona
+
+| Medida | Por qué |
+|---|---|
+| **Horarios regulares**, también el fin de semana | El sueño responde mejor a la regularidad que a los atracones |
+| Apartar pantallas antes de acostarse | Su luz retrasa la señal de sueño |
+| Habitación oscura y fresca | La oscuridad es la señal que dispara el sueño |
+| Nada de cafeína por la tarde | Bloquea la señal de cansancio durante horas |
+| Ejercicio, pero no justo antes | Activa el organismo |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que el sueño perdido entre semana «se recupera» durmiendo el sábado hasta
+las dos.
+
+Se recupera **algo**, pero no todo, y además desplaza el horario de modo que el
+domingo cuesta dormirse y el lunes es peor. Es el mismo efecto que un cambio de
+huso horario, cada semana.
+:::
+
+### Ejercicios
+
+1. ● Nombra tres procesos que ocurren mientras duermes.
+2. ● ¿Cuántas horas se recomiendan a tu edad?
+3. ●● Explica por qué en la adolescencia cuesta dormirse pronto, con base fisiológica.
+4. ●● ¿Por qué las pantallas dificultan conciliar el sueño?
+5. ●●● ¿Por qué no basta con dormir mucho el fin de semana?
+
+## 2. Alimentación y actividad física
+
+### 2.1 Alimentación
+
+Los principios ya los conoces de 1º ESO y del tema 5, y ahora puedes
+justificarlos:
+
+| Recomendación | Fundamento |
+|---|---|
+| Variada | Ningún alimento tiene todos los nutrientes |
+| Con abundantes vegetales | Fibra, vitaminas y minerales; y la fibra regula la absorción |
+| Cereales integrales | Más fibra, absorción más lenta de azúcares |
+| Agua como bebida | El agua es el medio de todos los procesos |
+| Poco procesada | Suele aportar mucha energía y pocos nutrientes reguladores |
+| Comer acompañado y sin pantallas | Comer distraído dificulta percibir la saciedad |
+
+### 2.2 Actividad física
+
+La recomendación para tu edad es alrededor de **una hora diaria** de actividad
+moderada o intensa. Y no hace falta que sea deporte reglado: andar rápido, bici,
+escaleras o jugar cuentan.
+
+Sus efectos están entre los mejor documentados de toda la medicina preventiva:
+
+- Fortalece **corazón y pulmones**: más eficacia con menos esfuerzo.
+- Aumenta la **densidad ósea**, y la adolescencia es cuando más hueso se
+  construye.
+- Mejora el **estado de ánimo** y reduce la ansiedad de forma medible.
+- Mejora el **sueño** y la **memoria**.
+
+Fíjate en los dos últimos: el ejercicio no es solo cosa del cuerpo. Actúa
+directamente sobre el sistema nervioso del tema 7.
+
+### 2.3 El sedentarismo
+
+No es lo contrario de hacer deporte: es **pasar muchas horas seguidas sentado**.
+Se puede entrenar tres días por semana y seguir siendo sedentario el resto del
+tiempo.
+
+Lo que lo combate es interrumpirlo: levantarse cada rato, moverse entre clases,
+ir andando. Pequeño y frecuente vence a grande y ocasional.
+
+### Ejercicios
+
+1. ● ¿Cuánta actividad física diaria se recomienda a tu edad?
+2. ● ¿Qué es el sedentarismo?
+3. ●● Nombra dos efectos del ejercicio sobre el sistema nervioso.
+4. ●● ¿Por qué la adolescencia es una etapa clave para la densidad ósea?
+5. ●●● Alguien entrena una hora tres días por semana y el resto del tiempo está sentado. ¿Es sedentario? Razónalo.
+
+## 3. Postura y pantallas
+
+### 3.1 Hábitos posturales
+
+La columna aguanta mucho, pero no cualquier cosa durante horas:
+
+| Situación | Qué conviene |
+|---|---|
+| **Estudiando** | Espalda apoyada, pies en el suelo, pantalla a la altura de los ojos |
+| **Con el móvil** | Subir el aparato en lugar de bajar la cabeza |
+| **Mochila** | Las dos asas, ajustada y pegada a la espalda; no cargarla en exceso |
+| **Levantar peso** | Doblar las rodillas, no la espalda |
+| **Sentado mucho rato** | Levantarse cada cierto tiempo |
+
+El del móvil merece atención: al inclinar la cabeza hacia delante, el peso
+efectivo que soporta el cuello se multiplica. Mantenido durante horas cada día,
+durante años, pasa factura.
+
+### 3.2 Uso de las tecnologías
+
+El problema rara vez es la pantalla en sí: es **lo que desplaza**. Cada hora de
+pantalla es una hora que no se dedica a dormir, moverse o estar con gente.
+
+Y hay un factor de diseño que conviene conocer: muchas aplicaciones están
+diseñadas para **maximizar el tiempo de uso**, con recompensas variables y
+contenido sin final. No es casualidad que cueste dejarlo; está pensado para que
+cueste.
+
+Saber eso cambia la conversación: no se trata de fuerza de voluntad contra una
+app, sino de decidir de antemano cuánto y cuándo.
+
+Tres medidas concretas que funcionan:
+
+- **Quitar notificaciones**: cada aviso es una interrupción que rompe la
+  atención.
+- **Zonas y horas sin móvil**: la mesa, la cama.
+- **Decidir antes de abrir**: a qué entras y para qué.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 7: las sustancias que alteran la conducta actúan sobre los
+neurotransmisores de la sinapsis. Las recompensas de una aplicación activan
+circuitos parecidos. ¿Qué tienen en común, entonces, una adicción a una sustancia
+y un uso problemático del móvil?
+:::
+
+### Ejercicios
+
+1. ● Nombra tres hábitos posturales correctos.
+2. ● ¿Por qué es mejor subir el móvil que bajar la cabeza?
+3. ●● ¿Cuál es el problema principal del exceso de pantallas?
+4. ●● ¿Por qué cuesta dejar una aplicación? Da una razón de diseño.
+5. ●●● Propón tres medidas concretas para tu uso del móvil y justifica cada una.
+
+## 4. El estrés
+
+El **estrés** es la respuesta del organismo ante una situación que percibe como
+exigente. La dirige el sistema nervioso junto con las hormonas del tema 7, sobre
+todo la **adrenalina** y el cortisol.
+
+Y **no es malo por definición**. Es un mecanismo que prepara al cuerpo para
+responder:
+
+| | Estrés **adaptativo** | Estrés **crónico** |
+|---|---|---|
+| **Duración** | Corta, puntual | Sostenido en el tiempo |
+| **Efecto** | Activa, concentra, mejora el rendimiento | Agota |
+| **Ejemplo** | Los nervios antes de un examen | Meses de sobrecarga sin descanso |
+| **Consecuencias** | Ninguna | Problemas de sueño, digestivos, defensas bajas, ánimo bajo, dificultad para concentrarse |
+
+El problema no es sentir estrés: es que no se apague nunca.
+
+### 4.1 Qué ayuda
+
+Con base en lo que se ha investigado:
+
+- **Actividad física**: de lo más eficaz que existe contra la ansiedad.
+- **Dormir bien**: sin sueño, el estrés se tolera mucho peor.
+- **Organizarse**: buena parte del agobio viene de la acumulación, no de la
+  cantidad.
+- **Hablarlo**: contar lo que pasa a alguien reduce su efecto de forma medible.
+- **Técnicas de respiración**: bajan la activación fisiológica en minutos.
+
+Y algo que conviene decir: **evitar lo que produce estrés no siempre ayuda**. A
+veces lo alimenta, porque el problema sigue ahí y además crece la sensación de no
+poder con él.
+
+### Ejercicios
+
+1. ● ¿Qué hormonas intervienen en la respuesta de estrés?
+2. ● ¿Es siempre malo el estrés? Justifícalo.
+3. ●● Nombra tres consecuencias del estrés crónico.
+4. ●● ¿Por qué el ejercicio ayuda contra la ansiedad?
+5. ●●● Explica por qué evitar sistemáticamente lo que agobia puede empeorarlo.
+
+### Ejemplo resuelto
+
+*Alguien duerme cinco horas entre semana y doce el fin de semana, y dice que así
+«lo recupera». ¿Funciona?*
+
+**No del todo**, y conviene entender por qué.
+
+Durante el sueño el cerebro **consolida lo aprendido** y el cuerpo repara
+tejidos. Esos procesos ocurren en ciclos, noche a noche, y **lo que no se hizo
+anoche no se hace el sábado**: la memoria de un examen del miércoles se
+consolidó, o no, el martes por la noche.
+
+Dormir de más el fin de semana reduce algo el cansancio acumulado, pero además
+**desplaza el reloj interno**: el domingo cuesta dormirse y el lunes se empieza
+otra vez con déficit. Es la razón de que el lunes cueste tanto.
+
+Lo que funciona no es compensar, sino **acostarse a una hora parecida todos los
+días**.
+
+### Ejemplo a medias
+
+*Analiza esta rutina y localiza qué la está estropeando.*
+
+> Cena a las 22:30, móvil en la cama hasta la 1:00, despertador a las 7:00.
+
+- Horas de sueño: $\underline{\phantom{6}}$ h. Las recomendadas en la
+  adolescencia son entre `______` y `______`.
+- El problema del móvil en la cama no es solo el tiempo: su luz frena la
+  producción de `________________`, la hormona que induce el sueño.
+- Propón **dos** cambios concretos y realistas: `________________________` y
+  `________________________`.
+
+## 5. Cuando algo deja de ser normal
+
+El currículo pide tratar los **trastornos y alteraciones más frecuentes**. Aquí
+no vamos a describir conductas concretas, porque no hace falta y no ayuda. Lo que
+sí importa es saber **dónde está la línea** y **qué hacer**.
+
+### 5.1 La línea
+
+Sentirse triste, dormir mal una temporada o comer irregularmente en momentos de
+tensión le ocurre a todo el mundo. La señal de alarma aparece cuando algo:
+
+- **Se mantiene en el tiempo** —semanas, no días—.
+- **Afecta a la vida diaria**: estudios, amistades, actividades que antes
+  gustaban.
+- **Escapa al control**: se intenta cambiar y no se consigue.
+- **Se oculta**: se dedica esfuerzo a que no se note.
+
+Ese último punto es especialmente revelador, y vale para los tres grupos que el
+currículo nombra: **trastornos de la conducta alimentaria**, **adicciones** —a
+sustancias o a comportamientos— y **trastornos del sueño**.
+
+### 5.2 Lo que hay que saber
+
+- **Son problemas de salud**, no de carácter ni de falta de voluntad. Igual que
+  una neumonía.
+- **Tienen tratamiento**, y funciona mejor cuanto antes se empieza.
+- **No son culpa de quien los sufre.**
+- **Pedir ayuda es la parte difícil y la que resuelve.**
+
+### 5.3 Qué hacer
+
+Si te preocupa algo de ti: habla con tu familia, con el departamento de
+orientación o con tu médico o médica. Cualquiera de esas tres puertas sirve para
+empezar, y ninguna te va a juzgar.
+
+Si te preocupa un amigo: díselo a un adulto. **No es traicionarlo.** Guardar el
+secreto de alguien que lo está pasando mal no es lealtad, y cargar tú solo con
+eso tampoco es justo para ti.
+
+::: {.callout-tip title="Recuerda"}
+La imagen corporal merece una mención aparte, porque a esta edad presiona mucho.
+
+Los cuerpos que aparecen en publicidad y en redes están seleccionados,
+iluminados, posados y casi siempre editados o generados. Compararse con ellos es
+compararse con algo que **no existe**, ni siquiera para quien sale en la foto.
+
+Y como viste en el tema 8, el calendario de la pubertad varía enormemente entre
+personas de la misma edad. Ir «antes» o «después» no significa nada.
+:::
+
+### Ejercicios
+
+1. ● Nombra los tres grupos de trastornos que menciona el currículo.
+2. ●● ¿Qué cuatro señales indican que algo ha dejado de ser normal?
+3. ●● ¿Por qué ocultar algo es una señal de alarma?
+4. ●● ¿A quién puedes acudir si te preocupa un amigo?
+5. ●●● Explica por qué decir «es cuestión de voluntad» ante un trastorno es incorrecto y además dañino.
+
+## 6. Los hábitos también son colectivos
+
+El criterio 5.2 pide analizar críticamente «las actividades propias y ajenas», y
+ahí hay una dimensión que suele quedarse fuera: **muchos hábitos saludables lo son
+también para el entorno**.
+
+| Hábito | Beneficio personal | Beneficio colectivo |
+|---|---|---|
+| Ir andando o en bici | Actividad física diaria | Menos contaminación del aire |
+| Comer más vegetales y menos carne procesada | Más fibra, menos grasas saturadas | Menor huella ambiental |
+| Reducir el desperdicio de comida | Menos gasto | Menos residuos y menos recursos gastados |
+| Usar transporte público | Más movimiento incidental | Menos emisiones por persona |
+
+Y también al revés: hay decisiones que no dependen de ti y condicionan tus
+hábitos. Que haya carril bici, que el instituto tenga patio utilizable, que la
+comida saludable sea asequible o que el horario escolar encaje con el sueño
+adolescente son decisiones **colectivas**.
+
+Por eso la responsabilidad individual es real pero no es toda la historia: culpar
+solo a las personas de hábitos que el entorno dificulta es una forma cómoda y
+poco útil de mirar el problema.
+
+### Ejercicios
+
+1. ● Da un ejemplo de hábito que beneficie a la vez a la salud propia y al entorno.
+2. ●● ¿Por qué se dice que no todos los hábitos dependen solo de la persona?
+3. ●●● Elige un hábito que te gustaría cambiar, analiza qué te lo pone difícil y propón un cambio realista y medible para una semana.
+
+## Resumen visual
+
+**Sueño**
+
+8-9 horas · regularidad mejor que atracones · pantallas fuera antes de dormir ·
+en la adolescencia la señal de sueño **se retrasa de forma natural**
+
+**Actividad física**
+
+~1 hora diaria · fortalece corazón, pulmones y hueso · **mejora ánimo, sueño y
+memoria** · el sedentarismo se combate interrumpiéndolo, no solo entrenando
+
+**Postura y pantallas**
+
+Espalda apoyada · subir el móvil, no bajar la cabeza · mochila con dos asas ·
+el problema de la pantalla es **lo que desplaza**
+
+**Estrés**
+
+| Adaptativo | Crónico |
+|---|---|
+| Corto, activa, mejora el rendimiento | Sostenido, agota, afecta al sueño, la digestión y las defensas |
+
+**Cuándo pedir ayuda**
+
+Se mantiene semanas · afecta a la vida diaria · escapa al control · se oculta
+
+Familia · orientación · médico o médica
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Dormir no es tiempo perdido: es cuando se consolida lo aprendido y se repone el sistema inmunitario.
+2. En la adolescencia la señal de sueño se retrasa por biología, y las pantallas la retrasan aún más.
+3. El ejercicio actúa sobre el ánimo, el sueño y la memoria, no solo sobre el cuerpo.
+4. El estrés corto es útil; el crónico agota. El problema no es sentirlo, es que no se apague.
+5. Un problema de salud mental no es falta de voluntad, tiene tratamiento y mejora cuanto antes se pide ayuda.
+:::
+
+## Autoevaluación
+
+1. Nombra tres procesos fisiológicos que ocurren durante el sueño.
+2. Explica con base fisiológica por qué en la adolescencia cuesta dormirse pronto.
+3. **Verdadero o falso, justificando:** «Durmiendo mucho el fin de semana se recupera el sueño perdido».
+4. Justifica tres recomendaciones alimentarias con lo aprendido en los temas 5 y 6.
+5. Explica la diferencia entre sedentarismo y no hacer deporte.
+6. Nombra dos efectos del ejercicio sobre el sistema nervioso.
+7. **Encuentra el error.** Un alumno escribe: «El estrés siempre es malo y hay que evitarlo». ¿Qué matizarías?
+8. Nombra tres consecuencias del estrés crónico.
+9. Enumera las cuatro señales que indican que un malestar ha dejado de ser normal.
+10. Explica por qué la responsabilidad sobre los hábitos no es solo individual, con un ejemplo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Tres cualesquiera: se **consolida la memoria** de lo aprendido durante el día; se libera la **hormona del crecimiento**; el **sistema inmunitario** se repone; y el cerebro retira productos de desecho acumulados en la vigilia.
+
+2. Porque en esta etapa la señal biológica de sueño **se retrasa de forma natural**, mientras que el horario escolar no cambia. A eso se suma la luz de las pantallas, que el cerebro interpreta como luz diurna y que retrasa aún más la somnolencia.
+
+3. **Falso, o solo en parte.** Se recupera algo, pero no todo, y además desplaza el horario: el domingo cuesta dormirse y el lunes es peor. El sueño responde mejor a la **regularidad** que a los atracones.
+
+4. Tres cualesquiera: **variada**, porque ningún alimento tiene todos los nutrientes; **con fibra**, porque regula el tránsito, ralentiza la absorción de azúcares y alimenta la microbiota; **agua como bebida**, porque es el medio en que ocurren todos los procesos; **poco procesada**, porque suele aportar mucha energía y pocos nutrientes reguladores.
+
+5. **Sedentarismo** es pasar muchas horas seguidas sentado, y puede darse aunque se haga deporte. No hacer deporte es simplemente no practicar actividad física estructurada. Se puede entrenar tres días por semana y ser sedentario el resto del tiempo.
+
+6. Mejora el **estado de ánimo** y reduce la ansiedad, y mejora el **sueño** y la **memoria**.
+
+7. El estrés **adaptativo** —corto y puntual— es útil: activa, concentra y mejora el rendimiento ante un examen o una competición. Lo perjudicial es el **crónico**, sostenido en el tiempo. Además, evitar sistemáticamente lo que produce estrés puede alimentarlo, porque el problema permanece y crece la sensación de no poder con él.
+
+8. Tres cualesquiera: problemas de sueño, molestias digestivas, defensas bajas, ánimo bajo y dificultad para concentrarse.
+
+9. Que **se mantiene** en el tiempo durante semanas; que **afecta a la vida diaria**; que **escapa al control** pese a intentar cambiarlo; y que **se oculta**, dedicando esfuerzo a que no se note.
+
+10. Porque el entorno condiciona lo que es fácil o difícil hacer. Por ejemplo, ir en bici depende de que haya carril bici seguro; comer bien depende de que la comida saludable sea asequible; y dormir lo suficiente depende también de que el horario escolar encaje con el sueño adolescente. Culpar solo a la persona de un hábito que el entorno dificulta es cómodo y poco útil.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Justificar las recomendaciones de sueño | | | |
+| Explicar los efectos del ejercicio | | | |
+| Reconocer hábitos posturales correctos | | | |
+| Distinguir estrés adaptativo y crónico | | | |
+| Identificar cuándo pedir ayuda | | | |
+:::
+
+## Para ampliar
+
+- **Estrategia de Promoción de la Salud y Prevención — Ministerio de Sanidad** — Recomendaciones oficiales sobre alimentación, actividad física, sueño y bienestar emocional para adolescentes, con las bases científicas citadas. <https://www.sanidad.gob.es/areas/promocionPrevencion/estrategiaSNS/home.htm>
+- **Plan Nacional sobre Drogas — Ministerio de Sanidad** — Información contrastada sobre sustancias y sobre adicciones sin sustancia, además de recursos de prevención y ayuda. <https://pnsd.sanidad.gob.es/>

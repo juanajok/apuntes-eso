@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Trigonometría: ángulos, razones completas y funciones inversas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/08-trigonometria-angulos-razones-completas-inversas.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/08-trigonometria-angulos-razones-completas-inversas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+ángulos y razones de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`08-trigonometria-angulos-razones-completas-inversas-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Sistema sexagesimal y radianes
+
+1. ● Convierte a radianes: $30^{\circ}$, $135^{\circ}$, $300^{\circ}$.
+2. ● Convierte a grados sexagesimales: $\dfrac{2\pi}{3}$ rad, $\dfrac{7\pi}{4}$ rad.
+3. ●● Un ángulo mide $3{,}4$ radianes. Pásalo a grados sexagesimales, dando el resultado con un decimal.
+4. ●● Convierte $100^{\circ}$ a radianes, dejando el resultado como una fracción de $\pi$ ya simplificada.
+5. ● Convierte $\dfrac{\pi}{5}$ rad a grados sexagesimales.
+6. ●●● Un compañero calcula $\cos(60)$ con la calculadora puesta en modo radianes, esperando que le salga el coseno de $60^{\circ}$. Explica por qué el número que obtiene no es ese, y qué tendría que cambiar para conseguirlo.
+7. ●●● Partiendo únicamente de que una vuelta completa mide $2\pi$ radianes, razona por qué medio giro ($180^{\circ}$) equivale exactamente a $\pi$ radianes.
+
+## 2. Razones trigonométricas completas
+
+1. ● Di en qué cuadrante está $160^{\circ}$ y qué signo corresponde ahí a $\sin$, $\cos$ y $\tan$.
+2. ● Obtén $\sin240^{\circ}$, $\cos240^{\circ}$ y $\tan240^{\circ}$, apoyándote en el ángulo agudo equivalente del primer cuadrante.
+3. ●● Halla el valor de la secante, la cosecante y la cotangente correspondientes a un ángulo de $30^{\circ}$.
+4. ●●● De un ángulo $\alpha$ del tercer cuadrante se sabe que $\sin\alpha=-0{,}8$. Usa la ecuación fundamental para deducir $\cos\alpha$, y a partir de ahí obtén también $\tan\alpha$.
+5. ● Di en qué cuadrante está $310^{\circ}$ y qué signo corresponde ahí a $\sin$, $\cos$ y $\tan$.
+6. ●● Obtén $\sin135^{\circ}$, $\cos135^{\circ}$ y $\tan135^{\circ}$, apoyándote en el ángulo agudo equivalente del primer cuadrante.
+7. ●●● Como $\sec\alpha$, $\csc\alpha$ y $\cot\alpha$ no son más que los inversos de $\cos\alpha$, $\sin\alpha$ y $\tan\alpha$, respectivamente, razona por qué precisamente en $\alpha=90^{\circ}$ deja de existir una de esas tres razones inversas.
+
+## 3. Funciones trigonométricas inversas
+
+1. ● Encuentra, dentro de una vuelta completa, las dos soluciones de $\cos\alpha=0{,}707$ (aproximadamente $\frac{\sqrt{2}}{2}$).
+2. ● Encuentra, dentro de una vuelta completa, las dos soluciones de $\sin\alpha=-0{,}5$.
+3. ●● Obtén, sin salirte de una vuelta completa, las dos soluciones de $\tan\alpha=-1{,}732$ (aproximadamente $-\sqrt{3}$).
+4. ●●● De un ángulo agudo se sabe que $\sin\alpha=0{,}35$. Pásalo a grados con la calculadora, dando un decimal de precisión, y verifica el resultado volviendo a calcular su seno.
+5. ● Obtén, sin salirte de una vuelta completa, las dos soluciones de $\cos\alpha=-0{,}866$ (aproximadamente $-\frac{\sqrt{3}}{2}$).
+6. ●● Encuentra, dentro de una vuelta completa, las dos soluciones de $\tan\alpha=0{,}577$ (aproximadamente $\frac{\sqrt{3}}{3}$).
+7. ●●● A diferencia de lo que ocurre con el seno o el coseno, las dos soluciones de una ecuación como $\tan\alpha=k$ dentro de una vuelta completa quedan siempre a $180^{\circ}$ de distancia la una de la otra, sea cual sea el valor de $k$. Razona a qué se debe esa diferencia.
+
+## Reto final
+
+1. ●●● Retoma el ángulo de $135^{\circ}$ del apartado 2 (ejercicio 6). Exprésalo en radianes con la fórmula del apartado 1, y comprueba con la calculadora, puesta en modo radianes, que su seno coincide con el valor de $\sin135^{\circ}$ ya calculado.
+2. ●●● Retoma las dos soluciones obtenidas para $\cos\alpha=-0{,}866$ en el apartado 3 (ejercicio 5). Comprueba que ambas quedan a la misma distancia angular, $30^{\circ}$, de $180^{\circ}$, y explica por qué eso no es casualidad.
+3. ●●● Retoma el resultado del apartado 2 (ejercicio 4): con $\sin\alpha=-0{,}8$ en el tercer cuadrante se obtuvo $\cos\alpha=-0{,}6$. A partir de esos dos valores, calcula la secante y la cosecante de ese mismo ángulo.
+4. ●●● Sintetiza los tres apartados: explica por qué, tanto al calcular una razón trigonométrica completa (apartado 2) como al hallar todas las soluciones de una ecuación trigonométrica (apartado 3), el razonamiento siempre acaba apoyándose en la razón de un ángulo agudo del primer cuadrante, y qué papel juega ahí saber pasar entre grados y radianes (apartado 1) para trabajar con la calculadora en el modo adecuado.

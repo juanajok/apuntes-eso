@@ -1,0 +1,76 @@
+---
+title: "Solucionario — La estructura y dinámica de la geosfera"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/08-estructura-dinamica-geosfera-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Cómo «vemos» el interior de la Tierra sin cavar
+
+1. Al paso de una onda P, cada partícula del subsuelo vibra hacia delante y hacia atrás en la misma dirección en que avanza la onda, comprimiendo y estirando el material como si fuera un muelle. Al paso de una onda S, cada partícula vibra perpendicularmente a la dirección de avance, como ocurre al sacudir una cuerda de un extremo.
+
+2. Para transmitir ese desplazamiento lateral hace falta que las partículas vecinas estén unidas entre sí con fuerza suficiente para "arrastrarse" unas a otras de lado a lado. En un líquido y, más aún, en un gas, las partículas no mantienen esa cohesión lateral: se deslizan o se dispersan libremente, así que no hay manera de transmitir ese tipo concreto de vibración.
+
+3. Se procede por eliminación: (1) las ondas S necesitan un medio sólido para propagarse; (2) si a partir de esa profundidad dejan de detectarse en las estaciones lejanas, el material de esa zona no puede ser sólido; (3) como las ondas P sí continúan llegando, aunque desviadas —lo que indica un cambio brusco de densidad—, el material debe comportarse como un líquido. Todo apunta a que, a esos 5 km, existe una bolsa de roca fundida: una cámara magmática.
+
+4. Conviene matizarla. Ningún equipo ha observado directamente la cámara magmática con los ojos ni con una cámara: lo que ha hecho es reconstruir, de forma indirecta, su existencia y su forma aproximada a partir del comportamiento de las vibraciones sísmicas al cruzar esa zona del subsuelo. Es una diferencia importante entre "ver" en sentido literal e "inferir con un modelo respaldado por datos".
+
+5. Las ondas P llegan antes. Aunque se originan en el mismo instante y en el mismo punto (el foco del terremoto), las ondas P viajan a mayor velocidad que las ondas S a través de cualquier material, así que en una estación situada a cierta distancia del foco, el sismógrafo registra antes la llegada de la P y después la de la S; ese desfase temporal es, de hecho, lo que se usa en la práctica para calcular a qué distancia ocurrió el terremoto.
+
+6. Respuesta abierta, orientada a la búsqueda de datos. El límite entre el núcleo externo y el núcleo interno se sitúa en torno a los 5150 km de profundidad, mientras que la excavación más profunda lograda hasta ahora por el ser humano apenas ha superado los 12 km: la diferencia es de más de 400 veces, lo que ilustra por qué toda la información sobre las capas profundas procede de métodos indirectos y no de la exploración física.
+
+## Soluciones — 2. Dos formas de mirar la geosfera
+
+7. **Corteza**, **manto** y **núcleo**.
+
+8. **Litosfera**, **astenosfera**, **mesosfera**, **núcleo externo** y **núcleo interno**.
+
+9. Se trata de la **litosfera**. No coincide con ninguna capa única de la división por composición porque la abarca de forma parcial y cruzada: incluye toda la corteza, que es una capa completa por composición, más solo la porción más externa y fría del manto, que es otra capa distinta por composición. La litosfera es, por tanto, una unidad definida por comportamiento (rigidez), no por de qué material está hecha.
+
+10. El razonamiento del estudiante falla porque, además de la temperatura, el estado de una capa depende de la **presión** a la que está sometida. El núcleo interno está sometido a una presión muchísimo mayor que el núcleo externo, precisamente por estar más próximo al centro del planeta y soportar el peso de todo el material situado por encima; esa presión extrema comprime el hierro y el níquel hasta obligarlos a mantenerse en estado sólido, aunque la temperatura allí sea incluso más alta que en el núcleo externo.
+
+11. Respuesta abierta. Un esquema válido describiría, de arriba abajo, cinco franjas de profundidad: la corteza (que forma parte, junto con el manto más externo, de la litosfera), la astenosfera y la mesosfera (ambas dentro del manto por composición), el núcleo externo y el núcleo interno (ambos dentro del núcleo por composición). Los límites que coinciden entre ambas divisiones son el paso mesosfera-núcleo externo con el paso manto-núcleo; el límite corteza-manto, en cambio, no coincide con ningún límite mecánico, porque queda dentro de la propia litosfera.
+
+## Soluciones — 3. La teoría de la tectónica de placas
+
+12. Wegener no pudo dar una explicación convincente de qué fuerza sería capaz de desplazar masas continentales enteras, y esa falta de un mecanismo físico plausible fue lo que llevó a la comunidad científica de la época a rechazar su propuesta durante décadas.
+
+13. Una placa litosférica es un trozo de la capa rígida más externa del planeta —puede llevar corteza oceánica, continental o las dos a la vez— que actúa como un bloque único e independiente y avanza a un ritmo lentísimo, empujado por lo que sucede en el material situado por debajo.
+
+14. Esta observación es del mismo tipo que las que empleó Wegener: la coincidencia de formaciones rocosas con la misma edad y composición en costas hoy separadas por un océano entero solo tiene sentido si esas regiones estuvieron unidas en algún momento del pasado geológico, formando parte del mismo territorio, antes de que la separación de las placas las alejara hasta su posición actual.
+
+15. Una placa puede desplazarse sobre la astenosfera porque este material, aunque sólido, es dúctil y fluye muy lentamente, permitiendo que la placa rígida se deslice sobre él como si flotara. La mesosfera, en cambio, es rígida: si la litosfera se apoyara directamente sobre un material igual de rígido, no existiría esa "capa de deslizamiento" necesaria para que las placas se muevan de forma independiente unas de otras.
+
+16. Respuesta orientativa: las corrientes de material caliente que ascienden y descienden lentamente en el manto arrastran, por rozamiento, a la litosfera rígida que tienen encima, de forma parecida a como una cinta transportadora mueve los objetos apoyados sobre ella. Mientras el interior de la Tierra siga liberando calor y generando esas corrientes internas, existirá una fuerza motriz constante empujando a las placas, en lugar de un movimiento puntual que se agote con el tiempo.
+
+## Soluciones — 4. Tres tipos de bordes de placa
+
+17. En un borde divergente, dos placas se separan una de otra; en el hueco que dejan asciende material caliente del manto, que se solidifica y da lugar a litosfera oceánica nueva.
+
+18. En un borde transformante, dos placas se deslizan lateralmente, en direcciones opuestas o a distinta velocidad, rozando una contra otra sin que se cree ni se destruya litosfera en el proceso.
+
+19. Se trata de un borde **convergente**. El proceso que se produce es la **subducción**: la placa oceánica, más densa, se hunde bajo la otra. Cabría esperar encontrar una **fosa oceánica** profunda justo en la zona de contacto, y probablemente una cadena de volcanes en el borde de la placa que queda encima.
+
+20. La idea es incorrecta: en un borde transformante sí ocurre algo característico, aunque no sea la formación ni la destrucción de litosfera. La fricción entre las dos placas al deslizarse una junto a otra acumula tensión que se libera en forma de terremotos, a menudo frecuentes e intensos, aunque no vayan acompañados de relieve nuevo significativo.
+
+21. Al ser dos placas continentales de densidad similar, ninguna se hunde con facilidad bajo la otra: en vez de subducción, el material se pliega y se acumula, elevando una gran cordillera montañosa. Un ejemplo real de este proceso es la cordillera del Himalaya, formada por la colisión entre la placa indoaustraliana y la placa euroasiática.
+
+22. Se genera litosfera nueva de forma continua porque en el borde divergente asciende constantemente material caliente del manto que se solidifica al enfriarse en contacto con el agua o la atmósfera. Si ese proceso no se compensara en algún otro lugar del planeta, la superficie total de la litosfera aumentaría sin límite; lo que ocurre en realidad es que esa litosfera nueva se compensa con la litosfera que se destruye por subducción en los bordes convergentes, manteniendo aproximadamente constante la superficie total.
+
+## Soluciones — 5. Por qué tiembla y hay volcanes justo ahí
+
+23. El **Cinturón de Fuego del Pacífico**.
+
+24. Un país situado en pleno interior de una placa, lejos de cualquier borde, registra pocos terremotos importantes porque la energía sísmica se genera principalmente por la tensión acumulada en el contacto entre placas; lejos de esos límites, no existe esa fuente de tensión acumulada, así que la actividad sísmica intensa es mucho más rara, aunque no imposible del todo.
+
+25. Respuesta abierta. Preguntas razonables podrían ser, por ejemplo: ¿existe alguna estructura geológica no detectada previamente (una fractura profunda, un punto caliente del manto) que explique esta actividad sin necesidad de un borde de placa cercano? y ¿podría tratarse en realidad del límite de una microplaca o de una placa aún no delimitada con precisión en esa zona?
+
+## Reto final
+
+26. Aplicando el mismo razonamiento que en la Tierra, la desaparición de las ondas S a partir de cierta profundidad indicaría que, en ese planeta, existe una capa que ya no se comporta como un sólido —probablemente un núcleo externo líquido o parcialmente fundido—, mientras que la persistencia de las ondas P confirmaría que el material, aunque no sea sólido, sigue siendo capaz de transmitir vibraciones de compresión, compatible con un estado líquido.
+
+27. La tectónica de placas explica tanto el movimiento de los continentes como la localización de la actividad geológica porque ambos fenómenos comparten el mismo origen: lo que ocurre en los bordes de placa. Por eso, conociendo el tipo de borde que atraviesa una región, se puede anticipar qué tipo de riesgo geológico predomina en ella. Un país situado sobre un borde convergente con fuerte subducción tendería a concentrar tanto terremotos como volcanes; uno situado sobre un borde predominantemente divergente en tierra firme o con volcanismo asociado a puntos calientes podría presentar bastante actividad volcánica con relativamente menos terremotos de gran magnitud; y uno situado sobre un borde transformante, como el de la falla de San Andrés, tendería a sufrir numerosos terremotos sin apenas actividad volcánica asociada.

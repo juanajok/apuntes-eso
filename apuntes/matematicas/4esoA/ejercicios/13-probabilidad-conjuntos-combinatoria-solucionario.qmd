@@ -1,0 +1,143 @@
+---
+title: "Solucionario — Probabilidad, conjuntos y combinatoria"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 13
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/13-probabilidad-conjuntos-combinatoria-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Álgebra de conjuntos aplicada a sucesos
+
+1. $A'=\{1,2,3,5,6,7,9,10,11\}$ (todos los números de $E$ que no son
+   múltiplos de $4$).
+
+2. $A\cap B=\{12\}$: el único número, entre $1$ y $12$, que es a la vez
+   múltiplo de $4$ y múltiplo de $3$.
+
+3. $A\cup B=\{3,4,6,8,9,12\}$: todos los múltiplos de $4$, todos los
+   múltiplos de $3$, sin repetir el $12$ (que está en ambos).
+
+4. $A\cap B$ son los alumnos que están apuntados a la orquesta **y**
+   también al equipo de robótica a la vez. $A\cup B$ son los alumnos que
+   están apuntados a la orquesta, al equipo de robótica, o a las dos
+   actividades. El complementario de $A\cap B$ son todos los alumnos que
+   **no** están apuntados a ambas actividades simultáneamente (pueden no
+   estar en ninguna, o estar solo en una de las dos).
+
+5. $C'=\{1,2,3,4\}$: los resultados del dado que no son mayores que $4$.
+
+6. $C\cap D=\{5\}$ (el único resultado que es a la vez mayor que $4$ y
+   primo). $C\cup D=\{2,3,5,6\}$ (los que son mayores que $4$, los que
+   son primos, sin repetir el $5$).
+
+7. Si $A'$ recoge todos los elementos de $E$ que no cumplen la condición
+   de $A$, entonces "lo que no está en $A'$" son, precisamente, los
+   elementos que sí cumplían la condición original de $A$. Negar dos
+   veces una condición equivale a no negarla: se vuelve al punto de
+   partida, así que $(A')'=A$.
+
+## Soluciones — 2. Regla de la suma y del complementario
+
+1. $P(\text{hermanos}\cup\text{mascota})=0{,}7+0{,}4-0{,}25=0{,}85$.
+
+2. $P(A')=1-0{,}65=0{,}35$.
+
+3. $P(\text{natación}\cup\text{atletismo})=0{,}5+0{,}35-0{,}1=0{,}75$.
+
+4. Si $A$ y $B$ son incompatibles, $P(A\cap B)=0$, así que la regla de la
+   suma se reduce a $P(A\cup B)=P(A)+P(B)$. Aplicándolo:
+   $P(\text{as de oros}\cup\text{rey de copas})=\dfrac{1}{40}+\dfrac{1}{40}
+   =\dfrac{2}{40}=\dfrac{1}{20}=0{,}05$.
+
+5. $P(A')=1-0{,}18=0{,}82$.
+
+6. $P(\text{transporte público}\cup\text{coche})=0{,}55+0{,}3-0{,}12=
+   0{,}73$.
+
+7. En ambos ejercicios se dispone de tres datos: la probabilidad de un
+   suceso $A$, la de un suceso $B$, y la de su intersección $A\cap B$.
+   Combinar esos tres números —sumando los dos primeros y descontando el
+   tercero— es una operación puramente numérica: no le "importa" si
+   $A$ y $B$ representan tener hermanos y mascota, o usar transporte
+   público y tener coche. Por eso el procedimiento de cálculo es idéntico
+   en los
+   dos casos, aunque el enunciado use verbos distintos.
+
+## Soluciones — 3. Tablas de contingencia
+
+1. $P(\text{usa bicicleta})=\dfrac{70}{150}\approx0{,}467$.
+
+2. $P(\text{usa bicicleta}\cap\text{recicla})=\dfrac{55}{150}\approx
+   0{,}367$.
+
+3. $P(\text{no bicicleta})=\dfrac{80}{150}\approx0{,}533$;
+   $P(\text{no recicla})=\dfrac{55}{150}\approx0{,}367$;
+   $P(\text{no bicicleta}\cap\text{no recicla})=\dfrac{40}{150}\approx
+   0{,}267$. Por la regla de la suma:
+   $P(\text{no bicicleta}\cup\text{no recicla})\approx0{,}533+0{,}367-
+   0{,}267=0{,}633$. Comprobación directa: "no bicicleta o no recicla" es
+   todo el grupo salvo quienes usan la bicicleta **y** reciclan a la vez
+   ($55$ personas), así que $\dfrac{150-55}{150}=\dfrac{95}{150}\approx
+   0{,}633$. ✓ Coincide.
+
+4. Con $20$ personas en la intersección: montaña y playa a la vez $=20$;
+   solo montaña $=55-20=35$; solo playa $=40-20=20$; ninguna de las dos
+   $=90-55-40+20=15$.
+
+   | | Playa | No playa | Total |
+   |---|---|---|---|
+   | Montaña | 20 | 35 | 55 |
+   | No montaña | 20 | 15 | 35 |
+   | Total | 40 | 50 | 90 |
+
+   $P(\text{ninguna de las dos})=\dfrac{15}{90}\approx0{,}167$.
+
+5. $P(\text{montaña}\cup\text{playa})=1-\dfrac{15}{90}=\dfrac{75}{90}
+   \approx0{,}833$.
+
+6. Comprobación por la regla de la suma: $P(\text{montaña})=
+   \dfrac{55}{90}\approx0{,}611$; $P(\text{playa})=\dfrac{40}{90}\approx
+   0{,}444$; $P(\text{ambas})=\dfrac{20}{90}\approx0{,}222$.
+   $0{,}611+0{,}444-0{,}222\approx0{,}833$, el mismo valor obtenido en el
+   ejercicio 5. ✓
+
+7. En la tabla de montaña y playa: la fila "montaña" suma $55$ y la
+   columna "playa" suma $40$. En general, la suma de los totales de fila
+   debe coincidir con la suma de los totales de columna, y ambas deben
+   coincidir con el número total de personas encuestadas: cada persona
+   se cuenta una sola vez, ya sea agrupando por filas o por columnas.
+
+## Reto final
+
+1. $P(A)=\dfrac{3}{12}=0{,}25$ (hay $3$ múltiplos de $4$ entre los $12$
+   elementos de $E$). Usando $A'$ del ejercicio 1 del apartado 1, que
+   tiene $9$ elementos: $1-P(A')=1-\dfrac{9}{12}=1-0{,}75=0{,}25$.
+   Coincide.
+
+2. Contando directamente: el conjunto $C\cup D=\{2,3,5,6\}$ agrupa $4$ de
+   los $6$ resultados posibles del dado, con lo que
+   $P(C\cup D)=\dfrac{4}{6}\approx0{,}667$. Con la
+   regla de la suma: $P(C)=\dfrac{2}{6}\approx0{,}333$,
+   $P(D)=\dfrac{3}{6}=0{,}5$, $P(C\cap D)=\dfrac{1}{6}\approx0{,}167$;
+   $0{,}333+0{,}5-0{,}167\approx0{,}667$. Los dos caminos coinciden.
+
+3. Si "usa bicicleta" y "recicla" fueran incompatibles, la celda donde se
+   cruzan ambas condiciones a la vez tendría que valer $0$. En la tabla,
+   esa celda (usa bicicleta y recicla) vale $55$, un número mayor que
+   $0$, así que los dos sucesos sí pueden ocurrir a la vez: no son
+   incompatibles.
+
+4. El álgebra de conjuntos (apartado 1) da el lenguaje preciso para
+   describir "ocurre $A$, o $B$, o ambos" mediante $A\cup B$. La regla
+   de la suma (apartado 2) traduce esa idea a un cálculo numérico:
+   sumar las probabilidades de $A$ y de $B$ por separado, y descontar
+   después la de su intersección, para no contar dos veces los casos
+   comunes. Una tabla de contingencia (apartado 3) es, en el fondo, una
+   forma visual de organizar esos mismos datos ($P(A)$, $P(B)$ y
+   $P(A\cap B)$ aparecen directamente como totales de fila, de columna y
+   de una celda interior), de modo que la regla de la suma se puede
+   aplicar, o incluso comprobar por conteo directo, sin necesidad de
+   fórmulas adicionales.

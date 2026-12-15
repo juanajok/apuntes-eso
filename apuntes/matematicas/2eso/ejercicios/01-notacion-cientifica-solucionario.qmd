@@ -1,0 +1,107 @@
+---
+title: "Solucionario — Números grandes y pequeños: notación científica"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/01-notacion-cientifica-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Cuando los números se hacen enormes (o diminutos)
+
+1. $4\,000\,000\,000$ tiene 10 cifras y $92\,000\,000$ tiene 8, así que
+   $4\,000\,000\,000$ es el mayor, aunque a primera vista ambos parezcan
+   "números con muchos ceros" de tamaño parecido.
+
+2. Un millar tiene 3 ceros ($1\,000$) y un millón tiene 6 ceros
+   ($1\,000\,000$).
+
+3. En los dos casos hace falta escribir o leer una larga fila de ceros para
+   situar correctamente las pocas cifras que de verdad importan (el 4 en un
+   caso, el 92 en el otro), y es igual de fácil perder la cuenta de cuántos
+   ceros hay, ya sea antes o después de la coma.
+
+4. Contando las cifras: $900\,000$ (6 cifras), $15\,000\,000$ (8 cifras) y
+   $3\,000\,000\,000$ (10 cifras). El orden de menor a mayor es
+   $900\,000 < 15\,000\,000 < 3\,000\,000\,000$.
+
+## Soluciones — 2. La notación científica: mantisa y exponente
+
+5. $6\,100\,000 = 6{,}1 \times 10^{6}$.
+
+6. $830\,000 = 8{,}3 \times 10^{5}$.
+
+7. $2\,700\,000\,000 = 2{,}7 \times 10^{9}$.
+
+8. Con mantisa 3 y exponente 8, el número es $3 \times 10^{8}$, que en forma
+   decimal es un 3 seguido de 8 ceros: $300\,000\,000$. Su parte entera tiene,
+   por tanto, **9 cifras**: el exponente indica cuántos lugares se desplaza la
+   coma desde detrás de la mantisa, así que la parte entera siempre tiene
+   exponente + 1 cifras.
+
+## Soluciones — 3. Números muy pequeños: exponente negativo
+
+9. $0{,}00006 = 6 \times 10^{-5}$.
+
+10. $0{,}0000000041 = 4{,}1 \times 10^{-9}$.
+
+11. $0{,}000037 = 3{,}7 \times 10^{-5}$.
+
+12. $0{,}01 = 1 \times 10^{-2}$ m. Cada lámina mide $1 \times 10^{-5}$ m, así
+    que hacen falta $\dfrac{1 \times 10^{-2}}{1 \times 10^{-5}} = 1 \times
+    10^{3} = 1\,000$ láminas apiladas.
+
+## Soluciones — 4. Operar en notación científica
+
+13. $(4 \times 10^{3}) \cdot (2 \times 10^{2}) = 8 \times 10^{5}$.
+
+14. $(8 \times 10^{7}) : (4 \times 10^{2}) = 2 \times 10^{5}$.
+
+15. $(6 \times 10^{5}) \cdot (3 \times 10^{6}) = 18 \times 10^{11} = 1{,}8
+    \times 10^{12}$: la mantisa 18 no está en el rango $[1,10)$, así que ha
+    habido que renormalizar.
+
+16. $7 \times 10^{3} + 6 \times 10^{2} = 7 \times 10^{3} + 0{,}6 \times 10^{3}
+    = 7{,}6 \times 10^{3}$.
+
+17. $5 \times 10^{-3} - 3 \times 10^{-4} = 5 \times 10^{-3} - 0{,}3 \times
+    10^{-3} = 4{,}7 \times 10^{-3}$.
+
+## Soluciones — 5. Estimar y contar a lo grande
+
+18. $730 = 7{,}3 \times 10^{2}$. La mantisa, 7,3, supera el valor 5 que marca
+    el punto medio, así que se redondea a la potencia siguiente: el orden de
+    magnitud es $10^{3}$.
+
+19. $5\,600\,000 = 5{,}6 \times 10^{6}$. Al superar también su mantisa, 5,6,
+    ese mismo valor de referencia, se redondea hacia arriba y el orden de
+    magnitud resulta $10^{7}$.
+
+20. $20 : 0{,}00004 = 500\,000$ gotas, calculadas dividiendo el volumen total
+    entre el volumen de una gota, sin necesidad de contarlas.
+
+21. Cada tornillo pesa $300 : 60 = 5$ g. En 15 kg ($15\,000$ g) caben
+    $15\,000 : 5 = 3\,000$ tornillos.
+
+22. No tiene sentido porque son demasiadas para contarlas de una en una en un
+    tiempo razonable. La estrategia es tomar una muestra pequeña de sangre,
+    contar las células que contiene y calcular cuántas células por unidad de
+    volumen supone eso, para después multiplicar ese resultado por el volumen
+    total de sangre del organismo, igual que se hace con los granos de un
+    saco o el público de un aforo.
+
+## Reto final
+
+23. $5\,400\,000\,000 = 5{,}4 \times 10^{9}$ y $90\,000 = 9 \times 10^{4}$.
+    Su producto: $(5{,}4 \times 10^{9}) \cdot (9 \times 10^{4}) = 48{,}6
+    \times 10^{13} = 4{,}86 \times 10^{14}$.
+
+24. $0{,}00072 = 7{,}2 \times 10^{-4}$ y $0{,}00000012 = 1{,}2 \times
+    10^{-7}$. Su cociente: $(7{,}2 \times 10^{-4}) : (1{,}2 \times 10^{-7}) =
+    6 \times 10^{3}$.
+
+25. $4\,000\,000 = 4 \times 10^{6}$, así que su orden de magnitud es $10^{6}$
+    (la mantisa 4 es menor que 5). Con cajas de 250 unidades:
+    $4\,000\,000 : 250 = 16\,000$ cajas al año.

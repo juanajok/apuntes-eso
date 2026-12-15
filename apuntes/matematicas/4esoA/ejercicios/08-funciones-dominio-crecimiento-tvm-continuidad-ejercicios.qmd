@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Funciones: dominio, crecimiento, TVM y continuidad"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/08-funciones-dominio-crecimiento-tvm-continuidad.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/08-funciones-dominio-crecimiento-tvm-continuidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+  - codigo: "5.1"
+    texto: "Deducir relaciones entre los conocimientos y experiencias matemáticas, formando un todo coherente."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+funciones y tablas de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`08-funciones-dominio-crecimiento-tvm-continuidad-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Dominio y continuidad
+
+1. ● Calcula el dominio de $f(x)=\dfrac{7}{x+9}$.
+2. ● Halla el dominio de la función $f(x)=\sqrt{x-5}$.
+3. ●● ¿Tiene alguna restricción el dominio de $f(x)=x^3-2x+1$? Justifica tu respuesta.
+4. ●●● Una función a trozos viene dada por $f(x)=2x$ si $x<1$ y $f(x)=2x+3$ si $x\ge1$. Halla el valor al que tiende $f$ acercándose a $x=1$ por cada lado, y clasifica el tipo de discontinuidad que presenta.
+5. ● Calcula el dominio de $f(x)=\sqrt{3x-15}$.
+6. ●● En $x=-3$, la función $f(x)=\dfrac{4}{x+3}$ presenta una discontinuidad; identifica de qué tipo es.
+7. ●●● Para $f(x)=\dfrac{x+2}{x-6}$, halla su dominio; sabiendo además que, al acercarse a $x=6$, $f(x)$ se dispara hacia $-\infty$ por un lado y hacia $+\infty$ por el otro, indica qué tipo de discontinuidad tiene en ese punto.
+
+## 2. Crecimiento, decrecimiento y constancia
+
+1. ● Dada la tabla $x=\{1,2,3,4\}$, $f(x)=\{12,9,6,3\}$, clasifica su comportamiento: ¿crece, decrece o permanece constante?
+2. ● Dada la tabla $x=\{1,2,3,4\}$, $f(x)=\{-4,-4,-4,-4\}$, clasifica su comportamiento: ¿crece, decrece o permanece constante?
+3. ●● Observa la tabla $x=\{1,2,3,4,5\}$, $f(x)=\{2,2,5,7,7\}$ y señala en qué tramos crece, decrece o permanece constante.
+4. ●●● Justifica por qué $f(x)=x^2-6x$ (una parábola convexa) decrece en $(-\infty,3)$ y crece en $(3,+\infty)$, teniendo en cuenta que su vértice está en $x=3$.
+5. ● A partir de la tabla $x=\{1,2,3,4\}$, $f(x)=\{5,8,11,14\}$, clasifica su comportamiento: ¿crece, decrece o permanece constante?
+6. ●● Observa la tabla $x=\{1,2,3,4,5\}$, $f(x)=\{6,3,3,1,-2\}$ y señala en qué tramos crece, decrece o permanece constante.
+7. ●●● Compara las tablas de los ejercicios 3 y 6 de este apartado: ¿qué tienen en común y en qué se diferencian sus tramos de monotonía?
+
+## 3. Tasa de variación media
+
+1. ● Calcula la TVM de $f(x)=3x-1$ entre $x=2$ y $x=5$.
+2. ● A lo largo de $4$ horas, un termómetro pasa de $f(0)=15$ °C a $f(4)=23$ °C; obtén la TVM de ese intervalo e interpreta su signo.
+3. ●● Obtén la TVM de $f(x)=x^2$ tanto entre $x=0$ y $x=2$ como entre $x=2$ y $x=4$, y compara ambos resultados.
+4. ●●● Retomando la tabla del ejercicio 6 del apartado anterior, calcula la TVM entre los extremos $x=1$ y $x=5$, y contrástala con la TVM del primer tramo, entre $x=1$ y $x=3$.
+5. ● Calcula la TVM de $f(x)=-2x+7$ entre $x=1$ y $x=4$.
+6. ●● Un depósito de agua pasa de $1\,200$ litros a $900$ litros a lo largo de $6$ horas; obtén su TVM en ese periodo e interpreta el signo del resultado.
+7. ●●● Sin calcular ninguna TVM nueva, explica por qué la TVM de una función entre dos puntos puede no coincidir con la TVM de cada uno de sus tramos internos, apoyándote en lo observado en el ejercicio 4.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 3: para $f(x)=\dfrac{20}{x-10}$, calcula su dominio y, después, calcula la TVM de esa misma función entre $x=5$ y $x=8$ (ambos valores dentro del dominio).
+2. ●●● Une lo aprendido en los apartados 2 y 3: si una función es creciente en todo un intervalo, razona si su TVM en ese intervalo tiene que ser necesariamente positiva, necesariamente negativa, o si podría ser cualquiera de las dos.
+3. ●●● Une lo aprendido en los apartados 1 y 2: la función $f(x)=\sqrt{x-4}$ tiene un dominio determinado; dentro de él, indica si $f$ es creciente, decreciente o constante, razonando tu respuesta a partir de cómo cambia una raíz cuadrada al aumentar su radicando.
+4. ●●● Une lo aprendido en los tres apartados: para la función a trozos $f(x)=x^2$ si $x<2$ y $f(x)=x+6$ si $x\ge2$, indica su dominio, clasifica la discontinuidad en $x=2$ (compara el valor al que tiende por la izquierda con el valor que toma por la derecha), y calcula la TVM entre $x=0$ y $x=3$.

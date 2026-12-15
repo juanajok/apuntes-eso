@@ -1,0 +1,129 @@
+---
+title: "Solucionario — Estadística: variables continuas, dispersión y diagramas de caja"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/12-estadistica-continua-dispersion-diagramas-caja-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Variables continuas e intervalos
+
+1. $(60+70):2=65$.
+
+2. $(35+45):2=40$.
+
+3. Si el punto medio es 82 y la amplitud es 20, cada extremo dista 10
+   unidades del centro: $82-10=72$ y $82+10=92$.
+
+4. $(2+7):2=4{,}5$; $(7+12):2=9{,}5$; $(12+17):2=14{,}5$; $(17+22):2=19{,}5$.
+
+5. Con intervalos de amplitud 2, cada marca de clase queda muy cerca de
+   todos los valores reales que representa, así que es una buena
+   estimación. Con intervalos de amplitud 20, en cambio, un mismo
+   intervalo puede reunir valores muy distintos entre sí, y su marca de
+   clase (el punto medio) puede quedar bastante alejada de muchos de los
+   datos que agrupa: cuanto más ancho es el intervalo, peor representa la
+   marca de clase a los valores individuales.
+
+## Soluciones — 2. Media y desviación típica de datos agrupados
+
+1. $\bar{x}=\dfrac{14\cdot5+18\cdot5}{10}=\dfrac{70+90}{10}=16$.
+
+2. $(14-16)^2\cdot5=20$; $(18-16)^2\cdot5=20$; varianza
+   $=\dfrac{20+20}{10}=4$; $\sigma=\sqrt{4}=2$.
+
+3. $\bar{x}=\dfrac{14\cdot5+18\cdot10+22\cdot5}{20}=\dfrac{70+180+110}{20}=
+   \dfrac{360}{20}=18$.
+
+4. $(14-18)^2\cdot5=80$; $(18-18)^2\cdot10=0$; $(22-18)^2\cdot5=80$;
+   varianza $=\dfrac{80+0+80}{20}=8$; $\sigma=\sqrt{8}\approx2{,}83$.
+
+5. $\bar{x}=\dfrac{14\cdot5+18\cdot10+22\cdot10+26\cdot5}{30}=
+   \dfrac{70+180+220+130}{30}=\dfrac{600}{30}=20$. Para la desviación
+   típica: $(14-20)^2\cdot5=180$; $(18-20)^2\cdot10=40$;
+   $(22-20)^2\cdot10=40$; $(26-20)^2\cdot5=180$; varianza
+   $=\dfrac{180+40+40+180}{30}=\dfrac{440}{30}\approx14{,}67$;
+   $\sigma\approx3{,}83$.
+
+## Soluciones — 3. Cuartiles y diagrama de caja
+
+1. Ordenados: 3, 6, 8, 9, 11, 14, 17. Mediana (valor central de 7 datos):
+   **9**.
+
+2. Mitad inferior (3, 6, 8): $Q_1=6$. Mitad superior (11, 14, 17): $Q_3=14$.
+
+3. Ordenados ya. Mediana: 38. Mitad inferior (30, 32, 34, 36): $Q_1=
+   \dfrac{32+34}{2}=33$. Mitad superior (40, 42, 44, 46): $Q_3=
+   \dfrac{42+44}{2}=43$. $RIC=43-33=10$.
+
+4. La caja se extendería desde $Q_1=33$ hasta $Q_3=43$, con una línea en
+   la mediana, 38.
+
+5. Ordenados: 5, 7, 9, 11, 13, 15, 17, 19, 80. Mediana: 13. Mitad inferior
+   (5, 7, 9, 11): $Q_1=\dfrac{7+9}{2}=8$. Mitad superior (15, 17, 19, 80):
+   $Q_3=\dfrac{17+19}{2}=18$. $RIC=18-8=10$. Límite superior de los
+   bigotes: $Q_3+1{,}5\cdot RIC=18+15=33$. Como $80>33$, **queda fuera de
+   ese límite**: es un valor atípico.
+
+## Soluciones — 4. Interpretar y comparar diagramas de caja
+
+1. La serie con mayor rango intercuartílico, porque un $RIC$ más grande
+   significa que el 50% central de sus datos ocupa un tramo más ancho.
+
+2. Los dos bordes de la caja marcan $Q_1$ (el borde inferior) y $Q_3$ (el
+   borde superior): el 25% de los datos queda por debajo de $Q_1$ y el
+   25% por encima de $Q_3$.
+
+3. Indica que, de ese lado de la mediana, los datos están más repartidos
+   (más alejados unos de otros) que en el lado del bigote corto, donde
+   los datos quedan más apretados entre sí.
+
+4. Tiene que cumplirse $Q_1=Q_3$. Eso indica que al menos la mitad central
+   de los datos (del 25% al 75%) toma exactamente el mismo valor, sin
+   ninguna variación entre esos datos.
+
+5. $RIC_A=9-6=3$; $RIC_B=12-4=8$. El **Examen A**, con un $RIC$ mucho más
+   pequeño, es aquel en el que el grupo obtuvo notas más parecidas entre
+   sí.
+
+## Reto final
+
+1. Agrupando los 20 pesos: $[30,35)$ recoge 31, 33, 34, 34, 33 (5 datos);
+   $[35,40)$ recoge 36, 38, 39, 37, 39 (5 datos); $[40,45)$ recoge 41, 42,
+   43, 44, 44, 41, 42 (7 datos); $[45,50)$ recoge 46, 47, 48 (3 datos).
+   Marcas de clase: 32,5; 37,5; 42,5 y 47,5.
+   $$\bar{x}=\frac{32{,}5\cdot5+37{,}5\cdot5+42{,}5\cdot7+47{,}5\cdot3}{20}=
+   \frac{162{,}5+187{,}5+297{,}5+142{,}5}{20}=\frac{790}{20}=39{,}5$$
+   Para la desviación típica: $(32{,}5-39{,}5)^2\cdot5=245$;
+   $(37{,}5-39{,}5)^2\cdot5=20$; $(42{,}5-39{,}5)^2\cdot7=63$;
+   $(47{,}5-39{,}5)^2\cdot3=192$; varianza
+   $=\dfrac{245+20+63+192}{20}=\dfrac{520}{20}=26$;
+   $\sigma=\sqrt{26}\approx5{,}10$ kg.
+
+2. $\bar{x}=\dfrac{25\cdot6+35\cdot4}{10}=\dfrac{150+140}{10}=29$. Con los
+   datos sueltos ordenados (18, 20, 22, 25, 28, 30, 35), la mediana es
+   **25**. Coincide, por casualidad, con uno de los valores de la lista,
+   pero es distinta de la media agrupada (29): la media agrupada sale
+   algo más alta porque el intervalo de marca 35 concentra un peso
+   comparativamente mayor que en la lista suelta.
+
+3. Ordenados: 50, 53, 56, 59, 62, 65, 68, 71, 74. Mediana: 62. Mitad
+   inferior (50, 53, 56, 59): $Q_1=\dfrac{53+56}{2}=54{,}5$. Mitad
+   superior (65, 68, 71, 74): $Q_3=\dfrac{68+71}{2}=69{,}5$.
+   $RIC=69{,}5-54{,}5=15$. El otro grupo tiene $RIC=66-58=8$. Como
+   $15>8$, el **grupo calculado en este ejercicio** tiene los datos más
+   dispersos.
+
+4. Marca de clase de $[24,32)$: $(24+32):2=28$. $RIC_P=34-26=8$;
+   $RIC_Q=40-20=20$. El **grupo P**, con el $RIC$ menor, tiene las edades
+   más homogéneas.
+
+5. $\bar{x}=\dfrac{45\cdot8+55\cdot12}{20}=\dfrac{360+660}{20}=51$. Para
+   la desviación típica: $(45-51)^2\cdot8=288$; $(55-51)^2\cdot12=192$;
+   varianza $=\dfrac{288+192}{20}=24$; $\sigma=\sqrt{24}\approx4{,}90$.
+   Que el otro grupo comparta la misma media pero tenga un $RIC$ mucho
+   mayor indica que sus datos están mucho más repartidos alrededor de
+   ese valor central, aunque el promedio de ambos grupos coincida.

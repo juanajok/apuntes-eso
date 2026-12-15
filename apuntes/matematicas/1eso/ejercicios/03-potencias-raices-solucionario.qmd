@@ -1,0 +1,116 @@
+---
+title: "Solucionario — Potencias y raíces"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/03-potencias-raices-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una potencia
+
+1. Base: 8. Exponente: 3.
+
+2. $4^6$.
+
+3. $6^3 = 216$, $4^4 = 256$, $10^4 = 10\,000$.
+
+4. $3^2 = 9$ y $2^3 = 8$. No coinciden, así que cambiar el papel de base y
+   exponente sí importa.
+
+5. Cada hora se multiplica por 2 partiendo de 1 bacteria, así que tras 8
+   horas hay $2^8 = 256$ bacterias.
+
+## Soluciones — 2. Las potencias de 10
+
+6. Siete ceros.
+
+7. $4\,800 = 4 \cdot 10^3 + 8 \cdot 10^2$.
+
+8. $9 \cdot 10^3 = 9\,000$.
+
+9. Multiplicar por 1 000 es multiplicar por $10^3$, y al multiplicar
+   potencias de la misma base los exponentes se suman: un número como
+   $n \cdot 10^0$ pasa a ser $n \cdot 10^3$, que en la escritura decimal se
+   traduce en desplazar las cifras tres posiciones y rellenar con tres
+   ceros a la derecha.
+
+## Soluciones — 3. Las propiedades, descubiertas
+
+10. $3^4 \cdot 3^2 = 3^{4+2} = 3^6 = 729$.
+
+11. $6^9 : 6^5 = 6^{9-5} = 6^4 = 1\,296$.
+
+12. $(2^4)^2 = 2^{4 \cdot 2} = 2^8 = 256$.
+
+13. $3^2 + 3^1 = 9 + 3 = 12$, mientras que $3^3 = 27$. No coinciden: no
+    existe ninguna propiedad que permita sumar potencias directamente.
+
+14. Usando que $5^4 \cdot 2^4 = (5 \cdot 2)^4 = 10^4$: $\dfrac{10^4}{10^3} =
+    10^{4-3} = 10^1 = 10$.
+
+## Soluciones — 4. Los dos casos raros
+
+15. $12^1 = 12$, $12^0 = 1$, $1^{40} = 1$.
+
+16. La propiedad del cociente aplicada a $\dfrac{8^3}{8^3}$ da $8^{3-3} =
+    8^0$. Pero esa misma fracción, calculada directamente, es
+    $\dfrac{512}{512} = 1$, porque dividir un número entre sí mismo da
+    siempre 1. Ambos caminos parten de la misma operación, así que sus
+    resultados tienen que coincidir: $8^0$ no puede ser otra cosa que 1.
+
+17. $5^4 = 625$, $5^3 = 125$, $5^2 = 25$, $5^1 = 5$, $5^0 = 1$. Cada escalón
+    hacia abajo se obtiene dividiendo el anterior entre 5.
+
+18. $1^0 = 1$, porque cualquier potencia de exponente 0 vale 1 sin
+    excepción; $0^1 = 0$, porque escribir la base una única vez no cambia
+    su valor. En ninguno de los dos casos hay conflicto entre reglas, a
+    diferencia de $0^0$, donde chocan dos razonamientos distintos: "todo
+    elevado a 0 es 1" frente a "cero multiplicado cualquier número de veces
+    sigue siendo cero".
+
+## Soluciones — 5. La raíz cuadrada
+
+19. $\sqrt{16} = 4$, $\sqrt{49} = 7$, $\sqrt{144} = 12$.
+
+20. $40 = 2^3 \cdot 5$. El exponente del 2 es impar, así que **no** es un
+    cuadrado perfecto.
+
+21. $324 = 2^2 \cdot 3^4$. Los dos exponentes son pares, así que dividiendo
+    cada uno entre 2: $\sqrt{324} = 2^1 \cdot 3^2 = 2 \cdot 9 = 18$.
+
+22. Como $8^2 = 64$ y $9^2 = 81$, y 70 queda entre esos dos cuadrados,
+    $\sqrt{70}$ está entre **8 y 9**.
+
+23. $289 = 17^2$, así que cada lado del patio tiene **17 baldosas**.
+
+## Soluciones — 6. Jerarquía, ahora con potencias
+
+24. $5 + 3^2 = 5 + 9 = 14$.
+
+25. $4 \cdot 3^2 - 6 = 4 \cdot 9 - 6 = 36 - 6 = 30$.
+
+26. $(3+2)^2 - \sqrt{16} = 5^2 - 4 = 25 - 4 = 21$.
+
+27. $90 : 3^2 + 2 \cdot 5^2 = 90 : 9 + 2 \cdot 25 = 10 + 50 = 60$.
+
+28. $(1 + 2)^2 \cdot 3 = 3^2 \cdot 3 = 9 \cdot 3 = 27$.
+
+## Reto final
+
+29. $4^3 = 4 \cdot 4 \cdot 4$ y $4^2 = 4 \cdot 4$; multiplicando los siete
+    cuatros que resultan en total se obtiene $4^7$. Aplicando la propiedad
+    del producto de potencias de igual base se llega al mismo resultado:
+    $4^3 \cdot 4^2 = 4^{3+2} = 4^5 = 1\,024$.
+
+30. $\sqrt{81} + 2^3 \cdot \sqrt{4} = 9 + 8 \cdot 2 = 9 + 16 = 25$.
+
+31. Aplicando la propiedad del cociente, $\dfrac{10^3}{10^3} = 10^{3-3} =
+    10^0$; calculando la fracción directamente sale $\dfrac{1\,000}{1\,000}
+    = 1$, así que forzosamente $10^0 = 1$. La regla de que
+    "el exponente indica cuántos ceros lleva el 1" solo describe lo que
+    ocurre a partir de $10^1$ en adelante; con exponente 0 no hay ningún
+    cero que añadir, porque el resultado es directamente 1, sin ceros de
+    por medio.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Probeta antes y después de sumergir un cuerpo irregular, para calcular su densidad</title>
+  <desc id="desc">Dos probetas graduadas de cero a ciento cuarenta mililitros. En la primera hay agua hasta la marca de ochenta mililitros. En la segunda se ha sumergido por completo un cuerpo irregular y el nivel ha subido hasta ciento veinte. A la derecha, el dato que falta: la masa del cuerpo es de trescientos dieciséis gramos. Con el volumen desplazado que se lee en las probetas y esa masa, se puede calcular la densidad del cuerpo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="paso3" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="30" class="tt" text-anchor="middle">Un cuerpo irregular en la probeta</text>
+  <text x="142.0" y="56" class="et" text-anchor="middle">1. Solo agua</text>
+  <line x1="96" y1="270.0" x2="110" y2="270.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="275.0" class="num" text-anchor="end">0</text>
+  <line x1="96" y1="241.4" x2="110" y2="241.4" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="246.42857142857142" class="num" text-anchor="end">20</text>
+  <line x1="96" y1="212.9" x2="110" y2="212.9" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="217.85714285714286" class="num" text-anchor="end">40</text>
+  <line x1="96" y1="184.3" x2="110" y2="184.3" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="189.28571428571428" class="num" text-anchor="end">60</text>
+  <line x1="96" y1="155.7" x2="110" y2="155.7" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="160.71428571428572" class="num" text-anchor="end">80</text>
+  <line x1="96" y1="127.1" x2="110" y2="127.1" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="132.14285714285714" class="num" text-anchor="end">100</text>
+  <line x1="96" y1="98.6" x2="110" y2="98.6" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="103.57142857142858" class="num" text-anchor="end">120</text>
+  <line x1="96" y1="70.0" x2="110" y2="70.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="75.0" class="num" text-anchor="end">140</text>
+  <rect x="96" y="155.7" width="92" height="114.3" fill="#cfe4f0"/>
+  <path d="M 96 70 L 96 270 L 188 270 L 188 70" fill="none" stroke="#52606d" stroke-width="2"/>
+  <line x1="92" y1="155.7" x2="192" y2="155.7" stroke="#3d7ea6" stroke-width="2.4"/>
+  <text x="142.0" y="296" class="et" text-anchor="middle">80 mL</text>
+  <text x="362.0" y="56" class="et" text-anchor="middle">2. Con el cuerpo dentro</text>
+  <line x1="316" y1="270.0" x2="330" y2="270.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="275.0" class="num" text-anchor="end">0</text>
+  <line x1="316" y1="241.4" x2="330" y2="241.4" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="246.42857142857142" class="num" text-anchor="end">20</text>
+  <line x1="316" y1="212.9" x2="330" y2="212.9" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="217.85714285714286" class="num" text-anchor="end">40</text>
+  <line x1="316" y1="184.3" x2="330" y2="184.3" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="189.28571428571428" class="num" text-anchor="end">60</text>
+  <line x1="316" y1="155.7" x2="330" y2="155.7" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="160.71428571428572" class="num" text-anchor="end">80</text>
+  <line x1="316" y1="127.1" x2="330" y2="127.1" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="132.14285714285714" class="num" text-anchor="end">100</text>
+  <line x1="316" y1="98.6" x2="330" y2="98.6" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="103.57142857142858" class="num" text-anchor="end">120</text>
+  <line x1="316" y1="70.0" x2="330" y2="70.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="75.0" class="num" text-anchor="end">140</text>
+  <rect x="316" y="98.6" width="92" height="171.4" fill="#cfe4f0"/>
+  <path d="M 344 248 l 14 -30 l 24 -4 l 14 24 l -10 20 z" fill="#7b8794" stroke="#52606d" stroke-width="1.4"/>
+  <path d="M 316 70 L 316 270 L 408 270 L 408 70" fill="none" stroke="#52606d" stroke-width="2"/>
+  <line x1="312" y1="98.6" x2="412" y2="98.6" stroke="#3d7ea6" stroke-width="2.4"/>
+  <text x="362.0" y="296" class="et" text-anchor="middle">120 mL</text>
+  <line x1="228" y1="170" x2="300" y2="170" stroke="#c0563a" stroke-width="2" marker-end="url(#paso3)"/>
+  <rect x="500" y="120" width="184" height="104" rx="8" fill="#c0563a" fill-opacity="0.08" stroke="#c0563a" stroke-width="1.6"/>
+  <text x="592" y="148" class="et" text-anchor="middle">3. El dato</text>
+  <text x="592" y="176" class="tt" text-anchor="middle">masa = 316 g</text>
+  <text x="592" y="200" class="et" text-anchor="middle">¿volumen? ¿densidad?</text>
+  <line x1="452" y1="170" x2="492" y2="170" stroke="#c0563a" stroke-width="2" marker-end="url(#paso3)"/>
+  <text x="60" y="312" class="pq" text-anchor="start">El nivel sube de 80 a 120 mL al sumergir el cuerpo por completo.</text>
+  <text x="60" y="330" class="pq" text-anchor="start">Con la masa dada y el volumen que leas aquí, calcula su densidad.</text>
+</svg>

@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Cinemática: movimiento rectilíneo y circular"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/11-cinematica-movimiento-rectilineo-circular-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El MRU: ecuación y gráficas
+
+1. Al SI: $54 : 3{,}6 = 15$ m/s. En 2 min $= 120$ s: $x = 15 \cdot 120 = 1\,800$ m.
+
+2. La pendiente de la recta $x$-$t$ es la **velocidad** del movimiento.
+
+3. $x = 300 - 2{,}5 \cdot 40 = 300 - 100 = 200$ m.
+
+4. $\text{área} = v \cdot t = 8 \cdot 25 = 200$ m.
+
+5. En 40 s, el primero recorre $5 \cdot 40 = 200$ m y el segundo, $3{,}5 \cdot 40 = 140$ m. La distancia entre ambos es $200 - 140 = 60$ m.
+
+## Soluciones — 2. El MRUA: las tres ecuaciones
+
+6. $v = 0 + 6 \cdot 4 = 24$ m/s.
+
+7. $x = 0 + 0 \cdot 4 + \frac{1}{2} \cdot 6 \cdot 4^2 = \frac{1}{2} \cdot 6 \cdot 16 = 48$ m.
+
+8. $0 = 25 + (-2{,}5) \cdot t \Rightarrow t = \dfrac{25}{2{,}5} = 10$ s.
+
+9. $25^2 = 5^2 + 2 \cdot a \cdot 150 \Rightarrow 625 = 25 + 300a \Rightarrow a = \dfrac{600}{300} = 2$ m/s².
+
+10. $40 = 3t + \frac{1}{2} \cdot 0{,}6 \cdot t^2 \Rightarrow 0{,}3t^2 + 3t - 40 = 0$. Resolviendo: $t = \dfrac{-3 + \sqrt{9 + 48}}{0{,}6} = \dfrac{-3 + 7{,}55}{0{,}6} \approx 7{,}58$ s (se descarta la solución negativa).
+
+## Soluciones — 3. Gráficas del MRUA
+
+11. Una **recta inclinada**, cuya pendiente es el valor de la aceleración.
+
+12. Porque en un MRUA la velocidad cambia constantemente, así que cada segundo se recorre una distancia distinta a la del segundo anterior; una posición que creciera siempre lo mismo por unidad de tiempo (una recta) solo puede darse cuando la velocidad es constante, es decir, en un MRU.
+
+13. $a = \dfrac{25 - 5}{8} = 2{,}5$ m/s². Área del trapecio: $x = \dfrac{(5 + 25) \cdot 8}{2} = \dfrac{240}{2} = 120$ m.
+
+14. Porque en cada punto de la parábola $x$-$t$ la velocidad instantánea es distinta (va aumentando o disminuyendo con el tiempo), así que la recta tangente a la curva cambia de inclinación de un punto a otro. En cambio, en la recta $v$-$t$ el propio valor de la aceleración es constante por definición del MRUA, así que su pendiente no cambia en ningún tramo.
+
+15. La gráfica $v$-$t$ mostraría primero un tramo horizontal (velocidad constante) y después una recta inclinada hacia abajo hasta llegar a cero. En la gráfica $x$-$t$, el tramo de frenado sería una curva cuya pendiente va disminuyendo progresivamente hasta hacerse horizontal en el instante en que el cuerpo se detiene del todo.
+
+## Soluciones — 4. La caída libre
+
+16. Despejando el tiempo de la ecuación de caída libre: $t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \cdot 10}{9{,}8}} = \sqrt{2{,}04} \approx 1{,}43$ s.
+
+17. $v = 9{,}8 \cdot 1{,}43 = 14{,}0$ m/s.
+
+18. Con $g = 9{,}8$ m/s², el término cuadrático vale $4{,}9t^2$, así que la ecuación de posición queda $30 = 4t + 4{,}9t^2$, o lo que es lo mismo, $4{,}9t^2 + 4t - 30 = 0$. Resolviendo: $t = \dfrac{-4 + \sqrt{16 + 588}}{9{,}8} = \dfrac{-4 + 24{,}58}{9{,}8} \approx 2{,}10$ s.
+
+19. En el punto más alto $v = 0$: $0 = 18^2 - 2 \cdot 9{,}8 \cdot h \Rightarrow h = \dfrac{324}{19{,}6} = 16{,}53$ m.
+
+20. Tomando el suelo como origen: la pelota que cae sigue $h_1(t) = 15 - 4{,}9t^2$, y la que se lanza hacia arriba, $h_2(t) = 14t - 4{,}9t^2$. Igualando: $15 - 4{,}9t^2 = 14t - 4{,}9t^2 \Rightarrow 15 = 14t \Rightarrow t = 1{,}07$ s. Sí se cruzan, a 1,07 s de soltarlas.
+
+## Soluciones — 5. El movimiento circular uniforme
+
+21. $T = \dfrac{1}{f} = \dfrac{1}{3} = 0{,}33$ s.
+
+22. $\omega = 2\pi f = 2\pi \cdot 3 = 18{,}85$ rad/s.
+
+23. $f = \dfrac{1}{T} = \dfrac{1}{6} = 0{,}17$ Hz.
+
+24. Ambos comparten $\omega$, así que $v = \omega \cdot R$ es mayor cuanto mayor es $R$: el punto a 48 cm tiene mayor velocidad lineal. La razón entre ambas es $\dfrac{48}{12} = 4$, es decir, va 4 veces más deprisa.
+
+25. $\omega = \dfrac{2\pi}{T} = \dfrac{2\pi}{5} = 1{,}26$ rad/s. $v = \omega \cdot R = 1{,}26 \cdot 6 = 7{,}54$ m/s.
+
+## Reto final
+
+26. $a = \dfrac{26 - 6}{5} = 4$ m/s². Área del trapecio: $x = \dfrac{(6 + 26) \cdot 5}{2} = \dfrac{160}{2} = 80$ m. Comprobación con la ecuación de posición: $x = 6 \cdot 5 + \frac{1}{2} \cdot 4 \cdot 5^2 = 30 + 50 = 80$ m. ✓
+
+27. Con $t = 3$ s en caída libre desde el reposo: $h = \frac{1}{2} \cdot 9{,}8 \cdot 3^2 = \frac{1}{2} \cdot 9{,}8 \cdot 9 = 44{,}1$ m. Tomando ahora $T = 3$ s como periodo del tiovivo: $\omega = \dfrac{2\pi}{3} = 2{,}09$ rad/s, y con $R = 4$ m: $v = \omega \cdot R = 2{,}09 \cdot 4 = 8{,}38$ m/s.

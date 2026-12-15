@@ -1,0 +1,99 @@
+---
+title: "Solucionario — Funciones lineales"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/07-funciones-lineales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La ecuación de una recta: $y = mx + n$
+
+1. Pendiente $m=6$, ordenada en el origen $n=2$.
+
+2. El coeficiente de $x$, $-3$, hace de pendiente; el término suelto, $9$,
+   es la ordenada en el origen.
+
+3. Como no hay número visible delante de la $x$, el coeficiente vale 1: la
+   pendiente es 1 y la ordenada en el origen es 7.
+
+4. Vale 0: en una recta horizontal, $y$ no cambia por mucho que varíe $x$, y
+   la pendiente mide precisamente esa variación.
+
+5. $y=4x$: al pasar por el origen, no lleva término independiente.
+
+## Soluciones — 2. La pendiente: qué mide y cómo se calcula
+
+6. $\dfrac{11-3}{4-0} = \dfrac{8}{4} = 2$.
+
+7. $\dfrac{3-9}{5-2} = \dfrac{-6}{3} = -2$.
+
+8. $\dfrac{6-6}{7-3} = 0$: es una función **constante**.
+
+9. Al pasar de $(2,5)$ a $(6,1)$ el valor de $y$ baja mientras $x$ crece, así
+   que la pendiente es **negativa**.
+
+10. $\dfrac{-6-3}{1-(-2)} = \dfrac{-9}{3} = -3$.
+
+## Soluciones — 3. Representar una recta a partir de su ecuación
+
+11. $m=2$, $n=3$. Por ejemplo, los puntos $(0,3)$ y $(1,5)$ pertenecen a esa
+    recta.
+
+12. Por ejemplo, $(0,6)$ y $(1,2)$.
+
+13. Tomando $x=0$ y $x=1$: $(0,-2)$ y $(1,3)$. Comprobación:
+    $\dfrac{3-(-2)}{1-0}=5$, que coincide con el coeficiente de $x$.
+
+14. Para $x=0,1,2$: $y=5, 3, 1$. Los puntos son $(0,5)$, $(1,3)$ y $(2,1)$.
+
+15. Para $x=10$: $y=10-3=7$. El punto $(10,7)$ tiene las dos coordenadas
+    positivas, así que está en el **primer cuadrante**.
+
+## Soluciones — 4. Obtener la ecuación de una recta
+
+16. $m=\dfrac{15-6}{3-0}=3$. Sustituyendo $(0,6)$: $n=6$. Ecuación: $y=3x+6$.
+
+17. $m=\dfrac{5-3}{3-2}=2$. Sustituyendo $(2,3)$: $3=2\cdot2+n \Rightarrow
+    n=-1$. Ecuación: $y=2x-1$.
+
+18. $m=\dfrac{20-8}{4-1}=4$. Sustituyendo $(1,8)$: $8=4\cdot1+n \Rightarrow
+    n=4$. Ecuación: $y=4x+4$.
+
+19. $m=\dfrac{-1-7}{2-(-2)}=-2$. Sustituyendo $(-2,7)$: $7=-2\cdot(-2)+n
+    \Rightarrow n=3$. Ecuación: $y=-2x+3$.
+
+20. La pendiente entre $(0,3)$ y $(5,y)$ es $\dfrac{y-3}{5-0}=2$, así que
+    $y-3=10 \Rightarrow y=13$.
+
+## Soluciones — 5. Puntos de corte con los ejes
+
+21. Con $x=0$: $y=-12$, punto $(0,-12)$. Con $y=0$: $4x=12 \Rightarrow x=3$,
+    punto $(3,0)$.
+
+22. Con $x=0$: $y=15$, punto $(0,15)$. Con $y=0$: $-3x+15=0 \Rightarrow
+    x=5$, punto $(5,0)$.
+
+23. Con $x=0$: $y=18$, punto $(0,18)$. Con $y=0$: $6x+18=0 \Rightarrow
+    x=-3$, punto $(-3,0)$.
+
+24. La ordenada en el origen es directamente $n=-10$. La pendiente:
+    $m=\dfrac{0-(-10)}{5-0}=2$. Ecuación: $y=2x-10$.
+
+25. Si $n=0$, el punto $(0,n)=(0,0)$ es el origen de coordenadas, que es
+    precisamente donde se cruzan los dos ejes: toda recta con $n=0$ pasa
+    por ahí.
+
+## Reto final
+
+26. $m=\dfrac{10-4}{3-1}=3$. Sustituyendo $(1,4)$: $4=3\cdot1+n \Rightarrow
+    n=1$. Ecuación: $y=3x+1$.
+
+27. La ordenada en el origen es $n=-14$, así que el corte con el eje Y es
+    $(0,-14)$. Con $y=0$: $7x-14=0 \Rightarrow x=2$, punto $(2,0)$.
+
+28. $m=\dfrac{7-1}{4-2}=3$. Sustituyendo $(2,1)$: $1=3\cdot2+n \Rightarrow
+    n=-5$. Ecuación: $y=3x-5$. Con $y=0$: $3x-5=0 \Rightarrow
+    x=\dfrac{5}{3}$.

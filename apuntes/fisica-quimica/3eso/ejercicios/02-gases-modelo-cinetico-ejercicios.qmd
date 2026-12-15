@@ -1,0 +1,75 @@
+---
+title: "Cuaderno de ejercicios — Los gases y el modelo cinético-molecular"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/02-gases-modelo-cinetico.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/02-gases-modelo-cinetico-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+datos numéricos de este cuaderno son distintos de los que aparecen resueltos
+en el apunte, así que tendrás que aplicar tú mismo las fórmulas y el modelo
+de partículas. Las soluciones desarrolladas están en un fichero aparte:
+`02-gases-modelo-cinetico-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. El modelo cinético-molecular
+
+1. ● Explica, con el modelo de partículas, por qué un líquido adopta la forma del recipiente que lo contiene pero un sólido no.
+2. ● ¿Qué le ocurre a la energía cinética media de las partículas de un gas cuando se enfría?
+3. ●● Un globo con helio se deshincha muy lentamente con el paso de los días, aunque parezca estar bien cerrado. Propón una explicación basada en el modelo de partículas.
+4. ●●● Dos recipientes cerrados contienen el mismo gas a la misma temperatura, pero uno tiene el doble de partículas que el otro. Razona si la energía cinética media de las partículas será distinta en ambos recipientes.
+
+## 2. La presión de un gas
+
+5. ● ¿Cuántos pascales son 3 atm?
+6. ● ¿Cuántos mmHg son 0,25 atm?
+7. ●● Explica, con el modelo de partículas, por qué la presión de un gas aumenta si se reduce el volumen del recipiente sin cambiar la temperatura.
+8. ●●● Una raqueta de nieve reparte el peso de una persona sobre una superficie mucho mayor que la de una bota normal. Explica, usando la fórmula de la presión, por qué con raquetas de nieve una persona se hunde menos en la nieve blanda.
+
+## 3. La ley de Boyle-Mariotte
+
+9. ● Un gas ocupa 8 L a 1,5 atm. ¿Qué volumen ocupará a 3 atm, manteniendo la temperatura constante?
+10. ●● Un gas a 2,5 atm ocupa 2 L. Se expande hasta 5 L. ¿Cuál es su nueva presión?
+11. ●● Explica, con el modelo de partículas, por qué al presionar el émbolo de una jeringuilla tapada cuesta cada vez más a medida que el aire ocupa menos espacio.
+12. ●●● Un buceador suelta una burbuja de aire desde 30 metros de profundidad. Explica, sin hacer cálculos numéricos, qué le ocurre al volumen de la burbuja a medida que asciende hacia la superficie y por qué.
+
+## 4. Las leyes de Gay-Lussac y de Charles
+
+13. ● Pasa a kelvin: 48 °C, −60 °C, 150 °C.
+14. ● Pasa a grados centígrados: 90 K, 320 K.
+15. ●● Un gas ocupa 400 mL a 280 K. ¿Qué volumen ocupará a 350 K, a presión constante?
+16. ●● Un bote de espray está a 1,8 atm y 25 °C. Si se calienta hasta 65 °C en un recipiente rígido, ¿cuál es la nueva presión?
+17. ●●● Con esta tabla de datos de volumen frente a temperatura de un gas a presión constante, describe cómo trazarías la gráfica y estima a qué temperatura, en grados Celsius, la recta cortaría el eje de volumen cero: 20 °C → 120 mL; 45 °C → 130 mL; 70 °C → 140 mL.
+
+## 5. La ecuación general de los gases
+
+18. ●● Un gas ocupa 3 L a 1,5 atm y 280 K. ¿Qué volumen ocupará a 1 atm y 350 K?
+19. ●● Un globo meteorológico parte del suelo (1 atm, 290 K, 8 L) y asciende hasta una capa de la atmósfera donde la presión es 0,2 atm y la temperatura 230 K. Calcula el volumen que alcanza.
+20. ●●● Predice, razonando con la ecuación general antes de comprobarlo, qué le pasaría a una bolsa de patatas fritas cerrada herméticamente si se mete primero en un congelador y después se saca a pleno sol en verano.
+
+## 6. Los cambios de estado, revisados
+
+21. ● Nombra el cambio de estado: de sólido a líquido; de líquido a sólido; de gas a sólido.
+22. ●● Explica por qué la temperatura de una barra de hielo no sobrepasa los 0 °C mientras se está fundiendo, por mucho calor que se le aplique.
+23. ●● Explica, con el modelo de partículas, por qué una toalla mojada tendida al sol se seca sin necesidad de que el agua llegue a hervir.
+24. ●●● Una bola de naftalina guardada en un armario va reduciendo su tamaño con el tiempo hasta desaparecer, sin dejar ningún resto líquido. Identifica el cambio de estado que ha tenido lugar.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 3 y 5: un gas ocupa 6 L a 2 atm y 300 K. Primero se comprime a temperatura constante hasta 3 L; después, manteniendo ese nuevo volumen constante, se calienta hasta 450 K. Calcula la presión final aplicando primero la ley de Boyle y después la de Gay-Lussac, y comprueba que se obtiene el mismo resultado aplicando directamente la ecuación general desde el estado inicial.
+26. ●●● Une lo aprendido en los apartados 4 y 6: explica por qué, mientras se calienta agua que ya está hirviendo a una presión constante, toda la energía aportada se dedica a cambiar el agua líquida a vapor y no a subir la temperatura, relacionando esta idea con lo que ocurre en la gráfica de volumen y temperatura de un gas cuando una de las dos magnitudes de la ley correspondiente se mantiene fija.

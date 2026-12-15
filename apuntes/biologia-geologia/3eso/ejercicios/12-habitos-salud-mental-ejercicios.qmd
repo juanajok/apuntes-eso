@@ -1,0 +1,75 @@
+---
+title: "Cuaderno de ejercicios — Hábitos saludables y salud mental"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/12-habitos-salud-mental.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/12-habitos-salud-mental-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "5.2"
+    texto: "Proponer y adoptar hábitos sostenibles, analizando de una manera crítica las actividades propias y ajenas a partir de los propios razonamientos, de los conocimientos adquiridos y de la información disponible."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`12-habitos-salud-mental-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado. Este tema trata contenidos que pueden resultar sensibles;
+los ejercicios están planteados con el mismo respeto y la misma seriedad que
+el apunte.
+:::
+
+## 1. El sueño
+
+1. ● Nombra dos procesos fisiológicos que ocurren mientras se duerme.
+2. ● ¿Cuántas horas de sueño se recomiendan, aproximadamente, a tu edad?
+3. ●● Un padre le dice a su hija que se acueste antes porque «solo es cuestión de proponérselo». Redacta una respuesta que le explique, con el mecanismo fisiológico correspondiente, por qué no es tan sencillo a su edad.
+4. ●● ¿Por qué usar el móvil justo antes de dormir dificulta conciliar el sueño?
+5. ●●● Una alumna duerme unas cinco horas de lunes a viernes e intenta compensarlo durmiendo hasta media tarde el sábado y el domingo. Explica por qué esa estrategia no resuelve el problema y qué consecuencia tiene para el lunes siguiente.
+
+## 2. Alimentación y actividad física
+
+6. ● Cita dos características de una alimentación saludable e indica su fundamento.
+7. ● ¿Cuánta actividad física diaria se recomienda, aproximadamente, a tu edad?
+8. ●● Explica por qué el ejercicio físico no beneficia solo al cuerpo, sino también al estado de ánimo.
+9. ●● Una persona entrena en el gimnasio una hora, tres días por semana, y pasa el resto del día sentada estudiando o viendo series. Explica si esa persona es sedentaria y por qué.
+10. ●●● Explica por qué comer mientras se mira una pantalla puede favorecer que se acabe comiendo más de lo necesario.
+
+## 3. Postura y pantallas
+
+11. ● Cita dos hábitos posturales correctos al estar sentado estudiando.
+12. ● ¿Por qué conviene subir el móvil a la altura de los ojos en lugar de inclinar la cabeza hacia abajo para mirarlo?
+13. ●● Explica por qué el problema principal del uso excesivo de pantallas no suele ser la pantalla en sí misma.
+14. ●● Un chico dice que «no tiene fuerza de voluntad» porque no consigue dejar de mirar el móvil antes de dormir. Explica, con lo aprendido sobre el diseño de las aplicaciones, por qué ese diagnóstico no es del todo justo.
+15. ●●● Propón dos medidas concretas, distintas de las que cita el apunte, para reducir el uso del móvil antes de dormir, y justifica cada una con lo explicado en el tema.
+
+## 4. El estrés
+
+16. ● ¿Qué hormonas intervienen principalmente en la respuesta de estrés?
+17. ● Explica la diferencia entre estrés adaptativo y estrés crónico.
+18. ●● Cita dos consecuencias del estrés crónico sobre el organismo.
+19. ●● Un alumno tiene un examen importante al día siguiente, está nervioso, se le acelera el pulso y repasa sin parar. Explica si ese estrés es adaptativo o crónico, y por qué.
+20. ●●● Una persona evita sistemáticamente hablar con un profesor sobre un problema con una asignatura porque «así no piensa en ello y no se agobia». Explica por qué esa estrategia puede acabar empeorando el problema con el tiempo.
+
+## 5. Cuando algo deja de ser normal
+
+21. ● El currículo de este bloque pide tratar tres grandes tipos de alteraciones frecuentes en la adolescencia. Enuméralos.
+22. ● De las características que permiten reconocer que un malestar ha dejado de ser pasajero, cita dos y descríbelas brevemente.
+23. ●● Un chico esconde a propósito que ha dejado de quedar con sus amigos para que su familia no se dé cuenta. Explica por qué ese esfuerzo por disimular es, en sí mismo, un indicio preocupante.
+24. ●● Una chica se da cuenta de que una amiga come cada vez menos y pone mucho esfuerzo en que nadie lo note. Explica qué debería hacer y por qué contarlo a un adulto no es traicionar a la amiga.
+25. ●●● Explica por qué afirmar que un trastorno de la conducta alimentaria «es cuestión de fuerza de voluntad» es un error, y qué consecuencia tiene esa idea equivocada sobre la posibilidad de pedir ayuda.
+
+## 6. Los hábitos también son colectivos
+
+26. ● Propón, sin repetir ninguno de los que menciona el apunte, un ejemplo de costumbre diaria que resulte buena tanto para el organismo de quien la practica como para el entorno.
+27. ● ¿Depende únicamente de la voluntad de una persona el poder ir andando o en bicicleta hasta el instituto? Justifica la respuesta.
+28. ●● Explica por qué «culpar solo a la persona» de un hábito poco saludable puede ser injusto cuando el entorno no lo facilita.
+29. ●● Un ayuntamiento decide construir un carril bici seguro hasta el instituto. Explica qué efecto podría tener esa decisión colectiva sobre los hábitos individuales del alumnado.
+30. ●●● Elige un hábito saludable relacionado con la alimentación o el transporte, distinto de los ejemplos ya vistos, y explica tanto su beneficio personal como su beneficio colectivo.

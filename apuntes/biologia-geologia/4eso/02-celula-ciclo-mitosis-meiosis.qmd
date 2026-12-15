@@ -1,0 +1,529 @@
+---
+title: "La célula: ciclo celular, mitosis y meiosis"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 2
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La célula"
+saberes_basicos: >
+  Comprensión de la teoría celular y de su evolución histórica. Análisis de
+  las fases del ciclo celular. Argumentación sobre la función biológica de la
+  mitosis, la meiosis y sus fases. Destrezas de observación de las distintas
+  fases de la mitosis al microscopio. Reconocimiento e importancia del papel
+  biológico de la meiosis. Núcleo celular: estructura y funciones.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartados 1 y 2: interpretar el esquema del núcleo celular y la representación gráfica de las fases del ciclo celular para explicar qué ocurre en cada una."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante el diseño y la realización de modelos y diagramas y utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+    donde: "Apartados 3, 4 y 5: identificar las fases de la mitosis y de la meiosis a partir de diagramas y de observaciones al microscopio, y construir un modelo físico del reparto de cromosomas siguiendo los pasos del diseño de ingeniería."
+objetivos:
+  - "Describir la estructura del núcleo celular y relacionarla con su función"
+  - "Ordenar las fases del ciclo celular y explicar qué ocurre en cada una"
+  - "Identificar las fases de la mitosis a partir de una imagen o un esquema"
+  - "Justificar el papel biológico de la meiosis en la generación de variabilidad genética"
+  - "Comparar mitosis y meiosis en número de divisiones, células resultantes y función"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia__4quincena5 (célula, ciclo celular, mitosis y meiosis)"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque (núcleo, fases del ciclo, fases de mitosis y meiosis, función biológica de cada una) para calibrar la profundidad esperada en 4º ESO. No se ha reproducido ningún texto; ejemplos, tablas y redacción son de elaboración propia."
+trazabilidad:
+  - objetivo: "Describir la estructura del núcleo celular y relacionarla con su función"
+    actividades: "Apartado 1 (El núcleo celular), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Ordenar las fases del ciclo celular y explicar qué ocurre en cada una"
+    actividades: "Apartado 2 (El ciclo celular), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Identificar las fases de la mitosis a partir de una imagen o un esquema"
+    actividades: "Apartado 3 (La mitosis: fases y función), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Justificar el papel biológico de la meiosis en la generación de variabilidad genética"
+    actividades: "Apartado 4 (La meiosis: fases y variabilidad genética), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Comparar mitosis y meiosis en número de divisiones, células resultantes y función"
+    actividades: "Apartado 5 (Mitosis y meiosis, cara a cara), ejercicios de esa sección"
+    criterio: "1.3"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas (fases del ciclo, mitosis frente a meiosis) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado; el apartado 4 incluye además una actividad de modelado siguiendo los pasos del diseño de ingeniería, para expresar lo aprendido construyendo, no solo escribiendo."
+  implicacion: "El gancho inicial (\"Un cuerpo hecho de copias\") parte de un dato concreto y sorprendente sobre el número de divisiones celulares en una vida humana, para sostener el interés antes de entrar en las fases."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | B · La célula |
+| **Sesiones** | 8 |
+| **Se da por sabido** | La teoría celular, la célula eucariota y sus orgánulos (1º ESO); que el material genético es ADN y se guarda en el núcleo |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** la estructura del núcleo celular y relacionarla con su función.
+2. **Ordenar** las fases del ciclo celular y explicar qué ocurre en cada una.
+3. **Identificar** las fases de la mitosis a partir de una imagen o un esquema.
+4. **Justificar** el papel biológico de la meiosis en la variabilidad genética.
+5. **Comparar** mitosis y meiosis en divisiones, células resultantes y función.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿cuáles son las tres partes que tiene toda célula?
+2. De 1º ESO: ¿qué diferencia a una célula procariota de una eucariota?
+3. ¿Dónde se guarda el material genético en una célula eucariota?
+4. ¿Qué significa que un ser vivo se reproduzca de forma sexual, frente a asexual?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Membrana plasmática, citoplasma y material genético.
+2. La eucariota tiene el material genético encerrado en un núcleo; la procariota lo tiene suelto en el citoplasma.
+3. En el **núcleo**.
+4. En la reproducción sexual intervienen dos progenitores y el descendiente combina material genético de ambos; en la asexual interviene uno solo y el descendiente es genéticamente idéntico a él.
+
+La 4 es la que más se te va a poner a prueba en este tema: la reproducción sexual necesita un tipo de división celular especial, y de eso trata buena parte de lo que viene.
+:::
+
+## Un cuerpo hecho de copias
+
+Cada día, tu cuerpo produce varios miles de millones de células nuevas solo
+para reemplazar las que mueren: piel, sangre, revestimiento del intestino.
+Todas esas células nuevas son copias, generadas por división de células ya
+existentes.
+
+Y sin embargo, cuando tu cuerpo fabrica los óvulos o los espermatozoides que
+podrían dar lugar a un hijo, **no hace copias**. Hace algo completamente
+distinto: células con la mitad de instrucciones genéticas, y todas
+diferentes entre sí.
+
+**Un mismo cuerpo, dos formas de dividir sus células, para dos finalidades
+opuestas.** Ese es exactamente el tema de esta unidad.
+
+## 1. El núcleo celular
+
+El núcleo es el orgánulo que distingue a la célula eucariota, y guarda el
+manual de instrucciones de toda la célula: el ADN.
+
+| Estructura | Qué es | Función |
+|---|---|---|
+| **Envoltura nuclear** | Doble membrana con poros | Separa el núcleo del citoplasma y controla el paso de moléculas |
+| **Poros nucleares** | Aberturas en la envoltura | Dejan pasar el ARN hacia el citoplasma y proteínas hacia el núcleo |
+| **Cromatina** | ADN enrollado junto a proteínas, disperso | Es la forma del material genético cuando la célula NO se está dividiendo |
+| **Nucleolo** | Región densa dentro del núcleo | Fabrica los componentes de los ribosomas |
+
+El dato clave de este apartado es que **cromatina y cromosoma son la misma
+sustancia en dos estados distintos**. La cromatina es ADN suelto, como un
+ovillo de hilo desenredado; cuando la célula se prepara para dividirse, ese
+mismo hilo se enrolla mucho y se condensa formando los **cromosomas**,
+estructuras compactas y visibles al microscopio.
+
+::: {.callout-note title="Vocabulario"}
+- **Cromatina**: ADN disperso y poco condensado, forma habitual del material genético.
+- **Cromosoma**: ADN muy condensado y visible, forma que adopta durante la división celular.
+- **Cariotipo**: conjunto ordenado de los cromosomas de una célula, según su tamaño y forma.
+:::
+
+### Ejemplo resuelto
+
+*Observas al microscopio dos células teñidas del mismo tejido. En una se ven
+unos filamentos finos y difusos ocupando todo el núcleo. En la otra se ven
+unos bastoncillos gruesos y bien definidos, y la envoltura nuclear ha
+desaparecido. ¿Qué está pasando en cada una?*
+
+- **Primera célula**: el material genético está como **cromatina**, disperso
+  y poco condensado. Es el estado habitual: la célula no se está dividiendo,
+  está funcionando con normalidad (transcribiendo genes, fabricando
+  proteínas).
+- **Segunda célula**: el material genético está como **cromosomas**, muy
+  condensado, y la envoltura nuclear ha desaparecido. Eso solo ocurre cuando
+  la célula se prepara para repartir su ADN entre dos células hijas: está en
+  **división celular**.
+
+### Ejemplo a medias
+
+*Un compañero de laboratorio confunde cromatina con cromosoma y escribe:
+«toda célula tiene siempre cromosomas visibles en su núcleo».*
+
+- ¿Es cierto que los cromosomas son siempre visibles? `______`
+- ¿Cuándo se condensa la cromatina hasta formar cromosomas? `________________`
+- ¿Qué le pasa a la envoltura nuclear en ese momento? `________________`
+- Corrige la frase del compañero: `________________`
+
+### Ejercicios
+
+1. ● Nombra las cuatro estructuras del núcleo de la tabla y una función de cada una.
+2. ● ¿Qué fabrica el nucleolo?
+3. ●● Explica con tus palabras la diferencia entre cromatina y cromosoma.
+4. ●●● ¿Por qué crees que a la célula le conviene tener el ADN como cromatina (disperso) la mayor parte del tiempo, en vez de siempre condensado como cromosomas? Piensa en qué necesita hacer una célula con su ADN cuando no se está dividiendo.
+
+## 2. El ciclo celular
+
+El ciclo celular es el conjunto ordenado de etapas por las que pasa una
+célula desde que se forma hasta que se divide en dos. No todas las células
+lo recorren a la misma velocidad: una célula de la piel se divide cada
+pocos días, y una neurona madura prácticamente nunca.
+
+| Etapa | Nombre | Qué ocurre |
+|---|---|---|
+| **Interfase** | G1 (crecimiento) | La célula crece y fabrica los orgánulos y proteínas que necesita |
+| | S (síntesis) | Se **duplica todo el ADN**: cada cromosoma pasa a tener dos copias idénticas unidas |
+| | G2 (preparación) | La célula comprueba que la duplicación fue correcta y se prepara para dividirse |
+| **Fase M** | División | Se reparte el material genético duplicado entre dos células hijas |
+
+La interfase ocupa, con diferencia, la mayor parte del ciclo: en una célula
+típica en división activa puede suponer más del 90 % del tiempo total. La
+fase M, la división en sí, es relativamente breve.
+
+El paso más importante de toda la interfase es la fase **S**: si el ADN no se
+duplicara antes de dividir la célula, las dos células hijas se quedarían con
+la mitad de instrucciones cada una, generación tras generación. Duplicarlo
+antes garantiza que **cada célula hija reciba una copia completa**.
+
+### Ejemplo resuelto
+
+*Una célula tarda 24 horas en completar su ciclo: 11 horas en G1, 8 horas en
+S, 4 horas en G2 y 1 hora en fase M. ¿En qué parte del ciclo pasa más tiempo
+esta célula, y qué está haciendo durante esa fase?*
+
+Sumando: interfase completa = 11 + 8 + 4 = 23 horas, frente a solo 1 hora de
+fase M. La célula pasa el 96 % del tiempo en interfase.
+
+Durante esas 23 horas la célula no está «parada»: en G1 crece y fabrica lo
+que necesita, en S duplica todo su ADN, y en G2 comprueba que la copia es
+correcta antes de dividirse. La división en sí (fase M) es el paso final,
+rápido, de un proceso mucho más largo de preparación.
+
+### Ejemplo a medias
+
+*Una célula cancerosa tiene un ciclo celular acortado: pasa muy poco tiempo
+en G1 y salta con menos control de G2 a la fase M.*
+
+- ¿En qué fase se duplica el ADN, se acorte o no el ciclo? `________________`
+- Si la célula pasa muy poco tiempo en G1, ¿qué es lo que probablemente no
+  le da tiempo a hacer bien? `________________`
+- Si salta G2 con menos control, ¿qué riesgo corre respecto a la calidad de
+  la copia de su ADN? `________________`
+- Conclusión: un ciclo celular acortado y con menos control aumenta el
+  riesgo de que la célula se divida `________________`.
+
+### Ejercicios
+
+1. ● Nombra las cuatro etapas del ciclo celular en orden.
+2. ● ¿En qué etapa se duplica el ADN?
+3. ●● ¿Por qué es imprescindible que el ADN se duplique antes de que la célula se divida?
+4. ●● Con los datos del ejemplo resuelto, calcula qué porcentaje del ciclo ocupa la fase G1.
+5. ●●● Una neurona madura deja de dividirse y permanece siempre en una fase de reposo (G0), fuera del ciclo activo. Busca información y explica por qué esto es un problema cuando el tejido nervioso se lesiona.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: durante la fase S, el ADN pasa de estar disperso a
+duplicarse. ¿En qué forma —cromatina o cromosoma— se encuentra el material
+genético mientras se duplica, y cuándo se condensa en cromosomas visibles?
+:::
+
+## 3. La mitosis: fases y función
+
+La mitosis es la fase M del ciclo celular en las células que se reproducen
+para crecer, reparar tejidos o reproducirse de forma asexual. Su resultado
+es sencillo de recordar: **dos células hijas genéticamente idénticas entre
+sí e idénticas a la célula madre**.
+
+| Fase | Qué se observa |
+|---|---|
+| **Profase** | Los cromosomas se condensan y se hacen visibles; la envoltura nuclear se disuelve |
+| **Metafase** | Los cromosomas se alinean en el centro de la célula |
+| **Anafase** | Las dos copias de cada cromosoma se separan y se dirigen a extremos opuestos |
+| **Telofase** | Se forman dos envolturas nucleares nuevas y la célula se estrangula en dos |
+
+![Las cuatro fases de la mitosis: profase, metafase, anafase y telofase.](figuras/fases-mitosis.svg){#fig-fases-mitosis fig-alt="Cuatro paneles con un óvalo representando la célula en cada uno. En profase, los cromosomas aparecen dispersos y condensados por todo el interior. En metafase, los cromosomas se alinean en una línea central, el ecuador de la célula. En anafase, las cromátidas hermanas se separan y se desplazan hacia polos opuestos. En telofase, aparecen dos núcleos diferenciados, cada uno con su propio lote de cromosomas, uno en cada polo de la célula original."}
+
+Una forma de no confundir el orden: en **P**rofase se **P**repara, en
+**M**etafase se alinean en el **M**edio, en **A**nafase se **A**lejan, y en
+**T**elofase **T**ermina, con dos núcleos nuevos.
+
+### 3.1 Por qué existe la mitosis
+
+La mitosis cumple tres funciones biológicas, y ninguna implica reproducción
+sexual:
+
+- **Crecimiento**: un organismo pluricelular aumenta de tamaño produciendo
+  más células, no células más grandes.
+- **Reparación y renovación**: la piel, la sangre o el revestimiento del
+  intestino se sustituyen constantemente por mitosis.
+- **Reproducción asexual**: en organismos unicelulares y en algunos
+  pluricelulares, la mitosis genera un individuo nuevo genéticamente idéntico.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que en la mitosis el número de cromosomas se reduce a la mitad,
+porque «de una célula salen dos».
+
+**Lo que se reparte a la mitad es el número de células, no el número de
+cromosomas.** Cada célula hija recibe el mismo número de cromosomas que
+tenía la célula madre, porque el ADN se duplicó antes, en la fase S. Si una
+célula madre tenía 46 cromosomas, cada hija tendrá también 46, no 23.
+:::
+
+### Ejemplo resuelto
+
+*Observas al microscopio una célula vegetal en división y ves los
+cromosomas, muy condensados, perfectamente alineados en una fila en el
+centro de la célula, sin que se aprecie todavía separación entre ellos.
+¿En qué fase está?*
+
+Las pistas son dos: cromosomas condensados (ya descarta la interfase, donde
+serían cromatina difusa) y alineados en el centro, sin separarse todavía.
+Eso es exactamente la descripción de la **metafase**: los cromosomas se
+alinean en el ecuador de la célula antes de que sus copias se separen en la
+anafase siguiente.
+
+### Ejemplo a medias
+
+*En otra preparación ves una célula con dos grupos de cromosomas ya
+separados, cada uno en un extremo opuesto de la célula, y una ligera
+estrangulación empezando a formarse en el centro del citoplasma.*
+
+- ¿Los cromosomas están alineados en el centro o ya separados en los
+  extremos? `______`
+- Esa fase es `________________`.
+- ¿Qué fase viene justo después, en la que se formarán dos núcleos nuevos?
+  `________________`
+
+### Ejercicios
+
+1. ● Ordena las cuatro fases de la mitosis.
+2. ● Nombra las tres funciones biológicas de la mitosis.
+3. ●● Explica qué le pasa a la envoltura nuclear durante la profase y por qué tiene que desaparecer.
+4. ●● Si una célula madre tiene 8 cromosomas, ¿cuántos tendrá cada célula hija tras la mitosis? Razónalo.
+5. ●●● Busca una imagen de una preparación de raíz de cebolla al microscopio (una práctica clásica de laboratorio) y, a partir de su aspecto general, explica por qué en un mismo campo de visión se pueden ver células en distintas fases a la vez.
+
+## 4. La meiosis: fases y variabilidad genética
+
+La meiosis solo ocurre en las células que van a formar **gametos** (óvulos y
+espermatozoides). A diferencia de la mitosis, implica **dos** divisiones
+seguidas a partir de una única duplicación del ADN.
+
+| | 1ª división meiótica | 2ª división meiótica |
+|---|---|---|
+| **Fases** | Profase I, Metafase I, Anafase I, Telofase I | Profase II, Metafase II, Anafase II, Telofase II |
+| **Qué se separa** | Los cromosomas homólogos (parejas) | Las dos copias de cada cromosoma, como en la mitosis |
+
+El resultado final: **cuatro células hijas, cada una con la mitad de
+cromosomas que la célula madre**, y las cuatro genéticamente distintas entre
+sí.
+
+### 4.1 Por qué la meiosis reduce el número de cromosomas
+
+En la primera división meiótica se separan los **cromosomas homólogos**:
+cada célula tiene los cromosomas por parejas (uno heredado de cada
+progenitor), y en la meiosis esas parejas se separan, una mitad a cada
+célula. Eso es lo que reduce el número de cromosomas a la mitad, algo que
+**no** ocurre nunca en la mitosis.
+
+Esa reducción es imprescindible para la reproducción sexual: si los gametos
+tuvieran el número completo de cromosomas, al unirse óvulo y espermatozoide
+el número se duplicaría en cada generación. La meiosis lo evita.
+
+### 4.2 El papel biológico de la meiosis: variabilidad genética
+
+Además de reducir el número de cromosomas, la meiosis mezcla el material
+genético de dos formas:
+
+- **Reparto al azar de los cromosomas homólogos**: qué miembro de cada
+  pareja va a cada gameto se decide al azar, lo que ya genera millones de
+  combinaciones distintas posibles.
+- **Intercambio de fragmentos entre homólogos** durante la profase I: los
+  cromosomas homólogos intercambian trozos de ADN entre sí, mezclando las
+  versiones heredadas del padre y de la madre en un mismo cromosoma.
+
+El resultado es que **ningún gameto es genéticamente idéntico a otro**, ni
+siquiera los producidos por la misma persona. Por eso los hermanos (que no
+sean gemelos idénticos) se parecen, pero nunca son iguales: cada uno viene de
+una combinación distinta de gametos, y cada gameto ya era único de partida.
+
+::: {.callout-tip title="Recuerda"}
+La meiosis no solo reparte: **mezcla**. Ese mezclado es la razón biológica de
+que exista la reproducción sexual: genera variabilidad genética en cada
+generación, materia prima sobre la que después actúa la selección natural.
+:::
+
+### Ejemplo resuelto
+
+*Una especie tiene 4 cromosomas en sus células (2 pares de homólogos). ¿Con
+cuántos cromosomas quedará cada gameto tras la meiosis, y por qué es
+importante que sea ese número?*
+
+- Cada célula tiene 2 pares de homólogos = 4 cromosomas en total.
+- En la primera división meiótica se separa cada pareja: cada célula
+  resultante se queda con un cromosoma de cada pareja, es decir, 2
+  cromosomas.
+- La segunda división meiótica reparte las dos copias de cada cromosoma
+  (generadas en la fase S), pero no cambia el número: sigue siendo 2.
+- Cada gameto final tiene **2 cromosomas**, la mitad de los 4 originales.
+- Es importante porque, al unirse con otro gameto (también con 2
+  cromosomas) en la fecundación, el descendiente recuperará los 4
+  cromosomas propios de la especie, ni más ni menos.
+
+### Ejemplo a medias
+
+*En los seres humanos, las células del cuerpo tienen 46 cromosomas (23
+pares).*
+
+- ¿Cuántos cromosomas tendrá cada gameto humano tras la meiosis?
+  `______`
+- Al unirse un óvulo y un espermatozoide en la fecundación, ¿cuántos
+  cromosomas tendrá la nueva célula (cigoto)? `________________`
+- ¿Ese número coincide con el de una célula normal del cuerpo? `______`
+- ¿Por qué dos hermanos con los mismos padres no tienen exactamente el
+  mismo ADN? `________________`
+
+### Ejercicios
+
+1. ● ¿Cuántas divisiones tiene la meiosis y cuántas células produce en total?
+2. ● ¿Qué se separa en la primera división meiótica que no se separa en la mitosis?
+3. ●● Explica las dos formas en las que la meiosis genera variabilidad genética.
+4. ●● Si una célula madre tiene 20 cromosomas, ¿cuántos cromosomas tendrá cada célula resultante de la meiosis?
+5. ●●● Con material sencillo (plastilina de dos colores, lana, palillos), diseña un modelo físico que represente el reparto de un solo par de cromosomas homólogos durante la meiosis. Sigue los pasos del diseño de ingeniería: identifica qué tienes que representar, explora materiales posibles, diseña el modelo, constrúyelo, compruébalo con un compañero y mejóralo si algo no queda claro.
+
+## 5. Mitosis y meiosis, cara a cara
+
+Con las dos divisiones ya vistas, toca compararlas directamente, porque es
+donde más se confunden.
+
+| | Mitosis | Meiosis |
+|---|---|---|
+| **Nº de divisiones** | Una | Dos, seguidas |
+| **Células hijas** | 2 | 4 |
+| **Nº de cromosomas en las hijas** | Igual que la célula madre | La mitad que la célula madre |
+| **¿Son idénticas entre sí?** | Sí, genéticamente idénticas | No, todas distintas |
+| **¿Dónde ocurre?** | En la mayoría de las células del cuerpo | Solo en las células que forman gametos |
+| **Función** | Crecimiento, reparación, reproducción asexual | Formación de gametos, variabilidad genética |
+
+La pregunta que resume todo el tema: **¿para qué necesitamos las dos?** Sin
+mitosis no podrías crecer ni curar una herida. Sin meiosis, la reproducción
+sexual duplicaría el número de cromosomas en cada generación y no existiría
+la variabilidad genética que hace que cada persona sea distinta.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: en la mitosis, cada célula hija recibe el mismo número de
+cromosomas que la madre porque el ADN se duplicó en la fase S del ciclo
+celular. Explica con esa misma idea por qué, si la meiosis partiera de una
+célula sin duplicar antes su ADN, el resultado final tendría demasiado poco
+material genético.
+:::
+
+### Ejemplo resuelto
+
+*Un libro de texto describe una célula que se divide una sola vez y produce
+dos células con el mismo número de cromosomas que la original, destinadas a
+sustituir células de piel dañadas. ¿Es mitosis o meiosis?*
+
+Tres pistas, y las tres apuntan en la misma dirección: una sola división,
+dos células (no cuatro) y mismo número de cromosomas que la original. Es
+**mitosis**, y además coincide con una de sus funciones típicas: la
+reparación de tejidos.
+
+### Ejemplo a medias
+
+*Otro libro describe un proceso con dos divisiones seguidas que produce
+cuatro células, cada una con la mitad de cromosomas de la célula original,
+en el tejido que forma las células reproductoras.*
+
+- Número de divisiones: `______`
+- Número de células resultantes: `______`
+- Número de cromosomas de cada una, respecto a la original: `________________`
+- Proceso: `________________`
+
+### Ejercicios
+
+1. ● Copia la tabla comparativa y complétala de memoria, tapando la de arriba.
+2. ● ¿Cuál de las dos divisiones produce células genéticamente idénticas?
+3. ●● Un espermatozoide y una célula de la piel del mismo hombre. ¿Cuál procede de mitosis y cuál de meiosis? Justifícalo.
+4. ●●● Explica, encadenando las ideas de los apartados 2 a 5, por qué un fallo en el control del ciclo celular (apartado 2) podría tener consecuencias distintas según ocurra en una célula que hace mitosis o en una que hace meiosis.
+
+## Resumen visual
+
+**El núcleo**
+
+Envoltura nuclear (con poros) · cromatina (ADN disperso) · nucleolo (fabrica
+ribosomas). La cromatina se condensa en cromosomas al dividirse la célula.
+
+**El ciclo celular**
+
+$$\text{G1 (crece)} \rightarrow \text{S (duplica el ADN)} \rightarrow
+\text{G2 (comprueba)} \rightarrow \text{Fase M (se divide)}$$
+
+**Mitosis frente a meiosis**
+
+| | Mitosis | Meiosis |
+|---|---|---|
+| Divisiones | 1 | 2 |
+| Células hijas | 2 idénticas | 4 distintas |
+| Cromosomas | Igual que la madre | La mitad |
+| Función | Crecer, reparar, reproducción asexual | Gametos, variabilidad genética |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El núcleo guarda el ADN como cromatina dispersa, que se condensa en cromosomas al dividirse la célula.
+2. El ciclo celular tiene interfase (G1, S, G2) y fase M; en la fase S se duplica todo el ADN.
+3. La mitosis (profase, metafase, anafase, telofase) produce dos células idénticas para crecer, reparar o reproducirse asexualmente.
+4. La meiosis produce cuatro gametos con la mitad de cromosomas, genéticamente distintos entre sí.
+5. Esa mezcla de la meiosis es la fuente biológica de la variabilidad genética entre hermanos.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre cromatina y cromosoma.
+2. Ordena las cuatro etapas del ciclo celular y di en cuál se duplica el ADN.
+3. **Verdadero o falso, justificando:** «En la mitosis, cada célula hija tiene la mitad de cromosomas que la célula madre».
+4. Nombra las cuatro fases de la mitosis y describe qué se observa en cada una.
+5. ¿Por qué la meiosis necesita dos divisiones y no una sola para reducir el número de cromosomas a la mitad?
+6. Explica las dos formas en las que la meiosis genera variabilidad genética.
+7. **Encuentra el error.** Un alumno escribe: «La mitosis produce gametos, y la meiosis produce células para crecer». Corrígelo.
+8. Una célula con 12 cromosomas se divide por mitosis y después, en otro tejido, otra célula igual se divide por meiosis. ¿Cuántos cromosomas tendrán las células resultantes en cada caso?
+9. Compara mitosis y meiosis en número de divisiones y de células hijas.
+10. Explica por qué un fallo de control en el ciclo celular es especialmente grave si ocurre en G2, justo antes de la división.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La **cromatina** es ADN disperso y poco condensado, la forma habitual del material genético cuando la célula no se divide. El **cromosoma** es esa misma sustancia muy condensada y compacta, visible al microscopio, forma que adopta durante la división celular.
+
+2. G1 (crecimiento) → S (síntesis: se duplica el ADN) → G2 (preparación) → fase M (división). El ADN se duplica en la fase **S**.
+
+3. **Falso.** En la mitosis cada célula hija recibe el **mismo** número de cromosomas que la célula madre, porque el ADN se duplicó antes en la fase S. La reducción a la mitad ocurre solo en la meiosis.
+
+4. **Profase**: los cromosomas se condensan y se hacen visibles, desaparece la envoltura nuclear. **Metafase**: los cromosomas se alinean en el centro de la célula. **Anafase**: las copias de cada cromosoma se separan hacia extremos opuestos. **Telofase**: se forman dos núcleos nuevos y la célula se divide en dos.
+
+5. Porque las células parten con los cromosomas por parejas (homólogos). La primera división separa las parejas (reduce a la mitad); la segunda división separa las dos copias de cada cromosoma que ya existían por la duplicación del ADN, sin reducir más el número. Con una sola división no se podrían separar ambas cosas a la vez sin perder o duplicar información.
+
+6. El reparto al azar de qué cromosoma de cada pareja va a cada gameto, que ya genera muchísimas combinaciones posibles, y el intercambio de fragmentos de ADN entre cromosomas homólogos durante la profase I, que mezcla las versiones heredadas de cada progenitor dentro de un mismo cromosoma.
+
+7. Está al revés: la **meiosis** produce gametos (células reproductoras, con la mitad de cromosomas y variabilidad genética) y la **mitosis** produce las células que sirven para crecer, reparar tejidos y reproducirse de forma asexual.
+
+8. Por mitosis: las dos células hijas tendrán **12** cromosomas cada una, igual que la madre. Por meiosis: las cuatro células hijas tendrán **6** cromosomas cada una, la mitad.
+
+9. La mitosis tiene **una** división y produce **dos** células hijas idénticas entre sí y a la madre. La meiosis tiene **dos** divisiones seguidas y produce **cuatro** células hijas, todas distintas entre sí y con la mitad de cromosomas.
+
+10. Porque G2 es la última comprobación antes de que la célula reparta su material genético ya duplicado. Un fallo de control ahí puede dejar pasar a división una célula con el ADN mal copiado, y ese error se transmitiría a las células hijas sin que nada lo hubiera frenado a tiempo.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir el núcleo celular | | | |
+| Ordenar las fases del ciclo celular | | | |
+| Identificar las fases de la mitosis | | | |
+| Justificar el papel de la meiosis | | | |
+| Comparar mitosis y meiosis | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto ED@D — Biología y Geología 4º ESO, «La célula»** — Ministerio de Educación. Animaciones sobre el reparto del material genético en mitosis y meiosis. Licencia CC BY-NC-SA 3.0 España. <https://www.educacionfpydeportes.gob.es/edad/>
+- **Simulación «Meiosis»** — PhET Interactive Simulations, Universidad de Colorado. Permite manipular cromosomas homólogos y ver el efecto del reparto al azar en la variabilidad de los gametos. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/meiosis>

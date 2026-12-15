@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Los cuatro grupos funcionales de la unidad, comparados en paralelo</title>
+  <desc id="desc">Cuatro recuadros en fila, cada uno con la fórmula abreviada de un grupo funcional unido a R, que representa el resto de la cadena de carbono. De izquierda a derecha: R-OH, el grupo hidroxilo, de los alcoholes; R-CO-R prima, el grupo carbonilo, de aldehídos y cetonas; R-COOH, el grupo carboxilo, de los ácidos carboxílicos; y R-NH2, el grupo amino, de las aminas. La comparación deja ver que los cuatro comparten la misma cadena de carbono y solo cambia el pequeño grupo de átomos añadido al final.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="26" class="tt" text-anchor="middle">Los grupos funcionales cambian el comportamiento de la molécula</text>
+  <rect x="30" y="90" width="150" height="100" rx="7" fill="#3d6b8c" fill-opacity="0.14" stroke="#3d6b8c" stroke-width="1.8"/>
+  <text x="105.0" y="126" class="tt" text-anchor="middle">R—OH</text>
+  <text x="105.0" y="150" class="et" text-anchor="middle">Alcohol</text>
+  <text x="105.0" y="170" class="pq" text-anchor="middle">hidroxilo</text>
+  <rect x="200" y="90" width="150" height="100" rx="7" fill="#c0563a" fill-opacity="0.14" stroke="#c0563a" stroke-width="1.8"/>
+  <text x="275.0" y="126" class="tt" text-anchor="middle">R—CO—R'</text>
+  <text x="275.0" y="150" class="et" text-anchor="middle">Aldehído / cetona</text>
+  <text x="275.0" y="170" class="pq" text-anchor="middle">carbonilo</text>
+  <rect x="370" y="90" width="150" height="100" rx="7" fill="#c99a2e" fill-opacity="0.14" stroke="#c99a2e" stroke-width="1.8"/>
+  <text x="445.0" y="126" class="tt" text-anchor="middle">R—COOH</text>
+  <text x="445.0" y="150" class="et" text-anchor="middle">Ácido carboxílico</text>
+  <text x="445.0" y="170" class="pq" text-anchor="middle">carboxilo</text>
+  <rect x="540" y="90" width="150" height="100" rx="7" fill="#3d7ea6" fill-opacity="0.14" stroke="#3d7ea6" stroke-width="1.8"/>
+  <text x="615.0" y="126" class="tt" text-anchor="middle">R—NH₂</text>
+  <text x="615.0" y="150" class="et" text-anchor="middle">Amina</text>
+  <text x="615.0" y="170" class="pq" text-anchor="middle">amino</text>
+  <text x="20" y="230" class="pq" text-anchor="start">En los cuatro, «R» representa el resto de la cadena de carbono, sin</text>
+  <text x="20" y="248" class="pq" text-anchor="start">cambios; lo que varía es el pequeño grupo de átomos añadido.</text>
+</svg>

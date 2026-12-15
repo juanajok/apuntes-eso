@@ -1,0 +1,292 @@
+---
+title: "Probabilidad, conjuntos y combinatoria"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 13
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Álgebra de conjuntos: unión, intersección y complementario. Probabilidad:
+  cálculo aplicando la regla de Laplace y técnicas de recuento en
+  experimentos simples y compuestos (mediante diagramas de árbol, tablas…)
+  y aplicación a la toma de decisiones fundamentadas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    donde: "Apartado 1: elegir entre el diagrama de Venn y la notación de conjuntos para representar la unión, la intersección o el complementario de dos sucesos."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada estudiando patrones, propiedades y relaciones."
+    donde: "Apartado 2: comprobar, contando casos directamente, que la regla de la suma $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$ da el mismo resultado que el recuento."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+    donde: "Apartado 3: construir e interpretar una tabla de contingencia a partir de una encuesta real conecta la probabilidad con la clasificación de datos del mundo real."
+objetivos:
+  - "Aplicar las operaciones de unión, intersección y complementario de conjuntos a sucesos de un experimento aleatorio"
+  - "Aplicar la regla de la suma de probabilidades y la regla del suceso complementario, comprobando su validez mediante el recuento directo"
+  - "Interpretar y construir tablas de contingencia para calcular probabilidades de sucesos combinados en un contexto real"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/09_Probabilidad4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la probabilidad y las tablas de contingencia (apartado 3.4) en 4º ESO A. Se comprobó que los conceptos básicos de probabilidad (espacio muestral, sucesos, regla de Laplace) ya se cubrieron en 2º de ESO, y que la combinatoria con notación factorial (variaciones, permutaciones, combinaciones) ya se cubrió en profundidad en 3º de ESO (tema 13); por eso este apunte no repite esas fórmulas. La fuente no desarrolla en ningún apartado el álgebra de conjuntos (unión, intersección, complementario) aplicada a sucesos, pese a que el currículo LOMLOE (contenido E.2) la exige de forma explícita, así que los apartados 1 y 2 de este apunte son de elaboración propia en su totalidad; el apartado 3 (tablas de contingencia) sí está presente en la fuente, pero se ha reelaborado con un ejemplo y unos datos propios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Aplicar las operaciones de unión, intersección y complementario de conjuntos a sucesos de un experimento aleatorio"
+    actividades: "Apartado 1 (Álgebra de conjuntos aplicada a sucesos), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Aplicar la regla de la suma de probabilidades y la regla del suceso complementario, comprobando su validez mediante el recuento directo"
+    actividades: "Apartado 2 (Regla de la suma y del complementario), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Interpretar y construir tablas de contingencia para calcular probabilidades de sucesos combinados en un contexto real"
+    actividades: "Apartado 3 (Tablas de contingencia), ejemplo resuelto y ejercicios"
+    criterio: "6.1"
+dua:
+  representacion: "El mismo experimento del dado se reutiliza en los apartados 1 y 2 para mostrar que el álgebra de conjuntos y la regla de la suma describen lo mismo desde dos ángulos distintos: contar elementos y calcular con fórmulas."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 usa una encuesta sobre hábitos (deporte y fruta) que el alumnado puede reconocer o incluso replicar en su propia clase, conectando la probabilidad con decisiones de salud cotidianas."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | E · Estadística |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Espacio muestral, sucesos y regla de Laplace (tema 12, 2º ESO); variaciones, permutaciones y combinaciones con notación factorial (tema 13, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** la unión, la intersección y el complementario a sucesos.
+2. **Aplicar** la regla de la suma y la regla del complementario.
+3. **Interpretar y construir** tablas de contingencia.
+
+## ¿Qué necesitas recordar?
+
+1. Lanza un dado (espacio muestral $E=\{1,2,3,4,5,6\}$). ¿Cuál es la probabilidad de sacar un número par? (tema 12, 2º ESO)
+2. Calcula $C_{5,2}$ (combinaciones, tema 13, 3º ESO).
+3. En una bolsa hay 4 bolas rojas y 6 azules. Calcula la probabilidad de sacar una bola roja.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $P(\text{par})=\dfrac{3}{6}=0{,}5$.
+2. $C_{5,2}=\dfrac{5!}{2!\cdot3!}=10$.
+3. $P(\text{roja})=\dfrac{4}{10}=0{,}4$.
+
+Este tema retoma la regla de Laplace y aplica una herramienta nueva, el
+álgebra de conjuntos, para combinar sucesos con precisión.
+:::
+
+## Combinar sucesos con precisión
+
+Ya sabes calcular la probabilidad de un suceso con la regla de Laplace, y
+ya sabes contar con variaciones, permutaciones y combinaciones. Lo que
+falta es una herramienta para combinar **varios sucesos a la vez**: ¿cuál
+es la probabilidad de que ocurra A o B? ¿Y de que no ocurra A? El álgebra
+de conjuntos, y las tablas de contingencia, dan esa precisión.
+
+## 1. Álgebra de conjuntos aplicada a sucesos
+
+::: {.callout-note title="Vocabulario"}
+Dado un espacio muestral $E$ y dos sucesos $A$ y $B$ (subconjuntos de
+$E$):
+
+- **Unión** $A\cup B$: ocurre $A$, o $B$, o ambos.
+- **Intersección** $A\cap B$: ocurren $A$ y $B$ a la vez.
+- **Complementario** $A'$ (o $\overline{A}$): no ocurre $A$; es decir, $E$ menos los elementos de $A$.
+:::
+
+### Ejemplo resuelto
+
+*Se lanza un dado, $E=\{1,2,3,4,5,6\}$. Sea $A$="sacar un número par"
+$=\{2,4,6\}$ y $B$="sacar un número mayor que 3" $=\{4,5,6\}$. Calcula
+$A\cup B$, $A\cap B$ y el complementario de $A$.*
+
+$$A\cup B = \{2,4,5,6\} \qquad\qquad A\cap B = \{4,6\} \qquad\qquad A' = \{1,3,5\}$$
+
+$A\cup B$ contiene todos los números que están en $A$, en $B$, o en
+ambos. $A\cap B$ contiene solo los que están en los dos a la vez ($4$ y
+$6$ son pares y mayores que 3). $A'$ contiene los números que **no** son
+pares.
+
+::: {.callout-tip title="Recuerda"}
+Se puede representar $A$ y $B$ como dos círculos superpuestos dentro de
+un rectángulo que representa $E$ (**diagrama de Venn**): la zona donde se
+superponen los círculos es $A\cap B$; todo lo cubierto por al menos un
+círculo es $A\cup B$; lo que queda fuera del círculo de $A$ es $A'$.
+:::
+
+![El diagrama de Venn del propio ejemplo del dado: A y B se solapan justo en 4 y 6.](figuras/diagrama-venn-sucesos.svg){#fig-diagrama-venn fig-alt="Un rectángulo representa el espacio muestral E, formado por los resultados de lanzar un dado: 1, 2, 3, 4, 5 y 6. Dentro hay dos círculos superpuestos: el círculo A, en azul, representa 'número par' y contiene 2, 4 y 6; el círculo B, en naranja, representa 'mayor que 3' y contiene 4, 5 y 6. La zona donde se superponen, sombreada en dorado, contiene 4 y 6: es A∩B. Los números 1 y 3 quedan fuera de los dos círculos. Debajo se indica que A∪B = {2,4,5,6} es toda la zona cubierta por al menos un círculo, y que A' = {1,3,5} es todo lo que queda fuera del círculo azul."}
+
+### Ejercicios
+
+1. ● $E=\{1,2,\dots,10\}$. $A$="múltiplo de 3" $=\{3,6,9\}$. Calcula el complementario de $A$.
+2. ● Con el mismo $E$, $B$="múltiplo de 2" $=\{2,4,6,8,10\}$. Calcula $A\cap B$ (con $A$ del ejercicio 1).
+3. ●● Calcula $A\cup B$ (con $A$ y $B$ de los ejercicios 1 y 2).
+4. ●●● En una clase, $A$="alumnos que juegan al fútbol" y $B$="alumnos que juegan al baloncesto". Describe con palabras qué representan $A\cap B$, $A\cup B$ y el complementario de $A\cup B$.
+
+### Ejemplo a medias
+
+*Se lanza un dado, $E=\{1,\dots,6\}$. Sea $C$="número impar" $=\{1,3,5\}$
+y $D$="número menor que 4" $=\{1,2,3\}$. Calcula $C\cap D$ y $C\cup D$.*
+
+$C\cap D$ contiene los números que son impares **y** menores que 4:
+
+$$C\cap D = \{1,\underline{\phantom{3}}\}$$
+
+$C\cup D$ contiene los que son impares **o** menores que 4 (o ambos):
+
+$$C\cup D = \{1,2,3,\underline{\phantom{5}}\}$$
+
+## 2. Regla de la suma y del complementario
+
+::: {.callout-note title="Vocabulario"}
+**Regla de la suma**: $P(A\cup B) = P(A) + P(B) - P(A\cap B)$ (se resta
+$P(A\cap B)$ para no contar dos veces los casos comunes).
+
+**Regla del complementario**: $P(A') = 1 - P(A)$.
+:::
+
+### Ejemplo resuelto
+
+*Con los sucesos del apartado 1 ($A$="par", $B$="mayor que 3"), calcula
+$P(A\cup B)$ con la regla de la suma, y comprueba el resultado contando
+directamente los elementos de $A\cup B$.*
+
+$$P(A)=\frac{3}{6}=0{,}5 \qquad P(B)=\frac{3}{6}=0{,}5 \qquad P(A\cap B)=\frac{2}{6}\approx0{,}333$$
+
+$$P(A\cup B) = 0{,}5+0{,}5-0{,}333 = 0{,}667$$
+
+Comprobación directa: $A\cup B=\{2,4,5,6\}$ tiene $4$ elementos de $6$
+posibles, así que $P(A\cup B)=\dfrac{4}{6}\approx0{,}667$. ✓ Coincide.
+
+Además, $P(A')=1-P(A)=1-0{,}5=0{,}5$, que coincide con contar
+$A'=\{1,3,5\}$: $\dfrac{3}{6}=0{,}5$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar $P(A)+P(B)$ sin restar $P(A\cap B)$. Si $A$ y $B$ tienen elementos
+en común, sumarlos directamente cuenta esos elementos **dos veces**, y
+puede dar una probabilidad mayor de lo real (incluso mayor que 1, lo cual
+es imposible).
+:::
+
+### Ejercicios
+
+1. ● En una baraja de 40 cartas, $P(\text{oro})=0{,}25$, $P(\text{figura})=0{,}3$ y $P(\text{figura de oros})=0{,}075$. Calcula $P(\text{oro}\cup\text{figura})$ con la regla de la suma.
+2. ● Calcula $P(A')$ si $P(A)=0{,}3$.
+3. ●● En un grupo, $P(\text{inglés})=0{,}6$, $P(\text{francés})=0{,}3$ y $P(\text{los dos})=0{,}15$. Calcula la probabilidad de estudiar al menos uno de los dos idiomas.
+4. ●●● Si dos sucesos $A$ y $B$ son **incompatibles** ($A\cap B=\varnothing$, no pueden ocurrir a la vez), ¿cómo queda la regla de la suma en ese caso? Aplícalo a $P(\text{sacar un 2})=1/6$ y $P(\text{sacar un 5})=1/6$ al lanzar un dado.
+
+## 3. Tablas de contingencia
+
+::: {.callout-note title="Vocabulario"}
+Una **tabla de contingencia** organiza los datos de dos variables en una
+tabla de doble entrada, con las frecuencias (o probabilidades) de cada
+combinación.
+:::
+
+### Ejemplo resuelto
+
+*Se pregunta a 100 estudiantes si practican deporte y si toman fruta a
+diario:*
+
+| | Toma fruta | No toma fruta | Total |
+|---|---|---|---|
+| Practica deporte | 45 | 15 | 60 |
+| No practica deporte | 20 | 20 | 40 |
+| Total | 65 | 35 | 100 |
+
+*Calcula $P(\text{practica deporte})$, $P(\text{deporte}\cap\text{fruta})$
+y $P(\text{no deporte}\cup\text{no fruta})$.*
+
+$$P(\text{deporte}) = \frac{60}{100}=0{,}6 \qquad\qquad P(\text{deporte}\cap\text{fruta})=\frac{45}{100}=0{,}45$$
+
+Para $P(\text{no deporte}\cup\text{no fruta})$, uso la regla de la suma:
+$P(\text{no deporte})=\frac{40}{100}=0{,}4$;
+$P(\text{no fruta})=\frac{35}{100}=0{,}35$;
+$P(\text{no deporte}\cap\text{no fruta})=\frac{20}{100}=0{,}2$.
+
+$$P(\text{no deporte}\cup\text{no fruta}) = 0{,}4+0{,}35-0{,}2 = 0{,}55$$
+
+Comprobación: "no deporte o no fruta" es todo el grupo excepto quienes
+practican deporte **y** toman fruta a la vez ($45$ personas), así que
+$\frac{100-45}{100}=\frac{55}{100}=0{,}55$. ✓ Coincide.
+
+### Ejercicios
+
+1. ● Con la tabla del ejemplo, calcula $P(\text{no toma fruta})$.
+2. ● Calcula $P(\text{no deporte}\cap\text{fruta})$.
+3. ●● Se pregunta a 80 personas si les gusta el cine y si les gusta el teatro: a 50 les gusta el cine, a 30 el teatro, y a 15 ambos. Construye la tabla de contingencia completa y calcula $P(\text{ninguno de los dos})$.
+4. ●●● Con los datos del ejercicio anterior, calcula $P(\text{cine}\cup\text{teatro})$ con la regla de la suma, y comprueba que coincide con $1$ menos la probabilidad de "ninguno de los dos".
+
+## Resumen visual
+
+**Álgebra de conjuntos**: $A\cup B$ (uno u otro), $A\cap B$ (ambos), $A'$ (no ocurre $A$).
+
+**Regla de la suma**: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$; si son incompatibles, basta sumar.
+
+**Tablas de contingencia**: organizan dos variables en filas y columnas; cada celda es una intersección, cada total marginal es un suceso simple.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. $A\cup B$ es "$A$ o $B$"; $A\cap B$ es "$A$ y $B$"; $A'$ es "no $A$".
+2. La regla de la suma es $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
+3. Si $A$ y $B$ son incompatibles ($A\cap B=\varnothing$), $P(A\cup B)=P(A)+P(B)$.
+4. La regla del complementario es $P(A')=1-P(A)$.
+5. Una tabla de contingencia organiza dos variables, y cada celda interior es una probabilidad de intersección.
+:::
+
+## Autoevaluación
+
+1. $E=\{1,\dots,10\}$. $A$="múltiplo de 5" $=\{5,10\}$. Calcula el complementario de $A$.
+2. Con $A=\{5,10\}$ y $B$="múltiplo de 2" $=\{2,4,6,8,10\}$ (mismo $E$), calcula $A\cap B$.
+3. Calcula $A\cup B$ (con los conjuntos anteriores).
+4. $P(A)=0{,}4$, $P(B)=0{,}5$ y $P(A\cap B)=0{,}2$. Calcula $P(A\cup B)$.
+5. Calcula $P(A')$ si $P(A)=0{,}45$.
+6. Dos sucesos son incompatibles: $P(A)=0{,}2$, $P(B)=0{,}3$. Calcula $P(A\cup B)$.
+7. En una tabla de contingencia de 200 personas, 90 tienen coche y 60 tienen moto, y 25 tienen ambos. Calcula $P(\text{coche}\cup\text{moto})$.
+8. **Verdadero o falso, justificando:** «Para calcular $P(A\cup B)$ siempre basta con sumar $P(A)+P(B)$».
+9. **Encuentra el error.** Un alumno calcula $P(A\cup B)=P(A)+P(B)$ para dos sucesos que no son incompatibles (tienen elementos en común), y obtiene una probabilidad mayor que 1. ¿Qué falla en su razonamiento?
+10. Explica con tus palabras por qué hay que restar $P(A\cap B)$ al calcular $P(A\cup B)$, salvo cuando $A$ y $B$ son incompatibles.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $A'=\{1,2,3,4,6,7,8,9\}$.
+
+2. $A\cap B=\{10\}$ (el único múltiplo de 5 que también es múltiplo de 2, entre 1 y 10).
+
+3. $A\cup B=\{2,4,5,6,8,10\}$.
+
+4. $P(A\cup B)=0{,}4+0{,}5-0{,}2=0{,}7$.
+
+5. $P(A')=1-0{,}45=0{,}55$.
+
+6. $P(A\cup B)=0{,}2+0{,}3=0{,}5$ (al ser incompatibles, no hay nada que restar).
+
+7. $P(\text{coche})=\frac{90}{200}=0{,}45$; $P(\text{moto})=\frac{60}{200}=0{,}3$; $P(\text{ambos})=\frac{25}{200}=0{,}125$. $P(\text{coche}\cup\text{moto})=0{,}45+0{,}3-0{,}125=0{,}625$.
+
+8. **Falso.** Solo si $A$ y $B$ son incompatibles ($A\cap B=\varnothing$). En general, hay que restar $P(A\cap B)$ para no contar dos veces los casos comunes.
+
+9. Le falta restar $P(A\cap B)$: al sumar directamente $P(A)+P(B)$ sin restar la intersección, los casos comunes a ambos sucesos se cuentan dos veces, lo que infla el resultado y puede llevar a una "probabilidad" imposible, mayor que 1.
+
+10. Porque los elementos que están en $A\cap B$ pertenecen tanto a $A$ como a $B$; al sumar $P(A)+P(B)$, esos elementos comunes se cuentan una vez dentro de $P(A)$ y otra vez dentro de $P(B)$, es decir, dos veces en total. Restar $P(A\cap B)$ corrige ese doble conteo. Si $A$ y $B$ son incompatibles, no hay elementos comunes que restar, y la suma directa ya es correcta.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar unión, intersección y complementario a sucesos | | | |
+| Aplicar la regla de la suma y del complementario | | | |
+| Interpretar y construir tablas de contingencia | | | |
+:::
+
+## Para ampliar
+
+- **Probabilidad y conjuntos — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre diagramas de Venn y probabilidad. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora de probabilidad** — Para simular experimentos aleatorios y comprobar la regla de la suma con datos generados al azar. <https://www.geogebra.org/classic>

@@ -1,0 +1,580 @@
+---
+title: "Resolver problemas y números naturales"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 1
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Estrategias sencillas de recuento sistemático. Aplicación de estrategias de
+  cálculo mental con números naturales. Interpretación del significado de los
+  efectos de las operaciones aritméticas y de la jerarquía de las mismas. Uso de
+  las propiedades de las operaciones para calcular de manera eficiente.
+  Realización de estimaciones con la precisión requerida en función del
+  contexto. Estrategias de fomento de la perseverancia, identificando los
+  errores como uno de los motores del aprendizaje.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar enunciados de problemas matemáticos sencillos organizando los datos dados, estableciendo las relaciones básicas y directas entre ellos y analizando las preguntas formuladas."
+    donde: "Apartado 1: la fase de comprender, con la regla de no tocar un número hasta poder decir con tus palabras qué se pregunta."
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartado 2: las seis estrategias, cada una con el tipo de problema al que le va bien."
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema sencillo usando las estrategias adecuadas."
+    donde: "Apartados 3 y 4: la jerarquía de operaciones y el cálculo mental, que son las herramientas con las que se ejecuta el plan."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+    donde: "Apartado 5 entero: estimar antes de calcular, comprobar el orden de magnitud y volver al enunciado a ver si la respuesta tiene sentido."
+  - codigo: "9.1"
+    texto: "Gestionar las emociones propias, desarrollar el autoconcepto matemático como herramienta, generando expectativas positivas ante nuevos retos matemáticos."
+    donde: "Apartado 6: qué hacer cuando un problema se atasca, y por qué un error resuelto enseña más que un acierto rápido."
+objetivos:
+  - "Aplicar las cuatro fases al resolver un problema, sin saltarse la primera"
+  - "Elegir una estrategia adecuada al tipo de problema"
+  - "Calcular respetando la jerarquía de las operaciones"
+  - "Usar las propiedades de las operaciones para calcular mentalmente con eficacia"
+  - "Estimar un resultado antes de calcularlo y comprobar si la solución tiene sentido"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 01 Resolucion problemas.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de números naturales de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se secuencian las operaciones y la jerarquía. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Aplicar las cuatro fases al resolver un problema, sin saltarse la primera"
+    actividades: "Apartado 1 (Las cuatro fases), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Elegir una estrategia adecuada al tipo de problema"
+    actividades: "Apartado 2 (Seis estrategias), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular respetando la jerarquía de las operaciones"
+    actividades: "Apartado 3 (La jerarquía de las operaciones), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Usar las propiedades de las operaciones para calcular mentalmente con eficacia"
+    actividades: "Apartado 4 (Calcular con cabeza), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Estimar un resultado antes de calcularlo y comprobar si la solución tiene sentido"
+    actividades: "Apartado 5 (Comprobar: la fase que nadie hace), ejercicios de esa sección"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El problema que casi todo el mundo falla\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Las cuatro operaciones con naturales; las tablas de multiplicar |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** las cuatro fases de resolución sin saltarte la primera.
+2. **Elegir** la estrategia adecuada según el tipo de problema.
+3. **Calcular** respetando la jerarquía de las operaciones.
+4. **Usar** las propiedades para calcular mentalmente con eficacia.
+5. **Estimar** antes de calcular y comprobar si la solución tiene sentido.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $3 \cdot 54$ y $162 - 12$.
+2. ¿Cuánto es $7 \cdot 8$? ¿Y $9 \cdot 6$?
+3. ¿Qué operación es la contraria de multiplicar?
+4. Si algo cuesta 16 € y pagas con 20 €, ¿cuánto te devuelven?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $3 \cdot 54 = 162$ y $162 - 12 = 150$.
+2. $7 \cdot 8 = 56$ y $9 \cdot 6 = 54$.
+3. **Dividir**.
+4. $20 - 16 = 4$ €.
+
+Si la 2 te ha costado, ten las tablas a mano: en este tema el problema nunca va
+a ser la tabla, pero tropezar con ella distrae de lo que sí importa.
+:::
+
+## El problema que casi todo el mundo falla
+
+Un bate y una pelota cuestan **1,10 € en total**. El bate cuesta **1 € más que
+la pelota**.
+
+**¿Cuánto cuesta la pelota?**
+
+Casi todo el mundo responde lo mismo, y deprisa: diez céntimos. Es una respuesta
+que aparece sola, sin pensarla.
+
+Compruébala: si la pelota costara 0,10 €, el bate costaría 1,10 € —un euro más—
+y entre los dos sumarían 1,20 €. No cuadra.
+
+La respuesta correcta es que la pelota cuesta **0,05 €** y el bate **1,05 €**:
+suman 1,10 € y se diferencian en 1 € exacto.
+
+Este problema no es difícil. Lo que enseña es otra cosa: **el error no vino de
+calcular mal, vino de no leer bien**. Y por eso este tema empieza donde empieza.
+
+## 1. Las cuatro fases
+
+Resolver un problema no es adivinar qué operación hay que hacer. Es un proceso
+con cuatro fases, y la que más se salta es la primera.
+
+| Fase | Qué se hace | Pregunta que la guía |
+|---|---|---|
+| **1. Comprender** | Leer, separar datos y pregunta | ¿Qué me dan y qué me piden? |
+| **2. Planificar** | Elegir una estrategia | ¿Cómo puedo llegar de lo uno a lo otro? |
+| **3. Ejecutar** | Hacer los cálculos | ¿Estoy siguiendo mi plan? |
+| **4. Comprobar** | Revisar el resultado | ¿Tiene sentido esto? |
+
+### 1.1 La regla de la fase 1
+
+Hay una regla que ahorra la mitad de los errores del curso:
+
+> **No toques ningún número hasta que puedas decir, con tus palabras y sin mirar
+> el enunciado, qué te están preguntando.**
+
+Si no puedes, no es que seas malo en matemáticas: es que aún no has terminado de
+leer.
+
+Y ayuda mucho escribir por separado:
+
+- **Datos**: lo que te dan, con sus unidades.
+- **Pregunta**: lo que te piden, en una frase.
+- **Relación**: qué tienen que ver los datos entre sí.
+
+::: {.callout-note title="Vocabulario"}
+- **Dato**: cada cantidad que el enunciado te proporciona.
+- **Incógnita**: lo que hay que averiguar.
+- **Estrategia**: el camino elegido para pasar de los datos a la incógnita.
+:::
+
+### Ejemplo resuelto
+
+*En una excursión van 3 autobuses de 54 plazas cada uno y quedan 12 asientos
+libres. ¿Cuántas personas van de excursión?*
+
+**Comprender.** Datos: 3 autobuses, 54 plazas por autobús, 12 asientos libres.
+Pregunta: cuántas personas viajan. Relación: las personas son las plazas totales
+menos las que sobran.
+
+**Planificar.** Primero cuento todas las plazas; después quito las vacías.
+
+**Ejecutar.**
+
+$$3 \cdot 54 = 162 \ \text{plazas} \qquad 162 - 12 = 150 \ \text{personas}$$
+
+**Comprobar.** 150 personas ocupan 150 asientos, y si hay 162 en total sobran
+12. Coincide con el enunciado.
+
+### Ejercicios
+
+1. ● Nombra las cuatro fases de la resolución de un problema.
+2. ● ¿Cuál es la fase que más se salta y por qué es un error?
+3. ●● Separa datos, pregunta y relación: «Un cine tiene 18 filas de 24 butacas. Si se han vendido 380 entradas, ¿cuántas butacas quedan libres?»
+4. ●●● Resuelve el problema anterior aplicando las cuatro fases por escrito.
+
+## 2. Seis estrategias
+
+En la fase 2 hay que elegir un camino. Estas seis cubren casi todo lo de este
+curso:
+
+| Estrategia | Va bien cuando… | Ejemplo típico |
+|---|---|---|
+| **Hacer un dibujo o esquema** | Hay posiciones, recorridos o repartos | «¿Cuántos postes hay en 100 m si van cada 5 m?» |
+| **Organizar en una tabla** | Hay varios casos o dos magnitudes que se relacionan | Precios según cantidad |
+| **Empezar por el final** | Sabes cómo acaba y no cómo empieza | «Pensé un número, lo dupliqué, le resté 3 y salió 17» |
+| **Ensayo y error organizado** | Puedes probar valores y ajustar | Repartos con condiciones |
+| **Simplificar el problema** | Los números son grandes o hay muchos casos | Probar primero con 3 en vez de con 300 |
+| **Buscar un patrón** | Hay una secuencia que se repite | Series de figuras o de números |
+
+Dos advertencias sobre la lista:
+
+- **Ensayo y error organizado** no es probar al azar. Es probar, ver si te has
+  pasado o te has quedado corto, y **usar esa información** para el siguiente
+  intento.
+- **Simplificar el problema** es la estrategia más infravalorada. Si no sabes
+  hacerlo con 300 personas, hazlo con 3: casi siempre el método es el mismo y
+  con 3 se ve.
+
+### Ejemplo resuelto
+
+*Pienso un número, lo multiplico por 3, le sumo 4 y obtengo 25. ¿Qué número
+pensé?*
+
+Aquí conviene **empezar por el final** y deshacer cada paso con su operación
+contraria:
+
+| Paso hacia delante | Paso hacia atrás |
+|---|---|
+| Sumé 4 → 25 | $25 - 4 = 21$ |
+| Multipliqué por 3 → 21 | $21 : 3 = 7$ |
+
+El número era **7**.
+
+Comprobación, que es la fase 4: $7 \cdot 3 = 21$, y $21 + 4 = 25$. Correcto.
+
+### Ejemplo a medias
+
+*A lo largo de una valla recta de 100 m se colocan postes cada 5 m, uno en cada
+extremo. ¿Cuántos postes hacen falta?*
+
+Haz un **dibujo** con una valla más corta, de 20 m:
+
+```
+|----|----|----|----|
+0    5   10   15   20
+```
+
+Cuenta los postes del dibujo: \_\_\_\_\_\_. Cuenta los huecos: \_\_\_\_\_\_.
+
+¿Qué relación hay entre postes y huecos? Aplícala a los 100 m.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Buscar «la palabra clave» del enunciado para decidir la operación: que si pone
+«en total» es sumar, que si pone «menos» es restar.
+
+**No funciona.** Fíjate: *«Ana tiene 5 € menos que Luis, que tiene 12 €»* lleva
+la palabra «menos» y se resuelve restando. Pero *«Ana tiene 5 € menos que Luis y
+Ana tiene 12 €»* también lleva «menos» y se resuelve **sumando**.
+
+La operación la decide **entender la situación**, no cazar palabras.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué estrategia usarías para «pensé un número, lo dividí entre 2 y le sumé 6, y salió 10»?
+2. ●● Resuelve ese problema y comprueba el resultado.
+3. ●● Termina el problema de los postes y di cuántos hacen falta en los 100 m.
+4. ●● ¿Por qué «ensayo y error organizado» no es lo mismo que probar al azar?
+5. ●●● Un problema habla de 480 alumnos repartidos en grupos. Explica cómo usarías la estrategia de simplificar.
+
+## 3. La jerarquía de las operaciones
+
+En la fase 3 hay que calcular, y aquí aparece la primera regla estricta del
+curso. Cuando en una expresión hay varias operaciones, **no se hacen de
+izquierda a derecha sin más**: hay un orden.
+
+| Orden | Qué se hace |
+|---|---|
+| **1.º** | Los **paréntesis**, de dentro hacia fuera |
+| **2.º** | Las **potencias** y raíces |
+| **3.º** | Las **multiplicaciones y divisiones**, de izquierda a derecha |
+| **4.º** | Las **sumas y restas**, de izquierda a derecha |
+
+Esto no es un capricho. Es un acuerdo para que $3 + 4 \cdot 5$ signifique lo
+mismo en todas partes. Sin él, la misma expresión valdría 23 para unos y 35 para
+otros.
+
+### Ejemplo resuelto
+
+*Calcula $3 + 4 \cdot 5$.*
+
+Multiplicación antes que suma:
+
+$$3 + 4 \cdot 5 = 3 + 20 = 23$$
+
+*¿Y si quisiera que diera 35?* Entonces habría que escribirlo con paréntesis:
+
+$$(3 + 4) \cdot 5 = 7 \cdot 5 = 35$$
+
+Los paréntesis existen precisamente para eso: cambiar el orden por defecto.
+
+### Ejemplo resuelto
+
+*Calcula $100 - [20 + 3 \cdot (8 - 5)]$.*
+
+De dentro hacia fuera:
+
+$$100 - [20 + 3 \cdot (8-5)] = 100 - [20 + 3 \cdot 3] = 100 - [20 + 9]
+= 100 - 29 = 71$$
+
+Fíjate en el orden dentro del corchete: primero el paréntesis, luego la
+multiplicación, y solo al final la suma.
+
+### Ejemplo a medias
+
+*Calcula $2 + 3 \cdot (7 - 5)^2$.*
+
+$$2 + 3 \cdot (7-5)^2 = 2 + 3 \cdot 2^2 = 2 + 3 \cdot \underline{\phantom{4}}
+= 2 + \underline{\phantom{12}} = \underline{\phantom{14}}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que la multiplicación va siempre antes que la división, o la suma antes
+que la resta, porque en la regla se nombran en ese orden.
+
+**Están al mismo nivel** y se resuelven **de izquierda a derecha**:
+
+$$20 : 5 \cdot 2 = 4 \cdot 2 = 8 \qquad \text{(no } 20 : 10 = 2)$$
+
+Multiplicar y dividir empatan; sumar y restar empatan. En un empate manda el
+orden de lectura.
+:::
+
+### Ejercicios
+
+1. ● Calcula: $5 + 2 \cdot 3$ y $(5 + 2) \cdot 3$.
+2. ● Calcula: $20 - 3 \cdot 4 + 2$.
+3. ●● Calcula: $12 : 4 \cdot 3$ y $12 : (4 \cdot 3)$.
+4. ●● Calcula: $50 - [12 + 2 \cdot (9 - 4)]$.
+5. ●●● Coloca paréntesis en $8 + 4 \cdot 2 - 6$ para que el resultado sea 18.
+
+## 4. Calcular con cabeza
+
+Las propiedades de las operaciones no son teoría que se aprende y se olvida: son
+atajos para calcular más rápido y con menos errores.
+
+| Propiedad | Qué dice | Para qué sirve |
+|---|---|---|
+| **Conmutativa** | El orden no altera suma ni producto | Reordenar para que salga redondo |
+| **Asociativa** | Se pueden agrupar como convenga | Juntar los que dan decenas |
+| **Distributiva** | $a \cdot (b + c) = a\cdot b + a \cdot c$ | Descomponer un factor difícil |
+
+### 4.1 Cuatro atajos que funcionan
+
+| Truco | Ejemplo |
+|---|---|
+| **Redondear y compensar** | $47 + 28 = 47 + 30 - 2 = 75$ |
+| **Descomponer un factor** | $25 \cdot 16 = 25 \cdot 4 \cdot 4 = 100 \cdot 4 = 400$ |
+| **Usar la distributiva** | $7 \cdot 102 = 7 \cdot 100 + 7 \cdot 2 = 714$ |
+| **Buscar parejas redondas** | $8 + 17 + 2 + 3 = (8+2) + (17+3) = 30$ |
+
+El de las parejas usa las dos primeras propiedades a la vez: se reordena
+(conmutativa) y se agrupa (asociativa) para que salgan decenas.
+
+### Ejemplo resuelto
+
+*Calcula mentalmente $998 + 457$.*
+
+998 está muy cerca de 1 000, así que sumo 1 000 y luego devuelvo los 2 de más:
+
+$$998 + 457 = 1\,000 + 457 - 2 = 1\,457 - 2 = 1\,455$$
+
+Mucho más fácil que llevarse las cuentas de tres columnas.
+
+### Ejercicios
+
+1. ● Calcula mentalmente: $56 + 29$.
+2. ● Calcula mentalmente: $25 \cdot 8$.
+3. ●● Calcula mentalmente usando la distributiva: $6 \cdot 205$.
+4. ●● Calcula mentalmente agrupando: $14 + 9 + 6 + 11$.
+5. ●●● Explica qué propiedad usas en cada paso de $4 \cdot 27 \cdot 25$.
+
+## 5. Comprobar: la fase que nadie hace
+
+La fase 4 es la que separa un resultado de una respuesta. Y hay tres maneras de
+comprobar, de menos a más trabajo.
+
+### 5.1 Estimar antes de calcular
+
+Antes de operar, redondea y calcula de cabeza el resultado **aproximado**. Así,
+cuando obtengas el exacto, sabrás si está en el sitio.
+
+$$312 \cdot 48 \approx 300 \cdot 50 = 15\,000$$
+
+Si al hacer la cuenta exacta te sale 1 497 o 149 760, sabes sin mirar nada más
+que te has equivocado en algún cero. (El resultado exacto es 14 976.)
+
+### 5.2 Comprobar el orden de magnitud
+
+Pregúntate cuántas cifras debería tener la respuesta. Un problema sobre el
+número de alumnos de un instituto no puede dar 4 000 000 ni 0,7.
+
+### 5.3 Volver al enunciado
+
+La más importante, y la que hace falta en el problema del bate: **coge tu
+respuesta y compruébala contra lo que dice el enunciado**, no contra tu propio
+cálculo.
+
+Si el enunciado dice dos cosas, tu respuesta tiene que cumplir **las dos**. La
+respuesta «diez céntimos» cumplía una —el bate cuesta un euro más— pero no la
+otra —suman 1,10—.
+
+::: {.callout-tip title="Recuerda"}
+Comprobar **no** es repetir la misma cuenta. Si la repites igual, es muy
+probable que repitas el mismo error.
+
+Comprobar es hacer algo **distinto**: estimar, deshacer la operación al revés, o
+sustituir el resultado en el enunciado.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: en el problema del cine del ejercicio, ¿qué habría pasado si
+alguien hubiera calculado $18 \cdot 24 - 380$ escribiéndolo como
+$18 \cdot (24 - 380)$? Estima el resultado y di por qué se vería enseguida que
+está mal.
+:::
+
+### Ejemplo resuelto
+
+*Un alumno resuelve «¿cuántos minutos hay en 3 horas y media?» y responde 210.
+Comprueba si es correcto.*
+
+**Estimación**: una hora son 60 minutos, así que tres horas y pico serán algo
+más de 180. Doscientos y pico encaja.
+
+**Al revés**: si 210 minutos son la respuesta, dividimos entre 60 para volver a
+horas: $210 : 60 = 3{,}5$ horas, que es tres horas y media.
+
+Las dos comprobaciones dan lo mismo. La respuesta es correcta.
+
+### Ejercicios
+
+1. ● Estima sin calcular: $198 \cdot 21$.
+2. ●● Un alumno dice que $47 \cdot 62 = 291$. Sin hacer la cuenta, explica por qué está mal.
+3. ●● ¿Por qué comprobar repitiendo la misma operación no sirve de mucho?
+4. ●●● Resuelve el problema del bate y la pelota del principio, y comprueba tu respuesta contra **las dos** condiciones del enunciado.
+
+## 6. Cuando te atascas
+
+El currículo de esta materia incluye expresamente las actitudes, y con razón:
+buena parte de lo que impide resolver un problema no es no saber, es
+bloquearse.
+
+### 6.1 Un atasco no es un veredicto
+
+Que un problema no salga a la primera es **lo normal**, incluso para quien se
+dedica a las matemáticas. Lo que distingue a quien acaba resolviéndolo no es que
+lo vea antes, es que **sigue probando cosas**.
+
+Y hay algo que conviene saber: **la sensación de atasco no significa que te
+falte capacidad**. Significa que todavía no has encontrado el camino, que es
+una situación distinta y temporal.
+
+### 6.2 Cinco cosas que hacer con un problema atascado
+
+1. **Vuelve a leer el enunciado en voz alta.** Muchísimos atascos son un dato
+   que no se había visto.
+2. **Haz un dibujo**, aunque el problema no parezca de dibujar.
+3. **Prueba con números más pequeños.** Si no sale con 300, prueba con 3.
+4. **Escribe lo que sí sabes.** A veces con tres cosas escritas aparece la
+   cuarta.
+5. **Déjalo y vuelve.** Suena a excusa y no lo es: el cerebro sigue trabajando y
+   es habitual ver la solución al volver.
+
+### 6.3 El error, como información
+
+Un error bien mirado dice **dónde** está el fallo, y eso es información que un
+acierto no da.
+
+Por eso, cuando corrijas un ejercicio mal, no basta con apuntar el resultado
+bueno. Merece la pena escribir una línea más: **qué hice y en qué punto se
+torció**. Esa línea es lo que evita repetirlo.
+
+::: {.callout-tip title="Recuerda"}
+Hay dos formas de tener un ejercicio bien: haberlo entendido, o haber acertado
+la operación por casualidad. Solo la primera sirve para el siguiente.
+
+Y hay dos formas de tenerlo mal: no saber por dónde empezar, o haber fallado en
+un paso concreto que puedes localizar. La segunda está mucho más cerca de
+saberlo de lo que parece.
+:::
+
+### Ejercicios
+
+1. ● Nombra tres cosas que puedes hacer cuando un problema no te sale.
+2. ●● ¿Por qué se dice que un error da información que un acierto no da?
+3. ●●● Coge un ejercicio que hayas tenido mal esta semana, localiza el paso exacto donde se torció y escríbelo en una frase.
+
+## Resumen visual
+
+**Las cuatro fases**
+
+Comprender → Planificar → Ejecutar → **Comprobar**
+
+Y la regla de oro: no tocar un número hasta poder decir con tus palabras qué se
+pregunta.
+
+**Estrategias**
+
+Dibujo · tabla · empezar por el final · ensayo y error organizado · simplificar ·
+buscar un patrón
+
+**Jerarquía de operaciones**
+
+| Orden | |
+|---|---|
+| 1.º | Paréntesis, de dentro hacia fuera |
+| 2.º | Potencias y raíces |
+| 3.º | Multiplicaciones y divisiones, **de izquierda a derecha** |
+| 4.º | Sumas y restas, **de izquierda a derecha** |
+
+$$3 + 4 \cdot 5 = 23 \qquad (3+4) \cdot 5 = 35$$
+
+**Comprobar**
+
+Estimar antes · mirar el orden de magnitud · volver al enunciado
+
+Y comprobar nunca es repetir la misma cuenta.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La mitad de los errores vienen de la fase 1: no haber terminado de leer.
+2. Cazar palabras clave para elegir la operación no funciona; entender la situación, sí.
+3. La jerarquía es un acuerdo: multiplicar y dividir empatan, y en un empate manda la izquierda.
+4. Estimar antes de calcular te dice si el resultado exacto está en su sitio.
+5. Atascarse es normal y no mide tu capacidad; un error localizado es información útil.
+:::
+
+## Autoevaluación
+
+1. Nombra las cuatro fases de la resolución de un problema y di qué se hace en cada una.
+2. Explica la regla que hay que cumplir antes de empezar a calcular.
+3. **Verdadero o falso, justificando:** «Si el enunciado dice "en total", hay que sumar».
+4. Calcula: $6 + 5 \cdot 4$ y $(6 + 5) \cdot 4$.
+5. Calcula: $30 : 6 \cdot 5$ y $30 : (6 \cdot 5)$.
+6. Calcula: $80 - [15 + 4 \cdot (7 - 4)]$.
+7. **Encuentra el error.** Un alumno escribe: $10 - 2 \cdot 3 = 8 \cdot 3 = 24$. ¿Dónde falla?
+8. Calcula mentalmente $497 + 268$ y explica el atajo que has usado.
+9. Estima $412 \cdot 19$ sin hacer la cuenta exacta, y di entre qué valores debería estar el resultado.
+10. Resuelve: pienso un número, lo multiplico por 4, le resto 5 y obtengo 27. ¿Qué número era? Comprueba la respuesta.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Comprender**: separar datos y pregunta. **Planificar**: elegir una estrategia. **Ejecutar**: hacer los cálculos siguiendo el plan. **Comprobar**: revisar si el resultado tiene sentido.
+
+2. No tocar ningún número hasta poder decir, con tus propias palabras y sin mirar el enunciado, qué te están preguntando.
+
+3. **Falso.** Las palabras del enunciado no determinan la operación. «Ana tiene 5 € menos que Luis, que tiene 12 €» se resuelve restando, pero «Ana tiene 5 € menos que Luis y Ana tiene 12 €» lleva la misma palabra y se resuelve sumando. Lo que decide es entender la situación.
+
+4. $6 + 5 \cdot 4 = 6 + 20 = 26$. $(6+5) \cdot 4 = 11 \cdot 4 = 44$.
+
+5. $30 : 6 \cdot 5 = 5 \cdot 5 = 25$. $30 : (6 \cdot 5) = 30 : 30 = 1$.
+
+6. $80 - [15 + 4 \cdot 3] = 80 - [15 + 12] = 80 - 27 = 53$.
+
+7. Ha operado de izquierda a derecha sin respetar la jerarquía. La multiplicación va antes que la resta: $10 - 2 \cdot 3 = 10 - 6 = 4$.
+
+8. $497 + 268 = 500 + 268 - 3 = 768 - 3 = 765$. El atajo es **redondear y compensar**: subo 497 hasta 500, que es cómodo, y al final devuelvo los 3 que había añadido.
+
+9. $412 \cdot 19 \approx 400 \cdot 20 = 8\,000$. El resultado debería rondar los ocho mil, así que tiene que tener cuatro cifras. (El exacto es 7 828.)
+
+10. Empezando por el final: $27 + 5 = 32$ y $32 : 4 = 8$. El número era **8**. Comprobación: $8 \cdot 4 = 32$ y $32 - 5 = 27$. Correcto.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar las cuatro fases | | | |
+| Elegir una estrategia | | | |
+| Respetar la jerarquía | | | |
+| Calcular mentalmente con atajos | | | |
+| Estimar y comprobar | | | |
+:::
+
+## Para ampliar
+
+- **Cálculo mental — Proyecto Descartes (RED Descartes)** — Colección de escenas interactivas para practicar las estrategias del apartado 4 con dificultad graduada. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Olimpiada Matemática — Federación Española de Sociedades de Profesores de Matemáticas** — Problemas de concurso de años anteriores, muchos resolubles con las estrategias de este tema y sin fórmulas nuevas. <https://www.fespm.es/>

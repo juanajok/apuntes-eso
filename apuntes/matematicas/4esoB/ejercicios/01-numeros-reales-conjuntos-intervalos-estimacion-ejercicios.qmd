@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Números reales: conjuntos, intervalos y estimación"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/01-numeros-reales-conjuntos-intervalos-estimacion.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/01-numeros-reales-conjuntos-intervalos-estimacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Reformular de forma verbal y gráfica problemas matemáticos, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+números, intervalos y contextos de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-numeros-reales-conjuntos-intervalos-estimacion-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Conjuntos numéricos
+
+1. ● Clasifica: $-12$, $\dfrac{7}{4}$, $0$.
+2. ● Clasifica: $\sqrt{16}$, $\sqrt{10}$.
+3. ●● Clasifica: $5{,}3\overline{2}$, $-\sqrt{3}$.
+4. ●●● Partiendo de que un número entero es un natural o el opuesto de un natural, razona por qué todo número natural es también entero, racional y real a la vez.
+5. ● Clasifica $-\sqrt{64}$.
+6. ●● Clasifica $7{,}0$ y $-\sqrt{20}$.
+7. ●●● Propón un número que sea racional pero no entero, y otro que sea real pero no racional; justifica en cada caso por qué no pertenece a ningún conjunto más pequeño.
+
+## 2. Intervalos y semirrectas
+
+1. ● Expresa mediante un intervalo el conjunto de los números mayores que $-5$.
+2. ● Expresa mediante un intervalo el conjunto de los números menores o iguales que $8$.
+3. ●● Da la notación de intervalo que recoge los números comprendidos entre $1$ y $9$, incluyendo el $9$ pero no el $1$.
+4. ●●● Dibuja en la recta real lo que resulta de unir los intervalos $(-\infty,-3)$ y $(2,+\infty)$, e indica con palabras qué números quedan fuera de esa unión.
+5. ● Expresa mediante un intervalo el conjunto de los números mayores o iguales que $-6$ y menores que $0$.
+6. ●● Determina, en notación de intervalo, qué números quedan **excluidos** del intervalo $[-2,5]$.
+7. ●●● Compara un intervalo cerrado como $[3,7]$ con una semirrecta cerrada como $[3,+\infty)$: señala en qué se parecen sus extremos incluidos y en qué se diferencia radicalmente el resto de cada conjunto.
+
+## 3. Estimación con acotación del error
+
+1. ● Una cuerda mide entre $22$ y $26$ m de longitud. Propón un valor central razonable y acota entre qué dos valores se encuentra con certeza su longitud real.
+2. ● Los lados de un rectángulo miden entre $10$ y $12$ cm, y entre $5$ y $7$ cm. Obtén una estimación del área y acota el intervalo donde se encuentra.
+3. ●● Un grifo vierte agua a un caudal de entre $6$ y $9$ litros por minuto, durante $20$ minutos. Obtén una estimación del volumen total vertido y acota el intervalo correspondiente.
+4. ●●● Explica por qué, al sumar dos cantidades que se han estimado cada una con su propio error, el intervalo de la suma sí se obtiene sumando directamente los extremos correspondientes (a diferencia de lo que ocurre al multiplicar dos cantidades estimadas).
+5. ● Un tronco mide entre $3{,}5$ y $4{,}5$ m de longitud. Propón un valor central razonable y acota entre qué dos valores se encuentra con certeza su longitud real.
+6. ●● En un depósito entran entre $15$ y $18$ litros por minuto durante $10$ minutos, mientras que por un desagüe salen entre $2$ y $4$ litros por minuto durante esos mismos $10$ minutos. Obtén una estimación del volumen neto que queda en el depósito y acota el intervalo correspondiente.
+7. ●●● Compara los ejercicios 3 y 6: en el ejercicio 6 hay una resta de dos cantidades estimadas, no una suma. Señala si los extremos del intervalo resultante se combinan igual que en una suma, o de forma distinta, y explica por qué.
+
+## Reto final
+
+1. ●●● Retoma el número $-\sqrt{64}$ del ejercicio 5 del apartado 1. Sitúalo en la recta real e indica si pertenece al intervalo $(-\infty,-3)$ definido de forma parecida a los del apartado 2.
+2. ●●● Con los datos del ejercicio 6 del apartado 3 (el depósito con entrada y salida de agua), calcula el volumen neto usando los valores centrales del caudal de entrada y del de salida, y comprueba que ese valor cae dentro del intervalo que obtuviste en aquel ejercicio.
+3. ●●● Retoma los dos números que propusiste en el ejercicio 7 del apartado 1 (uno racional no entero, otro real no racional). Indica si cada uno de ellos podría pertenecer al intervalo $(0,5)$, proponiendo un ejemplo concreto de cada tipo dentro de ese intervalo.
+4. ●●● Sintetiza los tres apartados: explica por qué, al dar una estimación acotada como intervalo (apartado 3), el resultado suele ser un número real que podría no tener una expresión decimal exacta (apartado 1), y por qué la notación de intervalos (apartado 2) es la herramienta adecuada para expresarlo con precisión, en lugar de dar un único valor aproximado.

@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Calor y temperatura"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/10-calor-temperatura-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La temperatura
+
+1. Mide **cómo de deprisa se mueven, por término medio, las partículas** de ese cuerpo. Cuanta más agitación, mayor temperatura.
+
+2. $15 + 273 = 288$ K. $100 + 273 = 373$ K. $-30 + 273 = 243$ K.
+
+3. $320 - 273 = 47$ ºC. $260 - 273 = -13$ ºC.
+
+4. Porque el termómetro necesita tiempo para alcanzar la misma temperatura que el agua. Si se lee nada más introducirlo, todavía está a una temperatura intermedia entre la suya propia y la del agua, así que el valor que marca no corresponde de verdad al del agua.
+
+5. Porque la escala Kelvin tiene su cero en el **cero absoluto**, la temperatura más baja que puede existir. Por debajo de 0 K no hay nada, así que no pueden existir temperaturas Kelvin negativas; si aparece una, es que hay un error en el cálculo.
+
+6. $253 - 273 = -20$ ºC. Comparándolo con la tabla del apunte, está bastante por debajo de la congelación del agua (0 ºC), así que sí es una temperatura razonable para un congelador, que necesita mantener los alimentos varios grados por debajo de 0 ºC.
+
+## Soluciones — 2. El calor
+
+7. Se mide en **julios (J)**, que es la unidad de energía. No es la misma unidad que la temperatura, que se mide en ºC o en K.
+
+8. Siempre fluye **del cuerpo más caliente al más frío**, nunca al revés por sí solo.
+
+9. El hielo, al estar más frío, va **recibiendo** calor del agua y su temperatura sube hasta que se funde del todo. El agua, al estar más caliente, va **cediendo** calor y su temperatura baja. El proceso continúa hasta que ambos alcanzan la misma temperatura: el equilibrio térmico.
+
+10. La **piscina**, porque aunque tenga menos temperatura que el té, contiene muchísima más cantidad de agua y por tanto muchísimas más partículas capaces de almacenar energía térmica. La temperatura no depende de la cantidad de materia, pero la energía térmica sí.
+
+11. Las dos están realmente a la misma temperatura, pero el metal **conduce el calor mucho más deprisa** que la madera. Al tocarlo, te roba energía a gran velocidad y notas esa pérdida rápida como una sensación de frío intenso; la madera, al conducir mucho más despacio, apenas te quita calor y por eso parece menos fría, aunque el termómetro marque lo mismo en ambas.
+
+12. La primera frase es correcta porque describe bien el sentido real del calor: dentro hace más calor que fuera, así que al abrir la ventana el calor **sale** de la habitación hacia el exterior, que es justo lo que se quiere decir con "que se vaya". La segunda frase no es correcta porque el frío no es algo que "entre": lo que ocurre es que el calor de la habitación **sale** hacia el exterior, que está más frío, y esa pérdida de calor es lo que hace que notemos más fresco dentro.
+
+## Soluciones — 3. Qué hace el calor sobre la materia
+
+13. Puede hacer que **suba su temperatura**, que **cambie de estado** o que **se dilate**.
+
+14. Se reduce un poco su volumen, porque el aire de su interior se **contrae** al enfriarse: sus partículas se agitan menos y necesitan menos espacio.
+
+15. Al calentarse, las partículas del metal vibran con más energía y, en promedio, necesitan más espacio para moverse, así que el conjunto ocupa un volumen algo mayor y la barra se alarga.
+
+16. Toda esa energía se emplea en **separar las partículas de hielo** para que pasen de sólido a líquido, en vez de en acelerarlas. Como la temperatura mide la agitación de las partículas y no la energía que entra en sí misma, mientras dure el cambio de estado la temperatura se queda fija en 0 ºC.
+
+17. Se puede echar agua caliente sobre la tapa metálica unos segundos. El metal se dilata más que el vidrio al calentarse, así que la tapa aumenta ligeramente de tamaño y se afloja el ajuste con el bote, permitiendo abrirla con más facilidad.
+
+18. El agua, a diferencia de casi todas las sustancias, no se contrae de forma continua al enfriarse: por debajo de los 4 ºC, y sobre todo al congelarse, **se expande**, con lo que el hielo resulta menos denso que el agua líquida y flota. Por eso el hielo se queda arriba formando una capa que aísla el agua de debajo, que se mantiene líquida y permite que los peces sobrevivan durante el invierno.
+
+## Soluciones — 4. Cómo viaja el calor
+
+19. La **radiación**, porque es la única que no necesita materia para propagarse.
+
+20. **Conductores**: hierro, plata. **Aislantes**: vidrio, corcho.
+
+21. **Conducción**: el calor viaja de partícula a partícula a través del metal del pincho, desde el extremo en la brasa hasta el extremo que sujetas con la mano.
+
+22. El aire caliente de la hoguera se dilata, y al dilatarse su masa no cambia pero su volumen sí aumenta, con lo que su densidad disminuye. Como lo menos denso flota sobre lo más denso, ese aire (con el humo arrastrado) sube, mientras el aire frío de alrededor, más denso, baja a ocupar su lugar.
+
+23. Porque el porexpán es un buen **aislante**: atrapa mucho aire quieto en su interior, que conduce muy mal el calor, y así mantiene el frío dentro de la nevera durante más tiempo. El metal, en cambio, es un buen **conductor**, así que dejaría entrar el calor del exterior con mucha facilidad y la nevera perdería el frío enseguida.
+
+24. Al eliminar el aire de la cámara se elimina la materia necesaria tanto para la **conducción** como para la **convección**, que solo pueden producirse a través de un medio material. Solo queda la **radiación**, que también transporta algo de calor pero de forma mucho más lenta, así que el conjunto pierde calor mucho más despacio y el café se mantiene caliente durante horas.
+
+## Soluciones — Reto final
+
+25. La temperatura de los dos es la misma, 25 ºC, así que ninguno está "más frío" en sentido estricto. Lo que cambia es la **rapidez con la que conducen el calor**: el metal lo conduce mucho más deprisa y roba calor a tu mano a gran velocidad, lo que se percibe como una sensación de frío más intensa que al tocar la madera, que conduce mucho más despacio.
+
+26. $180 + 273 = 453$ K. Al acercar la mano sin tocar la plancha se nota el calor por **radiación**, que es la única forma de propagación que no necesita contacto ni un medio material entre la plancha y la mano.
+
+27. El doble cristal crea una **cámara de aire** entre las dos hojas, y el aire quieto es un buen aislante, así que reduce mucho la salida de calor a través de las ventanas. Colocar el radiador en la parte baja aprovecha la **convección**: el aire que calienta se dilata, se vuelve menos denso y sube, arrastrando frío hacia abajo, con lo que se forma una corriente que reparte el calor por toda la habitación de forma natural.
+
+28. El mercurio del termómetro necesita tiempo para alcanzar la misma temperatura que el líquido en el que se introduce, es decir, para llegar al **equilibrio térmico** con él; solo entonces la lectura es fiable. Además, el termómetro funciona gracias a que el mercurio se **dilata** de forma proporcional a su temperatura, y esa dilatación tampoco es instantánea: el mercurio tarda unos segundos en expandirse hasta el nivel que corresponde a la nueva temperatura, y hasta que no lo hace del todo la lectura sigue cambiando.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">El árbol de la hominización: un tronco que se ramifica, no una línea recta</title>
+  <desc id="desc">Un eje temporal vertical con un tronco común: Australopithecus afarensis, hace 3,5 millones de años, en la base; luego Homo habilis, hace 2,3 millones de años; luego Homo erectus, hace 1,8 millones de años. En Homo erectus el tronco se bifurca en dos ramas. Una rama lleva a Homo neanderthalensis, hace 400 000 años, marcada con una cruz porque esa rama se extinguió. La otra rama lleva a Homo sapiens, hace 300 000 años, y continúa con una flecha abierta hasta la actualidad, la única rama de las dos que sigue viva hoy.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="hom4" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">El árbol de la hominización: ramas, no una línea recta</text>
+  <line x1="260" y1="380" x2="260" y2="220" stroke="#1f2933" stroke-width="2.4"/>
+  <circle cx="260" cy="340" r="6" fill="#1f2933"/>
+  <text x="276" y="345" class="et" text-anchor="start">Australopithecus afarensis</text>
+  <text x="244" y="345" class="pq" text-anchor="end">hace 3,5 Ma</text>
+  <circle cx="260" cy="280" r="6" fill="#1f2933"/>
+  <text x="276" y="285" class="et" text-anchor="start">Homo habilis</text>
+  <text x="244" y="285" class="pq" text-anchor="end">hace 2,3 Ma</text>
+  <circle cx="260" cy="220" r="6" fill="#1f2933"/>
+  <text x="276" y="225" class="et" text-anchor="start">Homo erectus</text>
+  <text x="244" y="225" class="pq" text-anchor="end">hace 1,8 Ma</text>
+  <path d="M 260 220 L 160 120" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+  <path d="M 260 220 L 380 100" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+  <circle cx="160" cy="120" r="6" fill="#c0563a"/>
+  <text x="176" y="118" class="et" text-anchor="start">Homo neanderthalensis</text>
+  <text x="176" y="136" class="pq" text-anchor="start">hace 400 000 años</text>
+  <line x1="150" y1="130" x2="170" y2="110" stroke="#c0563a" stroke-width="2.4"/>
+  <line x1="150" y1="110" x2="170" y2="130" stroke="#c0563a" stroke-width="2.4"/>
+  <text x="160" y="160" class="pq" text-anchor="middle">(extinguida)</text>
+  <circle cx="380" cy="100" r="6" fill="#4a7fb5"/>
+  <line x1="380" y1="100" x2="380" y2="50" stroke="#4a7fb5" stroke-width="2.4" marker-end="url(#hom4)"/>
+  <text x="396" y="98" class="et" text-anchor="start">Homo sapiens</text>
+  <text x="396" y="116" class="pq" text-anchor="start">hace 300 000 años</text>
+  <text x="396" y="48" class="pq" text-anchor="start">actualidad</text>
+  <text x="20" y="396" class="pq" text-anchor="start">El eje no está a escala. Lo importante es la forma: un tronco común</text>
+  <text x="20" y="414" class="pq" text-anchor="start">que se ramifica; una rama se extingue (neanderthal), otra continúa</text>
+  <text x="20" y="432" class="pq" text-anchor="start">hasta nosotros (sapiens).</text>
+</svg>

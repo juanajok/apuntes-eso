@@ -1,0 +1,67 @@
+---
+title: "Cuaderno de ejercicios — Probabilidad condicionada y números combinatorios"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 16
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/16-probabilidad-condicionada-numeros-combinatorios.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/16-probabilidad-condicionada-numeros-combinatorios-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+sucesos, tablas y contextos de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`16-probabilidad-condicionada-numeros-combinatorios-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado. Este es el último cuaderno
+de la serie de Matemáticas orientadas a las enseñanzas académicas de 4º
+ESO, opción B: ¡enhorabuena por llegar hasta aquí!
+:::
+
+## 1. Sucesos dependientes e independientes
+
+1. ● Tiras un dado y lanzas una moneda a la vez. Llama $A$ al suceso "el dado muestra un $3$" y $B$ a "la moneda muestra cruz". Con $P(A)=1/6$, $P(B)=1/2$ y $P(A\cap B)=1/12$, decide si $A$ y $B$ son independientes.
+2. ● Una urna guarda $4$ fichas amarillas y $6$ verdes; se sacan dos, una tras otra, sin devolver la primera. Llama $A$ a "la primera ficha sale amarilla" y $B$ a "la segunda también sale amarilla". Sin hacer ningún cálculo, razona si esperarías que $A$ y $B$ fueran independientes.
+3. ●● Retomando la urna del ejercicio anterior, obtén $P(A)$ y $P(B|A)$ (la probabilidad de que la segunda ficha sea amarilla, sabiendo que la primera ya lo fue).
+4. ●●● Multiplicando $P(A)$ por $P(B|A)$ del ejercicio anterior, obtén $P(A\cap B)$, y compáralo con el producto $P(A)\cdot P(B)$ que se usaría si los sucesos fueran independientes (toma $P(B)=4/10$).
+5. ● Tiras dos dados. Llama $A$ a "el primer dado muestra un $6$" y $B$ a "el segundo dado muestra un número par". Con $P(A)=1/6$, $P(B)=1/2$ y $P(A\cap B)=3/36$, decide si son independientes.
+6. ●● Sin usar ningún número, argumenta por qué extraer una carta de una baraja y no devolverla hace que la segunda extracción dependa de la primera.
+7. ●●● Sabiendo que la probabilidad de que ocurran dos sucesos a la vez se obtiene siempre multiplicando la probabilidad del primero por la del segundo condicionado al primero, demuestra qué queda esa expresión cuando, además, los dos sucesos resultan ser independientes entre sí.
+
+## 2. Probabilidad condicionada
+
+1. ● En un instituto de $180$ estudiantes, $100$ practican fútbol, $60$ practican baloncesto y $25$ practican ambos deportes. Construye la tabla de contingencia y obtén $P(\text{Baloncesto}|\text{Fútbol})$.
+2. ● Con los mismos datos del instituto, obtén qué probabilidad hay de que, eligiendo a alguien al azar, no resulte practicante de ninguno de los dos deportes.
+3. ●● De una baraja de $40$ cartas ($10$ copas) se sacan dos, sin devolver la primera. Describe cómo sería el diagrama de árbol del suceso "las dos son copas" y calcula su probabilidad.
+4. ●●● En una fábrica, el $55\%$ de las piezas las produce la máquina A y el resto la máquina B. El $3\%$ de las piezas de A resultan defectuosas, y el $5\%$ de las de B. Obtén la probabilidad de que una pieza elegida al azar proceda de la máquina A y además sea defectuosa.
+5. ● Con la tabla del instituto (ejercicio 1), obtén $P(\text{Fútbol}|\text{Baloncesto})$.
+6. ●● Una bolsa contiene $5$ fichas rojas y $3$ negras; se extraen dos sin reposición. Calcula la probabilidad de que la segunda ficha sea negra, sabiendo que la primera ya lo fue.
+7. ●●● En general, $P(A|B)$ no tiene por qué coincidir con $P(B|A)$. Ilustra esta idea con un ejemplo propio, distinto del que aparece en el apunte.
+
+## 3. Números combinatorios
+
+1. ● Calcula $\binom{9}{4}$.
+2. ● Calcula $\binom{12}{1}$. Razona, pensando en lo que significa, por qué ese es justamente el resultado esperable.
+3. ●● Una rifa elige $5$ números de un bombo de $40$. Obtén $\binom{40}{5}$ con la calculadora, e indica qué representa exactamente ese número dentro del sorteo.
+4. ●●● Comprueba, con $n=10$ y $k=4$, que $\binom{n}{k}=\binom{n}{n-k}$.
+5. ● Calcula $\binom{15}{2}$.
+6. ●● En un equipo de $11$ jugadores hay que elegir un grupo de $4$ para una tarea concreta, sin distinguir ningún rol dentro del grupo. ¿De cuántas formas se puede hacer?
+7. ●●● Explica, apoyándote en lo que significa $\binom{n}{k}$, por qué $\binom{n}{0}=1$ para cualquier valor de $n$.
+
+## Reto final
+
+1. ●●● Retoma la urna del apartado 1 (ejercicios 2 a 4: $4$ fichas amarillas y $6$ verdes, sin reposición). Calcula ahora $\binom{10}{2}$, el número total de parejas distintas de fichas que se podrían formar con las $10$ si se sacaran a la vez, y compara ese número con el razonamiento paso a paso que hiciste en el apartado 1.
+2. ●●● Retoma la tabla de contingencia del apartado 2 (ejercicio 1: fútbol y baloncesto). Comprueba si los sucesos "practicar fútbol" y "practicar baloncesto" son independientes, aplicando lo que aprendiste en el apartado 1.
+3. ●●● Retoma la rifa del apartado 3 (ejercicio 3: $\binom{40}{5}$ combinaciones posibles). Si compras un único boleto, ¿cuál es la probabilidad de que sea precisamente la combinación premiada? Relaciona tu respuesta con la regla de Laplace.
+4. ●●● Sintetiza los tres apartados: explica qué papel distinto juega el orden de los sucesos en cada uno de ellos: cómo importa qué ocurre primero al calcular una probabilidad condicionada (apartado 2), por qué la independencia del apartado 1 elimina esa importancia del orden temporal, y por qué, en cambio, el orden en el que se eligen los elementos no importa en absoluto al calcular un número combinatorio (apartado 3).

@@ -1,0 +1,287 @@
+---
+title: "Trigonometría: pendiente, ángulos y repaso de razones"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 10
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido de la medida"
+saberes_basicos: >
+  Deducción y aplicación de la pendiente y su relación con un ángulo en
+  situaciones sencillas. Repaso de las razones trigonométricas básicas:
+  seno, coseno y tangente. Ecuación fundamental de la trigonometría.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada estudiando patrones, propiedades y relaciones."
+    donde: "Apartado 1: investigar, con varias pendientes distintas, la conjetura de que la pendiente de una recta coincide con la tangente del ángulo que forma con el eje X."
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    donde: "Apartado 2: elegir cuál de las tres razones trigonométricas (seno, coseno o tangente), o su inversa, usar según qué lados o ángulos son conocidos."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 3: comunicar con terminología apropiada (ecuación fundamental, relación entre tangente, seno y coseno) el razonamiento para obtener una razón trigonométrica a partir de otra."
+objetivos:
+  - "Deducir y aplicar la relación entre la pendiente de una recta y el ángulo que forma con el eje X, calculando uno a partir del otro"
+  - "Calcular las razones trigonométricas (seno, coseno, tangente) de un ángulo agudo de un triángulo rectángulo, y el ángulo a partir de una razón conocida"
+  - "Aplicar la ecuación fundamental de la trigonometría y la relación entre la tangente, el seno y el coseno para obtener una razón trigonométrica a partir de otra"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/05_geometria4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las razones trigonométricas de un ángulo agudo (apartado 4.1) y de las relaciones fundamentales (apartado 4.2) en 4º ESO A. Se comprobó que las razones trigonométricas básicas, la ecuación fundamental $\\sin^2\\alpha+\\cos^2\\alpha=1$ y la relación $\\tan\\alpha=\\sin\\alpha/\\cos\\alpha$ ya se cubrieron en profundidad en 3º de ESO (tema 9), por lo que los apartados 2 y 3 de este apunte son un repaso con triángulos y valores distintos a los ya usados entonces. La fuente no desarrolla en ningún apartado la relación entre la pendiente de una recta y el ángulo que forma con el eje X (solo menciona la pendiente en el contexto, no trigonométrico, de vectores de dirección en geometría analítica), pese a que el currículo LOMLOE (contenido B.1) la exige de forma explícita; por eso el apartado 1 de este apunte es de elaboración propia en su totalidad. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Deducir y aplicar la relación entre la pendiente de una recta y el ángulo que forma con el eje X, calculando uno a partir del otro"
+    actividades: "Apartado 1 (Pendiente y ángulo), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Calcular las razones trigonométricas (seno, coseno, tangente) de un ángulo agudo de un triángulo rectángulo, y el ángulo a partir de una razón conocida"
+    actividades: "Apartado 2 (Repaso de las razones trigonométricas), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Aplicar la ecuación fundamental de la trigonometría y la relación entre la tangente, el seno y el coseno para obtener una razón trigonométrica a partir de otra"
+    actividades: "Apartado 3 (Ecuación fundamental de la trigonometría), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+dua:
+  representacion: "La misma idea de ángulo se aborda desde dos entradas distintas: la pendiente de una recta (álgebra) y el triángulo rectángulo (geometría), mostrando que ambas describen lo mismo con la tangente."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 1 conecta con la representación de rectas ya trabajada en cursos anteriores, y el apartado 2 usa un contexto de medida real (altura de un árbol) para mostrar la utilidad práctica de las razones trigonométricas."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | B · Medida y geometría |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Razones trigonométricas, ecuación fundamental y uso de las arcofunciones (tema 9, 3º ESO); pendiente de una recta (tema 7, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Deducir y aplicar** la relación entre la pendiente de una recta y el ángulo que forma con el eje X.
+2. **Calcular** las razones trigonométricas de un ángulo agudo, y el ángulo a partir de una razón.
+3. **Aplicar** la ecuación fundamental de la trigonometría para obtener una razón a partir de otra.
+
+## ¿Qué necesitas recordar?
+
+1. En un triángulo rectángulo de catetos 3 y 4 e hipotenusa 5 (tema 9, 3º ESO), calcula el seno del ángulo opuesto al cateto de 3.
+2. Calcula la pendiente de la recta que pasa por $(0,1)$ y $(1,4)$ (tema 7, 2º ESO).
+3. Con la calculadora, calcula $\arctan(1)$. ¿Qué ángulo notable es?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\sin\alpha=\dfrac{3}{5}=0{,}6$.
+2. $m=\dfrac{4-1}{1-0}=3$.
+3. $\arctan(1)=45°$.
+
+Este tema conecta esas tres ideas: las razones trigonométricas, la
+pendiente de una recta, y el uso de la calculadora para pasar de una
+razón a un ángulo (o al revés).
+:::
+
+## Una misma idea, dos caras
+
+Ya sabes calcular el seno, el coseno y la tangente de un ángulo en un
+triángulo rectángulo, y ya sabes calcular la pendiente de una recta. Lo
+que quizá no sepas todavía es que **son la misma idea**: la pendiente de
+una recta es, en realidad, la tangente del ángulo que esa recta forma con
+el eje X. Este tema lo demuestra, y de paso repasa las razones
+trigonométricas y la ecuación fundamental.
+
+## 1. Pendiente y ángulo
+
+::: {.callout-note title="Vocabulario"}
+El **ángulo de inclinación** de una recta es el ángulo $\alpha$ que forma
+con el sentido positivo del eje X. Se cumple que:
+
+$$m = \tan\alpha$$
+
+donde $m$ es la pendiente de la recta.
+:::
+
+**¿Por qué?** En la recta $y=mx+n$, toma dos puntos cuya $x$ difiera en
+$1$: al pasar de $x_0$ a $x_0+1$, la $y$ cambia en $m$ (por definición de
+pendiente). Esto forma un triángulo rectángulo con cateto adyacente $1$ y
+cateto opuesto $m$, así que:
+
+$$\tan\alpha = \frac{\text{cateto opuesto}}{\text{cateto adyacente}} = \frac{m}{1} = m$$
+
+![El triángulo apoyado sobre la recta tiene, por construcción, catetos 1 y m.](figuras/pendiente-como-tangente.svg){#fig-pendiente-tangente fig-alt="Un plano cartesiano con la recta y igual a dos x más tres, que corta al eje X en el punto −1,5. En ese punto se marca, con un arco, el ángulo alfa que la recta forma con el sentido positivo del eje X. Apoyado sobre la propia recta, entre los puntos (0, 3) y (1, 5), hay un triángulo rectángulo de catetos punteados: el cateto horizontal, de longitud 1, va de (0, 3) a (1, 3); el cateto vertical, de longitud 2, va de (1, 3) a (1, 5); la hipotenusa de ese triángulo es el propio tramo de la recta entre esos dos puntos. El cociente entre el cateto vertical y el horizontal, dos entre uno, es la pendiente de la recta, y coincide exactamente con la tangente del ángulo alfa: m es igual a la tangente de alfa, igual a dos."}
+
+### Ejemplo resuelto
+
+*Calcula el ángulo que forma con el eje X la recta $y=2x+3$.*
+
+La pendiente es $m=2$, así que $\tan\alpha=2$. Con la calculadora:
+
+$$\alpha = \arctan(2) \approx 63{,}43°$$
+
+*Ahora al revés: una rampa forma un ángulo de $15°$ con el suelo
+horizontal. Calcula su pendiente.*
+
+$$m = \tan(15°) \approx 0{,}27$$
+
+::: {.callout-tip title="Recuerda"}
+Si la pendiente es positiva, el ángulo de inclinación es agudo (entre
+$0°$ y $90°$); si es negativa, es obtuso (entre $90°$ y $180°$), porque
+la recta baja de izquierda a derecha.
+:::
+
+### Ejercicios
+
+1. ● Calcula el ángulo que forma con el eje X la recta $y=x+4$.
+2. ● Calcula el ángulo que forma con el eje X la recta $y=0{,}5x-2$.
+3. ●● Una escalera tiene una inclinación de $35°$ respecto al suelo. Calcula su pendiente ($\tan35°\approx0{,}70$).
+4. ●●● Dos rectas tienen pendientes $m_1=1$ y $m_2=-1$. Calcula el ángulo de inclinación de cada una, comprueba que $m_1\cdot m_2=-1$, e investiga (con una escuadra o GeoGebra) qué relación geométrica hay entre dos rectas cuando el producto de sus pendientes vale $-1$.
+
+### Ejemplo a medias
+
+*Calcula el ángulo que forma con el eje X la recta $y=4x-1$.*
+
+La pendiente es $m=4$, así que:
+
+$$\tan\alpha = m = \underline{\phantom{4}}$$
+
+Con la calculadora:
+
+$$\alpha = \arctan(\underline{\phantom{4}}) \approx \underline{\phantom{76}}°$$
+
+## 2. Repaso de las razones trigonométricas
+
+::: {.callout-note title="Vocabulario"}
+En un triángulo rectángulo, para un ángulo agudo $\alpha$:
+
+$$\sin\alpha=\frac{\text{opuesto}}{\text{hipotenusa}} \qquad \cos\alpha=\frac{\text{adyacente}}{\text{hipotenusa}} \qquad \tan\alpha=\frac{\text{opuesto}}{\text{adyacente}}$$
+:::
+
+### Ejemplo resuelto
+
+*En un triángulo rectángulo de catetos 7 cm y 24 cm, e hipotenusa 25 cm,
+calcula el seno, el coseno y la tangente del ángulo $\alpha$ opuesto al
+cateto de 7 cm.*
+
+Compruebo que es rectángulo: $7^2+24^2=49+576=625=25^2$. ✓
+
+$$\sin\alpha=\frac{7}{25}=0{,}28 \qquad \cos\alpha=\frac{24}{25}=0{,}96 \qquad \tan\alpha=\frac{7}{24}\approx0{,}29$$
+
+::: {.callout-tip title="Recuerda"}
+Para hallar un **ángulo** a partir de una razón conocida, se usa la razón
+inversa con la calculadora: $\sin^{-1}$ (arcoseno), $\cos^{-1}$
+(arcocoseno) o $\tan^{-1}$ (arcotangente).
+:::
+
+### Ejercicios
+
+1. ● En un triángulo rectángulo de catetos 9 cm y 12 cm e hipotenusa 15 cm, calcula el seno, el coseno y la tangente del ángulo opuesto al cateto de 9 cm.
+2. ● En un triángulo rectángulo de catetos 8 cm y 15 cm e hipotenusa 17 cm, calcula el seno, el coseno y la tangente del ángulo opuesto al cateto de 15 cm.
+3. ●● Sabiendo que $\sin\alpha=0{,}5$, calcula el ángulo $\alpha$ con la calculadora.
+4. ●●● Desde un punto situado a 20 m de la base de un árbol, el ángulo de elevación hasta la copa es de $32°$. Calcula la altura del árbol ($\tan32°\approx0{,}62$).
+
+## 3. Ecuación fundamental de la trigonometría
+
+::: {.callout-note title="Vocabulario"}
+Repaso de las dos relaciones fundamentales entre las razones
+trigonométricas de un mismo ángulo:
+
+$$\sin^2\alpha+\cos^2\alpha=1 \qquad\qquad \tan\alpha=\frac{\sin\alpha}{\cos\alpha}$$
+:::
+
+### Ejemplo resuelto
+
+*Sabiendo que $\tan\alpha=0{,}75$ y que $\alpha$ es un ángulo agudo,
+calcula $\sin\alpha$ y $\cos\alpha$.*
+
+De $\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}$ despejo $\sin\alpha=0{,}75\cos\alpha$.
+Sustituyo en la ecuación fundamental:
+
+$$(0{,}75\cos\alpha)^2+\cos^2\alpha=1$$
+
+$$0{,}5625\cos^2\alpha+\cos^2\alpha=1 \ \Rightarrow\ 1{,}5625\cos^2\alpha=1 \ \Rightarrow\ \cos^2\alpha=0{,}64$$
+
+$$\cos\alpha=\sqrt{0{,}64}=0{,}8 \quad(\text{positivo, porque }\alpha\text{ es agudo})$$
+
+$$\sin\alpha=0{,}75\cdot0{,}8=0{,}6$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Al despejar $\cos\alpha=\sqrt{0{,}64}$, olvidar que la raíz cuadrada tiene
+dos soluciones ($0{,}8$ y $-0{,}8$). Como el enunciado dice que $\alpha$
+es agudo, todas sus razones trigonométricas son positivas, así que se
+descarta la solución negativa.
+:::
+
+### Ejercicios
+
+1. ● Sabiendo que $\cos\alpha=0{,}6$, calcula $\sin\alpha$ y $\tan\alpha$.
+2. ● Sabiendo que $\sin\alpha=0{,}28$, calcula $\cos\alpha$ y $\tan\alpha$ (pista: es el ángulo del apartado 2).
+3. ●● Sabiendo que $\sin\alpha=0{,}6$ y que $\alpha$ es agudo, calcula $\cos\alpha$ con la ecuación fundamental, y comprueba que $\tan\alpha=0{,}75$.
+4. ●●● Sabiendo que $\tan\alpha=1$ y que $\alpha$ es agudo, calcula $\sin\alpha$ y $\cos\alpha$ sin usar la calculadora para el ángulo (pista: si $\tan\alpha=1$, entonces $\sin\alpha=\cos\alpha$; combínalo con la ecuación fundamental). ¿Qué ángulo del apartado 1 tiene también pendiente 1?
+
+## Resumen visual
+
+**Pendiente y ángulo**: $m=\tan\alpha$, tanto para pasar de pendiente a ángulo (con $\arctan$) como de ángulo a pendiente (con $\tan$).
+
+**Razones trigonométricas**: elegir seno, coseno o tangente según los lados conocidos; usar la razón inversa para hallar un ángulo.
+
+**Ecuación fundamental**: $\sin^2\alpha+\cos^2\alpha=1$ y $\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}$ permiten calcular cualquier razón a partir de otra.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La pendiente de una recta es igual a la tangente del ángulo que forma con el eje X: $m=\tan\alpha$.
+2. Seno, coseno y tangente relacionan los catetos y la hipotenusa de un triángulo rectángulo con un ángulo agudo.
+3. Para hallar un ángulo a partir de una razón, se usa la razón inversa ($\sin^{-1}$, $\cos^{-1}$, $\tan^{-1}$) con la calculadora.
+4. La ecuación fundamental es $\sin^2\alpha+\cos^2\alpha=1$.
+5. La tangente es el cociente entre el seno y el coseno: $\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}$.
+:::
+
+## Autoevaluación
+
+1. Calcula el ángulo que forma con el eje X la recta $y=3x-2$.
+2. Calcula la pendiente de una recta que forma un ángulo de $50°$ con el eje X ($\tan50°\approx1{,}19$).
+3. En un triángulo rectángulo de catetos 5 cm y 12 cm e hipotenusa 13 cm, calcula el seno, el coseno y la tangente del ángulo opuesto al cateto de 5 cm.
+4. Sabiendo que $\cos\alpha=0{,}96$, calcula el ángulo $\alpha$ con la calculadora.
+5. Sabiendo que $\sin\alpha=0{,}8$, calcula $\cos\alpha$ y $\tan\alpha$.
+6. Sabiendo que $\tan\alpha=0{,}75$, comprueba (sin repetir todo el cálculo del ejemplo resuelto) que $\sin\alpha=0{,}6$ y $\cos\alpha=0{,}8$ cumplen $\tan\alpha=\sin\alpha/\cos\alpha$.
+7. Dos rectas tienen pendientes $m_1=2$ y $m_2=-0{,}5$. Comprueba si $m_1\cdot m_2=-1$.
+8. **Verdadero o falso, justificando:** «Toda recta con pendiente negativa forma un ángulo agudo con el eje X».
+9. **Encuentra el error.** Un alumno sabe que $\sin\alpha=0{,}6$ y calcula $\cos\alpha=\sqrt{1-0{,}6^2}=\sqrt{0{,}64}=\pm0{,}8$, y da como respuesta final "$\cos\alpha=0{,}8$ o $\cos\alpha=-0{,}8$", sin más explicación, aunque el enunciado dice que $\alpha$ es agudo. ¿Qué le falta a su respuesta?
+10. Explica con tus palabras por qué la pendiente de una recta y la tangente de su ángulo de inclinación son, en realidad, la misma idea.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $m=3 \Rightarrow \alpha=\arctan(3)\approx71{,}57°$.
+
+2. $m=\tan(50°)\approx1{,}19$.
+
+3. $\sin\alpha=\dfrac{5}{13}\approx0{,}38$; $\cos\alpha=\dfrac{12}{13}\approx0{,}92$; $\tan\alpha=\dfrac{5}{12}\approx0{,}42$.
+
+4. $\alpha=\arccos(0{,}96)\approx16{,}26°$.
+
+5. $\cos\alpha=\sqrt{1-0{,}8^2}=\sqrt{0{,}36}=0{,}6$; $\tan\alpha=\dfrac{0{,}8}{0{,}6}\approx1{,}33$.
+
+6. $\dfrac{0{,}6}{0{,}8}=0{,}75=\tan\alpha$. ✓
+
+7. $m_1\cdot m_2=2\cdot(-0{,}5)=-1$. ✓ Sí se cumple (las rectas son perpendiculares).
+
+8. **Falso.** Si la pendiente es negativa, el ángulo de inclinación es obtuso (entre $90°$ y $180°$), no agudo: la recta baja de izquierda a derecha.
+
+9. Le falta usar el dato de que $\alpha$ es agudo para descartar la solución negativa: como $\alpha$ es agudo, todas sus razones trigonométricas son positivas, así que la única respuesta válida es $\cos\alpha=0{,}8$.
+
+10. Porque la pendiente mide cuánto sube (o baja) la recta por cada unidad que avanza en horizontal, que es exactamente cateto opuesto entre cateto adyacente del triángulo que forma la recta con el eje X: eso es, por definición, la tangente del ángulo de inclinación.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Relacionar pendiente y ángulo | | | |
+| Calcular razones trigonométricas y ángulos | | | |
+| Aplicar la ecuación fundamental | | | |
+:::
+
+## Para ampliar
+
+- **Trigonometría — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre razones trigonométricas y su relación con la pendiente. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar una recta, medir su ángulo de inclinación y comprobar que coincide con $\arctan(m)$. <https://www.geogebra.org/classic>

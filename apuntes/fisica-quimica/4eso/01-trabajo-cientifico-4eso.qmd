@@ -1,0 +1,625 @@
+---
+title: "El trabajo científico en 4º ESO"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 1
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Las destrezas científicas básicas"
+saberes_basicos: >
+  Diseño del trabajo experimental y emprendimiento de proyectos de investigación:
+  estrategias en la resolución de problemas mediante el uso de la experimentación y
+  el tratamiento del error mediante la indagación, la deducción, la búsqueda de
+  evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las
+  observaciones y obteniendo conclusiones que vayan más allá de las condiciones
+  experimentales para aplicarlas a nuevos escenarios. La investigación científica. La
+  medida y su error. Análisis de datos experimentales. Empleo de diversos entornos y
+  recursos de aprendizaje científico, como el laboratorio o los entornos virtuales,
+  atendiendo a las normas de uso de cada espacio. Proyecto de investigación sencillo.
+  Utilización adecuada del material de laboratorio e instrumentos de medida.
+  Aplicación responsable de las normas de seguridad en el laboratorio. Uso del
+  lenguaje científico: sistemas de unidades y sus símbolos, herramientas
+  matemáticas, magnitudes, ecuaciones dimensionales, el informe científico y la
+  expresión rigurosa de resultados. Estrategias de interpretación y producción de
+  información científica en diferentes formatos y medios. Valoración de la cultura
+  científica y del papel de científicos y científicas en los hitos históricos y
+  actuales de la física y la química.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos científicos a partir de situaciones tanto observadas en el mundo natural como planteadas a través de enunciados con información textual, gráfica o numérica."
+    donde: "Apartado 1: identificar variables y describir un fenómeno a partir de una pregunta planteada, sin guion previo. También apartado 6: distinguir información científica fiable de la que no lo es a partir de un enunciado periodístico."
+  - codigo: "2.2"
+    texto: "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+    donde: "Apartado 1 (formular una hipótesis con una predicción comprobable) y apartado 5 (el proyecto de investigación completo, de la pregunta al informe): predecir y comprobar de forma razonada."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 2 y 3: expresión correcta del error de una medida y comprobación de la coherencia dimensional de una ecuación física."
+  - codigo: "3.3"
+    texto: "Aplicar con rigor las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado por las instalaciones."
+    donde: "Apartado 4: normas de seguridad del laboratorio en 4º ESO, interpretación del etiquetado y gestión de residuos ante escenarios no guiados."
+objetivos:
+  - "Diseñar un experimento controlado sin guion previo, identificando variables e hipótesis"
+  - "Calcular el error absoluto y relativo de una medida y expresar el resultado correctamente"
+  - "Comprobar la coherencia dimensional de una ecuación física"
+  - "Aplicar las normas de seguridad del laboratorio y gestionar correctamente los residuos"
+  - "Elaborar un informe científico completo a partir de datos propios"
+  - "Evaluar la fiabilidad de una noticia de divulgación científica"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/MetodoCientifico4.pdf, 4-eso/NormasLab.pdf, 4-eso/TrabajoGen.pdf y 4-eso/TrabajoEjem.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 4º ESO, del nivel de exigencia en el diseño de experimentos y de la estructura típica de un informe científico. Contenido, ejemplos, escenarios y actividades de este apunte son de elaboración propia."
+  - id: fisquiweb
+    documento: "4-eso/CifrasErrores.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del enfoque habitual para presentar el error absoluto y el error relativo en 4º ESO. Los datos, ejemplos numéricos y ejercicios de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Diseñar un experimento controlado sin guion previo, identificando variables e hipótesis"
+    actividades: "Apartado 1 (Diseñar una investigación sin guion), ejercicios de esa sección"
+    criterio: "2.1, 2.2"
+  - objetivo: "Calcular el error absoluto y relativo de una medida y expresar el resultado correctamente"
+    actividades: "Apartado 2 (El error de una medida), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Comprobar la coherencia dimensional de una ecuación física"
+    actividades: "Apartado 3 (Ecuaciones dimensionales), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Aplicar las normas de seguridad del laboratorio y gestionar correctamente los residuos"
+    actividades: "Apartado 4 (El laboratorio en 4º: seguridad y residuos), ejercicios de esa sección"
+    criterio: "3.3"
+  - objetivo: "Elaborar un informe científico completo a partir de datos propios"
+    actividades: "Apartado 5 (Del dato al informe), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+  - objetivo: "Evaluar la fiabilidad de una noticia de divulgación científica"
+    actividades: "Apartado 6 (Leer ciencia con criterio), ejercicios de esa sección"
+    criterio: "2.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un anuncio que no resistió la repetición\") ancla el tema en un caso histórico real antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | A · Las destrezas científicas básicas |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Método científico, magnitudes, notación científica, cifras significativas y normas básicas del laboratorio (FyQ 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Diseñar** un experimento controlado sin guion previo.
+2. **Calcular** el error absoluto y relativo de una medida.
+3. **Comprobar** si una ecuación física es dimensionalmente coherente.
+4. **Aplicar** las normas de seguridad y gestionar los residuos del laboratorio.
+5. **Elaborar** un informe científico completo.
+6. **Evaluar** la fiabilidad de una noticia de divulgación científica.
+
+## ¿Qué necesitas recordar?
+
+1. De 3º ESO: ¿qué significa que una hipótesis sea **falsable**?
+2. De 3º ESO: escribe en notación científica 0,000045.
+3. De 3º ESO: ¿con cuántas cifras significativas se escribe 2,50 · 10²?
+4. ¿Qué norma de seguridad recuerdas sobre cómo se diluye un ácido en el laboratorio?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Que se pueda imaginar un resultado experimental que la refute. No basta con que suene técnica.
+2. $4{,}5 \cdot 10^{-5}$.
+3. Tres: el 2, el 5 y el 0 final, porque en notación científica los ceros ya no son ambiguos.
+4. El ácido se añade sobre el agua, nunca al revés, porque así el calor liberado lo absorbe la mayor cantidad de líquido sin llegar a hervir.
+:::
+
+## Un anuncio que no resistió la repetición
+
+En marzo de 1989, los químicos Martin Fleischmann y Stanley Pons anunciaron en
+una rueda de prensa haber logrado fusión nuclear **fría**, en un simple
+recipiente de electrólisis a temperatura ambiente: una fuente de energía limpia
+y casi ilimitada, según decían.
+
+La noticia dio la vuelta al mundo antes de que nadie pudiera revisarla. Y ahí
+estuvo el problema: el anuncio no venía con un informe con detalle suficiente
+para repetir el experimento. Decenas de laboratorios lo intentaron en las
+semanas siguientes; casi ninguno lo consiguió, y en pocos meses la fusión fría
+quedó descartada por falta de pruebas sólidas.
+
+No hizo falta refutar la física: bastó con que el experimento no se pudiera
+repetir. Y eso, en ciencia, equivale a no haber demostrado nada. Este tema trata
+de evitar que te pase lo mismo: diseñar bien, medir con rigor y escribirlo todo
+de forma que otra persona pueda repetirlo.
+
+## 1. Diseñar una investigación sin guion previo
+
+Ya conoces de 3º ESO las tres clases de variables: la **independiente** (la que
+cambias), la **dependiente** (la que mides) y las **controladas** (las que
+mantienes fijas). Lo nuevo en 4º es que **nadie te va a dar los pasos**: a partir
+de una pregunta, tienes que decidir tú el diseño entero.
+
+Eso implica cuatro decisiones, en este orden:
+
+1. **Formular una hipótesis con una predicción comprobable.** No basta con «sí
+   influye» o «no influye»: hay que decir *en qué sentido*. Por ejemplo, «a mayor
+   superficie, mayor tiempo de caída», no solo «el tamaño importa».
+2. **Elegir el método**: ¿se puede comprobar experimentando, o hace falta un
+   razonamiento deductivo a partir de leyes ya conocidas?
+3. **Decidir cuántas veces se repite la medida.** Una sola medida no distingue un
+   resultado real de un despiste; repetir permite además estimar el error, como
+   verás en el apartado 2.
+4. **Decidir con qué se compara.** Sin una referencia —un grupo de control, una
+   medida inicial, un valor teórico— el resultado no dice nada por sí solo.
+
+### Ejemplo resuelto
+
+*Diseña una investigación para responder: ¿influye el tamaño de las aspas de un
+mini-molinillo de papel en el tiempo que tarda en caer desde 2 metros?*
+
+**Hipótesis**: a mayor longitud de aspa, mayor tiempo de caída, porque una
+superficie más grande ofrece más resistencia del aire.
+
+**Variable independiente**: la longitud del aspa (por ejemplo, 4 cm, 8 cm y
+12 cm).
+
+**Variable dependiente**: el tiempo que tarda en llegar al suelo.
+
+**Variables controladas**: la altura de caída (siempre 2 m), el tipo de papel, el
+peso del molinillo y quién lo suelta (para que la técnica de soltarlo no varíe).
+
+**Método**: experimental. Se sueltan cinco molinillos de cada tamaño y se
+cronometra cada caída, para poder promediar y estimar el error.
+
+**Referencia de comparación**: se compara el tiempo medio de los tres tamaños
+entre sí.
+
+### Ejemplo a medias
+
+*Diseña una investigación para responder: ¿afecta la cantidad de sal disuelta en
+agua a la temperatura a la que hierve? Completa los huecos.*
+
+**Hipótesis**: a mayor cantidad de sal disuelta, ___________________________.
+
+**Variable independiente**: ___________________________.
+
+**Variable dependiente**: ___________________________.
+
+**Variables controladas**: el volumen de agua, el tipo de recipiente y
+___________________________.
+
+**Método**: ___________________________ (experimental o deductivo, y por qué).
+
+### Ejercicios
+
+1. ● Para el experimento del molinillo, ¿qué pasaría si en cada tirada cambiara también quién lo suelta? ¿Qué variable dejaría de estar controlada?
+2. ●● Formula una hipótesis comprobable sobre si el color de una prenda de ropa afecta a la temperatura que alcanza al sol.
+3. ●● En el ejercicio anterior, identifica las cuatro decisiones del diseño: hipótesis, variables, método y referencia de comparación.
+4. ●●● Un anuncio dice que un suplemento vitamínico «mejora el rendimiento deportivo». Diseña, con las cuatro decisiones, un experimento que lo comprobara con rigor.
+
+## 2. El error de una medida
+
+Ninguna medida es exacta. El **error absoluto** ($E_a$) mide cuánto se aleja el
+valor medido de un valor de referencia:
+
+$$E_a = |\text{valor medido} - \text{valor de referencia}|$$
+
+Y el **error relativo** ($E_r$) compara ese error con el tamaño de la medida, casi
+siempre en porcentaje:
+
+$$E_r (\%) = \frac{E_a}{\text{valor de referencia}} \cdot 100$$
+
+El error relativo es el que de verdad informa de la calidad de una medida: un
+error absoluto de 1 cm es enorme al medir un lápiz y ridículo al medir un campo de
+fútbol.
+
+Cuando repites una medida varias veces sin tener un valor de referencia externo,
+usas el **valor medio** como mejor estimación y estimas el error con la mitad del
+recorrido de los datos (la diferencia entre el mayor y el menor, dividida entre
+dos):
+
+$$\Delta x = \frac{x_{\text{máx}} - x_{\text{mín}}}{2}$$
+
+El resultado final se expresa siempre como $x \pm \Delta x$, con el error
+redondeado a **una sola cifra significativa** (dos si empieza por 1), y el valor
+medio redondeado hasta la misma posición decimal que el error.
+
+### Ejemplo resuelto
+
+*Cinco medidas de la longitud de una mesa de laboratorio dan: 120,2 cm; 120,4 cm;
+120,1 cm; 120,3 cm y 120,5 cm. Expresa el resultado.*
+
+**Valor medio**:
+
+$$\bar{x} = \frac{120{,}2 + 120{,}4 + 120{,}1 + 120{,}3 + 120{,}5}{5} = 120{,}3 \ \text{cm}$$
+
+**Error estimado**:
+
+$$\Delta x = \frac{120{,}5 - 120{,}1}{2} = 0{,}2 \ \text{cm}$$
+
+**Resultado**:
+
+$$x = (120{,}3 \pm 0{,}2) \ \text{cm}$$
+
+**Error relativo**: $\dfrac{0{,}2}{120{,}3} \cdot 100 \approx 0{,}2\ \%$. Una
+medida muy fina para una regla de laboratorio corriente.
+
+### Ejemplo a medias
+
+*Cuatro medidas del periodo de un péndulo dan: 1,98 s; 2,02 s; 1,95 s y 2,05 s.
+Completa los huecos.*
+
+$$\bar{T} = \frac{1{,}98 + 2{,}02 + 1{,}95 + 2{,}05}{4} = \underline{\phantom{2,00}} \ \text{s}$$
+
+$$\Delta T = \frac{2{,}05 - 1{,}95}{2} = \underline{\phantom{0,05}} \ \text{s}$$
+
+$$T = (\underline{\phantom{2,00}} \pm \underline{\phantom{0,05}}) \ \text{s}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar el valor medio con más decimales que el error.
+
+Si el error sale $\Delta x = 0{,}2$ cm, escribir $x = 120{,}347 \pm 0{,}2$ cm no
+es ser preciso: es contradictorio. El error dice que **ni siquiera se conoce la
+primera cifra decimal con seguridad**, así que arrastrar tres decimales más en el
+valor medio es información falsa.
+
+**Redondea siempre el error primero** (a una cifra significativa) y ajusta el
+valor medio a esa misma posición decimal.
+:::
+
+### Ejercicios
+
+1. ● Tres medidas de una masa dan 25,1 g; 25,3 g y 24,9 g. Calcula el valor medio y el error estimado.
+2. ● Con los datos del ejercicio anterior, expresa el resultado como $x \pm \Delta x$.
+3. ●● Una medida de 9,8 m/s² se compara con el valor de referencia 9,81 m/s². Calcula el error absoluto y el relativo.
+4. ●●● Dos grupos miden la misma distancia: el grupo A obtiene $(15{,}2 \pm 0{,}3)$ m y el grupo B, $(15{,}20 \pm 0{,}03)$ m. ¿Qué grupo ha medido con más precisión? Justifícalo con el error relativo.
+
+## 3. Ecuaciones dimensionales
+
+Toda magnitud física se puede escribir en función de tres dimensiones básicas:
+**masa** ($M$), **longitud** ($L$) y **tiempo** ($T$). Por ejemplo, una velocidad
+tiene dimensión $[v] = L \, T^{-1}$, porque es una longitud dividida entre un
+tiempo.
+
+Una **ecuación dimensional** comprueba si una fórmula física es coherente: los
+dos lados de la igualdad deben tener **exactamente la misma dimensión**. Es una
+herramienta para detectar errores antes de hacer un solo cálculo numérico.
+
+| Magnitud | Fórmula | Dimensión |
+|---|---|---|
+| Longitud | — | $L$ |
+| Masa | — | $M$ |
+| Tiempo | — | $T$ |
+| Velocidad | $v = e/t$ | $L \, T^{-1}$ |
+| Aceleración | $a = v/t$ | $L \, T^{-2}$ |
+| Fuerza | $F = m \cdot a$ | $M \, L \, T^{-2}$ |
+
+### Ejemplo resuelto
+
+*Comprueba que la fórmula de la energía cinética, $E_c = \dfrac{1}{2} m v^2$, es
+dimensionalmente coherente con el julio ($\text{J} = \text{kg} \cdot \text{m}^2 /
+\text{s}^2$).*
+
+El número $\dfrac{1}{2}$ no tiene dimensión, así que no cuenta.
+
+$$[m] = M \qquad [v]^2 = (L \, T^{-1})^2 = L^2 \, T^{-2}$$
+
+$$[E_c] = M \cdot L^2 \, T^{-2}$$
+
+Y eso es exactamente $\text{kg} \cdot \text{m}^2 \cdot \text{s}^{-2}$, que es el
+julio. **La fórmula es dimensionalmente correcta.**
+
+### Ejemplo a medias
+
+*Comprueba que $F = m \cdot a$ es coherente con el newton
+($\text{N} = \text{kg} \cdot \text{m} / \text{s}^2$). Completa los huecos.*
+
+$$[m] = M \qquad [a] = \underline{\phantom{L\,T^{-2}}}$$
+
+$$[F] = M \cdot \underline{\phantom{L\,T^{-2}}} = \underline{\phantom{M\,L\,T^{-2}}}$$
+
+Compáralo con la unidad del newton: $\text{kg} \cdot \text{m} \cdot
+\text{s}^{-2}$. ¿Coinciden?
+
+::: {.callout-tip title="Recuerda"}
+Una ecuación dimensionalmente correcta **no garantiza que sea numéricamente
+correcta**. El análisis dimensional no puede detectar si falta una constante sin
+dimensión, como el $2\pi$ de la fórmula del péndulo o el $\frac{1}{2}$ de la
+energía cinética: esos números son invisibles para este método. Sirve para
+**descartar** fórmulas mal construidas, no para demostrar que una fórmula es la
+correcta.
+:::
+
+### Ejercicios
+
+1. ● Escribe la dimensión de la densidad, $\rho = m/V$, sabiendo que $[V] = L^3$.
+2. ● Comprueba que la unidad de la densidad, kg/m³, es coherente con esa dimensión.
+3. ●● La presión se define como $p = F/S$. Deduce su dimensión a partir de la de la fuerza y comprueba que corresponde al pascal ($\text{Pa} = \text{N/m}^2$).
+4. ●●● Un compañero propone la fórmula $v = a \cdot t^2$ para la velocidad de un cuerpo con aceleración constante. Comprueba dimensionalmente si puede ser correcta, sabiendo que la fórmula real es $v = a \cdot t$.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: si al calcular $E_c$ del ejemplo resuelto usaras $m = (2{,}0 \pm
+0{,}1)$ kg y $v = (3{,}0 \pm 0{,}1)$ m/s, ¿con cuántas cifras significativas
+deberías dar el resultado? (Pista: piensa en el dato con menos cifras.)
+:::
+
+## 4. El laboratorio en 4º: seguridad y residuos
+
+Ya conoces de 3º ESO las normas básicas —bata y gafas, el ácido sobre el agua, los
+residuos a su contenedor—. En 4º se espera que apliques esas normas **ante una
+situación nueva**, sin que nadie te diga paso a paso qué hacer, y que sepas dónde
+buscar información fiable sobre un producto: su **ficha de datos de seguridad**
+(FDS), un documento obligatorio que acompaña a cualquier reactivo y detalla sus
+riesgos y su manejo correcto.
+
+### Ejemplo resuelto
+
+*Hay que preparar una disolución diluida a partir de ácido sulfúrico concentrado.
+Describe el procedimiento correcto y qué se hace con lo que sobra.*
+
+**Equipo de protección**: bata, gafas de seguridad y guantes resistentes a
+ácidos, porque el ácido sulfúrico concentrado es muy corrosivo.
+
+**Procedimiento**: se añade el ácido **poco a poco y sobre el agua**, nunca al
+revés, agitando con cuidado. La dilución de ácido sulfúrico desprende mucho
+calor, y hacerlo al revés puede provocar salpicaduras de ácido caliente.
+
+**Residuo sobrante**: no se devuelve al frasco original —podría contaminarlo—.
+Se neutraliza siguiendo el protocolo del centro o se deposita en el contenedor de
+residuos ácidos; nunca se vierte por el fregadero sin más.
+
+### Ejemplo a medias
+
+*Encuentras un vaso de precipitados con un líquido sin etiquetar cerca de un
+mechero encendido. Completa los huecos con la actuación correcta.*
+
+Antes de tocar nada, __________________________ (qué es lo primero que debes
+hacer con un producto sin identificar).
+
+Si hay una llama cerca y no sabes si el líquido es inflamable,
+__________________________.
+
+Debes __________________________ para saber qué es el producto, en vez de
+suponerlo u olerlo directamente.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que «gestionar residuos» es solo «no verter nada al fregadero».
+
+También es un error de gestión **mezclar dos residuos distintos en el mismo
+contenedor** «para no usar dos», o reutilizar un envase de un reactivo para
+guardar otro. Cada contenedor de residuos existe porque **mezclar sustancias
+incompatibles puede generar una reacción peligrosa**, no solo por orden.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué información debe aparecer en la ficha de datos de seguridad de un producto químico?
+2. ● Explica por qué no se debe devolver un reactivo sobrante a su frasco original.
+3. ●● Un compañero va a diluir ácido nítrico y empieza echando agua sobre el ácido «para ir más rápido». Explica qué hay de peligroso en eso.
+4. ●●● Diseña un protocolo breve (cuatro pasos) para gestionar el residuo de una práctica en la que se han mezclado una sal disuelta y un poco de aceite.
+
+## 5. Del dato al informe: el proyecto de investigación
+
+Un informe científico solo tiene valor si **otra persona podría repetir el
+experimento leyéndolo**. Estas son sus partes, con lo que debe contener cada una:
+
+| Parte | Qué contiene |
+|---|---|
+| **Título y objetivo** | Qué se quiere averiguar, en una frase |
+| **Hipótesis** | La predicción comprobable del apartado 1 |
+| **Material y método** | Qué se usó y qué se hizo, con detalle suficiente para repetirlo |
+| **Datos** | La tabla de medidas, con su error (apartado 2) |
+| **Gráfica** | Si procede, con magnitud y unidad en cada eje |
+| **Conclusión** | Si los datos confirman o refutan la hipótesis, y por qué |
+
+El requisito de «detalle suficiente para repetirlo» es exactamente lo que le
+faltó al anuncio de la fusión fría del gancho inicial.
+
+### Ejemplo resuelto
+
+*Esqueleto del informe para la investigación del molinillo del apartado 1.*
+
+**Título**: Influencia del tamaño del aspa en el tiempo de caída de un
+mini-molinillo de papel.
+
+**Objetivo**: determinar si un aspa más grande aumenta el tiempo de caída desde
+2 m.
+
+**Hipótesis**: a mayor longitud de aspa, mayor tiempo de caída.
+
+**Material y método**: molinillos de papel idéntico con aspas de 4, 8 y 12 cm;
+cronómetro; cinta métrica fijada a 2 m de altura. Cinco caídas cronometradas por
+cada tamaño, soltadas siempre por la misma persona.
+
+**Datos**: tabla con el tiempo medio y su error de cada tamaño, calculados como
+en el apartado 2.
+
+**Conclusión**: se compara el tiempo medio de los tres tamaños; si aumenta de
+forma sistemática con la longitud del aspa —más allá de lo que explica el
+error—, la hipótesis queda confirmada.
+
+### Ejemplo a medias
+
+*Esqueleto del informe para: ¿afecta el color de una prenda a la temperatura que
+alcanza al sol? Completa los huecos.*
+
+**Título**: __________________________.
+
+**Objetivo**: __________________________.
+
+**Material y método**: telas del mismo tejido en dos colores distintos,
+termómetro y __________________________.
+
+**Datos**: tabla con la temperatura alcanzada por cada color, con su error.
+
+**Conclusión**: __________________________.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 4: si en este experimento usaras un termómetro de mercurio roto,
+¿qué normas de seguridad del laboratorio tendrías que aplicar antes de seguir?
+:::
+
+### Ejercicios
+
+1. ● Ordena estas partes de un informe en el orden correcto: conclusión, hipótesis, título, datos, material y método.
+2. ●● Explica por qué un informe sin la sección de material y método no tiene valor científico, aunque los datos sean correctos.
+3. ●● Escribe la hipótesis y el objetivo de un informe sobre si el tipo de suela de una zapatilla afecta a la distancia de frenado en el suelo mojado.
+4. ●●● Redacta el informe completo (las seis partes) de una investigación sencilla que puedas hacer en casa esta semana.
+
+## 6. Leer ciencia con criterio
+
+Una noticia científica puede ser exagerada, mal interpretada o directamente
+falsa sin que el titular lo delate. Cuatro preguntas ayudan a valorarla:
+
+1. ¿Quién lo dice y dónde se ha publicado? ¿Es una fuente con revisión por pares?
+2. ¿Cuántos casos se estudiaron? ¿Había grupo de control?
+3. ¿El titular dice lo mismo que el cuerpo de la noticia?
+4. ¿Es una **relación de causa-efecto**, o solo una **correlación**?
+
+Ese último punto es la trampa más común. Dos cosas pueden variar juntas sin que
+una cause la otra: puede haber una tercera variable, oculta, que explique ambas.
+
+### Ejemplo resuelto
+
+*Titular: «Comer chocolate negro mejora la memoria, según un estudio». Analízalo.*
+
+**Fuente**: hay que comprobar si es una revista científica revisada por pares o
+solo una nota de prensa sin enlace al estudio original.
+
+**Muestra y control**: ¿cuántas personas participaron? ¿Hubo un grupo que no
+comiera chocolate, para comparar?
+
+**Correlación frente a causalidad**: es posible que las personas que comen más
+chocolate negro tengan, en conjunto, hábitos de vida distintos —más ejercicio,
+mejor dieta general— y que sea eso, y no el chocolate, lo que explique la
+diferencia en memoria. Sin un estudio bien controlado, no se puede distinguir.
+
+**Conclusión**: el titular afirma una causa; como mucho, el dato disponible
+muestra una correlación.
+
+### Ejemplo a medias
+
+*Titular: «Los alumnos que llevan mochila con ruedas sacan mejores notas».
+Completa los huecos.*
+
+**Posible variable oculta**: quizá las familias que compran mochilas con ruedas
+__________________________, y eso —no la mochila— explicaría las notas.
+
+**Pregunta sobre la muestra**: __________________________.
+
+**¿Correlación o causalidad?**: __________________________.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir correlación con causalidad.
+
+Que dos datos varíen juntos no prueba que uno cause el otro. Un ejemplo clásico:
+las ventas de helados y los ahogamientos en playas suben a la vez en verano. El
+helado no causa ahogamientos: **el calor** aumenta las dos cosas por separado.
+Antes de aceptar una causa, hay que descartar variables ocultas como esa.
+:::
+
+### Ejercicios
+
+1. ● Enumera las cuatro preguntas para valorar una noticia científica.
+2. ●● Un titular dice: «Las ciudades con más antenas de telefonía tienen menos casos de gripe». Propón una posible variable oculta que explique la correlación sin que haya causa-efecto.
+3. ●● Busca un titular de divulgación científica reciente y aplícale las cuatro preguntas.
+4. ●●● Explica, con tus palabras, por qué el criterio de falsabilidad del tema 1 de 3º ESO y el de correlación frente a causalidad de este apartado están relacionados.
+
+## Resumen visual
+
+**Diseñar sin guion**
+
+Pregunta → hipótesis comprobable → variables → método → referencia de
+comparación. Las cuatro decisiones, siempre.
+
+**El error de una medida**
+
+$$E_a = |\text{medido} - \text{referencia}| \qquad E_r (\%) = \frac{E_a}{\text{referencia}} \cdot 100$$
+
+Resultado final: $x \pm \Delta x$, con el error a una cifra significativa.
+
+**Ecuaciones dimensionales**
+
+Los dos lados de una fórmula deben tener la misma dimensión ($M$, $L$, $T$). Es
+un filtro para descartar errores, no una demostración de que la fórmula sea
+correcta.
+
+**El laboratorio**
+
+Normas de siempre, aplicadas sin guion. Ante la duda con un producto, la ficha de
+datos de seguridad.
+
+**El informe**
+
+Título, hipótesis, material y método, datos con su error, gráfica y conclusión.
+Si no se puede repetir leyéndolo, no vale.
+
+**Leer con criterio**
+
+Fuente, muestra y control, titular contra cuerpo de la noticia, y **correlación
+no es causalidad**.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Diseñar sin guion es decidir tú la hipótesis, las variables, el método y la referencia.
+2. Un resultado siempre se expresa como $x \pm \Delta x$, con el error redondeado primero.
+3. Una ecuación dimensionalmente coherente puede seguir siendo numéricamente incorrecta.
+4. Un informe sin detalle suficiente para repetirlo no ha demostrado nada, por buenos que sean los datos.
+5. Que dos cosas varíen juntas no significa que una cause la otra.
+:::
+
+## Autoevaluación
+
+1. Formula una hipótesis comprobable sobre si el tipo de suelo afecta al tiempo que tarda una canica en rodar 1 metro, e identifica sus variables.
+2. Tres medidas de un volumen dan 24,8 mL; 25,2 mL y 25,0 mL. Calcula el valor medio y el error estimado.
+3. Expresa el resultado del ejercicio anterior como $x \pm \Delta x$.
+4. Comprueba dimensionalmente si $p = \dfrac{m}{V}$ (densidad) puede tener unidades de kg/m³.
+5. **Encuentra el error.** Un alumno mide la masa de un objeto varias veces y da el resultado como $(15{,}372 \pm 0{,}4)$ g. ¿Qué falla?
+6. Explica qué información falta en un informe que solo tiene título, datos y conclusión.
+7. ¿Qué harías si encuentras un producto químico sin etiquetar en el laboratorio?
+8. **Verdadero o falso, justificando:** «Si una fórmula es dimensionalmente correcta, entonces es la fórmula correcta».
+9. Un titular dice: «Los países con más consumo de café tienen más premios Nobel». Explica por qué esto no demuestra que el café mejore la inteligencia.
+10. ¿Por qué el anuncio de la fusión fría del gancho inicial no convenció a la comunidad científica, aunque muchos laboratorios lo intentaron?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Por ejemplo: «a mayor rugosidad del suelo, menor distancia recorrida». Variable independiente: el tipo de suelo. Dependiente: la distancia recorrida (o el tiempo). Controladas: el impulso inicial, el tamaño de la canica y quién la lanza.
+
+2. Valor medio: $(24{,}8 + 25{,}2 + 25{,}0)/3 = 25{,}0$ mL. Error estimado: $(25{,}2 - 24{,}8)/2 = 0{,}2$ mL.
+
+3. $V = (25{,}0 \pm 0{,}2)$ mL.
+
+4. $[m] = M$, $[V] = L^3$, así que $[\rho] = M \, L^{-3}$, que corresponde a kg/m³. Sí es coherente.
+
+5. El error se ha redondeado a una cifra (0,4 g), pero el valor medio sigue arrastrando tres decimales que ya no significan nada. Debería darse como $(15{,}4 \pm 0{,}4)$ g.
+
+6. Falta la hipótesis (qué se predecía) y el material y método (cómo se obtuvieron los datos), sin los cuales nadie puede repetir el experimento ni saber si la conclusión está justificada.
+
+7. No tocarlo ni olerlo. Avisar al profesorado y no manipularlo hasta identificarlo, por ejemplo con su ficha de datos de seguridad si está disponible.
+
+8. **Falso.** El análisis dimensional no detecta constantes sin dimensión (como el $\frac{1}{2}$ o el $2\pi$), así que una fórmula puede ser dimensionalmente correcta y aun así estar mal, por ejemplo si le falta esa constante.
+
+9. Es una correlación, no una prueba de causa. Puede haber una variable oculta, como el nivel de inversión en investigación de esos países, que explique a la vez el consumo de café y el número de premios Nobel.
+
+10. Porque el anuncio no venía con un informe con detalle suficiente para repetir el experimento (electrodos exactos, número de repeticiones, márgenes de error), y sin esa información casi ningún laboratorio pudo reproducir el resultado.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Diseñar un experimento sin guion | | | |
+| Calcular el error absoluto y relativo | | | |
+| Comprobar la coherencia dimensional | | | |
+| Seguridad y residuos en el laboratorio | | | |
+| Elaborar un informe completo | | | |
+| Evaluar una noticia científica | | | |
+:::
+
+## Para ampliar
+
+- **Clasificación y etiquetado CLP** — Agencia Europea de Sustancias y Mezclas Químicas (ECHA). Los pictogramas y el significado de las frases H y P que aparecen en la ficha de datos de seguridad del apartado 4. <https://echa.europa.eu/es/regulations/clp/understanding-clp>
+- **Agencia SINC** — Agencia de noticias científicas sin ánimo de lucro, con acceso directo a los estudios originales que resume. Un buen sitio para practicar las cuatro preguntas del apartado 6 con noticias reales. <https://www.agenciasinc.es/>
+- **Las unidades del SI** — Oficina Internacional de Pesas y Medidas (BIPM). Referencia oficial de las magnitudes fundamentales que aparecen en el apartado 3. <https://www.bipm.org/en/measurement-units>

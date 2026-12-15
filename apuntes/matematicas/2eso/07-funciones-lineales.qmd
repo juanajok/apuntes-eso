@@ -1,0 +1,352 @@
+---
+title: "Funciones lineales"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 7
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Comprensión del concepto de función frente a otro tipo de relación entre
+  variables. Relaciones lineales: identificación y comparación de diferentes
+  modos de representación (tablas, gráficas o expresiones algebraicas).
+  Cálculo, interpretación e identificación de la pendiente de una recta y de
+  la ordenada en el origen. Representación de una recta a partir de su
+  ecuación y obtención de la ecuación algebraica de la misma a partir de su
+  gráfica.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "5.1"
+    texto: "Continuar y consolidar el establecimiento de conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 1: conecta la $k$ sin nombre del tema 13 de 1º ESO con el vocabulario formal de pendiente y ordenada en el origen, y el apartado 5 conecta los cortes con los ejes con resolver una ecuación de primer grado (tema 9, 1º ESO)."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 4: reconstruir la ecuación de una recta a partir de dos puntos es elaborar una representación algebraica a partir de datos sueltos."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 2: nombrar con precisión qué es la pendiente y qué indica su signo (creciente, decreciente, constante)."
+objetivos:
+  - "Identificar la pendiente y la ordenada en el origen en la ecuación de una recta"
+  - "Calcular la pendiente de una recta a partir de dos puntos"
+  - "Representar una recta a partir de su ecuación"
+  - "Obtener la ecuación de una recta a partir de dos puntos o de su gráfica"
+  - "Calcular los puntos de corte de una recta con los ejes"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_11_graficas.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance habitual de funciones y gráficas en 2º de ESO; se comprobó que ese capítulo repasa plano cartesiano, tablas y función lineal ya vistos en el tema 13 de 1º ESO, por lo que este apunte centra su contenido nuevo en la pendiente calculada a partir de dos puntos, la obtención de la ecuación de una recta y los cortes con los ejes, que no aparecen en esa fuente. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Identificar la pendiente y la ordenada en el origen en la ecuación de una recta"
+    actividades: "Apartado 1 (La ecuación de una recta: y = mx + n), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Calcular la pendiente de una recta a partir de dos puntos"
+    actividades: "Apartado 2 (La pendiente: qué mide y cómo se calcula), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Representar una recta a partir de su ecuación"
+    actividades: "Apartado 3 (Representar una recta a partir de su ecuación), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Obtener la ecuación de una recta a partir de dos puntos o de su gráfica"
+    actividades: "Apartado 4 (Obtener la ecuación de una recta), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Calcular los puntos de corte de una recta con los ejes"
+    actividades: "Apartado 5 (Puntos de corte con los ejes), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de valores y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho retoma la recta y=kx+n del tema 13 de 1º ESO y le pone nombre a sus dos piezas, para que el vocabulario nuevo se apoye en algo ya visto en lugar de sonar a tema distinto."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Plano cartesiano, tabla/gráfica/fórmula y proporcionalidad como recta por el origen (tema 13, 1º ESO); ecuaciones de primer grado (tema 9, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** la pendiente y la ordenada en el origen en la ecuación de una recta.
+2. **Calcular** la pendiente de una recta a partir de dos puntos.
+3. **Representar** una recta a partir de su ecuación.
+4. **Obtener** la ecuación de una recta a partir de dos puntos o de su gráfica.
+5. **Calcular** los puntos de corte de una recta con los ejes.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 13 (1º ESO): en $y=3x+5$, ¿cuánto vale $y$ cuando $x=0$?
+2. Del tema 13: ¿es $y=2x-1$ una proporcionalidad directa? ¿Por qué?
+3. Del tema 9: resuelve $0 = 2x - 6$.
+4. Si una recta pasa por $(0,0)$ y $(2,8)$, ¿cuál es su fórmula?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $y = 3\cdot0+5=5$.
+2. **No**, porque no pasa por el origen: para $x=0$, $y=-1 \neq 0$.
+3. $2x=6 \Rightarrow x=3$.
+4. $y=4x$ (el cociente $\frac{8}{2}=4$).
+
+Ese «5» de la 1 y ese «4» de la 4 son las dos piezas que este tema va a
+nombrar formalmente: **ordenada en el origen** y **pendiente**.
+:::
+
+## Ponerle nombre a lo que ya sabes
+
+En el tema 13 de 1º ESO escribiste cosas como $y = 1{,}20x + 3$ para el precio
+de un taxi, y viste que el 3 es lo que se paga con 0 km y que el número que
+multiplica a $x$ marca cuánto sube el precio por kilómetro.
+
+Esos dos números tienen nombre: el que multiplica a $x$ es la **pendiente** y
+el que se suma es la **ordenada en el origen**. Este tema formaliza ambos y
+añade dos herramientas que faltaban: calcular la pendiente a partir de dos
+puntos cualesquiera, y reconstruir la ecuación completa de una recta cuando
+solo tienes su gráfica o un par de puntos.
+
+## 1. La ecuación de una recta: $y = mx + n$
+
+Toda recta (que no sea vertical) se puede escribir como:
+
+$$y = mx + n$$
+
+- $m$ es la **pendiente**: lo que multiplica a $x$.
+- $n$ es la **ordenada en el origen**: el valor de $y$ cuando $x=0$, es decir,
+  el punto donde la recta corta al eje Y.
+
+$$y = 3x - 2 \qquad\qquad m=3 \qquad n=-2$$
+
+Se leen **directamente de la ecuación**, sin necesidad de calcular nada.
+
+::: {.callout-note title="Vocabulario"}
+- **Pendiente**: el coeficiente de $x$ en $y=mx+n$; mide la inclinación de la recta.
+- **Ordenada en el origen**: el término independiente $n$; es el valor de $y$ cuando $x=0$.
+:::
+
+![La recta $y=\frac{2}{3}x+2$: el punto donde corta al eje Y es la ordenada en el origen, y el triángulo punteado muestra cuánto sube la recta por cada unidad que avanza.](figuras/pendiente-ordenada.svg){#fig-pendiente fig-alt="Un plano cartesiano con una recta de ecuación y igual a dos tercios de x más dos. La recta corta al eje Y en el punto (0, 2), marcado con un punto y etiquetado como la ordenada en el origen, n. Desde ese punto se traza un triángulo con catetos punteados: uno horizontal que avanza tres unidades a la derecha y uno vertical que sube dos unidades, hasta volver a tocar la recta. El cociente entre lo que sube y lo que avanza, dos tercios, es la pendiente m de la recta."}
+
+### Ejercicios
+
+1. ● Indica la pendiente y la ordenada en el origen de $y=5x+3$.
+2. ● Indica la pendiente y la ordenada en el origen de $y=-2x+7$.
+3. ●● Indica la pendiente y la ordenada en el origen de $y = x - 4$ (recuerda que si no hay número visible, el coeficiente es 1).
+4. ●● ¿Cuál es la ordenada en el origen de una recta que representa una proporcionalidad directa? Justifícalo con lo que sabes del tema 13 de 1º ESO.
+
+## 2. La pendiente: qué mide y cómo se calcula
+
+La pendiente también se puede calcular a partir de **dos puntos** de la
+recta, sin conocer su ecuación:
+
+$$m = \frac{y_2-y_1}{x_2-x_1}$$
+
+Es el cociente entre lo que sube (o baja) la recta y lo que avanza
+horizontalmente entre esos dos puntos.
+
+### Ejemplo resuelto
+
+*Calcula la pendiente de la recta que pasa por $(1,3)$ y $(4,9)$.*
+
+$$m = \frac{9-3}{4-1} = \frac{6}{3} = 2$$
+
+| Signo de $m$ | Qué indica |
+|---|---|
+| $m>0$ | La función **crece** |
+| $m<0$ | La función **decrece** |
+| $m=0$ | La función es **constante** (recta horizontal) |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Invertir el orden en el numerador y el denominador, restando las $x$ arriba y
+las $y$ abajo, o mezclar el punto 1 de un par con el punto 2 del otro. Se
+evita fijando de qué punto es «1» y cuál es «2» **antes** de empezar a restar,
+y manteniendo ese orden en las dos restas.
+:::
+
+### Ejercicios
+
+1. ● Calcula la pendiente de la recta que pasa por $(0,1)$ y $(2,5)$.
+2. ● Calcula la pendiente de la recta que pasa por $(1,7)$ y $(3,1)$.
+3. ●● Calcula la pendiente de la recta que pasa por $(2,4)$ y $(5,4)$. ¿Qué tipo de función es?
+4. ●● Sin calcular, di si la pendiente de la recta que pasa por $(1,2)$ y $(4,2)$ es positiva, negativa o cero, y qué tipo de función es.
+
+## 3. Representar una recta a partir de su ecuación
+
+Basta con dos puntos para dibujar una recta (un tercero sirve para
+comprobar). Se da un par de valores de $x$, se calcula $y$ con la ecuación, y
+se unen los puntos.
+
+### Ejemplo resuelto
+
+*Representa la recta $y=2x-1$.*
+
+| $x$ | 0 | 2 |
+|---|---|---|
+| $y$ | $-1$ | $3$ |
+
+Los puntos son $(0,-1)$ y $(2,3)$. Comprobación con la fórmula del apartado
+2: $m = \dfrac{3-(-1)}{2-0} = \dfrac{4}{2} = 2$, que coincide exactamente con
+el coeficiente de $x$ en la ecuación original.
+
+::: {.callout-tip title="Recuerda"}
+El punto $x=0$ es siempre el más cómodo para empezar una tabla: la ordenada
+en el origen te da $y$ sin ningún cálculo.
+:::
+
+### Ejercicios
+
+1. ● Indica la pendiente y la ordenada en el origen de $y=4x+1$ y da dos puntos de esa recta.
+2. ● Da dos puntos de la recta $y=-3x+5$.
+3. ●● Da dos puntos de la recta $y=3x-4$ y comprueba, con la fórmula del apartado 2, que la pendiente que sale coincide con el coeficiente de $x$.
+4. ●● Haz una tabla de valores (con $x=0,1,2$) para representar $y=-x+2$.
+
+## 4. Obtener la ecuación de una recta
+
+Si conoces dos puntos de una recta, puedes reconstruir su ecuación completa
+en dos pasos: **calcular $m$** con la fórmula del apartado 2, y **calcular
+$n$** sustituyendo un punto conocido en $y=mx+n$.
+
+### Ejemplo resuelto
+
+*Halla la ecuación de la recta que pasa por $(1,5)$ y $(3,9)$.*
+
+**Paso 1, la pendiente:**
+
+$$m = \frac{9-5}{3-1} = \frac{4}{2} = 2$$
+
+**Paso 2, sustituyo el punto $(1,5)$ en $y=2x+n$:**
+
+$$5 = 2\cdot1+n \;\Longrightarrow\; n = 5-2 = 3$$
+
+**Ecuación:** $y=2x+3$.
+
+**Comprobación con el otro punto**: $y=2\cdot3+3=9$ ✓.
+
+### Ejercicios
+
+1. ● Halla la ecuación de la recta que pasa por $(0,4)$ y $(2,10)$.
+2. ● Halla la ecuación de la recta que pasa por $(1,1)$ y $(2,4)$.
+3. ●● Halla la ecuación de la recta que pasa por $(2,7)$ y $(5,16)$.
+4. ●● Halla la ecuación de la recta que pasa por $(-1,4)$ y $(3,-4)$.
+
+### Ejemplo a medias
+
+*Halla la ecuación de la recta que pasa por $(2,3)$ y $(4,7)$.*
+
+$$m = \frac{7-3}{4-\underline{\phantom{2}}} = \frac{\underline{\phantom{4}}}{\underline{\phantom{2}}} = \underline{\phantom{2}}$$
+
+Sustituyendo $(2,3)$ en $y=\underline{\phantom{2}}x+n$:
+
+$$3 = \underline{\phantom{2}}\cdot2+n \;\Longrightarrow\; n = \underline{\phantom{-1}}$$
+
+## 5. Puntos de corte con los ejes
+
+Toda recta (no horizontal ni vertical) corta a los dos ejes:
+
+- **Corte con el eje Y**: se obtiene haciendo $x=0$. Como $y=n$, es
+  directamente la ordenada en el origen: el punto $(0,n)$.
+- **Corte con el eje X**: se obtiene haciendo $y=0$ y resolviendo la ecuación
+  de primer grado resultante (tema 9, 1º ESO).
+
+### Ejemplo resuelto
+
+*Halla los puntos de corte con los ejes de la recta $y=2x-6$.*
+
+**Con el eje Y** ($x=0$): $y=2\cdot0-6=-6$. Punto $(0,-6)$.
+
+**Con el eje X** ($y=0$):
+
+$$0 = 2x-6 \;\Longrightarrow\; 2x=6 \;\Longrightarrow\; x=3$$
+
+Punto $(3,0)$.
+
+### Ejercicios
+
+1. ● Halla los puntos de corte con los ejes de $y=3x-9$.
+2. ● Halla los puntos de corte con los ejes de $y=-2x+8$.
+3. ●● Halla los puntos de corte con los ejes de $y=5x+10$.
+4. ●●● Una recta corta al eje X en $(4,0)$ y al eje Y en $(0,-8)$. Halla su ecuación (pista: el corte con el eje Y ya te da $n$ directamente).
+
+## Resumen visual
+
+**La ecuación**
+
+$$y=mx+n \qquad m=\text{pendiente} \qquad n=\text{ordenada en el origen}$$
+
+**La pendiente a partir de dos puntos**
+
+$$m = \frac{y_2-y_1}{x_2-x_1} \qquad
+m>0 \to \text{crece} \quad m<0 \to \text{decrece} \quad m=0 \to \text{constante}$$
+
+**Obtener la ecuación**: calcular $m$ con dos puntos, y despejar $n$
+sustituyendo un punto conocido.
+
+**Cortes con los ejes**
+
+| Con el eje Y | $x=0 \Rightarrow (0,n)$ |
+|---|---|
+| Con el eje X | $y=0 \Rightarrow$ resolver la ecuación resultante |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En $y=mx+n$, $m$ es la pendiente y $n$ la ordenada en el origen; se leen directamente de la ecuación.
+2. La pendiente entre dos puntos es $\dfrac{y_2-y_1}{x_2-x_1}$, y su signo dice si la función crece, decrece o es constante.
+3. Con solo dos puntos (o valores de una tabla) se representa cualquier recta.
+4. Conocidos dos puntos, se calcula primero $m$ y después $n$ sustituyendo un punto.
+5. El corte con el eje Y es inmediato ($n$); el corte con el eje X exige resolver una ecuación de primer grado.
+:::
+
+## Autoevaluación
+
+1. Indica la pendiente y la ordenada en el origen de $y=-4x+2$.
+2. Calcula la pendiente de la recta que pasa por $(0,2)$ y $(3,11)$.
+3. Calcula la pendiente de la recta que pasa por $(1,6)$ y $(4,6)$. ¿Qué tipo de función es?
+4. Da dos puntos de la recta $y=-x+3$.
+5. Halla la ecuación de la recta que pasa por $(0,5)$ y $(2,9)$.
+6. Halla la ecuación de la recta que pasa por $(1,2)$ y $(3,8)$.
+7. Halla los puntos de corte con los ejes de $y=4x-8$.
+8. **Verdadero o falso, justificando:** «Toda recta con pendiente positiva pasa por el origen».
+9. **Encuentra el error.** Un alumno calcula la pendiente entre $(2,5)$ y $(6,1)$ como $\dfrac{6-2}{1-5}$. ¿Qué ha hecho mal? Corrígelo.
+10. Una recta corta al eje X en $(3,0)$ y al eje Y en $(0,6)$. Halla su ecuación.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $m=-4$, $n=2$.
+
+2. $m = \dfrac{11-2}{3-0} = \dfrac{9}{3} = 3$.
+
+3. $m = \dfrac{6-6}{4-1} = 0$. Es una función **constante**.
+
+4. Por ejemplo, $(0,3)$ y $(1,2)$.
+
+5. $m=\dfrac{9-5}{2-0}=2$; sustituyendo $(0,5)$: $n=5$. Ecuación: $y=2x+5$.
+
+6. $m=\dfrac{8-2}{3-1}=3$; sustituyendo $(1,2)$: $2=3+n \Rightarrow n=-1$. Ecuación: $y=3x-1$. Comprobación con $(3,8)$: $9-1=8$ ✓.
+
+7. Con el eje Y: $(0,-8)$. Con el eje X: $0=4x-8 \Rightarrow x=2 \Rightarrow (2,0)$.
+
+8. **Falso.** La pendiente solo dice si crece o decrece; que pase por el origen depende de $n$, no de $m$. Por ejemplo, $y=2x+3$ tiene pendiente positiva y no pasa por el origen.
+
+9. Ha invertido el orden: mezcla la $x$ del segundo punto con la $y$ del primero. Correcto: $m=\dfrac{1-5}{6-2}=\dfrac{-4}{4}=-1$.
+
+10. $n=6$ directamente (corte con el eje Y). $m=\dfrac{0-6}{3-0}=-2$. Ecuación: $y=-2x+6$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Leer pendiente y ordenada en una ecuación | | | |
+| Calcular la pendiente con dos puntos | | | |
+| Representar una recta | | | |
+| Obtener la ecuación de una recta | | | |
+| Calcular cortes con los ejes | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Graficando rectas"** — PhET Interactive Simulations, Universidad de Colorado. Muestra cómo cambian pendiente y ordenada en el origen al mover la recta, en tiempo real. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/graphing-lines>
+- **GeoGebra Calculadora Gráfica** — Para comprobar a mano los ejercicios de este tema escribiendo la ecuación o los dos puntos. <https://www.geogebra.org/graphing>

@@ -1,0 +1,82 @@
+---
+title: "Cuaderno de ejercicios — Las fracciones"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/05-fracciones.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/05-fracciones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`05-fracciones-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Qué es una fracción
+
+1. ● Escribe el numerador y el denominador de $\frac{7}{9}$ y explica con tus palabras qué significa cada uno.
+2. ● Di si cada una de estas fracciones es propia, impropia o igual a la unidad: $\frac{3}{8}$, $\frac{6}{6}$, $\frac{9}{5}$.
+3. ●● Escribe la fracción que representa: de 20 canicas, 7 son azules.
+4. ●● Expresa como fracción y como división: repartir 4 bizcochos entre 7 personas.
+5. ●●● Un compañero propone escribir $\frac{5}{0}$ para representar "dividir 5 entre nada". Explica por qué esa expresión no tiene ningún sentido matemático.
+
+## 2. Fracciones equivalentes
+
+6. ● ¿Son equivalentes $\frac{4}{6}$ y $\frac{10}{15}$? Compruébalo con la multiplicación en cruz.
+7. ● Amplifica $\frac{2}{5}$ multiplicando por 4.
+8. ●● Simplifica hasta la irreducible: $\frac{28}{42}$.
+9. ●● Simplifica hasta la irreducible: $\frac{45}{60}$.
+10. ●●● Escribe tres fracciones equivalentes a $\frac{4}{9}$ y explica por qué existen infinitas más.
+
+## 3. Comparar y ordenar
+
+11. ● Compara: $\frac{5}{11}$ y $\frac{8}{11}$.
+12. ● Compara: $\frac{3}{4}$ y $\frac{3}{10}$. Explica el motivo.
+13. ●● Compara reduciendo a común denominador: $\frac{3}{4}$ y $\frac{7}{10}$.
+14. ●● Ordena de menor a mayor: $\frac{2}{3}$, $\frac{1}{4}$, $\frac{3}{4}$.
+15. ●●● Sitúa en la recta numérica $\frac{7}{5}$ y explica entre qué dos números enteros cae.
+
+## 4. Sumar y restar
+
+16. ● Calcula: $\frac{4}{9} + \frac{3}{9}$.
+17. ● Calcula: $\frac{8}{11} - \frac{3}{11}$ y simplifica si puedes.
+18. ●● Calcula: $\frac{1}{4} + \frac{1}{6}$.
+19. ●● Calcula: $\frac{7}{8} - \frac{1}{3}$.
+20. ●●● Calcula: $\frac{3}{4} + \frac{1}{6} - \frac{1}{3}$.
+
+## 5. Multiplicar y dividir
+
+21. ● Calcula: $\frac{5}{6} \cdot \frac{2}{9}$.
+22. ● Calcula: $\frac{5}{8} : \frac{3}{4}$ y simplifica.
+23. ●● Calcula: $\frac{2}{5} \cdot \frac{10}{11}$ y simplifica.
+24. ●● Calcula $10 : \frac{1}{4}$ y explica el resultado con tus propias palabras.
+25. ●●● ¿Por qué al dividir un número entre $\frac{2}{5}$ se obtiene algo más grande de lo que había al principio? Razónalo pensando en cuántas veces cabe $\frac{2}{5}$ en una unidad.
+
+## 6. La fracción de una cantidad
+
+26. ● Calcula $\frac{1}{5}$ de 120.
+27. ● Calcula $\frac{3}{4}$ de 88.
+28. ●● En una granja con 45 animales, $\frac{4}{9}$ son ovejas. ¿Cuántos animales no son ovejas?
+29. ●● Un depósito de 500 L está lleno hasta $\frac{3}{5}$ de su capacidad. ¿Cuántos litros contiene?
+30. ●●● Gasto $\frac{1}{4}$ de mi dinero y después $\frac{1}{3}$ de lo que me queda. Si empecé con 96 €, ¿cuánto me queda al final? Ten en cuenta que el segundo "todo" ya no es el mismo que el primero.
+
+## Reto final
+
+31. ●●● Une lo aprendido en los apartados 2 y 4: simplifica $\frac{18}{24}$ hasta la irreducible y súmale $\frac{1}{6}$.
+32. ●●● Une lo aprendido en los apartados 3 y 5: calcula primero el producto $\frac{3}{4} \cdot \frac{4}{5}$, y después ordena de menor a mayor ese resultado junto con $\frac{5}{6}$ y $\frac{2}{3}$.
+33. ●●● Une lo aprendido en los apartados 1 y 6: en una biblioteca con 280 libros, $\frac{5}{7}$ son de ficción. Calcula cuántos libros son de ficción y cuántos no lo son.

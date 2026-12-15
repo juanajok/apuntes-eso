@@ -1,0 +1,109 @@
+---
+title: "Solucionario — Magnitudes y unidades de medida"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/10-magnitudes-unidades-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una magnitud
+
+1. La longitud del lápiz y la masa de la mochila **sí** son magnitudes: a
+   las dos se les puede asignar un número tomando alguna unidad como
+   referencia. La elegancia de un vestido **no** lo es: no existe ningún
+   instrumento ni unidad capaz de cuantificarla.
+
+2. Respuesta abierta: por ejemplo, el tiempo de una carrera, la distancia
+   recorrida y la masa de un balón.
+
+3. Falta la **unidad**. «Tarda 20» no dice si son 20 segundos, 20 minutos o
+   20 horas, y el número solo no permite saber a qué cantidad se refiere.
+
+4. Es algo que se **cuenta**, no una magnitud que se mida: contar
+   asignaturas da siempre un número entero exacto sin necesidad de ninguna
+   unidad de referencia, mientras que medir una magnitud implica comparar
+   con una unidad y admite valores intermedios (por ejemplo, decimales).
+
+## Soluciones — 2. El Sistema Internacional
+
+5. `hm`, `dg`, `mL`.
+
+6. `10 kg` (minúscula y sin plural), `8 m` (símbolo correcto y con
+   espacio), `4 L` (mayúscula, para no confundirla con un uno).
+
+7. Un gramo tiene **1 000 miligramos** y **100 centigramos**.
+
+8. Porque la unidad básica de masa que eligió el Sistema Internacional ya
+   incorpora el prefijo kilo- por razones históricas, y ese prefijo, al
+   formar parte del nombre de la unidad básica, se escribe con la misma
+   letra minúscula que cualquier otro prefijo (como en `km` o `kg`). La M
+   mayúscula, en cambio, está reservada para el prefijo mega-, que es un
+   millón de veces la unidad, así que confundir mayúsculas y minúsculas
+   puede cambiar el valor por un factor enorme.
+
+## Soluciones — 3. Cambiar de unidad
+
+9. $4{,}7$ dam $= 47$ m. $620$ cm $= 6{,}2$ m.
+
+10. $1{,}25$ kg $= 1\,250$ g. $5\,400$ mg $= 5{,}4$ g.
+
+11. $3$ m² $= 30\,000$ cm². $0{,}8$ dm² $= 80$ cm².
+
+12. $2$ m³ $= 2\,000$ L. $3\,600$ cm³ $= 3{,}6$ L.
+
+13. $8$ hectáreas son $8 \cdot 10\,000 = 80\,000$ m². Pasando a km²
+    (dividiendo entre un millón, porque 1 km² son $1\,000\,000$ m²):
+    $80\,000 : 1\,000\,000 = 0{,}08$ km².
+
+## Soluciones — 4. Tiempo y ángulos: el sistema sexagesimal
+
+14. $4 \cdot 60 + 20 = 260$ min.
+
+15. $7 \cdot 60 + 15 = 435$ s.
+
+16. Sumando por columnas: $5$ h $95$ min. Como 95 pasa de 60, se lleva una
+    hora: **6 h 35 min**.
+
+17. $24 : 60 = 0{,}4$, así que $2$ h $24$ min $= 2{,}4$ h.
+
+18. Sumando la duración: $18{:}30 + 1$ h $55$ min. Los 30 min más 55 min
+    dan 85 min, que son 1 h 25 min. Sumando todo: $18 + 1 + 1 = 20$ h y 25
+    min restantes: termina a las **20:25**.
+
+## Soluciones — 5. Estimar: la defensa contra el disparate
+
+19. Respuesta abierta: se trata de comparar tu estimación inicial con la
+    medida real y valorar cuánto te has acercado.
+
+20. Respuesta abierta: se trata de contar los pasos o baldosas y
+    multiplicar por el tamaño aproximado de cada una para obtener la
+    distancia total.
+
+21. **Sí** es razonable que una sandía pese 4 kg: es un tamaño habitual
+    para esa fruta. **No** es razonable que pese 4 g, porque eso es menos
+    de lo que pesa una moneda pequeña.
+
+## Reto final
+
+22. El volumen del depósito es $2 \cdot 1 \cdot 0{,}5 = 1$ m³, que
+    equivalen a $1\,000$ L. Si se llena en 40 minutos, el caudal del grifo
+    es $1\,000 : 40 = 25$ L por minuto.
+
+23. Ha confundido la magnitud: la altura de una puerta es una **longitud**,
+    no una masa, así que no puede expresarse en kilogramos. Lo razonable
+    sería anotarla en metros o centímetros, por ejemplo unos 2,10 m (210
+    cm).
+
+24. (a) La temperatura **es** una magnitud: se compara con una unidad (el
+    grado) y se expresa con un número. (b) El puesto de llegada **no** es
+    una magnitud: es una posición ordinal, no algo que se mida con una
+    unidad. (c) El volumen de una caja **es** una magnitud, y su unidad del
+    SI es el metro cúbico (m³); la longitud, si se pidiera, se mediría en
+    metros (m).
+
+25. El volumen tiene tres dimensiones, así que pasar de m³ a dm³ multiplica
+    por $10^3 = 1\,000$: $0{,}75$ m³ $= 750$ dm³. Usando el puente entre
+    volumen y capacidad, $1$ dm³ $= 1$ L, así que $0{,}75$ m³ $= 750$ L.

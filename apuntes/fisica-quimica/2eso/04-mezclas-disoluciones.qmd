@@ -1,0 +1,439 @@
+---
+title: "Mezclas y disoluciones"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 4
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Sustancias puras y mezclas. Mezclas homogéneas y heterogéneas. Disoluciones:
+  soluto y disolvente. Concentración en g/L y en porcentaje en masa. Métodos de
+  separación de mezclas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "El café, el agua del mar o el refresco de cola se describen con «soluto», «disolvente» y «disolución» en lugar de con «cargado» o «flojo»."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Los dos vasos turbios del principio se resuelven dejando reposar y observando; el ejercicio ●●● del apartado 5 pide diseñar y justificar el orden de un proceso de separación."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 4: la misma disolución expresada en g/L y en porcentaje en masa, y la tabla de métodos del apartado 5."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+    donde: "Apartado 5: cada método de separación —filtración, decantación, evaporación, destilación, imantación— se asocia al montaje de laboratorio que lo hace posible."
+objetivos:
+  - "Distinguir una sustancia pura de una mezcla"
+  - "Clasificar una mezcla como homogénea o heterogénea"
+  - "Identificar el soluto y el disolvente en una disolución"
+  - "Calcular la concentración de una disolución en g/L y en porcentaje en masa"
+  - "Elegir el método adecuado para separar una mezcla concreta"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/Mezclas2.pdf y 2-eso/Disoluciones2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_1eso_mezcla_y_sustancias-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de la secuencia y del tipo de actividades de separación de mezclas. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir una sustancia pura de una mezcla"
+    actividades: "Apartado 1 (Sustancias puras y mezclas), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Clasificar una mezcla como homogénea o heterogénea"
+    actividades: "Apartado 2 (Homogéneas y heterogéneas), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Identificar el soluto y el disolvente en una disolución"
+    actividades: "Apartado 3 (Disoluciones: soluto y disolvente), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular la concentración de una disolución en g/L y en porcentaje en masa"
+    actividades: "Apartado 4 (La concentración), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Elegir el método adecuado para separar una mezcla concreta"
+    actividades: "Apartado 5 (Cómo separar una mezcla), ejercicios de esa sección"
+    criterio: "2.2, 3.1, 3.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos vasos de agua turbia\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La materia |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Dividir con decimales; calcular porcentajes; unidades de masa y volumen |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** una sustancia pura de una mezcla.
+2. **Clasificar** una mezcla como homogénea o heterogénea.
+3. **Identificar** el soluto y el disolvente en una disolución.
+4. **Calcular** la concentración en g/L y en porcentaje en masa.
+5. **Elegir** el método adecuado para separar una mezcla concreta.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $30 : 2$ y $48 : 4$.
+2. ¿Cuánto es el 8 % de 200?
+3. ¿Cuántos gramos son 0,5 kg? ¿Cuántos litros son 500 mL?
+4. Del tema anterior: ¿qué es una propiedad característica?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $30 : 2 = 15$ y $48 : 4 = 12$.
+2. El 8 % de 200 es 16.
+3. 0,5 kg = 500 g. 500 mL = 0,5 L.
+4. La que tiene un valor propio de cada sustancia y sirve para identificarla: densidad, temperatura de fusión, temperatura de ebullición.
+
+La 4 va a ser importante: es la clave para saber si algo es una sustancia pura.
+:::
+
+## Dos vasos de agua turbia
+
+Tienes delante dos vasos. En los dos hay agua con algo dentro, y los dos se ven
+turbios.
+
+Dejas pasar media hora. Al volver, en el primero se ha formado un poso en el
+fondo y el agua de arriba está transparente. El segundo sigue exactamente igual
+de turbio que antes.
+
+**¿Qué diferencia hay entre lo que hay dentro de cada vaso?**
+
+Los dos son mezclas, pero de tipos distintos. Al acabar el tema sabrás
+clasificarlas, medir cuánta sustancia lleva cada una y, sobre todo, cómo
+separarlas.
+
+## 1. Sustancias puras y mezclas
+
+Una **sustancia pura** está formada por un solo tipo de materia. El agua
+destilada, el hierro o el oxígeno son sustancias puras.
+
+Una **mezcla** contiene dos o más sustancias juntas, pero cada una sigue siendo
+la que era.
+
+La diferencia se nota en tres cosas:
+
+| | Sustancia pura | Mezcla |
+|---|---|---|
+| **Composición** | Siempre la misma | Variable |
+| **Propiedades características** | Valores fijos | Cambian según la proporción |
+| **Separación** | No se puede separar por medios físicos | Sí se puede |
+
+Ese "composición variable" es lo importante. Puedes hacer un café más cargado o
+más flojo, pero no puedes hacer "agua más cargada": el agua pura es siempre
+agua.
+
+::: {.callout-note title="Vocabulario"}
+- **Sustancia pura**: un solo tipo de materia, con composición y propiedades fijas.
+- **Mezcla**: dos o más sustancias juntas que conservan sus propiedades y pueden separarse por medios físicos.
+- **Medio físico**: un procedimiento que separa sin cambiar las sustancias (filtrar, evaporar, imantar…).
+:::
+
+### Ejemplo resuelto
+
+*¿Cómo puedes saber si un líquido transparente es agua pura o agua con sal
+disuelta, sin probarlo?*
+
+Usando una propiedad característica. El agua pura hierve a 100 ºC exactos. El
+agua con sal hierve por encima de esa temperatura, y además la temperatura va
+subiendo mientras hierve, en vez de quedarse fija.
+
+Ese comportamiento delata la mezcla: en una sustancia pura los valores son
+fijos; en una mezcla, no.
+
+### Ejercicios
+
+1. ● Clasifica en pura o mezcla: oro, zumo de naranja, aire, agua destilada.
+2. ● ¿Se puede separar una sustancia pura por métodos físicos?
+3. ●● Dos muestras de un líquido hierven a temperaturas distintas. ¿Puede ser la misma sustancia pura? Razónalo.
+4. ●●● El acero es hierro con carbono. ¿Es una sustancia pura o una mezcla? ¿En qué te basas?
+
+## 2. Homogéneas y heterogéneas
+
+Las mezclas se dividen en dos grupos según se distingan o no sus componentes.
+
+- **Heterogénea**: se distinguen a simple vista o con lupa. Agua con arena, una ensalada, granito.
+- **Homogénea**: tiene el mismo aspecto en todos sus puntos, no se distingue nada. Agua con sal, aire, acero.
+
+A las mezclas homogéneas se les llama también **disoluciones**.
+
+![La prueba está en tomar dos muestras de sitios distintos. En la homogénea salen iguales; en la heterogénea, una es aceite y la otra agua.](figuras/homogenea-heterogenea.svg){#fig-homogenea fig-alt="Dos recipientes. En el de la izquierda, agua con sal: los puntos que representan el soluto están repartidos de manera uniforme por todo el líquido, y dos muestras tomadas en zonas distintas contienen lo mismo. En el de la derecha, agua y aceite: hay dos capas con una frontera nítida, y una muestra tomada arriba es aceite mientras que una tomada abajo es agua."}
+
+Vuelve a los dos vasos del principio: en el primero se formó un poso, luego era
+**heterogénea** (agua con arena, por ejemplo). El segundo siguió turbio y
+uniforme; si sigue igual pasados los días, es **homogénea**.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que "homogéneo" significa transparente. **No es lo mismo.**
+
+La leche parece uniforme pero es heterogénea: al microscopio se ven gotitas de
+grasa flotando. Y el vino tinto es homogéneo aunque no sea transparente.
+
+El criterio no es si se ve a través, sino si se **distinguen los componentes**.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica: agua con azúcar disuelto, agua con aceite.*
+
+En el **agua con azúcar**, una vez disuelto, no ves el azúcar por ningún lado.
+El aspecto es el mismo arriba y abajo: **homogénea**, o sea una disolución.
+
+En el **agua con aceite** ves dos capas separadas, con su frontera bien
+marcada: **heterogénea**.
+
+### Ejemplo a medias
+
+*Clasifica estas tres: aire limpio, arena de playa, café con leche bien
+removido.*
+
+- Aire limpio → \_\_\_\_\_\_\_\_
+- Arena de playa (se ven granos de distintos colores) → \_\_\_\_\_\_\_\_
+- Café con leche → \_\_\_\_\_\_\_\_
+
+### Ejercicios
+
+1. ● ¿Cómo se llaman también las mezclas homogéneas?
+2. ● Pon dos ejemplos de mezcla heterogénea que tengas en casa.
+3. ●● El aire es una mezcla de gases. ¿Homogénea o heterogénea? ¿Y el aire de un día con niebla?
+4. ●●● Un alumno dice que el zumo con pulpa es homogéneo porque "todo sabe igual". Explícale dónde está su fallo.
+
+## 3. Disoluciones: soluto y disolvente
+
+En una disolución hay dos papeles:
+
+- **Soluto**: la sustancia que se disuelve. Suele estar en menor cantidad.
+- **Disolvente**: la sustancia que disuelve. Suele estar en mayor cantidad.
+
+En el agua con azúcar, el azúcar es el soluto y el agua el disolvente. El agua
+es tan buen disolvente que se la llama *disolvente universal*.
+
+::: {.callout-tip title="Recuerda"}
+La masa se conserva: si disuelves 8 g de sal en 92 g de agua, obtienes 100 g de
+disolución. No desaparece nada, aunque la sal deje de verse.
+
+$$m_{\text{disolución}} = m_{\text{soluto}} + m_{\text{disolvente}}$$
+:::
+
+### Ejemplo resuelto
+
+*Identifica soluto y disolvente en un refresco de cola.*
+
+El componente que hay en mayor cantidad, con diferencia, es el **agua**: ese es
+el disolvente.
+
+El azúcar, el gas y los colorantes están en cantidades mucho menores y se
+reparten por el agua: son los **solutos**. Una disolución puede tener varios
+solutos a la vez.
+
+### Ejercicios
+
+1. ● En el agua del mar, ¿cuál es el disolvente?
+2. ●● Disuelves 20 g de sal en 180 g de agua. ¿Cuánta masa tiene la disolución?
+3. ●● ¿Puede una disolución tener más soluto que disolvente? Piensa en un ejemplo.
+4. ●●● Al disolver azúcar en agua el nivel del vaso casi no sube. ¿Contradice eso la conservación de la masa? Explícalo.
+
+## 4. La concentración
+
+Decir que un café está "cargado" no es suficiente en ciencia. La
+**concentración** mide exactamente cuánto soluto hay. Vamos a usar dos formas.
+
+### Concentración en gramos por litro
+
+$$c = \frac{m_{\text{soluto}}}{V_{\text{disolución}}}$$
+
+La masa en gramos, el volumen en litros, y el resultado sale en **g/L**.
+Significa cuántos gramos de soluto hay en cada litro de disolución.
+
+#### Ejemplo resuelto
+
+*Disolvemos 30 g de sal en agua hasta obtener 2 L de disolución. ¿Cuál es su
+concentración?*
+
+$$c = \frac{30\ \text{g}}{2\ \text{L}} = 15\ \text{g/L}$$
+
+Es decir: en cada litro de esa disolución hay 15 g de sal. Si cogieras medio
+litro, tendrías 7,5 g.
+
+#### Ejemplo a medias
+
+*Disolvemos 48 g de azúcar hasta obtener 4 L de disolución.*
+
+$$c = \frac{48\ \text{g}}{4\ \text{L}} = \underline{\phantom{12}}\ \text{g/L}$$
+
+### Porcentaje en masa
+
+$$\% = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100$$
+
+Indica cuántos gramos de soluto hay en cada 100 g de disolución.
+
+#### Ejemplo resuelto
+
+*Mezclamos 8 g de sal con 92 g de agua. ¿Cuál es el porcentaje en masa?*
+
+Primero, la masa de la disolución. **No es la del agua**: es la suma de las dos.
+
+$$m_{\text{disolución}} = 8 + 92 = 100\ \text{g}$$
+
+Y ahora el porcentaje:
+
+$$\% = \frac{8}{100} \cdot 100 = 8\ \%$$
+
+#### Ejemplo a medias
+
+*Una disolución de 300 g contiene 15 g de soluto.*
+
+$$\% = \frac{15}{300} \cdot 100 = \underline{\phantom{5}}\ \%$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dividir entre la masa del **disolvente** en vez de entre la de la **disolución**.
+
+Con 8 g de sal y 92 g de agua, mucha gente hace $8 : 92$ y le sale 8,70 %. El
+cálculo correcto es $8 : 100$, o sea 8 %.
+
+Regla: en el denominador va **todo lo que hay en el vaso**, soluto incluido.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: la disolución de 15 g/L del ejemplo, ¿es homogénea o
+heterogénea? ¿Y verías la sal al mirarla?
+:::
+
+### Ejercicios
+
+1. ● Calcula la concentración de 12 g de soluto en 4 L de disolución.
+2. ● Calcula la concentración de 250 g de soluto en 5 L de disolución.
+3. ●● ¿Qué masa de soluto hay en 0,5 L de una disolución de 20 g/L? Despeja de la fórmula.
+4. ●● Se disuelven 6 g de soluto en 194 g de agua. Calcula el porcentaje en masa.
+5. ●●● El agua del mar tiene unos 35 g de sales por litro. ¿Cuántos gramos de sales obtendrías al evaporar 2 L?
+
+## 5. Cómo separar una mezcla
+
+Como las sustancias de una mezcla conservan sus propiedades, se pueden separar
+aprovechando **en qué se diferencian**. El método se elige según esa diferencia.
+
+| Método | Sirve cuando… | Ejemplo |
+|---|---|---|
+| **Filtración** | Un sólido no se disuelve en el líquido | Separar arena del agua |
+| **Decantación** | Dos líquidos no se mezclan, o un sólido se posa | Separar aceite y agua |
+| **Evaporación** | El soluto es sólido y queremos recuperarlo | Obtener sal del agua del mar |
+| **Destilación** | Dos líquidos hierven a temperaturas distintas | Separar alcohol y agua |
+| **Imantación** | Un componente es magnético | Separar limaduras de hierro de arena |
+
+Fíjate en que **cada método se apoya en una propiedad distinta**: el tamaño en
+la filtración, la densidad en la decantación, la temperatura de ebullición en la
+destilación. Por eso el tema anterior era necesario.
+
+![Tres montajes de laboratorio. En cada uno, la flecha azul marca por dónde sale lo que queremos recoger.](figuras/separacion-metodos.svg){#fig-separacion fig-alt="Filtración: un embudo con papel de filtro retiene la arena mientras el agua pasa y se recoge en un vaso debajo. Decantación: un embudo de decantación con aceite arriba y agua abajo, separados por una frontera nítida, y una llave en la parte inferior por la que sale primero el agua. Destilación: un matraz que se calienta con un mechero, un tubo refrigerante inclinado por el que sube el vapor y un recipiente donde se recoge el líquido condensado."}
+
+### Ejemplo resuelto
+
+*Tienes una mezcla de sal, arena y agua. ¿Cómo separas los tres componentes?*
+
+En dos pasos, y el orden importa:
+
+1. **Filtración.** La arena no se disuelve, así que queda retenida en el filtro.
+   Pasa el agua con la sal disuelta.
+2. **Evaporación.** Calentamos el líquido filtrado: el agua se vaporiza y la sal
+   queda en el fondo.
+
+Si lo hicieras al revés —evaporar primero— acabarías con sal y arena mezcladas
+en el mismo recipiente, y volverías a tener el problema.
+
+### Ejercicios
+
+1. ● ¿Qué método usarías para separar limaduras de hierro y serrín?
+2. ●● ¿Y para separar agua y alcohol? ¿En qué propiedad te apoyas?
+3. ●● Explica por qué la filtración no sirve para separar sal del agua.
+4. ●●● Diseña el proceso para separar una mezcla de agua, aceite y sal. Indica el orden y justifica por qué ese y no otro.
+
+## Resumen visual
+
+![Dos preguntas y ya está clasificado: primero, ¿una sustancia o varias? Y si son varias, ¿distingues los componentes?](figuras/clasificacion-materia.svg){#fig-clasificacion fig-alt="Esquema que parte de la materia y se bifurca según dos preguntas. Primera: ¿una sola sustancia o varias? Si es una sola, es sustancia pura, de composición y propiedades fijas. Si son varias, es mezcla, de composición variable y separable por medios físicos. Segunda pregunta, solo para las mezclas: ¿distingues los componentes? Si no los distingues es homogénea, también llamada disolución, y se describe como soluto más disolvente. Si los distingues es heterogénea."}
+
+Y las dos maneras de medir cuánto soluto lleva una disolución:
+
+$$c = \frac{m_{\text{soluto}}}{V_{\text{disolución}}}\ \text{(g/L)}
+\qquad\qquad
+\% = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100$$
+
+| Para separar… | Usa… |
+|---|---|
+| Sólido no disuelto en líquido | Filtración |
+| Dos líquidos que no se mezclan | Decantación |
+| Sólido disuelto en líquido | Evaporación |
+| Dos líquidos que se mezclan | Destilación |
+| Algo magnético | Imantación |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Sustancia pura: composición y propiedades fijas. Mezcla: composición variable.
+2. Mezcla homogénea (= disolución) si no distingues los componentes; heterogénea si sí.
+3. En una disolución, el soluto se disuelve y el disolvente disuelve.
+4. Concentración: $c = m/V$ en g/L, o bien $\% = m_{soluto}/m_{disolución} \cdot 100$.
+5. Cada método de separación aprovecha una propiedad distinta: tamaño, densidad o temperatura de ebullición.
+:::
+
+## Autoevaluación
+
+1. Di si es pura o mezcla, y por qué: aire, hierro, agua del mar.
+2. ¿Qué diferencia hay entre una mezcla homogénea y una heterogénea?
+3. En una disolución de yodo en alcohol, ¿cuál es el soluto y cuál el disolvente?
+4. **Verdadero o falso, justificando:** "Toda mezcla homogénea es transparente".
+5. Calcula la concentración en g/L de 45 g de soluto en 3 L de disolución.
+6. Una disolución de 100 g contiene 25 g de soluto. Calcula el porcentaje en masa.
+7. **Encuentra el error.** Un alumno mezcla 10 g de sal con 90 g de agua y escribe: *"El porcentaje es 10/90 · 100 = 11,1 %"*. ¿Dónde falla?
+8. ¿Qué método usarías para recuperar el azúcar de un vaso de agua azucarada?
+9. **Empareja** cada mezcla con su método: arena y agua · alcohol y agua · limaduras y arena.
+10. Explica por qué, al hervir agua con sal, la temperatura no se queda fija en 100 ºC.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Aire**: mezcla (contiene nitrógeno, oxígeno y otros gases en proporción variable). **Hierro**: sustancia pura (un solo tipo de materia). **Agua del mar**: mezcla (agua con sales disueltas).
+
+2. En la **homogénea** no se distinguen los componentes: tiene el mismo aspecto en todos sus puntos. En la **heterogénea** sí se distinguen, a simple vista o con lupa.
+
+3. El **yodo** es el soluto (está en menor cantidad y se disuelve) y el **alcohol** es el disolvente.
+
+4. **Falso.** El vino tinto es homogéneo y no es transparente. Y al revés: la leche parece uniforme pero es heterogénea. El criterio es si se distinguen los componentes, no si se ve a través.
+
+5. $c = 45 : 3 = 15$ g/L.
+
+6. $\% = (25 : 100) \cdot 100 = 25\ \%$.
+
+7. Ha dividido entre la masa del **agua** en lugar de entre la masa de la **disolución**. La disolución pesa $10 + 90 = 100$ g, así que el porcentaje correcto es $(10 : 100) \cdot 100 = 10\ \%$.
+
+8. **Evaporación**: calentar hasta que el agua se vaporice y el azúcar quede en el fondo. La filtración no serviría, porque el azúcar está disuelto y pasaría por el filtro.
+
+9. Arena y agua → filtración · Alcohol y agua → destilación · Limaduras y arena → imantación.
+
+10. Porque el agua con sal es una **mezcla**, y en las mezclas las propiedades características no tienen un valor fijo. Además, según se evapora agua la disolución se va concentrando, y eso hace subir todavía más la temperatura de ebullición.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir sustancia pura de mezcla | | | |
+| Clasificar homogénea / heterogénea | | | |
+| Identificar soluto y disolvente | | | |
+| Calcular concentración en g/L | | | |
+| Calcular porcentaje en masa | | | |
+| Elegir el método de separación | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Concentración"** — PhET Interactive Simulations, Universidad de Colorado. Permite añadir soluto y disolvente y ver cómo cambia la concentración en tiempo real. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/concentration>
+- **Simulación "Azúcar y sal en disolución"** — PhET, Universidad de Colorado. Muestra qué ocurre a nivel de partículas al disolver. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/sugar-and-salt-solutions>

@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — Salud y enfermedad: los agentes infecciosos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/09-salud-enfermedad.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/09-salud-enfermedad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "2.2"
+    texto: "Reconocer la información sobre temas biológicos y geológicos con base científica, distinguiéndola de pseudociencias, bulos, teorías conspiratorias y creencias infundadas y manteniendo una actitud escéptica ante estos."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`09-salud-enfermedad-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Salud, enfermedad y causas
+
+1. ● Según la definición de la OMS, ¿en qué consiste la salud?
+2. ● Clasifica estas enfermedades en infecciosas o no infecciosas: sarampión, artrosis, malaria, anemia.
+3. ● ¿Qué significa que una enfermedad sea «contagiosa»?
+4. ●● Explica por qué la gravedad de una enfermedad no guarda relación directa con que esta sea o no contagiosa.
+5. ●● Un compañero afirma que «el asma se contagia si pasas mucho tiempo con alguien que la tiene». Corrígele explicando por qué esa idea es errónea.
+6. ●●● En España mueren cada año muchas más personas por enfermedades no infecciosas que por infecciosas. Explica a qué tipo de causas se debe esto, citando al menos tres ejemplos de esas causas.
+
+## 2. Los agentes patógenos
+
+7. ● Nombra tres tipos de agente patógeno y una enfermedad producida por cada uno.
+8. ● ¿Qué tipo de célula tienen las bacterias?
+9. ●● Un vídeo divulgativo llama «bicho» a un virus, como si fuera un microorganismo con vida propia. Justifica por qué ese calificativo no es correcto desde el punto de vista biológico.
+10. ●● Explica por qué un antibiótico no sirve para eliminar un virus, relacionándolo con la manera en que actúa un antibiótico.
+11. ●●● Explica por qué existen muchísimos tipos de antibióticos y, en cambio, muy pocos antivirales, y por qué estos últimos suelen servir solo contra un virus concreto.
+12. ●●● Un compañero afirma que «las bacterias son siempre perjudiciales y habría que eliminarlas todas del cuerpo». Rebate esa idea apoyándote en lo que sabes sobre la microbiota.
+
+## 3. Cómo se transmiten
+
+13. ● Nombra la vía de transmisión de la tuberculosis y otra enfermedad que se transmita por esa misma vía.
+14. ● ¿Qué es un vector? Pon un ejemplo.
+15. ●● Explica qué medidas cortarían la transmisión de una enfermedad que se contagia por agua contaminada.
+16. ●● Explica por qué lavarse las manos con frecuencia resulta eficaz contra enfermedades de transmisión digestiva y de contacto directo, pero apenas serviría contra una enfermedad transmitida por un vector.
+17. ●●● En una residencia de mayores aparece un brote de una enfermedad que se transmite por vía aérea. Propón tres medidas que tendrían sentido y explica, para cada una, por qué actúan sobre esa vía en concreto.
+18. ●●● Tras una excursión al monte, se detecta un caso de una enfermedad transmitida por la picadura de una garrapata. Explica cómo se produce el contagio en ese tipo de enfermedades y qué estrategia de prevención resultaría más eficaz.
+
+## 4. Los antibióticos y su límite
+
+19. ● ¿Qué efecto produce un antibiótico sobre una bacteria?
+20. ● Indica si un antibiótico es eficaz contra el resfriado común y justifica tu respuesta.
+21. ●● Explica, paso a paso, cómo llega a aparecer una población de bacterias resistente a un antibiótico.
+22. ●● Un paciente deja de tomar el antibiótico en cuanto se encuentra mejor, aunque el tratamiento prescrito no ha terminado. Explica por qué esa decisión favorece la aparición de bacterias resistentes.
+23. ●●● Corrige esta frase: «Me he vuelto resistente a los antibióticos de tanto tomarlos». Explica quién se hace realmente resistente y por qué.
+24. ●●● Explica por qué compartir con un familiar unas pastillas de antibiótico que sobraron de un tratamiento anterior es una mala idea, aunque los síntomas parezcan iguales.
+
+## 5. Bulos sobre infecciones
+
+25. ● ¿Por qué tomar un antibiótico no acelera la curación de una gripe?
+26. ● Cita un ejemplo de bulo relacionado con las enfermedades infecciosas mencionado en el tema.
+27. ●● Analiza este mensaje aplicando los criterios para detectar bulos: «Esta infusión elimina cualquier virus del cuerpo en 24 horas, garantizado al 100 %».
+28. ●● Explica por qué el hecho de que un remedio sea «natural» no es una prueba de que funcione, y pon un ejemplo de algo natural que resulte perjudicial.
+29. ●●● Explica por qué la afirmación «antes había muchas menos enfermedades» es engañosa, relacionándola con lo que realmente ha mejorado con el paso del tiempo.
+30. ●●● Un vídeo que circula por redes sociales asegura que «reforzar las defensas» tomando un determinado suplemento evita cualquier infección. Explica, con lo aprendido en el tema, qué falla en esa afirmación.

@@ -1,0 +1,82 @@
+---
+title: "Solucionario — La nutrición I: el aparato digestivo"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/05-nutricion-digestivo-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué son los nutrientes
+
+1. El **agua** es reguladora; los **hidratos de carbono** son energéticos; las **vitaminas** son reguladoras.
+
+2. Los **hidratos de carbono** y los **lípidos**.
+
+3. La mayor parte de la energía inmediata la aportan los **azúcares** (hidratos de carbono) de la fruta, ya que este grupo de nutrientes está especializado en proporcionar energía de uso rápido, mientras que la proteína de la leche cumple sobre todo una función plástica y las vitaminas una función reguladora.
+
+4. Por ejemplo, un huevo aporta a la vez proteínas (para construir y reparar), grasas (energía de reserva) y varias vitaminas y minerales (reguladores); un mismo alimento reúne así nutrientes de los tres grupos, por lo que encasillarlo en uno solo dejaría fuera buena parte de lo que realmente contiene.
+
+5. Le faltarán sobre todo **vitaminas**, **minerales** y **fibra**, que son los nutrientes que abundan precisamente en frutas, verduras y legumbres y que el pan blanco apenas aporta. Cabría esperar problemas de regulación del organismo (por la falta de vitaminas y minerales) y de tránsito intestinal (por la falta de fibra), aunque la persona reciba suficiente energía.
+
+## Soluciones — 2. Los cuatro procesos
+
+6. Se llama **ingestión**.
+
+7. Se llama **enzima**: una proteína que acelera muchísimo una reacción química concreta.
+
+8. La digestión **mecánica** trocea y mezcla el alimento sin cambiar su composición química; por ejemplo, los movimientos de las paredes del estómago que agitan y mezclan el contenido. La digestión **química** rompe las moléculas grandes en otras más pequeñas mediante enzimas; por ejemplo, la pepsina del estómago actuando sobre las proteínas.
+
+9. Se verá dificultada, sobre todo, la digestión **mecánica** en la boca: al no triturar bien el alimento, queda menos superficie expuesta para que actúen después las enzimas, de modo que el resto del proceso digestivo tendrá que trabajar más para compensar ese paso incompleto.
+
+10. La **ingestión** es el momento de meterte el gajo de naranja en la boca. La **digestión** es todo lo que ocurre después para descomponerlo, mecánica y químicamente, hasta moléculas simples que puedan pasar a la sangre. La **absorción** es el paso de esas moléculas ya descompuestas —azúcares, vitaminas, agua— a través de la pared del intestino delgado hacia la sangre. La **egestión** es la expulsión de lo que no se ha podido aprovechar, como buena parte de la fibra de los gajos, en forma de heces.
+
+## Soluciones — 3. El recorrido, tramo a tramo
+
+11. La **epiglotis**.
+
+12. La produce el **hígado** y se almacena en la **vesícula biliar**.
+
+13. Además de crear el ambiente ácido en el que trabaja la pepsina, el ácido clorhídrico **desnaturaliza las proteínas** del alimento, facilitando que la pepsina pueda actuar sobre ellas, y **elimina buena parte de los microorganismos** que llegan junto con la comida.
+
+14. El páncreas produce el **jugo pancreático**, que contiene las enzimas encargadas de completar la digestión de hidratos de carbono, proteínas y grasas en el intestino delgado. Sin él, esas enzimas no llegan al intestino y esos nutrientes no pueden descomponerse del todo, por lo que se absorben mucho peor aunque el resto del aparato funcione con normalidad.
+
+15. Le costará más digerir alimentos ricos en **almidón**, como cereales o puré de patata. La amilasa salival es la encargada de iniciar, ya dentro de la boca, la transformación química de ese almidón en azúcares sencillos; si el bebé todavía produce poca cantidad de esa enzima, ese primer paso apenas avanza y el almidón llega mucho menos preparado a las siguientes fases de la digestión.
+
+## Soluciones — 4. Cómo se absorbe: las vellosidades
+
+16. Las **microvellosidades**, prolongaciones diminutas de cada célula intestinal.
+
+17. Dos cualesquiera: azúcares, aminoácidos, vitaminas o minerales.
+
+18. Porque los pliegues y las vellosidades son los que multiplican enormemente la superficie de contacto entre el contenido del intestino y las células que absorben; un tubo liso de la misma longitud tendría mucha menos superficie disponible, así que muchas moléculas pasarían de largo sin llegar a atravesar ninguna célula y se perderían en las heces.
+
+19. Porque las grasas no se disuelven en el líquido acuoso de la sangre; por eso, en lugar de entrar directamente en un capilar sanguíneo como los azúcares y los aminoácidos, pasan primero al vaso linfático de la vellosidad y se incorporan a la sangre más adelante.
+
+20. Si las vellosidades están dañadas, la superficie disponible para la absorción se reduce mucho; aunque la persona coma con normalidad y su comida se digiera correctamente, buena parte de los nutrientes ya descompuestos no llega a pasar a la sangre. Eso explica tanto la pérdida de peso (menos energía y materiales aprovechados) como el cansancio (menos nutrientes disponibles para las células).
+
+## Soluciones — 5. La microbiota
+
+21. En el **intestino grueso**.
+
+22. La vitamina **K**, o alguna del grupo **B**.
+
+23. La fibra no puede ser digerida por las enzimas humanas y llega casi intacta al intestino grueso; allí es precisamente donde la microbiota la **fermenta**, usándola como alimento para mantenerse y funcionar.
+
+24. Los antibióticos no distinguen entre bacterias dañinas y bacterias beneficiosas, así que también eliminan buena parte de la microbiota habitual del intestino grueso; al reducirse esa población, se altera temporalmente su trabajo normal (fermentar fibra, competir con otros microorganismos), lo que puede notarse como molestias digestivas.
+
+25. Es mutualismo porque **ambas partes salen beneficiadas**: tú le ofreces a la microbiota un lugar donde vivir y fibra con la que alimentarse, y ella, a cambio, te aporta vitaminas, compite con bacterias dañinas quitándoles espacio y ayuda a entrenar tu sistema inmunitario. Si solo se beneficiara una parte sin aportar nada a la otra, no podría llamarse mutualismo.
+
+## Soluciones — 6. Comer con criterio
+
+26. Cuando llega poco líquido, el contenido que avanza por el intestino grueso pierde soltura y las heces tienden a endurecerse demasiado, lo que dificulta su expulsión; además, casi todas las sustancias que participan en la digestión se disuelven y se desplazan disueltas en agua, así que su escasez entorpece el conjunto del proceso, no solo el tramo final.
+
+27. Porque ningún alimento contiene todos los nutrientes que el cuerpo necesita; variando lo que se come es más probable cubrir energéticos, plásticos y reguladores a la vez, en vez de depender de lo que aporte un único alimento.
+
+28. La recomendación no está bien fundamentada del todo: masticar despacio no es solo «perder tiempo», sino que multiplica la superficie del alimento para que las enzimas trabajen mejor y da tiempo a que llegue la señal de saciedad; un batido que se toma deprisa, sin masticar, puede saltarse esa parte del proceso, aunque contenga nutrientes similares a los de una comida sólida.
+
+29. Los ultraprocesados suelen aportar mucha energía pero poca fibra, vitaminas y minerales; al llegar poca fibra al intestino grueso, la digestión pierde parte de su regulación del tránsito y, además, la microbiota dispone de menos alimento para fermentar, lo que puede debilitar las funciones que realiza (producir vitaminas, competir con bacterias dañinas).
+
+30. Por ejemplo: (1) *incluir alimentos ricos en proteínas en cada comida principal*, justificado porque las proteínas cumplen una función plástica de construcción y reparación que ningún otro nutriente sustituye; (2) *no eliminar por completo las grasas de la dieta*, justificado porque los lípidos son la reserva de energía del cuerpo y forman parte de las membranas celulares, de modo que suprimirlas del todo privaría al organismo de una función que solo ellas cumplen.

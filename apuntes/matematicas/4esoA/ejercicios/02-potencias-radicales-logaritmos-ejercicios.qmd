@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Potencias de exponente racional, radicales y logaritmos"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/02-potencias-radicales-logaritmos.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/02-potencias-radicales-logaritmos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`02-potencias-radicales-logaritmos-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Racionalización de denominadores monomios
+
+1. ● Racionaliza $\frac{1}{\sqrt{6}}$.
+2. ● Racionaliza $\frac{3}{\sqrt{10}}$.
+3. ●● Racionaliza $\frac{2}{\sqrt[3]{5}}$ (multiplica por $\sqrt[3]{25}$, ya que $5\cdot25=125=5^3$).
+4. ●● Racionaliza $\frac{1}{\sqrt[3]{9}}$, decidiendo antes por qué raíz cúbica conviene multiplicar para que el radicando llegue a un cubo perfecto.
+5. ●●● Racionaliza $\frac{4}{\sqrt[3]{16}}$, simplificando primero el radical de partida si es posible.
+
+## 2. Racionalización de denominadores binomios
+
+1. ● Racionaliza $\frac{1}{\sqrt{10}-3}$.
+2. ● Comprueba, con la calculadora, que la fracción del ejercicio anterior y su forma racionalizada dan el mismo valor decimal.
+3. ●● Racionaliza $\frac{1}{\sqrt{11}+3}$.
+4. ●● Racionaliza $\frac{2}{\sqrt{7}+2}$.
+5. ●●● Racionaliza $\frac{1}{\sqrt{5}-\sqrt{3}}$.
+
+## 3. Orden de magnitud
+
+1. ● ¿Cuál es el orden de magnitud de $6{,}4\times10^8$?
+2. ● ¿Cuál es el orden de magnitud de $2{,}5\times10^{-5}$?
+3. ●● Un virus mide aproximadamente $10^{-8}$ m, y una hormiga mide aproximadamente $10^{-3}$ m. ¿Cuántos órdenes de magnitud de diferencia hay entre ambos tamaños?
+4. ●● Un grano de arena tiene una masa aproximada de $10^{-3}$ g, y un coche tiene una masa aproximada de $10^{6}$ g. ¿Cuántos órdenes de magnitud las separan?
+5. ●●● La distancia de la Tierra al Sol es aproximadamente $1{,}5\times10^{11}$ m, y la distancia de la Tierra a la estrella más cercana es aproximadamente $4\times10^{16}$ m. ¿Cuántos órdenes de magnitud más lejos está esa estrella que el Sol?
+
+## 4. Logaritmos y escalas reales
+
+1. ● Una disolución tiene una concentración $[H^+]=10^{-4}$ mol/L. Obtén su pH.
+2. ● Una disolución tiene una concentración $[H^+]=10^{-11}$ mol/L. Obtén su pH.
+3. ●● Dos terremotos tienen magnitudes Richter 4 y 6. Sabiendo que cada punto de la escala multiplica por 10 la amplitud de las ondas, obtén cuántas veces mayor es la del segundo terremoto respecto a la del primero.
+4. ●● La intensidad de un sonido $I$ equivale a 1 000 veces la intensidad de referencia $I_0$. Obtén a cuántos decibelios corresponde esa intensidad.
+5. ●●● Una disolución tiene pH 4 y otra pH 9. ¿Cuántas veces más concentración de iones $H^+$ tiene la más ácida que la otra?
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: racionaliza por separado $\frac{1}{\sqrt{2}}$ y $\frac{1}{\sqrt{3}-1}$, y después multiplica ambos resultados para obtener una única expresión simplificada.
+2. ●●● Une lo aprendido en los apartados 2 y 3: racionaliza $\frac{1}{\sqrt{7}-2}$ y, redondeando tu resultado a una cifra decimal, indica su orden de magnitud.
+3. ●●● Une lo aprendido en los apartados 3 y 4: si dos terremotos difieren en 4 órdenes de magnitud en la amplitud de sus ondas sísmicas, ¿cuántos puntos de diferencia hay entre ellos en la escala Richter? Calcula también a cuántos decibelios equivale una intensidad de sonido $10^4$ veces mayor que la de referencia.
+4. ●●● Une lo aprendido en los apartados 1 y 4: racionaliza $\frac{1}{\sqrt{5}}$ y, tomando el valor decimal de tu resultado como si fuera una concentración $[H^+]$ en mol/L, calcula el pH que le correspondería (aunque el valor no sea realista).
+5. ●●● Une lo aprendido en los apartados 1 y 3: racionaliza $\frac{3}{\sqrt[3]{9}}$, simplificando el resultado; tomando ese valor como una distancia en metros, indica su orden de magnitud y cuántos órdenes de magnitud lo separan del tamaño de un átomo ($10^{-10}$ m).

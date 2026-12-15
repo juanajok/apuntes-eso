@@ -1,0 +1,226 @@
+---
+title: "[Completar]"
+asignatura: "[Completar]"
+curso: "[Completar]"
+tema: 0
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "[Sentido numérico / Sentido de la medida / Sentido espacial / Sentido algebraico y funcional / Sentido estocástico]"
+saberes_basicos: >
+  [Copia o resume aquí los saberes básicos del currículo oficial que cubre
+  este tema. Frase completa, en prosa, sin viñetas.]
+curriculo: "[Completar]"
+criterios_evaluacion:
+  - codigo: "X.X"
+    texto: "[Texto literal del criterio de evaluación del currículo oficial]"
+    donde: "Apartado N: [explica en una frase dónde y cómo se trabaja este criterio en el tema]"
+  - codigo: "X.X"
+    texto: "[Texto literal del segundo criterio]"
+    donde: "Apartado N: [explicación]"
+objetivos:
+  - "[Verbo en infinitivo] + [qué es capaz de hacer el alumno al terminar]"
+  - "[Segundo objetivo, mismo formato]"
+  - "[Tercer objetivo, si aplica]"
+fuentes:
+  - id: "[ID del catálogo]"
+    documento: "[Documento consultado]"
+    autoria: "[Autoría]"
+    uso: "[Explica qué se consultó de la fuente, qué contenido ya estaba cubierto en cursos anteriores y en qué se centra este apunte de elaboración propia. Cita también licencia/autoría de figuras o recursos externos reutilizados, si los hay.]"
+trazabilidad:
+  - objetivo: "[Debe coincidir literalmente con un objetivo de la lista `objetivos`]"
+    actividades: "Apartado N ([nombre del apartado]), ejemplo resuelto y ejercicios"
+    criterio: "X.X"
+  - objetivo: "[Segundo objetivo]"
+    actividades: "Apartado N ([nombre del apartado]), ejemplo resuelto y ejercicios"
+    criterio: "X.X"
+dua:
+  representacion: "[Cómo se presenta la información por más de un canal: texto, diagramas, resumen visual, 'Lo esencial en N líneas'.]"
+  accion_expresion: "[Cómo se ofrece andamiaje decreciente: ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●.]"
+  implicacion: "[Cómo se conecta este tema con contenido ya dominado, para dar sentido y motivación al alumnado.]"
+---
+
+<!-- BORRADOR -->
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | {{curso}} |
+| **Bloque** | [Letra] · [Nombre del bloque curricular] |
+| **Sesiones** | [Número] |
+| **Se da por sabido** | [Contenidos de cursos anteriores que se asumen ya dominados, con referencia al tema y curso donde se dieron] |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **[Verbo]** [primer objetivo, en lenguaje cercano al alumnado].
+2. **[Verbo]** [segundo objetivo].
+3. **[Verbo]** [tercer objetivo, si aplica].
+
+## ¿Qué necesitas recordar?
+
+1. Del tema N ([curso]): [pregunta de repaso 1].
+2. Del tema N ([curso]): [pregunta de repaso 2].
+3. [Pregunta de repaso 3, si aplica].
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. [Respuesta 1, breve].
+2. [Respuesta 2, breve].
+3. [Respuesta 3, breve].
+
+[Frase de enlace: qué da por sabido este tema y en qué se centra realmente lo nuevo.]
+:::
+
+## [Título motivador y cercano del tema, sin numerar]
+
+[Párrafo breve (3-5 frases) que presenta la idea central del tema con
+una analogía o ejemplo cotidiano, conecta con lo que ya se sabe y anuncia
+de qué van a tratar los apartados que siguen.]
+
+## 1. [Nombre del primer apartado]
+
+[Explicación teórica del concepto, con la notación matemática necesaria.]
+
+$$[fórmula o expresión clave del apartado, si aplica]$$
+
+- [Idea o propiedad clave 1]
+- [Idea o propiedad clave 2]
+
+### Ejemplo resuelto
+
+*[Enunciado del ejemplo, en cursiva.]*
+
+[Resolución paso a paso, con el razonamiento explícito, no solo el cálculo.]
+
+$$[desarrollo matemático]$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+[Describe un error típico del alumnado en este contenido y por qué es
+incorrecto razonarlo así.]
+:::
+
+### Ejemplo a medias
+
+*[Enunciado de un ejercicio guiado, con parte de la resolución ya hecha
+y huecos para que el alumno complete los pasos que faltan, usando
+`$\underline{\phantom{XX}}$` para los huecos.]*
+
+$$[desarrollo con huecos]$$
+
+### Ejercicios
+
+1. ● [Ejercicio de nivel fácil, muy parecido al ejemplo resuelto].
+2. ● [Segundo ejercicio de nivel fácil].
+3. ●● [Ejercicio de nivel medio, con una variación o paso adicional].
+4. ●●● [Ejercicio de nivel difícil: razonamiento, justificación o caso general].
+
+## 2. [Nombre del segundo apartado]
+
+[Explicación teórica.]
+
+### Ejemplo resuelto
+
+*[Enunciado.]*
+
+[Resolución paso a paso.]
+
+::: {.callout-tip title="Recuerda"}
+[Idea clave que conviene recordar para no confundirse en este apartado.]
+:::
+
+### Ejercicios
+
+1. ● [Ejercicio fácil].
+2. ● [Ejercicio fácil].
+3. ●● [Ejercicio medio].
+4. ●●● [Ejercicio difícil].
+
+## 3. [Nombre del tercer apartado, si el tema lo necesita]
+
+[Repite la estructura: teoría breve, ejemplo resuelto, callout de
+apoyo, ejercicios en tres niveles. Añade tantos apartados numerados
+como necesite el tema — la mayoría de temas tienen entre 2 y 4.]
+
+### Ejemplo resuelto
+
+*[Enunciado.]*
+
+[Resolución.]
+
+### Ejercicios
+
+1. ● [Ejercicio fácil].
+2. ● [Ejercicio fácil].
+3. ●● [Ejercicio medio].
+4. ●●● [Ejercicio difícil].
+
+## Resumen visual
+
+**[Idea clave 1 del tema, en negrita, seguida de su fórmula o síntesis]**
+
+$$[fórmula resumen, si aplica]$$
+
+**[Idea clave 2]**: [síntesis en una frase].
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. [Idea esencial 1, una frase].
+2. [Idea esencial 2, una frase].
+3. [Idea esencial 3, una frase].
+4. [Idea esencial 4, una frase].
+5. [Idea esencial 5, una frase].
+:::
+
+## Autoevaluación
+
+1. [Pregunta 1, sin nivel de dificultad marcado: es autoevaluación global].
+2. [Pregunta 2].
+3. [Pregunta 3].
+4. [Pregunta 4].
+5. [Pregunta 5].
+6. [Pregunta 6].
+7. [Pregunta 7].
+8. **Verdadero o falso, justificando:** «[Afirmación para valorar]».
+9. **Encuentra el error.** [Describe un razonamiento erróneo típico y pide explicar por qué está mal].
+10. [Pregunta final de reflexión o de explicar con palabras propias un concepto del tema].
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. [Solución 1].
+
+2. [Solución 2].
+
+3. [Solución 3].
+
+4. [Solución 4].
+
+5. [Solución 5].
+
+6. [Solución 6].
+
+7. [Solución 7].
+
+8. **[Verdadero/Falso].** [Justificación breve].
+
+9. [Explicación de por qué el razonamiento del ejercicio 9 es incorrecto].
+
+10. [Respuesta de reflexión final].
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| [Objetivo 1, resumido] | | | |
+| [Objetivo 2, resumido] | | | |
+| [Objetivo 3, resumido] | | | |
+:::
+
+## Para ampliar
+
+- **[Nombre del recurso] — [Autoría/plataforma]** — [Breve descripción de qué ofrece]. Licencia [tipo de licencia]. <https://enlace-al-recurso>
+- **[Segundo recurso] — [Autoría/plataforma]** — [Descripción]. <https://enlace>

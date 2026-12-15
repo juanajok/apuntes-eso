@@ -1,0 +1,89 @@
+---
+title: "Cuaderno de ejercicios — La salud y los hábitos saludables"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/12-salud-habitos.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/12-salud-habitos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones relacionadas con los contenidos de la materia de Biología y Geología mediante el uso de fuentes diversas, científicas y veraces."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar hábitos saludables, analizando las acciones propias y ajenas en el ámbito de la vida personal y en base a los conocimientos adquiridos en la materia."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`12-salud-habitos-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+
+Recuerda que, si algo de este tema te preocupa por ti o por alguien cercano,
+puedes contárselo al departamento de orientación de tu centro o a tu médico o
+médica.
+:::
+
+## 1. Qué es la salud
+
+1. ● Nombra las tres dimensiones de la salud según la definición de la OMS.
+2. ●● Pon un ejemplo de alguien con una enfermedad crónica controlada que, aun así, pueda considerarse una persona sana según esa definición amplia.
+3. ●● Explica por qué cuidar solo la dimensión física de la salud, descuidando la mental y la social, no basta para estar sano.
+4. ●●● ¿Por qué la prevención suele salir más a cuenta, en tiempo y en sufrimiento, que curar una enfermedad ya instalada? Ilustra tu respuesta con un ejemplo.
+
+## 2. Alimentos y nutrientes
+
+5. ● ¿Qué nutriente aportan sobre todo las legumbres? ¿Y el aceite de oliva?
+6. ● Clasifica en energético, plástico o regulador: los minerales, los hidratos de carbono y el agua.
+7. ●● Nombra dos alimentos ricos en grasas saludables y explica para qué necesita el cuerpo ese nutriente.
+8. ●● ¿Por qué casi ningún alimento aporta un solo nutriente? Ilustra tu respuesta con un ejemplo.
+9. ●●● Analiza los nutrientes que aporta una ensalada de garbanzos con pimiento, tomate, atún y un chorro de aceite de oliva.
+
+## 3. Una alimentación equilibrada
+
+10. ● Nombra cuatro rasgos de una alimentación equilibrada.
+11. ● ¿Por qué el agua debe ser la bebida principal frente a los refrescos azucarados?
+12. ●● Un anuncio asegura que una infusión «elimina toxinas y adelgaza sin esfuerzo». Da tres motivos para desconfiar de ese mensaje.
+13. ●● ¿Por qué resulta sospechoso que una dieta de moda elimine por completo un grupo entero de alimentos, sin que lo indique un médico?
+14. ●●● Busca una recomendación de alimentación en el envase de un producto, un anuncio o una red social, aplícale las señales de alarma del apartado y decide si te fías. Cita la fuente.
+
+## 4. La imagen corporal y lo que la rodea
+
+15. ● ¿Por qué las imágenes de cuerpos que ves en publicidad no representan la realidad?
+16. ●● ¿Por qué no se puede saber si alguien está sano solo con mirar su aspecto físico?
+17. ●● ¿A quién puedes acudir si te preocupa tu relación con la comida o con tu cuerpo, o la de alguien cercano?
+18. ●● Explica por qué un trastorno de la conducta alimentaria no es «una manía» ni una elección.
+19. ●●● Observa durante unos días el tipo de contenido sobre cuerpos o alimentación que aparece en tus redes sociales. Analiza qué te ofrece y qué intenta venderte en realidad.
+
+## 5. Relaciones de buen trato
+
+20. ● Nombra dos señales de una relación de buen trato.
+21. ● Nombra dos señales de una relación que no lo es.
+22. ●● Explica por qué revisar el móvil de tu pareja o exigirle sus contraseñas no es una prueba de cariño.
+23. ●● ¿Por qué el respeto a la diversidad afectivo-sexual forma parte de una relación de buen trato?
+24. ●●● Piensa en una amistad o una relación —real, o de una serie o película que conozcas— y analízala con la tabla del apartado: ¿qué señales de cada columna aparecen?
+
+## 6. Sueño, movimiento y pantallas
+
+25. ● ¿Cuántas horas de sueño se recomiendan a tu edad?
+26. ● ¿Cuánta actividad física diaria se recomienda a tu edad?
+27. ●● Nombra tres cosas que ocurren en tu cuerpo mientras duermes.
+28. ●● Un compañero dice que, como entrena dos horas los sábados, ya no necesita moverse el resto de la semana. Explica por qué eso no basta para evitar el sedentarismo.
+29. ●●● Durante una semana, anota tus horas de sueño, de movimiento y de pantallas. Analiza qué actividad le quita tiempo a cuál y propón un cambio realista.
+
+## 7. Las drogas
+
+30. ● ¿Qué es una droga y qué es la dependencia?
+31. ● ¿Por qué que una droga sea legal no significa que sea inofensiva?
+32. ●● Explica por qué el alcohol daña más al cerebro de una persona adolescente que al de una persona adulta.
+33. ●● ¿Por qué tener pensada de antemano una excusa o un plan ayuda a resistir la presión de grupo?
+34. ●●● Diseña un mensaje breve para una campaña escolar que desmonte la idea de que «a los doce años todo el mundo prueba el alcohol». Indica en qué dato del apartado te apoyas.
+
+## Reto final
+
+35. ●● Relaciona el apartado 1 (las tres dimensiones de la salud) con el apartado 6 (sueño, movimiento y pantallas): explica cómo un mal hábito de sueño puede afectar a la vez a la dimensión física y a la dimensión mental.
+36. ●●● Un compañero de clase te cuenta que se siente presionado por su grupo de amigos para probar el alcohol, y que además últimamente se compara mucho con cuerpos que ve en redes sociales. Redacta, en pocas líneas, qué le dirías, relacionando lo aprendido sobre presión de grupo e imagen corporal.

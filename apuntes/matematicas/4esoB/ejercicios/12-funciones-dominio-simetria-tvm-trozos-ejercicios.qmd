@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Funciones: dominio, simetría, TVM y funciones a trozos"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/12-funciones-dominio-simetria-tvm-trozos.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/12-funciones-dominio-simetria-tvm-trozos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+  - codigo: "5.1"
+    texto: "Deducir relaciones entre los conocimientos y experiencias matemáticas, formando un todo coherente."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+funciones y contextos de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-funciones-dominio-simetria-tvm-trozos-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Dominio de una función
+
+1. ● Obtén el dominio de $f(x)=\dfrac{1}{x-8}$.
+2. ● Obtén el dominio de $f(x)=\sqrt{x-11}$.
+3. ●● Obtén el dominio de $f(x)=\dfrac{3x}{x^2-25}$ (factoriza antes el denominador).
+4. ●●● La función $f(x)=\sqrt{\dfrac{1}{x+4}}$ combina una raíz con una fracción. Obtén su dominio.
+5. ● Obtén el dominio de $f(x)=\dfrac{7}{x+2}$.
+6. ●● Obtén el dominio de $f(x)=\dfrac{x+1}{x^2-4x}$ (factoriza antes el denominador).
+7. ●●● En una raíz de índice par hay que exigir que el radicando no sea negativo, pero en una raíz de índice impar (como $\sqrt[3]{\ }$) esa condición no aparece. Explica a qué se debe la diferencia, apoyándote en un ejemplo con $\sqrt[3]{x}$.
+
+## 2. Simetría: funciones pares e impares
+
+1. ● Clasifica $f(x)=x^6-4$ (calcula $f(-x)$).
+2. ● La función $f(x)=-3x$, ¿es par, impar o ninguna de las dos? Apóyate en $f(-x)$.
+3. ●● La función $f(x)=x^2-6x$: obtén $f(-x)$ y decide, contrastándolo con la propia $f(x)$ y con su opuesta, si resulta par, impar o ninguna de las dos cosas.
+4. ●●● Demuestra que el producto de dos funciones impares es siempre una función par.
+5. ● Clasifica $f(x)=x^5$ (calcula $f(-x)$).
+6. ●● Clasifica $f(x)=x^4+x^2$ (calcula $f(-x)$ y compáralo con $f(x)$).
+7. ●●● Se sabe que $f$ es una función impar y que $f(3)=7$. Sin conocer la fórmula de $f$, obtén el valor de $f(-3)$.
+
+## 3. TVM y funciones a trozos
+
+1. ● Un taxi cobra $f(x)=3x$ € si $0\le x\le4$ km, y $f(x)=12+2(x-4)$ € si $x>4$ km. Sustituye $x=4$ en cada una de las dos expresiones y verifica que ambas dan el mismo coste.
+2. ● Obtén la tasa de variación media de $f(x)=x^2+2$ entre $x=1$ y $x=3$.
+3. ●● Una función a trozos es $f(x)=2x-1$ si $x<0$, y $f(x)=x+3$ si $x\ge0$. Calcula $f(-3)$, $f(0)$ y $f(4)$, y la TVM entre $x=-3$ y $x=4$.
+4. ●●● Un objeto en movimiento tiene una TVM de posición de $-2$ m/s en cierto intervalo de tiempo. Interpreta, con sus unidades, qué significa ese valor y por qué el signo importa.
+5. ● Una plataforma de almacenamiento cobra $f(x)=8$ € si se usan hasta $5$ GB, y $f(x)=8+1{,}2(x-5)$ € si se superan. Calcula el coste de usar $5$ GB y el de usar $12$ GB.
+6. ●● Calcula la TVM de $f(x)=x^3$ entre $x=-1$ y $x=2$.
+7. ●●● La plataforma del ejercicio 5 añade un tercer tramo: a partir de $20$ GB, cada GB adicional cuesta $2$ €, sumados al coste ya acumulado hasta esos $20$ GB. Calcula el coste de usar $25$ GB, indicando primero cuánto cuestan esos $20$ GB con la fórmula del segundo tramo.
+
+## Reto final
+
+1. ●●● Retoma la función del apartado 1 (ejercicio 3: $f(x)=\dfrac{3x}{x^2-25}$). Comprueba si es par, impar o ninguna de las dos, aplicando lo que aprendiste en el apartado 2.
+2. ●●● Retoma la función a trozos del apartado 3 (ejercicio 3). Comprueba si tiene sentido preguntarse si es par o impar, teniendo en cuenta que cada trozo usa una fórmula distinta según el signo de $x$.
+3. ●●● Retoma la tarifa de la plataforma de almacenamiento del apartado 3 (ejercicios 5 y 7). Calcula la TVM del coste entre $x=5$ GB y $x=20$ GB, e interpreta ese resultado con sus unidades.
+4. ●●● Sintetiza los tres apartados: explica por qué, antes de clasificar una función como par o impar (apartado 2) o de calcular su TVM en un intervalo (apartado 3), conviene comprobar primero que ese intervalo está contenido en su dominio (apartado 1).

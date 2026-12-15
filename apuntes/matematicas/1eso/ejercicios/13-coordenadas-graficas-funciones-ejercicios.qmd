@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Coordenadas, gráficas y funciones"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 13
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/13-coordenadas-graficas-funciones.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/13-coordenadas-graficas-funciones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`13-coordenadas-graficas-funciones-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. El plano cartesiano
+
+1. ● Di en qué cuadrante está cada punto: $(3,4)$, $(-5,2)$, $(-1,-4)$, $(6,-2)$.
+2. ● Representa en papel cuadriculado: $A(3,1)$, $B(-2,3)$, $C(0,-4)$.
+3. ●● ¿Qué tienen en común todos los puntos cuya abscisa vale 3?
+4. ●●● Representa $A(2,2)$, $B(6,2)$ y $C(6,5)$, y únelos con segmentos. Para que la figura se convierta en un rectángulo completo hace falta un cuarto vértice: calcula sus coordenadas razonando la posición que debe ocupar.
+
+## 2. Qué es una función
+
+5. ● ¿Cuál es la variable dependiente en «la altura de una planta depende de los días que lleva creciendo»?
+6. ●● Pon dos ejemplos propios de magnitudes relacionadas entre sí.
+7. ●●● ¿Es función la relación «a cada libro, su número de páginas»? ¿Y «a cada número de páginas, los libros que lo tienen»? Explica la diferencia.
+8. ●● En la relación «litros de gasolina consumidos según los kilómetros recorridos», identifica cuál es la variable independiente y cuál la dependiente.
+
+## 3. Leer una gráfica
+
+9. ● Describe con el vocabulario del apartado una gráfica que baja, se mantiene y vuelve a bajar.
+10. ●● Dibuja la gráfica de la velocidad de un coche que arranca, mantiene una velocidad constante y frena hasta pararse. ¿Dónde está el máximo?
+11. ●● Dibuja la gráfica de la cantidad de agua en una piscina que se llena, se mantiene llena un tiempo y luego se vacía para el invierno.
+12. ●●● Una gráfica de la temperatura de un horno tiene un tramo horizontal muy largo. ¿Significa necesariamente que el horno está apagado? Explica dos situaciones posibles en las que eso podría ocurrir.
+
+## 4. Tabla, gráfica y fórmula: tres caras de lo mismo
+
+13. ● Calcula los valores de $y = 4x$ que corresponden a $x = 0, 1, 2$ y $3$, organízalos en una tabla y sitúa esos puntos en unos ejes.
+14. ●● Obtén los valores de $y = x + 5$ cuando $x$ toma los valores 0, 1, 2 y 3, y comprueba si la recta que forman esos puntos atraviesa el origen.
+15. ●● De estas relaciones, indica cuáles son proporcionales: $y = 7x$; $y = x + 3$; $y = 0{,}2x$.
+16. ●● Una piscina hinchable cobra 15 € de instalación más 8 € por hora de alquiler. Escribe la fórmula del coste y di si es proporcional.
+17. ●● Haz la tabla de $y = 2x - 1$ para $x = 0, 1, 2, 3$ y explica por qué esta relación no es proporcional.
+18. ●●● Se sabe que una determinada recta pasa por el origen y también por el punto $(5,20)$. Deduce la fórmula que la describe y utilízala para averiguar cuánto vale $y$ cuando $x = 9$.
+
+## 5. Gráficas que engañan
+
+19. ●● Busca una gráfica en una noticia o en un anuncio y comprueba si su eje vertical empieza en 0.
+20. ●● Toma una misma serie de datos y represéntala dos veces con ejes verticales distintos: la primera empezando en cero y la segunda empezando muy cerca del valor más bajo de la serie. Compara qué impresión transmite cada versión.
+21. ●●● Si un cartel publicitario dibuja una moneda que dobla su diámetro para representar que un premio se ha duplicado, ¿por cuánto se multiplica realmente la superficie dibujada? Relaciónalo con lo que aprendiste sobre áreas en el tema anterior.
+
+## Reto final
+
+22. ●●● Une lo aprendido en los apartados 1 y 4: la recta $y = 3x$ pasa por el origen. Halla las coordenadas del punto de esa recta cuya abscisa es 7, y di en qué cuadrante estaría ese mismo punto si la abscisa fuera $-7$.
+23. ●●● Une lo aprendido en los apartados 4 y 5: un gráfico de barras muestra los ingresos de una tienda con el eje vertical empezando en 8 000 en vez de en 0, aunque los ingresos reales solo varían entre 8 200 y 8 400. Explica por qué esa diferencia tan pequeña puede parecer enorme en el dibujo.
+24. ●●● Une lo aprendido en los apartados 2 y 3: describe con vocabulario preciso (variable independiente, variable dependiente, crece, decrece, constante) la relación entre las horas transcurridas desde la comida y el nivel de hambre de una persona, suponiendo que el hambre baja justo después de comer, se mantiene baja un rato y luego vuelve a subir poco a poco.
+25. ●●● Une lo aprendido en los apartados 1 y 5: si un gráfico circular exagera un sector duplicando su radio para representar que su valor se ha duplicado, ¿por qué sigue siendo engañoso aunque el ángulo del sector no cambie? Explica qué ocurre con la superficie dibujada.

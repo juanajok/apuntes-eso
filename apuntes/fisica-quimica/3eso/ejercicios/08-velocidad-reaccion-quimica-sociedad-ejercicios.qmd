@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Velocidad de reacción, química y sociedad"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/08-velocidad-reaccion-quimica-sociedad.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/08-velocidad-reaccion-quimica-sociedad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Identificar en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "6.2"
+    texto: "Analizar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+ejemplos y situaciones de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`08-velocidad-reaccion-quimica-sociedad-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Qué es la velocidad de reacción
+
+1. ● Ordena de más rápida a más lenta: el fraguado del cemento, la maduración de un plátano, la explosión de un globo de gas.
+2. ● ¿En qué escala de tiempo aproximada ocurre la oxidación de una tubería de cobre expuesta a la intemperie?
+3. ●● Dos procesos transforman una sustancia en otra: la formación de una estalactita y el encendido de una cerilla. Explica por qué, aunque ambos sean cambios químicos, sus velocidades son radicalmente distintas.
+
+## 2. El modelo de colisiones
+
+4. ● Enumera las tres condiciones que necesita un choque entre partículas para ser eficaz.
+5. ●● En un depósito hay metano y oxígeno mezclados a temperatura ambiente y no ocurre nada visible, pero basta una chispa para que ardan de golpe. Explica esta situación con el concepto de energía de activación.
+6. ●●● El hidrógeno y el cloro gaseosos pueden mezclarse en la oscuridad sin que reaccionen de forma apreciable, pero si la mezcla se ilumina con luz intensa reaccionan de forma explosiva. Propón una explicación, en términos del modelo de colisiones, de por qué la luz puede desencadenar la reacción.
+
+## 3. Los factores
+
+7. ● Explica por qué la masa de pan fermenta más deprisa en una cocina calurosa que en un lugar fresco.
+8. ● ¿Por qué arde mejor una hoguera si se sopla sobre las brasas?
+9. ●● Compara la velocidad de combustión de un tronco entero y la de virutas de madera del mismo tronco. Justifica la diferencia.
+10. ●● Un detergente para lavavajillas contiene enzimas que permiten lavar a 30 °C con la misma eficacia que otro sin enzimas a 60 °C. Explica qué papel están haciendo esas enzimas.
+11. ●● Explica por qué una pastilla de caldo concentrado se disuelve antes en agua caliente que en agua fría, usando el modelo de colisiones.
+12. ●●● Diseña un experimento para comprobar si el tamaño de los trozos de patata cruda afecta a la velocidad con la que se descompone el agua oxigenada gracias a la enzima catalasa que contiene la patata. Indica qué mides y qué mantienes fijo.
+13. ●●● Un compañero prueba a la vez agua oxigenada más concentrada y patata troceada muy fina, observa que la reacción va mucho más deprisa y concluye que la concentración es el factor decisivo. Explica en qué falla su razonamiento.
+
+## 4. La química y el medio ambiente
+
+14. ● ¿Qué gas fue el principal responsable de la destrucción de la capa de ozono y en qué productos se utilizaba?
+15. ●● ¿Por qué la desulfuración de los combustibles y los filtros en las centrales lograron reducir con éxito la lluvia ácida?
+16. ●● El plomo se añadía antiguamente a la gasolina para mejorar el rendimiento de los motores, hasta que se prohibió al comprobarse que era tóxico y contaminaba el aire de las ciudades. Compara este caso con el de los CFC: ¿por qué ambas prohibiciones resultaron relativamente fáciles de aplicar?
+17. ●●● Explica por qué el efecto invernadero resulta un problema ambiental más difícil de resolver que el agujero de ozono, aunque los dos sean problemas químicos de la atmósfera.
+
+## 5. La química y la sociedad
+
+18. ● Cita dos aportaciones de la química que hayan mejorado la salud o la alimentación de la humanidad.
+19. ●● Explica con tus palabras en qué consiste la química verde y pon un ejemplo distinto de los citados en el apunte.
+20. ●●● Una fábrica sustituye un disolvente orgánico tóxico por agua en uno de sus procesos, y además introduce un catalizador que permite trabajar a 60 °C en vez de a 200 °C. Explica qué principios de la química verde está aplicando en cada uno de los dos cambios.
+
+## 6. Tu proyecto: un problema del entorno
+
+21. ●● Propón un problema con componente químico distinto de los citados en el apunte que podrías estudiar en tu barrio o en tu instituto, y explica en qué consiste su componente químico.
+22. ●● Para el problema que has elegido, indica un dato concreto que podrías medir tú mismo y durante cuánto tiempo lo recogerías.
+23. ●●● Un compañero de clase presenta como propuesta de proyecto la frase «habría que reciclar más en el instituto». Explica por qué esto no es todavía una propuesta válida según los criterios de este apartado, y reformúlala como una actuación concreta.
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 2 y 3: explica, usando el modelo de colisiones, por qué subir la temperatura de una reacción aumenta la velocidad por dos motivos a la vez, y no solo por uno.
+25. ●●● Une lo aprendido en los apartados 4 y 5: son muchos los que consideran el Protocolo de Montreal el acuerdo internacional sobre medio ambiente que mejor ha funcionado hasta hoy. Explica qué condición señalada en el apartado 4 hizo posible ese éxito, y por qué esa misma condición no se cumple, de momento, en el caso del cambio climático.

@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Polinomios"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/04-polinomios.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/04-polinomios-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`04-polinomios-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Monomios, binomios y polinomios
+
+1. ● ¿Cuál es el grado de $7x^3 - 4x + 9$? ¿Y su término independiente?
+2. ● Clasifica como monomio, binomio o polinomio: $8x^4$; $3x+7$; $x^2-5x+2$.
+3. ●● Ordena de mayor a menor grado: $2x - 5x^4 + 3 - x^2$.
+4. ●● Escribe un polinomio de grado 3, con coeficiente principal 2 y término independiente 0.
+5. ●●● Escribe un polinomio de grado 5 que tenga exactamente 3 términos, y explica cómo se llamaría esa misma expresión si tuviera solo 2 términos.
+
+## 2. Suma y resta de polinomios
+
+6. ● Suma: $(3x^2+2x-4) + (x^2-6x+5)$.
+7. ● Resta: $(4x^2-3x+1) - (2x^2+5x-7)$.
+8. ●● Calcula: $(2x^3-x^2+4x) - (2x^3+3x^2-x+6)$.
+9. ●● Dados $P(x)=5x^2-3$ y $Q(x)=2x^2+4x-2$, obtén el polinomio suma de ambos y, por separado, el que resulta de restarle $Q(x)$ a $P(x)$.
+10. ●●● Encuentra el polinomio que hay que sumar a $3x^2-2x+1$ para obtener $5x^2+x-4$.
+
+## 3. Multiplicación de polinomios
+
+11. ● Multiplica: $5x \cdot (2x^2-3x+4)$.
+12. ● Multiplica: $-3x^2 \cdot (x-4)$.
+13. ●● Multiplica: $(x+6)(x+2)$.
+14. ●● Multiplica: $(x-5)(x+8)$.
+15. ●●● Multiplica: $(3x-2)(2x+5)$.
+
+## 4. Factor común
+
+16. ● Extrae factor común: $7x^2+14x$.
+17. ● Extrae factor común: $4x^3-8x^2$.
+18. ●● Extrae factor común: $10x^3+5x^2-15x$.
+19. ●● Comprueba, multiplicando, que $3x(4x-7)=12x^2-21x$.
+20. ●●● Extrae factor común y comprueba el resultado: $x^5-x^4+x^3$.
+
+## 5. Igualdades notables
+
+21. ● Desarrolla: $(x+9)^2$.
+22. ● Desarrolla: $(x-4)^2$.
+23. ●● Desarrolla: $(x+10)(x-10)$.
+24. ●● Con $a=5$ y $b=2$, calcula por separado $(a+b)^2$ y $a^2+2ab+b^2$, y comprueba que dan el mismo resultado.
+25. ●●● Factoriza $x^2-49$ como producto de dos binomios, apoyándote en la tercera igualdad notable leída en sentido inverso.
+
+## Reto final
+
+26. ●●● Une lo aprendido en los apartados 3 y 5: multiplica $(x+6)(x-6)$ usando el modelo de área del apartado 3, y comprueba que el resultado coincide con lo que predice la igualdad notable correspondiente.
+27. ●●● Une lo aprendido en los apartados 2 y 4: calcula $(6x^2+9x) - (2x^2+3x)$ y extrae después factor común del resultado.
+28. ●●● Une lo aprendido en los apartados 1 y 5: indica el grado del polinomio que resulta al desarrollar $(x+3)^2$, y explica por qué ese grado es el doble del grado del binomio original.

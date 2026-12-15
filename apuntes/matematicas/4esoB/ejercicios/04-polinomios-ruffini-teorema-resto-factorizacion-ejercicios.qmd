@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Polinomios: Ruffini, teorema del resto y factorización"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/04-polinomios-ruffini-teorema-resto-factorizacion.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/04-polinomios-ruffini-teorema-resto-factorizacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+polinomios, binomios y fracciones de este cuaderno son distintos de los
+que aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo
+el razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`04-polinomios-ruffini-teorema-resto-factorizacion-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Factorización completa
+
+1. ● Comprueba que $x=5$ es raíz de $x^3-5x^2-16x+80$, evaluando el polinomio en $x=5$.
+2. ● A partir del resultado anterior, aplica Ruffini con $a=5$ al polinomio $x^3-5x^2-16x+80$ y obtén su factorización completa.
+3. ●● $x^4-25x^2+144$ tiene solo potencias pares de $x$: haciendo el cambio $z=x^2$ se convierte en una ecuación de segundo grado. Resuélvela y factoriza el polinomio original por completo.
+4. ●●● Factoriza completamente $x^4+2x^3-21x^2-22x+40$ (prueba primero con $x=1$).
+5. ● Comprueba que $x=-5$ es raíz de $x^3+5x^2-4x-20$, evaluando el polinomio en $x=-5$.
+6. ●● A partir del resultado anterior, aplica Ruffini con $a=-5$ al polinomio $x^3+5x^2-4x-20$ y obtén su factorización completa.
+7. ●●● Sin resolver ningún caso concreto, explica por qué un polinomio de grado 4 puede necesitar hasta tres aplicaciones de la regla de Ruffini para quedar factorizado por completo en factores de grado 1.
+
+## 2. Potencias de un binomio
+
+1. ● Calcula $(x+5)^3$.
+2. ● Calcula $(x-6)^3$.
+3. ●● Calcula $(x+2)^4$, apoyándote en los coeficientes correspondientes al desarrollo de una cuarta potencia.
+4. ●●● Calcula $(x-5)^4$, y comprueba, sustituyendo $x=1$, que el resultado coincide con calcular directamente $(1-5)^4$.
+5. ● Calcula $(x+6)^3$.
+6. ●● A partir de la fila de $(a+b)^5$, que es $1,5,10,10,5,1$, obtén la fila correspondiente a $(a+b)^6$.
+7. ●●● Sin desarrollar ningún binomio, explica qué relación hay entre la suma de los coeficientes de una fila del triángulo de Tartaglia y una potencia de $2$ (pista: sustituye $a=b=1$ en $(a+b)^n$).
+
+## 3. Fracciones algebraicas
+
+1. ● Simplifica $\dfrac{x^2-36}{x^2+x-30}$.
+2. ● Simplifica $\dfrac{x^2-49}{x+7}$.
+3. ●● Suma $\dfrac{3}{x-2}+\dfrac{4}{x+2}$.
+4. ●●● Resta $\dfrac{x}{x^2-4}-\dfrac{1}{x-2}$ (factoriza primero el primer denominador).
+5. ● Simplifica $\dfrac{x^2-64}{x-8}$.
+6. ●● Resta $\dfrac{5}{x+4}-\dfrac{3}{x-4}$.
+7. ●●● Compara los ejercicios 1 y 5 de este apartado: ambos parten de una diferencia de cuadrados. Explica qué patrón general permite anticipar, antes incluso de factorizar, que una fracción de la forma $\dfrac{x^2-a^2}{x-a}$ se va a simplificar a $x+a$.
+
+## Reto final
+
+1. ●●● Retoma el polinomio $x^3-5x^2-16x+80$ del apartado 1 (ejercicios 1 y 2). Usa su factorización completa para resolver la ecuación $x^3-5x^2-16x+80=0$.
+2. ●●● Usando la fila de $(a+b)^6$ que obtuviste en el ejercicio 6 del apartado 2, calcula $(x+1)^6$ sin repetir el razonamiento fila por fila.
+3. ●●● Retoma la factorización de $x^4-25x^2+144$ del ejercicio 3 del apartado 1, y úsala para simplificar la fracción $\dfrac{x^4-25x^2+144}{x^2-16}$.
+4. ●●● Sintetiza los tres apartados: explica por qué factorizar completamente un polinomio (apartado 1) resulta útil tanto para resolver ecuaciones de grado mayor que dos como para simplificar fracciones algebraicas (apartado 3), mientras que desarrollar la potencia de un binomio (apartado 2) va, en cierto sentido, en la dirección contraria: parte de unos factores para obtener un polinomio expandido.

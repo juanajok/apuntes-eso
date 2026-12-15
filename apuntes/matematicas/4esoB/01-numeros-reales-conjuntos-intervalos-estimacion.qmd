@@ -1,0 +1,279 @@
+---
+title: "Números reales: conjuntos, intervalos y estimación"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 1
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Realización de estimaciones en diversos contextos analizando y acotando
+  el error cometido. Diferentes representaciones de una misma cantidad.
+  Los conjuntos numéricos (naturales, enteros, racionales y reales):
+  relaciones entre ellos y propiedades. Orden en la recta numérica.
+  Representación de números irracionales sobre ella. Intervalos (abiertos,
+  cerrados, mixtos y semirrectas).
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Reformular de forma verbal y gráfica problemas matemáticos, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+    donde: "Apartado 1: clasificar un número exige interpretar y reformular la relación de pertenencia y de inclusión entre los distintos conjuntos numéricos."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+    donde: "Apartado 2: emplear con precisión la notación de intervalos (paréntesis, corchetes, infinito) es el lenguaje matemático propio de este apartado."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+    donde: "Apartado 3: comprobar que el valor real de una magnitud estimada está efectivamente dentro del intervalo calculado es comprobar la corrección matemática de la solución."
+objetivos:
+  - "Clasificar un número real según el conjunto numérico (N, Z, Q, I, R) al que pertenece, reconociendo la relación de inclusión N⊂Z⊂Q⊂R"
+  - "Representar números reales y distintos tipos de intervalos (abiertos, cerrados, mixtos y semirrectas) en la recta numérica, empleando la notación adecuada"
+  - "Realizar una estimación razonada de una cantidad, acotar el error cometido y expresar el resultado como un intervalo"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/01_Reales_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de los números reales en 4º ESO B. Se comprobó que las operaciones con enteros/fracciones/decimales, la fracción generatriz, el error absoluto y relativo, y los intervalos básicos ya se cubrieron en cursos anteriores (1º a 3º de ESO, compartidos con la opción A), por lo que este apunte se centra en tres contenidos poco desarrollados en cursos previos: la jerarquía formal de conjuntos numéricos, las semirrectas como tipo de intervalo, y la estimación con acotación del error expresada como intervalo. La fuente incluye además un apartado sobre \"entornos\" (apartado 4.3) que no aparece citado en los saberes básicos del decreto para este tema, así que se deja fuera de este apunte; podría retomarse más adelante si resulta útil para el tema de límites. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Clasificar un número real según el conjunto numérico (N, Z, Q, I, R) al que pertenece, reconociendo la relación de inclusión N⊂Z⊂Q⊂R"
+    actividades: "Apartado 1 (Conjuntos numéricos), ejemplo resuelto y ejercicios"
+    criterio: "1.1"
+  - objetivo: "Representar números reales y distintos tipos de intervalos (abiertos, cerrados, mixtos y semirrectas) en la recta numérica, empleando la notación adecuada"
+    actividades: "Apartado 2 (Intervalos y semirrectas), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+  - objetivo: "Realizar una estimación razonada de una cantidad, acotar el error cometido y expresar el resultado como un intervalo"
+    actividades: "Apartado 3 (Estimación con acotación del error), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: definiciones formales, ejemplos numéricos y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 usa un contexto de medición real (un terreno, un depósito) para mostrar que acotar el error no es un capricho matemático, sino una necesidad cuando no se puede medir con precisión absoluta."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Números racionales e irracionales, fracción generatriz, error absoluto y relativo, intervalos básicos (tema 1, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** un número real según el conjunto numérico al que pertenece.
+2. **Representar** números reales e intervalos (incluidas las semirrectas) en la recta real.
+3. **Estimar** una cantidad y acotar su error como un intervalo.
+
+## ¿Qué necesitas recordar?
+
+1. ¿Qué hace que un número sea racional y no irracional?
+2. Escribe la fracción generatriz de $0{,}\overline{3}$.
+3. Calcula el error absoluto al aproximar $\pi$ por $3{,}14$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Que se pueda escribir como cociente de dos números enteros (una fracción).
+2. $0{,}\overline{3}=\dfrac{3}{9}=\dfrac{1}{3}$.
+3. $|\pi-3{,}14|\approx|3{,}14159-3{,}14|=0{,}00159$.
+
+Este tema retoma esas tres ideas para formalizar la jerarquía de
+conjuntos numéricos, precisar la notación de intervalos, y usar la
+acotación del error para dar estimaciones fiables.
+:::
+
+## Un mapa de los números
+
+Ya conoces los números naturales, enteros, racionales e irracionales por
+separado. Este tema los organiza en un único mapa, con relaciones de
+inclusión precisas, y añade dos herramientas: una notación completa para
+describir subconjuntos de la recta real (intervalos y semirrectas), y un
+método para dar una estimación honesta cuando no se puede medir con
+precisión absoluta.
+
+## 1. Conjuntos numéricos
+
+::: {.callout-note title="Vocabulario"}
+$\mathbb{N}$ (naturales) $\subset$ $\mathbb{Z}$ (enteros) $\subset$
+$\mathbb{Q}$ (racionales) $\subset$ $\mathbb{R}$ (reales). Los números
+**irracionales**, $\mathbb{I}$, son los reales que no son racionales:
+$\mathbb{I}=\mathbb{R}-\mathbb{Q}$.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica estos números en el conjunto numérico más pequeño al que
+pertenecen: a) $-7$; b) $\dfrac{3}{8}$; c) $\sqrt{5}$; d) $-\sqrt{25}$;
+e) $6{,}0$; f) $2{,}4\overline{5}$.*
+
+a) $-7$ es un entero negativo: $\mathbb{Z}$ (no $\mathbb{N}$, por ser negativo).
+
+b) $\dfrac{3}{8}$ no es entero: $\mathbb{Q}$.
+
+c) $\sqrt{5}$ no es exacta (5 no es un cuadrado perfecto): $\mathbb{I}$.
+
+d) $-\sqrt{25}=-5$: aunque tiene forma de raíz, el resultado es un entero: $\mathbb{Z}$.
+
+e) $6{,}0=6$: $\mathbb{N}$.
+
+f) $2{,}4\overline{5}$ es decimal periódico, tiene fracción generatriz: $\mathbb{Q}$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Clasificar una raíz cuadrada como irracional sin comprobar primero si el
+radicando es un cuadrado perfecto. $-\sqrt{25}=-5$ es un número entero,
+no irracional: hay que simplificar antes de clasificar.
+:::
+
+### Ejercicios
+
+1. ● Clasifica: $-3$, $\dfrac{5}{2}$, $0$.
+2. ● Clasifica: $\sqrt{9}$, $\sqrt{7}$.
+3. ●● Clasifica: $3{,}1\overline{6}$, $-\sqrt{2}$.
+4. ●●● Explica, usando la definición de número racional como cociente de dos enteros, por qué todo número entero es también racional.
+
+### Ejemplo a medias
+
+*Clasifica el número $-\sqrt{36}$.*
+
+$$-\sqrt{36}=\underline{\phantom{-6}}$$
+
+que es un número entero, así que pertenece a $\underline{\phantom{\mathbb{Z}}}$.
+
+## 2. Intervalos y semirrectas
+
+::: {.callout-note title="Vocabulario"}
+Además de los intervalos abiertos $(a,b)$, cerrados $[a,b]$ y mixtos
+$(a,b]$ o $[a,b)$, existen las **semirrectas**: intervalos con un solo
+extremo, como $(-\infty,a)$, $(-\infty,a]$, $(a,+\infty)$ o
+$[a,+\infty)$.
+:::
+
+### Ejemplo resuelto
+
+*Escribe en notación de intervalo: a) los números mayores o iguales que
+$-2$; b) los números menores que $5$.*
+
+a) $[-2,+\infty)$
+
+b) $(-\infty,5)$
+
+::: {.callout-tip title="Recuerda"}
+El símbolo $\infty$ nunca lleva corchete, siempre paréntesis: no tiene
+sentido "incluir" el infinito, porque no es un número, sino una forma de
+indicar que la semirrecta no tiene fin.
+:::
+
+![Un círculo relleno marca un extremo incluido; un círculo vacío, uno excluido.](figuras/recta-real-intervalos.svg){#fig-recta-intervalos fig-alt="Una recta numérica horizontal graduada de menos seis a ocho, con una flecha en cada extremo. Encima de la recta hay cuatro segmentos a distinta altura, cada uno con un tipo de intervalo: en color teja, el intervalo abierto (menos cuatro, menos uno) con círculos vacíos en ambos extremos; en color azul, el intervalo cerrado [cero, tres] con círculos rellenos en ambos extremos; en color dorado, el intervalo semiabierto (cuatro, seis] con un círculo vacío en el cuatro y uno relleno en el seis; y en gris oscuro, la semirrecta [siete, más infinito) con un círculo relleno en el siete y una flecha hacia la derecha sin límite."}
+
+### Ejercicios
+
+1. ● Escribe en notación de intervalo: los números mayores que $3$.
+2. ● Escribe en notación de intervalo: los números menores o iguales que $-1$.
+3. ●● Escribe en notación de intervalo el conjunto de números entre $-4$ y $2$, incluyendo el $-4$ pero no el $2$.
+4. ●●● Representa en la recta real la unión de los intervalos $(-\infty,-1]$ y $[3,+\infty)$, y explica con palabras qué números **no** pertenecen a esa unión.
+
+## 3. Estimación con acotación del error
+
+::: {.callout-note title="Vocabulario"}
+Cuando una magnitud no se conoce con exactitud, pero sí se sabe que está
+entre dos valores, se puede dar una **estimación** (un valor central
+razonable) y **acotar el error**: expresar el resultado como el
+intervalo entre los valores mínimo y máximo posibles.
+:::
+
+### Ejemplo resuelto
+
+*Un terreno rectangular mide entre 18 y 22 metros de largo, y entre 9 y
+11 metros de ancho. Estima su área y acota el intervalo donde se
+encuentra.*
+
+Área mínima: $18\cdot9=162$ m². Área máxima: $22\cdot11=242$ m².
+
+$$\text{Área} \in [162, 242] \text{ m}^2$$
+
+Como estimación central, se puede usar el producto de los valores
+centrales: $20\cdot10=200$ m², que efectivamente está dentro del
+intervalo.
+
+::: {.callout-tip title="Recuerda"}
+Acotar el error no es "adivinar mejor": es dar un intervalo del que se
+tiene la certeza de que contiene el valor real, calculado a partir de los
+valores mínimo y máximo conocidos.
+:::
+
+### Ejercicios
+
+1. ● Un cable mide entre 14 y 16 m. Da una estimación y el intervalo donde se encuentra su longitud real.
+2. ● Dos lados de un rectángulo miden entre 6 y 8 cm, y entre 4 y 6 cm. Estima el área y da el intervalo.
+3. ●● Un depósito se llena con un caudal de entre 8 y 12 litros por minuto, durante 15 minutos. Estima el volumen total y da el intervalo.
+4. ●●● Explica por qué, al multiplicar dos cantidades estimadas con error, el intervalo del resultado no se puede obtener simplemente multiplicando los valores centrales de cada una.
+
+## Resumen visual
+
+**Conjuntos numéricos**: $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$; $\mathbb{I}=\mathbb{R}-\mathbb{Q}$; simplifica antes de clasificar una raíz.
+
+**Intervalos**: abierto, cerrado, mixto, y semirrecta (un solo extremo, con $\infty$ siempre en paréntesis).
+
+**Estimación acotada**: usar los valores mínimo y máximo de los datos para dar un intervalo, no solo un número.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$, y los irracionales son los reales que no son racionales.
+2. Antes de clasificar una raíz, hay que comprobar si se simplifica a un número entero.
+3. Una semirrecta es un intervalo con un solo extremo, como $(-\infty,a)$ o $[a,+\infty)$.
+4. El símbolo $\infty$ siempre lleva paréntesis, nunca corchete.
+5. Estimar con acotación de error significa dar un intervalo, calculado a partir de los valores mínimo y máximo posibles.
+:::
+
+## Autoevaluación
+
+1. Clasifica $-\sqrt{49}$ en el conjunto numérico más pequeño al que pertenece.
+2. Clasifica $\sqrt{11}$ en el conjunto numérico más pequeño al que pertenece.
+3. Clasifica $1{,}2\overline{7}$ en el conjunto numérico más pequeño al que pertenece.
+4. Escribe en notación de intervalo: los números mayores que $0$ y menores o iguales que $10$.
+5. Escribe en notación de intervalo: los números menores que $-3$.
+6. Un rectángulo tiene lados entre 5 y 7 cm, y entre 3 y 5 cm. Estima su área y da el intervalo donde se encuentra.
+7. Un depósito contiene entre 180 y 220 litros. Da una estimación y el intervalo donde se encuentra su capacidad real.
+8. **Verdadero o falso, justificando:** «Toda raíz cuadrada de un número entero positivo es un número irracional».
+9. **Encuentra el error.** Un alumno afirma que $\sqrt{16}$ es un número irracional, "porque tiene una raíz cuadrada". ¿Qué falla en su razonamiento?
+10. Explica con tus palabras la diferencia entre dar un número estimado y dar un intervalo con el error acotado.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $-\sqrt{49}=-7$: es un número entero, $\mathbb{Z}$.
+
+2. $11$ no es un cuadrado perfecto: $\sqrt{11}$ es irracional, $\mathbb{I}$.
+
+3. $1{,}2\overline{7}$ es decimal periódico: tiene fracción generatriz, $\mathbb{Q}$.
+
+4. $(0,10]$.
+
+5. $(-\infty,-3)$.
+
+6. Área mínima: $5\cdot3=15$ cm². Área máxima: $7\cdot5=35$ cm². Área $\in[15,35]$ cm², con estimación central $6\cdot4=24$ cm².
+
+7. Estimación central: $200$ litros. Intervalo: $[180,220]$ litros.
+
+8. **Falso.** Solo es irracional si el número no es un cuadrado perfecto. Por ejemplo, $\sqrt{16}=4$, que es un número entero (y por tanto racional).
+
+9. Le falta comprobar si el radicando es un cuadrado perfecto antes de clasificar. $16=4^2$, así que $\sqrt{16}=4$, un número entero, no irracional.
+
+10. Un número estimado es un único valor aproximado, sin garantía de cuánto puede fallar; un intervalo con el error acotado da un rango completo dentro del cual se tiene la certeza de que está el valor real, calculado a partir de los datos mínimo y máximo conocidos.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar números reales por conjuntos | | | |
+| Representar intervalos y semirrectas | | | |
+| Estimar con acotación de error | | | |
+:::
+
+## Para ampliar
+
+- **Conjuntos numéricos e intervalos — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar intervalos y semirrectas en la recta real de forma dinámica. <https://www.geogebra.org/classic>

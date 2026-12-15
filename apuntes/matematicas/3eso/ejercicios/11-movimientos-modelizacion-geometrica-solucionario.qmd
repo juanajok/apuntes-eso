@@ -1,0 +1,120 @@
+---
+title: "Solucionario — Movimientos y modelización geométrica"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/11-movimientos-modelizacion-geometrica-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Isometrías directas e inversas
+
+1. Es una transformación **directa**: un giro nunca cambia el sentido de la
+   figura, por muchos grados que gire.
+
+2. Es una simetría **inversa**: toda reflexión respecto a un eje invierte el
+   sentido de la figura, como si la mirases en un espejo.
+
+3. El resultado es **directo**. Ninguna de las dos transformaciones invierte
+   el sentido (ni la traslación ni el giro lo hacen), así que su composición
+   tampoco lo invierte.
+
+4. El resultado es **inverso**. Cada simetría axial invierte el sentido una
+   vez; al encadenar tres, el sentido se invierte tres veces, un número
+   impar de inversiones, y por tanto la figura final queda invertida
+   respecto a la de partida.
+
+## Soluciones — 2. Composición de movimientos
+
+1. Sumando componente a componente: $(5,-2)+(-3,6)=(2,4)$. La traslación
+   equivalente es la de vector $(2,4)$.
+
+2. $35°+65°=100°$. El giro equivalente es de 100°.
+
+3. $170°+230°=400°$; como supera la vuelta completa, se resta $360°$:
+   $400°-360°=40°$. El giro equivalente es de 40°.
+
+4. Al aplicar primero el vector $(a,b)$ y después $(-a,-b)$, el
+   desplazamiento total es $(a,b)+(-a,-b)=(0,0)$: la traslación equivalente
+   es el vector nulo, es decir, la transformación identidad. Por eso
+   cualquier punto acaba exactamente donde empezó.
+
+## Soluciones — 3. Mosaicos y el motivo mínimo
+
+1. Mediante una **traslación**: repitiendo la celda unidad en dos
+   direcciones se cubre todo el plano.
+
+2. $360°\div120°=3$: hacen falta tres aplicaciones del giro para completar
+   la vuelta entera. La primera y la segunda aplicación (a 120° y a 240°)
+   colocan el motivo en dos posiciones nuevas; la tercera (a 360°) lo hace
+   coincidir de nuevo con la posición inicial.
+
+3. $360°\div72°=5$: hay que aplicar el giro de 72° **cinco veces** seguidas
+   para que el motivo complete la vuelta entera y regrese a su posición de
+   partida.
+
+4. Al girar el motivo 120° una vez y otra sobre el mismo punto, se obtienen
+   tres copias suyas (a 0°, 120° y 240°) que, juntas, rellenan por completo
+   una celda triangular sin huecos ni superposiciones: esa celda ya
+   funciona como motivo mínimo del mosaico. Repitiendo después esa celda
+   mediante traslaciones en dos direcciones, el diseño se extiende fila
+   tras fila hasta cubrir la porción de plano que se desee.
+
+## Soluciones — 4. Clasificación de frisos
+
+1. La **traslación** en la dirección de la tira: es la única transformación
+   presente en todos los frisos, sea cual sea el motivo.
+
+2. Como la "X" tiene el mismo aspecto al reflejarla de izquierda a derecha,
+   al reflejarla de arriba abajo y al girarla media vuelta, el friso
+   "XXXXX" conserva, además de la traslación: reflexiones respecto a ejes
+   verticales (uno por cada letra y otro a medio camino entre dos letras
+   consecutivas), una reflexión respecto al eje horizontal que recorre toda
+   la tira, y giros de 180° centrados en cada letra y en los puntos
+   intermedios entre letras.
+
+3. Como la "G" no tiene ningún eje de simetría ni coincide consigo misma al
+   girarla 180°, el friso "GGGGG" **no** conserva ninguna simetría
+   adicional: la única transformación que lo deja invariante es la propia
+   traslación que define cualquier friso.
+
+4. Respuesta orientativa (variará según el objeto observado): una
+   barandilla formada por barrotes verticales idénticos e igualmente
+   espaciados suele presentar, además de la traslación, reflexiones
+   respecto a un eje vertical que pasa por cada barrote (y otro a medio
+   camino entre dos barrotes), porque cada barrote es simétrico
+   izquierda-derecha; no suele presentar, en cambio, reflexión respecto al
+   eje horizontal de la tira ni giros de 180°, salvo que el propio diseño
+   del barrote también sea simétrico arriba-abajo.
+
+## Reto final
+
+1. La simetría axial es una transformación **inversa** (invierte el
+   sentido). Al componerla consigo misma sobre el mismo eje, el sentido se
+   invierte dos veces, lo que equivale a no invertirlo: el resultado es la
+   transformación **identidad**, que deja cada punto en su lugar y es, por
+   tanto, una isometría directa.
+
+2. $100°+290°=390°$; restando la vuelta completa, $390°-360°=30°$: el giro
+   equivalente es de 30°. Como $360°\div30°=12$, un giro de ese tamaño
+   generaría una celda en la que cabrían **12 copias** del motivo antes de
+   completar la vuelta.
+
+3. Un giro de 180° también puede ser una de las simetrías adicionales de un
+   friso (igual que ocurría con la "X" en el apartado 4): letras como la
+   "S", la "Z" o la "N", que coinciden consigo mismas al girarlas media
+   vuelta pero no tienen ningún eje de simetría, generarían un friso con
+   giros de 180° como única simetría añadida a la traslación.
+
+4. La simetría axial es una transformación inversa, y la traslación es una
+   transformación directa. Al componer una inversa con una directa, el
+   resultado conjunto es **inverso**: por eso la simetría con deslizamiento
+   se clasifica como una isometría inversa, igual que la simetría axial de
+   la que parte.
+
+5. $150°+240°=390°$; restando la vuelta completa, $390°-360°=30°$: el giro
+   equivalente es de 30°. Ese resultado **no** coincide con el giro de
+   180° que puede aparecer en algunos frisos: 30° es la sexta parte de esa
+   cantidad, no el mismo giro.

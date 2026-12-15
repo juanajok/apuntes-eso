@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Salud y enfermedad: los agentes infecciosos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/09-salud-enfermedad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Salud, enfermedad y causas
+
+1. La salud consiste en un estado de bienestar completo a nivel físico, mental y social, y no simplemente en no padecer ninguna enfermedad.
+
+2. Infecciosas: sarampión, malaria. No infecciosas: artrosis, anemia.
+
+3. Que puede transmitirse de una persona enferma a otra sana, normalmente porque está causada por un organismo capaz de pasar de un cuerpo a otro.
+
+4. Porque el que una enfermedad sea grave o no depende de cómo afecte al organismo, mientras que el que se contagie o no depende de si su causa es un agente capaz de transmitirse a otra persona. Hay enfermedades muy graves, como algunos tipos de cáncer, que no se transmiten en absoluto, y enfermedades muy leves, como un catarro, que se contagian con enorme facilidad.
+
+5. El asma no está causada por ningún organismo que invada el cuerpo, sino por otro tipo de factores, como una predisposición genética o ciertos elementos del ambiente que irritan las vías respiratorias; al no tratarse de una enfermedad infecciosa, no existe ningún patógeno que pueda pasar de una persona a otra, así que no hay ningún riesgo de contagio por estar cerca de alguien que la padece.
+
+6. Se debe a causas muy variadas que no tienen que ver con ningún agente que invada el organismo: por ejemplo, causas genéticas (algunas enfermedades hereditarias), causas relacionadas con el estilo de vida (como buena parte de los casos de diabetes tipo 2) y causas degenerativas asociadas al paso del tiempo (como la artrosis).
+
+## Soluciones — 2. Los agentes patógenos
+
+7. Por ejemplo: la gripe la causa un **virus**; la tuberculosis, una **bacteria**; y el pie de atleta, un **hongo**.
+
+8. Una célula **procariota**, sin núcleo diferenciado.
+
+9. El calificativo no es correcto porque a un virus le faltan justo los rasgos que definen a un ser vivo: no tiene célula propia, no realiza ninguna función de nutrición y no reacciona por sí mismo ante los estímulos. Ni siquiera se reproduce de forma autónoma, sino que necesita colarse dentro de una célula ajena y aprovechar su maquinaria para fabricar copias de sí mismo.
+
+10. Un antibiótico actúa dañando estructuras que son propias de las bacterias, como su pared celular o su forma particular de copiar el ADN. Un virus carece por completo de esas estructuras, porque no tiene células propias ni maquinaria propia: emplea la de la célula que ha invadido. Al no existir en el virus ningún blanco sobre el que actuar, el antibiótico no tiene ningún efecto sobre él.
+
+11. Existen muchos antibióticos porque las bacterias, al ser células con estructuras propias (pared, ribosomas, maquinaria de replicación del ADN), ofrecen muchos puntos distintos sobre los que un fármaco puede actuar sin dañar a las células del paciente. Los virus, en cambio, no tienen estructuras propias que atacar sin dañar también a la célula que han invadido, lo que hace mucho más difícil diseñar antivirales; además, cada virus utiliza la maquinaria celular de una manera particular, así que un antiviral eficaz contra uno no suele funcionar contra otro distinto.
+
+12. La inmensa mayoría de las bacterias que hay en el cuerpo, sobre todo en el intestino, no causan ninguna enfermedad; al contrario, forman parte de la microbiota y cumplen funciones beneficiosas, como ayudar a digerir ciertos componentes de los alimentos o fabricar determinadas sustancias útiles para el organismo. Eliminarlas todas no solo sería innecesario, sino perjudicial, porque se perderían esos beneficios.
+
+## Soluciones — 3. Cómo se transmiten
+
+13. La tuberculosis se transmite por **vía aérea**. Otra enfermedad de esa misma vía es la gripe (o la covid).
+
+14. Un vector es un ser vivo, normalmente un animal, que transporta un patógeno de una persona o animal infectado hasta otra persona sana. Por ejemplo, el mosquito que transmite la malaria.
+
+15. Tendrían sentido medidas relacionadas con el origen del contagio, como garantizar agua potable y una manipulación higiénica de los alimentos, ya que la vía de entrada del patógeno en este caso es la digestiva, a través de agua o comida contaminadas.
+
+16. Lavarse las manos elimina los patógenos que puedan haber quedado en la piel tras tocar una superficie contaminada o a otra persona, así que corta el paso a enfermedades cuya vía de entrada es precisamente el contacto de las manos con la boca o con heridas. Sin embargo, en una enfermedad transmitida por un vector, el patógeno entra directamente en el cuerpo a través de la picadura del animal, sin que las manos intervengan en ese proceso, así que lavarse las manos no actúa sobre la vía real de contagio.
+
+17. Por ejemplo: ventilar con frecuencia las salas comunes, porque diluye la concentración de patógenos en el aire compartido; mantener cierta distancia entre las personas, porque reduce la probabilidad de que las gotitas expulsadas al hablar o toser lleguen a otra persona; y que quien tenga síntomas evite las zonas comunes, porque reduce el tiempo que otras personas comparten aire con quien puede estar contagiando.
+
+18. En este tipo de enfermedades, el patógeno no pasa directamente de una persona a otra, sino que un animal —en este caso la garrapata— lo transporta desde un reservorio hasta la persona, a la que se lo transmite al picarla. La estrategia más eficaz sería evitar la propia picadura, por ejemplo revisando la piel y usando ropa que cubra bien las piernas y los brazos tras caminar por zonas con vegetación alta, ya que actuar sobre el contacto con el vector es más directo que intentar actuar sobre el reservorio del que procede.
+
+## Soluciones — 4. Los antibióticos y su límite
+
+19. Mata a la bacteria o impide que se siga multiplicando.
+
+20. No es eficaz, porque el resfriado común está causado por un virus, y los antibióticos solo actúan sobre bacterias; frente a un virus no tienen ningún efecto.
+
+21. Al tomar el antibiótico mueren casi todas las bacterias de la población, pero entre millones de individuos puede haber, por puro azar, alguno con una variante genética que lo hace resistente a ese antibiótico en concreto. Esa bacteria sobrevive, y al desaparecer todas las rivales que competían con ella por el espacio y el alimento, se multiplica sin ningún obstáculo; toda la generación siguiente desciende de ella y hereda esa resistencia.
+
+22. Que ya no haya síntomas no significa que el organismo se haya librado por completo de la infección: suelen quedar algunas bacterias, y son justo las más difíciles de eliminar las que aguantan hasta el final. Si el paciente abandona el tratamiento en ese momento, deja con vida exactamente a esas supervivientes, que a partir de ahí podrán multiplicarse sin ningún rival que les haga competencia.
+
+23. La frase está mal planteada porque quien se hace resistente no es la persona, sino la propia **bacteria**. Lo que ocurre es que, al tomar antibióticos, se van seleccionando aquellas bacterias que ya tenían por azar alguna variante resistente, de modo que con el tiempo se acumulan más bacterias resistentes en la población, pero el cuerpo de la persona no cambia ni se «acostumbra» a nada.
+
+24. Cada infección bacteriana puede estar causada por una bacteria distinta, que requiere un antibiótico concreto y una dosis ajustada a esa situación; tomar el antibiótico de otra persona, pensado para otra infección distinta, puede no ser eficaz contra la bacteria real y, además, contribuye a seleccionar bacterias resistentes sin necesidad.
+
+## Soluciones — 5. Bulos sobre infecciones
+
+25. Porque la gripe está causada por un virus, y los antibióticos no actúan sobre los virus; tomarlo no cura la gripe antes, y además contribuye a seleccionar bacterias resistentes en el organismo sin necesidad.
+
+26. Por ejemplo, la idea de que «los antibióticos curan cualquier infección», que es falsa porque solo actúan sobre las causadas por bacterias.
+
+27. Ese mensaje presenta varias señales típicas de un bulo: promete un resultado absoluto y muy rápido («elimina cualquier virus… en 24 horas»), usa la palabra «garantizado» sin aportar ningún estudio que lo respalde, y no cita ninguna fuente científica verificable. Antes de creerlo habría que buscar quién lo firma, si hay algún ensayo publicado que lo confirme y si detrás hay un interés comercial.
+
+28. Que una sustancia sea natural no dice nada sobre si es eficaz o segura, porque su origen no determina su efecto sobre el cuerpo; lo que demuestra si algo funciona es un ensayo bien diseñado, no su procedencia. Por ejemplo, el veneno de una serpiente o de ciertas setas es completamente natural y, sin embargo, puede ser mortal.
+
+29. Es engañosa porque en el pasado no había menos enfermedades, sino que muchas no se detectaban ni se identificaban correctamente por falta de medios diagnósticos, y además causaban muchas más muertes de las que causan ahora. Lo que realmente ha mejorado con el tiempo es la capacidad de diagnosticar y de tratar esas enfermedades, no que antes existieran menos.
+
+30. Falla en la idea de partida: el sistema inmunitario no se puede «reforzar» a voluntad tomando un producto concreto, es un sistema mucho más complejo que no funciona así. Además, la promesa de que «evita cualquier infección» es una afirmación absoluta e imposible de sostener, típica de un mensaje sin base científica que conviene contrastar buscando estudios reales antes de darle crédito.

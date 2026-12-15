@@ -1,0 +1,520 @@
+---
+title: "Los ecosistemas y el suelo"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 10
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Ecología y sostenibilidad"
+saberes_basicos: >
+  Análisis de los ecosistemas del entorno y reconocimiento de sus elementos
+  integrantes, así como los tipos de relaciones intraespecíficas e
+  interespecíficas. Componentes abióticos y bióticos. Ecosistemas terrestres y
+  acuáticos. Descripción de las interacciones entre atmósfera, hidrosfera,
+  geosfera y biosfera, su papel en la edafogénesis y en el modelado del relieve.
+  Las funciones del suelo. El suelo como recurso no renovable.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartado 4: leer una cadena y una red trófica, seguir el recorrido de la energía y deducir qué ocurre si desaparece un eslabón."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartados 4 y 6: por qué la pérdida de una especie afecta a toda la red, y por qué el suelo es un recurso no renovable que hay que conservar."
+  - codigo: "6.1"
+    texto: "Interpretar el paisaje analizando sus elementos y reflexionando sobre los problemas provocados por determinadas acciones humanas."
+    donde: "Apartados 5 y 6: cómo se forma un suelo a partir de la roca madre, qué se lee en un paisaje y qué acciones humanas lo degradan."
+objetivos:
+  - "Distinguir los componentes bióticos y abióticos de un ecosistema"
+  - "Clasificar las relaciones entre seres vivos en intraespecíficas e interespecíficas"
+  - "Interpretar una cadena y una red trófica"
+  - "Explicar cómo se forma un suelo y qué funciones cumple"
+  - "Justificar por qué el suelo es un recurso no renovable"
+fuentes:
+  - id: edia
+    documento: "biologia_geologia/investigando_los_ecosistemas"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del alcance y del enfoque de indagación con que se plantean los ecosistemas en 1º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_06_Los_SSVV_diversidad.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del nivel de exigencia de los ejercicios sobre relaciones entre seres vivos. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir los componentes bióticos y abióticos de un ecosistema"
+    actividades: "Apartado 1 (Qué es un ecosistema), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Clasificar las relaciones entre seres vivos en intraespecíficas e interespecíficas"
+    actividades: "Apartado 2 (Relaciones entre seres vivos), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Interpretar una cadena y una red trófica"
+    actividades: "Apartado 4 (Quién se come a quién), ejercicios de esa sección"
+    criterio: "1.1, 5.1"
+  - objetivo: "Explicar cómo se forma un suelo y qué funciones cumple"
+    actividades: "Apartado 5 (Cómo nace un suelo), ejercicios de esa sección"
+    criterio: "6.1"
+  - objetivo: "Justificar por qué el suelo es un recurso no renovable"
+    actividades: "Apartado 6 (El suelo es un recurso no renovable), ejercicios de esa sección"
+    criterio: "5.1, 6.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Los lobos que cambiaron un río\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | E · Ecología y sostenibilidad |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Autótrofo y heterótrofo (tema 7); las esferas de la Tierra (tema 2); fotosíntesis (tema 8) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** los componentes bióticos y abióticos de un ecosistema.
+2. **Clasificar** las relaciones entre seres vivos.
+3. **Interpretar** una cadena y una red trófica.
+4. **Explicar** cómo se forma un suelo y qué funciones cumple.
+5. **Justificar** por qué el suelo es un recurso no renovable.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7: ¿qué seres vivos fabrican su propio alimento?
+2. Del tema 8: ¿de dónde sale la materia orgánica de una planta?
+3. Del tema 7: ¿de qué se alimentan los hongos?
+4. Del tema 2: ¿cómo se llaman las cuatro esferas de la Tierra?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Los **autótrofos**: plantas, algas y algunas bacterias.
+2. Del **CO₂ del aire**, con agua y luz.
+3. Absorben materia orgánica de lo que les rodea, viva o muerta.
+4. Geosfera, atmósfera, hidrosfera y biosfera.
+
+La 3 va a ser importante: los hongos son los que cierran el ciclo del apartado 4.
+:::
+
+## Los lobos que cambiaron un río
+
+En 1995 se soltaron catorce lobos en el Parque Nacional de Yellowstone, en
+Estados Unidos, donde llevaban setenta años extinguidos.
+
+Lo esperable era que bajara el número de ciervos. Y bajó. Pero pasó bastante más:
+
+Los ciervos dejaron de pastar tranquilamente en los valles y los bordes de los
+ríos, porque allí eran presa fácil. Sin ciervos comiéndolos, los sauces y los
+álamos de las orillas volvieron a crecer. Con los árboles volvieron los
+castores, que construyeron presas. Con las presas aparecieron charcas, y con
+ellas anfibios, peces y aves acuáticas. Y las raíces de los árboles sujetaron
+las orillas, de modo que **los meandros del río cambiaron de forma**.
+
+Catorce lobos modificaron el curso de un río.
+
+**¿Cómo puede un solo animal arrastrar tantas cosas detrás?**
+
+## 1. Qué es un ecosistema
+
+En un mismo lugar conviven los seres vivos que lo habitan, el medio físico
+que les rodea, y una red de relaciones que se establece entre todos ellos.
+A esa totalidad se le llama **ecosistema**.
+
+Tiene tres partes, y la tercera es la que suele olvidarse:
+
+| Componente | Qué incluye |
+|---|---|
+| **Biocenosis** (parte biótica) | Todos los seres vivos: plantas, animales, hongos, bacterias |
+| **Biotopo** (parte abiótica) | El medio físico: agua, aire, suelo, luz, temperatura |
+| **Relaciones** | Todo lo que unos hacen a otros y al medio |
+
+Un ecosistema puede ser enorme —un océano— o diminuto —un charco, un tronco
+podrido, una maceta—. Lo que lo define no es el tamaño, sino que sus partes
+estén relacionadas entre sí.
+
+::: {.callout-note title="Vocabulario"}
+- **Ecosistema**: conjunto de seres vivos, medio físico y relaciones entre ellos.
+- **Biotopo**: la parte no viva del ecosistema.
+- **Biocenosis**: el conjunto de seres vivos del ecosistema.
+- **Hábitat**: el lugar concreto donde vive una especie.
+:::
+
+### 1.1 Factores abióticos
+
+No son un decorado: **deciden quién puede vivir allí**.
+
+| Factor | Por qué importa |
+|---|---|
+| **Luz** | Sin ella no hay fotosíntesis, y sin fotosíntesis no hay nada más |
+| **Temperatura** | Limita qué especies aguantan |
+| **Agua** | Es el factor decisivo en tierra firme |
+| **Suelo** | Sostiene las plantas y les da los minerales |
+| **Salinidad** | Separa los ecosistemas de agua dulce de los marinos |
+
+Por eso en el fondo del mar, a partir de cierta profundidad, no hay plantas: no
+llega luz. Y por eso un desierto y una selva, con la misma temperatura, tienen
+una vida completamente distinta: cambia el agua.
+
+### Ejercicios
+
+1. ● ¿Cómo se llama la parte viva de un ecosistema? ¿Y la no viva?
+2. ● Nombra tres factores abióticos.
+3. ●● Pon un ejemplo de ecosistema muy pequeño y di cuál sería su biotopo.
+4. ●●● ¿Por qué no hay plantas en el fondo del océano, si hay agua y minerales de sobra?
+
+## 2. Relaciones entre seres vivos
+
+Se dividen según ocurran dentro de una especie o entre especies distintas.
+
+### 2.1 Intraespecíficas: dentro de la misma especie
+
+| Tipo | Qué es | Ejemplo |
+|---|---|---|
+| **Familiar** | Grupo de padres y crías | Una manada de lobos |
+| **Gregaria** | Grupo numeroso que se desplaza junto | Un banco de sardinas, una bandada |
+| **Colonial** | Individuos unidos físicamente | Un coral |
+| **Competencia** | Rivalidad por comida, territorio o pareja | Dos ciervos disputando |
+
+Fíjate en que **la competencia más dura suele ser dentro de la misma especie**, y
+tiene lógica: dos individuos de la misma especie necesitan exactamente lo mismo.
+
+### 2.2 Interespecíficas: entre especies distintas
+
+| Tipo | Quién gana | Ejemplo |
+|---|---|---|
+| **Depredación** | Uno se come al otro | Lince y conejo |
+| **Parasitismo** | Uno vive a costa del otro y lo perjudica | Garrapata y perro |
+| **Mutualismo** | Los dos salen ganando | Abeja y flor |
+| **Simbiosis** | Mutualismo tan estrecho que no pueden vivir separados | Liquen: hongo y alga |
+| **Comensalismo** | Uno gana y el otro ni gana ni pierde | Rémora y tiburón |
+| **Competencia** | Los dos pierden algo | León y hiena por la misma presa |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **depredación** con **parasitismo**.
+
+- El **depredador** mata a su presa y se la come. Actúa deprisa y una vez.
+- El **parásito** necesita que su huésped **siga vivo**: vive de él durante mucho
+  tiempo y le conviene no matarlo.
+
+Un parásito que mata rápido a su huésped es un mal parásito, porque se queda sin
+casa y sin comida.
+:::
+
+### Ejercicios
+
+1. ● Clasifica en intra o interespecífica: una manada de lobos; un lobo cazando un ciervo.
+2. ● ¿Qué relación hay entre una abeja y una flor?
+3. ●● Explica la diferencia entre depredación y parasitismo.
+4. ●● ¿Por qué la competencia dentro de una especie suele ser más dura que entre especies distintas?
+5. ●●● Un liquen es un hongo y un alga juntos. Di qué aporta cada uno y por qué es simbiosis y no comensalismo.
+
+## 3. Ecosistemas terrestres y acuáticos
+
+| | Terrestres | Acuáticos |
+|---|---|---|
+| **Factor limitante** | El **agua** | La **luz** y la salinidad |
+| **Variación de temperatura** | Grande, entre día y noche | Pequeña: el agua amortigua |
+| **Sostén** | Las plantas necesitan raíces y tallos rígidos | El agua sostiene: las algas no necesitan tronco |
+| **Ejemplos** | Bosque, desierto, pradera | Océano, río, lago, charca |
+
+Dos consecuencias curiosas de esa tabla:
+
+- Las algas gigantes pueden medir decenas de metros **sin tronco**, porque el agua
+  las sostiene. Una planta terrestre de ese tamaño necesita madera.
+- En el mar la temperatura apenas cambia entre el día y la noche, mientras que en
+  un desierto puede variar cuarenta grados en unas horas. Lo viste en el tema 5:
+  al agua le cuesta mucho cambiar de temperatura.
+
+### Ejercicios
+
+1. ● ¿Cuál es el factor limitante principal en un ecosistema terrestre?
+2. ●● ¿Por qué las algas grandes no necesitan tronco?
+3. ●● ¿Por qué la temperatura varía menos en el mar que en un desierto?
+4. ●●● Una charca que se seca en verano, ¿es un ecosistema terrestre o acuático? Razónalo.
+
+## 4. Quién se come a quién
+
+La energía entra en el ecosistema por un solo sitio —el Sol— y va pasando de unos
+seres vivos a otros. Ese recorrido es la **cadena trófica**.
+
+| Nivel | Qué hace | Ejemplos |
+|---|---|---|
+| **Productores** | Fabrican materia orgánica (autótrofos) | Plantas, algas |
+| **Consumidores primarios** | Comen productores (herbívoros) | Conejo, oruga |
+| **Consumidores secundarios** | Comen consumidores primarios | Lagarto, zorro |
+| **Consumidores terciarios** | Comen consumidores secundarios | Águila, lince |
+| **Descomponedores** | Transforman los restos en materia inorgánica | Hongos, bacterias |
+
+Una cadena se escribe con flechas, **y las flechas indican hacia dónde va la
+energía**:
+
+$$\text{hierba} \rightarrow \text{conejo} \rightarrow \text{zorro}
+\rightarrow \text{águila}$$
+
+### 4.1 Los descomponedores cierran el ciclo
+
+Sin ellos, el ecosistema se pararía en pocos años: los restos se acumularían y
+los minerales quedarían atrapados en materia muerta.
+
+Los hongos y las bacterias los devuelven al suelo, donde las plantas vuelven a
+tomarlos. Por eso, aunque la **energía** entre y salga —llega del Sol y acaba
+disipada como calor—, la **materia** da vueltas indefinidamente.
+
+$$\text{energía: entra del Sol y se pierde} \qquad
+\text{materia: circula en círculo}$$
+
+### 4.2 De cadena a red
+
+En la naturaleza casi nada come una sola cosa. Un zorro come conejos, pero también
+ratones, insectos y fruta. Cuando dibujas todas las cadenas de un ecosistema
+juntas, sale una **red trófica**.
+
+![Cada flecha apunta del que es comido al que come. Los descomponedores, abajo, reciben restos de toda la red y devuelven minerales al suelo: por eso la materia da vueltas y la energía no.](figuras/red-trofica.svg){#fig-red fig-alt="Seis organismos unidos por flechas. La hierba, productor, alimenta al conejo y al saltamontes, consumidores primarios. El saltamontes alimenta a la rana, consumidor secundario. El conejo y la rana alimentan al zorro, y el zorro y el conejo al águila, consumidor terciario. Todas las flechas apuntan del organismo comido al que se lo come. Abajo, una caja de descomponedores recibe restos de toda la red mediante una flecha discontinua y devuelve minerales a la hierba mediante otra."}
+
+Y ahí está la respuesta a lo de los lobos de Yellowstone: **tocar un hilo de la
+red mueve toda la red**. Al quitar el depredador, los herbívoros se multiplicaron
+y arrasaron la vegetación; al devolverlo, se recuperó todo lo que dependía de esa
+vegetación.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dibujar las flechas de una cadena trófica en el sentido de «se come a».
+
+Es al revés: **la flecha va del que es comido al que come**, porque indica el
+sentido en que se transmite la energía.
+
+Se escribe `hierba → conejo`, aunque uno esté tentado de escribir `conejo →
+hierba` pensando «el conejo come hierba».
+:::
+
+### Ejemplo resuelto
+
+*En la cadena hierba → saltamontes → rana → serpiente → águila, ¿qué pasaría si
+desaparecieran todas las ranas?*
+
+Hay que mirar en las dos direcciones:
+
+- **Hacia abajo**: sin ranas que se los coman, los saltamontes se multiplican y
+  arrasan la hierba.
+- **Hacia arriba**: las serpientes se quedan sin su alimento y disminuyen; y con
+  menos serpientes, las águilas también.
+
+Además, si la hierba desaparece por el exceso de saltamontes, se resiente el
+ecosistema entero, incluida la base de la cadena.
+
+Conclusión: **quitar un eslabón intermedio afecta a todos los niveles**, no solo
+al de arriba.
+
+### Ejercicios
+
+1. ● ¿Qué seres vivos ocupan el nivel de productores?
+2. ● En la cadena `hierba → conejo → zorro`, ¿quién es el consumidor primario?
+3. ●● ¿Por qué son imprescindibles los descomponedores?
+4. ●● Escribe una cadena trófica de cuatro eslabones de un ecosistema acuático.
+5. ●●● ¿Por qué hay siempre muchos más herbívoros que depredadores en un ecosistema? Piensa en la energía que se pierde en cada paso.
+
+### Ejemplo a medias
+
+*En un prado hay hierba, saltamontes, ranas y culebras. Escribe la cadena
+trófica y di qué papel tiene cada uno.*
+
+$$\text{______} \to \text{saltamontes} \to \text{______} \to \text{culebra}$$
+
+| Ser vivo | Papel |
+|---|---|
+| Hierba | `________________` |
+| Saltamontes | consumidor `______` |
+| Rana | consumidor `______` |
+| Culebra | consumidor `______` |
+
+Falta uno que no aparece en el enunciado y sin el cual el ecosistema no
+funcionaría: los `________________`. ¿Qué hacen?
+
+## 5. Cómo nace un suelo
+
+El **suelo** es la capa superficial donde se encuentran las cuatro esferas: la
+geosfera aporta los minerales, la atmósfera los gases, la hidrosfera el agua y la
+biosfera los seres vivos y la materia orgánica.
+
+No es «tierra» sin más: es el resultado de un proceso lentísimo llamado
+**edafogénesis**:
+
+1. La roca madre se **fragmenta** por el hielo, el calor, el agua y las raíces.
+2. Los primeros organismos —líquenes y musgos— colonizan esos fragmentos.
+3. Al morir aportan **materia orgánica**, que se mezcla con los minerales.
+4. Aparecen más plantas, animales y descomponedores, y el suelo se va haciendo
+   más profundo y más fértil.
+
+Un suelo maduro se organiza en **horizontes**, capas más o menos paralelas que se
+ven en cualquier corte de carretera:
+
+| Horizonte | Qué contiene |
+|---|---|
+| **O** | Restos vegetales sin descomponer: hojarasca |
+| **A** | Humus: materia orgánica ya descompuesta. Es el fértil, oscuro |
+| **B** | Minerales arrastrados desde arriba; poca materia orgánica |
+| **C** | Fragmentos de la roca madre, apenas alterados |
+| **R** | La roca madre |
+
+![Los horizontes se ven en cualquier corte de carretera. El oscuro es el que importa.](figuras/horizontes-suelo.svg){#fig-suelo fig-alt="Corte vertical del suelo con cinco capas. Arriba, con vegetación y raíces, el horizonte O de hojarasca sin descomponer. Debajo el horizonte A, muy oscuro, que contiene el humus y es la capa fértil. Después el horizonte B, más claro, con minerales arrastrados desde arriba. Luego el horizonte C, con fragmentos de la roca madre. Y al fondo el horizonte R, la roca madre."}
+
+### 5.1 Para qué sirve el suelo
+
+- **Sostiene las plantas** y les da agua y minerales.
+- **Es un ecosistema en sí mismo**: en un puñado de suelo fértil hay más
+  organismos que personas en el planeta.
+- **Almacena y filtra el agua** de lluvia, que se infiltra y recarga los
+  acuíferos.
+- **Retiene carbono**, y por tanto frena el efecto invernadero del tema 4.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 8: las raíces de las plantas sujetan el suelo. Y del apartado anterior:
+el suelo sostiene a las plantas. Explica por qué eso hace que la pérdida de
+vegetación y la pérdida de suelo se refuercen mutuamente.
+:::
+
+### Ejercicios
+
+1. ● ¿Cómo se llama el proceso de formación del suelo?
+2. ● ¿Qué horizonte contiene el humus?
+3. ●● ¿Qué aporta cada una de las cuatro esferas a un suelo?
+4. ●● Nombra tres funciones del suelo.
+5. ●●● En un corte de carretera ves solo una capa fina oscura sobre la roca. ¿Es un suelo joven o maduro? Justifícalo.
+
+## 6. El suelo es un recurso no renovable
+
+Aquí está el dato que conviene retener: formar **un centímetro** de suelo fértil
+lleva del orden de **cientos de años**.
+
+Perderlo, en cambio, puede llevar una sola tormenta si no hay vegetación que lo
+sujete.
+
+Por eso el suelo se considera un **recurso no renovable** a escala humana,
+exactamente igual que un yacimiento mineral de los que viste en el tema 3.
+
+### 6.1 Cómo se pierde
+
+| Causa | Qué ocurre |
+|---|---|
+| **Deforestación** | Sin raíces, la lluvia se lleva el horizonte A |
+| **Sobrepastoreo** | El ganado arrasa la cubierta vegetal |
+| **Agricultura intensiva** | Agota los nutrientes y compacta el terreno |
+| **Incendios** | Destruyen la materia orgánica y dejan el suelo desnudo |
+| **Urbanización** | El asfalto sella el suelo: ya no filtra ni produce |
+| **Contaminación** | Metales pesados y vertidos lo hacen inservible |
+
+Cuando el suelo se degrada del todo, el terreno se convierte en un desierto: es
+la **desertificación**. Una parte importante del territorio español está en riesgo,
+sobre todo en el sureste peninsular.
+
+### 6.2 Qué se puede hacer
+
+- **Mantener la cubierta vegetal**: no dejar el suelo desnudo entre cosechas.
+- **Repoblar** con especies adecuadas al lugar, no con las que crecen rápido.
+- **Arar siguiendo las curvas de nivel** en las pendientes, para que el agua no
+  baje en línea recta llevándose la tierra.
+- **Rotar los cultivos** en vez de repetir siempre el mismo.
+- **No sellar más suelo** del necesario al construir.
+
+### Ejercicios
+
+1. ● ¿Cuánto tarda en formarse un centímetro de suelo?
+2. ● ¿Por qué se dice que el suelo es un recurso no renovable?
+3. ●● Explica por qué un incendio hace perder suelo, y no solo plantas.
+4. ●● ¿Qué es la desertificación?
+5. ●●● Propón dos medidas para conservar el suelo de una ladera agrícola y explica cómo funcionan.
+
+## Resumen visual
+
+**Las tres partes de un ecosistema**
+
+Biocenosis (lo vivo) + biotopo (lo no vivo) + **las relaciones entre ambos**
+
+**Las relaciones**
+
+| Intraespecíficas | Interespecíficas |
+|---|---|
+| Familiar, gregaria, colonial, competencia | Depredación, parasitismo, mutualismo, simbiosis, comensalismo, competencia |
+
+**La cadena trófica**
+
+$$\text{productores} \rightarrow \text{consumidores} \rightarrow
+\text{descomponedores} \rightarrow \text{(vuelta al suelo)}$$
+
+La flecha va **del comido al que come**. La energía entra del Sol y se pierde;
+la materia circula en círculo.
+
+**El suelo**
+
+| Horizonte | Qué es |
+|---|---|
+| O | Hojarasca |
+| A | Humus: el fértil |
+| B | Minerales arrastrados |
+| C | Roca fragmentada |
+| R | Roca madre |
+
+Un centímetro tarda siglos en formarse y una tormenta en irse.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un ecosistema son los seres vivos, el medio físico y, sobre todo, las relaciones entre ellos.
+2. Las relaciones son intraespecíficas si ocurren dentro de una especie e interespecíficas entre especies distintas.
+3. En una cadena trófica la flecha va del que es comido al que come, porque señala hacia dónde va la energía.
+4. Los descomponedores cierran el ciclo: la energía se pierde, pero la materia vuelve al suelo.
+5. El suelo tarda siglos en formarse y se pierde en una tormenta: es un recurso no renovable.
+:::
+
+## Autoevaluación
+
+1. Define ecosistema nombrando sus tres componentes.
+2. Nombra tres factores abióticos y explica cómo condiciona cada uno a los seres vivos.
+3. **Verdadero o falso, justificando:** «Un parásito busca matar cuanto antes a su huésped».
+4. Clasifica estas relaciones: coral, abeja y flor, lince y conejo, garrapata y perro.
+5. Escribe una cadena trófica de cuatro eslabones e indica el nivel de cada uno.
+6. **Encuentra el error.** Un alumno escribe la cadena así: «zorro → conejo → hierba». ¿Qué falla?
+7. Explica qué pasaría en el ecosistema si desaparecieran todos los descomponedores.
+8. Nombra los horizontes de un suelo maduro de arriba abajo y di cuál es el fértil.
+9. Explica cómo se forma un suelo desde la roca madre.
+10. Justifica por qué el suelo se considera un recurso no renovable y nombra dos causas de su pérdida.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Es el conjunto formado por la **biocenosis** (los seres vivos), el **biotopo** (el medio físico) y las **relaciones** entre ellos.
+
+2. Tres cualesquiera. La **luz** condiciona dónde puede haber fotosíntesis y por tanto productores. La **temperatura** limita qué especies aguantan. El **agua** es el factor decisivo en tierra firme: separa un desierto de una selva a la misma temperatura.
+
+3. **Falso.** Al parásito le interesa que su huésped **siga vivo**, porque vive de él durante mucho tiempo. El que mata a su presa es el depredador. Un parásito que mata rápido se queda sin alimento y sin lugar donde vivir.
+
+4. Coral: **colonial** (intraespecífica). Abeja y flor: **mutualismo**. Lince y conejo: **depredación**. Garrapata y perro: **parasitismo**.
+
+5. Por ejemplo: hierba (productor) → saltamontes (consumidor primario) → rana (consumidor secundario) → serpiente (consumidor terciario).
+
+6. Las flechas van al revés. Deben indicar hacia dónde va la **energía**, es decir, del que es comido al que come: `hierba → conejo → zorro`.
+
+7. Los restos de seres vivos se acumularían sin descomponerse y los minerales quedarían atrapados en materia muerta. Las plantas dejarían de disponer de nutrientes, y al fallar los productores se pararía el ecosistema entero.
+
+8. De arriba abajo: O (hojarasca), A (humus), B (minerales arrastrados), C (roca fragmentada) y R (roca madre). El fértil es el **A**.
+
+9. La roca madre se fragmenta por el hielo, el calor, el agua y las raíces; líquenes y musgos colonizan los fragmentos; al morir aportan materia orgánica que se mezcla con los minerales; y poco a poco se instalan más plantas, animales y descomponedores, haciendo el suelo más profundo y fértil.
+
+10. Porque un centímetro de suelo fértil tarda del orden de **siglos** en formarse, mientras que puede perderse en una sola tormenta si no hay vegetación que lo sujete: a escala humana, no se repone. Dos causas cualesquiera: deforestación, incendios, sobrepastoreo, agricultura intensiva, urbanización o contaminación.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir biótico de abiótico | | | |
+| Clasificar las relaciones | | | |
+| Interpretar una cadena trófica | | | |
+| Explicar la formación del suelo | | | |
+| Justificar que el suelo no es renovable | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto EDIA: "Investigando los ecosistemas"** — CeDeC, INTEF. Secuencia completa de trabajo por proyectos sobre ecosistemas para 1º ESO. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>
+- **MITECO — Lucha contra la desertificación** — Ministerio para la Transición Ecológica. Mapas y datos oficiales sobre qué zonas de España están en riesgo de desertificación y por qué. <https://www.miteco.gob.es/es/biodiversidad/temas/desertificacion-restauracion.html>

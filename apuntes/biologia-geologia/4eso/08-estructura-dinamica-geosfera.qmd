@@ -1,0 +1,382 @@
+---
+title: "La estructura y dinámica de la geosfera"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 8
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Relieve y paisaje: diferencias, su importancia como recursos y factores que
+  intervienen en su formación y modelado. Análisis de la estructura y dinámica
+  de la geosfera. Métodos de estudio: determinar las capas que conforman el
+  interior del planeta en función de su composición y de su mecánica, y
+  reconocer las discontinuidades y zonas de transición. Estudio de los efectos
+  globales de la dinámica de la geosfera desde la perspectiva de la tectónica
+  de placas: teoría de la tectónica de placas y tipos de bordes de placas
+  litosféricas; relación de la distribución de la actividad sísmica y volcánica
+  con la dinámica del interior de la Tierra.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartado 2 (Dos formas de mirar la geosfera) y apartado 4 (Tres tipos de bordes de placa): interpretación de esquemas de capas y de bordes de placa para llegar a conclusiones propias sobre su dinámica."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante el diseño y la realización de modelos y diagramas y utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+    donde: "Apartado 1 (Cómo «vemos» el interior de la Tierra sin cavar): deducir la existencia y el estado de una capa a partir de cómo se comportan las ondas sísmicas, el mismo tipo de razonamiento indirecto de un modelo científico."
+objetivos:
+  - "Describir las capas de la geosfera según su composición y según su comportamiento mecánico"
+  - "Explicar cómo se dedujo la estructura interna de la Tierra a partir del comportamiento de las ondas sísmicas"
+  - "Diferenciar los tres tipos de bordes de placa litosférica"
+  - "Relacionar la distribución mundial de terremotos y volcanes con los bordes de placa"
+  - "Argumentar por qué la tectónica de placas explica la dinámica del relieve terrestre"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia (4quincena4: tectónica de placas, bordes de placa, pliegues y fallas)"
+    autoria: "Proyecto ED@D, Ministerio de Educación (edición CIDEAD)"
+    uso: "consulta del alcance y la secuencia habituales al presentar la tectónica de placas y los tipos de bordes en 4º ESO. Contenido, ejemplos y redacción de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Describir las capas de la geosfera según su composición y según su comportamiento mecánico"
+    actividades: "Apartado 2 (Dos formas de mirar la geosfera), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar cómo se dedujo la estructura interna de la Tierra a partir del comportamiento de las ondas sísmicas"
+    actividades: "Apartado 1 (Cómo «vemos» el interior de la Tierra sin cavar), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Diferenciar los tres tipos de bordes de placa litosférica"
+    actividades: "Apartado 4 (Tres tipos de bordes de placa), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Relacionar la distribución mundial de terremotos y volcanes con los bordes de placa"
+    actividades: "Apartado 5 (Por qué tiembla y hay volcanes justo ahí), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Argumentar por qué la tectónica de placas explica la dinámica del relieve terrestre"
+    actividades: "Apartado 3 (La teoría de la tectónica de placas), ejercicios de esa sección"
+    criterio: "1.3" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas (capas por composición frente a capas por mecánica) y el resumen visual final; \"Lo esencial en 5 líneas\" ofrece una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado con concepto nuevo, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial parte de un dato verificable y sorprendente —el pozo más profundo jamás excavado apenas araña la superficie del planeta— para plantear la pregunta que articula todo el tema: si no hemos cavado, ¿cómo sabemos lo que hay debajo?"
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | D · Geología |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Estructura básica de la geosfera: corteza, manto y núcleo (1º ESO); rocas y minerales, procesos geológicos internos y externos (1º y 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** las capas de la geosfera según su composición y según su comportamiento mecánico.
+2. **Explicar** cómo se dedujo la estructura interna de la Tierra a partir de las ondas sísmicas.
+3. **Diferenciar** los tres tipos de bordes de placa litosférica.
+4. **Relacionar** la distribución mundial de terremotos y volcanes con los bordes de placa.
+5. **Argumentar** por qué la tectónica de placas explica la dinámica del relieve terrestre.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿en qué tres capas se divide la geosfera según su composición?
+2. De 1º/3º ESO: ¿qué diferencia hay entre un proceso geológico interno y uno externo?
+3. De 3º ESO: ¿qué son las ondas sísmicas y en qué se diferencian de un maremoto?
+4. De Física y Química: ¿qué diferencia hay entre un sólido y un líquido en cuanto a cómo transmiten una vibración?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. **Corteza**, **manto** y **núcleo**, de fuera hacia dentro.
+2. El interno viene del calor del planeta y construye relieve (terremotos, volcanes, formación de cordilleras); el externo viene del Sol y la gravedad y lo desgasta.
+3. Las ondas sísmicas son vibraciones que se propagan por el interior de la Tierra al liberarse la energía de un terremoto; un maremoto (tsunami) es la ola gigante que puede generar un terremoto en el mar, no la onda sísmica en sí.
+4. Un sólido transmite vibraciones de cizalla (que lo deforman de lado a lado) porque sus partículas están unidas con fuerza; un líquido no, porque sus partículas se deslizan libremente unas sobre otras y no pueden transmitir ese tipo de deformación.
+
+Si fallas la 4, repasa esa idea antes de seguir: es la clave de todo el apartado 1.
+:::
+
+## El pozo que no llegó ni a un tercio del uno por ciento
+
+Entre 1970 y 1992, un equipo de científicos soviéticos perforó en la península de Kola el agujero más profundo jamás excavado por el ser humano: **12 262 metros**. Tardaron más de veinte años, y tuvieron que abandonar el proyecto porque las rocas, a esa profundidad, estaban tan calientes y plásticas que se comportaban casi como un fluido y cerraban el pozo por sí solas.
+
+Doce kilómetros parece mucho. Pero el radio de la Tierra son **6371 kilómetros**. El pozo de Kola apenas rascó el 0,19 % del camino hasta el centro del planeta.
+
+Y sin embargo, sabemos con bastante detalle qué hay ahí abajo: dónde cambia la composición de las rocas, dónde el material deja de ser sólido, incluso el tamaño exacto del núcleo. ¿Cómo, si no hemos cavado ni de lejos lo suficiente?
+
+## 1. Cómo «vemos» el interior de la Tierra sin cavar
+
+### 1.1 Ondas P y ondas S
+
+Cuando ocurre un terremoto, se generan dos tipos principales de ondas sísmicas que viajan por el interior de la Tierra:
+
+- Las **ondas P** (primarias): comprimen y estiran el material en la dirección en que avanzan, como un muelle. Atraviesan **sólidos, líquidos y gases**.
+- Las **ondas S** (secundarias): desplazan el material perpendicularmente a su dirección de avance, como al agitar una cuerda. Solo atraviesan **sólidos**, porque necesitan que las partículas estén unidas con fuerza para transmitirse esa deformación lateral.
+
+Esta diferencia es la herramienta clave de todo el tema: si una onda S deja de detectarse a partir de cierta profundidad, es que ahí el material ya no es sólido.
+
+::: {.callout-note title="Vocabulario"}
+- **Sismógrafo**: aparato que registra el paso de las ondas sísmicas.
+- **Discontinuidad**: superficie donde las propiedades del material cambian de forma brusca (velocidad de las ondas, composición o estado).
+:::
+
+### Ejemplo resuelto
+
+*Una red de sismógrafos repartidos por el planeta detecta que, a partir de una determinada profundidad, las ondas S dejan de llegar a las estaciones situadas al otro lado de la Tierra, mientras que las ondas P sí llegan, aunque desviadas. ¿Qué se puede concluir sobre el estado de esa capa?*
+
+El razonamiento es indirecto, como el de cualquier modelo científico que no se puede observar directamente:
+
+1. Las ondas S solo se propagan por sólidos.
+2. Si las ondas S no atraviesan esa capa, esa capa **no puede ser sólida**.
+3. Las ondas P sí la atraviesan, porque se propagan también por líquidos.
+4. Conclusión: esa capa se comporta como un **líquido**.
+
+Esto es exactamente lo que ocurre en el límite entre el manto y el núcleo externo: la desaparición de las ondas S ahí fue la prueba que llevó a los sismólogos a deducir que el núcleo externo es líquido, sin haber visto ni una muestra de él.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que conocemos el interior de la Tierra porque «se ha llegado a ver» con algún instrumento.
+
+Ningún instrumento ha fotografiado el núcleo terrestre. Todo lo que sabemos de las capas profundas se **deduce** del comportamiento de las ondas sísmicas al atravesarlas (o al dejar de hacerlo), igual que en el ejemplo anterior. Es un modelo respaldado por muchísimas observaciones indirectas, no una fotografía.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre una onda P y una onda S?
+2. ● ¿Por qué las ondas S no pueden atravesar un líquido?
+3. ●● Si en una zona del interior de la Tierra dejan de detectarse tanto las ondas P como las S, ¿qué se podría pensar que ha ocurrido? (Pista: no tiene por qué ser un cambio de estado.)
+4. ●●● Explica con tus palabras por qué el razonamiento de este apartado se parece al de un modelo científico, y no al de una observación directa.
+
+### Ejemplo a medias
+
+*En 1909, el sismólogo Andrija Mohorovičić observó que, a partir de cierta profundidad bajo la superficie, la velocidad de las ondas sísmicas aumentaba de forma brusca. Más tarde, Beno Gutenberg detectó que, a unos 2900 km de profundidad, las ondas S desaparecían por completo y las ondas P se desviaban bruscamente.*
+
+Completa el razonamiento:
+
+- El cambio brusco de velocidad que observó Mohorovičić señala el límite entre dos capas de **distinta composición**: la `________________` y el manto.
+- La desaparición completa de las ondas S que observó Gutenberg indica el paso a un material que ya no es `________________`.
+- Por tanto, la discontinuidad de Gutenberg marca el límite entre el manto y el
+  `\underline{\phantom{núcleo externo}}`.
+
+## 2. Dos formas de mirar la geosfera
+
+La geosfera se puede dividir en capas de dos maneras distintas, según qué propiedad se use como criterio. Confundirlas es el error más habitual de todo el tema.
+
+### 2.1 Por composición: corteza, manto y núcleo
+
+Esta es la división que ya conoces de cursos anteriores, basada en de qué están hechas las rocas:
+
+| Capa | Composición aproximada | Espesor |
+|---|---|---|
+| **Corteza** | Silicatos ligeros (rocas como el granito o el basalto) | 5-70 km |
+| **Manto** | Silicatos ricos en hierro y magnesio | Hasta unos 2900 km de profundidad |
+| **Núcleo** | Aleación de hierro y níquel | Hasta el centro, a 6371 km |
+
+### 2.2 Por comportamiento mecánico: litosfera, astenosfera, mesosfera, núcleo externo y núcleo interno
+
+Esta segunda división no atiende a la composición, sino a **cómo se comporta el material**: si es rígido y se rompe, o si fluye lentamente, o si está fundido.
+
+| Capa mecánica | Comportamiento | A qué corresponde en la división por composición |
+|---|---|---|
+| **Litosfera** | Rígida, se fractura | Corteza entera + la parte más externa y fría del manto |
+| **Astenosfera** | Dúctil, fluye muy lentamente (aunque es sólida) | Parte del manto superior |
+| **Mesosfera** | Rígida de nuevo, aunque muy caliente | Resto del manto |
+| **Núcleo externo** | Líquido | Parte externa del núcleo |
+| **Núcleo interno** | Sólido, a pesar de la temperatura altísima (por la enorme presión) | Parte central del núcleo |
+
+::: {.callout-tip title="Recuerda"}
+La litosfera **no es lo mismo** que la corteza: la litosfera incluye la corteza entera más una fina capa superior del manto, todo ello rígido y fracturado en placas. Es la litosfera la que se mueve en la tectónica de placas, no solo la corteza.
+:::
+
+![Las capas de la geosfera según su composición y según su comportamiento mecánico, alineadas por profundidad.](figuras/capas-geosfera-composicion-mecanica.svg){#fig-capas-geosfera fig-alt="Dos columnas de rectángulos apilados que representan cortes de la geosfera, de la superficie arriba al centro abajo. La columna izquierda muestra la división por composición: corteza, manto y núcleo. La columna derecha muestra la división por comportamiento mecánico: litosfera, astenosfera, mesosfera, núcleo externo y núcleo interno. Una línea discontinua conecta el límite manto-núcleo con el límite mesosfera-núcleo externo, que sí coinciden; otra línea muestra que el límite corteza-manto no coincide con ningún límite mecánico, porque cae dentro de la litosfera."}
+
+### Ejemplo resuelto
+
+*Un esquema muestra una capa descrita como «rígida, se puede fracturar, incluye la corteza y la parte más superficial del manto». ¿A qué capa mecánica corresponde, y qué relación tiene con la corteza y el manto de la división por composición?*
+
+Se identifican las pistas una a una: «rígida, se fractura» y «corteza + parte del manto» son justo la definición de **litosfera**. La relación con la otra división es que la litosfera no coincide con una sola capa de composición, sino que **atraviesa dos**: toda la corteza y una porción del manto superior más frío y rígido.
+
+### Ejercicios
+
+1. ● Nombra las tres capas de la geosfera según su composición.
+2. ● Nombra las cinco capas de la geosfera según su comportamiento mecánico.
+3. ●● Explica por qué el núcleo interno es sólido a pesar de tener una temperatura más alta que el núcleo externo, que es líquido.
+4. ●●● Un compañero dice: «La corteza y la litosfera son la misma capa con dos nombres distintos». Explica por qué esa afirmación es incorrecta.
+
+### Ejemplo a medias
+
+*Un esquema representa la Tierra con una franja rígida y fina en la superficie, una franja más gruesa por debajo que fluye muy lentamente aunque sigue siendo sólida, y una franja rígida más profunda antes de llegar al núcleo.*
+
+Identifica cada capa mecánica:
+
+- La franja rígida y fina de la superficie es la `________________`.
+- La franja que fluye muy lentamente, aunque sólida, es la `________________`.
+- La franja rígida más profunda, antes del núcleo, es la
+  `\underline{\phantom{mesosfera}}`.
+
+## 3. La teoría de la tectónica de placas
+
+### 3.1 De la deriva continental a una teoría unificada
+
+A principios del siglo XX, el meteorólogo Alfred Wegener propuso que los continentes actuales formaron en el pasado un único supercontinente, que se fue fragmentando y separando. Se apoyó en pistas como el encaje de las costas de África y Sudamérica, o la presencia de los mismos fósiles y las mismas formaciones rocosas a ambos lados del Atlántico.
+
+La idea fue rechazada durante décadas porque Wegener no pudo explicar **qué fuerza** movía continentes enteros. La respuesta llegó más tarde, al descubrir que no son los continentes los que «navegan» sobre el fondo oceánico, sino que toda la **litosfera** está fragmentada en placas que se mueven, arrastradas por corrientes de material más caliente que asciende y desciende muy lentamente en el manto.
+
+### 3.2 Qué es una placa litosférica
+
+Una **placa litosférica** es un fragmento rígido de litosfera que se mueve como un bloque independiente, flotando sobre la astenosfera, que es dúctil y permite ese desplazamiento lentísimo (unos centímetros al año, parecido a lo que crecen las uñas).
+
+Las placas pueden incluir solo litosfera oceánica, solo litosfera continental, o ambas a la vez.
+
+### Ejercicios
+
+1. ● ¿Qué pistas usó Wegener para proponer que los continentes estuvieron unidos en el pasado?
+2. ● ¿Por qué se rechazó inicialmente la propuesta de Wegener?
+3. ●● Explica por qué las placas se pueden mover sobre la astenosfera y no sobre la mesosfera.
+4. ●●● Busca (o recuerda) el nombre del supercontinente que propuso Wegener y sitúa, aproximadamente, dónde quedarían hoy dos puntos que entonces estaban unidos.
+
+## 4. Tres tipos de bordes de placa
+
+El límite entre dos placas se llama **borde de placa**, y es ahí donde se concentra casi toda la actividad geológica intensa del planeta. Existen tres tipos, según cómo se mueven las placas una respecto a otra.
+
+| Tipo de borde | Movimiento | Qué genera | Ejemplo |
+|---|---|---|---|
+| **Divergente** | Las placas se separan | Asciende material caliente y se forma nueva litosfera oceánica (dorsal) | Dorsal Centroatlántica |
+| **Convergente** | Las placas chocan | Una placa se hunde bajo la otra (subducción) o ambas se pliegan (colisión continental), formando fosas oceánicas o cordilleras | Cordillera de los Andes, Himalaya |
+| **Transformante** | Las placas se deslizan lateralmente una junto a otra, sin crear ni destruir litosfera | Fricción y terremotos frecuentes, sin apenas relieve nuevo | Falla de San Andrés |
+
+::: {.callout-note title="Vocabulario"}
+- **Subducción**: proceso por el que una placa (casi siempre oceánica, más densa) se hunde bajo otra.
+- **Orógeno**: cordillera formada por la colisión de placas, como el Himalaya.
+:::
+
+### Ejemplo resuelto
+
+*Dos placas se deslizan una junto a otra en direcciones opuestas, sin que ninguna se hunda bajo la otra ni se separe. Se producen terremotos frecuentes a lo largo de esa línea, pero no aparecen volcanes nuevos. ¿Qué tipo de borde es?*
+
+Se descartan las otras dos opciones por descarte de sus efectos característicos:
+
+- No es **divergente**: no hay separación ni formación de litosfera nueva.
+- No es **convergente**: no hay subducción ni colisión, así que no debería haber orógenos ni fosas nuevas, y de hecho el enunciado dice que no aparecen volcanes (los convergentes con subducción sí suelen generarlos).
+- Sí encaja con **transformante**: deslizamiento lateral, terremotos frecuentes por la fricción, sin apenas relieve nuevo.
+
+Es exactamente el caso de la falla de San Andrés, en California.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que todos los volcanes del mundo están en bordes convergentes.
+
+La mayoría sí, pero los bordes **divergentes** también generan actividad volcánica intensa (el material asciende y forma nueva corteza oceánica), aunque suele quedar bajo el mar y pasa más desapercibida que un volcán continental.
+:::
+
+### Ejercicios
+
+1. ● Describe qué ocurre en un borde divergente.
+2. ● Describe qué ocurre en un borde convergente.
+3. ●● Explica por qué un borde transformante genera terremotos pero apenas relieve nuevo.
+4. ●●● El Himalaya se sigue elevando varios milímetros al año. Explica qué tipo de borde de placa lo explica y por qué el proceso no se ha detenido tras la colisión inicial.
+
+### Ejemplo a medias
+
+*Una placa oceánica, más densa, se encuentra con una placa continental, menos densa. La oceánica se hunde bajo la continental, y en el borde continental aparece una cadena de volcanes activos paralela a una fosa oceánica profunda.*
+
+Completa:
+
+- El hundimiento de una placa bajo otra se llama `________________`.
+- El tipo de borde que describe el enunciado es `________________`.
+- La cadena de volcanes se forma porque parte de la placa hundida se funde al alcanzar mayor profundidad y temperatura, y ese magma asciende a través de la
+  `\underline{\phantom{placa continental}}`.
+
+## 5. Por qué tiembla y hay volcanes justo ahí
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 4: ¿en qué tipo de borde de placa esperarías encontrar tanto terremotos frecuentes como una cadena de volcanes activos, y en cuál esperarías sobre todo terremotos sin apenas volcanes?
+:::
+
+Si se marca sobre un mapamundi dónde ocurren la inmensa mayoría de los terremotos y las erupciones volcánicas, el resultado no es aleatorio: dibuja casi exactamente las **líneas de los bordes de placa**. El llamado «Cinturón de Fuego del Pacífico», que rodea casi todo el océano Pacífico, es la franja de bordes convergentes y transformantes donde se concentra la mayor parte de la actividad sísmica y volcánica del planeta.
+
+Esto no es una coincidencia: la energía que provoca los terremotos y alimenta los volcanes procede precisamente de la tensión que se acumula, y del magma que se genera, en el contacto entre placas. Lejos de los bordes, en el interior de una placa, la actividad geológica intensa es mucho más rara.
+
+### Ejercicios
+
+1. ● ¿Qué es el Cinturón de Fuego del Pacífico?
+2. ●● Explica por qué la actividad sísmica y volcánica no se reparte de forma uniforme por todo el planeta.
+3. ●●● Si se descubriera una zona con terremotos y volcanes frecuentes muy lejos de cualquier borde de placa conocido, ¿qué preguntas científicas plantearía esa observación?
+
+## Resumen visual
+
+**Dos formas de dividir la geosfera**
+
+| | Por composición | Por comportamiento mecánico |
+|---|---|---|
+| Capas | Corteza, manto, núcleo | Litosfera, astenosfera, mesosfera, núcleo externo, núcleo interno |
+| Criterio | De qué están hechas las rocas | Cómo se comporta el material (rígido, dúctil, líquido) |
+| Cómo se descubrió | Composición de muestras y modelos de formación planetaria | Comportamiento de las ondas P y S al atravesar cada capa |
+
+**Tres bordes de placa**
+
+| Borde | Movimiento | Ejemplo |
+|---|---|---|
+| Divergente | Separación | Dorsal Centroatlántica |
+| Convergente | Choque (subducción o colisión) | Andes, Himalaya |
+| Transformante | Deslizamiento lateral | Falla de San Andrés |
+
+La actividad sísmica y volcánica mundial se concentra casi por completo en estos bordes, no al azar por todo el planeta.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Las ondas S no atraviesan líquidos; esa propiedad permitió deducir, sin cavar, que el núcleo externo es líquido.
+2. La geosfera se divide de dos formas distintas: por composición (corteza, manto, núcleo) y por comportamiento mecánico (litosfera, astenosfera, mesosfera, núcleo externo, núcleo interno).
+3. La litosfera, rígida, está fragmentada en placas que se mueven sobre la astenosfera, dúctil.
+4. Los bordes de placa son de tres tipos: divergentes, convergentes y transformantes, cada uno con su propia dinámica y su propio relieve característico.
+5. Casi toda la actividad sísmica y volcánica del planeta se concentra en los bordes de placa, no se reparte al azar.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre una onda P y una onda S, y por qué esa diferencia permite deducir el estado de una capa profunda.
+2. **Verdadero o falso, justificando:** «La litosfera y la corteza son exactamente la misma capa».
+3. Nombra las capas de la geosfera según su composición y según su comportamiento mecánico.
+4. ¿Qué es la astenosfera y por qué es clave para que existan las placas litosféricas?
+5. Describe los tres tipos de bordes de placa y un ejemplo real de cada uno.
+6. **Encuentra el error.** Un compañero escribe: «Todos los terremotos y volcanes del planeta se producen en bordes convergentes». ¿Dónde falla?
+7. Explica por qué la teoría de Wegener fue rechazada inicialmente y qué la hizo aceptable después.
+8. ¿Qué relación hay entre los bordes de placa y la distribución mundial de la actividad sísmica y volcánica?
+9. Un borde de placa presenta subducción de litosfera oceánica bajo litosfera continental. Predice qué estructuras geológicas cabría esperar encontrar ahí.
+10. Explica, con tus palabras, por qué decimos que conocemos el interior de la Tierra «por deducción» y no «por observación directa».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Las ondas P se propagan por sólidos, líquidos y gases; las ondas S solo por sólidos. Si en una capa dejan de detectarse las ondas S pero las P siguen llegando, se deduce que esa capa no es sólida (por ejemplo, líquida).
+
+2. **Falso.** La litosfera incluye la corteza entera más la parte más externa y fría del manto; no son la misma capa, aunque comparten parte del material.
+
+3. Por composición: corteza, manto y núcleo. Por comportamiento mecánico: litosfera, astenosfera, mesosfera, núcleo externo y núcleo interno.
+
+4. La astenosfera es la capa dúctil que fluye muy lentamente bajo la litosfera rígida; sin una capa así por debajo, la litosfera no podría desplazarse en placas independientes.
+
+5. Divergente: las placas se separan y se forma litosfera oceánica nueva (dorsal Centroatlántica). Convergente: las placas chocan, con subducción o colisión (cordillera de los Andes, Himalaya). Transformante: las placas se deslizan lateralmente sin crear ni destruir litosfera (falla de San Andrés).
+
+6. Falla en generalizar: los bordes divergentes también producen actividad volcánica (aunque suele quedar bajo el mar), y los bordes transformantes producen sobre todo terremotos, no necesariamente volcanes.
+
+7. Se rechazó porque Wegener no pudo explicar qué fuerza movía los continentes. Se aceptó al descubrir que es el movimiento de placas litosféricas completas, impulsado por el material del manto, lo que las arrastra.
+
+8. Casi toda la actividad sísmica y volcánica del planeta se concentra en los bordes de placa, porque ahí es donde se acumula la tensión entre placas y donde se genera el magma que alimenta los volcanes; lejos de los bordes, esa actividad intensa es mucho más rara.
+
+9. Cabría esperar una fosa oceánica profunda en el punto de subducción y una cadena de volcanes activos en el borde continental, paralela a la fosa, por la fusión parcial de la placa hundida.
+
+10. Porque nadie ha llegado físicamente hasta esas profundidades (el pozo más profundo excavado apenas alcanza los 12 km, frente a los 6371 km del radio terrestre): todo lo que sabemos se deduce de cómo se comportan las ondas sísmicas al atravesar el interior del planeta, un razonamiento indirecto respaldado por muchas observaciones, no una inspección directa.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir las capas de la geosfera (composición y mecánica) | | | |
+| Explicar cómo se dedujo la estructura interna con ondas sísmicas | | | |
+| Diferenciar los tres tipos de bordes de placa | | | |
+| Relacionar la distribución de terremotos y volcanes con los bordes | | | |
+| Argumentar por qué la tectónica de placas explica la dinámica del relieve | | | |
+:::
+
+## Para ampliar
+
+- **Instituto Geográfico Nacional (IGN) — Área de Vigilancia Sísmica y Volcánica** — Mapas de sismicidad reciente de España y del mundo, útiles para comprobar visualmente la coincidencia con los bordes de placa. <https://www.ign.es/>
+- **United States Geological Survey (USGS) — Earthquake Map** — Mapa mundial en tiempo casi real de terremotos, con su magnitud y profundidad. <https://earthquake.usgs.gov/earthquakes/map/>

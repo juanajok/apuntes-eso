@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Polinomios: Ruffini, teorema del resto y fracciones algebraicas"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/04-polinomios-ruffini-fracciones-algebraicas.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/04-polinomios-ruffini-fracciones-algebraicas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada estudiando patrones, propiedades y relaciones."
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+polinomios y fracciones de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`04-polinomios-ruffini-fracciones-algebraicas-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Repaso: Ruffini y factorización completa
+
+1. ● Comprueba que $x=1$ es raíz de $P(x)=x^3-6x^2+11x-6$ y factorízalo completamente.
+2. ● Saca factor común y factoriza completamente $P(x)=x^3-16x$.
+3. ●● Comprueba que $x=-3$ es raíz de $P(x)=x^3-4x^2-11x+30$ y factorízalo completamente.
+4. ●●● Factoriza completamente $P(x)=x^4-13x^2+36$ (es una ecuación bicuadrada: aplica el cambio $t=x^2$, factoriza en $t$ y deshaz después el cambio).
+
+## 2. Simplificar fracciones algebraicas
+
+1. ● Simplifica $\dfrac{x^2-16}{x^2+2x-8}$.
+2. ● Simplifica $\dfrac{x^2-5x}{x^2-25}$.
+3. ●● Simplifica $\dfrac{x^3-4x}{x^2+2x}$.
+4. ●●● Simplifica $\dfrac{x^2-7x+10}{x^2-4}$ y señala un valor de $x$ que anule el denominador de la fracción original sin anular el de la fracción ya simplificada.
+
+## 3. Suma y resta de fracciones algebraicas
+
+1. ● Suma $\dfrac{1}{x+2}+\dfrac{1}{x+3}$.
+2. ● Resta $\dfrac{3}{x+5}-\dfrac{1}{x-2}$.
+3. ●● Suma $\dfrac{1}{x^2+2x}+\dfrac{1}{x^2-4}$. Antes de sumar, deja cada denominador escrito como producto de factores.
+4. ●●● Sin repetir la explicación del apunte, explica con tus propias palabras qué información sobre los valores prohibidos de $x$ se pierde si, en el resultado de una suma de fracciones algebraicas, se desarrolla el denominador en vez de dejarlo factorizado.
+
+## 4. Multiplicación y división de fracciones algebraicas
+
+1. ● Multiplica $\dfrac{x+3}{x}\cdot\dfrac{x}{x-1}$ y simplifica.
+2. ● Divide $\dfrac{x+5}{3x}:\dfrac{x+5}{x}$ y simplifica.
+3. ●● Multiplica $\dfrac{x^2-25}{x}\cdot\dfrac{x}{x+5}$ y simplifica.
+4. ●●● Divide $\dfrac{x^2-9}{x+1}:\dfrac{x-3}{x^2-1}$ y simplifica.
+
+## 5. Patrones y término general
+
+1. ● A partir de la secuencia $1, 5, 9, 13,\ldots$, obtén su término general.
+2. ● La secuencia $3, 6, 9, 12,\ldots$ crece siempre lo mismo; obtén su término general.
+3. ●● Dada la secuencia decreciente $20, 16, 12, 8,\ldots$, obtén su término general.
+4. ●●● Con el término general que obtuviste en el ejercicio 1 de este apartado, calcula directamente el término que ocupa la posición 40, sin escribir los 40 términos.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: factoriza completamente $P(x)=x^3+3x^2-4x-12$ (prueba si $x=2$ es raíz) y, con esa factorización, simplifica la fracción algebraica $\dfrac{P(x)}{x^2-4}$.
+2. ●●● Une lo aprendido en los apartados 2 y 3: simplifica $\dfrac{x^2-9}{x^2+3x}$ y suma el resultado a $\dfrac{1}{x+3}$.
+3. ●●● Une lo aprendido en los apartados 3 y 4: suma $\dfrac{1}{x}+\dfrac{1}{x+4}$, y después divide el resultado entre $\dfrac{2x+4}{x}$ (recuerda que dividir es multiplicar por la inversa).
+4. ●●● Une lo aprendido en los apartados 1 y 5: las raíces del polinomio $P(x)=x^3-16x$ del apartado 1, ordenadas de menor a mayor, son $-4$, $0$ y $4$; continuando esa misma progresión, obtén el término general de la secuencia $-4, 0, 4, 8,\ldots$
+5. ●●● Une lo aprendido en los apartados 2 y 4: simplifica $\dfrac{x^2-49}{x-7}$, multiplica el resultado por $\dfrac{x-7}{x+7}$, y simplifica de nuevo el producto obtenido.

@@ -1,0 +1,399 @@
+---
+title: "Ecuaciones de segundo grado"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 5
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Relaciones cuadráticas en situaciones de la vida cotidiana o
+  matemáticamente relevantes: expresión mediante álgebra simbólica.
+  Identificación y aplicación de la equivalencia de expresiones algebraicas
+  en la resolución de problemas basados en relaciones cuadráticas.
+  Estrategias de búsqueda de soluciones en ecuaciones de segundo grado
+  sencillas: completas e incompletas, con una incógnita.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema, ordenando los pasos que se van a seguir y activando los conocimientos necesarios."
+    donde: "Apartado 5: los problemas de números y de geometría, donde el paso más difícil es traducir el enunciado a una ecuación de segundo grado, no resolverla."
+  - codigo: "2.1"
+    texto: "Analizar y comprobar la corrección matemática de las soluciones de un problema en el contexto del mismo."
+    donde: "Apartado 5: una ecuación de segundo grado da dos soluciones, y comprobar cuál tiene sentido en el problema (por ejemplo, descartar una longitud negativa) es tan necesario como resolver la ecuación."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 3: reconocer que $ax^2+bx=0$ se puede escribir como $x(ax+b)=0$ mediante factor común (tema 4) es elegir la representación que simplifica la resolución."
+objetivos:
+  - "Reconocer una ecuación de segundo grado y distinguir si es completa o incompleta"
+  - "Resolver ecuaciones de segundo grado incompletas"
+  - "Resolver ecuaciones de segundo grado completas aplicando la fórmula general"
+  - "Interpretar el discriminante para saber cuántas soluciones tiene una ecuación"
+  - "Plantear y resolver problemas mediante ecuaciones de segundo grado, descartando las soluciones sin sentido"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_10_algebra.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales de las ecuaciones de segundo grado en 2º de ESO (concepto, incompletas y completas). Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Reconocer una ecuación de segundo grado y distinguir si es completa o incompleta"
+    actividades: "Apartado 1 (Qué es una ecuación de segundo grado), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Resolver ecuaciones de segundo grado incompletas"
+    actividades: "Apartado 2 (Incompletas sin término en x) y apartado 3 (Incompletas sin término independiente), ejercicios de esas secciones"
+    criterio: "7.1"
+  - objetivo: "Resolver ecuaciones de segundo grado completas aplicando la fórmula general"
+    actividades: "Apartado 4 (Completas: la fórmula general), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Interpretar el discriminante para saber cuántas soluciones tiene una ecuación"
+    actividades: "Apartado 4, ejercicio ●●●"
+    criterio: "2.1" # inferido, no citado en `donde`
+  - objetivo: "Plantear y resolver problemas mediante ecuaciones de segundo grado, descartando las soluciones sin sentido"
+    actividades: "Apartado 5 (Problemas con ecuaciones de segundo grado), ejemplo resuelto y ejercicios"
+    criterio: "1.3, 2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de casos (completa/incompleta, discriminante) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho retoma el factor común del tema 4 para mostrar, antes de la fórmula general, que ya se sabe resolver un caso de ecuación de segundo grado sin necesidad de una herramienta nueva."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Ecuaciones de primer grado y transposición (tema 9, 1º ESO); factor común (tema 4, 2º ESO); raíces cuadradas (tema 2, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Reconocer** una ecuación de segundo grado y distinguir si es completa o incompleta.
+2. **Resolver** ecuaciones de segundo grado incompletas.
+3. **Resolver** ecuaciones de segundo grado completas con la fórmula general.
+4. **Interpretar** el discriminante para saber cuántas soluciones tiene una ecuación.
+5. **Plantear y resolver** problemas mediante ecuaciones de segundo grado.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 9 (1º ESO): resuelve $3x - 4 = 11$.
+2. Del tema 4 de este curso: extrae factor común en $x^2 - 5x$.
+3. Del tema 2 de este curso: calcula $\sqrt{169}$.
+4. Del tema 4: desarrolla $(x-3)^2$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $3x = 15 \Rightarrow x = 5$.
+2. $x(x-5)$.
+3. $\sqrt{169} = 13$.
+4. $x^2 - 6x + 9$.
+
+La 2 es la llave del apartado 3 de este tema, y la 3 y la 4 son piezas de la
+fórmula general del apartado 4.
+:::
+
+## Una ecuación que ya sabes resolver
+
+En el tema 4 extrajiste factor común en expresiones como $x^2 - 5x$, y te
+quedó $x(x-5)$.
+
+Ahora plantea esto: **¿para qué valores de $x$ se cumple que $x^2 - 5x = 0$?**
+
+Como el producto $x \cdot (x-5)$ tiene que dar 0, y un producto solo es 0 si
+alguno de sus factores lo es, la respuesta sale sin fórmulas nuevas:
+
+$$x = 0 \qquad \text{o} \qquad x - 5 = 0 \Rightarrow x = 5$$
+
+Acabas de resolver tu primera ecuación de segundo grado. Este tema completa
+la caja de herramientas para los casos en los que el factor común no basta.
+
+## 1. Qué es una ecuación de segundo grado
+
+Una **ecuación de segundo grado** con una incógnita tiene esta forma general:
+
+$$ax^2 + bx + c = 0 \qquad (a \neq 0)$$
+
+donde $a$ es el coeficiente del término cuadrático, $b$ el del término lineal
+y $c$ el término independiente.
+
+| | Ejemplo | Tipo |
+|---|---|---|
+| Faltan $b$ y $c$ son distintos de 0 los tres | $3x^2-5x+2=0$ | **Completa** |
+| Falta el término en $x$ ($b=0$) | $2x^2-8=0$ | **Incompleta** |
+| Falta el término independiente ($c=0$) | $5x^2-3x=0$ | **Incompleta** |
+
+::: {.callout-note title="Vocabulario"}
+- **Ecuación de segundo grado**: la incógnita aparece elevada al cuadrado como máximo exponente.
+- **Completa**: tiene los tres términos ($a$, $b$ y $c$ distintos de 0).
+- **Incompleta**: falta el término en $x$ o el término independiente.
+:::
+
+### Ejercicios
+
+1. ● Indica si son completas o incompletas y de qué tipo: $4x^2-9=0$; $x^2+5x=0$; $2x^2-3x+1=0$.
+2. ● Identifica $a$, $b$ y $c$ en $3x^2-2x+7=0$.
+3. ●● Escribe una ecuación de segundo grado incompleta (sin término en $x$) cuyas soluciones sean $x=3$ y $x=-3$.
+4. ●● Escribe una ecuación completa con $a=1$, $b=2$, $c=-3$.
+
+## 2. Incompletas sin término en $x$
+
+Si $b=0$, la ecuación es $ax^2+c=0$. Se despeja $x^2$ y se extrae la raíz
+cuadrada en los dos miembros:
+
+$$ax^2 + c = 0 \;\Longrightarrow\; x^2 = -\frac{c}{a} \;\Longrightarrow\; x = \pm\sqrt{-\frac{c}{a}}$$
+
+Si $-\frac{c}{a}$ es negativo, no hay ninguna solución real: ningún número al
+cuadrado da negativo (tema 2 de este curso).
+
+### Ejemplo resuelto
+
+*Resuelve $2x^2 - 18 = 0$.*
+
+$$2x^2 = 18 \;\Longrightarrow\; x^2 = 9 \;\Longrightarrow\; x = \pm\sqrt{9} = \pm 3$$
+
+**Comprobación**: $2 \cdot 3^2 - 18 = 18-18=0$ ✓, y $2 \cdot (-3)^2-18=18-18=0$ ✓.
+Las **dos** soluciones son válidas.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar la solución negativa. Al despejar $x^2 = 9$, tanto $3$ como $-3$
+cumplen la ecuación, porque los dos, al elevarlos al cuadrado, dan 9.
+:::
+
+### Ejercicios
+
+1. ● Resuelve: $x^2-16=0$.
+2. ● Resuelve: $3x^2-27=0$.
+3. ●● Resuelve: $2x^2-50=0$.
+4. ●● Resuelve $x^2+9=0$ y explica qué ocurre.
+5. ●●● Resuelve $5x^2-20=0$ y comprueba las dos soluciones sustituyendo.
+
+## 3. Incompletas sin término independiente
+
+Si $c=0$, la ecuación es $ax^2+bx=0$. Se extrae factor común, como en el tema
+4, y se usa que **un producto es cero si alguno de sus factores lo es**:
+
+$$ax^2+bx = 0 \;\Longrightarrow\; x(ax+b) = 0 \;\Longrightarrow\;
+x = 0 \quad \text{o} \quad x = -\frac{b}{a}$$
+
+### Ejemplo resuelto
+
+*Resuelve $x^2 - 5x = 0$.*
+
+$$x(x-5) = 0 \;\Longrightarrow\; x = 0 \quad \text{o} \quad x-5=0 \Rightarrow x=5$$
+
+**Comprobación**: $0^2-5\cdot0=0$ ✓, y $5^2-5\cdot5=25-25=0$ ✓.
+
+### Ejercicios
+
+1. ● Resuelve: $x^2-7x=0$.
+2. ● Resuelve: $2x^2+6x=0$.
+3. ●● Resuelve: $3x^2-9x=0$.
+4. ●● Resuelve: $x^2+4x=0$.
+5. ●●● Explica por qué una ecuación de este tipo tiene siempre $x=0$ como una de sus soluciones.
+
+### Ejemplo a medias
+
+*Resuelve $2x^2 + 8x = 0$.*
+
+$$2x(x + \underline{\phantom{4}}) = 0 \;\Longrightarrow\;
+x = \underline{\phantom{0}} \quad \text{o} \quad x = \underline{\phantom{-4}}$$
+
+## 4. Completas: la fórmula general
+
+Cuando $a$, $b$ y $c$ son los tres distintos de 0, no hay factor común ni raíz
+directa. Se usa la **fórmula general**:
+
+$$x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}$$
+
+Al número $\Delta = b^2-4ac$ se le llama **discriminante**, y su signo dice
+cuántas soluciones hay sin necesidad de terminar el cálculo:
+
+| Discriminante | Nº de soluciones |
+|---|---|
+| $\Delta > 0$ | Dos soluciones distintas |
+| $\Delta = 0$ | Una solución (doble) |
+| $\Delta < 0$ | Ninguna solución real |
+
+Cada ecuación de segundo grado corresponde a una parábola, y el discriminante
+dice exactamente cuántas veces esa parábola cruza el eje X.
+
+![Los tres casos posibles, según el signo del discriminante, vistos como una parábola frente al eje X.](figuras/discriminante-soluciones.svg){#fig-discriminante fig-alt="Tres parábolas, una junto a otra, muestran los tres casos posibles según el signo del discriminante. En el panel izquierdo, con discriminante mayor que cero, la parábola corta al eje X en dos puntos distintos: dos soluciones reales diferentes. En el panel central, con discriminante igual a cero, la parábola es tangente al eje X en un único punto: la solución doble. En el panel derecho, con discriminante menor que cero, la parábola entera queda por encima del eje X sin tocarlo: ninguna solución real."}
+
+### Ejemplo resuelto
+
+*Resuelve $x^2 - 5x + 6 = 0$.*
+
+Identifico $a=1$, $b=-5$, $c=6$, y calculo el discriminante:
+
+$$\Delta = (-5)^2 - 4 \cdot 1 \cdot 6 = 25-24 = 1$$
+
+Como $\Delta > 0$, hay dos soluciones:
+
+$$x = \frac{-(-5) \pm \sqrt{1}}{2 \cdot 1} = \frac{5 \pm 1}{2}$$
+
+$$x = \frac{5+1}{2} = 3 \qquad\qquad x = \frac{5-1}{2} = 2$$
+
+**Comprobación**: $3^2-5\cdot3+6 = 9-15+6=0$ ✓, y $2^2-5\cdot2+6=4-10+6=0$ ✓.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar el signo $\pm$, o calcular mal $-b$ cuando $b$ ya es negativo. Si
+$b=-5$, entonces $-b=5$, no $-5$. Antes de sustituir, escribe aparte los
+valores de $a$, $b$ y $c$ con su signo.
+:::
+
+### Ejercicios
+
+1. ● Resuelve: $x^2-3x+2=0$.
+2. ● Resuelve: $x^2+2x-8=0$.
+3. ●● Resuelve: $2x^2-7x+3=0$.
+4. ●● Resuelve: $x^2-4x+4=0$. Fíjate en el discriminante.
+5. ●●● Calcula el discriminante de $x^2+x+1=0$ y explica qué indica su signo, sin terminar de resolver la ecuación.
+
+### Ejemplo a medias
+
+*Resuelve $x^2 + 2x - 15 = 0$.*
+
+$$a=1 \quad b=\underline{\phantom{2}} \quad c=\underline{\phantom{-15}}$$
+
+$$\Delta = 2^2 - 4 \cdot 1 \cdot(-15) = \underline{\phantom{64}}$$
+
+$$x = \frac{-2 \pm \sqrt{\underline{\phantom{64}}}}{2} = \frac{-2 \pm \underline{\phantom{8}}}{2}$$
+
+$$x = \underline{\phantom{3}} \qquad\qquad x = \underline{\phantom{-5}}$$
+
+## 5. Problemas con ecuaciones de segundo grado
+
+El método es el mismo del tema 9 de 1º ESO, con un paso nuevo al final:
+**una ecuación de segundo grado suele dar dos soluciones, y hay que decidir
+cuál (o si las dos) tiene sentido en el problema**.
+
+### Ejemplo resuelto
+
+*Un rectángulo tiene 3 cm más de base que de altura, y su área es 40 cm².
+Halla sus dimensiones.*
+
+**Incógnita**: la altura, $x$. La base es $x+3$.
+
+**La igualdad**: el área es base por altura.
+
+$$x(x+3) = 40 \;\Longrightarrow\; x^2+3x-40=0$$
+
+$$a=1 \quad b=3 \quad c=-40 \qquad\qquad \Delta = 9+160=169 \qquad \sqrt{169}=13$$
+
+$$x = \frac{-3 \pm 13}{2} \;\Longrightarrow\; x=5 \quad \text{o} \quad x=-8$$
+
+**Descarto $x=-8$**: una altura no puede ser negativa. La solución con
+sentido es $x=5$, así que altura **5 cm** y base **8 cm**.
+
+**Comprobación en el enunciado**: $5 \cdot 8 = 40$ ✓, y 8 es 3 más que 5 ✓.
+
+::: {.callout-tip title="Recuerda"}
+Descartar una solución **no es un error**: es parte de resolver el problema.
+La ecuación no sabe que estás midiendo un rectángulo; tú sí.
+:::
+
+### Ejercicios
+
+1. ● Un número al cuadrado es igual a 6 veces el número. ¿Qué valores de ese número lo cumplen?
+2. ●● Un rectángulo tiene 4 cm más de base que de altura, y su área es 45 cm². Halla sus dimensiones.
+3. ●● La suma de un número y su cuadrado es 12. Halla el número positivo que lo cumple.
+4. ●●● El área de un cuadrado es 64 cm². Plantéalo como ecuación de segundo grado incompleta, resuélvela y descarta la solución sin sentido.
+
+### Ejemplo a medias
+
+*La suma de un número y su cuadrado es 30. Halla el número positivo que lo cumple.*
+
+$$x + x^2 = 30 \;\Longrightarrow\; x^2+x-30=0$$
+
+$$\Delta = 1 - 4\cdot1\cdot(-30) = \underline{\phantom{121}} \qquad \sqrt{\underline{\phantom{121}}} = \underline{\phantom{11}}$$
+
+$$x = \frac{-1 \pm \underline{\phantom{11}}}{2} \;\Longrightarrow\; x = \underline{\phantom{5}} \quad \text{(la solución positiva)}$$
+
+## Resumen visual
+
+**Forma general**
+
+$$ax^2+bx+c=0 \qquad (a \neq 0)$$
+
+**Cómo resolver según el tipo**
+
+| Tipo | Método |
+|---|---|
+| Incompleta, falta $b$ | $x = \pm\sqrt{-c/a}$ |
+| Incompleta, falta $c$ | Factor común: $x(ax+b)=0$ |
+| Completa | Fórmula general: $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ |
+
+**El discriminante**
+
+$$\Delta = b^2-4ac \qquad
+\Delta>0 \to \text{2 soluciones} \quad
+\Delta=0 \to \text{1 solución} \quad
+\Delta<0 \to \text{ninguna}$$
+
+**En los problemas**: comprobar cuál solución tiene sentido en el contexto, no
+solo si cumple la ecuación.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Toda ecuación de segundo grado se escribe $ax^2+bx+c=0$, con $a \neq 0$.
+2. Si falta el término en $x$, se despeja $x^2$ y se extrae la raíz (dos soluciones opuestas).
+3. Si falta el término independiente, se saca factor común y una solución es siempre $x=0$.
+4. La fórmula general resuelve cualquier ecuación completa; el discriminante anticipa cuántas soluciones hay.
+5. En un problema, una solución matemáticamente correcta puede no tener sentido: hay que descartarla.
+:::
+
+## Autoevaluación
+
+1. Indica si son completas o incompletas: $5x^2-20=0$; $x^2+3x-1=0$; $x^2+6x=0$.
+2. Resuelve: $x^2-25=0$.
+3. Resuelve: $3x^2+9x=0$.
+4. Resuelve: $x^2-x-6=0$.
+5. Resuelve: $x^2-6x+9=0$. ¿Cuántas soluciones distintas tiene?
+6. Calcula el discriminante de $2x^2+3x+5=0$ y di cuántas soluciones reales tiene, sin resolverla.
+7. **Verdadero o falso, justificando:** «Toda ecuación de segundo grado tiene siempre dos soluciones distintas».
+8. **Encuentra el error.** Un alumno resuelve $x^2-9=0$ y da como única solución $x=3$. ¿Qué le falta?
+9. Un número al cuadrado menos el triple del número es 0. ¿Qué valores lo cumplen?
+10. Un rectángulo tiene 2 cm más de base que de altura y su área es 24 cm². Halla sus dimensiones.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $5x^2-20=0$ es incompleta (falta $b$); $x^2+3x-1=0$ es completa; $x^2+6x=0$ es incompleta (falta $c$).
+
+2. $x^2=25 \Rightarrow x=\pm5$.
+
+3. $3x(x+3)=0 \Rightarrow x=0$ o $x=-3$.
+
+4. $a=1,b=-1,c=-6$. $\Delta=1+24=25$. $x=\dfrac{1\pm5}{2} \Rightarrow x=3$ o $x=-2$.
+
+5. $\Delta=36-36=0$. Solución doble: $x=3$. Una única solución distinta.
+
+6. $\Delta = 9-40=-31 < 0$. No tiene ninguna solución real.
+
+7. **Falso.** Depende del discriminante: puede tener dos, una (doble) o ninguna solución real.
+
+8. Le falta la solución negativa: $x^2=9 \Rightarrow x=\pm3$. Comprobación: $(-3)^2-9=0$ ✓ también.
+
+9. $x^2-3x=0 \Rightarrow x(x-3)=0 \Rightarrow x=0$ o $x=3$.
+
+10. $x(x+2)=24 \Rightarrow x^2+2x-24=0$. $\Delta=4+96=100$. $x=\dfrac{-2\pm10}{2} \Rightarrow x=4$ o $x=-6$ (se descarta). Altura **4 cm**, base **6 cm**. Comprobación: $4\cdot6=24$ ✓.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir completa e incompleta | | | |
+| Resolver incompletas | | | |
+| Resolver completas con la fórmula | | | |
+| Interpretar el discriminante | | | |
+| Plantear y resolver problemas | | | |
+:::
+
+## Para ampliar
+
+- **Ecuaciones de segundo grado — Proyecto Descartes (RED Descartes)** — Escenas interactivas de resolución paso a paso con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Simulación "Gráficas cuadráticas" — PhET Interactive Simulations, Universidad de Colorado** — Muestra visualmente por qué el discriminante decide el número de soluciones. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/graphing-quadratics>

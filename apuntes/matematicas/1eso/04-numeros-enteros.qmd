@@ -1,0 +1,553 @@
+---
+title: "Los números enteros"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 4
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Uso de los números enteros en la expresión de cantidades en contextos de la
+  vida cotidiana. Reconocimiento y aplicación de diferentes formas de
+  representación, incluida la recta numérica. Introducción del valor absoluto de
+  un número entero como su distancia al origen de la recta real. Reconocimiento
+  y aplicación de las operaciones con números enteros en situaciones
+  contextualizadas sencillas. Interpretación del significado de los efectos de
+  las operaciones aritméticas con números enteros y de su jerarquía.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartado 6: los problemas de temperaturas, plantas de un edificio y saldos bancarios, donde lo difícil no es operar sino decidir qué es positivo y qué negativo."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 2: la recta numérica se usa como herramienta de trabajo —para ordenar, para sumar y para ver qué es el valor absoluto—, no como una ilustración."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 3: distinguir al hablar y al escribir el signo de la operación del signo del número, que es la raíz de casi todos los errores del tema."
+objetivos:
+  - "Usar números enteros para expresar situaciones cotidianas con dos sentidos"
+  - "Ordenar y representar enteros en la recta numérica"
+  - "Interpretar el valor absoluto como distancia al origen"
+  - "Sumar, restar, multiplicar y dividir números enteros"
+  - "Operar con enteros respetando la jerarquía y los paréntesis"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 04 Numeros enteros.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de números enteros de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introduce la recta numérica y la regla de los signos. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Usar números enteros para expresar situaciones cotidianas con dos sentidos"
+    actividades: "Apartado 1 (Para qué hacen falta), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Ordenar y representar enteros en la recta numérica"
+    actividades: "Apartado 2 (La recta numérica), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Interpretar el valor absoluto como distancia al origen"
+    actividades: "Apartado 2 (La recta numérica), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Sumar, restar, multiplicar y dividir números enteros"
+    actividades: "Apartado 3 (Sumar y restar), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Operar con enteros respetando la jerarquía y los paréntesis"
+    actividades: "Apartado 7 (Jerarquía con enteros), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El ascensor del aparcamiento\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Jerarquía de las operaciones (tema 1); potencias (tema 3) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Usar** enteros para expresar situaciones con dos sentidos.
+2. **Ordenar** y representar enteros en la recta numérica.
+3. **Interpretar** el valor absoluto como distancia al origen.
+4. **Operar** con enteros: las cuatro operaciones.
+5. **Calcular** respetando la jerarquía y los paréntesis.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 1: en $10 - 2 \cdot 3$, ¿qué se hace primero?
+2. Del tema 3: ¿cuánto vale $2^3$? ¿Y $2^4$?
+3. Si hoy hace 3 grados y esta noche bajan 7, ¿qué temperatura hará?
+4. ¿Puedes restar 5 − 8 con los números que conoces de primaria?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La **multiplicación**: $10 - 6 = 4$.
+2. $2^3 = 8$ y $2^4 = 16$.
+3. Cuatro grados **bajo cero**. Ya sabías la respuesta; lo que falta es cómo
+   escribirla.
+4. Con los naturales, **no**. Y ese es justo el motivo de que existan los
+   enteros.
+:::
+
+## El ascensor del aparcamiento
+
+Estás en la planta $-2$ de un aparcamiento. Subes 5 plantas.
+
+¿En qué planta estás?
+
+Casi nadie duda: en la 3. Y sin embargo, si te piden escribir la cuenta, mucha
+gente se atasca:
+
+$$-2 + 5 = 3$$
+
+Lo mismo pasa con las temperaturas, con los años antes de Cristo o con el saldo
+del banco: **la situación se entiende sin problema, y lo que cuesta es
+escribirla**.
+
+Este tema va precisamente de eso: de poner por escrito, con signos y sin
+ambigüedad, cosas que ya sabes hacer de cabeza.
+
+## 1. Para qué hacen falta
+
+Los números naturales sirven para contar. Pero hay situaciones con **dos
+sentidos opuestos** que no se pueden expresar solo con ellos:
+
+| Situación | Positivo | Negativo |
+|---|---|---|
+| Temperatura | Sobre cero | Bajo cero |
+| Plantas de un edificio | Sobre el suelo | Sótanos |
+| Dinero | Ingresos, tener | Gastos, deber |
+| Altitud | Sobre el nivel del mar | Bajo el nivel del mar |
+| Tiempo histórico | Después de Cristo | Antes de Cristo |
+
+En todos hay un **origen** —el cero— y dos direcciones. Los enteros son los
+naturales más sus opuestos negativos:
+
+$$\mathbb{Z} = \{ \ldots, -3, -2, -1, 0, 1, 2, 3, \ldots \}$$
+
+Se llaman $\mathbb{Z}$ por *Zahl*, «número» en alemán.
+
+::: {.callout-note title="Vocabulario"}
+- **Número entero**: cualquiera de los naturales, sus opuestos negativos y el cero.
+- **Opuesto** de un número: el que está a la misma distancia del cero pero al otro lado.
+- **Valor absoluto**: la distancia de un número al cero, sin signo.
+:::
+
+Y el cero es un caso aparte: no es positivo ni negativo. Es el origen.
+
+### Ejercicios
+
+1. ● Expresa con un entero: «tres grados bajo cero» y «el segundo sótano».
+2. ● Expresa con un entero: «debo 40 €» y «he ganado 25 €».
+3. ●● Escribe una situación real que necesite números negativos y no esté en la tabla.
+4. ●●● ¿Por qué el año 1 a. C. y el año 1 d. C. no se llevan 2 años de diferencia sino 1? Piensa dónde está el cero.
+
+## 2. La recta numérica
+
+Los enteros se colocan en una recta, ordenados y a la misma distancia:
+
+```
+ ←  -5  -4  -3  -2  -1   0  +1  +2  +3  +4  +5  →
+     ├───┼───┼───┼───┼───┼───┼───┼───┼───┼───┤
+                        origen
+```
+
+Y de ahí sale la regla de orden, que es puramente visual:
+
+> **Está más a la derecha, es mayor.**
+
+De eso se deducen tres cosas:
+
+- Todo **positivo** es mayor que cualquier negativo.
+- El **cero** es mayor que cualquier negativo.
+- Entre dos negativos, es mayor el que tiene **menor** valor absoluto:
+  $-2 > -5$.
+
+### 2.1 El valor absoluto
+
+El **valor absoluto** mide **lo lejos del cero** que está un número en la recta,
+sin mirar hacia qué lado. Se escribe entre barras:
+
+$$|{-7}| = 7 \qquad |{+7}| = 7 \qquad |0| = 0$$
+
+Como es una distancia, **nunca es negativo**. El $-7$ y el $+7$ están los dos a
+siete pasos del origen; lo que cambia es hacia qué lado.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que $-5$ es mayor que $-2$ «porque 5 es mayor que 2».
+
+**No.** Míralo en la recta: el $-5$ está más a la izquierda, así que es **menor**.
+
+$$-5 < -2$$
+
+Y con temperaturas se ve sin dudar: −5 ºC es más frío que −2 ºC. Lo que crece
+con el número no es el valor, es el **valor absoluto**, que es otra cosa.
+:::
+
+### Ejemplo resuelto
+
+*Ordena de menor a mayor: $3$, $-7$, $0$, $-2$, $5$.*
+
+Los negativos van primero, y entre ellos el que está más a la izquierda —el de
+mayor valor absoluto— es el menor:
+
+$$-7 < -2 < 0 < 3 < 5$$
+
+### Ejercicios
+
+1. ● Ordena de menor a mayor: $-4$, $2$, $-9$, $0$.
+2. ● Calcula: $|-12|$, $|8|$, $|-1|$.
+3. ●● ¿Qué números tienen valor absoluto 6?
+4. ●● Escribe el opuesto de: $-3$, $10$, $0$.
+5. ●●● ¿Puede el valor absoluto de un número ser negativo? Justifícalo con la definición.
+
+## 3. Sumar y restar
+
+Aquí está el 90 % de las dificultades del tema, y casi todas vienen de lo mismo:
+**el signo $-$ significa dos cosas distintas**.
+
+- En $8 - 3$ es una **operación**: restar.
+- En $-3$ es el **signo de un número**: negativo.
+
+Cuando aparecen juntos hay que separarlos mentalmente.
+
+### 3.1 Sumar dos enteros
+
+| Caso | Qué se hace | Ejemplo |
+|---|---|---|
+| **Mismo signo** | Se suman los valores absolutos y se conserva el signo | $(-3) + (-5) = -8$ |
+| **Distinto signo** | Se **resta** el menor del mayor y se pone el signo del mayor | $(+5) + (-8) = -3$ |
+
+En la recta se entiende sin regla: **sumar un positivo es avanzar a la derecha y
+sumar un negativo es retroceder a la izquierda**.
+
+Si estás en $+5$ y sumas $-8$, retrocedes ocho pasos: pasas por el cero y acabas
+en $-3$.
+
+### 3.2 Restar es sumar el opuesto
+
+Esta es la idea que lo simplifica todo:
+
+$$a - b = a + \text{opuesto}(b)$$
+
+Es decir: **toda resta se convierte en una suma**. Basta con cambiar el signo de
+lo que restas.
+
+$$(-4) - (-7) = (-4) + (+7) = 3$$
+
+$$6 - 9 = 6 + (-9) = -3$$
+
+Con eso ya no hay dos operaciones que aprender: hay una.
+
+::: {.callout-tip title="Recuerda"}
+Dos signos seguidos se resumen así:
+
+| Escrito | Equivale a |
+|---|---|
+| $+(+3)$ | $+3$ |
+| $+(-3)$ | $-3$ |
+| $-(+3)$ | $-3$ |
+| $-(-3)$ | $+3$ |
+
+La única que sorprende es la última, y es la misma idea de «lo contrario de lo
+contrario»: si te perdonan una deuda de 3 €, has ganado 3 €.
+:::
+
+### Ejemplo resuelto
+
+*Calcula $(-6) - (-10) + (-4)$.*
+
+Primero convierto todas las restas en sumas del opuesto:
+
+$$(-6) - (-10) + (-4) = (-6) + (+10) + (-4)$$
+
+Ahora sumo de izquierda a derecha:
+
+$$(-6) + 10 = 4 \qquad\text{y}\qquad 4 + (-4) = 0$$
+
+El resultado es **0**.
+
+### Ejemplo a medias
+
+*Calcula $(-8) + (+3) - (-5)$.*
+
+$$(-8) + 3 + \underline{\phantom{(+5)}} = -5 + \underline{\phantom{5}}
+= \underline{\phantom{0}}$$
+
+### Ejercicios
+
+1. ● Calcula: $(-7) + (-2)$ y $(-7) + 2$.
+2. ● Calcula: $4 - 9$ y $(-4) - 9$.
+3. ●● Calcula: $(-5) - (-8)$.
+4. ●● Calcula: $12 + (-4) - (+6) - (-3)$.
+5. ●●● Explica con la recta numérica por qué restar un negativo hace crecer el resultado.
+
+## 4. Multiplicar y dividir: la regla de los signos
+
+Aquí, en cambio, la regla es corta y no tiene excepciones:
+
+| | |
+|---|---|
+| $(+) \cdot (+) = +$ | $(+) \cdot (-) = -$ |
+| $(-) \cdot (+) = -$ | $(-) \cdot (-) = +$ |
+
+En una frase: **signos iguales dan positivo, signos distintos dan negativo**. Y
+vale exactamente igual para la división.
+
+$$(-3) \cdot (-5) = 15 \qquad 6 \cdot (-7) = -42 \qquad (-20) : 4 = -5$$
+
+### 4.1 Por qué menos por menos da más
+
+No es un convenio arbitrario. Mira este patrón, bajando de uno en uno:
+
+| | |
+|---|---|
+| $(-3) \cdot 2 = -6$ | |
+| $(-3) \cdot 1 = -3$ | (sube 3) |
+| $(-3) \cdot 0 = 0$ | (sube 3) |
+| $(-3) \cdot (-1) = 3$ | (sube 3) |
+| $(-3) \cdot (-2) = 6$ | (sube 3) |
+
+Cada vez que el segundo factor baja una unidad, el resultado **sube 3**.
+Siguiendo el patrón sin saltárselo, después del 0 tiene que venir el $+3$. Es la
+única continuación que no rompe la regularidad.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aplicar la regla de los signos a las **sumas**. No vale ahí:
+
+$$(-3) \cdot (-5) = +15 \qquad \text{pero} \qquad (-3) + (-5) = -8$$
+
+Menos por menos da más. Menos **más** menos da **más negativo todavía**.
+
+La regla de los signos es **solo** para multiplicar y dividir. Para sumar, lo
+que manda es lo del apartado 3.
+:::
+
+### Ejercicios
+
+1. ● Calcula: $(-6) \cdot 4$, $(-6) \cdot (-4)$, $(-24) : (-6)$.
+2. ●● Calcula: $(-2) \cdot 3 \cdot (-5)$.
+3. ●● ¿Qué signo tiene el producto de cuatro números negativos? ¿Y de cinco?
+4. ●●● Explica con el patrón del apartado 4.1 por qué $(-4) \cdot (-3) = 12$.
+
+## 5. Potencias de enteros
+
+Del tema 3 sabes lo que es una potencia. Con base negativa aparece una regla
+nueva y muy útil:
+
+$$(-2)^2 = (-2) \cdot (-2) = 4$$
+$$(-2)^3 = (-2) \cdot (-2) \cdot (-2) = -8$$
+$$(-2)^4 = 16$$
+
+| Exponente | Signo del resultado |
+|---|---|
+| **Par** | Siempre **positivo** |
+| **Impar** | El mismo signo que la base |
+
+Tiene sentido: los factores negativos se emparejan de dos en dos y cada pareja
+da positivo. Si el exponente es par no sobra ninguno; si es impar, sobra uno y
+es el que decide el signo.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir $(-2)^2$ con $-2^2$. **No son lo mismo**, y la diferencia está en el
+paréntesis:
+
+$$(-2)^2 = (-2) \cdot (-2) = 4$$
+$$-2^2 = -(2 \cdot 2) = -4$$
+
+En el primero, la base es $-2$. En el segundo, la base es $2$ y el signo menos
+está **fuera**: se aplica al final, cuando la potencia ya está calculada. Es la
+jerarquía del tema 1, con las potencias antes que el signo.
+:::
+
+### Ejercicios
+
+1. ● Calcula: $(-3)^2$, $(-3)^3$.
+2. ●● Calcula y compara: $(-5)^2$ y $-5^2$.
+3. ●● Sin calcular, di el signo de $(-7)^{10}$ y de $(-7)^{11}$.
+4. ●●● ¿Por qué una potencia de base negativa y exponente par nunca puede ser negativa?
+
+## 6. Problemas con enteros
+
+Lo difícil de estos problemas casi nunca es la cuenta: es **decidir qué es
+positivo y qué es negativo**. Conviene declararlo por escrito antes de empezar.
+
+### Ejemplo resuelto
+
+*Un submarino está a 200 m de profundidad. Sube 75 m y luego baja 40 m. ¿A qué
+profundidad queda?*
+
+**Criterio de signos**: bajo el nivel del mar, negativo. Subir suma; bajar resta.
+
+$$-200 + 75 - 40 = -125 - 40 = -165$$
+
+Queda a **165 m de profundidad**.
+
+Comprobación por sentido común: subió 75 y bajó 40, o sea que en neto subió 35.
+Desde 200 m de profundidad, quedarse a 165 encaja.
+
+### Ejemplo resuelto
+
+*Por la mañana hacía −4 ºC y por la tarde 9 ºC. ¿Cuánto ha subido la temperatura?*
+
+La variación es siempre **final menos inicial**:
+
+$$9 - (-4) = 9 + 4 = 13\ \text{ºC}$$
+
+Ha subido **13 grados**. Y aquí se ve para qué sirve lo de «restar un negativo
+suma»: en la recta, del $-4$ al $9$ hay trece pasos, cuatro hasta el cero y nueve
+más.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: la variación de temperatura del ejemplo anterior son 13 grados.
+¿Es eso una distancia? Relaciónalo con lo que sabes del valor absoluto y explica
+por qué la respuesta a «cuánto ha cambiado» nunca sale negativa.
+:::
+
+### Ejercicios
+
+1. ● Un termómetro marca $-6$ ºC y sube 10 grados. ¿Qué marca?
+2. ●● Estoy en la planta $-3$ y subo 7 plantas. ¿Dónde estoy?
+3. ●● Una cuenta tiene 120 €. Se cargan tres recibos de 55 € cada uno. ¿Cuál es el saldo?
+4. ●● Un pozo tiene el fondo a $-18$ m. Una polea sube un cubo 11 m. ¿A qué profundidad está el cubo?
+5. ●●● Arquímedes nació en el 287 a. C. y murió en el 212 a. C. ¿Cuántos años vivió? Cuidado con el signo.
+
+## 7. Jerarquía con enteros
+
+Las reglas del tema 1 no cambian. Lo único nuevo es que ahora hay signos por
+todas partes, y conviene **resolver los paréntesis con cuidado**.
+
+### Ejemplo resuelto
+
+*Calcula $-3 + 2 \cdot (-4) - (-6)$.*
+
+Primero la multiplicación:
+
+$$-3 + (-8) - (-6)$$
+
+Ahora convierto la resta en suma del opuesto y opero de izquierda a derecha:
+
+$$-3 + (-8) + 6 = -11 + 6 = -5$$
+
+### Ejemplo resuelto
+
+*Calcula $(-2)^3 + 5 \cdot (3 - 7)$.*
+
+Paréntesis y potencia primero:
+
+$$(-2)^3 + 5 \cdot (3-7) = -8 + 5 \cdot (-4) = -8 + (-20) = -28$$
+
+### Ejercicios
+
+1. ● Calcula: $5 + (-3) \cdot 2$.
+2. ●● Calcula: $(-4) \cdot 3 - (-6)$.
+3. ●● Calcula: $10 - [3 + (-5)]$.
+4. ●● Calcula: $(-3)^2 - 4 \cdot (-2)$.
+5. ●●● Calcula: $-2^2 + (-2)^3 - (-4)$.
+
+## Resumen visual
+
+**La recta manda**
+
+```
+ ←  -5  -4  -3  -2  -1   0  +1  +2  +3  +4  +5  →
+```
+
+Más a la derecha, mayor. Por eso $-5 < -2$.
+
+**Valor absoluto** = distancia al cero. Nunca negativo.
+
+**Sumar y restar**
+
+| Mismo signo | Se suman y se conserva el signo |
+|---|---|
+| Distinto signo | Se restan y manda el de mayor valor absoluto |
+
+Y toda resta es una suma: $a - b = a + \text{op}(b)$.
+
+**Multiplicar y dividir**
+
+Signos iguales → **+** · Signos distintos → **−**
+
+Y esta regla **no** vale para sumar.
+
+**Potencias**
+
+| Exponente par | Siempre positivo |
+|---|---|
+| Exponente impar | El signo de la base |
+
+$$(-2)^2 = 4 \qquad -2^2 = -4$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El signo menos es dos cosas distintas: una operación y el signo de un número.
+2. En la recta, más a la derecha es mayor: por eso $-5$ es menor que $-2$.
+3. Toda resta se convierte en una suma cambiando el signo de lo que restas.
+4. La regla de los signos es solo para multiplicar y dividir, nunca para sumar.
+5. El paréntesis decide: $(-2)^2$ vale 4 y $-2^2$ vale $-4$.
+:::
+
+## Autoevaluación
+
+1. Escribe con un entero: «el tercer sótano», «cinco grados bajo cero» y «debo 30 €».
+2. Ordena de menor a mayor: $-8$, $3$, $0$, $-1$, $-12$.
+3. **Verdadero o falso, justificando:** «$-9$ es mayor que $-4$ porque 9 es mayor que 4».
+4. Calcula: $|-15|$, $|20|$, y el opuesto de $-6$.
+5. Calcula: $(-9) + (-4)$, $(-9) + 4$, $7 - 11$.
+6. Calcula: $(-5) - (-12) + (-3)$.
+7. **Encuentra el error.** Un alumno escribe: $(-4) + (-3) = 12$. ¿Qué regla ha aplicado mal?
+8. Calcula: $(-6) \cdot (-3)$, $(-30) : 5$, $(-2)^4$.
+9. Calcula y explica la diferencia: $(-3)^2$ y $-3^2$.
+10. Un buzo está a 45 m de profundidad, sube 18 m y luego baja 27 m. ¿A qué profundidad queda? Declara antes tu criterio de signos.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $-3$, $-5$ y $-30$.
+
+2. $-12 < -8 < -1 < 0 < 3$.
+
+3. **Falso.** En la recta numérica $-9$ está más a la izquierda que $-4$, así que es **menor**: $-9 < -4$. Lo que es mayor en $-9$ es su valor absoluto, que no es lo mismo que el número.
+
+4. $|-15| = 15$, $|20| = 20$, y el opuesto de $-6$ es $6$.
+
+5. $(-9) + (-4) = -13$. $(-9) + 4 = -5$. $7 - 11 = -4$.
+
+6. $(-5) + 12 + (-3) = 7 + (-3) = 4$.
+
+7. Ha aplicado la **regla de los signos**, que es solo para multiplicar y dividir. Al sumar dos negativos se suman los valores absolutos y se conserva el signo: $(-4) + (-3) = -7$.
+
+8. $(-6) \cdot (-3) = 18$. $(-30) : 5 = -6$. $(-2)^4 = 16$.
+
+9. $(-3)^2 = (-3) \cdot (-3) = 9$, porque la base es $-3$. En cambio $-3^2 = -(3 \cdot 3) = -9$, porque la base es $3$ y el signo menos queda fuera de la potencia: se aplica al final. Lo decide el paréntesis.
+
+10. Criterio: bajo el nivel del mar, negativo; subir suma y bajar resta. $-45 + 18 - 27 = -27 - 27 = -54$. Queda a **54 m de profundidad**.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Expresar situaciones con enteros | | | |
+| Ordenar y usar la recta | | | |
+| Entender el valor absoluto | | | |
+| Sumar y restar enteros | | | |
+| Regla de los signos | | | |
+| Potencias de base negativa | | | |
+:::
+
+## Para ampliar
+
+- **Números enteros — Proyecto Descartes (RED Descartes)** — Escenas interactivas con la recta numérica y las operaciones, con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Simulación "Número recta: operaciones"** — PhET Interactive Simulations, Universidad de Colorado. Permite ver la suma y la resta de enteros como desplazamientos sobre la recta. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/number-line-operations>

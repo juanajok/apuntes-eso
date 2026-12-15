@@ -1,0 +1,535 @@
+---
+title: "Sexualidad, prevención y responsabilidad"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 11
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Hábitos saludables"
+saberes_basicos: >
+  Conceptos de sexo y sexualidad. Valoración de la importancia del respeto hacia
+  la libertad y la diversidad sexual y hacia la igualdad de género. Respuesta
+  sexual humana: afectividad, sensibilidad y comunicación. Relaciones y
+  comportamientos. La importancia de las prácticas sexuales responsables en la
+  prevención de infecciones de transmisión sexual y los embarazos no deseados.
+  La asertividad y el autocuidado. Análisis del uso adecuado de los diferentes
+  métodos anticonceptivos. Métodos de prevención de ITS. Planteamiento y
+  resolución de dudas sobre las relaciones humanas mediante fuentes adecuadas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones sobre Biología y Geología localizando, seleccionando y organizando información de distintas fuentes y citándolas correctamente."
+    donde: "Apartado 6: dónde acudir con una duda real y por qué la pornografía y el boca a boca son las peores fuentes posibles sobre este asunto."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartados 4 y 5: la prevención de ITS y de embarazos no deseados se justifica con el mecanismo biológico de cada método, no con normas."
+objetivos:
+  - "Distinguir sexo de sexualidad y describir la diversidad con respeto"
+  - "Explicar qué es el consentimiento y reconocer las señales del buen trato"
+  - "Identificar las principales ITS, su transmisión y su prevención"
+  - "Comparar los métodos anticonceptivos según su mecanismo y su eficacia"
+  - "Localizar fuentes fiables para resolver dudas sobre sexualidad"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance con que se trata la educación afectivo-sexual en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_saludables"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de hábitos saludables en secundaria. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir sexo de sexualidad y describir la diversidad con respeto"
+    actividades: "Apartado 1 (Sexo y sexualidad no son lo mismo), ejercicios de esa sección"
+    criterio: "5.3" # inferido, no citado en `donde`
+  - objetivo: "Explicar qué es el consentimiento y reconocer las señales del buen trato"
+    actividades: "Apartado 2 (El consentimiento), ejercicios de esa sección"
+    criterio: "5.3" # inferido, no citado en `donde`
+  - objetivo: "Identificar las principales ITS, su transmisión y su prevención"
+    actividades: "Apartado 4 (Las infecciones de transmisión sexual), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Comparar los métodos anticonceptivos según su mecanismo y su eficacia"
+    actividades: "Apartado 5 (Los métodos anticonceptivos), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Localizar fuentes fiables para resolver dudas sobre sexualidad"
+    actividades: "Apartado 6 (Dónde preguntar), ejercicios de esa sección"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Lo que casi nadie pregunta\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | E · Hábitos saludables |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Aparatos reproductores y ciclo (tema 8); agentes infecciosos y vías de transmisión (tema 9); fuentes fiables (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+::: {.callout-note title="Antes de empezar"}
+Este tema forma parte del currículo oficial de la materia y trata de **salud**:
+cómo se transmiten ciertas infecciones, cómo se previenen y qué es una relación
+respetuosa.
+
+Las dudas que surjan son normales y legítimas. Puedes plantearlas en clase o, si
+prefieres, en el **centro de salud**, donde la atención es gratuita y
+confidencial, o en el departamento de orientación del centro.
+
+Si algo de lo que leas te preocupa por ti o por alguien cercano, contarlo a un
+adulto de confianza es lo sensato. En situaciones de violencia existe el
+**016**, gratuito y que no deja rastro en la factura.
+:::
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** sexo de sexualidad y describir la diversidad con respeto.
+2. **Explicar** qué es el consentimiento y reconocer el buen trato.
+3. **Identificar** las principales ITS y su prevención.
+4. **Comparar** los métodos anticonceptivos por mecanismo y eficacia.
+5. **Localizar** fuentes fiables para resolver dudas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 8: ¿dónde ocurre la fecundación?
+2. Del tema 8: ¿son todos los ciclos de 28 días con ovulación el día 14?
+3. Del tema 9: ¿qué agentes causan enfermedades infecciosas?
+4. Del tema 1: ¿qué tres preguntas hay que hacerle a una fuente?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En la **trompa uterina**.
+2. **No.** Son medias, y varían mucho de una persona a otra y de un mes a otro.
+   Ese dato tiene consecuencias que verás en el apartado 5.
+3. Virus, bacterias, hongos, protozoos y gusanos.
+4. Quién la firma, si está actualizada y si dice de dónde saca la información.
+:::
+
+## Lo que casi nadie pregunta
+
+En las encuestas sobre educación sexual, los adolescentes dicen sistemáticamente
+dos cosas: que tienen dudas y que no se las preguntan a nadie que sepa.
+
+En su lugar, la información llega por tres vías: lo que cuentan los amigos, lo
+que circula por redes y la pornografía.
+
+Las tres tienen un problema común: **ninguna está pensada para informar**. Los
+amigos repiten lo que oyeron, las redes premian lo llamativo y la pornografía es
+ficción comercial, tan realista como una película de acción lo es respecto a
+conducir.
+
+**¿Dónde se pregunta entonces?** Este tema termina respondiendo a eso, y empieza
+por lo que hace falta saber.
+
+## 1. Sexo y sexualidad no son lo mismo
+
+| Término | Qué significa |
+|---|---|
+| **Sexo** | Conjunto de características biológicas: cromosomas, gónadas, hormonas, genitales |
+| **Sexualidad** | Dimensión de la persona que abarca afectos, vínculos, identidad, comunicación y deseo. Acompaña toda la vida |
+| **Identidad de género** | Cómo se siente y se reconoce cada persona |
+| **Orientación sexual** | Hacia quién se siente atracción |
+
+La **sexualidad** es mucho más amplia que la reproducción y mucho más amplia que
+las relaciones sexuales. Incluye cómo te vinculas con los demás, cómo te
+comunicas, cómo te sientes con tu cuerpo. Existe desde que naces y cambia a lo
+largo de la vida.
+
+### 1.1 Diversidad
+
+Las personas son diversas en orientación y en identidad, y esa diversidad es
+parte de la variabilidad humana normal. No es un problema médico ni algo que haya
+que explicar.
+
+Lo que sí es un problema es la **discriminación**. El currículo de esta materia
+lo dice con claridad: pide valorar el «respeto hacia la libertad y la diversidad
+sexual», y también hacia «la igualdad de género».
+
+En términos prácticos, eso significa algo sencillo: **nadie tiene que dar
+explicaciones sobre quién es**, y burlarse, excluir o señalar a alguien por eso
+no es una opinión, es un daño.
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre sexo y sexualidad?
+2. ●● ¿Por qué se dice que la sexualidad acompaña toda la vida y no solo una etapa?
+3. ●● Explica por qué la diversidad sexual forma parte de la variabilidad humana normal.
+4. ●●● ¿Qué diferencia hay entre tener una opinión y ejercer discriminación?
+
+## 2. El consentimiento
+
+Es la base de cualquier relación, y conviene tenerlo claro y por escrito.
+
+**Consentimiento** es un acuerdo **libre, consciente y expresado**. Y tiene cinco
+propiedades:
+
+| Propiedad | Qué significa |
+|---|---|
+| **Libre** | Sin presión, chantaje, insistencia ni miedo |
+| **Informado** | Sabiendo a qué se accede |
+| **Específico** | Para algo concreto. Decir sí a una cosa no es decir sí a todo |
+| **Reversible** | Se puede retirar **en cualquier momento**, aunque antes fuera sí |
+| **Consciente** | No hay consentimiento si alguien está dormido, inconsciente o muy afectado por alcohol u otras sustancias |
+
+Y dos reglas que se derivan de lo anterior:
+
+> **La ausencia de un «no» no es un «sí».** El silencio, la duda o la parálisis no
+> son consentimiento.
+>
+> **Ceder no es consentir.** Acceder por insistencia, por miedo a la reacción del
+> otro o por no quedar mal no es consentimiento libre.
+
+::: {.callout-warning title="⚠ Error frecuente: ideas preconcebidas que conviene desmontar"}
+El currículo pide expresamente «evaluar ideas preconcebidas». Estas cuatro
+circulan mucho y las cuatro son falsas:
+
+- **«Si ya dijo que sí antes, sigue valiendo.»** No. El consentimiento es
+  reversible y específico para cada momento.
+- **«Si no se resiste, es que quiere.»** No. Ante una situación de miedo, una
+  respuesta frecuente del organismo es **bloquearse**, no luchar.
+- **«Insistir es parte del cortejo.»** No. Insistir tras un no es presión.
+- **«Lo que pasa en una pareja es privado.»** El maltrato no es un asunto
+  privado, y pedir ayuda no es traicionar a nadie.
+:::
+
+### 2.1 Buen trato y señales de alarma
+
+Una relación sana se reconoce por cosas concretas: te sientes libre, puedes
+opinar y decir que no, conservas tus amistades y tus aficiones, y los conflictos
+se hablan.
+
+Y hay señales de alarma que conviene saber nombrar, porque casi nunca aparecen
+de golpe:
+
+| Señal | Cómo se disfraza |
+|---|---|
+| **Control** | «Es que me preocupo»: revisar el móvil, preguntar dónde estás siempre |
+| **Aislamiento** | «Tus amigos no te convienen»: alejarte poco a poco de tu gente |
+| **Celos como prueba de amor** | «Si no me pusiera celoso sería que no me importas» |
+| **Chantaje emocional** | «Si me quisieras, lo harías» |
+| **Presión** | Insistir hasta que cedes, y llamarlo insistencia y no presión |
+| **Menosprecio** | Bromas humillantes en público, «no te lo tomes así» |
+
+Ninguna de esas cosas es amor, y ninguna mejora sola con el tiempo.
+
+Si te reconoces en esta tabla, o reconoces a alguien, hablarlo con un adulto de
+confianza, con orientación o con el **016** es lo indicado.
+
+### Ejercicios
+
+1. ● Nombra las cinco propiedades del consentimiento.
+2. ● ¿Es consentimiento el silencio? Justifícalo.
+3. ●● Explica la diferencia entre ceder y consentir.
+4. ●● ¿Por qué los celos no son una prueba de amor?
+5. ●●● Analiza esta frase: «Si de verdad confiaras en mí, me dejarías ver tu móvil». Di qué señal de alarma es y por qué funciona.
+
+## 3. Asertividad: decir lo que se piensa sin agredir
+
+La **asertividad** es la capacidad de expresar lo que quieres y lo que no,
+defendiendo tu posición y respetando a la otra persona.
+
+| Estilo | Cómo actúa | Resultado |
+|---|---|---|
+| **Pasivo** | Calla, cede, no dice lo que quiere | Acaba haciendo lo que no quería |
+| **Agresivo** | Impone, descalifica | Daña la relación |
+| **Asertivo** | Dice lo que quiere con claridad y sin atacar | Se respeta a sí mismo y al otro |
+
+Tres herramientas prácticas:
+
+- **Hablar en primera persona**: «yo no quiero» funciona mejor que «tú siempre».
+- **El disco rayado**: repetir con calma la misma frase sin entrar en discusión.
+  No hay que justificar un no.
+- **Ganar tiempo**: «prefiero pensarlo» es una respuesta completa y válida.
+
+Y algo que conviene decir explícitamente: **un no no necesita explicación**. No
+hay que argumentarlo, ni convencer a nadie, ni pedir permiso para tenerlo.
+
+### Ejercicios
+
+1. ● ¿Qué es ser asertivo?
+2. ●● Clasifica: «Haz lo que quieras, me da igual» / «No quiero, y no voy a cambiar de opinión» / «Eres un pesado».
+3. ●● ¿Por qué funciona hablar en primera persona?
+4. ●●● Escribe una respuesta asertiva a: «Todo el mundo lo hace, no seas raro».
+
+## 4. Las infecciones de transmisión sexual
+
+Las **ITS** son infecciones que se transmiten principalmente en las relaciones
+sexuales sin protección. Aplican todo lo del tema 9: hay un agente, una vía y una
+prevención.
+
+| ITS | Agente | Detalles |
+|---|---|---|
+| **VIH** | Virus | Daña el sistema inmunitario. Con tratamiento, se controla y la persona no transmite el virus |
+| **VPH** (virus del papiloma) | Virus | Muy frecuente; algunos tipos causan cáncer. **Hay vacuna** |
+| **Herpes genital** | Virus | Crónico, con brotes |
+| **Hepatitis B** | Virus | **Hay vacuna** |
+| **Sífilis** | Bacteria | Se cura con antibiótico si se detecta |
+| **Gonorrea** | Bacteria | Se cura con antibiótico; hay cepas resistentes |
+| **Clamidia** | Bacteria | Muy frecuente y **a menudo sin síntomas** |
+
+### 4.1 Los tres hechos que hay que retener
+
+1. **Muchas ITS no dan síntomas**, sobre todo al principio y sobre todo la
+   clamidia. Que alguien se encuentre bien no significa que no tenga una
+   infección, ni él lo sabe.
+2. **El único método que protege frente a las ITS es el preservativo.** La
+   píldora, el DIU o el implante evitan el embarazo y **no protegen nada** frente
+   a infecciones.
+3. **Las bacterianas se curan con antibiótico; las víricas no.** Esto es
+   exactamente lo del tema 9: contra un virus el antibiótico no hace nada. El VIH
+   o el herpes se controlan, no se eliminan.
+
+### 4.2 Vacunas disponibles
+
+Hay vacuna frente al **VPH** y frente a la **hepatitis B**, y las dos están en el
+calendario oficial. La del VPH previene infecciones que causan varios tipos de
+cáncer, y funciona mejor cuanto antes se administra, antes de la exposición.
+
+Es un ejemplo directo de lo del tema 10: prevenir mediante memoria inmunitaria en
+lugar de tratar después.
+
+### 4.3 Detectarlas
+
+Las ITS se diagnostican con pruebas sencillas en el centro de salud. Hacerse una
+prueba no es una acusación ni una sospecha: es lo mismo que hacerse un análisis.
+
+Y hay una regla: si se detecta una ITS, hay que **avisar a las parejas
+sexuales**. No por castigo, sino porque probablemente no lo saben y pueden
+tratarse.
+
+### Ejercicios
+
+1. ● Nombra tres ITS causadas por virus y dos por bacterias.
+2. ● ¿Qué método protege frente a las ITS?
+3. ●● ¿Por qué es peligroso que una ITS no dé síntomas?
+4. ●● ¿Por qué la píldora no protege frente al VIH?
+5. ●●● Explica, usando el tema 9, por qué la sífilis se cura y el herpes no.
+
+### Ejemplo resuelto
+
+*Una persona pregunta si la píldora anticonceptiva la protege del VIH.*
+
+**No.** Y la razón está en distinguir dos cosas que suelen mezclarse:
+
+- La píldora actúa sobre la **ovulación**: evita el embarazo.
+- El VIH se transmite por **contacto entre fluidos**, y eso la píldora no lo
+  toca.
+
+El único método que hace las dos cosas a la vez —evitar el embarazo y reducir el
+riesgo de infección— es el **preservativo**, porque es el único que pone una
+barrera física entre los fluidos.
+
+De ahí la idea que hay que llevarse: **anticonceptivo y preventivo no son
+sinónimos**, y confundirlos es lo que hace que se tomen decisiones equivocadas.
+
+### Ejemplo a medias
+
+*Clasifica estos métodos según qué evitan.*
+
+| Método | ¿Evita el embarazo? | ¿Reduce el riesgo de ITS? |
+|---|---|---|
+| Preservativo | `______` | `______` |
+| Píldora | `______` | `______` |
+| DIU | `______` | `______` |
+
+Mirando la tabla, ¿cuántos métodos cubren las dos columnas a la vez?
+`______`. ¿Qué conclusión práctica sacas de eso?
+
+## 5. Los métodos anticonceptivos
+
+Un **método anticonceptivo** impide el embarazo. Se clasifican por su mecanismo:
+
+| Tipo | Métodos | Cómo funciona | ¿Protege de ITS? |
+|---|---|---|---|
+| **Barrera** | **Preservativo** (externo e interno) | Impide el contacto y el paso de gametos | **SÍ** |
+| **Hormonales** | Píldora, parche, anillo, implante, inyección | Impiden la ovulación | No |
+| **Intrauterinos** | DIU de cobre, DIU hormonal | Dificultan la fecundación y la implantación | No |
+| **Definitivos** | Vasectomía, ligadura de trompas | Cortan el paso de los gametos | No |
+| **De urgencia** | Píldora del día después | Retrasa o impide la ovulación **si aún no ha ocurrido** | No |
+
+### 5.1 La doble protección
+
+De la tabla sale la conclusión práctica del apartado: si solo se usa un método
+hormonal, se está previniendo el embarazo pero no las infecciones.
+
+Por eso se recomienda la **doble protección**: preservativo, que cubre las ITS,
+más otro método si se quiere mayor seguridad frente al embarazo.
+
+### 5.2 Métodos que no son métodos
+
+Aquí es donde se concentran las ideas preconcebidas, y donde conviene aplicar la
+biología de temas anteriores:
+
+| Creencia | Por qué falla |
+|---|---|
+| **La marcha atrás** | Puede haber espermatozoides antes de la eyaculación; y depende de un control que falla |
+| **El método del calendario** | Del tema 8: los ciclos **varían** mucho, y más en la adolescencia. Calcular el día fértil no es fiable |
+| **«La primera vez no pasa nada»** | Puede haber embarazo desde la primera relación |
+| **«Si es durante la menstruación, no»** | Los espermatozoides sobreviven varios días; un ciclo corto puede solaparse con la ovulación |
+| **Duchas o lavados después** | No impiden nada: la fecundación ocurre en la trompa, como viste en el tema 8 |
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 8: la ovulación ocurre «hacia el día 14» **de media**, con variabilidad
+grande. Explica por qué ese dato, por sí solo, invalida el método del calendario
+como anticonceptivo fiable en la adolescencia.
+:::
+
+### 5.3 La anticoncepción de urgencia
+
+La llamada píldora del día después actúa **retrasando o impidiendo la
+ovulación**. Por tanto:
+
+- Es **más eficaz cuanto antes se toma**.
+- **No es un método anticonceptivo habitual**: es un recurso para una situación
+  concreta.
+- **No es abortiva**: no actúa si ya hay implantación.
+- Se dispensa en farmacias sin receta y también en centros de salud.
+
+::: {.callout-tip title="Recuerda"}
+Ningún método es eficaz «en teoría». Todos dependen de **usarlos bien y siempre**:
+un preservativo mal colocado o una píldora olvidada reducen la eficacia real
+muchísimo respecto a la teórica.
+
+Por eso las cifras que se dan suelen ser dos: uso perfecto y uso real. La segunda
+es la que importa.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué métodos son de barrera?
+2. ● ¿Cuál es el único que protege también de las ITS?
+3. ●● Explica qué es la doble protección y por qué se recomienda.
+4. ●● ¿Por qué el método del calendario no es fiable? Usa lo del tema 8.
+5. ●●● Explica cómo actúa la anticoncepción de urgencia y por qué es más eficaz cuanto antes se toma.
+
+## 6. Dónde preguntar
+
+Ya podemos volver al principio del tema.
+
+| Fuente | ¿Sirve? | Por qué |
+|---|---|---|
+| **Centro de salud / centro joven** | **Sí** | Profesionales, gratuito, **confidencial**, también para menores |
+| **Farmacia** | Sí, para dudas concretas | Personal sanitario formado |
+| **Departamento de orientación** | Sí | Y puede derivar a donde corresponda |
+| **Webs de organismos oficiales** | Sí | Ministerio de Sanidad, sociedades científicas |
+| Amistades | Con reservas | Repiten lo que oyeron; el error se propaga |
+| Redes sociales | No como fuente | Premian lo llamativo, no lo cierto |
+| **Pornografía** | **No** | Es ficción comercial. No representa relaciones reales |
+
+El último punto merece decirse claro, porque es la fuente más usada y la peor.
+La pornografía está guionizada, actuada y editada, y muestra prácticas,
+reacciones y cuerpos que no corresponden a la realidad. Aprender de ahí es como
+aprender a conducir viendo persecuciones de películas: no solo no enseña, sino
+que enseña mal, y además transmite modelos de relación en los que el
+consentimiento y el respeto no aparecen.
+
+Aplica lo del tema 1: **quién lo firma, con qué fin y qué evidencia aporta**. Una
+web comercial que vende un producto no es una fuente de salud.
+
+### Ejercicios
+
+1. ● Nombra dos lugares donde puedes resolver una duda con un profesional.
+2. ● ¿Es confidencial la atención en el centro de salud para un menor?
+3. ●● ¿Por qué la pornografía es una mala fuente de información sobre sexualidad?
+4. ●●● Busca en la web del Ministerio de Sanidad información sobre una ITS y resume qué dice. Cita la fuente correctamente.
+
+## Resumen visual
+
+**Consentimiento**
+
+Libre · informado · específico · **reversible** · consciente
+
+La ausencia de un no **no** es un sí. Ceder **no** es consentir.
+
+**Señales de alarma**
+
+Control · aislamiento · celos como prueba de amor · chantaje · presión ·
+menosprecio
+
+**ITS: los tres hechos**
+
+1. Muchas **no dan síntomas**.
+2. Solo el **preservativo** protege frente a ellas.
+3. Las bacterianas se curan con antibiótico; las víricas, no.
+
+**Métodos anticonceptivos**
+
+| | Evita embarazo | Evita ITS |
+|---|---|---|
+| Preservativo | Sí | **Sí** |
+| Hormonales, DIU, definitivos | Sí | **No** |
+| Marcha atrás, calendario | Poco fiables | No |
+
+**Doble protección** = preservativo + otro método.
+
+**Dónde preguntar**
+
+Centro de salud · centro joven · farmacia · orientación · organismos oficiales
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La sexualidad es mucho más amplia que la reproducción y acompaña toda la vida.
+2. El consentimiento es reversible en cualquier momento, y el silencio no es un sí.
+3. Muchas ITS no dan síntomas: encontrarse bien no descarta nada.
+4. Solo el preservativo protege frente a las ITS; los demás métodos evitan el embarazo.
+5. Las dudas se resuelven en el centro de salud, que es gratuito y confidencial también para menores.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre sexo y sexualidad.
+2. Nombra las cinco propiedades del consentimiento y explica dos de ellas.
+3. **Verdadero o falso, justificando:** «Si alguien no se resiste, está consintiendo».
+4. Explica la diferencia entre ceder y consentir con un ejemplo.
+5. Nombra tres señales de alarma en una relación y explica cómo se disfrazan.
+6. Nombra tres ITS víricas y dos bacterianas, e indica cuáles tienen vacuna.
+7. **Encuentra el error.** Un alumno escribe: «Con la píldora ya estamos protegidos de todo». ¿Qué falla?
+8. Explica por qué el método del calendario no es fiable, usando lo aprendido en el tema 8.
+9. Explica cómo actúa la anticoncepción de urgencia y qué no es.
+10. Explica por qué la pornografía es una mala fuente de información y nombra dos fuentes adecuadas.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **sexo** es el conjunto de características biológicas: cromosomas, gónadas, hormonas y genitales. La **sexualidad** es una dimensión de la persona que incluye afectos, vínculos, identidad, comunicación y deseo, y acompaña toda la vida.
+
+2. Libre, informado, específico, reversible y consciente. **Reversible** significa que se puede retirar en cualquier momento, aunque antes se hubiera dado. **Específico** significa que aceptar una cosa no implica aceptar otras.
+
+3. **Falso.** Ante una situación de miedo, una respuesta frecuente del organismo es **bloquearse**, no resistirse. La ausencia de oposición no es consentimiento: el consentimiento tiene que ser expresado y libre.
+
+4. **Consentir** es acceder libremente porque se quiere. **Ceder** es acceder por presión, insistencia o miedo a la reacción del otro. Por ejemplo, decir que sí después de que alguien haya insistido diez veces y se haya enfadado no es consentimiento.
+
+5. Tres cualesquiera: **control**, disfrazado de preocupación; **aislamiento**, disfrazado de «tus amigos no te convienen»; **celos**, presentados como prueba de amor; **chantaje emocional**, con frases del tipo «si me quisieras»; **presión** insistente; y **menosprecio** disfrazado de broma.
+
+6. **Víricas**: VIH, VPH, herpes genital, hepatitis B. **Bacterianas**: sífilis, gonorrea, clamidia. Tienen vacuna el **VPH** y la **hepatitis B**.
+
+7. La píldora es un método **hormonal**: evita el embarazo impidiendo la ovulación, pero **no protege frente a ninguna ITS**. Para eso hace falta el preservativo. De ahí la recomendación de doble protección.
+
+8. Porque se basa en predecir el día de la ovulación, y como viste en el tema 8 los ciclos son **medias con mucha variabilidad**: cambian entre personas y de un mes a otro, y en la adolescencia son especialmente irregulares. Además los espermatozoides sobreviven varios días, lo que amplía el margen de riesgo.
+
+9. Actúa **retrasando o impidiendo la ovulación**, por lo que es más eficaz cuanto antes se toma. **No es** un método anticonceptivo habitual ni es abortiva: no actúa si ya se ha producido la implantación.
+
+10. Porque está guionizada, actuada y editada: no representa relaciones reales, ni cuerpos reales, ni reacciones reales, y transmite modelos en los que no aparecen el consentimiento ni el respeto. Dos fuentes adecuadas: el **centro de salud** o **centro joven**, y las webs de organismos oficiales como el Ministerio de Sanidad.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir sexo y sexualidad | | | |
+| Explicar el consentimiento | | | |
+| Reconocer señales de alarma | | | |
+| Identificar ITS y su prevención | | | |
+| Comparar métodos anticonceptivos | | | |
+| Localizar fuentes fiables | | | |
+:::
+
+## Para ampliar
+
+- **Ministerio de Sanidad — Salud sexual y reproductiva** — Información oficial sobre ITS, prevención y anticoncepción, sin intereses comerciales. <https://www.sanidad.gob.es/areas/promocionPrevencion/saludSexualReproductiva/home.htm>
+- **Comunidad de Madrid — Centros Joven de salud sexual** — Atención gratuita y confidencial para jóvenes, también para menores de edad. <https://www.comunidad.madrid/servicios/salud/salud-sexual-reproductiva>

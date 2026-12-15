@@ -1,0 +1,479 @@
+---
+title: "Cambio climático y sostenibilidad"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 11
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Ecología y sostenibilidad"
+saberes_basicos: >
+  Análisis de las causas del cambio climático y de sus consecuencias sobre los
+  ecosistemas. Reconocimiento de la importancia de la conservación de los
+  ecosistemas, la biodiversidad y la implantación de un modelo de desarrollo
+  sostenible. Acciones que favorecen la conservación del medio ambiente.
+  Valoración de la importancia de los hábitos sostenibles. La relación entre la
+  salud medioambiental, humana y de otros seres vivos: one health.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartado 1: leer la curva de concentración de CO₂ y la de temperatura, y distinguir en ellas una tendencia de una variación puntual."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartados 3 y 4: qué le ocurre a los ecosistemas cuando cambia el clima, por qué importa perder biodiversidad y qué significa una sola salud."
+  - codigo: "5.2"
+    texto: "Entender y adoptar hábitos sostenibles analizando las actividades propias y ajenas, a partir de los propios razonamientos y de la información adquirida."
+    donde: "Apartado 5: la regla de las erres, el cálculo del propio impacto y la distinción entre lo que decide una persona y lo que decide una sociedad."
+objetivos:
+  - "Explicar la causa del cambio climático actual y distinguirla de la variabilidad natural"
+  - "Describir las principales consecuencias sobre los ecosistemas"
+  - "Justificar por qué la pérdida de biodiversidad es un problema"
+  - "Explicar el enfoque de una sola salud con un ejemplo"
+  - "Evaluar hábitos propios y proponer medidas individuales y colectivas"
+fuentes:
+  - id: edia
+    documento: "biologia_geologia/investigando_los_ecosistemas y biologia_geologia/investigando_la_biodiversidad"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque con que se plantean sostenibilidad y biodiversidad en 1º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_2eso_Energia_Medio_ambiente-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del tratamiento del impacto ambiental y el desarrollo sostenible. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Explicar la causa del cambio climático actual y distinguirla de la variabilidad natural"
+    actividades: "Apartado 1 (Qué está pasando y cómo se sabe), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Describir las principales consecuencias sobre los ecosistemas"
+    actividades: "Apartado 3 (Qué les pasa a los ecosistemas), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Justificar por qué la pérdida de biodiversidad es un problema"
+    actividades: "Apartado 4 (La biodiversidad y una sola salud), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Explicar el enfoque de una sola salud con un ejemplo"
+    actividades: "Apartado 4 (La biodiversidad y una sola salud), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Evaluar hábitos propios y proponer medidas individuales y colectivas"
+    actividades: "Apartado 5 (Qué se puede hacer), ejercicios de esa sección"
+    criterio: "5.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un termómetro que lleva un siglo subiendo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | E · Ecología y sostenibilidad |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Efecto invernadero (tema 4); redes tróficas (tema 10); el suelo como recurso no renovable (tema 10) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** la causa del cambio climático actual y distinguirla de la variabilidad natural.
+2. **Describir** sus consecuencias sobre los ecosistemas.
+3. **Justificar** por qué perder biodiversidad es un problema.
+4. **Explicar** el enfoque de *una sola salud*.
+5. **Evaluar** hábitos propios y proponer medidas de las dos escalas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: ¿qué es el efecto invernadero y es bueno o malo?
+2. Del tema 4: ¿qué gas es el principal responsable de su aumento?
+3. Del tema 10: ¿qué pasa en una red trófica si desaparece un eslabón?
+4. Del tema 10: ¿por qué el suelo es un recurso no renovable?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Es la retención de calor por parte de algunos gases atmosféricos. Es **bueno y
+   necesario**: sin él la temperatura media sería de −18 ºC.
+2. El **dióxido de carbono (CO₂)**.
+3. Se afectan todos los niveles, no solo el de encima.
+4. Porque tarda siglos en formarse y se pierde en una tormenta.
+
+La 1 es la que más importa: este tema no va del efecto invernadero, va de su
+**aumento**.
+:::
+
+## Un termómetro que lleva un siglo subiendo
+
+En cualquier año concreto, el clima hace cosas raras. Puede haber un verano
+fresco, un invierno durísimo o una primavera adelantada. Eso ha pasado siempre.
+
+Lo que no había pasado es lo que se ve al mirar la serie completa de temperaturas
+de los últimos ciento cincuenta años: **una línea que sube**, con altibajos, pero
+que sube.
+
+Y al mismo tiempo, en la misma escala de tiempo, sube otra línea: la de la
+concentración de CO₂ en la atmósfera, que ha pasado de unas 280 partes por millón
+antes de la industrialización a más de 420 en la actualidad.
+
+**Dos curvas que suben a la vez no demuestran, por sí solas, que una cause la
+otra. ¿Cómo se sabe entonces que están relacionadas?**
+
+## 1. Qué está pasando y cómo se sabe
+
+### 1.1 El clima no es el tiempo
+
+Primero, una distinción que lo ordena todo:
+
+| | El tiempo | El clima |
+|---|---|---|
+| **Qué es** | Lo que hace hoy en un sitio | El comportamiento medio a lo largo de muchos años |
+| **Escala** | Horas o días | Décadas |
+| **Ejemplo** | «Mañana llueve» | «En Madrid los veranos son secos» |
+
+Por eso una ola de frío no refuta el cambio climático, igual que un día de calor
+en enero no lo demuestra. **Un dato suelto no es una tendencia**, y eso ya lo
+sabías del tema 1: un solo caso no demuestra nada.
+
+### 1.2 La causa
+
+El mecanismo es exactamente el que estudiaste en el tema 4:
+
+1. Quemamos carbón, petróleo y gas, y en cada combustión sale **CO₂**.
+2. Talamos bosques, que eran los que retiraban parte de ese CO₂.
+3. La concentración en la atmósfera sube.
+4. Más gases de efecto invernadero retienen más calor.
+5. La temperatura media del planeta sube.
+
+Desde que empezaron las mediciones fiables, la temperatura media global ha subido
+**más de un grado**, y algunos años concretos han superado ya el grado y medio
+respecto a la época preindustrial.
+
+Un grado parece poco. Pero es una **media global**, y las medias globales se
+mueven muy despacio: la diferencia media entre hoy y una glaciación es de unos
+pocos grados.
+
+### 1.3 Cómo se descarta que sea natural
+
+El clima ha cambiado muchas veces sin ayuda humana, y esa es la objeción
+razonable. Los científicos la han comprobado, y por eso se sabe que este cambio
+es distinto:
+
+- **La velocidad.** Los cambios naturales del pasado tardaron miles de años; este
+  lleva unas décadas.
+- **La coincidencia.** La subida empieza justo con la industrialización y sigue su
+  ritmo.
+- **La huella del carbono.** El carbono de los combustibles fósiles se distingue
+  químicamente del que emiten los volcanes o los seres vivos, y el que se acumula
+  en la atmósfera es sobre todo del primer tipo.
+- **Los modelos.** Cuando se simula el clima solo con causas naturales, no sale la
+  curva observada. Añadiendo las emisiones humanas, sí.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el cambio climático con el agujero de la capa de ozono, o pensar que
+son el mismo problema. Ya lo viste en el tema 4 y conviene repetirlo:
+
+- El **agujero de ozono** lo causaron los CFC, afecta al filtro de radiación
+  ultravioleta y está recuperándose.
+- El **cambio climático** lo causa el CO₂, afecta a la temperatura y sigue
+  empeorando.
+:::
+
+### Ejercicios
+
+1. ● Explica con un ejemplo la diferencia entre tiempo y clima.
+2. ● ¿Qué gas es el principal causante del cambio climático actual?
+3. ●● ¿Por qué una ola de frío no desmiente el cambio climático?
+4. ●● Nombra dos pruebas de que el cambio actual no es natural.
+5. ●●● Una subida de «solo» un grado de media suena a poco. Explica por qué no lo es.
+
+## 2. Los otros gases
+
+El CO₂ no está solo, aunque sea el principal por cantidad:
+
+| Gas | De dónde sale | Detalle |
+|---|---|---|
+| **CO₂** | Combustibles fósiles, deforestación | El más abundante |
+| **Metano (CH₄)** | Ganadería, arrozales, vertederos, fugas de gas | Retiene mucho más calor que el CO₂ |
+| **Óxido nitroso (N₂O)** | Fertilizantes agrícolas | Muy potente y muy duradero |
+| **Gases fluorados** | Refrigeración, aire acondicionado | Poca cantidad, efecto enorme |
+
+Fíjate en el metano: hay mucho menos que CO₂, pero cada molécula retiene bastante
+más calor. Por eso las medidas sobre vertederos y ganadería tienen efecto rápido.
+
+### Ejercicios
+
+1. ● Nombra tres gases de efecto invernadero además del CO₂.
+2. ●● ¿De dónde procede la mayor parte del metano?
+3. ●●● ¿Por qué un gas del que hay poquísima cantidad puede ser un problema serio?
+
+## 3. Qué les pasa a los ecosistemas
+
+| Consecuencia | Qué implica |
+|---|---|
+| **Deshielo** de polos y glaciares | Se pierde el hábitat de especies polares; sube el nivel del mar |
+| **Subida del nivel del mar** | Desaparecen deltas, marismas y zonas costeras habitadas |
+| **Fenómenos extremos** más frecuentes | Sequías, olas de calor, lluvias torrenciales, incendios |
+| **Desajuste de los ciclos** | Las plantas florecen antes que llegan sus polinizadores |
+| **Desplazamiento de especies** | Se mueven hacia el norte o hacia arriba en las montañas |
+| **Acidificación del océano** | El CO₂ disuelto dificulta que se formen conchas y corales |
+
+Los dos últimos merecen explicación, porque son los menos evidentes.
+
+### 3.1 Los desajustes
+
+Muchos seres vivos se guían por la temperatura para saber cuándo florecer, poner
+huevos o emigrar. Si unas especies responden más deprisa que otras, los relojes
+se desincronizan.
+
+Un ejemplo real y bien estudiado: un árbol adelanta su floración dos semanas
+porque hace más calor; la oruga que come sus hojas también se adelanta; pero el
+ave migratoria que se alimenta de esas orugas llega en la fecha de siempre,
+porque lo que la guía es la duración del día, que no ha cambiado. Cuando llega,
+las orugas ya han pasado, y sus pollos se quedan sin comer.
+
+Es exactamente lo que viste en el tema 10: **tocar un hilo mueve toda la red**.
+
+### 3.2 Especies que huyen hacia arriba
+
+Cuando sube la temperatura, muchas especies se desplazan hacia latitudes más
+frías o hacia mayor altitud, buscando las condiciones que tenían.
+
+El problema es que **en una montaña se acaba el arriba**. Las especies de alta
+montaña van quedando arrinconadas en cumbres cada vez más pequeñas hasta que no
+queda adónde ir. En España afecta especialmente a la fauna y la flora de
+Pirineos y Sistema Central.
+
+### Ejercicios
+
+1. ● Nombra tres consecuencias del cambio climático sobre los ecosistemas.
+2. ● ¿Por qué sube el nivel del mar al derretirse los glaciares continentales?
+3. ●● Explica con tus palabras el ejemplo del árbol, la oruga y el ave.
+4. ●● ¿Por qué las especies de alta montaña están en peor situación que las de llanura?
+5. ●●● Del tema 5: ¿por qué la acidificación del océano afecta a los corales? Piensa en de qué está hecho su esqueleto y en lo que aprendiste del ácido en el tema 3.
+
+### Ejemplo a medias
+
+*Explica, paso a paso, cómo la quema de combustibles fósiles acaba subiendo la
+temperatura media del planeta.*
+
+1. Al quemar carbón, petróleo o gas se emite `________`.
+2. Ese gas se acumula en la `________________`.
+3. Allí retiene parte de la `________________` que la Tierra emite hacia el
+   espacio.
+4. Al retener más, la temperatura media `________`.
+
+Y el matiz que hay que tener claro: el efecto invernadero, ¿es en sí mismo malo,
+o el problema es otro? Explícalo en una frase.
+
+## 4. La biodiversidad y una sola salud
+
+### 4.1 Qué es y por qué importa
+
+La **biodiversidad** es la variedad de seres vivos de un lugar: cuántas especies
+hay, cuánta variedad hay dentro de cada una y cuántos ecosistemas distintos.
+
+Perderla importa por tres razones, y conviene tenerlas separadas:
+
+1. **Porque un ecosistema diverso es más resistente.** Si una plaga afecta a una
+   especie y hay otras que cumplen un papel parecido, el sistema aguanta. Si solo
+   había una, se cae.
+2. **Porque de ahí sale lo que usamos**: alimentos, medicamentos, materiales. Buena
+   parte de los medicamentos actuales procede de compuestos hallados en seres
+   vivos.
+3. **Porque cada especie ha tardado millones de años en existir** y su
+   desaparición es irreversible.
+
+España es uno de los países con más biodiversidad de Europa, y también con más
+especies amenazadas.
+
+### 4.2 Una sola salud
+
+El currículo de este curso incluye expresamente el enfoque de **one health**, una
+sola salud. La idea es sencilla: **la salud de las personas, la de los animales y
+la del medio ambiente son la misma cosa**, y no se pueden tratar por separado.
+
+Tres ejemplos de que es así:
+
+- Muchas enfermedades humanas nuevas proceden de animales, y saltan cuando
+  destruimos su hábitat y entramos en contacto con especies con las que antes no
+  coincidíamos.
+- El uso excesivo de antibióticos en ganadería genera bacterias resistentes que
+  después afectan a las personas.
+- Un río contaminado enferma a los peces, a las aves que los comen y a las
+  personas que beben de él.
+
+No se puede tener gente sana en un planeta enfermo.
+
+### Ejercicios
+
+1. ● ¿Qué es la biodiversidad?
+2. ● ¿Qué significa el enfoque de «una sola salud»?
+3. ●● Explica por qué un ecosistema con muchas especies resiste mejor una plaga.
+4. ●● Pon un ejemplo propio que relacione salud ambiental y salud humana.
+5. ●●● ¿Por qué la destrucción de hábitats puede provocar enfermedades nuevas en personas?
+
+## 5. Qué se puede hacer
+
+### 5.1 Desarrollo sostenible
+
+Se llama **desarrollo sostenible** al que cubre las necesidades actuales sin
+impedir que las generaciones futuras cubran las suyas.
+
+Tiene tres patas y hay que sostener las tres a la vez: la **ambiental**, la
+**social** y la **económica**. Una medida que salve un bosque dejando sin trabajo
+a la comarca no es sostenible; una que dé trabajo destruyendo el bosque, tampoco.
+
+### 5.2 La regla de las erres
+
+En este orden, que no es casual:
+
+1. **Rechazar** lo que no necesitas. Lo que no entra en casa no hay que
+   gestionarlo.
+2. **Reducir** el consumo de lo que sí necesitas.
+3. **Reutilizar** antes de tirar.
+4. **Reparar** en vez de sustituir.
+5. **Reciclar**, que va el último porque también gasta energía.
+
+El reciclaje suele presentarse como la solución, y es en realidad **el último
+recurso**. Lo primero es no generar el residuo.
+
+### 5.3 Las dos escalas
+
+**Lo que decide una persona**: transporte público, bici o andar; moderar
+calefacción y aire acondicionado; reducir el desperdicio de comida; consumir menos
+carne de producción intensiva; separar residuos; reparar antes de comprar.
+
+**Lo que decide una sociedad**: sustituir combustibles fósiles por renovables;
+transporte público suficiente y barato; leyes de eficiencia en edificios y
+electrodomésticos; proteger espacios naturales; acuerdos internacionales de
+reducción de emisiones.
+
+::: {.callout-tip title="Recuerda"}
+Las dos escalas se necesitan, y confundirlas lleva a dos errores opuestos.
+
+Creer que basta con lo individual es ingenuo: por muchas bicis que haya, el grueso
+de las emisiones depende de cómo se produce la energía. Pero creer que lo
+individual «no sirve para nada» también es falso, porque las decisiones colectivas
+solo salen adelante cuando bastante gente las apoya y las cumple.
+
+Y ya viste en el tema 4 que un problema global se puede resolver: el agujero de
+ozono va camino de cerrarse porque se prohibieron los CFC y se cumplió.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 8: las plantas retiran CO₂ del aire al hacer la fotosíntesis. Explica
+entonces por qué la deforestación aparece en este tema como **causa** del cambio
+climático y no solo como consecuencia.
+:::
+
+### Ejemplo resuelto
+
+*Un instituto quiere reducir su impacto ambiental. ¿Qué medida tendría más
+efecto: poner más papeleras de reciclaje o cambiar las ventanas por otras de
+doble cristal?*
+
+Hay que estimar, no adivinar.
+
+- **Papeleras**: mejoran la gestión de un residuo que ya se ha generado. Está en
+  el escalón 5 de las erres, el último.
+- **Ventanas**: reducen la energía necesaria para calefacción todos los inviernos
+  durante décadas. Actúan en el escalón 2, *reducir*.
+
+Tendrían más efecto **las ventanas**, aunque las papeleras se vean más. Y fíjate
+en el razonamiento: no se trata de qué parece más ecológico, sino de dónde actúa
+cada medida en la jerarquía.
+
+### Ejercicios
+
+1. ● Enumera las cinco erres en orden.
+2. ● ¿Qué es el desarrollo sostenible?
+3. ●● ¿Por qué el reciclaje es la última erre y no la primera?
+4. ●● Nombra dos medidas individuales y dos colectivas contra el cambio climático.
+5. ●●● Elige una acción cotidiana tuya, di en qué erre está y propón cómo subirla un escalón.
+
+## Resumen visual
+
+**El mecanismo**
+
+$$\text{quemar combustibles} + \text{talar bosques}
+\rightarrow \text{más CO}_2 \rightarrow \text{más calor retenido}
+\rightarrow \text{sube la temperatura media}$$
+
+**Cómo se sabe que no es natural**
+
+Por la velocidad · por coincidir con la industrialización · por la huella química
+del carbono · porque los modelos solo cuadran incluyendo las emisiones humanas.
+
+**Consecuencias**
+
+Deshielo · subida del mar · fenómenos extremos · desajuste de los ciclos ·
+especies que se desplazan · acidificación del océano
+
+**Las cinco erres, en orden**
+
+Rechazar → Reducir → Reutilizar → Reparar → **Reciclar** (el último)
+
+**Una sola salud**
+
+Salud humana + salud animal + salud ambiental = **la misma cosa**
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El tiempo es lo de hoy y el clima es la tendencia de décadas: un dato suelto no refuta una tendencia.
+2. El cambio actual lo causa el CO₂ que emitimos, y se distingue del natural por su velocidad y por su huella química.
+3. Sus efectos no son solo la temperatura: desajustan ciclos y desplazan especies hasta que no queda adónde ir.
+4. Perder biodiversidad quita resistencia al ecosistema y es irreversible.
+5. Reciclar es la última erre; lo primero es no generar el residuo.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre tiempo y clima con un ejemplo de cada uno.
+2. Describe paso a paso el mecanismo del cambio climático actual.
+3. **Verdadero o falso, justificando:** «Este invierno ha hecho mucho frío, así que el cambio climático no existe».
+4. Nombra dos pruebas científicas de que el cambio actual no se debe a causas naturales.
+5. Nombra cuatro consecuencias del cambio climático sobre los ecosistemas.
+6. Explica el ejemplo del árbol, la oruga y el ave migratoria, y qué idea general ilustra.
+7. **Encuentra el error.** Un alumno escribe: «Reciclar es lo más importante que se puede hacer por el medio ambiente». ¿Qué matizarías?
+8. Define biodiversidad y da dos razones por las que conviene conservarla.
+9. Explica el enfoque de «una sola salud» con un ejemplo.
+10. Propón una medida individual y una colectiva contra el cambio climático, y explica por qué hacen falta las dos.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **tiempo** es lo que hace hoy en un lugar concreto: «mañana lloverá en Segovia». El **clima** es el comportamiento medio a lo largo de décadas: «en Madrid los veranos son secos y calurosos».
+
+2. Al quemar combustibles fósiles se emite CO₂; al talar bosques se pierde parte de lo que lo retiraba; la concentración en la atmósfera sube; más gases de efecto invernadero retienen más calor; y la temperatura media del planeta sube.
+
+3. **Falso.** Un invierno frío es un dato del **tiempo**, no del clima. El cambio climático se refiere a la tendencia media a lo largo de décadas, y esa tendencia es de subida aunque haya años y estaciones fríos por el camino.
+
+4. Dos cualesquiera: la **velocidad**, mucho mayor que la de cualquier cambio natural conocido; la **coincidencia** con el inicio de la industrialización; la **huella química** del carbono acumulado, que corresponde a combustibles fósiles; y que los **modelos** climáticos solo reproducen la curva observada si se incluyen las emisiones humanas.
+
+5. Cuatro cualesquiera: deshielo de polos y glaciares, subida del nivel del mar, aumento de fenómenos meteorológicos extremos, desajuste de los ciclos biológicos, desplazamiento de especies y acidificación del océano.
+
+6. El árbol florece antes por el calor y la oruga se adelanta con él, pero el ave migratoria llega en su fecha de siempre porque se guía por la duración del día, que no cambia. Al llegar, las orugas ya han pasado y sus pollos se quedan sin alimento. Ilustra que tocar un elemento de una red trófica afecta a toda la red.
+
+7. Reciclar está bien, pero es la **última** de las erres y también consume energía. Antes están rechazar lo innecesario, reducir el consumo, reutilizar y reparar. Lo más eficaz no es gestionar mejor el residuo, sino no generarlo.
+
+8. La biodiversidad es la variedad de seres vivos de un lugar: número de especies, variedad dentro de cada una y diversidad de ecosistemas. Dos razones cualesquiera: hace al ecosistema más resistente frente a plagas y cambios; de ella proceden alimentos, medicamentos y materiales; y cada especie perdida es irrecuperable.
+
+9. Que la salud humana, la animal y la ambiental son inseparables. Por ejemplo, un río contaminado enferma a los peces, a las aves que los comen y a las personas que beben de él; o el abuso de antibióticos en ganadería genera bacterias resistentes que acaban afectando a las personas.
+
+10. **Individual**: ir en transporte público o en bici en lugar de en coche. **Colectiva**: sustituir las centrales de carbón y gas por energías renovables. Hacen falta las dos porque el grueso de las emisiones depende de cómo se produce la energía, pero las decisiones colectivas solo se aprueban y se cumplen si bastante gente las apoya.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir tiempo de clima | | | |
+| Explicar el mecanismo | | | |
+| Describir las consecuencias | | | |
+| Justificar la conservación de la biodiversidad | | | |
+| Explicar «una sola salud» | | | |
+| Separar medidas individuales y colectivas | | | |
+:::
+
+## Para ampliar
+
+- **AEMET — Cambio climático** — Agencia Estatal de Meteorología. Publica las series reales de temperatura de España y los informes anuales. Sirve para ver con datos oficiales la distinción entre tiempo y clima del apartado 1. <https://www.aemet.es/es/serviciosclimaticos/cambio_climat>
+- **IPCC — Grupo Intergubernamental de Expertos sobre el Cambio Climático** — El organismo de Naciones Unidas que revisa toda la investigación climática. Publica resúmenes divulgativos en español. <https://www.ipcc.ch/languages-2/spanish/>

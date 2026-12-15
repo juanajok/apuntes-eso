@@ -1,0 +1,76 @@
+---
+title: "Cuaderno de ejercicios — Mezclas y disoluciones"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/04-mezclas-disoluciones.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/04-mezclas-disoluciones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`04-mezclas-disoluciones-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Sustancias puras y mezclas
+
+1. ● Clasifica en pura o mezcla: nitrógeno, leche, agua destilada, aire.
+2. ● ¿Se puede separar una mezcla por medios físicos?
+3. ●● Dos muestras de un líquido incoloro hierven las dos a 100 ºC exactos, sin que la temperatura varíe mientras hierven. ¿Qué se puede concluir sobre si se trata de una sustancia pura o de una mezcla?
+4. ●● El bronce es una combinación de cobre y estaño. ¿Es una sustancia pura o una mezcla? ¿En qué te basas?
+5. ●●● Un alumno mide la temperatura de fusión de una muestra de "hielo" y le sale −2 ºC en vez de 0 ºC, y además observa que va subiendo mientras se funde en lugar de mantenerse fija. ¿Qué puede concluir sobre la pureza de esa muestra?
+
+## 2. Homogéneas y heterogéneas
+
+6. ● ¿Cómo se llaman también las mezclas homogéneas?
+7. ● Pon dos ejemplos de mezcla heterogénea que veas habitualmente en la calle.
+8. ●● El agua del grifo es una mezcla de agua y sales minerales disueltas. ¿Es homogénea o heterogénea? ¿Y una limonada con pulpa de limón flotando?
+9. ●● Un alumno dice que la gaseosa es heterogénea porque "se ven burbujas subir". Explícale dónde está su fallo.
+10. ●●● Un vaso contiene agua con azúcar disuelto y otro agua con arena en suspensión, ambos agitados. Explica qué prueba sencilla harías, sin mirar ninguna etiqueta, para saber cuál es cuál pasado un rato.
+
+## 3. Disoluciones: soluto y disolvente
+
+11. ● En una taza de café con leche, ¿cuál es el disolvente?
+12. ●● Disuelves 35 g de azúcar en 265 g de agua. ¿Cuánta masa tiene la disolución?
+13. ●● ¿Puede el soluto estar en mayor cantidad que el disolvente en algún caso? Piensa en un ejemplo con aleaciones de metales.
+14. ●●● Al disolver una pastilla efervescente en agua se desprenden burbujas de gas, y el vaso, pesado en una balanza con una tapa que impide que escape el gas, marca lo mismo antes y después. Explica esto con la conservación de la masa.
+15. ● Identifica el soluto y el disolvente en un tinte para ropa disuelto en agua.
+
+## 4. La concentración
+
+16. ● Calcula la concentración de 60 g de soluto en 3 L de disolución.
+17. ● Calcula la concentración de 84 g de soluto en 6 L de disolución.
+18. ●● ¿Qué masa de soluto hay en 3 L de una disolución de 25 g/L? Despeja de la fórmula.
+19. ●● Se disuelven 18 g de sal en 182 g de agua. Calcula el porcentaje en masa.
+20. ●● Una disolución de 250 g contiene 40 g de soluto. Calcula el porcentaje en masa.
+21. ●●● Una piscina pequeña contiene 4 000 L de agua, a los que se añaden 800 g de un producto desinfectante. Calcula la concentración en g/L.
+
+## 5. Cómo separar una mezcla
+
+22. ● ¿Qué método usarías para separar trocitos de corcho que flotan en agua?
+23. ●● ¿Y para separar acetona y agua, dos líquidos que se mezclan entre sí? ¿En qué propiedad te apoyas?
+24. ●● Explica por qué la decantación no sirve para separar sal disuelta en agua.
+25. ● ¿Qué método usarías para separar aceite y vinagre en una vinagreta que se ha quedado en dos capas?
+26. ●●● Diseña el proceso para separar una mezcla de agua, arena y limaduras de hierro. Indica el orden de los pasos y justifica por qué ese orden y no otro.
+
+## Reto final
+
+27. ●● Se prepara una disolución con 40 g de sal en 360 g de agua. Calcula la masa total y el porcentaje en masa, y di si la disolución resultante es homogénea o heterogénea.
+28. ●●● Tienes una mezcla de agua, aceite y azúcar disuelto. Diseña, paso a paso, cómo separarías los tres componentes, indicando el orden y el método de cada paso.
+29. ●● Un alumno afirma que "cuanta más sal le eches a una disolución, más disolvente tiene". Explica por qué esa frase confunde soluto y disolvente.

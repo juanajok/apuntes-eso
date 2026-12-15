@@ -1,0 +1,78 @@
+---
+title: "Cuaderno de ejercicios — Los animales"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/09-animales.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/09-animales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Transmitir de forma comprensible información relacionada con los contenidos de la materia de Biología y Geología, utilizando la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`09-animales-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. El gran corte: con columna o sin ella
+
+1. ● ¿Qué tipo de esqueleto tiene, en general, un invertebrado?
+2. ● Aproximadamente, ¿qué porcentaje de las especies animales descritas son invertebrados?
+3. ●● Explica por qué un animal con exoesqueleto queda indefenso durante la muda.
+4. ●● ¿Por qué el esqueleto interno permite alcanzar tamaños mayores que el exoesqueleto?
+5. ●●● Aparece en la orilla de una playa un caparazón de cangrejo, vacío pero entero, sin restos del animal dentro ni señales de haber sido comido por otro depredador. Explica qué es probablemente ese caparazón y por qué el cangrejo no tiene por qué haber muerto.
+
+## 2. Los invertebrados
+
+6. ● ¿A qué grupo de invertebrados pertenece una estrella de mar? ¿Y una lombriz de tierra?
+7. ● ¿Cuál es, con diferencia, el grupo más numeroso de invertebrados?
+8. ●● ¿Qué rasgo característico tienen los cnidarios y para qué les sirve?
+9. ●● Un mejillón y un calamar parecen animales muy distintos, pero pertenecen al mismo grupo de invertebrados. ¿Cuál es ese grupo y qué tienen en común?
+10. ●●● Una esponja de mar permanece fija al fondo durante toda su vida adulta y filtra el agua a través de los poros de su cuerpo para alimentarse. ¿A qué grupo de invertebrados pertenece y qué rasgo de la tabla del apartado 2 lo confirma?
+
+## 3. Los cuatro artrópodos
+
+11. ● ¿Cuántas patas tiene un crustáceo? ¿Y un miriápodo?
+12. ● ¿Qué grupo de artrópodos tiene el cuerpo dividido en cabeza, tórax y abdomen?
+13. ●● Un animal tiene diez patas y el cuerpo dividido en dos partes (cefalotórax y abdomen). ¿A qué grupo de artrópodos pertenece?
+14. ●● ¿Por qué una araña no es un insecto? Da tres razones distintas.
+15. ●●● Una avispa y un ciempiés se encuentran en el mismo jardín. Compáralos usando los tres criterios del apartado 3: número de patas, partes del cuerpo y antenas.
+
+## 4. Los vertebrados
+
+16. ● ¿Qué rasgo tienen todas las aves y ningún otro grupo de animales?
+17. ● ¿Cómo respira un pez adulto?
+18. ●● ¿Por qué las aves y los mamíferos comen más que un reptil de su mismo tamaño?
+19. ●● Explica la metamorfosis de un anfibio, indicando cómo cambia su forma de respirar de una etapa a otra.
+20. ●●● Un murciélago vuela de noche, tiene el cuerpo cubierto de un pelaje fino y amamanta a sus crías. Un compañero dice que debe de ser un ave, porque vuela. Explica por qué se equivoca, con al menos dos razones.
+
+## 5. Identificar un animal del entorno
+
+21. ● Usa la clave del apartado 5: un animal tiene columna vertebral y plumas. ¿Qué es?
+22. ●● Usa la clave del apartado 5: un animal no tiene columna vertebral, tiene patas articuladas y diez patas. ¿A qué grupo llega la clave?
+23. ●● ¿Por qué conviene fotografiar un animal observado en el campo en lugar de intentar capturarlo para identificarlo después con calma?
+24. ●●● Encuentras en el jardín un animal de cuerpo alargado, sin patas, con la piel cubierta de escamas secas y brillantes. Recórrelo por la clave del apartado 5 y di qué es.
+
+## 6. Animales que sienten
+
+25. ● ¿Qué significa que un animal sea un ser que siente?
+26. ●● ¿En qué se diferencia la respuesta de una planta ante un estímulo de la respuesta de un animal con sistema nervioso?
+27. ●● Nombra una especie amenazada del entorno español y explica a qué se debe principalmente su situación.
+28. ●●● ¿Es la ciencia por sí sola suficiente para decidir cómo debemos tratar a los animales? Razónalo distinguiendo entre el dato científico y la decisión social.
+
+## Reto final
+
+29. ●● Un guía de montaña observa un animal con columna vertebral y piel desnuda y húmeda, que de joven respiraba por branquias y ahora respira por pulmones. Identifica su clase y explica en qué otras dos características (temperatura corporal y forma de reproducirse) coincide con el resto de esa clase.
+30. ●●● Un pingüino no vuela, pasa mucho tiempo nadando y tiene una capa de grasa bajo la piel. Un compañero insiste en que debe de ser un mamífero marino, como una foca. Aplica los dos rasgos que «no fallan» del apartado 4.1 para demostrar que en realidad es un ave.
+31. ●●● Relaciona el apartado 3 (los cuatro artrópodos) con el apartado 1 (el gran corte): explica por qué, aunque los artrópodos sean el grupo con más especies de todo el reino animal, ninguno alcanza el tamaño de los grandes vertebrados.

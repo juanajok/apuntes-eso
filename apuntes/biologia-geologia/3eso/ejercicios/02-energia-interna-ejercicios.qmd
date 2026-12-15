@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — La energía interna: volcanes y terremotos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/02-energia-interna.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/02-energia-interna-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "6.3"
+    texto: "Relacionar los procesos geológicos externos e internos con la energía que los activa y diferenciar unos de otros."
+  - codigo: "6.4"
+    texto: "Reflexionar sobre los riesgos naturales mediante el análisis de los elementos de un paisaje."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`02-energia-interna-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. El motor: la energía interna
+
+1. ● De las dos fuentes de calor interno explicadas en el apartado, ¿cuál sigue generando energía en el presente?
+2. ● ¿Qué energía construye relieve: la interna o la externa?
+3. ●● Explica cómo funcionan las corrientes de convección del manto, comparándolas con lo que le pasa a un líquido calentado en un cazo.
+4. ●● ¿Por qué se dice que el manto es sólido y a la vez capaz de fluir?
+5. ●●● Si toda la energía interna de la Tierra desapareciera de golpe, ¿qué le pasaría al relieve terrestre a lo largo de millones de años? Razónalo con lo que hace cada tipo de energía.
+6. ●●● Explica con tus palabras la diferencia entre litosfera y astenosfera.
+
+## 2. La tectónica de placas
+
+7. ● ¿Cómo se llama el tipo de borde de placa en el que dos placas se separan?
+8. ● ¿A qué velocidad aproximada se mueven las placas cada año?
+9. ●● En una zona imaginaria llamada Cabo Ventoso choca una placa oceánica con una continental. ¿Cuál de las dos se hunde y por qué?
+10. ●● Explica por qué, cuando chocan dos placas continentales, no se produce subducción sino que se levanta una cordillera.
+11. ●●● Cita dos evidencias distintas en las que se apoya la teoría de la tectónica de placas, detallando qué aporta cada una a favor de esa teoría.
+12. ●●● Un alumno escribe: «los continentes flotan sobre un mar de magma». Corrige el error explicando qué es realmente la astenosfera y qué es lo que se mueve en realidad.
+
+## 3. Los volcanes
+
+13. ● Nombra las cuatro partes principales de un volcán.
+14. ● ¿Qué son los piroclastos?
+15. ●● Un volcán imaginario llamado Pico Ceniza expulsa un magma con mucha sílice y una temperatura relativamente baja. ¿Qué tipo de erupción esperarías: efusiva o explosiva? Razónalo.
+16. ●● ¿Por qué un magma que atrapa los gases en su interior acaba provocando una explosión?
+17. ●●● Compara dos volcanes imaginarios: el volcán A expulsa una lava muy fluida que avanza despacio en coladas largas; el volcán B lanza piroclastos y ceniza de forma violenta y repentina. Indica el tipo de magma de cada uno y cuál permite evacuar con más margen de tiempo.
+18. ●●● Explica por qué dos volcanes situados en tipos de borde de placa distintos pueden tener magmas de composición muy diferente.
+
+## 4. Los terremotos
+
+19. ● ¿Qué diferencia hay entre el hipocentro y el epicentro de un terremoto?
+20. ● ¿Con qué escala se mide la magnitud de un terremoto? ¿Y con cuál se mide la intensidad?
+21. ●● Calcula, de forma aproximada, la proporción de energía liberada entre un terremoto de magnitud 6 y otro de magnitud 4.
+22. ●● Dos localidades imaginarias, Vallehondo y Riofrío, están a la misma distancia del epicentro de un mismo terremoto pero sufren daños muy distintos. Da dos explicaciones posibles.
+23. ●●● ¿Por qué un terremoto tiene una única magnitud pero puede tener muchas intensidades diferentes?
+24. ●●● Explica por qué se sigue usando la escala de intensidad si ya existen instrumentos que miden la magnitud con precisión.
+
+## 5. El riesgo no es solo el fenómeno
+
+25. ● Nombra los tres factores de los que depende el riesgo geológico.
+26. ● ¿Cuál de esos tres factores no se puede reducir?
+27. ●● ¿Se pueden predecir los terremotos con fecha y hora exactas? ¿Y las erupciones volcánicas? Explica la diferencia.
+28. ●● Una ciudad imaginaria, Puerto Alto, tiene edificios sismorresistentes y planes de evacuación entrenados; otra, Bajamar, no tiene ninguna normativa. Si a ambas les afecta un terremoto de la misma magnitud, ¿por qué el resultado sería tan distinto?
+29. ●●● Explica, usando la fórmula del riesgo, por qué construir un hospital justo sobre una falla activa sería una mala decisión aunque el edificio esté muy bien construido.
+30. ●●● Un centro educativo hace un simulacro de evacuación cada trimestre. ¿Cuál de los tres factores del riesgo reduce esa práctica, y por qué no reduce los otros dos?

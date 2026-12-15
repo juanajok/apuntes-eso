@@ -1,0 +1,68 @@
+---
+title: "Solucionario — Geometría analítica: vectores y ecuaciones de la recta"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/10-geometria-analitica-vectores-ecuaciones-recta-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Puntos y vectores
+
+1. Resto las coordenadas de $B$ menos las de $A$: $(9-3,\ 5-5)=(6,0)$.
+
+2. $|u|=\sqrt{9^2+12^2}=\sqrt{81+144}=\sqrt{225}=15$.
+
+3. $\sqrt{(4-(-4))^2+(17-2)^2}=\sqrt{8^2+15^2}=\sqrt{64+225}=\sqrt{289}=17$.
+
+4. $\vec{CD}=(5-(-3),\ -2-4)=(8,-6)$. Su módulo: $\sqrt{8^2+(-6)^2}=\sqrt{64+36}=\sqrt{100}=10$.
+
+5. $\sqrt{(-11-1)^2+(1-(-4))^2}=\sqrt{(-12)^2+5^2}=\sqrt{144+25}=\sqrt{169}=13$.
+
+6. La diagonal une los dos vértices dados: $\sqrt{9^2+12^2}=\sqrt{81+144}=\sqrt{225}=15$. En un cuadrado, la diagonal mide $\sqrt{2}$ veces el lado, así que el lado se obtiene dividiendo entre esa cantidad: $\dfrac{15}{\sqrt{2}}=\dfrac{15\sqrt{2}}{2}\approx10{,}61$.
+
+7. Cambiaría el signo de cada componente: $\vec{BA}=(3-9,\ 5-5)=(-6,0)$, justo lo opuesto de $\vec{AB}=(6,0)$. Lo que no cambia es la longitud: elevar al cuadrado un número negativo da el mismo resultado que elevar al cuadrado su opuesto, así que el módulo (y, por tanto, la distancia entre los dos puntos) es idéntico en los dos casos; lo único que se invierte es el sentido en el que "apunta" el vector.
+
+## Soluciones — 2. Ecuaciones de la recta
+
+1. $x=5+4t$, $y=-3+t$.
+
+2. $\vec{AB}=(2-(-2),\ 8-0)=(4,8)$. Con $A$ como punto de partida: $x=-2+4t$, $y=8t$.
+
+3. La pendiente sale del cociente de las componentes del vector, segunda entre primera: $m=\dfrac{-4}{1}=-4$. Sustituyendo el punto dado: $y-(-2)=-4(x-3)\Rightarrow y=-4x+10$. Pasando todo a un miembro: $4x+y-10=0$.
+
+4. Sumo $y$ a los dos lados y resto $2$: $5x-y-2=0$.
+
+5. El vector que llevan los dos puntos es $(6-0,\ 0-(-3))=(6,3)$, así que la pendiente vale $\dfrac{3}{6}=\dfrac{1}{2}$. Con el punto $A(0,-3)$: $y=-3+\dfrac{1}{2}x$.
+
+6. La condición es que, al sustituir las coordenadas del punto en el miembro de la izquierda de la ecuación, el resultado dé $0$. Compruebo: $3\cdot4-2\cdot9+6=12-18+6=0$. Como se cumple, el punto sí pertenece a la recta.
+
+7. Los dos puntos comparten la misma primera coordenada, $x=3$, así que el vector que los une es $\vec{AB}=(3-3,\ 7-1)=(0,6)$: su primera componente vale $0$. Al calcular la pendiente habría que dividir la segunda componente entre la primera, y dividir entre $0$ no está permitido; por eso una recta vertical no tiene ecuación explícita. En cambio, su ecuación implícita es sencilla, porque todos sus puntos comparten esa misma coordenada: $x-3=0$.
+
+## Soluciones — 3. Paralelismo y perpendicularidad
+
+1. Comparo cada componente de $w$ con la de $v$: $\dfrac{3}{6}=\dfrac{1}{2}$ y $\dfrac{5}{10}=\dfrac{1}{2}$. Al coincidir, sí son paralelas.
+
+2. Multiplico las componentes que ocupan el mismo lugar y sumo los resultados: $5\cdot(-2)+2\cdot5=-10+10=0$. Al anularse la suma, sí son perpendiculares.
+
+3. Busco un vector $w=(w_1,w_2)$ tal que $4w_1+1\cdot w_2=0$. Intercambiando las dos componentes de $v=(4,1)$ y cambiando el signo de una de ellas se cumple automáticamente esa condición: $w=(-1,4)$, y en efecto $4\cdot(-1)+1\cdot4=-4+4=0$.
+
+4. $\dfrac{2}{-4}=-\dfrac{1}{2}$ y $\dfrac{3}{-6}=-\dfrac{1}{2}$: la misma constante en ambas componentes, así que siguen siendo proporcionales aunque $k$ sea negativo. Un valor de $k$ negativo únicamente invierte el sentido del segundo vector con respecto al primero (apunta hacia el lado contrario), pero la recta que pasa por el origen y por ese vector es exactamente la misma en los dos casos: multiplicar por $-2$ no saca al vector de la recta que ya definía, solo lo sitúa al otro lado.
+
+5. $\dfrac{7}{-14}=-\dfrac{1}{2}$ y $\dfrac{-3}{6}=-\dfrac{1}{2}$: misma constante en las dos componentes, así que resultan paralelas.
+
+6. Multiplico las dos pendientes: $3\cdot\left(-\dfrac{1}{3}\right)=-1$. Cuando el producto de las pendientes de dos rectas da $-1$, las rectas son perpendiculares (una versión de la misma condición, expresada esta vez con pendientes en lugar de con las componentes de los vectores de dirección).
+
+7. Las dos rectas tienen idéntica pendiente, $-2$, así que sus vectores de dirección son proporcionales (por ejemplo, $v=(1,-2)$ para ambas): son paralelas. Como jamás cambian de dirección una respecto de la otra, la separación vertical entre ellas se mantiene constante en todo momento, y dos rectas que nunca se acercan ni se alejan no pueden llegar a tocarse en ningún punto.
+
+## Reto final
+
+1. Con $C(-3,4)$ como punto de partida y $\vec{CD}=(8,-6)$ como dirección: $x=-3+8t$, $y=4-6t$.
+
+2. Para que un vector $w=(w_1,w_2)$ sea perpendicular a $v=(1,-4)$ debe cumplirse $1\cdot w_1+(-4)\cdot w_2=0$. Intercambiando las componentes de $v$ y cambiando un signo se obtiene $w=(4,1)$, y la comprobación con el producto del apartado 3 lo confirma: $1\cdot4+(-4)\cdot1=4-4=0$.
+
+3. El vector que lleva de $M(1,-4)$ a $N(-11,1)$ es $(-12,5)$, así que la ecuación paramétrica, tomando $M$ como punto de partida, es $x=1-12t$, $y=-4+5t$. El punto medio de $M$ y $N$ tiene por coordenadas el promedio de cada una: $\left(\dfrac{1+(-11)}{2},\ \dfrac{-4+1}{2}\right)=(-5,-1{,}5)$. Sustituyendo $t=0{,}5$ en la ecuación paramétrica: $x=1-12\cdot0{,}5=-5$, $y=-4+5\cdot0{,}5=-1{,}5$, que coincide exactamente con el punto medio: para llegar a la mitad del camino entre $M$ y $N$ basta con recorrer la mitad del vector de dirección.
+
+4. El vector de dirección concentra toda la información necesaria sobre por dónde "avanza" una recta. Sus componentes son las que, junto con un punto, permiten escribir cualquiera de las tres ecuaciones del apartado 2 (paramétrica sustituyendo directamente, explícita e implícita despejando la pendiente a partir de ellas); y son también las que se comparan —por proporcionalidad o mediante el producto visto en el apartado 3— para decidir si dos rectas son paralelas o perpendiculares. El módulo de ese mismo vector, en cambio, no interviene en ninguna de esas dos tareas: solo cuenta cuando lo que se busca es una longitud, como en el apartado 1, que es un problema distinto (cuánto mide un segmento) del de definir o comparar direcciones.

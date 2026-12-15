@@ -1,0 +1,323 @@
+---
+title: "Funciones cuadráticas"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 8
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Relaciones cuadráticas: representación de la función cuadrática mediante
+  el uso de tablas, gráficas y expresiones algebraicas. Cálculo del
+  vértice, el eje de simetría y los puntos de corte con los ejes.
+  Características globales: monotonía y extremos de una función
+  cuadrática.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "7.2"
+    texto: "Elaborar representaciones matemáticas cada vez más complejas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartados 1 y 4: representar una parábola calculando su vértice y sus cortes con los ejes, y reconocerla como una traslación de $y=x^2$, son representaciones cada vez más elaboradas de la misma función."
+  - codigo: "5.2"
+    texto: "Realizar conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 2: el número de cortes de la parábola con el eje X se decide con el discriminante de la ecuación de segundo grado (tema 7 de este curso), sin necesidad de resolverla."
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+    donde: "Apartado 3: expresar el crecimiento y decrecimiento de una parábola mediante intervalos es una forma distinta de representar la misma información que ya aparece en su gráfica."
+objetivos:
+  - "Calcular el vértice, el eje de simetría y los puntos de corte con los ejes de una función cuadrática, y representarla gráficamente"
+  - "Determinar si una parábola es cóncava o convexa según el signo del coeficiente principal, y relacionar el discriminante con su número de cortes con el eje X"
+  - "Indicar los intervalos de crecimiento y decrecimiento de una función cuadrática a partir de su vértice"
+  - "Reconocer una parábola como una traslación de $y=x^2$ y escribir su ecuación en la forma $y=(x-p)^2+q$"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/11 Funciones 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la función cuadrática (vértice, cortes con los ejes, concavidad) y de la monotonía y los extremos en 3º de ESO. Esa fuente es un capítulo amplio de \"Funciones y gráficas\" que también trata coordenadas cartesianas y el concepto general de función (ya vistos en 1º y 2º ESO), logaritmos (tema 2 de este curso) y funciones trigonométricas (tema 9 de este curso), contenidos que aquí se descartan por no ser nuevos o por corresponder a otro tema. Este apunte se centra en la función cuadrática: vértice, cortes con los ejes, concavidad, monotonía y traslaciones de $y=x^2$. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Calcular el vértice, el eje de simetría y los puntos de corte con los ejes de una función cuadrática, y representarla gráficamente"
+    actividades: "Apartado 1 (Vértice y cortes con los ejes), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+  - objetivo: "Determinar si una parábola es cóncava o convexa según el signo del coeficiente principal, y relacionar el discriminante con su número de cortes con el eje X"
+    actividades: "Apartado 2 (Concavidad y número de cortes), ejemplo resuelto y ejercicios"
+    criterio: "5.2"
+  - objetivo: "Indicar los intervalos de crecimiento y decrecimiento de una función cuadrática a partir de su vértice"
+    actividades: "Apartado 3 (Crecimiento y decrecimiento), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Reconocer una parábola como una traslación de $y=x^2$ y escribir su ecuación en la forma $y=(x-p)^2+q$"
+    actividades: "Apartado 4 (Traslaciones de la parábola), ejemplo resuelto y ejercicios"
+    criterio: "7.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, esquemas del vértice y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El mismo vértice calculado en el apartado 1 se reutiliza en los apartados 2 y 3 para estudiar la concavidad y la monotonía, reduciendo la carga de tener que memorizar ejemplos nuevos en cada apartado."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Función lineal y afín, representación en ejes cartesianos (tema 7, 2º ESO); ecuaciones de segundo grado y discriminante (tema 5, 2º ESO); igualdades notables (tema 4, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** el vértice y los cortes con los ejes de una función cuadrática.
+2. **Determinar** la concavidad de una parábola y su número de cortes con el eje X.
+3. **Indicar** los intervalos de crecimiento y decrecimiento.
+4. **Reconocer** una parábola como una traslación de $y=x^2$.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7 (2º ESO): en $y=2x+1$, ¿cuánto vale $y$ cuando $x=3$?
+2. Del tema 5 (2º ESO): calcula el discriminante de $x^2-4x+3=0$.
+3. Del tema 4 (2º ESO): desarrolla $(x-2)^2$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $y=2\cdot3+1=7$.
+2. $\Delta=(-4)^2-4\cdot1\cdot3=16-12=4$.
+3. $(x-2)^2=x^2-4x+4$.
+
+Este tema usa las tres cosas: el discriminante decide cuántas veces la
+parábola toca el eje X, y desarrollar un cuadrado es justo lo que
+deshace la forma $(x-p)^2+q$ que aprenderás en el último apartado.
+:::
+
+## Una curva que no crece ni decrece siempre igual
+
+En una función lineal, la recta siempre sube o siempre baja: no cambia de
+opinión. Pero lanza una pelota hacia arriba y fíjate en su altura con el
+tiempo: primero sube, alcanza un punto más alto y después baja. Esa forma,
+ni siempre creciente ni siempre decreciente, es la de una **parábola**, la
+gráfica de una función cuadrática.
+
+## 1. Vértice y cortes con los ejes
+
+Una función cuadrática tiene la forma $y=ax^2+bx+c$ (con $a\neq0$) y su
+gráfica es una **parábola**. El punto más importante para representarla es
+el **vértice**:
+
+$$x_v = -\frac{b}{2a} \qquad\qquad y_v = f(x_v)$$
+
+La recta vertical $x=x_v$ es el **eje de simetría**: la parábola es
+simétrica respecto a ella. Los cortes con los ejes se calculan así: con el
+eje Y, sustituyendo $x=0$ (siempre da el punto $(0,c)$); con el eje X,
+resolviendo $ax^2+bx+c=0$ (tema 7 de este curso).
+
+### Ejemplo resuelto
+
+*Calcula el vértice, el eje de simetría y los cortes con los ejes de
+$y=x^2-4x+3$.*
+
+$$x_v = -\frac{-4}{2\cdot1} = 2 \qquad\qquad y_v = 2^2-4\cdot2+3 = 4-8+3 = -1$$
+
+Vértice: $(2,-1)$. Eje de simetría: $x=2$.
+
+Corte con el eje Y: $(0,3)$. Cortes con el eje X, resolviendo
+$x^2-4x+3=0$:
+
+$$x=\frac{4\pm\sqrt{16-12}}{2}=\frac{4\pm2}{2} \Rightarrow x=3 \text{ o } x=1$$
+
+Puntos: $(1,0)$ y $(3,0)$.
+
+![El eje de simetría pasa siempre por el vértice, y los dos cortes con el eje X quedan a la misma distancia de él.](figuras/parabola-vertice-elementos.svg){#fig-parabola fig-alt="Unos ejes cartesianos con la parábola y=x²−4x+3. La curva baja desde la izquierda, alcanza su punto más bajo, el vértice, en (2, −1), y vuelve a subir hacia la derecha. Por el vértice pasa una línea vertical discontinua, el eje de simetría, en x=2. La parábola corta al eje X en (1, 0) y (3, 0), uno a cada lado del eje de simetría y a la misma distancia de él, y corta al eje Y en (0, 3)."}
+
+::: {.callout-note title="Vocabulario"}
+- **Vértice**: el punto donde la parábola cambia de bajar a subir (o de subir a bajar).
+- **Eje de simetría**: la recta vertical que pasa por el vértice y refleja una mitad de la parábola sobre la otra.
+:::
+
+### Ejercicios
+
+1. ● Calcula el vértice de $y=x^2-2x-3$.
+2. ● Calcula los puntos de corte con el eje X de $y=x^2-x-6$.
+3. ●● Calcula el vértice, el eje de simetría y los cortes con los ejes de $y=x^2+2x-8$.
+4. ●●● Calcula el vértice de $y=2x^2-8x+3$ (el coeficiente principal no es 1).
+
+## 2. Concavidad y número de cortes con el eje X
+
+Si $a>0$, la parábola es **convexa** (se abre hacia arriba, forma de
+$\cup$) y su vértice es un **mínimo**. Si $a<0$, es **cóncava** (se abre
+hacia abajo, forma de $\cap$) y su vértice es un **máximo**.
+
+El discriminante $\Delta=b^2-4ac$ (tema 5, 2º ESO) dice, sin resolver la
+ecuación, cuántas veces la parábola corta al eje X:
+
+$$\Delta>0 \to \text{dos cortes} \qquad \Delta=0 \to \text{un corte (el vértice, sobre el eje)} \qquad \Delta<0 \to \text{ningún corte}$$
+
+### Ejemplo resuelto
+
+*Clasifica según su número de cortes con el eje X: a) $y=x^2-4x+4$;
+b) $y=x^2+2x+5$.*
+
+a) $\Delta = (-4)^2-4\cdot1\cdot4 = 16-16 = 0$: un solo corte. En efecto,
+$x^2-4x+4=(x-2)^2$, así que la parábola solo toca el eje X en $x=2$, que
+es también su vértice.
+
+b) $\Delta = 2^2-4\cdot1\cdot5 = 4-20 = -16 < 0$: ningún corte. Como
+además $a=1>0$, toda la parábola queda por encima del eje X.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que si $\Delta<0$ la parábola "no existe". Sí existe y se puede
+representar perfectamente: lo que no existe son sus cortes con el eje X,
+porque la parábola entera queda por encima (si $a>0$) o por debajo (si
+$a<0$) de ese eje.
+:::
+
+### Ejercicios
+
+1. ● Indica si $y=-x^2+3$ es cóncava o convexa, y si su vértice es máximo o mínimo.
+2. ● Calcula el discriminante de $y=x^2-6x+9$ y di cuántos cortes tiene con el eje X.
+3. ●● Calcula el discriminante de $y=2x^2+x+1$ y di cuántos cortes tiene con el eje X.
+4. ●●● Sin resolver la ecuación, decide cuántos cortes con el eje X tiene $y=-x^2+4x-4$ y explica cómo lo sabes.
+
+## 3. Crecimiento y decrecimiento
+
+Una función cuadrática no es siempre creciente ni siempre decreciente: **cambia justo en el vértice**.
+
+- Si $a>0$ (convexa): decrece a la izquierda del vértice y crece a la derecha.
+- Si $a<0$ (cóncava): crece a la izquierda del vértice y decrece a la derecha.
+
+### Ejemplo resuelto
+
+*Indica los intervalos de crecimiento y decrecimiento de $y=x^2-4x+3$
+(vértice $(2,-1)$, calculado en el apartado 1).*
+
+Como $a=1>0$, la parábola es convexa:
+
+$$\text{Decrece en } (-\infty, 2) \qquad\qquad \text{Crece en } (2,+\infty)$$
+
+::: {.callout-tip title="Recuerda"}
+El vértice no es solo un punto de la gráfica: marca el cambio entre
+decrecer y crecer, así que siempre aparece como frontera de los dos
+intervalos, ni antes ni después.
+:::
+
+### Ejercicios
+
+1. ● Indica los intervalos de crecimiento y decrecimiento de $y=x^2-2x-3$ (vértice calculado en el apartado 1, ejercicio 1).
+2. ● Indica los intervalos de crecimiento y decrecimiento de $y=-x^2+3$ (vértice del apartado 2, ejercicio 1).
+3. ●● Sin dibujar la gráfica, indica en qué intervalo decrece $y=2x^2-8x+3$ (vértice calculado en el apartado 1, ejercicio 4).
+4. ●●● Una parábola tiene su vértice en $(3,-2)$ y es cóncava. Indica sus intervalos de crecimiento y decrecimiento sin conocer su ecuación completa.
+
+### Ejemplo a medias
+
+*Indica los intervalos de crecimiento y decrecimiento de $y=x^2+2x-8$
+(vértice $(-1,-9)$, calculado en el apartado 1, ejercicio 3).*
+
+Como $a=\underline{\phantom{1}}>0$, la parábola es `____________`:
+
+$$\text{Decrece en } (-\infty, \underline{\phantom{-1}}) \qquad\qquad \text{Crece en } (\underline{\phantom{-1}},+\infty)$$
+
+## 4. Traslaciones de la parábola $y=x^2$
+
+Toda parábola $y=ax^2+bx+c$ con $a=1$ se puede escribir como una
+traslación de $y=x^2$:
+
+$$y=(x-p)^2+q \qquad \text{tiene vértice en } (p,q)$$
+
+Sumar $q$ traslada la parábola verticalmente; cambiar $x$ por $(x-p)$ la
+traslada horizontalmente. Desarrollar el cuadrado permite pasar de esta
+forma a la forma habitual $y=ax^2+bx+c$, y completar el cuadrado permite
+el camino inverso.
+
+### Ejemplo resuelto
+
+*Escribe la ecuación de $y=x^2$ trasladada 3 unidades a la derecha y 2
+hacia abajo. Desarrolla el cuadrado y comprueba el vértice con la fórmula
+$x_v=-b/2a$.*
+
+$$y = (x-3)^2-2$$
+
+Desarrollo: $(x-3)^2-2 = x^2-6x+9-2 = x^2-6x+7$.
+
+Compruebo con la fórmula: $x_v=-\frac{-6}{2}=3$, $y_v=3^2-6\cdot3+7=9-18+7=-2$.
+El vértice, $(3,-2)$, coincide con el que esperaba. ✓
+
+### Ejercicios
+
+1. ● Escribe la ecuación de $y=x^2$ trasladada 4 unidades hacia arriba.
+2. ● Escribe la ecuación de $y=x^2$ trasladada 2 unidades hacia la izquierda (pista: hacia la izquierda es sumar dentro del paréntesis, $(x+2)^2$).
+3. ●● Escribe la ecuación de la parábola con vértice en $(1,-3)$, obtenida trasladando $y=x^2$, y desarróllala para comprobar el vértice con la fórmula $x_v=-b/2a$.
+4. ●●● La parábola $y=x^2-8x+15$ es una traslación de $y=x^2$. Calcula su vértice y escribe su ecuación en la forma $y=(x-p)^2+q$.
+
+## Resumen visual
+
+**Vértice y eje de simetría**
+
+$$x_v=-\frac{b}{2a} \qquad\qquad y_v=f(x_v) \qquad\qquad \text{eje: } x=x_v$$
+
+**Concavidad**: $a>0$ convexa (mínimo); $a<0$ cóncava (máximo).
+
+**Cortes con el eje X** (discriminante $\Delta=b^2-4ac$): $\Delta>0$ dos
+cortes; $\Delta=0$ uno; $\Delta<0$ ninguno.
+
+**Crecimiento**: cambia exactamente en el vértice.
+
+**Traslación**: $y=(x-p)^2+q$ tiene vértice $(p,q)$.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El vértice de $y=ax^2+bx+c$ es $x_v=-b/2a$, $y_v=f(x_v)$.
+2. Si $a>0$ la parábola es convexa (mínimo); si $a<0$, cóncava (máximo).
+3. El discriminante dice, sin resolver la ecuación, si hay dos, uno o ningún corte con el eje X.
+4. La función cuadrática decrece a un lado del vértice y crece al otro, según el signo de $a$.
+5. Toda parábola con $a=1$ se puede escribir como $y=(x-p)^2+q$, una traslación de $y=x^2$ con vértice $(p,q)$.
+:::
+
+## Autoevaluación
+
+1. Calcula el vértice de $y=x^2-6x+8$.
+2. Calcula los cortes con los ejes de $y=x^2-2x-3$.
+3. Indica si $y=-2x^2+1$ es cóncava o convexa y si su vértice es máximo o mínimo.
+4. Calcula el discriminante de $y=x^2+2x+1$ y di cuántos cortes tiene con el eje X.
+5. Indica los intervalos de crecimiento y decrecimiento de $y=x^2-6x+8$ (vértice del ejercicio 1).
+6. Escribe la ecuación de $y=x^2$ trasladada 5 unidades hacia abajo.
+7. Escribe la ecuación de la parábola con vértice en $(2,1)$, obtenida trasladando $y=x^2$, y desarróllala.
+8. **Verdadero o falso, justificando:** «Toda parábola con $a>0$ tiene un mínimo, y toda parábola con $a<0$ tiene un máximo».
+9. **Encuentra el error.** Un alumno calcula el vértice de $y=2x^2-4x+1$ como $x_v=-\frac{-4}{2}=2$, olvidando dividir entre $a$. ¿Cuál es el vértice correcto?
+10. Explica con tus palabras por qué el vértice marca siempre el cambio entre crecer y decrecer en una función cuadrática.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $x_v=\frac{6}{2}=3$, $y_v=9-18+8=-1$. Vértice $(3,-1)$.
+
+2. Corte con Y: $(0,-3)$. Cortes con X: $x^2-2x-3=0 \Rightarrow (x-3)(x+1)=0 \Rightarrow (3,0)$ y $(-1,0)$.
+
+3. $a=-2<0$: **cóncava**, vértice **máximo**.
+
+4. $\Delta=4-4=0$: **un corte** con el eje X.
+
+5. $a=1>0$: decrece en $(-\infty,3)$, crece en $(3,+\infty)$.
+
+6. $y=x^2-5$.
+
+7. $y=(x-2)^2+1 = x^2-4x+4+1 = x^2-4x+5$.
+
+8. **Verdadero.** El signo de $a$ determina si la parábola se abre hacia arriba (mínimo) o hacia abajo (máximo), sin excepción.
+
+9. El vértice correcto es $x_v=-\frac{-4}{2\cdot2}=\frac{4}{4}=1$, no 2. $y_v=2-4+1=-1$. Vértice: $(1,-1)$.
+
+10. Porque a un lado del vértice la parábola va bajando hacia él y al otro lado va subiendo alejándose de él (o al revés, si es cóncava): el vértice es el único punto donde ese cambio de dirección ocurre, así que siempre separa el tramo creciente del decreciente.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular vértice y cortes con los ejes | | | |
+| Determinar concavidad y número de cortes | | | |
+| Indicar crecimiento y decrecimiento | | | |
+| Reconocer traslaciones de $y=x^2$ | | | |
+:::
+
+## Para ampliar
+
+- **Funciones cuadráticas — Proyecto Descartes (RED Descartes)** — Escenas interactivas para explorar el vértice y las traslaciones de la parábola. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Gráfica** — Para representar parábolas y comprobar vértices, cortes y traslaciones moviendo los coeficientes con deslizadores. <https://www.geogebra.org/graphing>

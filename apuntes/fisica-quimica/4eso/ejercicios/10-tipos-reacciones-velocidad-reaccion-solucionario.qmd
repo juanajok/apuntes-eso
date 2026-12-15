@@ -1,0 +1,72 @@
+---
+title: "Solucionario — Tipos de reacciones y velocidad de reacción"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/10-tipos-reacciones-velocidad-reaccion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Tipos de reacciones químicas
+
+1. Vela de cera ardiendo: **combustión**. Plata oscureciéndose: **síntesis** (y también podría verse como una reacción redox, ya que la plata cede electrones). Cloruro de sodio a partir de sodio y cloro: **síntesis**. Leche de magnesia para el ardor de estómago: **neutralización**.
+
+2. Puede acumularse **monóxido de carbono**, un gas incoloro e inodoro que impide que la sangre transporte oxígeno con normalidad, lo que puede provocar una intoxicación grave sin que nadie lo perciba a tiempo.
+
+3. Porque la vitamina C efervescente combina un ácido con un componente básico (normalmente un carbonato o bicarbonato) en la misma pastilla: al disolverse en agua, el ácido y la base reaccionan entre sí (neutralización) y, de paso, esa reacción libera dióxido de carbono, que es lo que se ve como burbujeo.
+
+4. Una reacción de síntesis se define por lo que ocurre con las **sustancias completas**: varias se combinan en una sola, sin que haga falta que haya transferencia de electrones para llamarla así. Una reacción redox se define por lo que ocurre con los **electrones**: una sustancia los pierde y otra los gana. Ambas miradas son compatibles, así que una misma reacción (como la formación de un óxido) puede cumplir las dos definiciones a la vez.
+
+5. La barra de cinc se está **oxidando** (perdiendo electrones) en lugar del acero del casco: actúa como "ánodo de sacrificio", cediendo sus propios electrones para evitar que sea el hierro del barco el que se oxide. Por eso se desgasta con el tiempo y hay que sustituirla periódicamente.
+
+## Soluciones — 2. La energía en las reacciones
+
+6. Encender una vela: **exotérmica**. Preparar un gel frío disolviendo ciertas sales: **endotérmica**. La respiración celular: **exotérmica** (libera la energía que el cuerpo aprovecha).
+
+7. En una reacción exotérmica, el entorno se **calienta**, porque la reacción le cede la energía que le sobra a los productos respecto a los reactivos. En una endotérmica, el entorno se **enfría**, porque la reacción le retira energía para que los productos puedan alcanzar un nivel de energía más alto que el de los reactivos.
+
+8. El diagrama debe mostrar el nivel de los productos **por debajo** del de los reactivos (por ser exotérmica), pero con un pico muy alto entre ambos niveles antes de bajar: la energía de activación no depende de si la reacción es exotérmica o endotérmica, sino de la altura de ese pico intermedio.
+
+9. Sí es posible. Una cosa es cuánto sube el pico intermedio del diagrama sobre el nivel de partida —eso mide la energía de activación— y otra distinta es dónde termina el nivel de los productos al final, que es lo que decide si la reacción es endotérmica: son dos rasgos del diagrama que varían de forma independiente. El dibujo mostraría un pico muy bajo y cercano al nivel de los reactivos, con los productos situados claramente por encima de ese nivel inicial.
+
+## Soluciones — 3. El mecanismo de una reacción
+
+10. Que las partículas **choquen** entre sí, que ese choque aporte **energía igual o superior a la energía de activación**, y que en el momento del impacto las partículas estén **orientadas** de la manera adecuada.
+
+11. Porque la inmensa mayoría de esos choques no son eficaces: les falta energía suficiente, o bien las dos partículas llegan giradas de tal manera que sus zonas capaces de reaccionar no llegan a tocarse en el instante del impacto. Solo una fracción muy pequeña de todos los choques posibles cumple las dos condiciones a la vez.
+
+12. Un choque cualquiera es simplemente un encuentro entre partículas, que puede ocurrir constantemente sin que pase nada. Un choque eficaz es uno que, además, cumple dos condiciones extra: lleva energía suficiente y las dos partículas se presentan en la postura precisa para que sus zonas reactivas puedan entrar en contacto directo; solo ese tipo de choque es capaz de romper enlaces viejos y formar los nuevos que dan lugar a los productos.
+
+13. A temperatura ambiente, aunque las partículas de harina y aire chocan constantemente, muy pocos choques alcanzan la energía de activación necesaria, así que la reacción no avanza de forma apreciable. La chispa aporta de golpe la energía que faltaba a una zona muy pequeña de la mezcla: allí sí se superan los picos del diagrama de energía, se producen los primeros choques eficaces, y el calor que liberan esos choques basta para que la reacción se propague en cadena al resto de la nube de harina casi instantáneamente.
+
+## Soluciones — 4. La velocidad de reacción y sus factores
+
+14. Porque el frío de la nevera ralentiza las reacciones químicas que estropean los alimentos: al bajar la temperatura, las partículas se mueven más despacio, chocan con menos frecuencia y con menos energía, así que se producen muchos menos choques eficaces por segundo.
+
+15. Porque, con el mismo peso de material, extender la paja suelta multiplica la cantidad de **superficie en contacto directo** con el aire, mientras que en una bala compacta buena parte de la paja del interior queda protegida por la que tiene alrededor. Como el fuego solo avanza allí donde el combustible sólido toca realmente el oxígeno, cuanta más superficie quede expuesta, más puntos arden a la vez.
+
+16. Porque un catalizador no se transforma en otra sustancia ni forma parte de los productos: abre un camino alternativo con menor energía de activación, participa en pasos intermedios del mecanismo, pero al final del proceso vuelve a quedar disponible tal cual estaba. Como la ecuación ajustada solo refleja el balance entre lo que entra y lo que sale, y el catalizador ni entra ni sale realmente, no aparece en ella.
+
+17. Por ejemplo: preparar dos vasos con la misma cantidad de bicarbonato sólido y añadir a cada uno el mismo volumen de vinagre, pero diluido a distinta concentración con agua (uno más concentrado que el otro), midiendo en ambos casos el tiempo que tarda en dejar de burbujear. Hay que mantener fijos la temperatura, la cantidad de bicarbonato y el volumen total de líquido, cambiando solo la concentración del vinagre.
+
+18. El factor es la **temperatura**. Un congelador está mucho más frío que una nevera, así que las reacciones de deterioro de los alimentos avanzan todavía más despacio que en la nevera; pero como nunca llegan a detenerse del todo (las partículas siguen moviéndose y chocando, aunque muy poco), la comida sigue estropeándose, solo que muchísimo más lentamente.
+
+## Soluciones — 5. Reacciones con impacto: tecnología, sociedad y medioambiente
+
+19. Las pilas contienen metales pesados que, si acaban en un vertedero normal, pueden filtrarse al suelo y al agua y contaminarlos; además, dentro de la pila ha ocurrido una reacción redox cuyos productos químicos no son inertes. Recogerlas por separado permite tratarlos de forma controlada en vez de dejar que contaminen el medioambiente.
+
+20. Ambos métodos evitan que el oxígeno del aire llegue a tocar el hierro directamente. La diferencia es que, al pintar, la barrera es simplemente física (la pintura tapa el metal, pero si se raya, el hierro queda expuesto); al galvanizar, en cambio, el cinc que recubre el hierro se oxida preferentemente en su lugar aunque el recubrimiento se raye, porque el propio cinc actúa como metal "sacrificado".
+
+21. Respuesta abierta; por ejemplo, se suele emplear cal (hidróxido de calcio) para neutralizar vertidos ácidos, ya que es una base barata y de fácil manejo. La reacción que se produce es una **neutralización ácido-base**, que da como resultado una sal y agua.
+
+22. Porque, además de la energía útil que se aprovecha, toda combustión de carbono produce inevitablemente CO₂ como uno de sus productos (apartado 1.2): al quemarse cantidades enormes de combustibles fósiles en todo el planeta, ese CO₂ se acumula en la atmósfera y contribuye al aumento del efecto invernadero, un problema que no se queda localizado donde se quema el combustible sino que afecta a todo el planeta.
+
+## Reto final
+
+23. Es una reacción de **síntesis** (el aluminio y el óxido de hierro dan lugar a un único producto de interés, el óxido de aluminio, aunque el hierro también se libere) y a la vez una reacción **redox** (el aluminio cede electrones al hierro del óxido, que los gana). Es además claramente **exotérmica**: el enunciado dice que libera muchísimo calor, hasta el punto de fundir el hierro que se forma, lo que indica que los productos quedan con mucha menos energía que los reactivos.
+
+24. En ambos casos las partículas de cinc y de ácido chocan constantemente, pero solo una fracción de esos choques son eficaces. Al pulverizar el cinc, la misma masa de metal queda repartida en una superficie de contacto mucho mayor con el ácido, así que hay más zona expuesta donde pueden producirse choques eficaces cada segundo. Por eso el polvo reacciona antes que la granalla, aunque la cantidad de cinc y de ácido sea la misma en los dos casos.
+
+25. La corrosión de una estructura metálica es una reacción de tipo **redox** (el metal cede electrones al oxígeno del aire o del agua) y a la vez de **síntesis** (el metal y el oxígeno se combinan en un óxido). Para prevenirla se recurre habitualmente a las soluciones del apartado 5: pintar la estructura para que el oxígeno no la toque, o galvanizarla recubriéndola de un metal que se oxide en su lugar.

@@ -1,0 +1,576 @@
+---
+title: "ADN, ARN y expresión génica"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 3
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Genética y evolución"
+saberes_basicos: >
+  Modelo simplificado de la estructura del ADN y del ARN y relación con su
+  función y síntesis. Estrategias de extracción de ADN de una célula
+  eucariota. Análisis de las etapas de la expresión génica, características
+  del código genético y resolución de problemas relacionados con estas.
+  Aproximación al concepto de gen. Dogma central de la biología molecular.
+  Transcripción y traducción del ADN.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartados 1, 4 y 6: interpretar el modelo de doble hélice del ADN, el esquema de tipos de ARN y la tabla del código genético para resolver ejercicios de transcripción y traducción."
+  - codigo: "1.2"
+    texto: "Transmitir opiniones propias fundamentadas e información sobre Biología y Geología de forma clara y rigurosa, facilitando su comprensión y análisis mediante el uso de la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    donde: "Apartados 2 y 5: redactar el informe razonado de una extracción de ADN y representar con un esquema propio el proceso completo desde el gen hasta la proteína."
+objetivos:
+  - "Describir la estructura del ADN y relacionarla con su función de almacenar información"
+  - "Explicar el fundamento químico de una extracción sencilla de ADN"
+  - "Definir el concepto de gen relacionándolo con las proteínas"
+  - "Diferenciar la estructura y la función del ARN respecto al ADN"
+  - "Distinguir las etapas de transcripción y traducción en la expresión génica"
+  - "Interpretar una secuencia sencilla de código genético usando la tabla de tripletes"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia__4quincena6 (estudio del ADN, genes y cromosomas) y 4esobiologia__4quincena7 (código genético y traducción de la información)"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque (estructura del ADN, concepto de gen, dogma central con transcripción y traducción, tripletes del código genético) para calibrar la profundidad esperada en 4º ESO. No se ha reproducido ningún texto; ejemplos, tablas, la secuencia de código genético y la redacción son de elaboración propia."
+trazabilidad:
+  - objetivo: "Describir la estructura del ADN y relacionarla con su función de almacenar información"
+    actividades: "Apartado 1 (El ADN: estructura y qué guarda), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar el fundamento químico de una extracción sencilla de ADN"
+    actividades: "Apartado 2 (Extraer ADN de una célula), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Definir el concepto de gen relacionándolo con las proteínas"
+    actividades: "Apartado 3 (El concepto de gen), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Diferenciar la estructura y la función del ARN respecto al ADN"
+    actividades: "Apartado 4 (El ARN: primo del ADN, con otro trabajo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Distinguir las etapas de transcripción y traducción en la expresión génica"
+    actividades: "Apartado 5 (El dogma central: de gen a proteína), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Interpretar una secuencia sencilla de código genético usando la tabla de tripletes"
+    actividades: "Apartado 6 (El código genético: leer el mensaje), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas (ADN frente a ARN, tabla de tripletes) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado; el apartado 2 pide además redactar un informe de laboratorio, y el 5 dibujar un esquema propio, para expresar lo aprendido por más de una vía."
+  implicacion: "El gancho inicial (\"Una hebra de espagueti en un tubo de ensayo\") describe el momento visual y sorprendente de ver ADN a simple vista tras una extracción casera, antes de explicar qué es esa hebra y cómo se llegó a ella."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · Genética y evolución |
+| **Sesiones** | 9 |
+| **Se da por sabido** | El núcleo celular guarda el material genético (tema 2); que el ADN es la molécula que porta la información hereditaria |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** la estructura del ADN y relacionarla con su función.
+2. **Explicar** el fundamento químico de una extracción sencilla de ADN.
+3. **Definir** el concepto de gen relacionándolo con las proteínas.
+4. **Diferenciar** la estructura y la función del ARN respecto al ADN.
+5. **Distinguir** las etapas de transcripción y traducción.
+6. **Interpretar** una secuencia de código genético con la tabla de tripletes.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿dónde se guarda el ADN dentro de una célula eucariota?
+2. Del tema 2: ¿qué ocurre con el ADN en la fase S del ciclo celular?
+3. ¿Qué es una proteína, a grandes rasgos? (Piensa en algo que hayas oído: enzimas, la queratina del pelo...)
+4. ¿Qué significa que dos piezas «encajen» de forma complementaria, como una llave y su cerradura?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En el **núcleo**, como cromatina la mayor parte del tiempo.
+2. Se **duplica**: cada célula obtiene una copia completa antes de dividirse.
+3. Una molécula formada por aminoácidos encadenados, que cumple funciones muy variadas en el cuerpo: estructurales (queratina, colágeno), de transporte, de defensa o como enzimas que aceleran reacciones.
+4. Que solo se ajustan de una forma concreta, no de cualquier manera: una pieza determinada solo encaja con su pareja específica.
+
+La 4 es la clave de todo este tema: el ADN funciona exactamente así.
+:::
+
+## Una hebra de espagueti en un tubo de ensayo
+
+En un laboratorio escolar, un grupo de alumnado tritura unos kiwis, les
+añade detergente, sal y alcohol muy frío. Al cabo de un minuto, en la
+superficie del líquido aparece algo parecido a una hebra de moco blanco,
+enredada como un hilo de espagueti mal escurrido.
+
+Esa hebra es **ADN**, del kiwi, a simple vista, sin microscopio. Miles de
+millones de moléculas de ADN de miles de células juntas, precipitadas y
+visibles.
+
+Lo sorprendente no es solo verlo. Es que **cada uno de esos hilos
+microscópicos guarda las instrucciones completas para construir un kiwi
+entero**, escritas con un alfabeto de solo cuatro letras. Ese alfabeto, y
+cómo se lee, es lo que vas a aprender en este tema.
+
+## 1. El ADN: estructura y qué guarda
+
+El ADN (ácido desoxirribonucleico) es una molécula larguísima formada por
+unidades repetidas llamadas **nucleótidos**. Cada nucleótido tiene tres
+partes: un azúcar, un grupo fosfato y una de cuatro **bases nitrogenadas**.
+
+| Base | Letra | Se empareja siempre con |
+|---|---|---|
+| Adenina | A | Timina (T) |
+| Timina | T | Adenina (A) |
+| Guanina | G | Citosina (C) |
+| Citosina | C | Guanina (G) |
+
+El ADN se organiza en **dos cadenas** enfrentadas y enrolladas entre sí,
+formando la conocida **doble hélice**. Las dos cadenas se mantienen unidas
+porque las bases de una encajan, siempre de la misma forma, con las bases de
+la otra: A solo con T, G solo con C. A esa regla se la llama
+**complementariedad de bases**.
+
+Esa complementariedad no es un detalle decorativo: es lo que permite que el
+ADN se **copie** con exactitud. Si conoces la secuencia de una cadena,
+automáticamente conoces la secuencia de la otra, porque cada base solo
+encaja con una.
+
+::: {.callout-note title="Vocabulario"}
+- **Nucleótido**: unidad básica del ADN, formada por azúcar, fosfato y una base nitrogenada.
+- **Base nitrogenada**: A, T, G o C; la «letra» del alfabeto genético.
+- **Complementariedad de bases**: regla de emparejamiento fijo entre las bases (A-T, G-C) que mantiene unidas las dos cadenas del ADN.
+:::
+
+### Ejemplo resuelto
+
+*Una cadena de ADN tiene la secuencia de bases A-A-T-G-C-T. ¿Cuál será la
+secuencia de la cadena complementaria?*
+
+Se aplica la regla base a base, en el mismo orden:
+
+- A → T
+- A → T
+- T → A
+- G → C
+- C → G
+- T → A
+
+Cadena complementaria: **T-T-A-C-G-A**.
+
+Fíjate en que no hay que «adivinar» nada: la regla de complementariedad deja
+una única solución posible para cada base.
+
+### Ejemplo a medias
+
+*Una cadena de ADN tiene la secuencia G-C-A-T-T-C.*
+
+- Primera base, G, empareja con: `______`
+- Segunda base, C, empareja con: `______`
+- Tercera base, A, empareja con: `______`
+- Completa el resto: T → `______`, T → `______`, C → `______`
+- Cadena complementaria completa: `________________`
+
+### Ejercicios
+
+1. ● Nombra las cuatro bases nitrogenadas del ADN y sus parejas de emparejamiento.
+2. ● ¿Qué forma tridimensional adopta el ADN?
+3. ●● Escribe la cadena complementaria de A-T-T-G-G-C.
+4. ●●● Explica, con tus propias palabras, por qué la complementariedad de bases es lo que hace posible que una célula pueda hacer una copia exacta de su ADN antes de dividirse (relaciónalo con la fase S del tema 2).
+
+## 2. Extraer ADN de una célula
+
+Que el ADN esté dentro del núcleo, protegido por varias membranas, no
+significa que sea imposible sacarlo de ahí con materiales caseros. La
+extracción del gancho inicial se basa en tres pasos, cada uno con una razón
+química concreta.
+
+| Paso | Qué se añade | Por qué funciona |
+|---|---|---|
+| **Romper las células** | Triturar el tejido | Rompe la pared celular y libera el contenido de las células |
+| **Disolver las membranas** | Detergente | Los detergentes deshacen las membranas (formadas por lípidos), incluida la del núcleo, liberando el ADN al líquido |
+| **Eliminar las proteínas** | Sal común | Ayuda a separar las proteínas que suelen acompañar al ADN, dejándolo más «limpio» |
+| **Precipitar el ADN** | Alcohol muy frío, añadido despacio | El ADN no se disuelve en alcohol: al entrar en contacto con él, se agrupa y se hace visible como una masa blanca |
+
+El orden importa: si añades el alcohol antes de romper las membranas, no hay
+ADN libre en el líquido que pueda precipitar.
+
+### Ejemplo resuelto
+
+*Un grupo extrae ADN de fresas siguiendo los cuatro pasos, pero se olvida de
+añadir sal. Al final obtienen una hebra de ADN visible, pero más gruesa,
+turbia y menos definida que la de otros grupos. ¿A qué se debe?*
+
+La sal ayuda a separar las proteínas que suelen quedar pegadas al ADN. Sin
+ese paso, el ADN precipita **junto con** esas proteínas y otros restos
+celulares, en vez de precipitar solo. El resultado sigue siendo ADN, pero
+menos puro: por eso se ve más turbio y menos definido que el de un grupo que
+sí usó sal.
+
+### Ejemplo a medias
+
+*Otro grupo hace la extracción correctamente hasta el paso del detergente,
+pero después añade el alcohol frío directamente sobre el líquido con
+detergente, sin haber dejado antes que actuara la sal.*
+
+- ¿Qué paso se han saltado? `________________`
+- ¿Qué sustancia seguirá mezclada con el ADN que precipite? `________________`
+- ¿Verán ADN precipitar de todas formas, aunque menos limpio, o no verán
+  nada en absoluto? `________________` Razónalo con lo que sabes de para
+  qué sirve cada paso.
+
+### Ejercicios
+
+1. ● ¿Para qué sirve el detergente en una extracción casera de ADN?
+2. ● ¿Por qué el ADN se hace visible al añadir alcohol frío?
+3. ●● Ordena los cuatro pasos de la extracción y justifica por qué ese orden es necesario.
+4. ●●● Redacta, en formato de informe de laboratorio breve (objetivo, materiales, procedimiento, resultado esperado), el protocolo de una extracción de ADN de kiwi o de fresa que podrías realizar en clase.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si al extraer el ADN de una célula obtuvieras una sola
+cadena, sin su pareja complementaria, ¿podrías reconstruir la secuencia
+completa de la doble hélice original? Explica por qué sí o por qué no.
+:::
+
+## 3. El concepto de gen
+
+Ya sabes que el ADN guarda información. Pero esa información no está escrita
+de un tirón: está organizada en fragmentos con un mensaje concreto cada uno.
+
+Un **gen** es un fragmento de ADN que contiene la información necesaria para
+fabricar una proteína concreta (o, en algunos casos, una molécula de ARN con
+función propia).
+
+$$\text{ADN (información)} \rightarrow \text{gen (fragmento con un
+mensaje)} \rightarrow \text{proteína (resultado)} \rightarrow
+\text{carácter observable}$$
+
+Esa cadena explica algo importante: **un gen no fabrica directamente un
+carácter** como el color de ojos o la altura. Fabrica una proteína, y es esa
+proteína (a veces combinada con el ambiente) la que da lugar al carácter que
+se observa.
+
+### Ejemplo resuelto
+
+*El color del pelaje de un conejo depende de un gen que fabrica una enzima
+implicada en la producción de melanina, el pigmento que da color oscuro.
+Explica la cadena completa desde el gen hasta el color que se observa.*
+
+- El **gen** es el fragmento de ADN con las instrucciones para fabricar esa
+  enzima concreta.
+- La **proteína** (la enzima) se fabrica siguiendo esas instrucciones.
+- Esa enzima participa en la reacción química que produce **melanina**.
+- La cantidad y el tipo de melanina producida determinan el **carácter
+  observable**: el color del pelaje.
+
+Si el gen tuviera una versión distinta (fabricara una enzima menos activa,
+por ejemplo), cambiaría la cantidad de melanina, y con ella el color final.
+Eso es exactamente lo que distingue a un conejo de pelaje oscuro de otro más
+claro.
+
+### Ejemplo a medias
+
+*En una planta, un gen contiene la información para fabricar una enzima
+implicada en la producción de clorofila, el pigmento verde de las hojas.*
+
+- El gen fabrica: `________________`
+- Esa proteína participa en la producción de: `________________`
+- El carácter observable resultante es: `________________`
+- Si ese gen tuviera una versión que fabricara una enzima defectuosa,
+  ¿qué le podría pasar al color de las hojas? `________________`
+
+### Ejercicios
+
+1. ● Define «gen» con tus propias palabras.
+2. ● ¿Fabrica un gen directamente un carácter observable, o fabrica otra cosa primero?
+3. ●● Explica con un ejemplo propio (no el del conejo ni el de la planta) la cadena gen → proteína → carácter.
+4. ●●● En los seres humanos existe un gen relacionado con la capacidad de digerir la lactosa en la edad adulta. Investiga o razona qué proteína podría estar implicada y qué carácter observable produciría tener, o no tener, una versión activa de ese gen.
+
+## 4. El ARN: primo del ADN, con otro trabajo
+
+El ARN (ácido ribonucleico) es una molécula muy parecida al ADN, pero con
+diferencias que marcan una función distinta.
+
+| | ADN | ARN |
+|---|---|---|
+| **Nº de cadenas** | Dos (doble hélice) | Una (cadena sencilla) |
+| **Azúcar** | Desoxirribosa | Ribosa |
+| **Bases** | A, T, G, C | A, **U** (uracilo, en vez de T), G, C |
+| **Dónde está** | Solo en el núcleo | En el núcleo y en el citoplasma |
+| **Función principal** | Almacenar la información a largo plazo | Copiar y transportar esa información para usarla |
+
+El ADN es como el ejemplar original de un libro de recetas, que no sale de
+la biblioteca (el núcleo). El ARN es como una fotocopia de **una sola
+receta** concreta, que sí puede salir y llevarse a la cocina (el
+citoplasma) para usarse.
+
+En 4º ESO conviene distinguir tres tipos de ARN según su papel en la
+fabricación de proteínas:
+
+- **ARN mensajero (ARNm)**: copia el mensaje de un gen y lo transporta desde
+  el núcleo hasta el citoplasma.
+- **ARN de transferencia (ARNt)**: transporta los aminoácidos hasta el lugar
+  donde se construye la proteína.
+- **ARN ribosómico (ARNr)**: forma parte de los ribosomas, la «fábrica»
+  donde se ensambla la proteína.
+
+### Ejemplo resuelto
+
+*Un compañero pregunta: «si el ADN ya tiene toda la información, ¿para qué
+hace falta el ARN?».*
+
+Respuesta razonada: el ADN está protegido dentro del núcleo y no sale de
+ahí, por seguridad de la información. Pero las proteínas se fabrican en el
+citoplasma, fuera del núcleo. Hace falta una molécula intermedia que copie
+solo el fragmento necesario (un gen) y lo lleve hasta donde se necesita, sin
+arriesgar el ejemplar completo. Esa es exactamente la función del ARN
+mensajero.
+
+### Ejemplo a medias
+
+*Completa la comparación entre ADN y ARN.*
+
+- Número de cadenas del ADN: `______`. Del ARN: `______`.
+- Base exclusiva del ADN: `______`. Base que la sustituye en el ARN:
+  `______`.
+- ¿Dónde se encuentra el ADN? `________________` ¿Y el ARN?
+  `________________`
+- Si encuentras una molécula de una sola cadena con uracilo, ¿es ADN o ARN?
+  `______`
+
+### Ejercicios
+
+1. ● Nombra tres diferencias entre el ADN y el ARN.
+2. ● ¿Qué tipo de ARN transporta el mensaje del núcleo al citoplasma?
+3. ●● Explica con la analogía del libro de recetas por qué el ADN no sale del núcleo pero el ARN sí.
+4. ●●● Los virus de ARN (como algunos coronavirus o el virus de la gripe) guardan su información genética directamente en ARN, sin ADN. Razona qué ventaja o qué desventaja podría tener eso frente a guardarla en ADN, pensando en la estabilidad de una cadena doble frente a una sencilla.
+
+## 5. El dogma central: de gen a proteína
+
+El **dogma central de la biología molecular** resume, en un esquema, cómo
+viaja la información desde el ADN hasta una proteína funcional.
+
+$$\text{ADN} \xrightarrow{\text{transcripción}} \text{ARN}
+\xrightarrow{\text{traducción}} \text{proteína}$$
+
+| Etapa | Dónde ocurre | Qué pasa |
+|---|---|---|
+| **Transcripción** | Núcleo | Se copia un gen del ADN a una molécula de ARN mensajero |
+| **Traducción** | Citoplasma (ribosomas) | El ARN mensajero se «lee» y se construye la proteína correspondiente |
+
+### 5.1 Transcripción, con detalle
+
+Una parte de la doble hélice se abre y una de las dos cadenas de ADN sirve
+de molde. Una molécula de ARN mensajero se construye emparejando bases
+complementarias con esa cadena molde, igual que en la duplicación del ADN,
+salvo por un cambio: donde el molde tiene una A, el ARN pone **uracilo**
+(U), no timina.
+
+### 5.2 Traducción, con detalle
+
+El ARN mensajero sale del núcleo, llega a un ribosoma en el citoplasma, y
+ahí se «lee» en grupos de tres bases (tripletes). Cada triplete indica qué
+aminoácido debe añadirse a la proteína en construcción. El ARN de
+transferencia trae cada aminoácido hasta el ribosoma, en el orden correcto.
+
+![El dogma central en dibujo: transcripción en el núcleo, traducción en el citoplasma.](figuras/transcripcion-traduccion.svg){#fig-transcripcion-traduccion fig-alt="Dos zonas separadas por una línea discontinua vertical que representa la envoltura nuclear. A la izquierda, el núcleo: una doble cadena de ADN, con peldaños de color entre las dos hebras, etiquetada molde, con una flecha hacia abajo etiquetada transcripción que lleva a una única hebra de ARN mensajero. Una flecha horizontal cruza la envoltura nuclear etiquetada sale del núcleo. A la derecha, el citoplasma: el ARN mensajero atraviesa un ribosoma, dibujado como dos óvalos solapados, y una flecha hacia abajo etiquetada traducción lleva a una cadena de cinco círculos de colores distintos conectados entre sí, representando los aminoácidos de la proteína recién formada."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir transcripción con traducción, o pensar que son la misma cosa
+repetida dos veces.
+
+**La transcripción copia (de ADN a ARN, dentro del mismo alfabeto de
+bases). La traducción cambia de lenguaje (de la secuencia de bases del ARN
+a una secuencia de aminoácidos de la proteína).** Son dos procesos
+distintos, en dos lugares distintos de la célula, y en ese orden siempre.
+:::
+
+### Ejemplo resuelto
+
+*Ordena estos pasos y di si cada uno pertenece a la transcripción o a la
+traducción: (a) un ribosoma lee el ARN mensajero en tripletes; (b) una
+cadena de ADN sirve de molde para construir ARN mensajero; (c) el ARN
+mensajero sale del núcleo hacia el citoplasma.*
+
+- **Paso b**: es **transcripción** (se construye ARN a partir de ADN, dentro
+  del núcleo). Ocurre primero.
+- **Paso c**: es el momento intermedio, el transporte del ARN mensajero ya
+  formado hacia el citoplasma.
+- **Paso a**: es **traducción** (el ribosoma lee el ARN y fabrica la
+  proteína). Ocurre al final, en el citoplasma.
+
+Orden completo: b → c → a.
+
+### Ejemplo a medias
+
+*Dibuja mentalmente el proceso completo y responde.*
+
+- La transcripción ocurre en el `________________` y produce
+  `________________`.
+- La traducción ocurre en el `________________`, sobre los
+  `________________`, y produce `________________`.
+- Si un gen tiene un error (una mutación) en su secuencia de ADN, ¿en qué
+  molécula aparecerá copiado ese error después de la transcripción?
+  `________________`
+
+### Ejercicios
+
+1. ● Nombra las dos etapas del dogma central y dónde ocurre cada una.
+2. ● ¿Qué base sustituye a la timina en el ARN?
+3. ●● Explica con tus palabras la diferencia entre transcripción y traducción.
+4. ●●● Dibuja un esquema propio (con tus propios colores, flechas y etiquetas) que represente el proceso completo desde un gen del ADN hasta la proteína final, señalando en qué parte de la célula ocurre cada etapa.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: un gen es un fragmento de ADN con instrucciones para una
+proteína. Relaciona esa idea con la transcripción: ¿qué fragmento concreto
+del ADN se copia cuando se transcribe un gen, todo el cromosoma o solo esa
+parte?
+:::
+
+## 6. El código genético: leer el mensaje
+
+El **código genético** es la clave que relaciona cada triplete de bases del
+ARN mensajero con un aminoácido concreto. Como solo hay 4 bases posibles en
+cada una de las 3 posiciones de un triplete, existen 4×4×4 = 64 tripletes
+distintos posibles para especificar los 20 aminoácidos que forman las
+proteínas.
+
+| Triplete de ARN | Aminoácido (nombre simplificado) |
+|---|---|
+| AUG | Metionina (además, marca el inicio) |
+| UUU | Fenilalanina |
+| GGC | Glicina |
+| UAA | (ninguno: señal de **stop**, fin de la proteína) |
+
+Dos rasgos importantes del código genético:
+
+- Es **universal**: prácticamente todos los seres vivos usan la misma clave,
+  lo que demuestra un origen evolutivo común.
+- Es **redundante**: varios tripletes distintos pueden codificar el mismo
+  aminoácido, lo que da cierto margen frente a pequeños errores de copia.
+
+### Ejemplo resuelto
+
+*Una cadena de ARN mensajero dice: AUG - UUU - GGC - UAA. Usando la tabla,
+¿qué proteína (secuencia de aminoácidos) se construye?*
+
+Se lee triplete a triplete, en orden:
+
+- AUG → Metionina (inicio de la proteína)
+- UUU → Fenilalanina
+- GGC → Glicina
+- UAA → Stop, aquí termina la lectura, no añade ningún aminoácido
+
+Proteína resultante: **Metionina - Fenilalanina - Glicina** (tres
+aminoácidos encadenados).
+
+### Ejemplo a medias
+
+*Una cadena de ARN mensajero dice: AUG - GGC - UUU - UAA.*
+
+- Primer triplete, AUG, aminoácido: `______`
+- Segundo triplete, GGC, aminoácido: `______`
+- Tercer triplete, UUU, aminoácido: `______`
+- Cuarto triplete, UAA: `________________`
+- Proteína final (en orden): `________________`
+
+### Ejercicios
+
+1. ● ¿Cuántas bases forman un triplete del código genético?
+2. ● ¿Qué significa que el código genético sea «universal»?
+3. ●● Con la tabla del apartado, traduce la secuencia AUG - GGC - GGC - UUU - UAA.
+4. ●●● Explica por qué el hecho de que el código genético sea redundante (varios tripletes para el mismo aminoácido) puede hacer que una mutación en el ADN no cambie nada en la proteína final. Guarda esta idea: la retomarás en el próximo tema.
+
+## Resumen visual
+
+**El ADN**
+
+Doble hélice · nucleótidos con A-T y G-C complementarios · guarda la
+información a largo plazo, en el núcleo.
+
+**Gen**
+
+Fragmento de ADN con instrucciones para una proteína:
+
+$$\text{gen} \rightarrow \text{proteína} \rightarrow \text{carácter}$$
+
+**ADN frente a ARN**
+
+| | ADN | ARN |
+|---|---|---|
+| Cadenas | 2 | 1 |
+| Base propia | Timina | Uracilo |
+| Dónde | Núcleo | Núcleo y citoplasma |
+
+**El dogma central**
+
+$$\text{ADN} \xrightarrow{\text{transcripción (núcleo)}} \text{ARN}
+\xrightarrow{\text{traducción (ribosomas)}} \text{proteína}$$
+
+**El código genético**
+
+Tripletes de 3 bases → 1 aminoácido cada uno · universal · redundante.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El ADN guarda la información en una doble hélice de bases complementarias (A-T, G-C).
+2. Un gen es el fragmento de ADN con las instrucciones para fabricar una proteína concreta.
+3. El ARN es una copia de una sola cadena, con uracilo en vez de timina, que transporta esa información fuera del núcleo.
+4. La transcripción copia un gen del ADN al ARN mensajero; la traducción usa ese ARN para construir la proteína en el ribosoma.
+5. El código genético lee tripletes de bases y los traduce a aminoácidos, siguiendo una clave prácticamente universal.
+:::
+
+## Autoevaluación
+
+1. Explica qué es la complementariedad de bases y por qué es importante.
+2. Escribe la cadena complementaria de la secuencia de ADN T-A-G-C-C-T.
+3. **Verdadero o falso, justificando:** «Un gen fabrica directamente un carácter, como el color de ojos».
+4. Nombra los cuatro pasos de una extracción casera de ADN y la función de cada uno.
+5. Explica tres diferencias entre el ADN y el ARN.
+6. Ordena y describe las dos etapas del dogma central de la biología molecular.
+7. **Encuentra el error.** Un alumno escribe: «La traducción ocurre en el núcleo y copia el ADN a ARN». ¿Dónde falla?
+8. Usando la tabla del apartado 6, traduce la secuencia de ARN AUG-UUU-GGC-UAA.
+9. ¿Qué significa que el código genético sea redundante, y qué consecuencia puede tener frente a un error de copia?
+10. Un gen tiene una versión que fabrica una enzima poco activa. Explica, siguiendo la cadena gen → proteína → carácter, cómo podría eso afectar a un carácter observable.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La complementariedad de bases es la regla fija de emparejamiento (A con T, G con C) que mantiene unidas las dos cadenas del ADN. Es importante porque, al conocer una cadena, se conoce automáticamente la otra, lo que permite copiar el ADN con exactitud.
+
+2. T-A-G-C-C-T se empareja base a base: T→A, A→T, G→C, C→G, C→G, T→A. Cadena complementaria: **A-T-C-G-G-A**.
+
+3. **Falso.** Un gen fabrica una proteína; es esa proteína (a veces junto con el ambiente) la que da lugar al carácter observable. La cadena es gen → proteína → carácter, nunca gen → carácter directamente.
+
+4. Triturar (rompe la pared celular y libera el contenido), añadir detergente (disuelve las membranas, incluida la nuclear, y libera el ADN), añadir sal (separa las proteínas que acompañan al ADN) y añadir alcohol frío (precipita el ADN, que no se disuelve en alcohol, haciéndolo visible).
+
+5. Tres cualesquiera: el ADN tiene dos cadenas y el ARN una sola; el ADN usa timina y el ARN uracilo; el ADN se encuentra solo en el núcleo y el ARN también sale al citoplasma; el ADN almacena la información a largo plazo y el ARN la copia y transporta para usarla.
+
+6. **Transcripción**: en el núcleo, se copia un gen del ADN a una molécula de ARN mensajero. **Traducción**: en el citoplasma, sobre los ribosomas, el ARN mensajero se lee en tripletes y se construye la proteína correspondiente.
+
+7. Están cambiadas las dos etapas. La que ocurre en el núcleo y copia el ADN a ARN es la **transcripción**. La **traducción** ocurre en el citoplasma, sobre los ribosomas, y construye la proteína a partir del ARN mensajero.
+
+8. AUG → Metionina (inicio); UUU → Fenilalanina; GGC → Glicina; UAA → stop. Proteína: **Metionina - Fenilalanina - Glicina**.
+
+9. Que varios tripletes distintos codifiquen el mismo aminoácido. Si un error de copia cambia un triplete por otro que codifica el **mismo** aminoácido, la proteína final no cambia: el error de la secuencia de ADN no tiene ninguna consecuencia visible.
+
+10. Si la enzima es poco activa, la reacción química en la que participa (por ejemplo, la producción de un pigmento) se producirá con menos intensidad o más lentamente. Eso puede traducirse en un carácter observable distinto: por ejemplo, un color más claro de lo habitual, si la enzima participaba en la síntesis de un pigmento.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir la estructura del ADN | | | |
+| Explicar una extracción de ADN | | | |
+| Definir el concepto de gen | | | |
+| Diferenciar ADN y ARN | | | |
+| Distinguir transcripción y traducción | | | |
+| Interpretar el código genético | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto ED@D — Biología y Geología 4º ESO, «El estudio del ADN» y «Hacia el concepto de gen»** — Ministerio de Educación. Animaciones sobre la estructura del ADN y la traducción de la información genética. Licencia CC BY-NC-SA 3.0 España. <https://www.educacionfpydeportes.gob.es/edad/>
+- **«De la doble hélice al genoma»** — National Human Genome Research Institute (NHGRI), con versión en español. Explica de forma visual el descubrimiento de Watson y Crick y el Proyecto Genoma Humano. <https://www.genome.gov/es>
+- **Simulación «Síntesis de proteínas»** — PhET Interactive Simulations, Universidad de Colorado. Permite ver paso a paso la transcripción y la traducción sobre un gen concreto. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/gene-expression-essentials>

@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Mezclas y disoluciones"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/04-mezclas-disoluciones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Sustancias puras y mezclas
+
+1. Nitrógeno: **sustancia pura**. Leche: **mezcla**. Agua destilada: **sustancia pura**. Aire: **mezcla**.
+
+2. Sí: por definición, una mezcla es un conjunto de sustancias que conservan sus propiedades y que se pueden separar con procedimientos que no cambian esas sustancias, como filtrar, evaporar o imantar.
+
+3. Se puede concluir que probablemente es una **sustancia pura**: hierve siempre a la misma temperatura exacta y esa temperatura se mantiene fija durante toda la ebullición, que es justo el comportamiento característico de una sustancia con composición fija.
+
+4. Es una **mezcla**, porque está formada por dos sustancias distintas —cobre y estaño— que conservan sus propiedades por separado y en proporciones que pueden variar de una pieza de bronce a otra.
+
+5. Puede concluir que la muestra **no es agua pura**, sino una mezcla (probablemente agua con alguna sustancia disuelta). Las dos pistas apuntan a lo mismo: una temperatura de fusión distinta de la esperada para la sustancia pura, y que esa temperatura no se mantenga constante mientras dura el cambio de estado, son señales típicas de que hay más de una sustancia presente.
+
+## Soluciones — 2. Homogéneas y heterogéneas
+
+6. Se llaman también **disoluciones**.
+
+7. Por ejemplo, el asfalto con gravilla visible y el hormigón de una acera, en el que se distinguen trozos de piedra dentro del cemento.
+
+8. El agua del grifo, con las sales disueltas y sin verse nada distinto, es **homogénea**. La limonada con pulpa flotando es **heterogénea**, porque se distinguen a simple vista los trocitos de pulpa separados del líquido.
+
+9. Su fallo es confundir "verse algo" con "distinguirse componentes distintos". Las burbujas son gas disuelto que escapa, pero el líquido que queda —agua, azúcar y otros ingredientes disueltos— tiene el mismo aspecto en todos sus puntos: es una mezcla homogénea, igual que lo sigue siendo mientras las burbujas suben.
+
+10. Bastaría con dejar reposar los dos vasos sin tocarlos: en el vaso con arena en suspensión, los granos acabarán depositándose en el fondo y quedará agua transparente arriba, porque es una mezcla heterogénea; en el vaso con azúcar disuelto no aparecerá ningún poso, por muchas horas que pase, porque es una disolución homogénea.
+
+## Soluciones — 3. Disoluciones: soluto y disolvente
+
+11. El **disolvente** es el café, ya que está en mayor cantidad y es el líquido en el que se reparte la leche.
+
+12. La masa de la disolución es la suma de soluto y disolvente: $35 + 265 = 300$ g.
+
+13. Sí. En algunas aleaciones el componente que hace de "soluto" puede superar en cantidad al que hace de disolvente; por ejemplo, ciertas monedas están hechas mayoritariamente de un metal distinto al que da nombre a la aleación, aunque en el caso general del curso el soluto suele estar en menor proporción.
+
+14. La masa no cambia porque el gas que se desprende sigue estando dentro del recipiente tapado: no ha salido al exterior, solo ha pasado de estar disuelto o combinado a estar en forma de burbujas. Como no ha entrado ni salido materia del sistema cerrado, la masa total se conserva, aunque el aspecto de lo que hay dentro haya cambiado.
+
+15. El **soluto** es el tinte (está en menor cantidad y es lo que se disuelve) y el **disolvente** es el agua (está en mayor cantidad y es lo que disuelve).
+
+## Soluciones — 4. La concentración
+
+16. $c = 60 : 3 = 20$ g/L.
+
+17. $c = 84 : 6 = 14$ g/L.
+
+18. $m = c \cdot V = 25 \cdot 3 = 75$ g.
+
+19. La masa de la disolución es $18 + 182 = 200$ g. El porcentaje: $\% = (18 : 200) \cdot 100 = 9\ \%$.
+
+20. $\% = (40 : 250) \cdot 100 = 16\ \%$.
+
+21. $c = 800 : 4\,000 = 0{,}2$ g/L.
+
+## Soluciones — 5. Cómo separar una mezcla
+
+22. **Filtración**: el corcho no se disuelve en el agua, así que un filtro lo retendría mientras el agua pasa.
+
+23. Ninguno de los métodos sencillos vale, porque la acetona y el agua se mezclan entre sí formando una disolución de dos líquidos: haría falta **destilación**, apoyándose en que hierven a temperaturas distintas para separarlos calentando la mezcla.
+
+24. Porque la decantación separa sustancias que no están mezcladas a nivel de partículas —como dos líquidos que no se disuelven entre sí, o un sólido en suspensión que se puede posar—. La sal disuelta en agua forma una disolución homogénea: sus partículas están repartidas por todo el líquido y no se separan por gravedad, así que la decantación no tiene nada que separar.
+
+25. **Decantación**: al ser dos líquidos que no se mezclan y quedarse en capas distintas por su diferencia de densidad, basta con dejar salir primero el de abajo y cerrar antes de que llegue el de arriba.
+
+26. Primero se separaría el hierro con un imán mediante **imantación**, ya que es el único componente magnético y así no interfiere en los pasos siguientes. Después se **filtraría** la mezcla de agua y arena, reteniendo la arena en el papel de filtro y dejando pasar el agua. Si se hiciera al revés —filtrando antes de imantar—, las limaduras de hierro quedarían mezcladas con la arena en el filtro y habría que volver a separarlas.
+
+## Soluciones — Reto final
+
+27. La masa total es $40 + 360 = 400$ g. El porcentaje en masa: $\% = (40 : 400) \cdot 100 = 10\ \%$. La disolución es **homogénea**, porque la sal, una vez disuelta, no se distingue del agua en ningún punto del recipiente.
+
+28. Primero se **decantaría** el aceite, dejándolo salir por arriba o separándolo con un embudo de decantación, ya que no se mezcla con el agua y forma una capa distinta. Con el agua y el azúcar disuelto que quedan, se aplicaría una **evaporación**, calentando hasta que el agua se vaporice y el azúcar quede sólido en el fondo del recipiente. El orden importa porque, si se evaporase primero sin quitar el aceite, ambos quedarían mezclados en el residuo final.
+
+29. La frase confunde los dos papeles: la sal es el **soluto**, la sustancia que se disuelve, no el disolvente. Añadir más sal no aumenta la cantidad de disolvente —que sigue siendo la misma cantidad de agua—, sino que aumenta la cantidad de soluto disuelto en ese disolvente, lo que en realidad hace subir la concentración de la disolución.

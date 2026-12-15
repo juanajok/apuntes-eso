@@ -1,0 +1,130 @@
+---
+title: "Solucionario — Coordenadas, gráficas y funciones"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 13
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/13-coordenadas-graficas-funciones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El plano cartesiano
+
+1. $(3,4)$ está en el primer cuadrante, $(-5,2)$ en el segundo,
+   $(-1,-4)$ en el tercero y $(6,-2)$ en el cuarto.
+
+2. Los tres puntos se sitúan contando primero en horizontal (abscisa) y
+   después en vertical (ordenada) desde el origen: $A$ tres a la derecha y
+   una arriba; $B$ dos a la izquierda y tres arriba; $C$ sobre el propio
+   eje vertical y cuatro hacia abajo.
+
+3. Todos esos puntos forman una recta vertical situada tres unidades a la
+   derecha del eje Y: son de la forma $(3, y)$, con cualquier valor de $y$.
+
+4. El cuarto vértice tiene que compartir abscisa con $B$ y ordenada con
+   $C$ para que los lados queden perpendiculares: es el punto $(2,5)$.
+
+## Soluciones — 2. Qué es una función
+
+5. La variable dependiente es la **altura de la planta**, porque su valor
+   cambia según el número de días, que es lo que se elige libremente.
+
+6. Respuesta abierta: por ejemplo, el gasto de combustible según los
+   kilómetros recorridos, o el precio de una entrada según la edad de la
+   persona.
+
+7. «A cada libro, su número de páginas» **sí** es función: cada libro
+   tiene un único número de páginas. «A cada número de páginas, los
+   libros que lo tienen» **no** lo es: puede haber varios libros distintos
+   con, por ejemplo, 300 páginas, así que a un mismo valor de partida le
+   corresponderían varios resultados.
+
+8. La variable independiente son los **kilómetros recorridos**, y la
+   dependiente son los **litros de gasolina consumidos**, porque el
+   consumo depende de la distancia recorrida y no al revés.
+
+## Soluciones — 3. Leer una gráfica
+
+9. La gráfica **decrece**, después es **constante** y vuelve a
+   **decrecer**. El primer tramo de bajada termina en un valor que ya no
+   vuelve a repetirse como máximo.
+
+10. La velocidad **crece** mientras el coche arranca, se mantiene
+    **constante** durante el tramo de velocidad fija, y **decrece** al
+    frenar. El **máximo** se alcanza durante todo el tramo constante,
+    justo antes de empezar a frenar.
+
+11. El nivel de agua **crece** mientras se llena la piscina, queda
+    **constante** mientras se mantiene llena, y **decrece** al vaciarla.
+
+12. No necesariamente. Puede tratarse de un horno que mantiene una
+    temperatura fija de cocción durante un tiempo prolongado (sigue
+    encendido, regulando el calor), o de un horno que ya se ha apagado y
+    se ha enfriado hasta la temperatura ambiente, quedándose ahí estable.
+    Sin más información en el eje vertical no se puede distinguir un caso
+    del otro.
+
+## Soluciones — 4. Tabla, gráfica y fórmula: tres caras de lo mismo
+
+13. Los valores son $0, 4, 8$ y $12$, correspondientes a $x = 0, 1, 2, 3$.
+
+14. Los valores son $5, 6, 7$ y $8$. Para $x=0$ el resultado ya es 5, así
+    que esa recta queda por encima del origen en vez de arrancar en él.
+
+15. $y = 7x$ y $y = 0{,}2x$ son proporcionales, porque ambas son de la
+    forma $y = kx$ y valen 0 cuando $x = 0$. $y = x + 3$ no lo es, porque
+    para $x = 0$ da $y = 3$.
+
+16. $y = 8x + 15$. No es proporcional, porque incluso alquilando 0 horas
+    ya se pagan los 15 € de instalación.
+
+17. Los valores son $-1, 1, 3$ y $5$. No es proporcional porque, para
+    $x = 0$, el resultado es $-1$ en vez de 0.
+
+18. Al pasar por el origen, la fórmula tiene la forma $y = kx$. Con el
+    punto $(5,20)$: $k = 20 : 5 = 4$, así que $y = 4x$. Para $x = 9$:
+    $y = 4 \cdot 9 = 36$.
+
+## Soluciones — 5. Gráficas que engañan
+
+19. Respuesta abierta: se trata de localizar una gráfica real y observar
+    en qué valor arranca su escala vertical, comparándolo con el valor
+    mínimo de los datos representados.
+
+20. Respuesta abierta: con la misma información, la versión que arranca
+    cerca del valor mínimo exagera visualmente las diferencias entre los
+    datos, mientras que la que arranca en cero las muestra en su
+    proporción real.
+
+21. El diámetro se dobla, pero la superficie de un círculo depende del
+    cuadrado del radio: al duplicar el radio, la superficie se multiplica
+    por $2^2 = 4$. Así que la moneda dibujada parece cuatro veces más
+    grande cuando en realidad el valor solo se ha duplicado.
+
+## Reto final
+
+22. Para $x = 7$: $y = 3 \cdot 7 = 21$, así que el punto es $(7,21)$. Si en
+    cambio la abscisa fuera $-7$, el punto sería $(-7,-21)$, que tiene las
+    dos coordenadas negativas y por tanto estaría en el **tercer
+    cuadrante**.
+
+23. El eje empieza en 8 000 en lugar de en 0, así que toda la altura del
+    gráfico queda reservada para representar solo el tramo entre 8 000 y
+    el valor máximo. Una diferencia real de 200 unidades sobre una cifra
+    de más de 8 000 —apenas un 2,5 %— ocupa entonces buena parte de esa
+    altura y da la impresión de un cambio mucho más grande del que
+    realmente hay.
+
+24. El **hambre** es la variable dependiente y el **tiempo transcurrido
+    desde la comida** es la variable independiente. La gráfica
+    **decrece** justo después de comer, se mantiene **constante** durante
+    un rato, y después vuelve a **crecer** poco a poco a medida que pasan
+    las horas.
+
+25. Aunque el ángulo del sector se mantenga igual, dibujar ese sector con
+    el doble de radio multiplica su superficie por cuatro, no por dos,
+    porque el área de un sector circular también depende del cuadrado del
+    radio. El dibujo sigue transmitiendo una exageración visual del dato,
+    igual que ocurre con cualquier figura que crece en dos dimensiones a
+    la vez.

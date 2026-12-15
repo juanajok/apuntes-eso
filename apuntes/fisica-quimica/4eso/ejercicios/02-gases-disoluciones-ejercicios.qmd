@@ -1,0 +1,82 @@
+---
+title: "Cuaderno de ejercicios — Gases y disoluciones"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/02-gases-disoluciones.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/02-gases-disoluciones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`02-gases-disoluciones-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. La ley de Avogadro
+
+1. ● Dos recipientes contienen gases distintos, a la misma presión y temperatura, pero tienen distinto volumen. ¿Pueden contener el mismo número de partículas? Razónalo.
+2. ● Un recipiente cerrado guarda cierta cantidad de un gas y su volumen es de 9 L. Se deja escapar gas hasta que solo queda un tercio de la cantidad inicial, sin variar la presión ni la temperatura. Determina el nuevo volumen.
+3. ●● En un mismo recinto, a idéntica presión y temperatura, se guardan por separado un gas ligero (hidrógeno) y uno pesado (dióxido de carbono), ambos ocupando idéntico volumen. Indica si ambos recipientes guardan igual número de partículas y si guardan igual masa de gas.
+4. ●●● A partir del resultado anterior, argumenta por qué, a pesar de tener el mismo número de partículas, el recipiente con dióxido de carbono resulta mucho más pesado que el que contiene hidrógeno.
+
+## 2. La ecuación general de los gases
+
+5. ● Un gas ocupa 3 L a 1 atm y 250 K. Se calienta hasta 500 K a volumen constante. Calcula la presión final.
+6. ●● Un gas ocupa 6 L a 2 atm y 300 K. Se comprime hasta 3 L y se calienta hasta 450 K. Calcula la presión final.
+7. ●● Un gas a 8 atm, 4 L y 400 K se expande hasta 8 L y se enfría hasta 300 K. Calcula la presión final.
+8. ●●● Una bombona rígida contiene gas a 20 atm y 27 °C. Se deja al sol y alcanza 87 °C sin poder cambiar de volumen. Calcula la nueva presión y argumenta por qué este tipo de recipientes debe incorporar un sistema que libere gas si la presión interior sube demasiado.
+
+## 3. Problemas combinados de gases
+
+9. ● Un globo sonda meteorológico ocupa 2 m³ en la superficie, a 1 atm. Sube hasta una altura donde la presión es 0,25 atm, sin que la temperatura cambie de forma apreciable. Calcula el volumen que alcanza.
+10. ●● Una jeringuilla cerrada contiene 12 mL de aire a 1 atm a nivel del mar. Se introduce en una cámara de presión donde la presión es 3 atm, a la misma temperatura. Calcula el nuevo volumen del aire.
+11. ●● Un dispositivo de buceo introduce 4 L de aire en una cámara flexible a una presión de 8 atm. Sin que cambie la temperatura, el conjunto asciende hasta una zona donde la presión ambiente es de 4 atm. Calcula el volumen que ocupa el aire en ese punto.
+12. ●●● Retoma el dispositivo del ejercicio anterior: si continúa ascendiendo hasta que la presión ambiente llega a 1 atm, calcula el volumen final del aire e indica cuántas veces se ha multiplicado respecto al volumen que tenía al principio.
+
+## 4. La concentración de una disolución, revisada
+
+13. ● Una disolución tiene 60 g de soluto en 400 mL. Calcula su concentración en g/L.
+14. ●● Una disolución tiene una densidad de 1,08 g/mL y una concentración del 15 % en masa. Calcula su concentración en g/L.
+15. ●● Una disolución de 350 g/L tiene una densidad de 1,25 g/mL. Calcula su concentración en % en masa.
+16. ●●● Una garrafa de amoniaco doméstico indica en la etiqueta «10 % en masa» y una densidad de 0,96 g/mL. Calcula cuántos gramos de amoniaco puro hay en una garrafa de 750 mL.
+
+## 5. Solubilidad: curvas y cristalización
+
+Usa esta tabla de solubilidad del sulfato de cobre en agua para los siguientes ejercicios:
+
+| Temperatura (°C) | Solubilidad del sulfato de cobre (g / 100 g agua) |
+|---|---|
+| 0 | 14 |
+| 20 | 20 |
+| 40 | 29 |
+| 60 | 40 |
+
+17. ● ¿Es saturada, insaturada o sobresaturada una disolución con 18 g de sulfato de cobre en 100 g de agua a 40 °C?
+18. ● ¿Y una con 40 g de sulfato de cobre en 100 g de agua a 60 °C?
+19. ●● Se disuelven 35 g de sulfato de cobre en 100 g de agua manteniendo la disolución a 60 °C. A continuación se deja enfriar hasta 40 °C. Indica, con ayuda de la tabla, si se produce cristalización y, si es así, calcula la masa que precipita.
+20. ●●● Se prepara una disolución saturada de sulfato de cobre con 250 g de agua a 60 °C. ¿Cuántos gramos de soluto contiene? ¿Cuántos gramos cristalizan al enfriar hasta 0 °C?
+
+## 6. Diluciones combinadas
+
+21. ● Se toman 60 mL de una disolución de 450 g/L y se llevan, añadiendo agua, hasta un volumen total de 360 mL. Halla la concentración final.
+22. ●● ¿Qué volumen de una disolución de 600 g/L hace falta para preparar 300 mL de una disolución de 150 g/L?
+23. ●● Se mezclan 150 mL de una disolución de 240 g/L con 350 mL de agua. Determina la concentración de la disolución resultante.
+24. ●●● Una disolución de 320 g/L se diluye, en un solo paso, hasta la cuarta parte de su concentración, partiendo de 40 mL. Calcula el volumen final de la disolución diluida y el volumen de agua que se ha añadido.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 4 y 6: se dispone de 200 mL de una disolución comercial de ácido sulfúrico con una concentración del 35 % en masa y una densidad de 1,26 g/mL. Se diluye añadiendo agua hasta completar 500 mL. Calcula la concentración final de la disolución diluida, expresada en g/L.
+26. ●●● Une lo aprendido en los apartados 1 y 2: un recipiente contiene gas a 2 atm, 4 L y 300 K. Se abre una válvula y escapa la mitad de las partículas de gas, mientras a la vez se calienta el recipiente hasta 450 K y se comprime hasta 3 L. Calcula la presión final, teniendo en cuenta que la cantidad de gas ha cambiado.

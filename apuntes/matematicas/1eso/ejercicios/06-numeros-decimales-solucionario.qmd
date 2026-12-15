@@ -1,0 +1,137 @@
+---
+title: "Solucionario — Los números decimales"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/06-numeros-decimales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué hay detrás de la coma
+
+1. En 7,53 el 5 está en las décimas y vale $\frac{5}{10}$. En 7,35 el 5 está
+   en las centésimas y vale $\frac{5}{100}$.
+
+2. $6{,}47 = 6 + \frac{4}{10} + \frac{7}{100}$: el 6 son unidades, el 4 son
+   décimas y el 7 son centésimas.
+
+3. $9{,}003$.
+
+4. En 4,8 hay **48 décimas** (contando también la parte entera como
+   décimas) y **480 centésimas**.
+
+5. Un decimal como 0,4 y su versión con un cero pegado, 0,40, representan
+   la misma cantidad, porque ese cero no crea ninguna posición nueva con
+   valor propio: sigue habiendo cuatro décimas y cero centésimas. En
+   cambio, pegar un cero a un entero sí multiplica su valor por diez,
+   porque desplaza cada cifra a una posición que vale diez veces más.
+
+## Soluciones — 2. De fracción a decimal
+
+6. $\frac{3}{5} = 3 : 5 = 0{,}6$. $\frac{9}{20} = 9 : 20 = 0{,}45$.
+
+7. $\frac{5}{9} = 0{,}555\ldots = 0{,}\widehat{5}$, **periódico puro**.
+   $\frac{11}{16} = 0{,}6875$, **exacto**.
+
+8. $\frac{7}{12} = 0{,}58333\ldots = 0{,}58\widehat{3}$, **periódico
+   mixto**: el 5 y el 8 no se repiten, y a partir de ahí se repite el 3.
+
+9. Sí. Por ejemplo, $\frac{1}{9} = 0{,}111\ldots = 0{,}\widehat{1}$: el
+   periodo está formado por una sola cifra, el 1.
+
+## Soluciones — 3. Cómo saberlo sin dividir
+
+10. La fracción $\frac{3}{50}$ no admite más simplificación. Descomponiendo
+    su denominador, $50 = 2 \cdot 5^2$, aparecen exclusivamente los primos
+    2 y 5, así que el decimal **sí sale exacto**: vale $0{,}06$.
+
+11. $\frac{7}{15}$ ya es irreducible y $15 = 3 \cdot 5$: aparece un 3, así
+    que **no** es exacto.
+
+12. Simplificando primero: $\text{m.c.d.}(8,20) = 4$, luego
+    $\frac{8}{20} = \frac{2}{5}$. El denominador de la irreducible es 5, y
+    no aparece ningún primo distinto de 2 o de 5, con lo que el resultado
+    es exacto: vale $0{,}4$.
+
+13. Los tres números, $10 = 2 \cdot 5$, $50 = 2 \cdot 5^2$ y
+    $200 = 2^3 \cdot 5^2$, están construidos únicamente con los primos 2 y
+    5. Cualquier fracción irreducible que tenga uno de ellos como
+    denominador cumplirá la condición de la regla, así que las tres darán
+    siempre decimal exacto.
+
+## Soluciones — 4. Comparar decimales
+
+14. Misma parte entera (5). En las décimas, 2 es mayor que 1, así que
+    $5{,}2 > 5{,}19$.
+
+15. Completando con un cero, $0{,}40$ frente a $0{,}04$: cuarenta
+    centésimas son más que cuatro, luego $0{,}4 > 0{,}04$.
+
+16. Alineando a milésimas: $3{,}600$, $3{,}580$, $3{,}602$ y $3{,}060$. El
+    orden de menor a mayor es $3{,}06 < 3{,}58 < 3{,}6 < 3{,}602$.
+
+17. Por ejemplo, $0{,}65$, que está claramente entre las dos décimas 6 y
+    7.
+
+18. No tiene razón. Entre 0,6 y 0,7 caben los nueve decimales de una sola
+    cifra nueva (0,61 a 0,69), pero también todos los que se pueden formar
+    añadiendo más cifras, como 0,615, 0,6001 o 0,69999. Como siempre se
+    puede añadir una cifra más y obtener un número distinto que sigue
+    estando en ese intervalo, la cantidad de decimales posibles no tiene
+    fin.
+
+## Soluciones — 5. Operar con decimales
+
+19. $8{,}30 + 15{,}62 = 23{,}92$.
+
+20. $30{,}00 - 12{,}45 = 17{,}55$.
+
+21. Sin comas: $35 \cdot 6 = 210$. Sumando las cifras decimales que tenía
+    cada factor (dos en el primero, una en el segundo) salen tres en total
+    para colocar: $0{,}210 = 0{,}21$.
+
+22. Corriendo la coma un lugar en los dos números: $63 : 21 = 3$.
+
+23. Redondeando cada factor a un decimal, $9{,}8 \approx 10$ y
+    $5{,}1 \approx 5$, así que el resultado debería rondar $50$. El cálculo
+    exacto: sin comas, $98 \cdot 51 = 4\,998$; cada factor aportaba una
+    cifra decimal, así que hay que separar dos en total, y queda
+    $9{,}8 \cdot 5{,}1 = 49{,}98$, muy cerca de la estimación.
+
+## Soluciones — 6. Redondear: decidir cuánta precisión hace falta
+
+24. Miro la centésima, que es 7, y como es 5 o más, subo la décima:
+    $5{,}372 \approx 5{,}4$.
+
+25. Truncando simplemente corto en la décima sin mirar nada más:
+    $5{,}3$. Frente al redondeo anterior, $5{,}4$, el truncamiento se queda
+    más lejos del valor real, porque ignora que la cifra siguiente ya
+    empujaba hacia arriba.
+
+26. Miro la milésima, que es 8, y subo la centésima: $0{,}0781 \approx
+    0{,}08$.
+
+27. $2{,}85 : 0{,}75 = 3{,}8$. El kilo cuesta **3,80 €**.
+
+28. $170 : 45 = 3{,}77\ldots$. Con 3 autocares solo hay 135 plazas, que no
+    llegan a las 170 personas, así que hace falta un cuarto autocar aunque
+    vaya con plazas libres. La respuesta no puede ser el número decimal ni
+    su parte entera sola, porque no se puede repartir gente en autocares
+    fraccionarios: hacen falta **4 autocares**.
+
+## Reto final
+
+29. Simplificando, $\text{m.c.d.}(9,60) = 3$, luego $\frac{9}{60} =
+    \frac{3}{20}$. El denominador 20 solo tiene doses y cincos, así que la
+    predicción es que sale exacto. Comprobando con la división:
+    $9 : 60 = 0{,}15$, que en efecto es exacto.
+
+30. $12{,}50 - 3{,}75 = 8{,}75$. Alineando los tres valores a centésimas,
+    $8{,}75$, $8{,}70$ y $8{,}68$, el orden de menor a mayor queda
+    $8{,}68 < 8{,}7 < 8{,}75$.
+
+31. Para redondear a las décimas hay que consultar la cifra de las
+    centésimas, que en $23{,}467$ es el 6. Como es 5 o más, la décima sube
+    de 4 a 5, y el resultado es $23{,}5$ mm.

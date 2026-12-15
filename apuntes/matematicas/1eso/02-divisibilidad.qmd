@@ -1,0 +1,461 @@
+---
+title: "Divisibilidad"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 2
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Factores, múltiplos y divisores. Criterios de divisibilidad. Números primos
+  y compuestos. Factorización en números primos. Máximo común divisor y mínimo
+  común múltiplo.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "El apartado de m.c.d. y m.c.m. no da una regla que memorizar, sino una pregunta que decide cuál de los dos toca: si el problema reparte o si el problema repite."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Los criterios de divisibilidad se presentan como reglas que se comprueban sobre casos y se justifican, no como una lista que se aprende de memoria."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "La factorización en primos se usa después como herramienta común para el m.c.d. y el m.c.m., y reaparece al simplificar fracciones en el tema 5."
+objetivos:
+  - "Distinguir múltiplos y divisores de un número y justificar la relación entre ambos"
+  - "Aplicar los criterios de divisibilidad por 2, 3, 4, 5, 6, 9, 10 y 11 sin efectuar la división"
+  - "Descomponer un número en factores primos"
+  - "Calcular el máximo común divisor y el mínimo común múltiplo de dos o tres números"
+  - "Decidir, ante un problema cotidiano, si requiere m.c.d. o m.c.m."
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 02 DIVISIBILIDAD.pdf"
+    autoria: "Fernanda Ramos (rev. Sergio Hernández, Milagros Latasa, Nieves Zuasti)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Distinguir múltiplos y divisores de un número y justificar la relación entre ambos"
+    actividades: "Apartado 1 (Múltiplos y divisores), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Aplicar los criterios de divisibilidad por 2, 3, 4, 5, 6, 9, 10 y 11 sin efectuar la división"
+    actividades: "Apartado 2 (Criterios de divisibilidad), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Descomponer un número en factores primos"
+    actividades: "Apartado 3 (Números primos y factorización), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular el máximo común divisor y el mínimo común múltiplo de dos o tres números"
+    actividades: "Apartado 4 (Máximo común divisor y mínimo común múltiplo), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Decidir, ante un problema cotidiano, si requiere m.c.d. o m.c.m."
+    actividades: "Apartado 4 (Máximo común divisor y mínimo común múltiplo), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La pantalla del vestíbulo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Sentido** | Numérico |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Multiplicar y dividir números naturales; tablas de multiplicar |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** múltiplos y divisores de un número y justificar la relación entre ambos.
+2. **Aplicar** los criterios de divisibilidad por 2, 3, 4, 5, 6, 9, 10 y 11 sin hacer la división.
+3. **Descomponer** un número en factores primos.
+4. **Calcular** el máximo común divisor y el mínimo común múltiplo de dos o tres números.
+5. **Decidir**, ante un problema cotidiano, si hay que usar m.c.d. o m.c.m.
+
+## ¿Qué necesitas recordar?
+
+Antes de empezar, comprueba que dominas esto. Resuélvelo y mira las respuestas.
+
+1. Calcula $7 \cdot 8$ y $9 \cdot 6$.
+2. Haz la división $84 : 7$. ¿Cuánto vale el resto?
+3. Haz la división $85 : 7$. ¿Cuánto vale el resto?
+4. ¿Qué quiere decir que una división sea **exacta**?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $7 \cdot 8 = 56$ y $9 \cdot 6 = 54$.
+2. $84 : 7 = 12$, resto $0$.
+3. $85 : 7 = 12$, resto $1$.
+4. Que no sobra nada al repartir: el resto vale $0$.
+
+Si has fallado la 2 o la 3, repasa la división antes de seguir. Todo el tema se
+apoya en ella.
+:::
+
+## La pantalla del vestíbulo
+
+En el vestíbulo de tu instituto hay una pantalla que va rotando tres avisos: el
+menú del comedor aparece cada 8 segundos, los horarios de la biblioteca cada 12
+y las actividades extraescolares cada 20.
+
+A primera hora de la mañana los tres se muestran a la vez durante un instante.
+
+**¿Cuánto tardarán en volver a coincidir los tres?**
+
+Puedes ir apuntando segundo a segundo cuándo sale cada uno hasta que los tres
+caigan juntos. Funciona, pero es lento y a la que te despistas te lo saltas. Al
+final del tema resolverás esto en tres renglones. Para conseguirlo hay que
+aprender a mirar la tabla de multiplicar del revés.
+
+## 1. Múltiplos y divisores
+
+Cuando una división $a : b$ sale exacta —cuando no sobra nada— decimos que $a$
+es **múltiplo** de $b$, y también que $b$ es **divisor** de $a$.
+
+Fíjate en que son dos formas de contar lo mismo. La división $30 : 6 = 5$ no
+deja resto, así que 30 es múltiplo de 6 *y* 6 es divisor de 30. Cambia el punto
+de vista, no el hecho.
+
+::: {.callout-note title="Vocabulario"}
+- **Múltiplo** de $b$: lo que sale de multiplicar $b$ por un número natural.
+- **Divisor** de $a$: un número que cabe en $a$ un número exacto de veces.
+:::
+
+### Ejemplo resuelto
+
+*¿Es 45 múltiplo de 9?*
+
+Dividimos: $45 : 9 = 5$ y no sobra nada. Como la división es exacta, **45 es
+múltiplo de 9** y, a la vez, **9 es divisor de 45**.
+
+Hay un atajo para verlo: $45 = 9 \cdot 5$. Siempre que consigas escribir un
+número como producto de otros dos, ya tienes dos divisores suyos servidos.
+
+### Ejemplo a medias
+
+*Escribe los cinco primeros múltiplos de 6.*
+
+Basta con multiplicar 6 por 1, 2, 3, 4 y 5:
+
+$$6 \cdot 1 = 6 \qquad 6 \cdot 2 = 12 \qquad 6 \cdot 3 = \underline{\phantom{18}} \qquad 6 \cdot 4 = \underline{\phantom{24}} \qquad 6 \cdot 5 = \underline{\phantom{30}}$$
+
+Completa los tres huecos. Y observa una diferencia importante: la lista de
+múltiplos **no termina nunca**, porque siempre puedes multiplicar por el número
+siguiente.
+
+::: {.callout-warning title="Error frecuente"}
+Intercambiar las dos palabras. Para no liarte, quédate con los tamaños: los
+múltiplos son **iguales o mayores** que el número (los de 6 son 6, 12, 18, 24…
+y siguen para siempre); los divisores son **iguales o menores** (los de 6 son
+1, 2, 3 y 6, y se acaban enseguida). Si te sale un "divisor" más grande que el
+número, has confundido los términos.
+:::
+
+### Ejercicios
+
+1. ● Escribe los seis primeros múltiplos de 4.
+2. ● ¿Es 32 múltiplo de 8? Justifícalo con la división.
+3. ●● Escribe **todos** los divisores de 20. Ve probando a dividir entre 1, 2, 3… y quédate con los que no dejan resto.
+4. ●●● Un número tiene solo dos divisores. ¿Qué puedes afirmar de él? Pon dos ejemplos.
+
+## 2. Criterios de divisibilidad
+
+Siempre puedes averiguar si un número es divisible por otro dividiendo. Pero con
+números grandes eso cuesta y se presta a fallos. Los **criterios de
+divisibilidad** te dan la respuesta con solo mirar el número.
+
+| Divisible por | Cómo saberlo | Ejemplo |
+|---|---|---|
+| **2** | Acaba en cifra par (incluido el 0) | 346 |
+| **3** | Suma sus cifras: el total es múltiplo de 3 | 231 → $2+3+1=6$ |
+| **4** | Sus dos últimas cifras forman múltiplo de 4 | 3 628 → 28 |
+| **5** | Acaba en 5 o en 0 | 4 875 |
+| **6** | Cumple a la vez el criterio del 2 y el del 3 | 7 332 |
+| **9** | Suma sus cifras: el total es múltiplo de 9 | 3 852 → $3+8+5+2=18$ |
+| **10** | Acaba en 0 | 4 590 |
+| **11** | Suma las cifras que ocupan lugar impar, súmalas por separado las de lugar par y resta: sale 0 o múltiplo de 11 | 4 235 |
+
+### Ejemplo resuelto
+
+*¿Es 3 852 divisible por 9?*
+
+Sumamos las cifras: $3 + 8 + 5 + 2 = 18$.
+
+Y ahora la pregunta: ¿es 18 múltiplo de 9? Sí, porque $18 = 9 \cdot 2$.
+Conclusión: **3 852 sí es divisible por 9**, y no hemos dividido nada.
+
+Cuando el total te sale grande y aún dudas, aplica el criterio otra vez sobre
+ese resultado. Con 78 596: $7+8+5+9+6 = 35$, y $3+5 = 8$. El 8 no es múltiplo ni
+de 3 ni de 9, así que 78 596 tampoco lo es.
+
+### Ejemplo a medias
+
+*¿Es 4 235 divisible por 11?*
+
+Numera las cifras empezando por la derecha: 5 (1.ª), 3 (2.ª), 2 (3.ª), 4 (4.ª).
+
+- Lugares impares: $5 + 2 = 7$
+- Lugares pares: $3 + 4 = \underline{\phantom{7}}$
+- Ahora resta: $7 - \underline{\phantom{7}} = \underline{\phantom{0}}$
+
+Si te da 0 o un múltiplo de 11, el número es divisible por 11. Acaba la cuenta y
+decide.
+
+::: {.callout-warning title="Error frecuente"}
+Usar el truco del 3 para el 4. No vale: sumar las cifras no dice nada sobre el
+4. Mira 3 826: sus cifras suman 19, dato que aquí sobra. Lo que hay que mirar
+son las dos últimas, 26, y como 26 no es múltiplo de 4, tampoco lo es 3 826.
+:::
+
+::: {.callout-caution title="Recuperación: repaso de la sección 1"}
+Sin volver atrás: ¿el 12 es múltiplo o divisor de 4? ¿Y de 24? Escribe el porqué
+en una frase antes de seguir.
+:::
+
+### Ejercicios
+
+1. ● De los números 120, 315, 542 y 909, ¿cuáles son divisibles por 2?
+2. ● ¿Cuáles de esos mismos son divisibles por 5?
+3. ●● Comprueba si 1 476 es divisible por 3, por 4 y por 9. Di qué criterio usas en cada caso.
+4. ●● Encuentra una cifra para el hueco de $23\underline{\phantom{0}}$ que lo haga divisible por 3. ¿Hay una sola posibilidad?
+5. ●●● Explica por qué todo número divisible por 9 lo es también por 3, pero no al contrario. Apoya tu explicación en un ejemplo.
+
+## 3. Números primos y factorización
+
+Hay números que solo se pueden dividir de una forma aburrida: entre 1 y entre
+ellos mismos. Nada más cabe en ellos. A esos los llamamos **primos**. Al resto,
+que admiten más divisores, los llamamos **compuestos**.
+
+El 1 se queda fuera de las dos categorías, porque solo tiene un divisor.
+
+Los primos más pequeños son: 2, 3, 5, 7, 11, 13, 17 y 19.
+
+::: {.callout-tip title="Recuerda"}
+El 2 es el único primo par, y no es casualidad: cualquier otro número par ya
+tiene tres divisores por lo menos, porque además del 1 y de sí mismo se puede
+dividir entre 2.
+:::
+
+**Factorizar** un número es escribirlo como una multiplicación de primos.
+Cualquier número compuesto se puede factorizar, y siempre sale la misma
+descomposición: no hay dos maneras distintas de hacerlo.
+
+### Ejemplo resuelto
+
+*Factoriza 360.*
+
+Dividimos una y otra vez entre el primo más pequeño que quepa, hasta llegar a 1:
+
+| | |
+|---:|:---|
+| 360 | 2 |
+| 180 | 2 |
+| 90 | 2 |
+| 45 | 3 |
+| 15 | 3 |
+| 5 | 5 |
+| 1 | |
+
+La columna de la derecha es la respuesta:
+
+$$360 = 2^3 \cdot 3^2 \cdot 5$$
+
+¿Por qué probamos primero con el 2? Por orden. Si vas siempre al primo más
+pequeño que quepa, tienes la garantía de no dejarte ninguno por el camino.
+
+### Ejemplo a medias
+
+*Factoriza 84.*
+
+| | |
+|---:|:---|
+| 84 | 2 |
+| 42 | 2 |
+| 21 | $\underline{\phantom{3}}$ |
+| 7 | $\underline{\phantom{7}}$ |
+| 1 | |
+
+Rellena la columna de la derecha y escribe el resultado usando potencias.
+
+::: {.callout-warning title="Error frecuente"}
+Parar antes de tiempo y dar por buena una respuesta como $360 = 8 \cdot 45$. Ni
+el 8 ni el 45 son primos, así que la descomposición se ha quedado a mitad. Solo
+has terminado cuando **todos** los factores que te quedan son primos.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuáles de estos son primos: 15, 17, 21, 29?
+2. ● Factoriza 30.
+3. ●● Factoriza 200 y escribe el resultado con potencias.
+4. ●● De un número sabemos que su descomposición es $2^2 \cdot 5$. ¿Qué número es?
+5. ●●● ¿Podría un número admitir dos descomposiciones en primos distintas? Razónalo.
+
+## 4. Máximo común divisor y mínimo común múltiplo
+
+Dos números comparten divisores. El **máximo común divisor** (m.c.d.) es el más
+grande de esos divisores compartidos.
+
+También comparten múltiplos, infinitos. El **mínimo común múltiplo** (m.c.m.) es
+el más pequeño de todos ellos.
+
+Una vez factorizados los números, calcular cualquiera de los dos es cuestión de
+elegir bien los factores:
+
+| Para el… | Te quedas con… |
+|---|---|
+| **m.c.d.** | los factores que estén **en todos**, cada uno con el exponente más **bajo** |
+| **m.c.m.** | **todos** los factores que aparezcan, cada uno con el exponente más **alto** |
+
+### Ejemplo resuelto
+
+*Calcula el m.c.d. y el m.c.m. de 16, 24 y 40.*
+
+**Paso 1.** Factorizamos los tres:
+
+$$16 = 2^4 \qquad 24 = 2^3 \cdot 3 \qquad 40 = 2^3 \cdot 5$$
+
+**Paso 2 (m.c.d.).** ¿Qué factor está en los tres a la vez? Solo el 2. Nos
+quedamos con su exponente más bajo, que es 3:
+
+$$\text{m.c.d.}(16, 24, 40) = 2^3 = 8$$
+
+**Paso 3 (m.c.m.).** Ahora recogemos todos los factores que aparecen en alguno
+—el 2, el 3 y el 5— cada uno con su exponente más alto:
+
+$$\text{m.c.m.}(16, 24, 40) = 2^4 \cdot 3 \cdot 5 = 240$$
+
+**Comprobemos:** el 8 divide a 16, a 24 y a 40, luego es divisor común. Y 240 es
+múltiplo de los tres, porque $240:16=15$, $240:24=10$ y $240:40=6$. Encaja.
+
+### Ejemplo a medias
+
+*Calcula el m.c.d. y el m.c.m. de 12 y 18.*
+
+$$12 = 2^2 \cdot 3 \qquad 18 = 2 \cdot 3^2$$
+
+- Están en los dos el 2 y el 3. Con el exponente más bajo: $2^1 \cdot 3^1 = \underline{\phantom{6}}$
+- Todos los factores, con el exponente más alto: $2^2 \cdot 3^2 = \underline{\phantom{36}}$
+
+### ¿Cuál de los dos me piden?
+
+Esta es la parte que de verdad se evalúa, y la que más cuesta. Lo difícil no es
+calcularlos, sino saber cuál toca:
+
+| Si el enunciado… | Necesitas |
+|---|---|
+| **Reparte, corta o agrupa** en partes iguales lo más grandes posible | **m.c.d.** |
+| Pregunta **cuándo vuelven a juntarse** cosas que se repiten cada cierto tiempo | **m.c.m.** |
+
+Un truco de comprobación: si la respuesta debe salir **más pequeña** que los
+datos, es m.c.d.; si debe salir **más grande**, es m.c.m.
+
+### La pantalla del vestíbulo, resuelta
+
+Los avisos salen cada 8, 12 y 20 segundos, y queremos saber cuándo vuelven a
+juntarse: eso es un m.c.m.
+
+$$8 = 2^3 \qquad 12 = 2^2 \cdot 3 \qquad 20 = 2^2 \cdot 5$$
+$$\text{m.c.m.}(8, 12, 20) = 2^3 \cdot 3 \cdot 5 = 120$$
+
+**Coincidirán de nuevo a los 120 segundos, es decir, cada dos minutos.** Tres
+renglones, como te prometimos.
+
+::: {.callout-warning title="Error frecuente"}
+Resolver el m.c.m. multiplicando los datos sin más: $8 \cdot 12 \cdot 20 = 1920$.
+Es verdad que 1 920 es múltiplo de los tres, pero nos piden el **más pequeño**, y
+120 también sirve. Multiplicar solo funciona si los números no comparten ningún
+factor.
+:::
+
+::: {.callout-caution title="Recuperación: repaso de las secciones 2 y 3"}
+Sin mirar atrás: ¿522 es divisible por 9? ¿Y 522 es primo o compuesto?
+:::
+
+### Ejercicios
+
+1. ● Calcula m.c.d.(8, 12).
+2. ● Calcula m.c.m.(6, 9).
+3. ●● Calcula el m.c.d. y el m.c.m. de 45 y 60.
+4. ●● Tienes dos cuerdas, una de 24 m y otra de 36 m. Quieres cortarlas en trozos iguales, lo más largos posible y sin desperdiciar nada. ¿Cuánto medirá cada trozo? ¿Es m.c.d. o m.c.m.?
+5. ●●● Dos líneas de autobús salen juntas de la estación a las 8:00. Una pasa cada 15 minutos y la otra cada 25. ¿A qué hora volverán a salir a la vez?
+
+## Resumen visual
+
+```
+                        DIVISIBILIDAD
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+   MÚLTIPLOS             CRITERIOS              DIVISORES
+   a : b exacta       (2,3,4,5,6,9,10,11)      a : b exacta
+   no se acaban        atajo sin dividir        son unos pocos
+        │                                            │
+        └──────────────► FACTORIZACIÓN ◄─────────────┘
+                   (multiplicación de primos, única)
+                              │
+                ┌─────────────┴─────────────┐
+              m.c.d.                      m.c.m.
+      los de todos, exp. bajo        todos, exp. alto
+       repartir / cortar            volver a juntarse
+       (sale más pequeño)            (sale más grande)
+```
+
+### Lo esencial en 5 líneas
+
+1. Si $a : b$ no deja resto, $a$ es múltiplo de $b$ y $b$ es divisor de $a$.
+2. Los criterios permiten decidir si un número es divisible por otro sin dividir.
+3. Primo es el que solo admite dos divisores: el 1 y él mismo.
+4. Factorizar es escribirlo como multiplicación de primos, y solo hay una manera.
+5. m.c.d.: los factores de todos con exponente bajo (repartir). m.c.m.: todos los factores con exponente alto (coincidir).
+
+## Autoevaluación
+
+1. ¿Cuáles de estos números son múltiplos de 7: 21, 27, 42, 50?
+2. Escribe todos los divisores de 18.
+3. ¿Es 4 528 divisible por 4? Di qué criterio aplicas.
+4. ¿Es 1 233 divisible por 9? Di qué criterio aplicas.
+5. Verdadero o falso, y justifícalo: "todos los números primos son impares".
+6. Factoriza 126.
+7. Calcula m.c.d.(30, 42).
+8. Calcula m.c.m.(8, 12).
+9. **Encuentra el error.** Un compañero resuelve el m.c.m. de 10 y 15 así: *"$10 = 2 \cdot 5$ y $15 = 3 \cdot 5$. Lo único que se repite es el 5, o sea que el m.c.m. es 5."* ¿Dónde se ha equivocado? Corrígelo.
+10. Para una fiesta hay 24 bocadillos y 36 refrescos. Se quieren preparar bolsas idénticas, todas las que se pueda y sin que sobre nada. ¿Cuántas bolsas salen y qué lleva cada una?
+
+::: {.callout-tip title="¿Cómo lo llevas?"}
+Repasa los objetivos del principio del tema y marca cada uno con sinceridad:
+
+- **Sé hacerlo solo** — lo resuelvo sin consultar nada.
+- **Necesito el ejemplo delante** — me sé el procedimiento, pero no me sale solo.
+- **Necesito repasar la sección** — me pierdo por el camino.
+
+Empieza repasando por los de la tercera categoría.
+:::
+
+## Soluciones
+
+1. 21 y 42, porque $21 = 7 \cdot 3$ y $42 = 7 \cdot 6$. Con 27 y 50 la división deja resto.
+2. 1, 2, 3, 6, 9 y 18.
+3. Sí. Criterio del 4: sus dos últimas cifras forman 28, y $28 = 4 \cdot 7$.
+4. Sí. Criterio del 9: $1 + 2 + 3 + 3 = 9$, que es múltiplo de 9.
+5. **Falso.** El 2 es primo y es par. Además es el único, porque cualquier otro número par admite al 2 como divisor aparte del 1 y de sí mismo, así que llega a tres divisores.
+6. $126 = 2 \cdot 3^2 \cdot 7$. Paso a paso: $126:2=63$, $63:3=21$, $21:3=7$ y $7:7=1$.
+7. $30 = 2 \cdot 3 \cdot 5$ y $42 = 2 \cdot 3 \cdot 7$. Los que están en ambos, con exponente bajo: $2 \cdot 3 = \mathbf{6}$.
+8. $8 = 2^3$ y $12 = 2^2 \cdot 3$. Todos los factores con exponente alto: $2^3 \cdot 3 = \mathbf{24}$.
+9. Ha aplicado la regla del **m.c.d.**, quedándose solo con lo repetido, cuando le pedían el m.c.m. Para el m.c.m. hay que recoger todos los factores con su exponente más alto: $2 \cdot 3 \cdot 5 = \mathbf{30}$. Y se comprueba: 30 es múltiplo de 10 y de 15, y ninguno menor lo es.
+10. Hay que repartir en grupos iguales lo más grandes posible, así que es **m.c.d.** Como $24 = 2^3 \cdot 3$ y $36 = 2^2 \cdot 3^2$, tomamos $2^2 \cdot 3 = 12$. Salen **12 bolsas**, con $24:12 = 2$ bocadillos y $36:12 = 3$ refrescos cada una.
+
+## Para ampliar
+
+- **La criba de Eratóstenes**: un método de hace más de 2 000 años para cazar todos los primos hasta un número dado. Búscalo y aplícalo sobre una cuadrícula del 1 al 100.
+- **Apuntes Marea Verde**, *Matemáticas 1º de ESO*, capítulo 2 (CC BY-NC-SA): otra explicación del mismo tema, con ejercicios adicionales y una parte histórica sobre los sistemas de numeración.
+
+---
+
+::: {.callout-note appearance="minimal"}
+Apunte de elaboración propia, publicado bajo **CC BY-SA 4.0**. Las fuentes
+citadas se han consultado como referencia de alcance y nivel; su texto no se
+reproduce.
+:::

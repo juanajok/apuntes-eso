@@ -1,0 +1,276 @@
+---
+title: "Probabilidad condicionada y números combinatorios"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 16
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Planificación y realización de experiencias compuestas para estudiar el
+  comportamiento de fenómenos de azar. Sucesos dependientes e
+  independientes. Tablas de contingencia y diagramas de árbol para la
+  asignación de probabilidades. Probabilidad condicionada. Números
+  combinatorios: variaciones, permutaciones y combinaciones.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+    donde: "Apartado 1: investigar y comprobar, contando casos, si se cumple la conjetura $P(A\\cap B)=P(A)\\cdot P(B)$ para decidir si dos sucesos son independientes."
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+    donde: "Apartado 2: elegir entre una tabla de contingencia o un diagrama de árbol para calcular una probabilidad condicionada, según los datos disponibles."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+    donde: "Apartado 3: usar números combinatorios para contar de cuántas formas se puede elegir un comité o un boleto de lotería, conectando la combinatoria con situaciones reales de selección."
+objetivos:
+  - "Determinar si dos sucesos son dependientes o independientes, comprobando si $P(A\\cap B)=P(A)\\cdot P(B)$"
+  - "Calcular probabilidades condicionadas con tablas de contingencia o diagramas de árbol de experimentos sin reposición"
+  - "Calcular números combinatorios $\\binom{n}{k}$ y aplicarlos a problemas de selección sin importar el orden"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/16_Probabilidad_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la probabilidad condicionada y los sucesos dependientes e independientes en 4º ESO B. Se comprobó que los diagramas de árbol para experimentos compuestos con reposición, el principio de conteo, y las variaciones, permutaciones y combinaciones sin repetición ya se cubrieron en profundidad en 3º de ESO (tema 13), y que las tablas de contingencia y el álgebra de conjuntos aplicada a sucesos se trabajaron de forma equivalente en la opción A (no compartida por el alumnado de B); por eso este apunte no repite esos contenidos y se centra en lo genuinamente nuevo para el alumnado de B: los sucesos dependientes e independientes, la probabilidad condicionada (incluyendo diagramas de árbol sin reposición, donde las ramas cambian según lo ya ocurrido), y la notación formal del número combinatorio $\\binom{n}{k}$ para las combinaciones ya conocidas. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/15_Combinatoria_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la notación de número combinatorio $\\binom{n}{k}$ en 4º ESO B. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Determinar si dos sucesos son dependientes o independientes, comprobando si $P(A\\cap B)=P(A)\\cdot P(B)$"
+    actividades: "Apartado 1 (Sucesos dependientes e independientes), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Calcular probabilidades condicionadas con tablas de contingencia o diagramas de árbol de experimentos sin reposición"
+    actividades: "Apartado 2 (Probabilidad condicionada), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular números combinatorios $\\binom{n}{k}$ y aplicarlos a problemas de selección sin importar el orden"
+    actividades: "Apartado 3 (Números combinatorios), ejemplo resuelto y ejercicios"
+    criterio: "6.1"
+dua:
+  representacion: "El apartado 2 presenta la misma probabilidad condicionada calculada de dos formas (tabla de contingencia y diagrama de árbol), para que quien prefiera un formato tabular o uno gráfico disponga de una vía de cálculo adaptada a su forma de procesar la información."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 3 conecta explícitamente el número combinatorio con las combinaciones ya estudiadas en 3º de ESO, y lo aplica a un contexto real (la lotería), para que la nueva notación no se perciba como un concepto aislado sino como una forma más compacta de escribir algo ya conocido."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | E · Estadística y probabilidad |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Regla de Laplace, diagramas de árbol, principio de conteo, variaciones, permutaciones y combinaciones sin repetición (3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Determinar** si dos sucesos son dependientes o independientes.
+2. **Calcular** probabilidades condicionadas.
+3. **Calcular** números combinatorios.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $5!$ (factorial, 3º ESO).
+2. En una bolsa con $5$ bolas, ¿de cuántas formas se puede elegir $1$?
+3. Calcula el número de formas de ordenar $3$ letras distintas (permutaciones, 3º ESO).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $5!=5\cdot4\cdot3\cdot2\cdot1=120$.
+2. De $5$ formas (cualquiera de las $5$ bolas).
+3. $3!=3\cdot2\cdot1=6$ formas.
+
+El factorial va a ser la herramienta clave del tercer apartado de este
+tema.
+:::
+
+## Cuando un suceso cambia la probabilidad de otro
+
+Cuando extraes dos cartas de una baraja sin devolver la primera, la
+probabilidad de la segunda extracción **depende** de lo que salió en la
+primera. Este tema estudia cómo calcular probabilidades en situaciones
+así, y añade una forma más compacta de contar las combinaciones que ya
+conoces.
+
+## 1. Sucesos dependientes e independientes
+
+::: {.callout-note title="Vocabulario"}
+Dos sucesos $A$ y $B$ son **independientes** si que ocurra uno no
+cambia la probabilidad del otro: $P(A\cap B)=P(A)\cdot P(B)$. Si esta
+igualdad no se cumple, los sucesos son **dependientes**.
+:::
+
+### Ejemplo resuelto
+
+*Se lanza una moneda y un dado. $A$="sale cara" (moneda), $B$="sale un 6" (dado). Comprueba si son independientes.*
+
+$$P(A)=\frac{1}{2} \qquad P(B)=\frac{1}{6}$$
+
+Contando directamente: de los $12$ resultados posibles (cara/cruz
+combinado con $1$ a $6$), solo uno es "cara y 6":
+
+$$P(A\cap B)=\frac{1}{12}$$
+
+Compruebo la igualdad:
+
+$$P(A)\cdot P(B)=\frac{1}{2}\cdot\frac{1}{6}=\frac{1}{12}=P(A\cap B)$$
+
+Se cumple la igualdad: **son independientes**.
+
+### Ejercicios
+
+1. ● Se lanzan dos dados. $A$="el primer dado da par", $B$="el segundo dado da un $5$". Con $P(A)=1/2$, $P(B)=1/6$ y $P(A\cap B)=3/36$, comprueba si son independientes.
+2. ● De una bolsa con $3$ bolas rojas y $2$ azules, se extraen dos bolas **sin reposición**. $A$="la primera es roja", $B$="la segunda es roja". ¿Crees que son independientes? Justifica tu respuesta sin calcular.
+3. ●● Con los datos del ejercicio 2, calcula $P(A)$ y $P(B|A)$ (probabilidad de que la segunda sea roja sabiendo que la primera lo fue).
+4. ●●● Calcula $P(A\cap B)$ del ejercicio anterior multiplicando $P(A)\cdot P(B|A)$, y comprueba que es distinto del producto $P(A)\cdot P(B)$ que correspondería a sucesos independientes (con $P(B)=3/5$).
+
+### Ejemplo a medias
+
+*Se lanzan dos monedas. $A$="cara en la primera", $B$="cara en la segunda". Comprueba si son independientes, sabiendo que $P(A\cap B)=1/4$.*
+
+$$P(A)=\frac{1}{2} \qquad P(B)=\frac{1}{2}$$
+
+$$P(A)\cdot P(B)=\frac{1}{2}\cdot\frac{1}{2}=\underline{\phantom{1/4}}$$
+
+Como este resultado $\underline{\phantom{\text{coincide}}}$ con
+$P(A\cap B)=1/4$, los sucesos son independientes.
+
+## 2. Probabilidad condicionada
+
+::: {.callout-note title="Vocabulario"}
+La **probabilidad condicionada** $P(A|B)$ ("probabilidad de $A$
+sabiendo que ha ocurrido $B$") se calcula:
+
+$$P(A|B)=\frac{P(A\cap B)}{P(B)}$$
+
+Se puede calcular con una **tabla de contingencia** (recuento cruzado
+de dos variables) o con un **diagrama de árbol** de un experimento sin
+reposición, donde las ramas del segundo nivel cambian según lo ocurrido
+en el primero.
+:::
+
+![Sin reposición, las dos ramas de «segunda verde» no valen lo mismo: dependen de la primera bola.](figuras/arbol-sin-reposicion.svg){#fig-arbol-sin-reposicion fig-alt="Un diagrama de árbol de dos niveles para extraer dos bolas sin reposición de una bolsa con 4 verdes y 6 blancas. El primer nivel tiene ramas «1ª: Verde» (4/10) y «1ª: Blanca» (6/10). Desde «Verde» salen las ramas de segundo nivel 3/9 (verde) y 6/9 (blanca); desde «Blanca» salen 4/9 (verde) y 5/9 (blanca). Las probabilidades del segundo nivel cambian según la primera bola extraída: 3/9 es distinto de 4/9, a diferencia de lo que ocurriría con reposición."}
+
+### Ejemplo resuelto
+
+*En un instituto, de $200$ estudiantes, $120$ estudian inglés, $80$ estudian francés y $30$ estudian los dos idiomas. Calcula la probabilidad de que un estudiante elegido al azar estudie francés, sabiendo que estudia inglés.*
+
+Construyo la tabla de contingencia:
+
+| | Francés | No francés | Total |
+|---|---|---|---|
+| **Inglés** | $30$ | $90$ | $120$ |
+| **No inglés** | $50$ | $30$ | $80$ |
+| **Total** | $80$ | $120$ | $200$ |
+
+$$P(\text{Francés}|\text{Inglés})=\frac{P(\text{Francés}\cap\text{Inglés})}{P(\text{Inglés})}=\frac{30/200}{120/200}=\frac{30}{120}=0{,}25$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir $P(A|B)$ con $P(B|A)$. No es lo mismo «la probabilidad de
+estudiar francés sabiendo que se estudia inglés» que «la probabilidad
+de estudiar inglés sabiendo que se estudia francés»: en la fórmula, el
+suceso que ya se sabe que ha ocurrido va siempre en el **denominador**.
+:::
+
+### Ejercicios
+
+1. ● Con la tabla del ejemplo, calcula $P(\text{Inglés}|\text{Francés})$.
+2. ● Con la tabla del ejemplo, calcula la probabilidad de que un estudiante elegido al azar no estudie ninguno de los dos idiomas.
+3. ●● De una baraja de $40$ cartas ($10$ oros) se extraen dos cartas sin reposición. Describe el diagrama de árbol para el suceso «las dos son oros» y calcula su probabilidad.
+4. ●●● En una empresa, el $60\%$ de los empleados son mujeres. El $20\%$ de las mujeres y el $10\%$ de los hombres ocupan un puesto directivo. Calcula la probabilidad de que un empleado elegido al azar sea mujer y directiva.
+
+## 3. Números combinatorios
+
+::: {.callout-note title="Vocabulario"}
+El **número combinatorio** $\binom{n}{k}$ (se lee «$n$ sobre $k$»)
+indica de cuántas formas se pueden elegir $k$ elementos de un total de
+$n$, sin importar el orden. Coincide con las combinaciones sin
+repetición ya estudiadas:
+
+$$\binom{n}{k}=\frac{n!}{k!\,(n-k)!}$$
+:::
+
+### Ejemplo resuelto
+
+*En una clase de $25$ estudiantes hay que elegir un comité de $3$ personas, sin distinguir cargos. ¿De cuántas formas se puede elegir?*
+
+$$\binom{25}{3}=\frac{25!}{3!\cdot22!}=\frac{25\cdot24\cdot23}{3\cdot2\cdot1}=\frac{13\,800}{6}=2\,300$$
+
+Hay $2\,300$ comités distintos posibles.
+
+### Ejercicios
+
+1. ● Calcula $\binom{6}{2}$.
+2. ● Calcula $\binom{10}{1}$ y explica por qué ese resultado tiene sentido.
+3. ●● En una lotería se eligen $6$ números de un bombo de $49$. Calcula $\binom{49}{6}$ con la calculadora y explica qué representa este número en el sorteo.
+4. ●●● Comprueba, con $n=8$ y $k=3$, que $\binom{n}{k}=\binom{n}{n-k}$.
+
+## Resumen visual
+
+**Independencia**: $A$ y $B$ son independientes si $P(A\cap B)=P(A)\cdot P(B)$.
+
+**Probabilidad condicionada**: $P(A|B)=\dfrac{P(A\cap B)}{P(B)}$; se calcula con tablas de contingencia o diagramas de árbol sin reposición.
+
+**Número combinatorio**: $\binom{n}{k}=\dfrac{n!}{k!(n-k)!}$, formas de elegir $k$ de $n$ elementos sin importar el orden.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. $A$ y $B$ son independientes si $P(A\cap B)=P(A)\cdot P(B)$; si no, son dependientes.
+2. $P(A|B)=\dfrac{P(A\cap B)}{P(B)}$: el suceso que ya ha ocurrido va en el denominador.
+3. En un diagrama de árbol sin reposición, las ramas del segundo nivel cambian según la primera rama recorrida.
+4. $P(A\cap B)=P(A)\cdot P(B|A)$ es la regla del producto para sucesos dependientes.
+5. $\binom{n}{k}=\dfrac{n!}{k!(n-k)!}$ cuenta las formas de elegir $k$ elementos de $n$ sin importar el orden.
+:::
+
+## Autoevaluación
+
+1. Se lanza una moneda dos veces. $A$="cara en el primer lanzamiento", $B$="cara en el segundo". ¿Son independientes? Justifica.
+2. De una bolsa con $4$ bolas verdes y $6$ blancas, se extraen dos sin reposición. ¿Son independientes los sucesos «la primera es verde» y «la segunda es verde»? Justifica sin calcular.
+3. Con los datos del ejercicio 2, calcula $P(\text{segunda verde}|\text{primera verde})$.
+4. En un centro educativo, de $150$ estudiantes, $90$ practican deporte, $40$ tocan un instrumento musical y $20$ hacen ambas cosas. Calcula $P(\text{instrumento}|\text{deporte})$.
+5. Con los datos del ejercicio 4, calcula la probabilidad de que un estudiante no practique deporte ni toque un instrumento.
+6. Calcula $\binom{7}{2}$.
+7. En una clase de $20$ alumnos se eligen $2$ delegados, sin distinguir cargo. ¿De cuántas formas se puede hacer?
+8. **Verdadero o falso, justificando:** «Si dos sucesos son incompatibles (no pueden ocurrir a la vez), entonces son independientes».
+9. **Encuentra el error.** Para calcular $P(A\cap B)$ sabiendo que $P(A)=0{,}4$ y $P(B|A)=0{,}5$, un alumno escribe $P(A\cap B)=P(A)+P(B|A)=0{,}9$. ¿Qué fórmula ha aplicado mal?
+10. Explica con tus palabras la diferencia entre $P(A\cap B)$ y $P(A|B)$.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Sí, son **independientes**: el resultado del primer lanzamiento no afecta al segundo (una moneda no tiene memoria).
+
+2. **No son independientes.** Sacar la primera bola verde cambia la composición de la bolsa para la segunda extracción.
+
+3. Tras sacar una verde quedan $3$ verdes de $9$ bolas: $P(\text{segunda verde}|\text{primera verde})=\dfrac{3}{9}=\dfrac{1}{3}$.
+
+4. $P(\text{instrumento}\cap\text{deporte})=20/150$; $P(\text{deporte})=90/150$. $P(\text{instrumento}|\text{deporte})=\dfrac{20/150}{90/150}=\dfrac{20}{90}=\dfrac{2}{9}\approx0{,}22$.
+
+5. Solo deporte: $90-20=70$. Solo instrumento: $40-20=20$. Ambos: $20$. Ninguno: $150-70-20-20=40$. $P(\text{ninguno})=\dfrac{40}{150}\approx0{,}27$.
+
+6. $\binom{7}{2}=\dfrac{7\cdot6}{2\cdot1}=21$.
+
+7. $\binom{20}{2}=\dfrac{20\cdot19}{2\cdot1}=190$.
+
+8. **Falso.** Si dos sucesos son incompatibles y ambos tienen probabilidad mayor que $0$, que ocurra uno hace que la probabilidad del otro pase a ser $0$: se afectan mutuamente, así que son **dependientes**, no independientes.
+
+9. El error es sumar en vez de multiplicar. La fórmula correcta es $P(A\cap B)=P(A)\cdot P(B|A)=0{,}4\cdot0{,}5=0{,}2$, no $P(A)+P(B|A)$.
+
+10. $P(A\cap B)$ es la probabilidad de que ocurran **a la vez** los dos sucesos $A$ y $B$, sin ninguna condición previa. $P(A|B)$ es la probabilidad de que ocurra $A$, pero calculada **dentro del mundo reducido** en el que ya se sabe que $B$ ha ocurrido; por eso se divide por $P(B)$, para «reescalar» las probabilidades a ese mundo más pequeño.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Determinar si dos sucesos son dependientes o independientes | | | |
+| Calcular probabilidades condicionadas | | | |
+| Calcular números combinatorios | | | |
+:::
+
+## Para ampliar
+
+- **Probabilidad condicionada — Proyecto Descartes (RED Descartes)** — Escenas interactivas con tablas de contingencia y diagramas de árbol manipulables. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra: Números combinatorios y probabilidad** — Applets para calcular $\binom{n}{k}$ y aplicarlo a problemas de selección. <https://www.geogebra.org/m/numeros-combinatorios>

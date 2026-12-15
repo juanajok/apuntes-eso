@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Circuito en serie y circuito en paralelo con una lámpara fundida</title>
+  <desc id="desc">A la izquierda, un circuito en serie: una pila y dos lámparas colocadas una detrás de otra en un único camino cerrado. La primera lámpara está fundida, marcada con un aspa roja, y al cortarse el único camino ninguna de las dos luce. A la derecha, un circuito en paralelo: la misma pila y las mismas dos lámparas, pero cada una en su propia rama entre los mismos dos puntos. La primera también está fundida, pero la segunda sigue encendida porque su rama continúa cerrada.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="28" class="tt" text-anchor="middle">Por qué tu casa está en paralelo</text>
+  <text x="180" y="64" class="et" text-anchor="middle">En serie</text>
+  <path d="M 70 100 H 290 V 190 H 70 Z" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <rect x="67" y="138" width="6" height="14" fill="#ffffff"/>
+  <line x1="55" y1="139" x2="85" y2="139" stroke="#1f2933" stroke-width="2.8"/>
+  <line x1="62" y1="151" x2="78" y2="151" stroke="#1f2933" stroke-width="2.8"/>
+  <text x="94" y="139" class="et" text-anchor="middle">+</text>
+  <text x="94" y="159" class="et" text-anchor="middle">−</text>
+  <circle cx="140" cy="100" r="14" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 130 90 L 150 110 M 150 90 L 130 110" stroke="#1f2933" stroke-width="1.8"/>
+  <path d="M 121 81 L 159 119" stroke="#c0563a" stroke-width="3"/>
+  <circle cx="230" cy="100" r="14" fill="#ffe9a8" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 220 90 L 240 110 M 240 90 L 220 110" stroke="#1f2933" stroke-width="1.8"/>
+  <text x="180" y="214" class="pq" text-anchor="middle">un solo camino</text>
+  <text x="180" y="232" class="pq" text-anchor="middle">si una se funde, se apagan TODAS</text>
+  <text x="180" y="252" class="pq" text-anchor="middle" fill="#c0563a">circuito abierto</text>
+  <path d="M120 241 L133 255 M133 241 L120 255" stroke="#c0563a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="540" y="64" class="et" text-anchor="middle">En paralelo</text>
+  <path d="M 430 100 H 650 V 190 H 430 Z" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 490 100 V 190" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 590 100 V 190" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <rect x="427" y="138" width="6" height="14" fill="#ffffff"/>
+  <line x1="415" y1="139" x2="445" y2="139" stroke="#1f2933" stroke-width="2.8"/>
+  <line x1="422" y1="151" x2="438" y2="151" stroke="#1f2933" stroke-width="2.8"/>
+  <text x="454" y="139" class="et" text-anchor="middle">+</text>
+  <text x="454" y="159" class="et" text-anchor="middle">−</text>
+  <circle cx="490" cy="145" r="14" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 480 135 L 500 155 M 500 135 L 480 155" stroke="#1f2933" stroke-width="1.8"/>
+  <path d="M 471 126 L 509 164" stroke="#c0563a" stroke-width="3"/>
+  <circle cx="590" cy="145" r="14" fill="#ffe9a8" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 580 135 L 600 155 M 600 135 L 580 155" stroke="#1f2933" stroke-width="1.8"/>
+  <text x="540" y="214" class="pq" text-anchor="middle">un camino por lámpara</text>
+  <text x="540" y="232" class="pq" text-anchor="middle">si una se funde, las demás SIGUEN</text>
+  <text x="540" y="252" class="pq" text-anchor="middle" fill="#3d7ea6">las otras ramas siguen cerradas</text>
+  <path d="M431 248 L436.5 253 L445 242" fill="none" stroke="#3d7ea6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="272" x2="660" y2="272" stroke="#7b8794" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="60" y="296" class="pq" text-anchor="start">La lámpara tachada en rojo es la que se ha fundido. En serie corta el único camino que hay;</text>
+  <text x="60" y="314" class="pq" text-anchor="start">en paralelo solo corta el suyo. Por eso apagar la cocina no te deja a oscuras en el salón.</text>
+</svg>

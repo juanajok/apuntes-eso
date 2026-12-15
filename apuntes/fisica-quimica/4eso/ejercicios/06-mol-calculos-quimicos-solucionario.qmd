@@ -1,0 +1,74 @@
+---
+title: "Solucionario — El mol y los cálculos químicos"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/06-mol-calculos-quimicos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Masa atómica y masa molecular: repaso y un paso más
+
+1. $14 + 3 \cdot 1 = 17$ u.
+
+2. $40 + 12 + 3 \cdot 16 = 40 + 12 + 48 = 100$ u.
+
+3. $2 \cdot 27 + 3 \cdot 16 = 54 + 48 = 102$ u.
+
+4. $2 \cdot (14 + 4 \cdot 1) + 32 + 4 \cdot 16 = 2 \cdot 18 + 32 + 64 = 36 + 32 + 64 = 132$ u.
+
+5. $3 \cdot 40 + 2 \cdot (31 + 4 \cdot 16) = 120 + 2 \cdot 95 = 120 + 190 = 310$ u. En cada fórmula unitaria hay dos grupos fosfato, y cada uno aporta 4 átomos de oxígeno, así que el total es $4 \cdot 2 = 8$ átomos de oxígeno.
+
+## Soluciones — 2. El mol y la constante de Avogadro
+
+6. La masa molar del amoniaco es 17 g/mol, y la del carbonato de calcio, 100 g/mol: el valor numérico coincide con la masa molecular calculada, solo cambia la unidad.
+
+7. $4 \cdot 6{,}022 \cdot 10^{23} = 2{,}4088 \cdot 10^{24}$ partículas.
+
+8. Un mol, por definición, siempre reúne el mismo número de partículas ($6{,}022 \cdot 10^{23}$), sea cual sea la sustancia; lo que cambia de una sustancia a otra es cuánto pesa individualmente cada una de sus partículas. Como un átomo de aluminio no pesa lo mismo que una molécula de dióxido de carbono, el mismo número de partículas se traduce en una masa total distinta en cada caso.
+
+9. Una molécula es una única partícula, mientras que un mol es un conjunto fijo y enorme de $6{,}022 \cdot 10^{23}$ partículas de esa misma clase; es la diferencia entre referirse a "una naranja" y referirse a "una docena de naranjas", salvando las distancias de escala.
+
+10. No es correcto. El número de moles depende tanto de la masa como de la masa molar de cada sustancia ($n = m/M$), así que dos sustancias distintas, con masas molares distintas, pueden tener la misma masa en gramos y aun así corresponder a cantidades de moles muy diferentes. Por ejemplo, 10 g de hidrógeno molecular (masa molar 2 g/mol) son 5 moles, mientras que 10 g de hierro (masa molar 56 g/mol) son bastante menos de 1 mol.
+
+## Soluciones — 3. Conversiones entre masa, mol y número de partículas
+
+11. $n = \dfrac{128}{32} = 4$ mol.
+
+12. $m = 3 \cdot 17 = 51$ g.
+
+13. $n = \dfrac{33}{44} = 0{,}75$ mol; $N = 0{,}75 \cdot 6{,}022 \cdot 10^{23} = 4{,}5165 \cdot 10^{23}$ moléculas.
+
+14. $n = \dfrac{60}{40} = 1{,}5$ mol; $N = 1{,}5 \cdot 6{,}022 \cdot 10^{23} = 9{,}033 \cdot 10^{23}$ átomos.
+
+15. $n = \dfrac{1{,}06}{106} = 0{,}01$ mol; $N = 0{,}01 \cdot 6{,}022 \cdot 10^{23} = 6{,}022 \cdot 10^{21}$ fórmulas unitarias.
+
+## Soluciones — 4. La concentración molar de una disolución
+
+16. $c = \dfrac{3}{2} = 1{,}5$ mol/L.
+
+17. $n = c \cdot V = 0{,}3 \cdot 5 = 1{,}5$ mol.
+
+18. $n = \dfrac{11{,}2}{56} = 0{,}2$ mol; con $400$ ml $= 0{,}4$ L: $c = \dfrac{0{,}2}{0{,}4} = 0{,}5$ mol/L.
+
+19. $n = c \cdot V = 0{,}05 \cdot 2 = 0{,}1$ mol; $m = 0{,}1 \cdot 342 = 34{,}2$ g.
+
+20. Con $400$ ml $= 0{,}4$ L: $n = c \cdot V = 0{,}25 \cdot 0{,}4 = 0{,}1$ mol; $m = 0{,}1 \cdot 170 = 17$ g; $N = 0{,}1 \cdot 6{,}022 \cdot 10^{23} = 6{,}022 \cdot 10^{22}$ fórmulas unitarias.
+
+## Soluciones — 5. Cálculos combinados: de la etiqueta a las partículas
+
+21. $n = c \cdot V = 0{,}01 \cdot 0{,}75 = 0{,}0075$ mol; $m = 0{,}0075 \cdot 39 = 0{,}2925$ g; $N = 0{,}0075 \cdot 6{,}022 \cdot 10^{23} = 4{,}5165 \cdot 10^{21}$ iones potasio.
+
+22. $n = \dfrac{2{,}98}{74{,}5} = 0{,}04$ mol de KCl; como cada fórmula unitaria libera un ion potasio, esos moles equivalen a $N = 0{,}04 \cdot 6{,}022 \cdot 10^{23} = 2{,}4088 \cdot 10^{22}$ iones potasio.
+
+23. $n = \dfrac{5{,}7}{95} = 0{,}06$ mol; con $250$ ml $= 0{,}25$ L: $c = \dfrac{0{,}06}{0{,}25} = 0{,}24$ mol/L. Fórmulas unitarias: $0{,}06 \cdot 6{,}022 \cdot 10^{23} = 3{,}6132 \cdot 10^{22}$; como cada una libera dos iones cloruro, los iones $\text{Cl}^-$ son el doble: $7{,}2264 \cdot 10^{22}$.
+
+24. $n(\text{CaCO}_3) = \dfrac{0{,}6}{100} = 0{,}006$ mol. Cada fórmula unitaria de $\text{CaCO}_3$ aporta un átomo de calcio, así que también hay $0{,}006$ mol de calcio, es decir, $0{,}006 \cdot 6{,}022 \cdot 10^{23} = 3{,}6132 \cdot 10^{21}$ átomos de calcio.
+
+## Reto final
+
+25. La masa molecular del fosfato de sodio es $3 \cdot 23 + 31 + 4 \cdot 16 = 69 + 31 + 64 = 164$ u, así que una muestra de 164 g contiene exactamente 1 mol de $\text{Na}_3\text{PO}_4$. Cada fórmula unitaria contiene 4 átomos de oxígeno, así que 1 mol del compuesto contiene 4 mol de átomos de oxígeno; la masa de ese oxígeno es $4 \cdot 16 = 64$ g.
+
+26. $n = \dfrac{12}{80} = 0{,}15$ mol; con $300$ ml $= 0{,}3$ L: $c = \dfrac{0{,}15}{0{,}3} = 0{,}5$ mol/L. Como cada fórmula unitaria de $\text{NH}_4\text{NO}_3$ libera un ion nitrato, el número de iones nitrato es $0{,}15 \cdot 6{,}022 \cdot 10^{23} = 9{,}033 \cdot 10^{22}$.

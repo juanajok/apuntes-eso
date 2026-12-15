@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Calor y temperatura"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/10-calor-temperatura.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/10-calor-temperatura-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`10-calor-temperatura-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. La temperatura
+
+1. ● ¿Qué mide la temperatura en términos de las partículas de un cuerpo?
+2. ● Pasa a kelvin: 15 ºC, 100 ºC y −30 ºC.
+3. ●● Pasa a grados Celsius: 320 K y 260 K.
+4. ●● Un alumno introduce el termómetro en un vaso de agua y anota la lectura al momento, sin esperar. ¿Por qué ese dato puede no ser fiable? Relaciónalo con el uso correcto del termómetro.
+5. ●● Explica por qué no tiene sentido decir que una habitación está a "−5 K".
+6. ●●● Un congelador doméstico marca 253 K en su pantalla digital. Pásalo a grados Celsius y di si es una temperatura razonable para conservar alimentos congelados, comparándola con la tabla de temperaturas de referencia del apunte.
+
+## 2. El calor
+
+7. ● ¿En qué unidad se mide el calor? ¿Es la misma unidad que la temperatura?
+8. ● ¿Hacia dónde fluye siempre el calor cuando dos cuerpos a distinta temperatura se ponen en contacto?
+9. ●● Dejas caer un trozo de hielo dentro de una taza que contiene agua tibia. Describe cómo va cambiando la temperatura de cada uno hasta que ambos quedan igualados en el equilibrio térmico.
+10. ●● ¿Qué tiene más energía térmica: una piscina climatizada a 28 ºC o un vaso de té a 70 ºC? Justifica tu respuesta.
+11. ●●● Un compañero dice: "la barandilla metálica está más fría que la madera de al lado, aunque las dos llevan toda la noche fuera a la intemperie". Explica, usando la diferencia entre calor y temperatura, por qué el metal parece más frío aunque ambas estén en realidad a la misma temperatura.
+12. ●●● Explica por qué la frase "abre la ventana, que aquí dentro hace mucho calor y quiero que se vaya" describe bien lo que ocurre físicamente, mientras que decir "que entre el frío de fuera" no lo describe bien, teniendo en cuenta hacia dónde va siempre el calor.
+
+## 3. Qué hace el calor sobre la materia
+
+13. ● Nombra los tres efectos que puede producir el calor sobre un cuerpo.
+14. ● ¿Qué le ocurre al volumen del aire que hay dentro de un globo de goma si lo metes un rato en la nevera, sin que llegue a congelarse nada?
+15. ●● Explica con partículas por qué, al calentar una barra de metal, esta aumenta ligeramente de longitud.
+16. ●● Se calienta un cazo con agua y un trozo de hielo dentro. Mientras queda algo de hielo sin fundir, el termómetro se mantiene en 0 ºC aunque no se deje de calentar. Explica a qué se dedica la energía que entra durante ese tiempo. La @fig-curva-calentamiento-ejercicio muestra la curva de calentamiento de otra sustancia, con otros puntos de fusión y ebullición: localiza sus dos tramos planos y comprueba que en ellos ocurre exactamente lo mismo.
+
+   ![Curva de calentamiento de una sustancia con puntos de fusión y ebullición distintos del agua.](figuras/curva-calentamiento-ejercicio.svg){#fig-curva-calentamiento-ejercicio fig-alt="Gráfica de temperatura frente a tiempo. La línea parte de veinte grados bajo cero y sube hasta los cuarenta grados, donde se vuelve horizontal durante un tramo: es la fusión de esta sustancia. Sigue subiendo hasta los ciento veinte grados, donde aparece un segundo tramo horizontal, la ebullición. Después vuelve a subir."}
+17. ●●● La tapa metálica de un tarro de cristal está muy apretada. Propón un método casero para aflojarla basado en la dilatación, y explica por qué funciona (pista: los metales se dilatan más que el vidrio al calentarse).
+18. ●●● En un lago de una zona muy fría, el agua superficial se congela en invierno formando una capa de hielo en la parte de arriba, mientras que el agua del fondo sigue líquida y los peces sobreviven. Explica este fenómeno relacionándolo con el comportamiento del agua al enfriarse por debajo de los 4 ºC.
+
+## 4. Cómo viaja el calor
+
+19. ● ¿Cuál de las tres formas de propagación del calor es la única que funciona en el vacío?
+20. ● Clasifica en conductor o aislante: vidrio, hierro, corcho, plata.
+21. ●● Un pincho de brasa se apoya por un extremo sobre las ascuas, y al rato el otro extremo, que sujetas con la mano, también quema. ¿Qué forma de propagación del calor está actuando?
+22. ●● Explica, usando la idea de convección y de densidad, por qué el humo de una hoguera sube en vez de quedarse a ras de suelo.
+23. ●●● ¿Por qué las neveras portátiles de playa se fabrican con paredes de porexpán (poliestireno expandido) en vez de con paredes de metal?
+24. ●●● Un termo de café mantiene la bebida caliente durante horas gracias a una cámara de vacío entre sus dos paredes de acero. Explica por qué eliminar el aire de esa cámara ayuda a conservar el calor, pensando en las tres formas de propagación.
+
+## Reto final
+
+25. ●● Un trozo de metal y un trozo de madera están en la misma habitación, ambos a 25 ºC. Al tocarlos, el metal parece más frío. Explica esto combinando la idea de que la temperatura es igual en los dos con la de que conducen el calor de forma distinta.
+26. ●● Pasa a kelvin la temperatura de una plancha de ropa que está a 180 ºC, y explica qué forma de propagación del calor notas si acercas la mano sin llegar a tocarla.
+27. ●●● Una casa con ventanas de un solo cristal pierde mucho calor en invierno. Sus dueños instalan ventanas de doble cristal y colocan el radiador nuevo justo debajo de una de ellas, en la parte baja de la pared. Explica cómo contribuye cada una de esas dos decisiones a mantener la casa caliente.
+28. ●●● Explica, con lo aprendido en todo el tema, por qué un termómetro de mercurio tarda unos segundos en dar una lectura estable al introducirlo en un líquido, relacionándolo con el equilibrio térmico y con la dilatación del mercurio.

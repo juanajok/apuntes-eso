@@ -1,0 +1,470 @@
+---
+title: "Los cortes geológicos y el tiempo geológico"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 10
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Los cortes geológicos: interpretación y trazado de la historia geológica
+  que reflejan mediante la aplicación de los principios del estudio de la
+  historia de la Tierra (horizontalidad, superposición, intersección,
+  sucesión faunística, etc.). El tiempo geológico, ubicación de los
+  acontecimientos geológicos y biológicos importantes. Los fósiles guía.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "6.1"
+    texto: "Deducir y explicar la historia geológica de un relieve identificando sus elementos más relevantes a partir de cortes, mapas u otros sistemas de información geológica y utilizando el razonamiento, los principios geológicos básicos (horizontalidad, superposición, actualismo, etc.) y las teorías geológicas más relevantes."
+    donde: "Apartado 4 (Leer un corte geológico completo): aplicar horizontalidad, superposición, intersección y sucesión faunística juntas para deducir el orden de formación de un corte descrito."
+objetivos:
+  - "Aplicar los principios de horizontalidad y superposición para ordenar capas de un corte geológico"
+  - "Aplicar el principio de intersección para datar fallas, diques y discordancias respecto a las rocas que atraviesan"
+  - "Utilizar los fósiles guía y la sucesión faunística para datar relativamente un estrato"
+  - "Deducir la historia geológica completa de un corte combinando los principios anteriores"
+  - "Situar acontecimientos geológicos y biológicos relevantes en la escala del tiempo geológico"
+  - "Distinguir la datación relativa de la datación absoluta"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia (4quincena1: procedimientos para reconstruir la historia de La Tierra, fósiles; 4quincena2: edades de La Tierra, eones y eras)"
+    autoria: "Proyecto ED@D, Ministerio de Educación (edición CIDEAD)"
+    uso: "consulta del alcance y la secuencia habituales al presentar los principios de datación relativa y absoluta y la escala del tiempo geológico. Contenido, casos y redacción de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Aplicar los principios de horizontalidad y superposición para ordenar capas de un corte geológico"
+    actividades: "Apartado 1 (Horizontalidad y superposición: lo de abajo es más antiguo), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Aplicar el principio de intersección para datar fallas, diques y discordancias respecto a las rocas que atraviesan"
+    actividades: "Apartado 2 (El principio de intersección: quién corta a quién), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Utilizar los fósiles guía y la sucesión faunística para datar relativamente un estrato"
+    actividades: "Apartado 3 (Sucesión faunística y fósiles guía), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Deducir la historia geológica completa de un corte combinando los principios anteriores"
+    actividades: "Apartado 4 (Leer un corte geológico completo), ejercicios de esa sección"
+    criterio: "6.1"
+  - objetivo: "Situar acontecimientos geológicos y biológicos relevantes en la escala del tiempo geológico"
+    actividades: "Apartado 5 (El tiempo geológico: eones, eras y periodos), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir la datación relativa de la datación absoluta"
+    actividades: "Apartado 6 (Datación relativa y datación absoluta), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, cortes geológicos representados como esquemas de capas en texto, tablas de eones/eras y el resumen visual final; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado con concepto nuevo, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial plantea un corte de carretera real como un texto escrito en un idioma que se puede aprender a leer, para dar sentido a por qué merece la pena dominar los principios antes de la práctica."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | D · Geología |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Tipos de roca sedimentaria (1º y 3º ESO); estructura y dinámica de la geosfera (tema 8); riesgos geológicos (tema 9) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** horizontalidad y superposición para ordenar capas.
+2. **Aplicar** el principio de intersección para datar fallas y diques.
+3. **Utilizar** fósiles guía y sucesión faunística para datar estratos.
+4. **Deducir** la historia geológica completa de un corte.
+5. **Situar** acontecimientos relevantes en el tiempo geológico.
+6. **Distinguir** datación relativa de datación absoluta.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿cómo se forma una roca sedimentaria, capa a capa?
+2. Del tema 8: ¿qué es una falla?
+3. De 3º ESO: ¿qué es un fósil?
+4. Del tema 9: ¿por qué decimos que los procesos geológicos internos «construyen» relieve?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Los sedimentos se depositan en capas horizontales, una encima de otra, y con el tiempo se compactan y cementan formando **estratos**.
+2. Una fractura de la corteza terrestre a lo largo de la cual los dos bloques de roca se han desplazado uno respecto al otro.
+3. El resto de un ser vivo, o una huella de su actividad, conservado en una roca.
+4. Porque liberan energía del interior del planeta (terremotos, volcanes, formación de cordilleras) que levanta y deforma la corteza.
+
+Este tema empieza justo donde acaba la 1: si los estratos se forman en capas
+horizontales, apilados uno sobre otro, esa misma lógica es la que vas a usar
+para leer su historia.
+:::
+
+## Un corte de carretera es un libro escrito al revés
+
+Cuando una carretera atraviesa una montaña, deja al descubierto una pared de
+roca con capas de distintos colores y grosores. Mucha gente ve solo piedra.
+
+Un geólogo ve una **cronología**: la Tierra tiene ahí escrita, capa a capa,
+gran parte de su historia. Solo hay que saber leerla.
+
+Y hay un truco: ese libro está escrito **al revés de lo normal**. La primera
+página no está arriba, sino abajo del todo.
+
+¿Por qué abajo, y no arriba? Y una vez sepas eso, ¿cómo lees el resto de la
+historia —fallas, fósiles, discordancias— sin que nadie te la cuente?
+
+## 1. Horizontalidad y superposición: lo de abajo es más antiguo
+
+Dos principios, formulados en el siglo XVII y XVIII por Nicolás Steno,
+permiten empezar a leer cualquier corte:
+
+- **Principio de horizontalidad original**: los sedimentos se depositan
+  siempre en capas horizontales, por efecto de la gravedad. Si hoy ves capas
+  inclinadas o plegadas, es porque algo las deformó **después** de
+  depositarse.
+- **Principio de superposición**: en una serie de capas que no ha sido
+  volcada ni alterada, **la capa más antigua está abajo** y las más
+  modernas se van depositando encima.
+
+La razón es sencilla: no se puede depositar un sedimento sobre otro que
+todavía no existe. Para que una capa quede encima de otra, la de abajo tuvo
+que formarse primero.
+
+::: {.callout-note title="Vocabulario"}
+- **Estrato**: capa de roca sedimentaria con características propias que la diferencian de las de encima y debajo.
+- **Corte geológico**: representación de los materiales que hay bajo la superficie, vistos en un plano vertical.
+- **Datación relativa**: establecer el orden en que ocurrieron los acontecimientos, sin conocer su edad exacta en años.
+:::
+
+### Ejemplo resuelto
+
+*Un corte muestra, de abajo a arriba: una capa de arcilla (A), una capa de
+arena (B) y una capa de caliza (C), todas horizontales y sin señales de
+haber sido volcadas. Ordena su formación de más antigua a más moderna.*
+
+Se aplica directamente la superposición: como la serie no está alterada, la
+posición vertical **es** el orden cronológico.
+
+- A está más abajo → se depositó primero.
+- B está en medio → se depositó después de A.
+- C está arriba → se depositó la última.
+
+Orden de formación: **A (arcilla) → B (arena) → C (caliza)**.
+
+### Ejercicios
+
+1. ● En un corte sin alterar, ¿dónde está la capa más antigua: arriba o abajo?
+2. ● ¿Qué principio permite deducir que una capa inclinada fue deformada después de formarse?
+3. ●● Un corte muestra, de abajo a arriba, tres capas X, Y, Z, horizontales y sin alterar. Ordénalas de más antigua a más moderna.
+4. ●●● Un corte muestra capas claramente inclinadas 40°, todas paralelas entre sí. ¿Puedes aplicar la superposición directamente para saber cuál es más antigua? ¿Qué tendrías que comprobar antes?
+
+### Ejemplo a medias
+
+*Un corte muestra capas horizontales, de abajo a arriba: caliza (1),
+margas (2), arenisca (3) y, sobre todo eso, un depósito de cantos rodados sin
+consolidar (4).*
+
+Aplica la superposición para ordenar los acontecimientos:
+
+- La capa más antigua es la `________________`.
+- La capa inmediatamente posterior a la caliza es la `________________`.
+- La más reciente de las cuatro es `\underline{\phantom{el depósito de cantos rodados (4)}}`.
+
+Como estas capas son horizontales y no muestran señales de deformación,
+¿qué principio, además de la superposición, te confirma que no han sido
+volcadas después de depositarse?
+
+## 2. El principio de intersección: quién corta a quién
+
+Además de los estratos, un corte suele mostrar **fallas** y **diques**
+(intrusiones de roca que atraviesan otras rocas). El **principio de
+intersección** dice:
+
+> Todo elemento que corta o atraviesa a otro es **más moderno** que el
+> elemento cortado.
+
+Es lógica pura: para que una falla parta una capa en dos, esa capa ya tenía
+que existir. Para que un dique atraviese varias capas, esas capas ya estaban
+formadas cuando el magma se abrió paso entre ellas.
+
+Este principio se aplica también a las **discordancias**: una superficie de
+erosión que separa un conjunto de rocas más antiguo, ya deformado y
+erosionado, de otro más moderno depositado encima. La discordancia marca un
+hueco en la historia: un periodo sin depósito, o con erosión, del que no
+queda registro directo.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que una falla o un dique son «más antiguos» solo porque a veces
+aparecen dibujados primero o parecen «el fondo» del corte.
+
+La edad **nunca** se decide por dónde está dibujado en el papel, sino por la
+relación de corte: **si X atraviesa a Y, X es más moderno que Y**, sea cual
+sea su aspecto o su posición en el dibujo.
+:::
+
+### Ejercicios
+
+1. ● Si un dique atraviesa tres capas de un corte, ¿qué es más moderno: el dique o las capas?
+2. ● ¿Qué representa una discordancia en la historia de un corte?
+3. ●● Una falla corta las capas A, B y C, pero no llega a cortar la capa D, que está por encima. ¿Qué puedes deducir sobre la edad relativa de la falla y la capa D?
+4. ●●● Un dique de basalto atraviesa las capas 1, 2 y 3, pero está cubierto por la capa 4, que no aparece atravesada. Ordena de más antiguo a más moderno: dique, capa 1, capa 4.
+
+## 3. Sucesión faunística y fósiles guía
+
+### 3.1 El principio de sucesión faunística
+
+Los fósiles no aparecen al azar en las capas: se suceden siempre en el mismo
+orden a lo largo de la historia de la Tierra, porque reflejan la evolución de
+la vida. El **principio de sucesión faunística** dice que estratos con
+conjuntos de fósiles distintos corresponden a épocas distintas, y que ese
+orden es el mismo en cualquier parte del planeta.
+
+Esto convierte a los fósiles en una herramienta de datación: si sabes en qué
+época vivió una especie, sabes en qué época se formó la capa donde aparece.
+
+### 3.2 Fósiles guía
+
+Un **fósil guía** (o fósil característico) es el que sirve mejor para datar,
+porque cumple dos condiciones a la vez:
+
+- **Vivió durante un periodo de tiempo breve**, en términos geológicos.
+- **Se distribuyó por una zona muy amplia** del planeta.
+
+Un buen ejemplo son los **trilobites**, artrópodos marinos muy abundantes en
+el Paleozoico y extinguidos al final de esa era: encontrar un trilobites de
+una especie concreta en una capa acota su edad a un intervalo de tiempo muy
+preciso, esté esa capa donde esté. Otro ejemplo clásico son los
+**ammonites**, moluscos marinos con concha en espiral, característicos del
+Mesozoico.
+
+Un fósil que vivió durante cientos de millones de años, o que solo se
+encuentra en una única localidad, sirve mucho peor como fósil guía: lo
+primero no acota bien la edad, y lo segundo no permite comparar capas
+alejadas entre sí.
+
+### Ejercicios
+
+1. ● ¿Qué dos condiciones debe cumplir un fósil guía?
+2. ● Explica en qué se basa el principio de sucesión faunística.
+3. ●● ¿Por qué un fósil que vivió durante 300 millones de años sería un mal fósil guía?
+4. ●●● Dos capas de rocas, en dos países distintos, contienen la misma especie de ammonite fósil. ¿Qué puedes deducir sobre la edad relativa de esas dos capas, aunque estén a miles de kilómetros?
+
+## 4. Leer un corte geológico completo
+
+Ahora se combinan los tres principios anteriores en un mismo corte, que es
+lo que de verdad se te va a pedir: leer la historia entera, no un principio
+suelto.
+
+Corte esquemático (de arriba hacia abajo, tal y como aparecería excavado):
+
+```
+Superficie
+───────────────────────────────────────
+Capa D — arenisca, sin fósiles
+═══════ ═══════ ═══════ ═══════  ← falla F, corta A, B y C, no corta D
+Capa C — caliza con fósiles de trilobites
+───────────────────────────────────────
+Capa B — pizarra oscura
+▓▓▓ dique de basalto E, atraviesa A y B ▓▓▓
+───────────────────────────────────────
+Capa A — arenisca roja
+```
+
+![Corte geológico esquemático con capas horizontales, una falla y una intrusión ígnea, para aplicar los principios de datación relativa.](figuras/corte-geologico-principios.svg){#fig-corte-geologico fig-alt="Un bloque diagrama con cuatro capas horizontales apiladas, etiquetadas de la 1, abajo y más antigua, a la 4, arriba y más moderna. Una falla, dibujada como una línea oscura diagonal, atraviesa las cuatro capas de lado a lado, lo que indica que es posterior a todas ellas. Una intrusión ígnea, dibujada como una franja roja sinuosa, atraviesa tanto las capas como la propia falla, lo que indica que es la estructura más reciente de todo el corte."}
+
+### Ejemplo resuelto
+
+*Deduce el orden completo de los acontecimientos del corte anterior.*
+
+Se aplican los principios uno por uno, en el orden en que dan información:
+
+1. **Superposición** (capas A, B, C, D): de abajo a arriba, el orden de
+   depósito es A → B → C → D.
+2. **Intersección** del dique E: atraviesa A y B, así que es más moderno que
+   ambas. No hay información sobre si atraviesa C o D, porque no llega tan
+   arriba: eso significa que E se formó después de B pero antes de que C se
+   depositase encima y lo sellase.
+3. **Intersección** de la falla F: corta A, B y C, pero no corta D. Por
+   tanto F es más moderna que C, pero más antigua que D (si hubiera cortado
+   D también, F sería la más moderna de todas).
+4. **Sucesión faunística**: los trilobites de la capa C sitúan esa capa en
+   el Paleozoico, lo que ancla toda la secuencia en el tiempo geológico.
+
+Orden completo, de más antiguo a más moderno: **A → B → dique E → C → falla
+F → D**.
+
+### Ejercicios
+
+1. ● En el corte del ejemplo, ¿qué es más antiguo: el dique E o la capa C?
+2. ●● ¿Por qué se puede afirmar que la falla F es más antigua que la capa D?
+3. ●●● Un corte tiene, de abajo a arriba, capas 1, 2 y 3, una falla que corta 1 y 2 pero no 3, y un dique que atraviesa únicamente la capa 1. Ordena todos los elementos de más antiguo a más moderno y explica cada paso.
+
+### Ejemplo a medias
+
+*Un corte muestra, de abajo a arriba, las capas P, Q y R, horizontales y sin
+alterar. Una falla corta las capas P y Q, pero no llega a la capa R. La capa
+P contiene un fósil guía característico de una época muy antigua.*
+
+Completa el razonamiento:
+
+- Por superposición, el orden de depósito de las capas es
+  `________________`.
+- Por intersección, la falla es más moderna que `________________` pero más
+  antigua que `________________`.
+- El fósil guía de la capa P aporta información sobre
+  `\underline{\phantom{la edad concreta (época) en la que se formó esa capa}}`.
+
+Con estos tres datos, ¿en qué momento de la historia del corte situarías la
+falla: antes o después de que se depositara R? Justifícalo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: si en un corte un dique atraviesa las capas 1 y 2 pero está
+cubierto por la capa 3 sin que esta aparezca atravesada, ¿qué es más antiguo,
+el dique o la capa 3?
+:::
+
+## 5. El tiempo geológico: eones, eras y periodos
+
+La historia de la Tierra, unos 4 600 millones de años, es demasiado larga
+para manejarla sin dividirla. Se organiza en unidades cada vez más pequeñas,
+igual que un libro se divide en partes, capítulos y páginas:
+
+$$\text{eón} > \text{era} > \text{periodo}$$
+
+| Eón | Duración aproximada | Rasgo principal |
+|---|---|---|
+| **Precámbrico** (Hádico, Arcaico, Proterozoico) | Desde el origen de la Tierra hasta hace unos 540 millones de años | Ocupa el 85 % de la historia de la Tierra; vida sobre todo unicelular |
+| **Fanerozoico** | Desde hace unos 540 millones de años hasta hoy | Vida compleja y abundante, con muchos fósiles conservados |
+
+El Fanerozoico, aunque es el eón más corto, es el que mejor se conoce
+—precisamente por la abundancia de fósiles— y se divide en tres eras:
+
+| Era | Cuándo (aprox.) | Algún acontecimiento característico |
+|---|---|---|
+| **Paleozoico** | 540 – 250 millones de años | Los trilobites del ejemplo anterior; primeros vertebrados y plantas terrestres |
+| **Mesozoico** | 250 – 66 millones de años | Los ammonites del apartado 3; dominio de los dinosaurios |
+| **Cenozoico** | 66 millones de años – hoy | Extinción de los dinosaurios (66 Ma) y expansión de los mamíferos |
+
+Cada era se divide a su vez en **periodos** (por ejemplo, el Paleozoico
+incluye el Cámbrico, el Devónico o el Pérmico), que no es necesario memorizar
+entero: lo importante es entender la jerarquía y saber situar en ella un
+acontecimiento a partir de sus fósiles.
+
+### Ejercicios
+
+1. ● Ordena de mayor a menor: periodo, eón, era.
+2. ● ¿En qué eón estamos actualmente?
+3. ●● ¿Por qué el Fanerozoico es el eón mejor conocido, aunque sea el más corto?
+4. ●●● Si encuentras un fósil de ammonite en una capa, ¿en qué era situarías esa capa? Explica el razonamiento apoyándote en lo visto en el apartado 3.
+
+## 6. Datación relativa y datación absoluta
+
+Todo lo visto hasta ahora —horizontalidad, superposición, intersección,
+sucesión faunística— es **datación relativa**: permite ordenar
+acontecimientos sin saber cuántos años tiene cada uno.
+
+Para poner una **edad en años** hace falta otra herramienta: la **datación
+absoluta**, basada en la desintegración radiactiva. Algunos átomos de ciertos
+minerales son inestables (isótopos radiactivos) y se transforman en otros
+elementos a un ritmo constante y conocido, medido en **periodos de
+semidesintegración** (el tiempo que tarda en desintegrarse la mitad de los
+átomos radiactivos presentes). Midiendo cuánto isótopo original queda en una
+roca, se calcula su edad en años.
+
+| | Datación relativa | Datación absoluta |
+|---|---|---|
+| Qué establece | El orden de los acontecimientos | La edad en años |
+| Se basa en | Principios geológicos (superposición, intersección, fósiles) | Desintegración radiactiva de isótopos |
+| Ejemplo de uso | «Esta capa es más antigua que aquella» | «Esta roca tiene 200 millones de años» |
+
+Las dos se complementan: la relativa da la secuencia de la historia; la
+absoluta pone fecha a los capítulos.
+
+### Ejercicios
+
+1. ● ¿Qué tipo de datación usa la sucesión faunística: relativa o absoluta?
+2. ● ¿En qué se basa la datación absoluta?
+3. ●● Explica con tus palabras qué es el periodo de semidesintegración.
+4. ●●● Un corte muestra que la capa A es más antigua que la capa B (datación relativa). Un laboratorio data la capa A en 300 millones de años por métodos radiométricos (datación absoluta). ¿Qué puedes afirmar sobre la edad mínima de la capa B? Razónalo.
+
+## Resumen visual
+
+**Los principios, en una tabla**
+
+| Principio | Qué permite deducir |
+|---|---|
+| Horizontalidad | Las capas inclinadas fueron deformadas después de depositarse |
+| Superposición | En una serie sin alterar, lo de abajo es más antiguo |
+| Intersección | Lo que corta es más moderno que lo cortado |
+| Sucesión faunística | Estratos con fósiles distintos corresponden a épocas distintas |
+
+**La escala del tiempo**
+
+$$\text{eón} > \text{era} > \text{periodo}$$
+
+Precámbrico (85 % de la historia) → Fanerozoico → Paleozoico, Mesozoico,
+Cenozoico.
+
+**Dos formas de datar**
+
+Relativa (orden, con principios geológicos) + absoluta (años, con
+desintegración radiactiva) = la historia completa de un corte, ordenada y
+fechada.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En una serie de capas sin alterar, lo de abajo es siempre más antiguo (superposición).
+2. Lo que atraviesa a otra roca es siempre más moderno que ella (intersección).
+3. Los fósiles guía —breves en el tiempo, amplios en el espacio— permiten datar estratos alejados entre sí.
+4. La historia de la Tierra se organiza en eones, eras y periodos; el Fanerozoico, el más corto, es el mejor conocido.
+5. La datación relativa ordena acontecimientos; la datación absoluta, con isótopos radiactivos, les pone una edad en años.
+:::
+
+## Autoevaluación
+
+1. Enuncia el principio de superposición con tus palabras.
+2. **Verdadero o falso, justificando:** «Una falla que corta varias capas es más antigua que todas ellas».
+3. Explica qué es un fósil guía y pon un ejemplo.
+4. Describe qué información aporta una discordancia sobre la historia de un corte.
+5. **Encuentra el error.** Un alumno afirma: «Como el dique está dibujado en la parte inferior del corte, debe de ser el elemento más antiguo». ¿Dónde falla?
+6. Ordena de mayor a menor: era, periodo, eón.
+7. Explica la diferencia entre datación relativa y datación absoluta con un ejemplo de cada una.
+8. ¿Por qué el principio de horizontalidad es necesario antes de aplicar la superposición a un corte con capas inclinadas?
+9. Nombra las tres eras del Fanerozoico y ordénalas de más antigua a más reciente.
+10. Un geólogo encuentra un dique que atraviesa las capas 1 y 2, pero no la capa 3, situada por encima. Explica qué puede deducir sobre la edad relativa del dique.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. En una serie de capas que no ha sido volcada ni alterada, la capa situada más abajo es la más antigua, porque no se puede depositar un sedimento sobre otro que todavía no existe.
+
+2. **Falso.** Es justo al revés: por el principio de intersección, todo lo que corta a otro elemento es **más moderno** que el elemento cortado. Una falla que corta varias capas es más reciente que todas ellas.
+
+3. Un fósil guía es aquel que vivió durante un periodo de tiempo breve y se distribuyó por una zona muy amplia, lo que permite datar y correlacionar estratos alejados entre sí con precisión. Ejemplo: los trilobites (Paleozoico) o los ammonites (Mesozoico).
+
+4. Una discordancia marca un hueco en la historia del corte: una superficie de erosión que separa un conjunto de rocas más antiguo, deformado y erosionado, de otro más moderno depositado encima. Indica un periodo sin depósito o con erosión del que no queda registro directo.
+
+5. Falla en decidir la edad por la posición en el dibujo. La edad relativa nunca se decide por dónde aparece dibujado un elemento, sino por la relación de corte: si el dique atraviesa unas capas, es más moderno que ellas, esté dibujado donde esté.
+
+6. Eón > era > periodo.
+
+7. La datación relativa establece el orden de los acontecimientos sin conocer su edad en años, usando principios geológicos (por ejemplo, «esta capa es más antigua que aquella» por superposición). La datación absoluta calcula la edad en años mediante la desintegración radiactiva de isótopos (por ejemplo, «esta roca tiene 300 millones de años»).
+
+8. Porque la superposición asume que las capas están en su posición de depósito original, es decir, horizontales. Si están inclinadas, primero hay que aplicar la horizontalidad para saber que fueron deformadas después de formarse, y solo entonces se puede razonar con seguridad sobre el orden vertical.
+
+9. Paleozoico, Mesozoico y Cenozoico, de más antigua a más reciente.
+
+10. Por el principio de intersección, el dique es más moderno que las capas 1 y 2, porque las atraviesa. Como no corta la capa 3, el dique se formó antes de que esta se depositara: es más antiguo que la capa 3. Por tanto, el dique se formó en algún momento entre el depósito de la capa 2 y el de la capa 3.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar horizontalidad y superposición | | | |
+| Aplicar el principio de intersección | | | |
+| Usar fósiles guía y sucesión faunística | | | |
+| Deducir la historia completa de un corte | | | |
+| Situar acontecimientos en el tiempo geológico | | | |
+| Distinguir datación relativa y absoluta | | | |
+:::
+
+## Para ampliar
+
+- **Instituto Geológico y Minero de España (IGME-CSIC)** — Mapas geológicos, columnas estratigráficas y guías de puntos de interés geológico de toda España, útiles para practicar con cortes reales. <https://www.igme.es/>
+- **Museo Geominero (IGME-CSIC, Madrid)** — Colección pública de fósiles, minerales y rocas de referencia, con explicación de la escala del tiempo geológico. <https://www.igme.es/museo/>

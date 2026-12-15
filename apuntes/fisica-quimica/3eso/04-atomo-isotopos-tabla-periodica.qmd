@@ -1,0 +1,593 @@
+---
+title: "El átomo, los isótopos y la tabla periódica"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 4
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Aplicación de los conocimientos sobre la estructura atómica de la materia para
+  entender la formación de iones, la existencia, formación y propiedades de los
+  isótopos y ordenación de los elementos de la tabla periódica. Estructura
+  atómica de la materia. Isótopos. Tabla periódica y propiedades de los
+  elementos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 6: explicar por qué los elementos de un mismo grupo se parecen, argumentando desde los electrones de la última capa y no desde la posición en la tabla."
+  - codigo: "6.1"
+    texto: "Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por la humanidad, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente."
+    donde: "Apartado 1 entero: los cuatro modelos atómicos como cadena de correcciones, cada uno derribado por un experimento concreto. Y el apartado 5.1, con los huecos que Mendeléyev dejó a propósito."
+objetivos:
+  - "Ordenar los modelos atómicos y explicar qué experimento derribó cada uno"
+  - "Identificar las partículas subatómicas y su carga, masa y localización"
+  - "Calcular protones, neutrones y electrones a partir de Z y A"
+  - "Explicar qué son los isótopos y para qué se utilizan"
+  - "Escribir la configuración electrónica por capas de los primeros elementos"
+  - "Localizar un elemento en la tabla periódica y deducir propiedades de su posición"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Atomo3.pdf, 3-eso/SistemaPeriodico3.pdf y 3-eso/SPImprimible.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_el_atomo_y_los_modelos_atomicos-JS y EDAD_3eso_concepto_atomo_moderno-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden histórico de los modelos y de las escenas interactivas disponibles. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/estructura-atomica/estructura-atomica-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de la estructura atómica. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Ordenar los modelos atómicos y explicar qué experimento derribó cada uno"
+    actividades: "Apartado 1 (Los modelos atómicos), ejercicios de esa sección"
+    criterio: "6.1"
+  - objetivo: "Identificar las partículas subatómicas y su carga, masa y localización"
+    actividades: "Apartado 2 (Las partículas del átomo), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular protones, neutrones y electrones a partir de Z y A"
+    actividades: "Apartado 2 (Las partículas del átomo), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar qué son los isótopos y para qué se utilizan"
+    actividades: "Apartado 3 (Los isótopos), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Escribir la configuración electrónica por capas de los primeros elementos"
+    actividades: "Apartado 4 (La corteza: electrones por capas), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Localizar un elemento en la tabla periódica y deducir propiedades de su posición"
+    actividades: "Apartado 5 (La tabla periódica), ejercicios de esa sección"
+    criterio: "6.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una hoja de oro que devolvió las balas\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 9 |
+| **Se da por sabido** | El átomo y los elementos (FyQ 2º ESO); notación científica (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Ordenar** los modelos atómicos y qué experimento derribó cada uno.
+2. **Identificar** las partículas subatómicas.
+3. **Calcular** protones, neutrones y electrones a partir de Z y A.
+4. **Explicar** qué son los isótopos y para qué sirven.
+5. **Escribir** la configuración electrónica por capas.
+6. **Deducir** propiedades de un elemento a partir de su posición.
+
+## ¿Qué necesitas recordar?
+
+1. De 2º ESO: ¿qué tres partículas forman un átomo y qué carga tiene cada una?
+2. De 2º ESO: ¿qué es un elemento químico?
+3. Del tema 1: escribe 0,000 000 000 1 en notación científica.
+4. ¿Por qué crees que el helio y el neón, tan distintos en todo lo demás, no reaccionan casi con nada?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Protón (+), neutrón (sin carga) y electrón (−).
+2. Una sustancia pura formada por un solo tipo de átomo.
+3. $1 \cdot 10^{-10}$ m, que es aproximadamente el tamaño de un átomo.
+4. Aún no lo sabes con certeza, pero al final del tema tendrás una respuesta
+   precisa: **tienen la última capa completa**. Todo el apartado 6 va de eso.
+:::
+
+## Una hoja de oro que devolvió las balas
+
+En 1909, en el laboratorio de Ernest Rutherford en Manchester, Hans Geiger y
+Ernest Marsden bombardearon una lámina de oro finísima con partículas alfa. El
+modelo que todos aceptaban entonces decía que el átomo era una masa blanda de
+carga positiva con electrones incrustados, así que las partículas debían
+atravesarla casi sin desviarse.
+
+Casi todas lo hicieron. Pero **una de cada ocho mil rebotó hacia atrás**.
+
+Rutherford escribió que fue como disparar un proyectil contra un papel de seda y
+verlo volver. La única explicación posible era que toda la carga positiva y casi
+toda la masa del átomo estuvieran concentradas en un punto diminuto en el centro,
+con el resto vacío.
+
+Ese es el modo en que avanza la ciencia, y es lo que pide el criterio 6.1 del
+decreto: no una lista de modelos que memorizar, sino **una cadena de ideas que
+alguien tumbó con un experimento**.
+
+## 1. Los modelos atómicos
+
+### 1.1 Dalton (1803): el átomo indivisible
+
+La materia está formada por átomos indivisibles e indestructibles. Dentro de un
+elemento todos los átomos son idénticos, y ninguno se parece a los de un
+elemento distinto.
+
+**Explicaba** las leyes ponderales que verás en el tema 7 (Lavoisier y Proust).
+
+**Falló** cuando Thomson descubrió que había algo más pequeño dentro.
+
+### 1.2 Thomson (1897): el pudin de pasas
+
+Al estudiar los rayos catódicos, Thomson descubrió el **electrón**: una partícula
+con carga negativa, miles de veces más ligera que el átomo. Si el átomo es
+neutro y contiene cargas negativas, tiene que haber carga positiva en alguna
+parte.
+
+Su modelo: una esfera de carga positiva con los electrones incrustados, como las
+pasas en un pudin.
+
+**Explicaba** la electrización de los cuerpos: frotar arranca o añade electrones.
+
+**Falló** con el experimento de la lámina de oro.
+
+### 1.3 Rutherford (1911): el átomo casi vacío
+
+Si algunas partículas rebotan, la carga positiva no puede estar repartida: tiene
+que estar concentrada en un **núcleo** minúsculo, con los electrones girando
+alrededor a mucha distancia.
+
+Y las proporciones son asombrosas: **el núcleo es unas cien mil veces más pequeño
+que el átomo**. Si un átomo fuera un estadio de fútbol, el núcleo sería una
+canica en el centro del campo. Todo lo demás está vacío.
+
+**Explicaba** el rebote de las partículas alfa.
+
+**Falló** por una razón teórica: según la física conocida, un electrón girando
+debería perder energía y caer al núcleo en una fracción de segundo. La materia no
+podría existir.
+
+### 1.4 Bohr (1913): las órbitas permitidas
+
+Bohr propuso que los electrones solo pueden estar en **ciertas órbitas o capas**,
+cada una con una energía fija, y que mientras están en ellas no pierden energía.
+Solo la ganan o la pierden al **saltar** de una a otra.
+
+**Explicaba** por qué los átomos emiten luz de colores concretos y no de todos:
+cada salto corresponde a una energía y esa energía a un color. Es el principio
+del análisis de la luz de las estrellas, que es como sabemos de qué están hechas.
+
+::: {.callout-tip title="Recuerda"}
+Ninguno de estos científicos «se equivocó» en el sentido corriente de la palabra.
+Cada modelo explicaba todo lo que se sabía cuando se propuso, y cayó cuando
+apareció un dato nuevo que no encajaba.
+
+Esa es la diferencia entre la ciencia y un dogma: **un modelo científico se
+sostiene mientras funcione y se cambia cuando la realidad lo contradice**. El
+modelo actual es igual de revisable: si aparecieran evidencias que no encajan,
+habría que ampliarlo.
+:::
+
+### Ejercicios
+
+1. ● Ordena cronológicamente: Bohr, Dalton, Rutherford, Thomson.
+2. ● ¿Qué partícula descubrió Thomson y con qué experimento?
+3. ●● ¿Qué observación del experimento de la lámina de oro obligó a inventar el núcleo?
+4. ●●● El modelo de Rutherford era coherente con el experimento y aun así se descartó. ¿Por qué? ¿Qué dice eso sobre cómo se juzga un modelo científico?
+
+## 2. Las partículas del átomo
+
+| Partícula | Carga | Masa relativa | Dónde está |
+|---|---|---|---|
+| **Protón** | $+1$ | 1 | Núcleo |
+| **Neutrón** | 0 | 1 | Núcleo |
+| **Electrón** | $-1$ | $\approx \frac{1}{1\,836}$ | Corteza |
+
+Como el electrón es casi 2 000 veces más ligero, **prácticamente toda la masa
+está en el núcleo**, y como el núcleo es diminuto, la materia es
+extraordinariamente densa donde hay algo y vacía donde no.
+
+Un átomo neutro tiene **tantos electrones como protones**: las cargas se
+compensan.
+
+### 2.1 Los dos números que identifican a un átomo
+
+$$^{A}_{Z}\text{X}$$
+
+| | Nombre | Qué cuenta |
+|---|---|---|
+| $Z$ | **Número atómico** | Protones |
+| $A$ | **Número másico** | Protones + neutrones |
+
+Y de ahí:
+
+$$\text{neutrones} = A - Z$$
+
+**Z es la identidad del elemento.** Un átomo con 6 protones es carbono, siempre,
+pase lo que pase con los neutrones. Cambiar Z es cambiar de elemento.
+
+### Ejemplo resuelto
+
+*Determina las partículas de $^{23}_{11}\text{Na}$.*
+
+$$\text{protones} = Z = 11$$
+$$\text{neutrones} = A - Z = 23 - 11 = 12$$
+$$\text{electrones} = 11 \quad \text{(es neutro)}$$
+
+### Ejemplo a medias
+
+*Determina las partículas de $^{40}_{18}\text{Ar}$, que es neutro.*
+
+$$\text{protones} = Z = \underline{\phantom{18}}$$
+$$\text{neutrones} = A - Z = 40 - \underline{\phantom{18}} = \underline{\phantom{22}}$$
+$$\text{electrones} = \underline{\phantom{18}}$$
+
+Comprueba que los neutrones no te salen negativos y que los electrones coinciden
+con los protones, porque el enunciado dice que es neutro.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el número másico con la masa, o restar al revés.
+
+$A$ **no** es la masa en gramos: es solo el recuento de partículas del núcleo, un
+número entero sin unidades.
+
+Y los neutrones son $A - Z$, nunca $Z - A$. Comprobación instantánea: **el
+resultado no puede salir negativo**. Si te sale, has restado al revés.
+:::
+
+### Ejercicios
+
+1. ● Determina las partículas de $^{16}_{8}\text{O}$.
+2. ● Un átomo tiene 17 protones y 18 neutrones. Escribe su Z y su A.
+3. ●● Un átomo neutro tiene 20 electrones y 20 neutrones. ¿Cuál es su A?
+4. ●●● ¿Puede haber dos elementos distintos con el mismo A? ¿Y con el mismo Z? Justifícalo.
+
+## 3. Los isótopos
+
+**Isótopos** son átomos del mismo elemento —mismo Z— con **distinto número de
+neutrones**, y por tanto distinto A.
+
+$$^{12}_{6}\text{C} \qquad ^{13}_{6}\text{C} \qquad ^{14}_{6}\text{C}$$
+
+Los tres son carbono, porque los tres tienen 6 protones. Se diferencian en tener
+6, 7 y 8 neutrones.
+
+Como la química la deciden los electrones y los neutrones no tienen carga, **los
+isótopos de un elemento tienen prácticamente las mismas propiedades químicas**:
+a efectos de este curso, reaccionan igual. Lo que cambia es la masa y, en algunos
+casos, la estabilidad del núcleo.
+
+![Dos isótopos del carbono: el mismo número de protones, distinto número de neutrones.](figuras/atomo-isotopos.svg){#fig-atomo-isotopos fig-alt="Dos átomos de carbono con su núcleo y dos capas de electrones. El carbono-12, a la izquierda, tiene en el núcleo 6 protones y 6 neutrones, con Z = 6 y A = 12. El carbono-14, a la derecha, tiene los mismos 6 protones pero 8 neutrones, con Z = 6 y A = 14. Mismo número atómico, distinto número másico: esa es la definición de isótopo."}
+
+### 3.1 Por qué las masas atómicas no son números redondos
+
+En la tabla periódica el cloro aparece con masa **35,5**, y ningún átomo de cloro
+pesa eso. Lo que ocurre es que en la naturaleza hay dos isótopos mezclados:
+
+| Isótopo | Abundancia |
+|---|---|
+| $^{35}\text{Cl}$ | ≈ 76 % |
+| $^{37}\text{Cl}$ | ≈ 24 % |
+
+La masa atómica se obtiene haciendo la **media ponderada**: cada isótopo aporta
+su masa multiplicada por lo abundante que sea. Es la misma media ponderada que
+viste en Matemáticas:
+
+$$0{,}76 \cdot 35 + 0{,}24 \cdot 37 = 26{,}6 + 8{,}88 = 35{,}5$$
+
+### 3.2 Para qué sirven
+
+- **Datación con carbono-14.** El ¹⁴C es inestable y se desintegra a ritmo
+  conocido: la mitad desaparece cada 5 730 años. Midiendo cuánto queda en un
+  resto orgánico se calcula su antigüedad. Es la técnica con la que se fechan
+  restos de madera, huesos o carbón de yacimientos arqueológicos.
+- **Medicina.** Los isótopos radiactivos se usan como trazadores en diagnóstico
+  por imagen y en radioterapia.
+- **Energía.** El uranio-235 es el isótopo que se fisiona con los neutrones lentos
+  de una central nuclear. El U-238, mucho más abundante, no sirve para eso, aunque
+  puede transformarse en otro material aprovechable.
+
+Y aquí aparece lo que pide el criterio 6.1 sobre «repercusiones mutuas»: el mismo
+conocimiento sirve para datar una pintura rupestre, para curar un tumor y para
+fabricar un arma. **La ciencia proporciona la herramienta; qué se hace con ella
+es una decisión social.**
+
+### Ejercicios
+
+1. ● ¿En qué se parecen y en qué se diferencian $^{35}\text{Cl}$ y $^{37}\text{Cl}$?
+2. ● ¿Cuántos neutrones tiene $^{14}_{6}\text{C}$?
+3. ●● Un elemento tiene dos isótopos, uno de masa 10 (20 %) y otro de masa 11 (80 %). Calcula su masa atómica.
+4. ●●● ¿Por qué los isótopos de un elemento reaccionan químicamente igual, si tienen masas distintas?
+
+## 4. La corteza: electrones por capas
+
+Los electrones se distribuyen en **capas** alrededor del núcleo. En este curso
+basta con las tres primeras y con cuántos electrones caben:
+
+| Capa | Caben |
+|---|---|
+| 1.ª | 2 |
+| 2.ª | 8 |
+| 3.ª | 8 |
+
+Se van llenando **de dentro hacia fuera**, y no se empieza una nueva hasta
+completar la anterior.
+
+### Ejemplo resuelto
+
+*Escribe la configuración electrónica por capas del sodio (Z = 11) y del cloro
+(Z = 17).*
+
+**Sodio**: 11 electrones.
+
+$$2, \ 8, \ 1$$
+
+**Cloro**: 17 electrones.
+
+$$2, \ 8, \ 7$$
+
+Ese último número —los electrones de la **capa más externa**— es el que decide
+todo el comportamiento químico del elemento. Se llaman **electrones de valencia**,
+y son los protagonistas del tema 5.
+
+::: {.callout-note title="Vocabulario"}
+- **Número atómico (Z)**: protones. Identifica al elemento.
+- **Número másico (A)**: protones más neutrones.
+- **Isótopos**: mismo Z, distinto A.
+- **Electrones de valencia**: los de la capa más externa.
+:::
+
+### Ejercicios
+
+1. ● Escribe la configuración por capas de: He (Z = 2), O (Z = 8), Ne (Z = 10).
+2. ● ¿Cuántos electrones de valencia tiene el nitrógeno (Z = 7)?
+3. ●● Escribe la configuración del calcio (Z = 20). Necesitarás una cuarta capa.
+4. ●●● ¿Qué tienen en común las configuraciones del litio (Z = 3), el sodio (Z = 11) y el potasio (Z = 19)?
+
+## 5. La tabla periódica
+
+### 5.1 Mendeléyev y los huecos
+
+En 1869 Dmitri Mendeléyev ordenó los 63 elementos conocidos por masa creciente y
+observó que **las propiedades se repetían periódicamente**. Al colocarlos en
+filas, los de propiedades parecidas caían en la misma columna.
+
+Pero para que el patrón cuadrara tuvo que hacer algo audaz: **dejar huecos**. Y
+no se limitó a dejarlos: predijo las propiedades de los elementos que faltaban
+—densidad, masa, color, con qué reaccionarían—.
+
+Cuando en 1886 se descubrió el germanio, sus propiedades coincidían casi
+exactamente con las que Mendeléyev había escrito quince años antes para un
+elemento que nadie había visto.
+
+**Eso es lo que distingue a una buena teoría**: no solo ordena lo que ya sabes,
+sino que se arriesga a predecir lo que aún no. Una teoría que solo explica lo ya
+conocido no ha demostrado gran cosa.
+
+### 5.2 Cómo está organizada hoy
+
+La tabla actual ordena por **número atómico creciente**, no por masa. Ese cambio
+resolvió las pocas inversiones que le chirriaban a Mendeléyev.
+
+| | Qué es | Qué indica |
+|---|---|---|
+| **Periodo** | Cada fila (7 en total) | El número de **capas** con electrones |
+| **Grupo** | Cada columna (18 en total) | Los **electrones de valencia** |
+
+El periodo se lee directamente: tres capas, periodo 3. El grupo tiene un salto
+que conviene tener en cuenta:
+
+| Electrones de valencia | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Grupo | 1 | 2 | 13 | 14 | 15 | 16 | 17 | 18 |
+
+**A partir de tres electrones hay que sumar 10.** No es un capricho: entre el
+grupo 2 y el 13 se intercalan los diez grupos de metales de transición, que
+llenan una capa interior antes que la externa. Como en 3.º ESO solo trabajas con
+los elementos de los extremos de la tabla, basta con recordar el salto.
+
+Y de ahí sale la conexión que da sentido a toda la tabla:
+
+> Los elementos de un mismo grupo tienen propiedades parecidas **porque tienen el
+> mismo número de electrones en la última capa**.
+
+No se parecen por estar juntos en la tabla: **están juntos porque se parecen**, y
+se parecen por su configuración electrónica. La tabla no es la causa, es el mapa.
+
+### Ejemplo resuelto
+
+*El sodio tiene Z = 11. Deduce su periodo y su grupo a partir de su
+configuración.*
+
+$$2, \ 8, \ 1$$
+
+Tiene electrones en **tres capas** → periodo **3**.
+Tiene **un** electrón de valencia → grupo **1**.
+
+Y si en vez de sodio fuera aluminio (2, 8, 3), serían tres capas → periodo 3, y
+tres electrones de valencia → grupo **13**, no grupo 3.
+
+Y como está en el grupo 1, se parecerá al litio y al potasio: los tres son
+metales muy reactivos que reaccionan violentamente con el agua.
+
+### Ejercicios
+
+1. ● ¿En qué periodo y grupo está el oxígeno (Z = 8)?
+2. ● ¿En qué periodo y grupo está el aluminio (Z = 13)?
+3. ●● Un elemento tiene la configuración 2, 8, 5. Di su Z, su periodo y su grupo.
+4. ●●● Mendeléyev colocó el teluro antes que el yodo aunque el teluro pesa más. ¿Por qué tenía razón, si su criterio era la masa?
+
+## 6. Familias y propiedades
+
+### 6.1 Las familias que hay que conocer
+
+| Grupo | Familia | Valencia | Carácter |
+|---|---|---|---|
+| 1 | Alcalinos | 1 e⁻ | Metales muy reactivos |
+| 2 | Alcalinotérreos | 2 e⁻ | Metales reactivos |
+| 17 | Halógenos | 7 e⁻ | No metales muy reactivos |
+| 18 | Gases nobles | 8 e⁻ (o 2 el He) | **Inertes** |
+
+### 6.2 La regla que lo explica todo
+
+Los gases nobles no reaccionan casi con nada porque **ya tienen la última capa
+completa**. Están estables tal cual.
+
+Y de ahí sale la idea que gobierna el tema siguiente: **los demás átomos tienden
+a alcanzar esa configuración de capa completa**, ganando, perdiendo o compartiendo
+electrones. Eso es la **regla del octeto**, un modelo sencillo con excepciones
+conocidas que explica bien los elementos representativos de este curso.
+
+- El sodio (2, 8, 1) tiene un electrón de sobra: le sale barato **perderlo** y
+  quedarse en 2, 8.
+- El cloro (2, 8, 7) tiene un hueco: le sale barato **ganar uno** y llegar a
+  2, 8, 8.
+- Por eso el sodio y el cloro reaccionan tan bien entre sí: uno tiene lo que al
+  otro le falta.
+
+### 6.3 Metales y no metales
+
+Las siguientes son **tendencias generales**, no reglas sin excepción: el mercurio
+es un metal líquido, el grafito es un no metal que conduce y algunos metales son
+quebradizos.
+
+| | Metales (en general) | No metales (en general) |
+|---|---|---|
+| Dónde | Izquierda y centro | Derecha |
+| Aspecto | Brillo metálico | Sin brillo |
+| Conducción | Buena, de calor y electricidad | Mala (aislantes) |
+| Al golpear | Se deforman | Se rompen |
+| Electrones | Tienden a **perderlos** | Tienden a **ganarlos** |
+
+Entre unos y otros hay una franja de **metaloides** (B, Si, Ge, As…) con
+propiedades intermedias. Su lista exacta varía según la fuente, porque la
+frontera no es nítida. El silicio es el más importante de todos: conduce a
+medias, y esa propiedad intermedia es la base de todos los circuitos integrados
+que existen.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: el modelo de Bohr explicaba por qué los átomos emiten luz de
+colores concretos. Relaciónalo con las capas del apartado 4 y explica de dónde
+sale el color de un fuego artificial.
+:::
+
+### Ejercicios
+
+1. ● Di a qué familia pertenecen: potasio (Z = 19), flúor (Z = 9), argón (Z = 18).
+2. ●● Explica por qué los gases nobles no reaccionan casi con nada.
+3. ●● ¿Ganará o perderá electrones el magnesio (Z = 12)? ¿Cuántos?
+4. ●●● El helio tiene 2 electrones de valencia y está en el grupo 18 con elementos que tienen 8. Explica por qué no es una incoherencia.
+
+## Resumen visual
+
+**Los modelos**
+
+| Dalton | Átomo indivisible |
+|---|---|
+| Thomson | Pudin de pasas: descubre el electrón |
+| Rutherford | Núcleo diminuto y corteza vacía |
+| Bohr | Capas de energía fija |
+
+Cada uno cayó por **evidencia**: unas veces un experimento, como el de la lámina
+de oro, y otras una incoherencia teórica, como la del electrón que debía caer al
+núcleo.
+
+**Los números**
+
+$$^{A}_{Z}\text{X} \qquad Z = \text{protones} \qquad A = p + n
+\qquad n = A - Z$$
+
+**Isótopos**: mismo Z, distinto A. Misma química, distinta masa.
+
+**Capas**: 2, 8, 8. Los de la última son los de **valencia**.
+
+**La tabla**
+
+$$\text{periodo} = \text{n.º de capas}
+\qquad
+\text{grupo} = \text{electrones de valencia} \ (+10 \ \text{desde 3})$$
+
+**La regla del octeto**
+
+Todos los átomos tienden a la capa completa del gas noble más cercano. Los
+metales pierden electrones; los no metales los ganan.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Cada modelo atómico cayó cuando un experimento lo contradijo: así funciona la ciencia.
+2. Z identifica al elemento; A solo cuenta partículas del núcleo.
+3. Los isótopos se comportan igual químicamente porque los neutrones no tienen carga.
+4. Los elementos de un grupo se parecen porque comparten electrones de valencia, no por estar juntos en la tabla.
+5. Muchas propiedades químicas dependen sobre todo de los electrones de valencia.
+:::
+
+## Autoevaluación
+
+1. ¿Qué observación experimental obligó a sustituir el modelo de Thomson?
+2. Determina protones, neutrones y electrones de $^{27}_{13}\text{Al}$.
+3. Un átomo neutro tiene 15 protones y 16 neutrones. Escribe su notación $^{A}_{Z}\text{X}$.
+4. **Verdadero o falso, justificando:** «Dos isótopos del mismo elemento reaccionan de forma distinta».
+5. Un elemento tiene dos isótopos: masa 6 (7,5 %) y masa 7 (92,5 %). Calcula su masa atómica.
+6. Escribe la configuración por capas del azufre (Z = 16) y di cuántos electrones de valencia tiene.
+7. Deduce el periodo y el grupo del elemento del ejercicio anterior.
+8. **Encuentra el error.** Un alumno dice que $^{40}_{20}\text{Ca}$ tiene 40 protones y 20 neutrones. ¿Dónde falla?
+9. Explica por qué el sodio y el cloro reaccionan entre sí con tanta facilidad.
+10. ¿Por qué la tabla periódica actual ordena por número atómico y no por masa, como hizo Mendeléyev?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Que en el experimento de la lámina de oro una pequeña fracción de partículas alfa rebotara hacia atrás. Con un átomo de carga positiva repartida eso era imposible: hacía falta concentrarla en un núcleo diminuto.
+
+2. Protones: 13. Neutrones: $27 - 13 = 14$. Electrones: 13.
+
+3. $Z = 15$ y $A = 15 + 16 = 31$, luego $^{31}_{15}\text{P}$ (fósforo).
+
+4. **Falso.** Las propiedades químicas dependen de los electrones, y los isótopos tienen los mismos. Los neutrones cambian la masa y la estabilidad del núcleo, no la forma de reaccionar.
+
+5. $0{,}075 \cdot 6 + 0{,}925 \cdot 7 = 0{,}45 + 6{,}475 = 6{,}9$. (Es el litio.)
+
+6. $2, 8, 6$. Tiene **6** electrones de valencia.
+
+7. Tres capas → periodo **3**. Seis electrones de valencia → grupo **16**.
+
+8. Los tiene cambiados: el subíndice es Z y el superíndice es A. Son **20 protones** y $40 - 20 = 20$ neutrones. Además, 40 protones sería circonio, no calcio.
+
+9. El sodio (2, 8, 1) tiene un electrón de más respecto a la capa completa y el cloro (2, 8, 7) tiene un hueco. Al pasar ese electrón del sodio al cloro, los dos alcanzan configuración de gas noble. Uno tiene justo lo que al otro le falta.
+
+10. Porque ordenar por masa dejaba algunas parejas invertidas respecto a sus propiedades, y Mendeléyev tuvo que colocarlas «mal» según su propio criterio para que la tabla funcionara. Al descubrirse que lo que identifica a un elemento es el número de protones, esas excepciones desaparecieron: no eran excepciones, es que el criterio correcto era otro.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Los modelos y sus experimentos | | | |
+| Calcular partículas con Z y A | | | |
+| Isótopos y masa atómica | | | |
+| Configuración por capas | | | |
+| Situar en la tabla periódica | | | |
+| Deducir propiedades del grupo | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Construye un átomo"** — PhET Interactive Simulations, Universidad de Colorado. Se añaden protones, neutrones y electrones y la simulación dice al instante qué elemento es, si es isótopo y si es ion. Es el apartado 2 y el 3 en las manos. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/build-an-atom>
+- **Simulación "Isótopos y masa atómica"** — PhET, Universidad de Colorado. Permite mezclar isótopos en distintas proporciones y ver cómo sale la masa atómica de la tabla: el apartado 3.1. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/isotopes-and-atomic-mass>
+- **Simulación "Dispersión de Rutherford"** — PhET, Universidad de Colorado. Reproduce el experimento de la lámina de oro y permite comparar con lo que predecía el modelo de Thomson. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/rutherford-scattering>

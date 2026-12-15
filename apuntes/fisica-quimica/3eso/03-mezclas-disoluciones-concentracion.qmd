@@ -1,0 +1,552 @@
+---
+title: "Mezclas, disoluciones y concentración"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 3
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Realización de experimentos de forma guiada relacionados con los sistemas
+  materiales: conocimiento y descripción de sus propiedades, su composición y su
+  clasificación. Mezclas y disoluciones. Concentración.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+    donde: "Apartados 4 y 5: los problemas de concentración y de dilución, donde lo que decide no es la fórmula sino identificar qué masa es la del soluto y cuál la de la disolución."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Apartado 7: elegir el método de separación adecuado a cada mezcla es exactamente diseñar la estrategia, y depende de qué propiedad distinga a los componentes."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+    donde: "Apartado 6: leer una curva de solubilidad para responder cuánto soluto admite el agua a una temperatura dada y cuánto cristaliza al enfriar."
+objetivos:
+  - "Clasificar un sistema material en sustancia pura o mezcla y de qué tipo"
+  - "Identificar soluto y disolvente en una disolución"
+  - "Calcular la concentración en g/L y en porcentaje en masa y en volumen"
+  - "Resolver problemas de dilución"
+  - "Interpretar una curva de solubilidad"
+  - "Elegir el método de separación adecuado a cada mezcla"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Mezclas3.pdf, 3-eso/Disoluciones3.pdf y 3-eso/ResCompMez.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_sustancias_mezclas-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se ordenan la clasificación de la materia y las formas de expresar la concentración. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Clasificar un sistema material en sustancia pura o mezcla y de qué tipo"
+    actividades: "Apartado 1 (Clasificar la materia), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Identificar soluto y disolvente en una disolución"
+    actividades: "Apartado 2 (Disoluciones), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular la concentración en g/L y en porcentaje en masa y en volumen"
+    actividades: "Apartado 3 (La concentración), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Resolver problemas de dilución"
+    actividades: "Apartado 4 (Diluir), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Interpretar una curva de solubilidad"
+    actividades: "Apartado 6 (La solubilidad), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Elegir el método de separación adecuado a cada mezcla"
+    actividades: "Apartado 7 (Separar los componentes), ejercicios de esa sección"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Por qué beber agua de mar no hidrata\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Mezclas y métodos de separación (FyQ 2º ESO); porcentajes y proporcionalidad (Matemáticas); factores de conversión (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** cualquier sistema material.
+2. **Identificar** soluto y disolvente.
+3. **Calcular** concentraciones en g/L y en porcentaje.
+4. **Resolver** problemas de dilución.
+5. **Interpretar** una curva de solubilidad.
+6. **Elegir** el método de separación adecuado.
+
+## ¿Qué necesitas recordar?
+
+1. De 2º ESO: ¿en qué se diferencia una mezcla homogénea de una heterogénea?
+2. De Matemáticas: calcula el 20 % de 150 g.
+3. Del tema 1: ¿cuántos litros son 250 mL?
+4. Si echas azúcar en un vaso de agua y sigues echando, ¿se disuelve siempre?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La homogénea tiene **composición uniforme y una sola fase**; en la heterogénea
+   se distinguen partes distintas.
+2. $0{,}20 \cdot 150 = 30$ g.
+3. $0{,}25$ L.
+4. **No.** Llega un momento en que el azúcar se queda en el fondo. Eso es la
+   solubilidad, y es el apartado 6.
+:::
+
+## Por qué beber agua de mar no hidrata
+
+Beber agua de mar deshidrata. Suena absurdo —es agua— pero es cierto, y la razón
+es una cuestión de concentración.
+
+El agua del mar tiene unos **35 g de sales por litro**. Tu sangre tiene unos 9.
+Tu riñón puede concentrar la orina hasta cierto punto, pero no lo suficiente:
+para eliminar la sal de un litro de agua de mar necesita **más de un litro de
+agua**. El balance sale negativo. Bebes agua y acabas con menos que antes.
+
+Ese número, «35 gramos por litro», es de lo que trata este tema. En 2º ESO
+bastaba con decir que el agua de mar es una mezcla homogénea; en 3º hay que
+poder decir **cuánto** de cada cosa, porque en química casi todo depende de la
+cantidad.
+
+## 1. Clasificar la materia
+
+```
+                        SISTEMA MATERIAL
+                               │
+              ┌────────────────┴────────────────┐
+       SUSTANCIA PURA                        MEZCLA
+    composición fija                   composición variable
+              │                                │
+      ┌───────┴───────┐              ┌─────────┴─────────┐
+   ELEMENTO       COMPUESTO      HOMOGÉNEA           HETEROGÉNEA
+  un solo tipo   dos o más      una sola fase,       varias fases
+   de átomo      combinados      composición         distinguibles
+                                  uniforme
+    Fe, O₂        H₂O, NaCl      (disolución)        arena y agua
+```
+
+Las dos preguntas que resuelven cualquier clasificación:
+
+1. ¿Se puede separar en otras sustancias **por métodos físicos** (filtrar,
+   destilar, evaporar)? Si sí, es una **mezcla**.
+2. Si es sustancia pura, ¿se puede descomponer **por métodos químicos**? Si sí,
+   es un **compuesto**; si no, un **elemento**.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **mezcla** con **compuesto**.
+
+El agua (H₂O) es un compuesto: sus átomos están unidos químicamente, la
+proporción es siempre la misma y sus propiedades no se parecen a las del
+hidrógeno ni a las del oxígeno.
+
+El aire es una mezcla: sus componentes solo están revueltos, la proporción varía
+según el lugar y cada uno conserva sus propiedades.
+
+**La prueba definitiva es la proporción**: en un compuesto es fija —siempre 2 de
+H por 1 de O— y en una mezcla puedes poner la que quieras. Un café puede estar
+más o menos cargado; el agua no puede ser «más acuosa».
+:::
+
+::: {.callout-note title="Vocabulario"}
+- **Sustancia pura**: composición fija y propiedades características constantes.
+- **Elemento**: sustancia pura que no se descompone en otras más simples.
+- **Compuesto**: sustancia pura formada por dos o más elementos combinados.
+- **Disolución**: mezcla homogénea.
+:::
+
+### Ejercicios
+
+1. ● Clasifica: oxígeno, agua salada, granito, dióxido de carbono.
+2. ● ¿Es el acero una sustancia pura o una mezcla? Justifícalo.
+3. ●● Explica por qué el agua es un compuesto y el aire una mezcla, usando la proporción.
+4. ●●● La leche parece homogénea a simple vista, pero al microscopio se ven gotitas de grasa dispersas: es un **coloide**, y se clasifica como heterogénea. ¿Qué te dice ese ejemplo sobre fiarse de la inspección visual para clasificar?
+5. ●●● Te dan un líquido transparente. Describe dos pruebas que te dirían si es una sustancia pura o una disolución.
+
+## 2. Disoluciones
+
+Una **disolución** es una mezcla homogénea de dos o más sustancias.
+
+- **Disolvente**: el medio en el que se dispersan los demás componentes, y el que
+  suele determinar el estado físico de la disolución.
+- **Soluto**: lo que se disuelve en él.
+
+En los casos de clase el disolvente es además el que está en mayor cantidad, y
+esa regla práctica funciona casi siempre. Pero no es la definición, y hay
+excepciones: en un alcohol de 96° hay más etanol que agua.
+
+Al agua se la llama a veces **«disolvente universal»** porque disuelve muchísimas
+sustancias. Es una expresión informal: no existe un disolvente realmente
+universal, y el aceite es el contraejemplo que tienes en la cocina.
+
+### 2.1 No todas son líquidas
+
+| Tipo | Ejemplo |
+|---|---|
+| Sólido en líquido | Sal en agua |
+| Líquido en líquido | Alcohol en agua |
+| Gas en líquido | CO₂ en un refresco |
+| Sólido en sólido | Latón (cobre y cinc) |
+| Gas en gas | El aire |
+
+### 2.2 Según cuánto soluto lleven
+
+| | |
+|---|---|
+| **Diluida** | Poco soluto para el disolvente que hay |
+| **Concentrada** | Mucho soluto |
+| **Saturada** | Lleva ya la máxima cantidad que admite a esa temperatura |
+
+Estos tres términos son **cualitativos**: sirven para hablar, no para calcular.
+Para eso está el apartado siguiente.
+
+### Ejercicios
+
+1. ● Identifica soluto y disolvente: agua con azúcar; alcohol de 96°.
+2. ● Pon un ejemplo de disolución de gas en líquido distinto del refresco.
+3. ●● ¿Por qué el aceite no se disuelve en agua pero sí en otro aceite?
+4. ●●● ¿Puede una disolución diluida estar saturada? Piensa en una sustancia muy poco soluble.
+
+## 3. La concentración
+
+La **concentración** dice cuánto soluto hay en una cantidad dada de disolución.
+Hay tres formas de expresarla en este curso.
+
+### 3.1 Concentración en masa (g/L)
+
+$$c = \frac{m_{\text{soluto}} \ (\text{g})}{V_{\text{disolución}} \ (\text{L})}$$
+
+### 3.2 Porcentaje en masa
+
+$$\% \ \text{en masa} = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100$$
+
+### 3.3 Porcentaje en volumen
+
+$$\% \ \text{en volumen} = \frac{V_{\text{soluto}}}{V_{\text{disolución}}} \cdot 100$$
+
+![Dos vasos con el mismo volumen de disolución y distinta cantidad de soluto disuelto: la concentración es esa proporción.](figuras/concentracion-disolucion.svg){#fig-concentracion-disolucion fig-alt="Dos vasos con el mismo medio litro de disolución. El de la izquierda lleva pocos puntos, 5 gramos de soluto, y es una disolución diluida con concentración 10 g/L. El de la derecha lleva muchos más puntos, 20 gramos de soluto en el mismo volumen, y es una disolución concentrada con concentración 40 g/L. Debajo se recuerda la fórmula: concentración igual a masa de soluto entre volumen de disolución."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Poner en el denominador la masa del **disolvente** en vez de la de la
+**disolución**.
+
+Si disuelves 15 g de sal en 135 g de agua, la disolución pesa
+
+$$15 + 135 = 150 \ \text{g}$$
+
+y el porcentaje es
+
+$$\frac{15}{150} \cdot 100 = 10 \ \%
+\qquad\text{y no}\qquad
+\frac{15}{135} \cdot 100 = 11{,}1 \ \%$$
+
+La regla es sencilla: **abajo va el total**. El soluto también forma parte de la
+disolución, así que también cuenta.
+:::
+
+### Ejemplo resuelto
+
+*Se disuelven 20 g de sal en agua hasta completar 500 mL de disolución. Calcula
+la concentración en g/L.*
+
+$$V = 500 \ \text{mL} = 0{,}5 \ \text{L}$$
+$$c = \frac{20}{0{,}5} = 40 \ \text{g/L}$$
+
+**Comprobación de sentido**: si en medio litro hay 20 g, en un litro habrá el
+doble. 40 g/L. ✓
+
+### Ejemplo resuelto
+
+*Un desinfectante indica «alcohol 70 % en volumen». ¿Cuánto etanol hay en un
+frasco de 250 mL?*
+
+$$V_{\text{soluto}} = \frac{70}{100} \cdot 250 = 175 \ \text{mL}$$
+
+Fíjate en que el enunciado dice **en volumen**. Cuando una etiqueta pone un
+porcentaje sin especificar —el «6 % de acidez» de un vinagre, por ejemplo— no
+puedes suponer cuál es: esa acidez se expresa en gramos de ácido por cada 100 mL,
+que es masa entre volumen. **Antes de calcular, comprueba de qué porcentaje habla
+la etiqueta.**
+
+### Ejemplo a medias
+
+*Se disuelven 15 g de sal hasta completar 300 mL de disolución. Completa los
+huecos.*
+
+$$V = 300 \ \text{mL} = \underline{\phantom{0{,}3}} \ \text{L}$$
+
+$$c = \frac{\underline{\phantom{15}}}{\underline{\phantom{0{,}3}}}
+= \underline{\phantom{50}} \ \text{g/L}$$
+
+Y la comprobación de sentido: si en 300 mL hay 15 g, en un litro habrá algo más
+del triple. ¿Encaja tu resultado?
+
+### Ejercicios
+
+1. ● Calcula la concentración en g/L de 5 g de azúcar en 250 mL de disolución.
+2. ● Calcula el % en masa de 30 g de azúcar en 120 g de agua.
+3. ●● Una disolución de 2 L tiene una concentración de 25 g/L. ¿Cuánto soluto contiene?
+4. ●● Un alcohol es «de 70°», es decir, 70 % en volumen. ¿Cuánto etanol hay en un frasco de 500 mL?
+5. ●●● Se disuelven 8 g de sal en 92 g de agua y la disolución resultante ocupa 96 mL. Calcula el % en masa y la concentración en g/L.
+
+## 4. Diluir
+
+**Diluir** es añadir disolvente. La clave es que al hacerlo **la masa de soluto no
+cambia**: solo se reparte en más volumen.
+
+$$m_{\text{soluto}} = c_1 \cdot V_1 = c_2 \cdot V_2$$
+
+### Ejemplo resuelto
+
+*Se toman 250 mL de una disolución de 40 g/L y se añade agua hasta completar 1 L.
+¿Cuál es la nueva concentración?*
+
+Primero, cuánto soluto había, que es lo único que se conserva:
+
+$$m = 40 \ \frac{\text{g}}{\cancel{\text{L}}} \cdot 0{,}25 \ \cancel{\text{L}} = 10 \ \text{g}$$
+
+Ese soluto está ahora en 1 L:
+
+$$c_2 = \frac{10}{1} = 10 \ \text{g/L}$$
+
+**Comprobación**: hemos multiplicado el volumen por cuatro, así que la
+concentración se divide entre cuatro. $40 : 4 = 10$. ✓
+
+### Ejercicios
+
+1. ●● Se diluyen 100 mL de una disolución de 60 g/L hasta 500 mL. ¿Cuál es la nueva concentración?
+2. ●● ¿Qué volumen de agua hay que añadir a 200 mL de disolución 50 g/L para que quede a 20 g/L?
+3. ●●● Un producto de limpieza concentrado indica «diluir 1 parte en 9 de agua». Si el concentrado está a 200 g/L, ¿a qué concentración queda?
+
+## 5. Preparar una disolución en el laboratorio
+
+Para preparar 250 mL de disolución de 40 g/L:
+
+1. **Calcular** la masa de soluto: $40 \cdot 0{,}250 = 10$ g.
+2. **Pesar** los 10 g en la balanza, sobre un vidrio de reloj.
+3. **Disolver** en un vaso de precipitados con una parte del agua.
+4. **Trasvasar** al matraz aforado de 250 mL, arrastrando los restos con agua.
+5. **Enrasar**: añadir agua hasta que el menisco toque la marca.
+6. **Tapar y agitar**.
+
+::: {.callout-tip title="Recuerda"}
+El paso 5 explica por qué la fórmula lleva **volumen de disolución** y no de
+disolvente: nunca mides 250 mL de agua y le echas la sal. Disuelves primero y
+**completas hasta 250 mL**, porque el soluto también ocupa sitio.
+
+Si mezclaras 250 mL de agua con 10 g de sal, el resultado ocuparía algo más de
+250 mL y la concentración no sería la que buscabas.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué masa de soluto hace falta para preparar 500 mL de disolución a 20 g/L?
+2. ●● Describe el procedimiento para preparar 100 mL de disolución de sulfato de cobre al 5 % en masa (densidad ≈ 1 g/mL). El sulfato de cobre es nocivo y peligroso para el medio ambiente: indica también qué protección usarías y en qué contenedor iría el residuo.
+3. ●●● ¿Por qué se arrastra con agua el vaso de precipitados al trasvasar? ¿Qué error se cometería si no se hiciera?
+
+## 6. La solubilidad
+
+La **solubilidad** de una sustancia es la máxima cantidad que se disuelve en una
+cantidad dada de disolvente **a una temperatura determinada**. Se suele expresar
+en gramos por cada 100 g de agua.
+
+Al llegar a ese límite la disolución está **saturada**. Si además sigues echando
+soluto, el sobrante se queda sin disolver en el fondo.
+
+Ojo con el matiz: **saturada no significa «con posos»**. Una disolución puede
+estar justo en el límite y verse perfectamente transparente. Lo que la define es
+haber alcanzado el máximo, no que se vea el exceso.
+
+### 6.1 La temperatura importa (casi siempre)
+
+| Sustancia | Solubilidad a 20 °C | A 100 °C |
+|---|---|---|
+| Sal común (NaCl) | ≈ 36 g | ≈ 39 g |
+| Nitrato de potasio (KNO₃) | ≈ 31 g | ≈ 245 g |
+
+Fíjate en la diferencia: la sal apenas cambia, y el nitrato de potasio multiplica
+su solubilidad por ocho. Por eso el KNO₃ sirve para hacer cristales en clase y la
+sal no.
+
+Y en los **gases** ocurre lo contrario que en la mayoría de los sólidos: **a más
+temperatura, menos se disuelven**. Por eso un refresco templado pierde el gas y
+por eso el agua de un río calentada por un vertido industrial retiene menos
+oxígeno para los peces.
+
+En los gases influye además **la presión**: cuanta más presión, más gas disuelto.
+De ahí que una botella de refresco no burbujee hasta que la abres.
+
+### 6.2 Leer la curva
+
+Una **curva de solubilidad** representa los gramos que se disuelven por cada
+100 g de agua frente a la temperatura. Con ella se responden dos preguntas:
+
+- **¿Está saturada?** Si el punto queda por debajo de la curva, no; si queda
+  encima, sobra soluto sin disolver.
+- **¿Cuánto cristaliza al enfriar?** La diferencia entre la solubilidad a la
+  temperatura inicial y a la final.
+
+### Ejemplo resuelto
+
+*Se prepara una disolución saturada de KNO₃ en 100 g de agua a 100 °C y se
+enfría hasta 20 °C. ¿Cuánto sólido aparece?*
+
+A 100 °C se habían disuelto unos 245 g. A 20 °C el agua solo admite unos 31 g,
+así que el resto no cabe:
+
+$$245 - 31 = 214 \ \text{g de KNO}_3 \ \text{cristalizan}$$
+
+Eso es exactamente lo que hace la **cristalización** como método de separación:
+usar la caída de solubilidad al enfriar para recuperar el sólido puro.
+
+### Ejercicios
+
+1. ● ¿Qué significa que una disolución esté saturada?
+2. ●● Se echan 40 g de sal en 100 g de agua a 20 °C. ¿Se disuelve todo? ¿Cuánto queda en el fondo?
+3. ●● Explica por qué un refresco pierde el gas más deprisa si está templado.
+4. ●●● Explica por qué un vertido de agua caliente a un río puede matar peces aunque el agua no esté contaminada.
+
+## 7. Separar los componentes
+
+Cada método aprovecha **una propiedad en la que los componentes se diferencian**.
+Elegir el método es, por tanto, preguntarse en qué se diferencian.
+
+| Método | Aprovecha | Sirve para |
+|---|---|---|
+| **Filtración** | Tamaño de partícula | Sólido insoluble en líquido |
+| **Decantación** | Densidad | Líquidos no miscibles, o sólido que sedimenta |
+| **Imantación** | Magnetismo | Un componente ferromagnético |
+| **Evaporación** | Volatilidad | Recuperar el sólido disuelto |
+| **Destilación** | Diferencia de volatilidad | Separar líquidos miscibles |
+| **Cristalización** | Solubilidad con la temperatura | Purificar un sólido |
+| **Cromatografía** | Afinidad por el soporte | Separar sustancias parecidas |
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: los tres primeros métodos de la tabla solo funcionan con mezclas
+**heterogéneas** y los cuatro últimos con **homogéneas**. Explica por qué,
+usando la definición de cada tipo de mezcla.
+:::
+
+### Ejemplo resuelto
+
+*¿Cómo separarías una mezcla de arena, sal y limaduras de hierro?*
+
+Hay que ir por pasos, y cada uno usa una diferencia distinta:
+
+1. **Imán**: se llevan las limaduras de hierro. Es el único componente magnético.
+2. **Agua**: se disuelve la sal y la arena no. Se **filtra**: la arena queda en
+   el papel.
+3. **Evaporación** del filtrado: el agua se va y queda la sal.
+
+Fíjate en el orden. Si empezaras por echar agua, seguirías teniendo el hierro y
+la arena mezclados en el filtro.
+
+### Ejercicios
+
+1. ● ¿Qué método usarías para separar agua y aceite?
+2. ● ¿Y para recuperar la sal del agua del mar?
+3. ●● ¿Y para separar agua y alcohol, que sí se mezclan? Justifica por qué no sirve la decantación.
+4. ●●● Diseña el procedimiento completo para separar una mezcla de serrín, sal y trocitos de plomo, indicando qué propiedad usas en cada paso.
+
+## Resumen visual
+
+**Clasificación**
+
+$$\text{material} \to
+\begin{cases}
+\text{sustancia pura} \to \begin{cases}\text{elemento} \\ \text{compuesto}\end{cases} \\
+\text{mezcla} \to \begin{cases}\text{homogénea (disolución)} \\ \text{heterogénea}\end{cases}
+\end{cases}$$
+
+**Concentración**
+
+$$c = \frac{m_{\text{soluto}}}{V_{\text{disolución}}} \ (\text{g/L})
+\qquad
+\% = \frac{m_{\text{soluto}}}{m_{\text{disolución}}} \cdot 100$$
+
+Abajo va **el total**, no el disolvente.
+
+**Diluir**
+
+El soluto no cambia: $c_1 V_1 = c_2 V_2$.
+
+**Solubilidad**
+
+| Sólidos | Más temperatura, más se disuelven |
+|---|---|
+| Gases | Más temperatura, **menos** se disuelven |
+
+**Separar**
+
+Cada método usa una diferencia: tamaño, densidad, magnetismo, punto de
+ebullición, solubilidad.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En un compuesto la proporción es fija; en una mezcla la eliges tú.
+2. En el denominador de un porcentaje va la disolución entera, soluto incluido.
+3. Al diluir, la masa de soluto se conserva: solo cambia el volumen.
+4. La solubilidad depende de la temperatura, y en los gases al revés que en los sólidos.
+5. Elegir un método de separación es preguntarse en qué se diferencian los componentes.
+:::
+
+## Autoevaluación
+
+1. Clasifica: bronce, ozono, agua con gas, cloruro de sodio, niebla.
+2. **Verdadero o falso, justificando:** «El aire es un compuesto porque siempre tiene oxígeno y nitrógeno».
+3. Identifica soluto y disolvente en un refresco con gas.
+4. Calcula la concentración en g/L de 12 g de soluto en 400 mL de disolución.
+5. Calcula el % en masa de 25 g de sal en 475 g de agua.
+6. **Encuentra el error.** Un alumno calcula el % en masa de 20 g de azúcar en 80 g de agua y escribe 25 %. ¿Dónde falla?
+7. ¿Cuánto soluto hay en 750 mL de una disolución de 16 g/L?
+8. Se diluyen 50 mL de disolución 80 g/L hasta 400 mL. Calcula la nueva concentración.
+9. A 20 °C la solubilidad de una sal es 36 g por 100 g de agua. Se echan 50 g en 100 g de agua. ¿Cuánto se disuelve y cuánto queda en el fondo?
+10. Explica cómo separarías una mezcla de agua, aceite y arena.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Bronce: mezcla homogénea (aleación). Ozono: sustancia pura, elemento. Agua con gas: mezcla homogénea. Cloruro de sodio: sustancia pura, compuesto. Niebla: mezcla heterogénea.
+
+2. **Falso.** Que siempre estén los mismos componentes no lo hace un compuesto: lo que define a un compuesto es que la **proporción sea fija** y que los elementos estén unidos químicamente. La proporción del aire varía con la altitud y la humedad, y sus gases conservan sus propiedades.
+
+3. Soluto: el CO₂ (y el azúcar). Disolvente: el agua.
+
+4. $c = \frac{12}{0{,}4} = 30$ g/L.
+
+5. Masa de disolución: $25 + 475 = 500$ g. $\frac{25}{500} \cdot 100 = 5 \ \%$.
+
+6. Ha dividido entre la masa de **agua** en vez de entre la de disolución. Lo correcto: la disolución pesa $20 + 80 = 100$ g, así que el porcentaje es $\frac{20}{100} \cdot 100 = 20 \ \%$.
+
+7. $m = 16 \cdot 0{,}750 = 12$ g.
+
+8. El soluto se conserva: $m = 80 \cdot 0{,}050 = 4$ g. En 400 mL: $c = \frac{4}{0{,}4} = 10$ g/L. (Coherente: el volumen se multiplicó por 8 y la concentración se dividió entre 8.)
+
+9. Se disuelven **36 g**, que es el límite a esa temperatura, y quedan $50 - 36 = 14$ g sin disolver en el fondo.
+
+10. Primero **decantación** con embudo de decantación para separar el aceite del agua, aprovechando que no se mezclan y tienen distinta densidad. Después **filtración** del agua para retener la arena. (También sirve filtrar primero y decantar después.)
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar un sistema material | | | |
+| Soluto y disolvente | | | |
+| Concentración en g/L | | | |
+| Porcentaje en masa y volumen | | | |
+| Diluciones | | | |
+| Leer la solubilidad | | | |
+| Elegir el método de separación | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Concentración"** — PhET Interactive Simulations, Universidad de Colorado. Se añade soluto y disolvente y se ve la concentración en tiempo real, incluido el momento en que la disolución se satura y el sólido cae al fondo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/concentration>
+- **Simulación "Azúcar y sales solubles"** — PhET, Universidad de Colorado. Muestra a nivel de partículas qué ocurre al disolverse y al evaporar el agua. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/sugar-and-salt-solutions>

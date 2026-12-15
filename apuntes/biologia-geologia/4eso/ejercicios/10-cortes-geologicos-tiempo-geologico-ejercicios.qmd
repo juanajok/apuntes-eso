@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Los cortes geológicos y el tiempo geológico"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/10-cortes-geologicos-tiempo-geologico.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/10-cortes-geologicos-tiempo-geologico-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "6.1"
+    texto: "Deducir y explicar la historia geológica de un relieve identificando sus elementos más relevantes a partir de cortes, mapas u otros sistemas de información geológica y utilizando el razonamiento, los principios geológicos básicos (horizontalidad, superposición, actualismo, etc.) y las teorías geológicas más relevantes."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+cortes, capas y fósiles de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo cada principio.
+Las soluciones desarrolladas están en un fichero aparte:
+`10-cortes-geologicos-tiempo-geologico-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Horizontalidad y superposición: lo de abajo es más antiguo
+
+1. ● En una serie de capas horizontales sin alterar, ¿cuál se formó primero: la de arriba o la de abajo?
+2. ● ¿Qué principio permite afirmar que unas capas plegadas en forma de ola tuvieron que sufrir una deformación posterior a su depósito?
+3. ●● En una excavación aparecen tres niveles de roca apilados: conglomerado (M) en la base, arenisca (N) en el nivel intermedio y marga (O) en el nivel superior, sin ningún indicio de haber sido plegados ni invertidos. Indica el orden de formación, de la más antigua a la más moderna.
+4. ●●● Un geólogo encuentra una serie de capas verticales, es decir, colocadas de canto en vez de horizontales. Explica por qué no puede aplicar la superposición directamente en ese estado y qué tendría que averiguar antes (pista: piensa en qué movimiento sufrieron esas capas desde que se formaron hasta hoy).
+
+## 2. El principio de intersección: quién corta a quién
+
+5. ● Si una falla atraviesa dos capas de un corte, ¿cuál de las dos es más antigua: la falla o las capas?
+6. ● ¿Qué tipo de estructura geológica, formada por magma que se introduce entre otras rocas, se data también aplicando el principio de intersección?
+7. ●● Un dique atraviesa las capas 5, 6 y 7, pero queda cubierto por la capa 8, que no aparece atravesada por él. Ordena de más antiguo a más moderno: capa 5, dique, capa 8.
+8. ●●● Una discordancia separa un bloque de capas plegadas y erosionadas, situado debajo, de un conjunto de capas horizontales, situado encima. Explica qué información aporta esa discordancia sobre lo que ocurrió entre el depósito de ambos bloques, aunque no haya rocas que lo demuestren directamente.
+
+## 3. Sucesión faunística y fósiles guía
+
+9. ● Nombra las dos condiciones que debe cumplir un fósil para ser un buen fósil guía.
+10. ● ¿Qué establece el principio de sucesión faunística sobre los fósiles que aparecen en distintos estratos?
+11. ●● Una especie de braquiópodo marino vivió durante casi 200 millones de años y se ha encontrado únicamente en yacimientos de una sola región. Valora si sería un buen fósil guía y justifica tu respuesta con las dos condiciones del apartado.
+12. ●●● Dos capas de roca, situadas en dos continentes distintos, contienen fósiles de la misma especie de gasterópodo, una especie que se sabe que vivió solo durante un intervalo muy corto de tiempo geológico. Razona qué relación cronológica existe entre esas dos capas, a pesar de la distancia que las separa.
+
+## 4. Leer un corte geológico completo
+
+13. ● En un corte con capas P, Q y R (de abajo a arriba) y una falla que corta P y Q pero no R, ¿qué es más antiguo: la falla o la capa R?
+14. ●● En una excavación se identifican, apiladas de abajo a arriba, las capas 1, 2 y 3, todas ellas horizontales. Un dique atraviesa únicamente la capa 1. Explica qué puedes deducir sobre el momento en que se formó el dique respecto al depósito de las capas 2 y 3.
+15. ●●● Un corte tiene, de abajo a arriba, capas S, T y U, sin alterar. Una falla corta S y T, pero no U. Además, la capa T contiene un fósil guía de una época muy antigua del Paleozoico. Deduce el orden completo de todos los acontecimientos (depósito de las capas y formación de la falla) y explica en qué momento del tiempo geológico se sitúa aproximadamente toda la secuencia.
+
+## 5. El tiempo geológico: eones, eras y periodos
+
+16. ● Ordena de mayor a menor duración: era, eón, periodo.
+17. ● ¿Qué eón, aunque es el más corto de la historia de la Tierra, es el mejor conocido gracias a la abundancia de fósiles?
+18. ●● Explica por qué el Precámbrico, a pesar de ocupar la mayor parte de la historia de la Tierra, se conoce peor que el Fanerozoico.
+19. ●●● Si un geólogo encuentra en una capa un fósil de una especie de reptil marino que se sabe que vivió solo durante el Mesozoico, ¿en qué era situaría esa capa? Explica el razonamiento apoyándote en el principio de sucesión faunística.
+
+## 6. Datación relativa y datación absoluta
+
+20. ● ¿Qué tipo de datación permite calcular la edad de una roca en años concretos?
+21. ● ¿En qué fenómeno físico se basa la datación absoluta?
+22. ●● Explica, con tus propias palabras, qué diferencia hay entre decir «esta capa es anterior a aquella» y decir «esta capa tiene 120 millones de años».
+23. ●●● Un corte muestra que la capa X es más antigua que la capa Y (por superposición). Un laboratorio determina, por datación radiométrica, que la capa X tiene 180 millones de años. ¿Qué se puede afirmar con seguridad sobre la edad de la capa Y? ¿Y qué no se puede afirmar sin más datos?
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 2 y 4: en una excavación aparecen, apiladas de abajo a arriba, cuatro capas numeradas del 1 al 4, todas horizontales. Un dique ígneo llega hasta la capa 2 sin sobrepasarla, dejando intacta la capa 3. Por su parte, una falla afecta a las tres primeras capas sin alcanzar la cuarta. Deduce el orden completo de todos los elementos (capas, dique y falla), explicando cada paso del razonamiento.
+25. ●●● Une lo aprendido en los apartados 3 y 5: un mismo tipo de fósil guía aparece en dos capas situadas en países muy alejados, y se sabe que esa especie es característica del Cenozoico. Explica qué relación cronológica hay entre esas dos capas y en qué punto de la escala del tiempo geológico (eón, era) las situarías, razonando la jerarquía completa.
+26. ●●● Une lo aprendido en los apartados 4 y 6: si un corte permite establecer, por superposición e intersección, que una falla es más moderna que una capa que contiene un fósil guía del Paleozoico, pero no se dispone de ningún dato de datación radiométrica, explica qué tipo de información tienes (relativa o absoluta) y qué pregunta adicional habría que responder para poder dar una fecha en años a la falla.

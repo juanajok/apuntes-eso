@@ -1,0 +1,470 @@
+---
+title: "El origen del universo y el sistema solar"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 11
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La Tierra en el universo"
+saberes_basicos: >
+  Descripción del origen del universo y de los componentes del sistema
+  solar. Estructuras y características principales de los componentes del
+  sistema solar. Características que hicieron de la Tierra un planeta
+  habitable.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartado 5 (¿Qué hizo habitable a la Tierra?) y apartado 6 (Analizar un planeta con datos): interpretar tablas de datos de planetas y exoplanetas y formar una conclusión propia y fundamentada sobre su habitabilidad."
+  - codigo: "1.2"
+    texto: "Transmitir opiniones propias fundamentadas e información sobre Biología y Geología de forma clara y rigurosa, facilitando su comprensión y análisis mediante el uso de la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    donde: "Apartado 6 (Analizar un planeta con datos): redactar y justificar por escrito, con la terminología del tema, una conclusión sobre la habitabilidad de un planeta a partir de sus datos."
+objetivos:
+  - "Explicar el origen del universo según la teoría del Big Bang y la evidencia que la sostiene"
+  - "Diferenciar las unidades de medida astronómicas y aplicarlas a distancias del universo"
+  - "Clasificar los componentes del sistema solar según su naturaleza"
+  - "Comparar los planetas rocosos y los gigantes gaseosos"
+  - "Justificar qué características hicieron de la Tierra un planeta habitable"
+  - "Interpretar datos de un planeta o exoplaneta para argumentar su posible habitabilidad"
+fuentes:
+  - id: edad-ministerio
+    documento: "1esobiologia (1quincena3: origen y evolución del universo, componentes del universo, dimensiones espaciales, el sistema solar)"
+    autoria: "Proyecto ED@D, Ministerio de Educación (edición CIDEAD)"
+    uso: "consulta del alcance y la secuencia habituales al presentar el Big Bang, las unidades de distancia astronómica y los componentes del sistema solar (aunque en 1º ESO el nivel es introductorio, sirve para calibrar qué conceptos son de base). Contenido, casos y redacción de este apunte son de elaboración propia."
+  - id: edad-ministerio
+    documento: "4esobiologia (4quincena2: el origen de La Tierra, teoría nebular)"
+    autoria: "Proyecto ED@D, Ministerio de Educación (edición CIDEAD)"
+    uso: "consulta del enfoque habitual al presentar la teoría nebular como explicación de la formación del sistema solar."
+trazabilidad:
+  - objetivo: "Explicar el origen del universo según la teoría del Big Bang y la evidencia que la sostiene"
+    actividades: "Apartado 1 (El origen del universo: el Big Bang), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Diferenciar las unidades de medida astronómicas y aplicarlas a distancias del universo"
+    actividades: "Apartado 2 (Medir lo inmenso: unidad astronómica y año luz), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Clasificar los componentes del sistema solar según su naturaleza"
+    actividades: "Apartado 3 (El sistema solar: qué hay y cómo se formó), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Comparar los planetas rocosos y los gigantes gaseosos"
+    actividades: "Apartado 4 (Dos familias de planetas), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Justificar qué características hicieron de la Tierra un planeta habitable"
+    actividades: "Apartado 5 (¿Qué hizo habitable a la Tierra?), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Interpretar datos de un planeta o exoplaneta para argumentar su posible habitabilidad"
+    actividades: "Apartado 6 (Analizar un planeta con datos), ejercicios de esa sección"
+    criterio: "1.1, 1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas de planetas y de distancias, y el resumen visual final; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado con concepto nuevo, incluida la redacción argumentada de una conclusión propia en el apartado 6."
+  implicacion: "El gancho inicial parte de la luz de las estrellas como un mensaje del pasado que llega hoy, para dar sentido emocional a por qué medir el universo obliga a inventar unidades nuevas."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | E · La Tierra en el universo |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Notación científica y potencias de base 10 (Matemáticas y Física y Química); el planeta Tierra como objeto de estudio de la Geología (temas anteriores) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** el origen del universo según el Big Bang.
+2. **Diferenciar** las unidades de medida astronómicas.
+3. **Clasificar** los componentes del sistema solar.
+4. **Comparar** planetas rocosos y gigantes gaseosos.
+5. **Justificar** qué hizo habitable a la Tierra.
+6. **Interpretar** datos de un planeta para argumentar su habitabilidad.
+
+## ¿Qué necesitas recordar?
+
+1. De Matemáticas: escribe en notación científica el número 150 000 000.
+2. De Física y Química: ¿a qué velocidad viaja la luz en el vacío, aproximadamente?
+3. De los temas de Geología: ¿de qué está hecho principalmente el núcleo de la Tierra?
+4. De Física y Química: ¿qué es la gravedad y de qué depende su intensidad?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $1{,}5 \times 10^8$.
+2. Unos 300 000 km/s (exactamente 299 792 km/s).
+3. Principalmente hierro y níquel.
+4. Es la fuerza de atracción entre dos masas cualesquiera; depende de la masa de los cuerpos y de la distancia entre ellos.
+
+La velocidad de la luz de la pregunta 2 es la clave de todo el apartado 2 de
+este tema: sin ella no se entiende por qué hace falta inventar el año luz.
+:::
+
+## Un mensaje que tardó miles de años en llegar
+
+Cuando miras una estrella de noche, no la estás viendo tal y como es ahora.
+La estás viendo tal y como era cuando esa luz salió de ella, porque la luz
+—por rápida que sea— tarda un tiempo en cruzar el espacio hasta tu ojo.
+
+De algunas estrellas, esa luz lleva viajando **miles de años**. De las
+galaxias más lejanas que se pueden observar, lleva viajando **miles de
+millones de años**: cuando esa luz salió, la Tierra ni siquiera existía.
+
+Mirar el cielo de noche es, literalmente, mirar el pasado. ¿Cómo de grande
+tiene que ser el universo para que esto tenga sentido, y cómo se mide algo
+tan inmenso?
+
+## 1. El origen del universo: el Big Bang
+
+### 1.1 Una explosión que no fue una explosión en el espacio
+
+Hoy, la comunidad científica explica cómo empezó todo con el **Big Bang**:
+hace unos 13 800 millones de años, todo el espacio, el tiempo y la materia
+que ahora forman el universo estaban concentrados en un punto de densidad y
+temperatura extremas, que empezó a expandirse.
+
+Es importante corregir una idea intuitiva pero equivocada: el Big Bang no
+fue una explosión de materia **dentro** de un espacio ya existente, como una
+bomba. Fue el propio espacio el que empezó a expandirse, y con él, todo lo
+que contenía. No hubo un «centro» de la explosión: el universo se expande en
+todas direcciones a la vez, desde cualquier punto que se observe.
+
+### 1.2 Qué evidencia sostiene esta teoría
+
+Dos observaciones respaldan el Big Bang:
+
+- **La expansión del universo**: las galaxias se alejan unas de otras, y
+  cuanto más lejos están, más deprisa se alejan. Esto se deduce de que su
+  luz llega desplazada hacia el rojo (un efecto parecido al cambio de tono
+  de una sirena que se aleja, pero con luz en vez de sonido). Si todo se
+  aleja de todo hoy, retrocediendo en el tiempo todo estuvo junto en algún
+  momento.
+- **La radiación de fondo cósmico**: un débil resplandor de microondas que
+  llega desde todas las direcciones del cielo, interpretado como el «eco»
+  enfriado de aquella fase inicial extremadamente caliente.
+
+Tras el Big Bang, la materia se fue enfriando y agrupando por gravedad,
+formando primero gas de hidrógeno y helio, después las primeras estrellas y
+galaxias, y con el tiempo, todo lo que hoy observamos.
+
+::: {.callout-note title="Vocabulario"}
+- **Universo**: la totalidad del espacio, el tiempo y la materia existentes.
+- **Big Bang**: teoría según la cual el universo se originó hace unos 13 800 millones de años a partir de un estado inicial de densidad y temperatura extremas, en expansión desde entonces.
+- **Galaxia**: gran agrupación de estrellas, gas y polvo unidos por la gravedad.
+:::
+
+### Ejercicios
+
+1. ● ¿Hace cuántos millones de años se sitúa el origen del universo según el Big Bang?
+2. ● Nombra las dos observaciones que respaldan la teoría del Big Bang.
+3. ●● Explica por qué decir «el Big Bang explotó en el espacio» es una descripción incorrecta.
+4. ●●● Si todas las galaxias se alejan de todas las demás, ¿significa eso que la Tierra está en el centro del universo? Razona tu respuesta.
+
+## 2. Medir lo inmenso: unidad astronómica y año luz
+
+Las unidades habituales —metros, kilómetros— se quedan muy pequeñas para el
+espacio. Por eso la astronomía usa unidades propias:
+
+| Unidad | Qué mide | Equivalencia |
+|---|---|---|
+| **Unidad astronómica (ua)** | Distancias dentro del sistema solar | Distancia media Tierra-Sol, unos 150 millones de km |
+| **Año luz (al)** | Distancias entre estrellas y galaxias | Distancia que recorre la luz en un año, unos 9,46 billones de km |
+
+El año luz es, pese al nombre, una unidad de **distancia**, no de tiempo:
+mide cuánto espacio recorre la luz —a unos 300 000 km/s— en un año.
+
+### Ejemplo resuelto
+
+*Próxima Centauri, la estrella más cercana al Sol, está a 4,2 años luz.
+¿Cuánto tiempo tarda su luz en llegar a la Tierra? ¿Qué significa esto sobre
+lo que estás viendo si observaras esa estrella hoy?*
+
+Un año luz es, por definición, la distancia que recorre la luz en un año.
+
+Si Próxima Centauri está a 4,2 años luz, su luz **tarda 4,2 años** en
+recorrer esa distancia hasta llegar a la Tierra: no hace falta ningún
+cálculo adicional, es la propia definición de la unidad.
+
+Eso significa que, si observaras hoy esa estrella, **no la estarías viendo
+como es ahora**, sino como era hace 4,2 años. Es el mismo fenómeno del gancho
+inicial, aplicado a la estrella más cercana que existe.
+
+### Ejercicios
+
+1. ● ¿Qué distancia representa una unidad astronómica?
+2. ● ¿El año luz mide tiempo o distancia? Justifícalo.
+3. ●● Marte está, de media, a 1,5 unidades astronómicas del Sol. ¿A cuántos kilómetros equivale aproximadamente?
+4. ●●● Una galaxia observada está a 2 millones de años luz. Explica qué antigüedad tiene la luz que estás recibiendo de ella y qué implica eso sobre el estado actual (no observado) de esa galaxia.
+
+### Ejemplo a medias
+
+*La luz del Sol tarda unos 8 minutos en llegar a la Tierra, que está a 1 ua
+de distancia. Un satélite artificial en órbita alrededor de Marte, a 1,5 ua
+del Sol, recibiría esa misma luz solar con más retraso.*
+
+Razona el problema paso a paso:
+
+- Como la distancia Marte-Sol es `________________` que la distancia
+  Tierra-Sol, la luz tarda `________________` tiempo en llegar.
+- Si a 1 ua la luz tarda 8 minutos, a 1,5 ua tardará aproximadamente
+  `\underline{\phantom{12 minutos}}`.
+
+¿Qué principio general puedes extraer de este razonamiento sobre la relación
+entre distancia y tiempo que tarda la luz en llegar?
+
+## 3. El sistema solar: qué hay y cómo se formó
+
+### 3.1 Sus componentes
+
+El sistema solar está formado por el **Sol** (una estrella) y todo lo que
+gira a su alrededor por efecto de su gravedad:
+
+| Componente | Qué es |
+|---|---|
+| **Planetas** | Cuerpos que orbitan el Sol, tienen forma esférica por su propia gravedad y han «limpiado» su órbita de otros cuerpos grandes |
+| **Planetas enanos** | Cumplen las dos primeras condiciones pero no la tercera (por ejemplo, Plutón) |
+| **Satélites** | Cuerpos que orbitan un planeta, no directamente al Sol (por ejemplo, la Luna) |
+| **Asteroides** | Cuerpos rocosos menores, la mayoría concentrados en el cinturón entre Marte y Júpiter |
+| **Cometas** | Cuerpos de hielo y polvo que, al acercarse al Sol, desarrollan una cola de gas y partículas |
+
+### 3.2 Cómo se formó: la teoría nebular
+
+La explicación más aceptada del origen del sistema solar es la **teoría
+nebular**: hace unos 4 600 millones de años, una gran nube de gas y polvo
+(una nebulosa) empezó a colapsar por su propia gravedad y a girar cada vez
+más deprisa, aplanándose en un disco.
+
+En el centro del disco, donde se concentró la mayor parte de la masa, la
+presión y la temperatura llegaron a ser tan altas que se iniciaron
+reacciones nucleares: nació el **Sol**. En el disco que quedó girando a su
+alrededor, las partículas fueron chocando y uniéndose —un proceso llamado
+**acreción**— hasta formar cuerpos cada vez mayores, los planetas y el resto
+de componentes del sistema.
+
+### Ejercicios
+
+1. ● ¿Qué diferencia a un planeta de un planeta enano según la tabla?
+2. ● ¿Dónde se concentra la mayoría de los asteroides del sistema solar?
+3. ●● Explica, con tus palabras, en qué consiste el proceso de acreción.
+4. ●●● Un cometa desarrolla su cola de gas y polvo solo cuando se acerca al Sol, no cuando está lejos. Propón una explicación de por qué ocurre así.
+
+## 4. Dos familias de planetas
+
+Los ocho planetas del sistema solar se agrupan en dos familias muy
+distintas, separadas por el cinturón de asteroides:
+
+| | Planetas rocosos (interiores) | Gigantes gaseosos (exteriores) |
+|---|---|---|
+| **Ejemplos** | Mercurio, Venus, Tierra, Marte | Júpiter, Saturno, Urano, Neptuno |
+| **Composición** | Roca y metal, superficie sólida | Sobre todo hidrógeno y helio, sin superficie sólida definida |
+| **Tamaño** | Pequeños | Mucho mayores |
+| **Distancia al Sol** | Más cercanos | Más lejanos |
+| **Anillos y satélites** | Pocos o ninguno | Numerosos satélites, y anillos (los más conocidos, los de Saturno) |
+
+Esta separación no es casualidad: cerca del Sol, el calor impidió que se
+acumularan grandes cantidades de gases ligeros, y solo pudieron condensarse
+materiales rocosos y metálicos. Lejos del Sol, donde la temperatura era
+mucho más baja, sí pudieron acumularse enormes cantidades de gas e hielo,
+dando lugar a planetas mucho más grandes.
+
+::: {.callout-tip title="Recuerda"}
+Los cuatro planetas rocosos son los cuatro más cercanos al Sol y los cuatro
+más pequeños. No es casualidad: son la misma lista ordenada de dos formas
+distintas.
+:::
+
+### Ejercicios
+
+1. ● Clasifica Saturno y Marte según su familia de planetas.
+2. ● Nombra dos diferencias entre un planeta rocoso y un gigante gaseoso.
+3. ●● Explica por qué los planetas cercanos al Sol son rocosos y los lejanos son gaseosos.
+4. ●●● Si se descubriera un planeta rocoso muy alejado de su estrella, ¿qué tendría que haber pasado, según lo explicado, para que se formara así y no como un gigante gaseoso?
+
+## 5. ¿Qué hizo habitable a la Tierra?
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: ¿qué papel jugó la distancia al Sol en la composición de los
+planetas rocosos frente a los gigantes gaseosos? Vas a necesitar esa misma
+idea en este apartado, aplicada a la vida.
+:::
+
+Que la Tierra tenga vida no es fruto de una sola causa, sino de varias
+condiciones que coinciden a la vez:
+
+| Característica | Por qué importa |
+|---|---|
+| **Distancia adecuada al Sol** | Ni tan cerca que el agua se evapore, ni tan lejos que se congele: permite agua líquida en superficie, la llamada **zona de habitabilidad** |
+| **Tamaño y gravedad suficientes** | Retiene una atmósfera; un planeta demasiado pequeño la perdería con el tiempo |
+| **Atmósfera protectora** | Filtra parte de la radiación dañina y regula la temperatura mediante el efecto invernadero natural |
+| **Campo magnético** | Generado por el núcleo metálico en movimiento; desvía partículas cargadas del viento solar que, si no, erosionarían la atmósfera |
+| **Actividad geológica interna** | La tectónica de placas y el vulcanismo reciclan elementos entre el interior y la superficie, regulando el clima a largo plazo |
+| **Presencia de agua líquida** | Disolvente necesario para las reacciones químicas de la vida tal y como la conocemos |
+
+Ninguna de estas condiciones por sí sola garantiza la vida. Es la
+**combinación** de todas —distancia, tamaño, atmósfera, campo magnético,
+actividad interna y agua— lo que hizo de la Tierra un planeta habitable.
+
+### Ejemplo resuelto
+
+*Marte tiene agua helada en los polos, pero un campo magnético global muy
+débil y una atmósfera mucho más fina que la de la Tierra. Con estos datos,
+razona por qué Marte, pese a tener agua, no es hoy un planeta habitable como
+la Tierra.*
+
+Se comparan las condiciones de la tabla, una por una:
+
+- **Agua**: presente, aunque en forma de hielo, no de agua líquida
+  abundante en superficie. Punto a favor parcial.
+- **Campo magnético**: muy débil. Sin un campo magnético fuerte, el viento
+  solar erosiona la atmósfera con el tiempo, arrastrándola poco a poco al
+  espacio.
+- **Atmósfera**: mucho más fina que la terrestre, consecuencia directa de lo
+  anterior. Una atmósfera fina retiene mal el calor y ofrece poca protección
+  frente a la radiación.
+
+La cadena de causas es clara: campo magnético débil → atmósfera erosionada →
+poca retención de calor y de agua líquida en superficie. Aunque Marte cumple
+parcialmente una condición (hay agua, aunque helada), **le faltan otras dos
+condiciones clave**, y eso basta para que hoy no sea habitable.
+
+### Ejercicios
+
+1. ● Nombra tres características que hicieron habitable a la Tierra.
+2. ● ¿Qué es la zona de habitabilidad de una estrella?
+3. ●● Explica para qué sirve el campo magnético de la Tierra y qué lo genera.
+4. ●●● Venus está dentro del sistema solar interior, tiene un tamaño similar al de la Tierra, pero su atmósfera es mucho más densa y su temperatura superficial es extremadamente alta. Con lo aprendido en este apartado, propón una hipótesis razonada de por qué Venus, siendo tan parecido en tamaño a la Tierra, no es habitable.
+
+### Ejemplo a medias
+
+*Un planeta rocoso, del mismo tamaño que la Tierra, orbita dentro de la zona
+de habitabilidad de su estrella, tiene un núcleo metálico en rotación y una
+atmósfera con gases similares a la terrestre.*
+
+Completa el razonamiento comparando con la tabla de este apartado:
+
+- Al estar dentro de la zona de habitabilidad, es probable que pueda tener
+  `________________` en estado líquido en su superficie.
+- El núcleo metálico en rotación sugiere que puede generar un
+  `________________`, que protegería su atmósfera de la erosión por el
+  viento estelar.
+- El tamaño similar al de la Tierra sugiere una gravedad suficiente para
+  `\underline{\phantom{retener su atmósfera}}`.
+
+Con estos datos, ¿dirías que este planeta es un buen candidato a ser
+habitable? ¿Qué dato de la tabla del apartado todavía no conoces sobre él y
+te haría falta para estar más seguro?
+
+## 6. Analizar un planeta con datos
+
+Este último apartado conecta con lo que vas a ver en el próximo tema: la
+astrobiología busca planetas fuera del sistema solar —**exoplanetas**— que
+puedan reunir condiciones parecidas a las de la Tierra.
+
+Para valorar la posible habitabilidad de un planeta o exoplaneta con datos
+reales, se comparan sistemáticamente sus características con las que hicieron
+habitable a la Tierra: distancia a su estrella (¿zona de habitabilidad?),
+tamaño (¿gravedad suficiente para retener atmósfera?), y lo que se sepa de
+su atmósfera o de su estrella.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Concluir que un planeta «tiene vida» solo porque está en la zona de
+habitabilidad de su estrella.
+
+Estar en la zona de habitabilidad es una condición **necesaria pero no
+suficiente**: permite que exista agua líquida, pero no garantiza que el
+planeta tenga atmósfera, campo magnético o actividad geológica. La
+conclusión correcta y rigurosa es «es un candidato a ser habitable», nunca
+«tiene vida confirmada» sin más pruebas.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué significa que un planeta esté en la zona de habitabilidad de su estrella?
+2. ●● Redacta, en dos o tres frases, con terminología precisa, una opinión fundamentada sobre por qué la zona de habitabilidad no basta por sí sola para afirmar que un planeta tiene vida.
+3. ●●● Un exoplaneta tiene un tamaño similar a la Tierra y orbita dentro de la zona de habitabilidad de su estrella, pero los astrónomos no tienen todavía datos sobre su atmósfera. Redacta un informe breve (4-5 líneas) con tu conclusión fundamentada sobre si se puede afirmar que es habitable, usando el vocabulario de este tema.
+
+## Resumen visual
+
+**La historia, en una línea de tiempo**
+
+Big Bang (hace 13 800 Ma) → primeras estrellas y galaxias → formación del
+sistema solar por teoría nebular (hace 4 600 Ma) → Tierra habitable.
+
+**Las unidades del universo**
+
+| Escala | Unidad |
+|---|---|
+| Dentro del sistema solar | Unidad astronómica (ua) |
+| Entre estrellas y galaxias | Año luz (al) |
+
+**Dos familias de planetas**
+
+Rocosos (cerca del Sol, pequeños, sólidos) frente a gigantes gaseosos (lejos
+del Sol, grandes, sin superficie sólida).
+
+**Lo que hizo habitable a la Tierra**
+
+Distancia adecuada + tamaño suficiente + atmósfera + campo magnético +
+actividad geológica + agua líquida. Todo a la vez, no una sola cosa.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El Big Bang sitúa el origen del universo hace unos 13 800 millones de años, respaldado por la expansión de las galaxias y la radiación de fondo cósmico.
+2. El año luz mide distancia, no tiempo: es lo que recorre la luz en un año.
+3. El sistema solar se formó por la teoría nebular hace 4 600 millones de años; sus planetas se dividen en rocosos y gigantes gaseosos según su distancia al Sol.
+4. La Tierra es habitable por la combinación de varias condiciones a la vez: distancia, tamaño, atmósfera, campo magnético, actividad geológica y agua líquida.
+5. Estar en la zona de habitabilidad de una estrella es necesario, pero no basta por sí solo para afirmar que un planeta tiene vida.
+:::
+
+## Autoevaluación
+
+1. Explica en qué consiste la teoría del Big Bang.
+2. Nombra las dos evidencias que respaldan el Big Bang.
+3. Diferencia la unidad astronómica del año luz: ¿para qué se usa cada una?
+4. **Verdadero o falso, justificando:** «El año luz mide el tiempo que tarda la luz en llegar a la Tierra».
+5. Explica en qué consiste la teoría nebular sobre el origen del sistema solar.
+6. Compara un planeta rocoso con un gigante gaseoso en al menos dos aspectos.
+7. **Encuentra el error.** Un compañero escribe: «La Tierra es habitable porque está a la distancia justa del Sol». ¿Qué le falta a esa explicación?
+8. Explica para qué sirve el campo magnético terrestre y qué lo genera.
+9. ¿Por qué estar en la zona de habitabilidad de una estrella no garantiza que un planeta tenga vida?
+10. Un exoplaneta tiene el tamaño de Júpiter y orbita muy cerca de su estrella. Razona, con lo aprendido, si esperarías que fuera rocoso o gaseoso.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El Big Bang es la teoría según la cual el universo se originó hace unos 13 800 millones de años a partir de un estado de densidad y temperatura extremas, y desde entonces el propio espacio se ha ido expandiendo, llevándose consigo toda la materia.
+
+2. La expansión del universo (las galaxias se alejan unas de otras, más deprisa cuanto más lejos están) y la radiación de fondo cósmico (el resplandor de microondas que llega desde todas direcciones, interpretado como el eco enfriado de la fase inicial).
+
+3. La unidad astronómica mide distancias dentro del sistema solar (equivale a la distancia media Tierra-Sol, unos 150 millones de km). El año luz mide distancias mucho mayores, entre estrellas y galaxias (la distancia que recorre la luz en un año, unos 9,46 billones de km).
+
+4. **Falso.** El año luz es una unidad de distancia, no de tiempo: mide cuánto espacio recorre la luz en un año. Lo que sí varía según la distancia es el tiempo que tarda esa luz en llegar hasta nosotros.
+
+5. Una gran nube de gas y polvo (nebulosa) colapsó por su propia gravedad y empezó a girar, aplanándose en un disco. En el centro, donde se concentró la mayor parte de la masa, se formó el Sol; en el disco restante, las partículas chocaron y se unieron por acreción hasta formar los planetas y el resto de cuerpos del sistema.
+
+6. Dos cualesquiera: los rocosos son pequeños y sólidos, los gigantes gaseosos son mucho mayores y están formados sobre todo por hidrógeno y helio sin superficie sólida definida; los rocosos están cerca del Sol y los gigantes gaseosos lejos; los gigantes gaseosos suelen tener muchos satélites y anillos, los rocosos pocos o ninguno.
+
+7. Le falta el resto de condiciones: la distancia adecuada solo permite que exista agua líquida (zona de habitabilidad), pero hacen falta además tamaño suficiente para retener atmósfera, campo magnético que la proteja, actividad geológica interna y agua disponible. Todas a la vez, no solo la distancia.
+
+8. El campo magnético terrestre, generado por el movimiento del núcleo metálico externo, desvía las partículas cargadas del viento solar que, si llegaran directamente, erosionarían la atmósfera con el tiempo.
+
+9. Porque la zona de habitabilidad solo garantiza que la temperatura permite, en principio, agua líquida en superficie; es una condición necesaria pero no suficiente. Para que un planeta sea realmente habitable hacen falta además tamaño, atmósfera, campo magnético y actividad geológica adecuados.
+
+10. Esperaría que fuera gaseoso, no rocoso, aunque esté cerca de su estrella: aunque la cercanía suele favorecer lo rocoso en sistemas como el nuestro, un tamaño similar al de Júpiter (mucho mayor que la Tierra) es propio de los gigantes gaseosos, formados por enormes cantidades de hidrógeno y helio. El tamaño es aquí el dato más determinante.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar el Big Bang | | | |
+| Diferenciar unidad astronómica y año luz | | | |
+| Clasificar los componentes del sistema solar | | | |
+| Comparar planetas rocosos y gigantes gaseosos | | | |
+| Justificar qué hizo habitable a la Tierra | | | |
+| Interpretar datos para argumentar habitabilidad | | | |
+:::
+
+## Para ampliar
+
+- **NASA Solar System Exploration** — Fichas técnicas de cada planeta y cuerpo del sistema solar, con datos actualizados de las misiones espaciales. <https://solarsystem.nasa.gov/>
+- **European Space Agency (ESA) — Ciencia y exploración** — Divulgación en castellano sobre astronomía, el sistema solar y las misiones europeas de exploración espacial. <https://www.esa.int/Space_in_Member_States/Spain>

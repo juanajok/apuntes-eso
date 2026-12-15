@@ -1,0 +1,552 @@
+---
+title: "Los gases y el modelo cinético-molecular"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 2
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Profundización en el modelo cinético-molecular de la materia y su relación con
+  los cambios de estado. Leyes de los gases. Modelo cinético-molecular de la
+  materia. Cambios de estado de la materia.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 6: cada ley de los gases se explica dos veces, con la fórmula y con el modelo de partículas. Se pide que el alumnado argumente el fenómeno cotidiano, no solo que sustituya."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+    donde: "Apartado 5: predecir qué le pasará a un globo antes de meterlo en el congelador, usando el modelo, y después comprobarlo."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+    donde: "Apartado 4.2: la recta de volumen frente a temperatura y su extrapolación hasta el cero absoluto. La gráfica predice un dato que ningún experimento midió."
+objetivos:
+  - "Explicar las propiedades de los gases con el modelo cinético-molecular"
+  - "Relacionar temperatura y energía cinética media de las partículas"
+  - "Aplicar las leyes de Boyle y de Gay-Lussac a situaciones cotidianas"
+  - "Usar la ecuación general de los gases con la temperatura en kelvin"
+  - "Interpretar la gráfica volumen-temperatura y el significado del cero absoluto"
+  - "Explicar los cambios de estado en términos de partículas y energía"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Gases3.pdf y 3-eso/LaMateria3.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_gases_estruc_materia-JS y EDAD_3eso_estados_materia-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se presentan las tres leyes y de las escenas interactivas disponibles. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/materia/materia-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual del modelo de partículas. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Explicar las propiedades de los gases con el modelo cinético-molecular"
+    actividades: "Apartado 1 (El modelo cinético-molecular), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Relacionar temperatura y energía cinética media de las partículas"
+    actividades: "Apartado 1 (El modelo cinético-molecular), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Aplicar las leyes de Boyle y de Gay-Lussac a situaciones cotidianas"
+    actividades: "Apartado 4 (Las leyes de Gay-Lussac y de Charles), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Usar la ecuación general de los gases con la temperatura en kelvin"
+    actividades: "Apartado 5 (La ecuación general de los gases), ejercicios de esa sección"
+    criterio: "2.3"
+  - objetivo: "Interpretar la gráfica volumen-temperatura y el significado del cero absoluto"
+    actividades: "Apartado 4 (Las leyes de Gay-Lussac y de Charles), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Explicar los cambios de estado en términos de partículas y energía"
+    actividades: "Apartado 6 (Los cambios de estado, revisados), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un vagón de tren aplastado por nada\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Estados de la materia y modelo de partículas (FyQ 2º ESO); proporcionalidad directa e inversa y gráficas (Matemáticas) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** las propiedades de los gases con el modelo de partículas.
+2. **Relacionar** temperatura y movimiento de las partículas.
+3. **Aplicar** las leyes de los gases a situaciones cotidianas.
+4. **Usar** la ecuación general con la temperatura en kelvin.
+5. **Interpretar** la gráfica volumen-temperatura y el cero absoluto.
+6. **Explicar** los cambios de estado con partículas y energía.
+
+## ¿Qué necesitas recordar?
+
+1. De 2º ESO: ¿en qué se diferencian, en cuanto a partículas, un sólido y un gas?
+2. De Matemáticas: si dos magnitudes son inversamente proporcionales, ¿qué se conserva?
+3. Del tema 1: pasa 1 atm a pascales sabiendo que 1 atm = 101 325 Pa.
+4. ¿Por qué una bolsa de patatas fritas se hincha al subir a un puerto de montaña?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En el sólido las partículas están juntas y solo vibran; en el gas están muy
+   separadas y se mueven libremente en todas direcciones.
+2. El **producto**. Ese dato resuelve media unidad.
+3. $1{,}013 \cdot 10^5$ Pa en notación científica.
+4. Porque fuera hay menos presión y el aire de dentro se expande. Es la primera
+   ley del tema, y ya la sabías sin la fórmula.
+:::
+
+## Un vagón de tren aplastado por nada
+
+En clase se hace a veces esta demostración: se calienta un poco de agua dentro de
+una lata de refresco vacía hasta que sale vapor, y se le da la vuelta rápidamente
+sobre agua fría. La lata se aplasta sola, con un golpe seco, en menos de un
+segundo.
+
+> **Demostración exclusiva del profesorado**, con gafas de protección y
+> evaluación previa del riesgo. Hay agua hirviendo y metal caliente de por medio:
+> no se reproduce en casa.
+
+No la ha tocado nadie. Lo que ha pasado es que el vapor de dentro se condensó de
+golpe, la presión interior cayó en picado, y **la presión atmosférica de fuera
+—que siempre estuvo ahí— se quedó sin nada que la contrarrestara**.
+
+Esa presión atmosférica que aplasta la lata está ahora mismo empujando sobre cada
+centímetro cuadrado de tu piel con una fuerza parecida al **peso de una masa de
+un kilogramo**. No la notas porque tu cuerpo empuja con la misma fuerza hacia
+fuera.
+
+Este tema va de eso: de un modelo —partículas diminutas moviéndose sin parar— que
+explica a la vez por qué se aplasta la lata, por qué explota un aerosol en el
+fuego y por qué existe una temperatura por debajo de la cual no se puede bajar.
+
+## 1. El modelo cinético-molecular
+
+Todo el tema sale de tres ideas:
+
+1. La materia está formada por **partículas** muy pequeñas.
+2. Esas partículas están en **movimiento continuo**.
+3. Entre ellas hay **fuerzas de atracción** y **espacio vacío**.
+
+Lo que distingue a los tres estados es el equilibrio entre el movimiento y la
+atracción:
+
+| | Partículas | Fuerzas | Consecuencia |
+|---|---|---|---|
+| **Sólido** | Muy juntas, en posiciones fijas | Ganan las fuerzas | Forma y volumen fijos |
+| **Líquido** | Juntas pero pueden deslizarse | Empatan | Volumen fijo, forma variable |
+| **Gas** | Muy separadas, movimiento libre | Gana el movimiento | Ni forma ni volumen fijos |
+
+### 1.1 Qué es la temperatura, en realidad
+
+En el modelo que usaremos, la **temperatura** se relaciona con la **energía
+cinética media** de las partículas: cuanto mayor es la temperatura, más energía
+de movimiento tienen por término medio.
+
+Conviene decir en voz alta que esto es una **simplificación de nivel**. En un gas
+sencillo la relación es bastante directa; en un líquido, en un sólido o en
+moléculas grandes las partículas además vibran y giran, y la temperatura no se
+reduce a «lo rápido que van».
+
+Aun así, la idea que hay que llevarse es correcta y útil: **calentar aumenta la
+energía de movimiento de las partículas y enfriar la reduce**. Y ojo con el
+lenguaje: *caliente* y *frío* son comparaciones —algo está caliente respecto a
+otra cosa—, mientras que **la temperatura sí es una propiedad medible del
+sistema**.
+
+::: {.callout-note title="Vocabulario"}
+- **Modelo cinético-molecular**: la explicación de la materia como partículas en movimiento.
+- **Energía cinética**: la energía asociada al movimiento.
+- **Presión**: fuerza ejercida por unidad de superficie.
+- **Cero absoluto**: el límite inferior de temperatura, por debajo del cual no se puede bajar.
+:::
+
+### Ejercicios
+
+1. ● Explica con el modelo por qué un gas ocupa todo el recipiente que lo contiene.
+2. ● ¿Por qué un líquido tiene volumen fijo pero no forma fija?
+3. ●● Explica con el modelo por qué el olor de un perfume tarda un rato en llegar al otro extremo de la habitación.
+4. ●●● Dos gases están a la misma temperatura. ¿Se mueven sus partículas a la misma velocidad? Piensa qué pasa si uno es más pesado que el otro.
+
+## 2. La presión de un gas
+
+Las partículas de un gas chocan continuamente contra las paredes del recipiente.
+Cada choque es un empujón minúsculo, pero hay tantísimos por segundo que el
+efecto conjunto es una fuerza constante repartida por toda la pared. Eso es la
+**presión**.
+
+$$p = \frac{F}{S}$$
+
+| Unidad | Equivalencia |
+|---|---|
+| pascal (Pa) | La del SI: 1 Pa = 1 N/m² |
+| atmósfera (atm) | 1 atm = 101 325 Pa |
+| milímetro de mercurio (mmHg) | 1 atm = 760 mmHg |
+
+Del modelo salen directamente las dos maneras de subir la presión de un gas:
+
+- **Más choques por segundo**: metiendo más gas, o reduciendo el volumen.
+- **Choques más fuertes**: subiendo la temperatura.
+
+### Ejercicios
+
+1. ● ¿Cuántos pascales son 2 atm?
+2. ● ¿Cuántos mmHg son 0,5 atm?
+3. ●● Explica con el modelo por qué al inflar una rueda sube la presión.
+4. ●●● Un mismo peso apoyado sobre un clavo o sobre una tabla ejerce la misma fuerza. ¿Por qué solo el clavo perfora? Usa la fórmula de la presión.
+
+## 3. La ley de Boyle-Mariotte
+
+**A temperatura constante**, el volumen de un gas y su presión son
+**inversamente proporcionales**:
+
+$$p \cdot V = \text{constante}
+\qquad\Longrightarrow\qquad
+p_1 \cdot V_1 = p_2 \cdot V_2$$
+
+**Con el modelo**: si aprietas el gas en la mitad de espacio, cada partícula
+recorre menos camino entre choque y choque, así que golpea la pared el doble de
+veces por segundo. El doble de choques es el doble de presión.
+
+![Las mismas diez partículas en dos recipientes con émbolo: al hundirlo, baja el volumen y sube la presión.](figuras/ley-boyle.svg){#fig-ley-boyle fig-alt="Dos recipientes cerrados con émbolo. En el de la izquierda el émbolo está poco hundido, el gas ocupa 2 litros y las diez partículas están separadas; un manómetro esquemático marca 1 atmósfera. En el de la derecha el émbolo está mucho más hundido, el gas ocupa solo 0,5 litros y las mismas diez partículas están muy juntas; el manómetro marca 4 atmósferas."}
+
+### Ejemplo resuelto
+
+*Un gas ocupa 2 L a 1 atm. Se comprime hasta 0,5 L manteniendo la temperatura.
+¿Cuál es la nueva presión?*
+
+$$p_1 V_1 = p_2 V_2$$
+$$1 \cdot 2 = p_2 \cdot 0{,}5$$
+$$p_2 = \frac{2}{0{,}5} = 4 \ \text{atm}$$
+
+**Comprobación de sentido**: hemos reducido el volumen a la cuarta parte, así que
+la presión tiene que multiplicarse por cuatro. Si te sale menos que 1 atm, has
+puesto la fracción al revés.
+
+### Ejercicios
+
+1. ● Un gas ocupa 5 L a 2 atm. ¿Qué volumen ocupará a 4 atm?
+2. ●● Un gas a 3 atm ocupa 1,5 L. Se expande hasta 4,5 L. ¿Cuál es su presión?
+3. ●● Explica con el modelo por qué una jeringuilla tapada se puede comprimir un poco pero cada vez cuesta más.
+4. ●●● Un submarinista a 20 m de profundidad llena sus pulmones y sube a la superficie sin exhalar. Explica por qué es peligroso.
+
+## 4. Las leyes de Gay-Lussac y de Charles
+
+### 4.1 A presión constante: volumen y temperatura
+
+$$\frac{V_1}{T_1} = \frac{V_2}{T_2}$$
+
+**Con el modelo**: al calentar, las partículas se mueven más deprisa y empujan
+más fuerte. Si el recipiente puede ceder —un globo, un émbolo—, se agranda hasta
+que la presión vuelve a igualar a la de fuera.
+
+### Ejemplo resuelto
+
+*Un globo con 3 L de aire a 300 K se calienta hasta 400 K a presión constante.
+¿Qué volumen alcanza?*
+
+$$\frac{3}{300} = \frac{V_2}{400}
+\qquad\Longrightarrow\qquad
+V_2 = \frac{3 \cdot 400}{300} = 4 \ \text{L}$$
+
+### 4.2 A volumen constante: presión y temperatura
+
+$$\frac{p_1}{T_1} = \frac{p_2}{T_2}$$
+
+**Con el modelo**: si el recipiente **no** puede ceder, el aumento de velocidad se
+traduce entero en golpes más fuertes contra la pared. Por eso un aerosol
+explota en el fuego, y por eso las latas llevan escrito que no se acerquen a una
+fuente de calor.
+
+### Ejemplo resuelto
+
+*Un recipiente rígido contiene gas a 1,5 atm y 27 °C. Se calienta hasta 127 °C.
+¿Cuál es la nueva presión?*
+
+Primero, **a kelvin**:
+
+$$T_1 = 27 + 273 = 300 \ \text{K} \qquad T_2 = 127 + 273 = 400 \ \text{K}$$
+
+$$\frac{1{,}5}{300} = \frac{p_2}{400}
+\qquad\Longrightarrow\qquad
+p_2 = \frac{1{,}5 \cdot 400}{300} = 2 \ \text{atm}$$
+
+### Ejemplo a medias
+
+*Un recipiente rígido tiene gas a 2 atm y 27 °C. Se calienta hasta 177 °C.
+Completa los huecos.*
+
+Primero, a kelvin:
+
+$$T_1 = 27 + 273 = \underline{\phantom{300}} \ \text{K}
+\qquad
+T_2 = 177 + 273 = \underline{\phantom{450}} \ \text{K}$$
+
+El recipiente es rígido, así que el volumen no cambia y la relación que se
+conserva es $p/T$:
+
+$$\frac{2}{\underline{\phantom{300}}} = \frac{p_2}{\underline{\phantom{450}}}
+\qquad\Longrightarrow\qquad
+p_2 = \underline{\phantom{3}} \ \text{atm}$$
+
+Antes de dar el resultado por bueno: ¿tenía que salir mayor o menor que 2 atm?
+
+### 4.3 La gráfica que descubrió el cero absoluto
+
+Mide el volumen de una cantidad fija de gas a varias temperaturas, a presión
+constante, y represéntalo:
+
+| Temperatura (°C) | 0 | 25 | 50 | 100 |
+|---|---|---|---|---|
+| Volumen (mL) | 100 | 109 | 118 | 137 |
+
+Sale una **recta**. Y si la prolongas hacia atrás, hacia las temperaturas frías,
+la recta corta el eje horizontal —volumen cero— en **−273 °C**.
+
+Lo notable es esto: **ningún experimento midió nunca esa temperatura**. La
+gráfica la predijo. Prolongar la recta más allá de donde se ha medido es
+extrapolar, que en el tema 1 dijimos que era arriesgado; aquí resultó señalar uno
+de los puntos más importantes de la física.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que un gas llegaría de verdad a **volumen cero**.
+
+No llega: mucho antes de acercarse a esa temperatura **el gas se licúa**, y a
+partir de ahí la recta deja de describir la realidad. Lo que la extrapolación
+señala no es un volumen nulo, sino **la temperatura donde el modelo del gas
+ideal se agotaría**, y esa temperatura resultó tener un significado físico
+propio.
+
+Es un buen recordatorio de lo del tema 1: extrapolar sugiere, no demuestra. Aquí
+acertó, y aun así el gas real nunca hace lo que dice el tramo final del dibujo.
+:::
+
+Ese punto se llama **cero absoluto** y es el **límite inferior de la
+temperatura**: no existe nada más frío. En el modelo clásico de este curso
+correspondería al mínimo movimiento térmico posible. (La física moderna matiza
+que ni siquiera ahí las partículas quedan completamente quietas, pero eso queda
+para bachillerato.)
+
+De ahí sale la **escala Kelvin**, que empieza justo en ese cero:
+
+$$T(\text{K}) = t(°\text{C}) + 273$$
+
+| °C | K |
+|---|---|
+| −273 | 0 |
+| 0 | 273 |
+| 25 | 298 |
+| 100 | 373 |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar grados centígrados en las leyes de los gases.
+
+Es **el** error del tema. Mira lo que pasa si calientas un gas de 10 °C a 20 °C y
+usas esos números:
+
+$$\frac{V_1}{10} = \frac{V_2}{20} \quad\Longrightarrow\quad
+\text{el volumen se duplicaría}$$
+
+Con kelvin, que es lo correcto:
+
+$$\frac{V_1}{283} = \frac{V_2}{293} \quad\Longrightarrow\quad
+\text{el volumen crece un 3,5 \%}$$
+
+La diferencia es enorme, y el motivo es de fondo: en las fórmulas hay una
+**división**, y dividir solo tiene sentido con una escala que empiece en un cero
+de verdad. En la escala Celsius el cero es un punto cualquiera —el del hielo—, y
+20 °C no es «el doble de caliente» que 10 °C.
+
+**Antes de sustituir en cualquier ley de gases, pasa las temperaturas a kelvin.**
+:::
+
+### Ejercicios
+
+1. ● Pasa a kelvin: 37 °C, −40 °C, 200 °C.
+2. ● Pasa a grados centígrados: 77 K (nitrógeno líquido), 373 K.
+3. ●● Un gas ocupa 250 mL a 300 K. ¿Qué volumen ocupará a 450 K a presión constante?
+4. ●● Un neumático está a 2,0 atm y 20 °C. Tras un viaje se calienta a 50 °C. ¿Cuál es la presión?
+5. ●●● Con la tabla del apartado 4.3, haz la gráfica y comprueba extrapolando que corta en −273 °C.
+
+## 5. La ecuación general de los gases
+
+Las tres leyes anteriores son casos particulares de una sola:
+
+$$\frac{p_1 \cdot V_1}{T_1} = \frac{p_2 \cdot V_2}{T_2}$$
+
+Si una de las tres magnitudes no cambia, se tacha en los dos lados y reaparece la
+ley correspondiente. No hay tres fórmulas que memorizar: hay una.
+
+### Ejemplo resuelto
+
+*Un gas ocupa 2 L a 1 atm y 273 K. Se comprime hasta 1 L y se calienta hasta
+546 K. ¿Cuál es la presión final?*
+
+$$\frac{1 \cdot 2}{273} = \frac{p_2 \cdot 1}{546}$$
+$$p_2 = \frac{1 \cdot 2 \cdot 546}{273 \cdot 1} = 4 \ \text{atm}$$
+
+**Comprobación de sentido**: los dos cambios empujan en la misma dirección
+—menos volumen sube la presión, y más temperatura también—, así que el resultado
+tiene que ser bastante mayor que 1 atm. Lo es.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: en el ejemplo anterior, ¿con cuántas cifras significativas deberías
+dar el resultado si los datos fueran 2,0 L y 1,0 atm? Y del apartado 4: ¿qué
+habría pasado si hubieras metido 0 °C y 273 °C en vez de kelvin?
+:::
+
+### Ejercicios
+
+1. ●● Un gas ocupa 4 L a 2 atm y 300 K. ¿Qué volumen ocupará a 1 atm y 450 K?
+2. ●● Un globo sonda sube desde el suelo (1 atm, 300 K, 5 L) hasta la estratosfera (0,1 atm, 250 K). ¿Qué volumen alcanza?
+3. ●●● Predice qué le pasará a un globo hinchado si lo metes en el congelador y explica por qué **antes** de comprobarlo. Después, hazlo.
+
+## 6. Los cambios de estado, revisados
+
+Con el modelo, un cambio de estado es un cambio en quién gana: el movimiento o la
+atracción.
+
+$$\text{sólido} \ \underset{\text{solidificación}}{\overset{\text{fusión}}{\rightleftarrows}} \
+\text{líquido} \ \underset{\text{condensación}}{\overset{\text{vaporización}}{\rightleftarrows}} \
+\text{gas}$$
+
+Y el paso directo de sólido a gas es la **sublimación**; el inverso, la
+**sublimación regresiva** o deposición.
+
+### 6.1 Por qué la temperatura no sube durante el cambio
+
+Si calientas hielo a 0 °C, el termómetro **se queda clavado en 0 °C** hasta que
+todo el hielo se ha fundido, aunque el fuego siga encendido.
+
+No es que la energía se pierda: se está usando en **vencer las fuerzas de
+atracción** que mantienen unidas a las partículas, no en darles más movimiento. Y
+como la temperatura depende del movimiento, mientras la energía se gaste en
+separar y no en acelerar, el termómetro no se entera.
+
+Cuidado con la palabra: aquí se están venciendo **atracciones entre partículas**,
+no rompiendo **enlaces químicos**. Al fundirse el hielo sigue habiendo H₂O; si se
+rompieran los enlaces, tendrías hidrógeno y oxígeno.
+
+Esa energía se llama **calor latente**, y el nombre es acertado: *latente*
+significa oculta.
+
+::: {.callout-tip title="Recuerda"}
+La evaporación no es lo mismo que la ebullición.
+
+- La **ebullición** ocurre en todo el líquido a la vez y, para una sustancia pura
+  y **una presión dada**, a una temperatura fija. En la cima del Everest el agua
+  hierve a unos 70 °C, y una mezcla puede hervir en un intervalo en vez de en un
+  punto.
+- La **evaporación** ocurre a cualquier temperatura y solo en la superficie.
+
+Por eso la ropa se seca al sol sin llegar a los 100 °C: siempre hay unas cuantas
+partículas de la superficie con energía suficiente para escapar, aunque la media
+esté muy por debajo. Se escapan las más rápidas, y por eso lo que queda se enfría
+—que es exactamente por qué sudar refresca—.
+:::
+
+### Ejercicios
+
+1. ● Nombra el cambio de estado: de líquido a gas; de gas a líquido; de sólido a gas.
+2. ●● Explica por qué la temperatura del agua no pasa de 100 °C mientras hierve, por mucho que subas el fuego.
+3. ●● Explica con el modelo por qué sudar refresca.
+4. ●●● El ambientador sólido de un armario desaparece con el tiempo sin dejar líquido. ¿Qué cambio de estado ha ocurrido?
+
+## Resumen visual
+
+**El modelo**
+
+Partículas + movimiento + atracción. La **temperatura** mide la energía cinética
+media; la **presión**, los choques contra las paredes.
+
+**Las tres leyes, y la única**
+
+| Boyle | $T$ constante | $p_1 V_1 = p_2 V_2$ |
+|---|---|---|
+| Charles | $p$ constante | $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ |
+| Gay-Lussac | $V$ constante | $\dfrac{p_1}{T_1} = \dfrac{p_2}{T_2}$ |
+
+$$\boxed{\ \frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}\ }$$
+
+**Siempre en kelvin**
+
+$$T(\text{K}) = t(°\text{C}) + 273$$
+
+El cero absoluto, −273 °C, lo predijo una gráfica antes de que nadie lo midiera.
+
+**Cambios de estado**
+
+Durante el cambio la temperatura **no sube**: la energía rompe uniones en vez de
+acelerar partículas.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todas las propiedades de un gas salen de partículas chocando: nada más.
+2. Menos volumen o más temperatura significan más presión, y el modelo dice por qué.
+3. Las tres leyes son una sola ecuación con una magnitud congelada cada vez.
+4. En cualquier ley de gases, la temperatura va en kelvin. Sin excepción.
+5. Durante un cambio de estado la energía separa partículas, y por eso el termómetro no se mueve.
+:::
+
+## Autoevaluación
+
+1. Explica con el modelo cinético en qué se diferencia un gas de un líquido.
+2. ¿Qué mide exactamente la temperatura?
+3. Un gas ocupa 6 L a 1 atm. ¿Qué volumen ocupará a 3 atm, a temperatura constante?
+4. Pasa a kelvin: 15 °C y −73 °C.
+5. Un gas a 400 K ocupa 2 L. ¿Qué volumen ocupará a 600 K a presión constante?
+6. Un recipiente rígido tiene gas a 3 atm y 250 K. Se calienta a 500 K. ¿Cuál es la presión?
+7. **Encuentra el error.** Un alumno calcula el volumen final de un gas que pasa de 20 °C a 40 °C y concluye que se duplica. ¿Dónde falla?
+8. Un gas ocupa 1 L a 2 atm y 300 K. Calcula su volumen a 1 atm y 600 K.
+9. **Verdadero o falso, justificando:** «Mientras el hielo se funde, si sigues calentando la temperatura sube».
+10. Explica por qué un aerosol vacío puede explotar si se tira al fuego.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. En el líquido las partículas están juntas y solo pueden deslizarse unas sobre otras, así que el volumen es fijo. En el gas están muy separadas y el movimiento vence a la atracción, así que ni el volumen ni la forma lo son.
+
+2. La **energía cinética media** de las partículas, es decir, la rapidez media con que se mueven.
+
+3. $1 \cdot 6 = 3 \cdot V_2 \Rightarrow V_2 = 2$ L.
+
+4. $15 + 273 = 288$ K y $-73 + 273 = 200$ K.
+
+5. $\frac{2}{400} = \frac{V_2}{600} \Rightarrow V_2 = 3$ L.
+
+6. $\frac{3}{250} = \frac{p_2}{500} \Rightarrow p_2 = 6$ atm.
+
+7. Ha usado grados centígrados, y 40 no es el doble de 20 en una escala cuyo cero es arbitrario. En kelvin: $\frac{V_1}{293} = \frac{V_2}{313}$, así que el volumen crece menos de un 7 %, no el doble.
+
+8. $\frac{2 \cdot 1}{300} = \frac{1 \cdot V_2}{600} \Rightarrow V_2 = \frac{2 \cdot 1 \cdot 600}{300 \cdot 1} = 4$ L.
+
+9. **Falso.** La temperatura se mantiene en 0 °C hasta que todo el hielo se ha fundido, porque la energía se emplea en romper las uniones entre partículas y no en acelerarlas. Es el calor latente.
+
+10. Aunque esté «vacío» de producto, dentro queda gas propelente. Al calentarse en un recipiente rígido no puede expandirse, así que toda la energía se convierte en choques más violentos: la presión sube según $\frac{p_1}{T_1} = \frac{p_2}{T_2}$ hasta que el metal cede.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar con el modelo de partículas | | | |
+| Relacionar temperatura y movimiento | | | |
+| Ley de Boyle | | | |
+| Leyes con temperatura | | | |
+| Pasar a kelvin sin olvidarlo | | | |
+| Ecuación general | | | |
+| Cambios de estado | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Propiedades de los gases"** — PhET Interactive Simulations, Universidad de Colorado. Se fija una variable y se manipulan las otras dos viendo las partículas chocar: es literalmente el apartado 3 y el 4 en movimiento. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/gas-properties>
+- **Simulación "Estados de la materia"** — PhET, Universidad de Colorado. Muestra el modelo de partículas en los tres estados y durante los cambios, incluido el tramo en que la temperatura se queda plana. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/states-of-matter>

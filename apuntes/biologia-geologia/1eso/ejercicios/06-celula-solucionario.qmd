@@ -1,0 +1,88 @@
+---
+title: "Solucionario — La célula"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/06-celula-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La teoría celular
+
+1. Los tres puntos son: **todo ser vivo está formado por células**; **la célula es la unidad estructural y funcional**, la parte más pequeña capaz de realizar por sí sola las funciones de la vida; y **toda célula procede de otra célula anterior**.
+
+2. Fue **Rudolf Virchow**, en 1855, quien estableció que toda célula procede de otra célula.
+
+3. La generación espontánea sostenía que los seres vivos podían surgir directamente de la materia inerte, sin que hiciera falta un ser vivo anterior: por ejemplo, se creía que los gusanos aparecían solos en la carne podrida. La teoría celular la descarta porque su tercer punto afirma que toda célula procede de una célula anterior, es decir, que la vida solo puede surgir de vida ya existente, nunca de la nada.
+
+4. No es correcta. Hooke observó y nombró las «celdillas» del corcho, pero el corcho es tejido vegetal muerto: lo que vio fueron las paredes vacías de células que ya habían muerto, no células vivas en funcionamiento. Quien observó por primera vez seres vivos microscópicos fue **Anton van Leeuwenhoek**, unos años después.
+
+5. Orden cronológico: **Hooke** (1665) observa y nombra las celdillas del corcho; **Leeuwenhoek** (1674) observa por primera vez seres vivos microscópicos; **Schleiden y Schwann** (1838-1839) establecen que todo ser vivo está formado por células; **Virchow** (1855) demuestra que toda célula procede de otra célula anterior.
+
+## Soluciones — 2. Vivo o no vivo
+
+6. Las tres funciones vitales son: **nutrición, relación y reproducción**.
+
+7. **No está viva.** La llama consume «combustible» (la cera o el gas) y produce luz y calor, lo que podría parecerse a la nutrición, pero no realiza una verdadera transformación de materia con estructuras propias; no responde a estímulos del entorno de forma coordinada (función de relación); y no produce nuevas llamas parecidas a sí misma (función de reproducción). Al no cumplir las tres funciones vitales, no se considera un ser vivo.
+
+8. De menor a mayor complejidad: **átomo, célula, tejido, órgano, organismo**.
+
+9. Porque, aunque no muestre actividad visible, una semilla sigue conservando en su interior células vivas capaces de realizar las funciones vitales en cuanto encuentre las condiciones adecuadas (agua, temperatura y oxígeno). Está en una especie de reposo, pero no ha dejado de estar viva: en el momento en que germina, retoma la nutrición, la relación con el medio y, más adelante, la reproducción.
+
+10. **Nutrición**: no tiene, porque no toma materia ni energía del exterior para transformarla y construir su propia estructura; simplemente consume electricidad de una batería que otros han fabricado. **Relación**: podría parecer que sí, porque sus sensores captan obstáculos y cambia de dirección, pero esa respuesta está programada por personas, no es una respuesta autónoma del propio aparato. **Reproducción**: no tiene, no puede generar nuevos robots parecidos a sí mismo. Además, no está formado por células. Por todo ello, no se considera un ser vivo.
+
+## Soluciones — 3. Lo que toda célula tiene
+
+11. Las tres partes son: **membrana plasmática, citoplasma y material genético**.
+
+12. El material genético está formado por **ADN**.
+
+13. Por ejemplo, una puerta con control de acceso en un edificio deja entrar solo a las personas autorizadas y no a cualquiera: no es una pared cerrada a cal y canto, pero tampoco deja pasar indiscriminadamente. La membrana plasmática funciona de forma parecida: no es un muro cerrado, pero tampoco deja pasar cualquier sustancia; **decide** qué entra y qué sale según lo que la célula necesita en cada momento.
+
+14. No podría funcionar como membrana de una célula. Si dejara pasar absolutamente todo sin ningún control, el interior de la célula no podría mantenerse distinto del exterior: las sustancias necesarias se perderían hacia fuera y las sustancias perjudiciales entrarían libremente, y la célula no podría conservar las condiciones internas que necesita para realizar sus funciones vitales.
+
+## Soluciones — 4. Procariota y eucariota
+
+15. La diferencia principal es la presencia o ausencia de **núcleo**: en la eucariota el ADN está encerrado dentro de un núcleo, y en la procariota está disperso en el citoplasma.
+
+16. Las bacterias y las arqueas tienen células de tipo **procariota**.
+
+17. «Procariota» significa «antes del núcleo», porque este tipo de célula no tiene el material genético encerrado en un núcleo. «Eucariota» significa «núcleo verdadero», porque en este tipo de célula el ADN sí está guardado dentro de un núcleo bien delimitado.
+
+18. Probablemente se trata de una célula **procariota**: su tamaño (1-2 micrómetros) coincide con el rango típico de las procariotas, que son mucho más pequeñas que las eucariotas; además, no presenta orgánulos visibles, y su material genético está disperso en lugar de estar encerrado en un núcleo, dos rasgos característicos de este tipo celular.
+
+19. No, no se puede estar de acuerdo con esa idea a partir de este dato. Las células procariotas llevan sobre la Tierra muchísimo más tiempo que las eucariotas y, lejos de haber desaparecido por ser «peores», siguen siendo hoy los seres vivos más numerosos del planeta. Esto muestra que «antiguo» no equivale a «mal adaptado»: las procariotas están extraordinariamente bien adaptadas a enormes variedad de ambientes, aunque su organización sea más simple que la de una célula eucariota.
+
+## Soluciones — 5. Animal y vegetal
+
+20. Las tres estructuras exclusivas de la célula vegetal son: la **pared celular**, los **cloroplastos** y una **vacuola grande** que ocupa casi toda la célula.
+
+21. La pared celular está hecha de **celulosa**.
+
+22. Se trata de una célula **animal**. Las dos pistas son: la **forma redondeada**, propia de las células animales (las vegetales tienen forma prismática y regular por la pared celular), y la **ausencia de puntos verdes**, ya que si tuviera cloroplastos, que dan el color verde, sería necesariamente vegetal.
+
+23. Las plantas tienen **cloroplastos**, unos orgánulos capaces de realizar la fotosíntesis y fabricar su propio alimento a partir de la luz, el agua y el CO₂. Al no necesitar buscar comida en el exterior como hacen los animales, no necesitan desplazarse de un lugar a otro.
+
+24. Al no recibir agua, la **vacuola**, que normalmente está llena y empuja contra la pared celular manteniendo la célula rígida y turgente, se va vaciando poco a poco. Al perder esa presión interna, las células dejan de sostener la estructura de la planta, y esta se **marchita**: las hojas y los tallos pierden firmeza y cuelgan, hasta que se riegue de nuevo.
+
+## Soluciones — 6. El microscopio
+
+25. Esa lente es el **ocular**.
+
+26. $10 \times 4 = 40$ aumentos.
+
+27. Porque el objetivo de mayor aumento tiene un campo de visión mucho más reducido y queda muy cerca del cubreobjetos, así que sería casi imposible localizar la muestra con él, y además habría mucho riesgo de que la lente chocara contra el cristal al enfocar, dañando tanto la preparación como el objetivo. Por eso siempre se empieza por el objetivo de menor aumento, que tiene más campo de visión, y se va subiendo poco a poco.
+
+28. $12 \times 45 = 540$ aumentos.
+
+29. El error ha sido saltarse el orden correcto de los objetivos: en vez de localizar primero la muestra con el objetivo de menor aumento (4×), que tiene mucho más campo de visión, ha pasado directamente al de mayor aumento (40×) sin haberla encontrado antes. El riesgo es doble: es muy probable que no llegue a localizar la muestra, porque el campo de visión con 40× es diminuto, y además, al enfocar con la lente tan cerca del cubreobjetos, puede llegar a clavarla contra el cristal y romper tanto la preparación como el objetivo.
+
+## Soluciones — Reto final
+
+30. **Pared celular** → eucariota vegetal (también procariota, aunque no se estudie en este tema con detalle). **Núcleo** → eucariota animal y eucariota vegetal. **Cloroplasto** → eucariota vegetal. **Membrana plasmática** → procariota, eucariota animal y eucariota vegetal, porque es una de las tres partes comunes a toda célula.
+
+31. Se trata de una célula **procariota**, porque su tamaño (1-2 µm) y la ausencia de núcleo definido son propios de este tipo celular; la falta de pared gruesa visible descarta además que se trate, por ejemplo, de una célula vegetal. Los aumentos a los que la está observando son $10 \times 40 = 400$ aumentos.
+
+32. La primera afirmación («todo ser vivo está formado por células») habla de la **estructura** de los seres vivos: dice de qué están hechos, sin decir nada sobre su origen. La segunda («toda célula procede de otra célula anterior») habla del **origen** de cada célula concreta: de dónde sale una célula nueva. Podría pensarse en un mundo donde los seres vivos estuvieran hechos de células, pero esas células surgieran cada vez de la nada; la segunda afirmación descarta justamente esa posibilidad y completa así a la primera, pero son ideas independientes que responden a preguntas distintas.

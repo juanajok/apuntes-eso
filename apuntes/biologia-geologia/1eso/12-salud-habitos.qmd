@@ -1,0 +1,613 @@
+---
+title: "La salud y los hábitos saludables"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 12
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Hábitos saludables"
+saberes_basicos: >
+  Identificación de los elementos y características propios de una dieta
+  saludable. Dietas equilibradas. Los nutrientes y los alimentos. Trastornos de
+  la conducta alimentaria e influencias externas sobre los conceptos de salud e
+  imagen corporal. Educación afectivo-sexual desde la perspectiva del buen trato,
+  la igualdad y el respeto a la libertad y la diversidad sexual. Análisis sobre
+  las drogas legales e ilegales y sus efectos. Valoración del desarrollo de
+  hábitos saludables: alimentación, sedentarismo, sueño, postura, uso
+  responsable de las tecnologías y actividad física.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones relacionadas con los contenidos de la materia de Biología y Geología mediante el uso de fuentes diversas, científicas y veraces."
+    donde: "Apartado 3: cómo se distingue una recomendación con respaldo científico de un bulo de nutrición, que es el tipo de información falsa más abundante en internet."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar hábitos saludables, analizando las acciones propias y ajenas en el ámbito de la vida personal y en base a los conocimientos adquiridos en la materia."
+    donde: "Apartados 2, 5, 6 y 7: la alimentación variada, las relaciones de buen trato, el sueño, el movimiento y el uso de pantallas, analizados sobre los propios hábitos y relaciones."
+objetivos:
+  - "Definir salud en sus tres dimensiones e identificar qué la favorece"
+  - "Clasificar los nutrientes por su función y reconocer los rasgos de una alimentación variada y equilibrada"
+  - "Analizar cómo influyen la publicidad y las redes en la imagen corporal"
+  - "Reconocer las señales de una relación de buen trato y las de una relación que no lo es, desde el respeto a la igualdad y a la diversidad"
+  - "Explicar los efectos de las drogas legales e ilegales sobre la salud"
+  - "Evaluar los propios hábitos de sueño, movimiento y uso de pantallas"
+fuentes:
+  - id: edia
+    documento: "biologia_geologia/investigando_saludables, biologia_geologia/alimentos_1 y biologia_geologia/alimentos_2"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del alcance y el enfoque con que se plantean alimentación y hábitos saludables en 1º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edad-ministerio
+    documento: "1esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta de la secuencia del bloque de salud en 1º ESO. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Definir salud en sus tres dimensiones e identificar qué la favorece"
+    actividades: "Apartado 1 (Qué es la salud), ejercicios de esa sección"
+    criterio: "5.3" # inferido, no citado en `donde`
+  - objetivo: "Clasificar los nutrientes por su función y reconocer los rasgos de una alimentación variada y equilibrada"
+    actividades: "Apartado 2 (Alimentos y nutrientes), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Clasificar los nutrientes por su función y reconocer los rasgos de una alimentación variada y equilibrada"
+    actividades: "Apartado 3 (Una alimentación equilibrada), ejercicios de esa sección"
+    criterio: "2.1"
+  - objetivo: "Analizar cómo influyen la publicidad y las redes en la imagen corporal"
+    actividades: "Apartado 4 (La imagen corporal y lo que la rodea), ejercicios de esa sección"
+    criterio: "5.3" # inferido, no citado en `donde`
+  - objetivo: "Reconocer las señales de una relación de buen trato y las de una relación que no lo es, desde el respeto a la igualdad y a la diversidad"
+    actividades: "Apartado 5 (Relaciones de buen trato), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Explicar los efectos de las drogas legales e ilegales sobre la salud"
+    actividades: "Apartado 7 (Las drogas), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Evaluar los propios hábitos de sueño, movimiento y uso de pantallas"
+    actividades: "Apartado 6 (Sueño, movimiento y pantallas), ejercicios de esa sección"
+    criterio: "5.3"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos titulares el mismo día\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | F · Hábitos saludables |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Nutrición heterótrofa (tema 7); valorar una fuente de información (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+::: {.callout-note title="Antes de empezar"}
+Este tema habla de alimentación, de cuerpos, de relaciones y de drogas. Son
+asuntos que a veces tocan de cerca.
+
+Si algo de lo que leas aquí te preocupa por ti o por alguien cercano, hay dos
+puertas siempre abiertas: **el departamento de orientación** del centro y **tu
+médico o médica**. Contarlo pronto y a alguien que pueda ayudar no es
+exagerar: es lo sensato.
+:::
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Definir** salud en sus tres dimensiones.
+2. **Clasificar** los nutrientes por su función y reconocer los rasgos de una alimentación equilibrada.
+3. **Analizar** cómo influyen la publicidad y las redes en la imagen corporal.
+4. **Reconocer** las señales de una relación de buen trato y las de una que no lo es.
+5. **Evaluar** los propios hábitos de sueño, movimiento y pantallas.
+6. **Explicar** los efectos de las drogas sobre la salud.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7: ¿de dónde obtienen los animales su materia orgánica?
+2. Del tema 1: ¿qué tres cosas hay que mirar para fiarse de una fuente?
+3. ¿Qué diferencia hay entre un alimento y un nutriente?
+4. ¿Cuántas horas duermes entre semana?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Comiéndosela a otros seres vivos: son **heterótrofos por ingestión**.
+2. Quién la firma, si está actualizada y si dice de dónde saca la información.
+3. El **alimento** es lo que te comes; el **nutriente** es la sustancia útil que
+   contiene. Una naranja es un alimento; la vitamina C, un nutriente.
+4. Respuesta personal. Guárdala: la vas a necesitar en el apartado 5.
+:::
+
+## Dos titulares el mismo día
+
+Abres el móvil y ves dos titulares seguidos.
+
+Uno dice que un alimento concreto «quema grasa» y que el descubrimiento lo ha
+hecho una clínica. Otro dice que un estudio con veinte mil personas seguidas
+durante diez años relaciona el consumo de fruta con menos enfermedades del
+corazón.
+
+Los dos hablan de comida y salud. Los dos suenan científicos.
+
+**¿Cuál te crees, y por qué?**
+
+Este tema va de eso tanto como de nutrientes: de saber en qué apoyarte cuando
+decides qué hacer con tu cuerpo.
+
+## 1. Qué es la salud
+
+La Organización Mundial de la Salud la define no solo como la ausencia de
+enfermedad, sino como un estado de bienestar **físico, mental y social**.
+
+Las tres dimensiones cuentan y se sostienen entre sí:
+
+| Dimensión | De qué depende |
+|---|---|
+| **Física** | Alimentación, movimiento, sueño, higiene, descanso |
+| **Mental** | Cómo te sientes, cómo gestionas el estrés, tu autoestima |
+| **Social** | Tus relaciones, tu entorno, sentirte parte de algo |
+
+Alguien que no tiene ninguna enfermedad pero duerme fatal, se siente solo y vive
+angustiado **no está sano**. La definición es amplia a propósito.
+
+::: {.callout-note title="Vocabulario"}
+- **Salud**: bienestar físico, mental y social, no solo ausencia de enfermedad.
+- **Hábito**: conducta que se repite hasta hacerse automática.
+- **Prevención**: actuar antes de que aparezca el problema.
+:::
+
+### Ejercicios
+
+1. ● Nombra las tres dimensiones de la salud.
+2. ●● Pon un ejemplo de alguien sin enfermedades que no esté del todo sano.
+3. ●● ¿Por qué se dice que las tres dimensiones se sostienen entre sí?
+4. ●●● ¿Es más fácil prevenir o curar? Razónalo con un ejemplo.
+
+## 2. Alimentos y nutrientes
+
+Un **alimento** es lo que comes. Un **nutriente** es cada una de las sustancias
+útiles que contiene. Casi ningún alimento tiene un solo nutriente.
+
+| Nutriente | Para qué sirve | Dónde está |
+|---|---|---|
+| **Hidratos de carbono** | Aportan la energía del día a día | Pan, pasta, arroz, patata, legumbres, fruta |
+| **Proteínas** | Construyen y reparan el cuerpo | Legumbres, huevos, pescado, carne, lácteos, frutos secos |
+| **Grasas** | Energía de reserva; forman parte de las células | Aceite de oliva, frutos secos, pescado azul, aguacate |
+| **Vitaminas** | Regulan el funcionamiento | Frutas, verduras, hortalizas |
+| **Minerales** | Regulan y forman estructuras (huesos, dientes) | Lácteos, verduras, legumbres, pescado |
+| **Agua** | Medio donde ocurre todo | Bebidas, frutas y verduras |
+| **Fibra** | Ayuda al tránsito intestinal | Legumbres, verduras, fruta, cereales integrales |
+
+Por su función se agrupan en tres:
+
+- **Energéticos**: hidratos de carbono y grasas.
+- **Plásticos** (construyen): proteínas y algunos minerales.
+- **Reguladores**: vitaminas, minerales y agua.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dividir los alimentos en «buenos» y «malos», o pensar que las grasas son algo
+que hay que eliminar.
+
+**El cuerpo necesita grasas.** Forman parte de las membranas de todas tus células
+—lo viste en el tema 6—, permiten absorber algunas vitaminas y son la reserva de
+energía. El aceite de oliva, los frutos secos y el pescado azul son alimentos
+grasos y son parte de una buena alimentación.
+
+Lo que importa no es un alimento aislado, sino **el conjunto de lo que comes a lo
+largo de la semana**.
+:::
+
+### Ejemplo resuelto
+
+*Un plato de lentejas con verduras y un poco de arroz. ¿Qué nutrientes aporta?*
+
+Vamos por partes:
+
+- Las **lentejas** aportan proteínas, hidratos de carbono, fibra y minerales como
+  el hierro.
+- Las **verduras**, vitaminas, minerales, fibra y agua.
+- El **arroz**, sobre todo hidratos de carbono.
+- Y el chorrito de **aceite de oliva** con que se cocina, grasas.
+
+En un solo plato están los tres grupos funcionales: energéticos, plásticos y
+reguladores. Por eso los platos de cuchara tradicionales aguantan tan bien
+cualquier análisis nutricional moderno.
+
+### Ejercicios
+
+1. ● ¿Qué nutriente aporta sobre todo la pasta? ¿Y los huevos?
+2. ● Clasifica en energético, plástico o regulador: proteínas, vitaminas, grasas.
+3. ●● Nombra tres alimentos ricos en proteínas que no sean carne.
+4. ●● ¿Para qué necesita el cuerpo las grasas? Da dos razones.
+5. ●●● Analiza los nutrientes de un bocadillo de tortilla con tomate y un vaso de leche.
+
+## 3. Una alimentación equilibrada
+
+No hay una dieta única correcta. Lo que la investigación sostiene con más solidez
+son unos cuantos rasgos generales:
+
+1. **Variada.** Ningún alimento tiene todo lo que necesitas; comer de todo lo
+   resuelve solo.
+2. **Con muchos vegetales.** Frutas, verduras, hortalizas y legumbres en la base.
+3. **Cereales, mejor integrales.** Aportan más fibra.
+4. **Agua como bebida principal.** Los refrescos azucarados son un extra
+   ocasional, no la bebida de diario.
+5. **Poco procesada.** Cuanto más se parezca a como salió del campo o del mar,
+   mejor.
+6. **Suficiente**, adaptada a lo que haces. Quien entrena a diario necesita más
+   que quien no.
+
+Y una recomendación que no aparece en las tablas y también cuenta: **comer
+acompañado y sin pantallas**. Comer atento a lo que comes y con gente forma parte
+de la dimensión social de la salud del apartado 1.
+
+### 3.1 Cómo detectar un bulo de nutrición
+
+La alimentación es probablemente el campo con más información falsa circulando.
+Aplica lo que aprendiste en el tema 1, más estas cuatro señales de alarma:
+
+| Señal de alarma | Por qué desconfiar |
+|---|---|
+| Promete resultados **rápidos y espectaculares** | El cuerpo no funciona así |
+| Habla de alimentos «milagro» o que «queman grasa» | Ningún alimento hace eso |
+| **Prohíbe grupos enteros** de alimentos sin razón médica | Suele generar carencias |
+| Lo respalda **una persona**, no un organismo | Un caso no es una prueba |
+
+Vuelve a los dos titulares del principio: el primero promete un efecto
+espectacular y lo firma una clínica interesada en venderte algo. El segundo
+describe un estudio grande, largo y sin promesas mágicas. El segundo es el
+fiable, aunque suene mucho menos emocionante.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: ¿qué tres preguntas hacías para decidir si una fuente de internet era
+fiable? Aplícaselas mentalmente al primer titular.
+:::
+
+### Ejercicios
+
+1. ● Nombra cuatro rasgos de una alimentación equilibrada.
+2. ● ¿Cuál debería ser la bebida principal del día?
+3. ●● Un anuncio dice que un producto «elimina la grasa mientras duermes». Di tres motivos para desconfiar.
+4. ●● ¿Por qué es sospechoso que una dieta prohíba un grupo entero de alimentos?
+5. ●●● Busca una recomendación alimentaria en internet, aplícale las preguntas del tema 1 y decide si te fías. Cita la fuente.
+
+### Ejemplo a medias
+
+*Un desayuno consiste en un vaso de leche, dos tostadas con aceite y una naranja.
+Analiza qué nutrientes aporta.*
+
+| Alimento | Nutriente principal que aporta |
+|---|---|
+| Leche | `________________` y calcio |
+| Tostadas | `________________` |
+| Aceite | `________________` |
+| Naranja | `________________` (vitamina C) |
+
+¿Está equilibrado? Comprueba si aparecen los tres grupos de nutrientes
+energéticos y plásticos, y di qué añadirías si faltara alguno.
+
+## 4. La imagen corporal y lo que la rodea
+
+El currículo pide tratar aquí las **influencias externas sobre los conceptos de
+salud e imagen corporal**, y es de lo más útil de todo el tema.
+
+Los cuerpos que ves en publicidad, en cine y en redes sociales **no son una
+muestra de cómo son los cuerpos reales**. Están seleccionados, iluminados,
+posados, y casi siempre editados. Muchas imágenes están directamente retocadas o
+generadas.
+
+Compararte con eso es compararte con algo que no existe, ni siquiera para quien
+aparece en la foto.
+
+Tres cosas que conviene tener claras a los doce años:
+
+- **Los cuerpos son diversos por naturaleza**, y cambian mucho durante estos
+  años. Que el tuyo cambie a otro ritmo que el de tus amigos es normal.
+- **La salud no se ve por fuera.** Ni el aspecto es un indicador fiable de si
+  alguien está sano, ni al revés.
+- **Quien te vende algo no es neutral.** Buena parte del contenido sobre cuerpos y
+  alimentación en redes tiene detrás un producto.
+
+### 4.1 Cuando la preocupación se convierte en un problema
+
+Los **trastornos de la conducta alimentaria** son enfermedades reales y serias,
+como una neumonía o una diabetes, no una manía ni una decisión. Afectan a
+personas de cualquier cuerpo y de cualquier género, y aparecen sobre todo en la
+adolescencia.
+
+No vamos a describir aquí sus conductas, porque no hace falta y porque
+detallarlas no ayuda. Lo importante que sí hay que saber es esto:
+
+- **Tienen tratamiento y se sale de ellos.** Cuanto antes se pide ayuda, mejor va.
+- **No son culpa de quien los sufre.**
+- **Si te preocupa tu relación con la comida o con tu cuerpo, o la de alguien
+  cercano, cuéntaselo a un adulto de confianza**: tu familia, tu tutor o tutora,
+  el departamento de orientación del centro, o tu médico o médica. Cualquiera de
+  esas puertas sirve para empezar.
+
+Y una cosa más: si es un amigo quien te preocupa, contárselo a un adulto no es
+traicionarlo. Es lo que hay que hacer.
+
+::: {.callout-tip title="Recuerda"}
+El objetivo de este apartado no es que te vigiles: es exactamente el contrario.
+Se trata de que entiendas que buena parte de la presión que sientes sobre tu
+cuerpo viene de fuera y está fabricada, y de que sepas a quién acudir si la cosa
+aprieta.
+:::
+
+### Ejercicios
+
+1. ● ¿Por qué las imágenes de cuerpos de la publicidad no representan la realidad?
+2. ●● ¿Por qué no se puede saber si alguien está sano mirándolo?
+3. ●● ¿A quién puedes acudir si te preocupa tu relación con la comida?
+4. ●●● Analiza tres anuncios o publicaciones que hayas visto esta semana: ¿qué te ofrecían y qué te vendían?
+
+## 5. Relaciones de buen trato
+
+Este apartado no habla de nutrientes ni de pantallas: habla de cómo te tratas
+con la gente y de cómo te tratan a ti, en la amistad, en la familia y, si
+llega el caso, en una relación de pareja.
+
+**El buen trato** tiene unas pocas reglas, y son las mismas para todo el
+mundo:
+
+- **Nadie tiene que ceder ni hacer algo que no quiere** para que le acepten o
+  le quieran. Un "no" se respeta siempre, sin necesidad de explicarlo ni de
+  repetirlo cien veces.
+- **Nadie vale más ni tiene más derecho a decidir por ser chico o por ser
+  chica.** La igualdad entre personas no es una opinión: es la base de
+  cualquier relación sana.
+- **Hay muchas maneras de sentir y de querer**, y todas merecen el mismo
+  respeto. No hace falta que a los doce años tengas ya claro nada sobre esto;
+  lo que sí hace falta es respetar a quien lo tiene claro de una manera
+  distinta a la tuya, o a quien todavía lo está descubriendo.
+
+::: {.callout-note title="Vocabulario"}
+- **Buen trato**: relación basada en el respeto, la escucha y el consentimiento
+  mutuo, sin imposiciones.
+- **Igualdad**: que nadie tenga más valor ni más poder de decisión por su
+  sexo.
+- **Diversidad afectivo-sexual**: la variedad real de orientaciones e
+  identidades que existen entre las personas.
+:::
+
+### 5.1 Señales de alarma
+
+No todas las relaciones son de buen trato, y merece la pena saber
+reconocerlo cuanto antes, tanto en una amistad como en una relación de
+pareja:
+
+| Buen trato | Trato que no lo es |
+|---|---|
+| Acepta un "no" sin insistir | Presiona hasta que cedes |
+| Te anima a tener otros amigos | Intenta controlar con quién hablas |
+| Habla las cosas cuando hay un problema | Humilla, ridiculiza o grita para tener razón |
+| Respeta tu espacio y tus cosas | Revisa tu móvil o exige contraseñas |
+
+Ninguna de las señales de la columna derecha es "amor a su manera": son
+formas de control, y el control no es cariño.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que los celos o el control son una prueba de que a alguien le
+importas. **No lo son.** Una relación sana se construye sobre confianza, no
+sobre vigilancia.
+:::
+
+### Ejercicios
+
+1. ● Nombra dos señales de una relación de buen trato.
+2. ● Nombra dos señales de una relación que no lo es.
+3. ●● ¿Por qué controlar el móvil de otra persona no es una muestra de
+   cariño?
+4. ●● Explica con tus palabras qué significa que "nadie tiene que ceder para
+   que le acepten".
+5. ●●● Piensa en una amistad o relación (real o de una serie/película) y
+   analízala con la tabla de arriba: ¿qué señales de cada columna aparecen?
+
+::: {.callout-tip title="Recuerda"}
+Si alguna vez una relación —de amistad o de pareja— te hace sentir mal,
+controlado o con miedo, cuéntaselo a un adulto de confianza: tu familia, tu
+tutor o tutora, o el departamento de orientación del centro. No es exagerar
+ni es de cobardes: es la forma más rápida de que la cosa mejore.
+:::
+
+## 6. Sueño, movimiento y pantallas
+
+Tres hábitos que van juntos, porque cada uno le quita tiempo a los otros.
+
+### 6.1 El sueño
+
+A tu edad hacen falta en torno a **nueve o diez horas** de sueño, y no es un
+capricho. Mientras duermes:
+
+- Se consolida lo que has aprendido durante el día.
+- Se libera la hormona del crecimiento.
+- El sistema inmunitario se recupera.
+
+Dormir poco se nota en el rendimiento escolar, en el ánimo y en la salud, y es
+uno de los factores que más ha empeorado en los últimos años.
+
+Lo que ayuda: horarios parecidos también el fin de semana, la habitación a
+oscuras y fresca, y **dejar las pantallas un rato antes de acostarse**, porque su
+luz retrasa la señal de sueño.
+
+### 6.2 El movimiento
+
+La recomendación para tu edad es alrededor de **una hora al día** de actividad
+física de intensidad moderada o alta. No hace falta que sea deporte reglado:
+andar rápido, subir escaleras, bici o jugar en el patio cuentan.
+
+Lo contrario, el **sedentarismo**, no es solo «no hacer deporte»: es pasar muchas
+horas seguidas sentado. Se combate levantándose cada rato, no solo yendo al
+gimnasio dos veces por semana.
+
+### 6.3 Las pantallas
+
+El problema no suele ser la pantalla en sí, sino **lo que desplaza**: horas de
+sueño, horas de movimiento y ratos con gente.
+
+Tres cosas concretas que puedes controlar:
+
+- **Postura**: la espalda apoyada y la pantalla a la altura de los ojos. El cuello
+  doblado hacia abajo durante horas pasa factura.
+- **Descansos**: cada cierto tiempo, mirar lejos y moverte.
+- **Antes de dormir**: apartarlas.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que se puede «recuperar el sueño» durmiendo mucho el fin de semana.
+
+Se recupera algo, pero no todo, y además desajusta el horario para el lunes. El
+sueño funciona mejor con **regularidad** que con atracones.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántas horas de sueño se recomiendan a tu edad?
+2. ● ¿Cuánta actividad física diaria se recomienda?
+3. ●● Nombra tres cosas que ocurren en tu cuerpo mientras duermes.
+4. ●● ¿Por qué las pantallas antes de dormir dificultan el sueño?
+5. ●●● Apunta durante una semana tus horas de sueño, de movimiento y de pantalla. Analiza qué desplaza a qué y propón un cambio realista.
+
+## 7. Las drogas
+
+Una **droga** es cualquier sustancia que altera el funcionamiento del sistema
+nervioso y puede generar **dependencia**: la necesidad de seguir consumiéndola.
+
+Que una droga sea **legal** no significa que sea inofensiva. El alcohol y el
+tabaco son legales para adultos y están entre las que más daño causan,
+precisamente porque son las más consumidas.
+
+| | Efectos sobre la salud |
+|---|---|
+| **Tabaco** | Daña pulmones y corazón; es la principal causa evitable de enfermedad |
+| **Alcohol** | Afecta al hígado, al corazón y al cerebro; en la adolescencia el cerebro aún se está formando y el daño es mayor |
+| **Cannabis** | Afecta a la memoria, la atención y el aprendizaje; más riesgo cuanto antes se empieza |
+| **Otras drogas ilegales** | Efectos graves sobre el sistema nervioso y alto riesgo de dependencia |
+
+### 6.1 Por qué importa especialmente ahora
+
+Tu cerebro está en plena reorganización y seguirá cambiando durante años. Las
+sustancias que lo alteran hacen más daño en esta etapa que en un adulto, y cuanto
+antes se empieza a consumir, mayor es el riesgo de dependencia.
+
+### 6.2 La presión del grupo
+
+Casi nadie empieza a consumir por convicción propia: se empieza por **encajar**.
+Y ahí funciona un espejismo: se tiende a creer que «todo el mundo lo hace»,
+cuando las encuestas muestran que a estas edades la mayoría **no** lo hace.
+
+Saberse eso ya ayuda. Y tener pensada de antemano una salida —una excusa, un
+plan, alguien a quien llamar— ayuda todavía más, porque en el momento no da
+tiempo a pensar.
+
+### Ejercicios
+
+1. ● ¿Qué es una droga y qué es la dependencia?
+2. ● ¿Es inofensiva una droga legal? Justifícalo.
+3. ●● ¿Por qué el alcohol es más dañino en la adolescencia que en la edad adulta?
+4. ●● Explica qué es la presión de grupo y por qué funciona.
+5. ●●● Diseña una campaña de tres mensajes para tu clase sobre alcohol y tabaco. Di en qué fuente te apoyas.
+
+## Resumen visual
+
+**Salud**
+
+Física + mental + social. No es solo la ausencia de enfermedad.
+
+**Los nutrientes por su función**
+
+| Energéticos | Plásticos | Reguladores |
+|---|---|---|
+| Hidratos de carbono, grasas | Proteínas, algunos minerales | Vitaminas, minerales, agua |
+
+**Una alimentación equilibrada**
+
+Variada · muchos vegetales · cereales integrales · agua como bebida · poco
+procesada · suficiente
+
+**Señales de un bulo**
+
+Resultados rápidos · alimentos «milagro» · prohíbe grupos enteros · lo respalda
+una persona, no un organismo
+
+**Relaciones de buen trato**
+
+Respeta un "no" · igualdad entre personas · respeto a la diversidad
+afectivo-sexual · el control no es cariño
+
+**Los tres hábitos que compiten por el mismo tiempo**
+
+| Sueño | Movimiento | Pantallas |
+|---|---|---|
+| 9-10 h a tu edad | ~1 h al día | Vigila qué desplazan |
+
+**Si algo te preocupa**
+
+Familia · tutor o tutora · departamento de orientación · tu médico o médica
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La salud es física, mental y social a la vez, no solo no estar enfermo.
+2. Los nutrientes se agrupan en energéticos, plásticos y reguladores; ningún alimento los tiene todos, y por eso hay que comer variado.
+3. No hay alimentos milagro: desconfía de lo rápido, lo espectacular y lo que prohíbe grupos enteros.
+4. Los cuerpos de la publicidad están seleccionados y editados; compararse con ellos es compararse con algo que no existe.
+5. En cualquier relación, el control no es cariño: el buen trato respeta un "no", la igualdad y la diversidad de cada persona.
+6. Que una droga sea legal no la hace inofensiva, y en la adolescencia el daño es mayor.
+:::
+
+## Autoevaluación
+
+1. Define salud según la OMS y nombra sus tres dimensiones.
+2. Explica la diferencia entre alimento y nutriente con un ejemplo.
+3. Clasifica por su función: proteínas, grasas, vitaminas, hidratos de carbono.
+4. **Verdadero o falso, justificando:** «Las grasas son malas y hay que eliminarlas de la dieta».
+5. Nombra cuatro rasgos de una alimentación equilibrada.
+6. **Encuentra el error.** Un anuncio dice: «Con este batido perderás peso en una semana sin cambiar nada más». Señala al menos dos motivos para desconfiar.
+7. Explica por qué las imágenes de cuerpos en redes sociales no son una referencia válida.
+8. ¿A quién se puede acudir si preocupa la relación de alguien con la comida?
+9. Nombra dos señales de una relación de buen trato y dos de una que no lo es.
+10. **Verdadero o falso, justificando:** «Si alguien te controla por celos, es que le importas de verdad».
+11. Explica por qué dormir poco afecta al rendimiento escolar.
+12. Explica por qué que una droga sea legal no significa que sea segura, con un ejemplo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Es un estado de bienestar **físico, mental y social**, y no solo la ausencia de enfermedad.
+
+2. El **alimento** es lo que comes y el **nutriente** es la sustancia útil que contiene. Por ejemplo, la leche es un alimento y el calcio que aporta es uno de sus nutrientes.
+
+3. **Energéticos**: grasas e hidratos de carbono. **Plásticos**: proteínas. **Reguladores**: vitaminas.
+
+4. **Falso.** El cuerpo necesita grasas: forman parte de las membranas de todas las células, permiten absorber ciertas vitaminas y son la reserva de energía. El aceite de oliva, los frutos secos o el pescado azul son alimentos grasos y saludables.
+
+5. Cuatro cualesquiera: variada, con abundancia de frutas, verduras y legumbres, con cereales preferiblemente integrales, con agua como bebida principal, poco procesada y suficiente para la actividad de cada persona.
+
+6. Al menos dos: promete un resultado **rápido y espectacular**, que es la primera señal de alarma; y afirma que funciona **sin cambiar nada más**, lo cual no encaja con cómo funciona el cuerpo. Además habría que mirar quién lo firma y si tiene interés en vender el producto.
+
+7. Porque son imágenes seleccionadas, posadas, iluminadas y casi siempre editadas o generadas. No representan cómo son los cuerpos reales, ni siquiera el de la persona que aparece en la foto.
+
+8. A la familia, al tutor o tutora, al departamento de orientación del centro o a un médico o médica. Cualquiera de esas vías sirve para empezar, y pedir ayuda pronto mejora mucho el pronóstico.
+
+9. De buen trato, dos cualesquiera: acepta un "no" sin insistir, anima a tener otros amigos, habla los problemas, respeta el espacio y las cosas del otro. De trato que no lo es, dos cualesquiera: presiona hasta que cedes, controla con quién hablas, humilla o grita, revisa el móvil o exige contraseñas.
+
+10. **Falso.** El control no es una prueba de cariño, es una forma de limitar la libertad de la otra persona. Una relación sana se basa en la confianza, no en la vigilancia.
+
+11. Porque durante el sueño se consolida lo aprendido durante el día. Dormir poco impide que esa consolidación se complete, y además afecta a la atención y al ánimo, que también influyen en el rendimiento.
+
+12. Porque «legal» significa que su venta está permitida para adultos, no que no haga daño. El **tabaco** es legal y es la principal causa evitable de enfermedad; el **alcohol** también lo es y daña el hígado, el corazón y el cerebro, con más riesgo en la adolescencia.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Definir salud en sus tres dimensiones | | | |
+| Clasificar los nutrientes | | | |
+| Reconocer una alimentación equilibrada | | | |
+| Detectar un bulo de nutrición | | | |
+| Analizar la influencia de las redes | | | |
+| Reconocer señales de buen trato / mal trato | | | |
+| Explicar los efectos de las drogas | | | |
+:::
+
+## Para ampliar
+
+- **Estrategia NAOS — Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)** — Recomendaciones oficiales de alimentación y actividad física, con material divulgativo. Es una fuente institucional, útil para contrastar bulos. <https://www.aesan.gob.es/AECOSAN/web/nutricion/seccion/estrategia_naos.htm>
+- **Plan Nacional sobre Drogas — Ministerio de Sanidad** — Información contrastada sobre sustancias, sus efectos y recursos de prevención y ayuda. <https://pnsd.sanidad.gob.es/>

@@ -1,0 +1,576 @@
+---
+title: "Electricidad y magnetismo"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 12
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La energía"
+saberes_basicos: >
+  Naturaleza eléctrica de la materia: electrización de los cuerpos y los
+  circuitos eléctricos. La fuerza eléctrica: analogías y diferencias con la
+  fuerza gravitatoria. La electricidad como movimiento de cargas eléctricas. Ley
+  de Ohm. Circuitos eléctricos básicos. Asociación de resistencias. Aplicaciones
+  de la electricidad en la vida diaria. Fenómenos gravitatorios, eléctricos y
+  magnéticos: experimentos sencillos que evidencian la relación con las fuerzas
+  de la naturaleza.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 3 y apartado 7: explicar por qué un pájaro en un cable no se electrocuta y por qué salta un diferencial, argumentando desde la diferencia de potencial y no desde la memoria."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+    donde: "Apartados 4 y 5: los problemas de ley de Ohm y de asociación de resistencias, con la comprobación de que la resistencia en paralelo sale menor que la menor de las asociadas."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+    donde: "Apartado 5: pasar del esquema de un circuito a la tabla de valores y a la gráfica V–I, y reconocer que la recta que sale es la ley de Ohm."
+objetivos:
+  - "Explicar la electrización de los cuerpos a partir del movimiento de electrones"
+  - "Comparar la fuerza eléctrica y la gravitatoria en analogías y diferencias"
+  - "Relacionar intensidad, voltaje y resistencia mediante la ley de Ohm"
+  - "Calcular la resistencia equivalente en serie y en paralelo"
+  - "Aplicar las normas de seguridad eléctrica y explicar su fundamento"
+  - "Describir la relación entre corriente eléctrica y magnetismo"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/VelocAcelFuer.pdf (apartado de fuerzas a distancia)"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del enfoque de las fuerzas a distancia. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_fenomenos_y_circuitos_electricos-JS y EDAD_3eso_electricidad_aplicaciones-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se presentan la electrización, la ley de Ohm y las asociaciones de resistencias. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/electricidad-electronica/electricidad-electronica-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de los circuitos y sus símbolos. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Explicar la electrización de los cuerpos a partir del movimiento de electrones"
+    actividades: "Apartado 1 (La carga eléctrica), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Comparar la fuerza eléctrica y la gravitatoria en analogías y diferencias"
+    actividades: "Apartado 2 (Fuerza eléctrica y fuerza gravitatoria), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Relacionar intensidad, voltaje y resistencia mediante la ley de Ohm"
+    actividades: "Apartado 4 (La ley de Ohm), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular la resistencia equivalente en serie y en paralelo"
+    actividades: "Apartado 5 (Asociación de resistencias), ejercicios de esa sección"
+    criterio: "1.2, 3.1"
+  - objetivo: "Aplicar las normas de seguridad eléctrica y explicar su fundamento"
+    actividades: "Apartado 7 (Seguridad eléctrica), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Describir la relación entre corriente eléctrica y magnetismo"
+    actividades: "Apartado 6 (Magnetismo), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El pájaro que no se electrocuta\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · La interacción · E · La energía |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Circuitos básicos (FyQ 2º ESO); estructura del átomo e iones (temas 4 y 5); fuerzas (tema 10); potencia y kWh (tema 11) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** la electrización desde el movimiento de electrones.
+2. **Comparar** la fuerza eléctrica con la gravitatoria.
+3. **Aplicar** la ley de Ohm.
+4. **Calcular** resistencias en serie y en paralelo.
+5. **Aplicar** las normas de seguridad eléctrica y su porqué.
+6. **Describir** la relación entre corriente y magnetismo.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: ¿qué partícula del átomo puede moverse de un cuerpo a otro?
+2. Del tema 5: ¿qué carga queda en un átomo que pierde electrones?
+3. Del tema 11: ¿qué relación hay entre potencia, energía y tiempo?
+4. Un pájaro se posa en un cable de alta tensión y no le pasa nada. ¿Por qué?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. El **electrón**. Los protones no se mueven en los fenómenos eléctricos
+   ordinarios: están anclados en el núcleo.
+2. **Positiva**, porque ha perdido carga negativa.
+3. $E = P \cdot t$.
+4. Esta es la pregunta del tema. La respuesta corta es que no hay **diferencia
+   de potencial** entre sus dos patas, y sin diferencia no hay corriente. El
+   apartado 3 lo desarrolla.
+:::
+
+## El pájaro que no se electrocuta
+
+Un cable de alta tensión lleva miles de voltios. Un pájaro se posa encima, apoya
+las dos patas y sigue tan tranquilo.
+
+La explicación no es que esté aislado —no lo está, toca el cable directamente—
+ni que sea pequeño. Es que **sus dos patas están en el mismo punto del
+circuito**, y entre ellas no hay diferencia de potencial.
+
+La corriente no circula porque haya voltaje. Circula porque hay **diferencia** de
+voltaje entre dos puntos, igual que el agua no corre por estar a mucha altura,
+sino por haber un desnivel. Si el pájaro tocara a la vez el cable y un poste
+conectado a tierra, ahí sí habría desnivel, y ahí sí habría problema.
+
+Este tema va de esa idea y de las tres magnitudes que la miden.
+
+## 1. La carga eléctrica
+
+Del tema 4 sabes que el átomo tiene protones (+), electrones (−) y neutrones. En
+condiciones normales hay tantos protones como electrones y el átomo es
+**neutro**.
+
+**Electrizar** un cuerpo es romper ese equilibrio, y siempre por lo mismo:
+**moviendo electrones**. Los protones no se mueven.
+
+| Si el cuerpo… | Queda con carga |
+|---|---|
+| **Gana** electrones | Negativa |
+| **Pierde** electrones | Positiva |
+
+### 1.1 La regla básica
+
+> **Cargas de igual signo se repelen; cargas de distinto signo se atraen.**
+
+### 1.2 Tres formas de electrizar
+
+| Forma | Cómo funciona | Ejemplo |
+|---|---|---|
+| **Frotamiento** | Al frotar, un material arranca electrones del otro | Un bolígrafo frotado atrae papelitos |
+| **Contacto** | Un cuerpo cargado toca a otro y le cede carga | Tocar una esfera cargada con otra |
+| **Inducción** | Un cuerpo cargado **acerca** sin tocar y redistribuye las cargas del otro | El bolígrafo atrae papelitos neutros |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que un cuerpo se carga positivamente porque «ha ganado protones».
+
+**Los protones no se mueven.** Están en el núcleo, sujetos por fuerzas enormes, y
+la química y la electricidad no los tocan: si se movieran, el átomo cambiaría de
+elemento.
+
+Todo fenómeno eléctrico cotidiano —el calambre del pomo, el rayo, la corriente
+del enchufe— consiste en **electrones cambiando de sitio**. Nada más.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué carga tiene un cuerpo que ha ganado electrones?
+2. ● ¿Se atraen o se repelen dos cuerpos cargados negativamente?
+3. ●● Explica por qué un globo frotado en el pelo se pega a la pared.
+4. ●●● Si frotas un bolígrafo con un paño, ¿qué carga queda en el paño? Justifícalo.
+
+## 2. Fuerza eléctrica y fuerza gravitatoria
+
+El decreto pide compararlas expresamente, y la comparación es instructiva porque
+se parecen mucho más de lo que parece.
+
+### 2.1 En qué se parecen
+
+- Las dos actúan **a distancia**, sin contacto.
+- Las dos son proporcionales a «la cantidad» de lo que las produce: la **masa**
+  en una, la **carga** en la otra.
+- Las dos **disminuyen con el cuadrado de la distancia**: al doblar la distancia,
+  se dividen entre cuatro.
+
+### 2.2 En qué se diferencian
+
+| | Gravitatoria | Eléctrica |
+|---|---|---|
+| Sentido | **Siempre atractiva** | Atractiva **o** repulsiva |
+| Depende de | Masa | Carga |
+| Intensidad | Muy débil | **Enormemente más intensa** |
+
+La diferencia de intensidad es difícil de exagerar: la fuerza eléctrica entre dos
+protones es del orden de $10^{36}$ veces mayor que su atracción gravitatoria.
+
+Y aquí surge una pregunta razonable: si la gravedad es tan ridículamente débil,
+**¿por qué es la que gobierna el universo?**
+
+Porque **las cargas se cancelan y las masas no**. En cualquier objeto grande hay
+tantas cargas positivas como negativas, así que su efecto eléctrico neto es casi
+cero. La masa, en cambio, solo suma. Una fuerza debilísima que siempre se acumula
+acaba ganando a una intensísima que se anula a sí misma.
+
+### Ejercicios
+
+1. ● Nombra dos parecidos y dos diferencias entre las dos fuerzas.
+2. ●● ¿Por qué no notas atracción eléctrica hacia los objetos de la habitación?
+3. ●●● Si la fuerza eléctrica es tanto más intensa, ¿por qué son los planetas los que orbitan y no las cargas?
+
+## 3. La corriente eléctrica
+
+Una **corriente eléctrica** es un movimiento ordenado de cargas —en los metales,
+electrones— a través de un conductor.
+
+Para que circule hacen falta dos cosas:
+
+1. Un **circuito cerrado**.
+2. Una **diferencia de potencial** entre sus extremos, que proporciona el
+   generador.
+
+### 3.1 Las tres magnitudes
+
+| Magnitud | Símbolo | Qué mide | Unidad | Se mide con |
+|---|---|---|---|---|
+| **Intensidad** | $I$ | Cuánta carga pasa por segundo | amperio (A) | Amperímetro, **en serie** |
+| **Voltaje** | $V$ | La diferencia de potencial | voltio (V) | Voltímetro, **en paralelo** |
+| **Resistencia** | $R$ | La oposición al paso | ohmio (Ω) | Óhmetro |
+
+### 3.2 La analogía del agua
+
+```
+   depósito alto  ─────┐
+                       │  ← la altura es el VOLTAJE
+                       │
+   tubería estrecha ────┤  ← lo estrecha que sea es la RESISTENCIA
+                       │
+   agua que sale  ─────┘  ← los litros por segundo son la INTENSIDAD
+```
+
+La analogía ayuda con la idea del pájaro: **el agua no corre por estar arriba,
+sino por haber desnivel**. Y aclara por qué a más resistencia, menos intensidad
+con el mismo voltaje.
+
+### Ejercicios
+
+1. ● Di qué mide cada magnitud y en qué unidad.
+2. ● ¿Cómo se conecta un amperímetro? ¿Y un voltímetro?
+3. ●● Explica con la analogía del agua qué pasa si estrechas la tubería.
+4. ●●● Vuelve al pájaro del principio y explícalo con las palabras del apartado.
+
+## 4. La ley de Ohm
+
+$$V = I \cdot R$$
+
+Y despejando, las tres formas de usarla:
+
+$$I = \frac{V}{R} \qquad R = \frac{V}{I}$$
+
+Se lee así: **con el mismo voltaje, más resistencia significa menos intensidad**.
+
+### Ejemplo resuelto
+
+*Una resistencia de 4 Ω se conecta a una pila de 12 V. ¿Qué intensidad circula?*
+
+$$I = \frac{V}{R} = \frac{12}{4} = 3 \ \text{A}$$
+
+### Ejemplo resuelto
+
+*Por una resistencia circulan 0,5 A cuando se le aplican 12 V. Calcula su
+resistencia.*
+
+$$R = \frac{V}{I} = \frac{12}{0{,}5} = 24 \ \Omega$$
+
+**Comprobación de sentido**: media amperio es poca intensidad para 12 V, así que
+la resistencia tiene que ser alta. 24 Ω lo es comparada con los 4 Ω del ejemplo
+anterior, que dejaban pasar seis veces más.
+
+### Ejemplo a medias
+
+*Un secador conectado a 230 V deja pasar 5 A. Calcula su resistencia y su
+potencia.*
+
+$$R = \frac{V}{I} = \frac{\underline{\phantom{230}}}{\underline{\phantom{5}}}
+= \underline{\phantom{46}} \ \Omega$$
+
+Y con la fórmula de la potencia eléctrica, $P = V \cdot I$:
+
+$$P = \underline{\phantom{230}} \cdot \underline{\phantom{5}}
+= \underline{\phantom{1150}} \ \text{W}$$
+
+Comprueba con el tema 11: ¿es razonable esa potencia para un secador? ¿Cuánto
+costaría usarlo media hora si el kWh vale 0,15 €?
+
+### 4.1 La gráfica es la ley
+
+Mide la intensidad que pasa por una resistencia para varios voltajes:
+
+| $V$ (V) | 0 | 3 | 6 | 9 | 12 |
+|---|---|---|---|---|---|
+| $I$ (A) | 0 | 0,5 | 1 | 1,5 | 2 |
+
+Sale una **recta que pasa por el origen**: voltaje e intensidad son
+**directamente proporcionales**, como en Matemáticas. Y la constante de
+proporcionalidad es justo la resistencia:
+
+$$R = \frac{V}{I} = \frac{12}{2} = 6 \ \Omega$$
+
+Esa recta **es** la ley de Ohm dibujada. Los materiales cuya gráfica no sale
+recta se llaman *no óhmicos*, y existen: una bombilla incandescente es uno,
+porque su resistencia cambia al calentarse.
+
+### Ejercicios
+
+1. ● Calcula $I$ si $V = 9$ V y $R = 3$ Ω.
+2. ● Calcula $V$ si $I = 2$ A y $R = 15$ Ω.
+3. ●● Calcula $R$ si $V = 230$ V e $I = 2$ A.
+4. ●● Con la tabla del apartado 4.1, comprueba que $R$ sale la misma con dos parejas de valores distintas.
+5. ●●● Si duplicas el voltaje y a la vez duplicas la resistencia, ¿qué le pasa a la intensidad?
+
+## 5. Asociación de resistencias
+
+### 5.1 En serie: una detrás de otra
+
+```
+   ──[ R₁ ]──[ R₂ ]──
+```
+
+$$R_{\text{eq}} = R_1 + R_2$$
+
+- La **intensidad es la misma** por todas: solo hay un camino.
+- El **voltaje se reparte** entre ellas.
+- Si una se funde, **se corta todo el circuito**.
+
+### 5.2 En paralelo: cada una por su rama
+
+```
+        ┌─[ R₁ ]─┐
+   ─────┤        ├─────
+        └─[ R₂ ]─┘
+```
+
+$$\frac{1}{R_{\text{eq}}} = \frac{1}{R_1} + \frac{1}{R_2}$$
+
+- El **voltaje es el mismo** en todas.
+- La **intensidad se reparte** entre las ramas.
+- Si una se funde, **las demás siguen funcionando**.
+
+### Ejemplo resuelto
+
+*Dos resistencias de 10 Ω y 20 Ω se conectan en serie a 12 V. Calcula la
+resistencia equivalente y la intensidad.*
+
+$$R_{\text{eq}} = 10 + 20 = 30 \ \Omega$$
+$$I = \frac{12}{30} = 0{,}4 \ \text{A}$$
+
+### Ejemplo resuelto
+
+*Las mismas dos resistencias, ahora en paralelo a 12 V.*
+
+$$\frac{1}{R_{\text{eq}}} = \frac{1}{10} + \frac{1}{20}
+= \frac{2}{20} + \frac{1}{20} = \frac{3}{20}$$
+
+$$R_{\text{eq}} = \frac{20}{3} = 6{,}7 \ \Omega$$
+
+$$I = \frac{12}{6{,}7} = 1{,}8 \ \text{A}$$
+
+Fíjate en el contraste: las mismas dos resistencias dejan pasar **cuatro veces y
+media más corriente** en paralelo que en serie. El factor sale de comparar las
+equivalentes: $30 : \frac{20}{3} = 4{,}5$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar las resistencias en paralelo, o quedarse en $\frac{1}{R_{\text{eq}}}$ sin
+dar la vuelta a la fracción.
+
+Y hay una comprobación que detecta los dos fallos a la vez:
+
+> **En paralelo, la resistencia equivalente siempre sale MENOR que la menor de
+> las asociadas.**
+
+En el ejemplo, 6,7 Ω es menor que 10 Ω. Si te sale 30 Ω has sumado; si te sale
+0,15 has olvidado invertir.
+
+Y tiene sentido físico: añadir una rama en paralelo es **abrir otro camino**, y
+más caminos siempre facilitan el paso.
+:::
+
+### 5.3 Por qué tu casa va en paralelo
+
+Todos los enchufes de una vivienda están **en paralelo**, y por dos motivos:
+
+- Todos reciben los mismos 230 V, independientemente de lo que haya enchufado.
+- Si un aparato falla, los demás siguen funcionando.
+
+En serie, apagar una lámpara apagaría toda la casa. Las guirnaldas antiguas de
+Navidad iban en serie, y de ahí venía el clásico problema de que se fundiera una
+bombilla y se apagaran todas.
+
+### Ejercicios
+
+1. ● Calcula la equivalente de 5 Ω y 15 Ω en serie.
+2. ●● Calcula la equivalente de dos resistencias de 10 Ω en paralelo.
+3. ●● Calcula la equivalente de 6 Ω y 3 Ω en paralelo, y comprueba que sale menor que 3 Ω.
+4. ●● Tres resistencias de 12 Ω en serie se conectan a 36 V. Calcula la intensidad.
+5. ●●● ¿Por qué al enchufar muchos aparatos a la vez puede saltar el automático? Piensa en qué le pasa a la intensidad total.
+
+## 6. Magnetismo
+
+El bloque D del decreto nombra los fenómenos magnéticos junto a los eléctricos y
+los gravitatorios, y con razón: **son el mismo fenómeno visto de dos maneras**.
+
+### 6.1 Los imanes
+
+- Todo imán tiene **dos polos**, norte y sur.
+- Polos iguales se repelen; distintos se atraen.
+- **No se pueden separar**: si partes un imán por la mitad, obtienes dos imanes
+  completos, cada uno con sus dos polos. Esta es la diferencia grande con las
+  cargas eléctricas, que sí se pueden aislar.
+- La Tierra se comporta como un imán gigante, y por eso funciona la brújula.
+
+### 6.2 Electricidad y magnetismo son lo mismo
+
+En 1820 Hans Christian Ørsted observó en clase que la aguja de una brújula se
+movía al pasar corriente por un cable cercano. Hasta entonces se creía que la
+electricidad y el magnetismo no tenían nada que ver.
+
+> **Toda corriente eléctrica crea un campo magnético a su alrededor.**
+
+De ahí sale el **electroimán**: un cable enrollado por el que pasa corriente se
+comporta como un imán, con la ventaja de que **se puede encender y apagar**. Y de
+ahí salen el motor eléctrico, el timbre, el altavoz y el disco duro.
+
+![Una bobina conectada a una pila crea un campo magnético alrededor del núcleo: un electroimán.](figuras/campo-magnetico-electroiman.svg){#fig-campo-magnetico-electroiman fig-alt="Un núcleo de hierro rodeado por una bobina de cable conectada a una pila mediante dos cables. Al circular la corriente aparece un campo magnético, dibujado con líneas curvas que salen de un extremo del núcleo, el polo norte, rodean el conjunto por fuera y entran por el otro extremo, el polo sur, igual que en un imán corriente."}
+
+Y funciona también al revés: mover un imán cerca de una bobina **genera**
+corriente. Eso es lo que hace un alternador, y por tanto es el origen de
+prácticamente toda la electricidad que llega a tu casa.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 11: una central eléctrica transforma energía. Con lo del apartado 6.2,
+completa la cadena de una central eólica desde el viento hasta el enchufe,
+nombrando la forma de energía en cada paso.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué ocurre si acercas dos polos norte de dos imanes?
+2. ●● ¿Qué pasa si partes un imán por la mitad?
+3. ●● Explica qué observó Ørsted y por qué fue importante.
+4. ●●● ¿En qué se parece y en qué se diferencia un electroimán de un imán normal?
+
+## 7. Seguridad eléctrica
+
+Las normas de seguridad no son una lista que memorizar: **cada una se deduce de
+la ley de Ohm**.
+
+| Norma | Por qué |
+|---|---|
+| No tocar aparatos con las manos mojadas | El agua del grifo lleva iones disueltos (tema 5) y **reduce mucho la resistencia** de tu piel. A menor $R$, mayor $I$ |
+| No introducir objetos en un enchufe | Ofrecen un camino de resistencia baja hacia ti |
+| No sobrecargar una regleta | Muchos aparatos en paralelo suman intensidad y calientan el cable |
+| Desenchufar antes de manipular | Sin diferencia de potencial no hay corriente |
+
+### 7.1 Qué hacen los dispositivos de tu cuadro eléctrico
+
+- El **fusible** o **magnetotérmico** salta cuando la intensidad supera un límite,
+  para que el cable no se caliente hasta arder. Protege **la instalación**.
+- El **diferencial** compara la corriente que entra con la que sale. Si no
+  coinciden, es que una parte se está escapando por algún sitio —posiblemente por
+  una persona— y corta en milisegundos. Protege **a las personas**.
+
+Merece la pena quedarse con esa distinción: **uno protege los cables y el otro
+protege a quien los toca.**
+
+### Ejercicios
+
+1. ● ¿Por qué es peligroso tocar un interruptor con las manos mojadas?
+2. ●● ¿Qué diferencia hay entre un fusible y un diferencial?
+3. ●●● Explica con la ley de Ohm por qué la piel seca protege más que la mojada.
+
+## Resumen visual
+
+**Carga**
+
+Electrizar es **mover electrones**. Los protones no se mueven.
+
+Igual signo se repele; distinto signo se atrae.
+
+**Eléctrica frente a gravitatoria**
+
+| Parecidos | A distancia · con el cuadrado · proporcionales a masa o carga |
+|---|---|
+| Diferencias | La eléctrica puede repeler y es muchísimo más intensa |
+
+Gana la gravedad porque **las cargas se cancelan y las masas no**.
+
+**Ley de Ohm**
+
+$$V = I \cdot R \qquad I = \frac{V}{R} \qquad R = \frac{V}{I}$$
+
+**Asociaciones**
+
+| Serie | $R_{eq} = R_1 + R_2$ | Misma $I$, se reparte $V$ |
+|---|---|---|
+| Paralelo | $\dfrac{1}{R_{eq}} = \dfrac{1}{R_1} + \dfrac{1}{R_2}$ | Mismo $V$, se reparte $I$ |
+
+En paralelo la equivalente sale **menor que la menor**.
+
+**Magnetismo**
+
+Toda corriente crea campo magnético, y mover un imán crea corriente. Son el mismo
+fenómeno.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La corriente no circula por haber voltaje, sino por haber **diferencia** de voltaje.
+2. En electricidad solo se mueven electrones: nunca protones.
+3. La gravedad gobierna el universo por ser acumulativa, no por ser intensa.
+4. En paralelo la resistencia equivalente es menor que la menor: si no, has calculado mal.
+5. Cada norma de seguridad eléctrica es la ley de Ohm aplicada a tu cuerpo.
+:::
+
+## Autoevaluación
+
+1. ¿Qué carga adquiere un cuerpo que pierde electrones? ¿Por qué?
+2. **Verdadero o falso, justificando:** «Un cuerpo se carga positivamente ganando protones».
+3. Nombra dos analogías y dos diferencias entre la fuerza eléctrica y la gravitatoria.
+4. Explica por qué un pájaro posado en un cable no se electrocuta.
+5. Calcula la intensidad si $V = 24$ V y $R = 8$ Ω.
+6. Calcula la resistencia de un aparato que a 230 V deja pasar 10 A.
+7. Calcula la equivalente de 20 Ω y 30 Ω en serie, y la de las mismas en paralelo.
+8. **Encuentra el error.** Un alumno calcula dos resistencias de 4 Ω en paralelo y obtiene 8 Ω. ¿Dónde falla y cuál es el resultado?
+9. ¿Por qué los enchufes de una casa van en paralelo y no en serie?
+10. Explica qué observó Ørsted y qué aparato cotidiano se basa en ello.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Positiva**, porque los electrones que pierde eran cargas negativas: al quitarle carga negativa, queda un exceso de positiva.
+
+2. **Falso.** Los protones están en el núcleo y no se mueven en los fenómenos eléctricos. Un cuerpo se carga positivamente **perdiendo electrones**.
+
+3. Analogías: las dos actúan a distancia y las dos disminuyen con el cuadrado de la distancia. Diferencias: la gravitatoria es siempre atractiva mientras que la eléctrica puede repeler, y la eléctrica es muchísimo más intensa.
+
+4. Porque sus dos patas están en el mismo punto del cable y entre ellas no hay **diferencia de potencial**. Sin diferencia no hay corriente, por mucho voltaje que lleve el cable.
+
+5. $I = \frac{24}{8} = 3$ A.
+
+6. $R = \frac{230}{10} = 23$ Ω.
+
+7. Serie: $20 + 30 = 50$ Ω. Paralelo: $\frac{1}{R} = \frac{1}{20} + \frac{1}{30} = \frac{3}{60} + \frac{2}{60} = \frac{5}{60}$, luego $R = 12$ Ω. Y en efecto, 12 es menor que 20.
+
+8. Ha **sumado** las resistencias, que es lo que se hace en serie, no en paralelo. Lo correcto: $\frac{1}{R} = \frac{1}{4} + \frac{1}{4} = \frac{2}{4}$, luego $R = 2$ Ω. La comprobación lo delataba: en paralelo tiene que salir menor que 4.
+
+9. Para que todos reciban los mismos 230 V y para que, si un aparato falla, los demás sigan funcionando. En serie, apagar uno cortaría el circuito entero.
+
+10. Observó que la aguja de una brújula se desviaba al pasar corriente por un cable cercano, lo que demostró que la electricidad crea magnetismo. En ello se basan el electroimán y, con él, el motor eléctrico, el timbre y el altavoz.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Electrización y carga | | | |
+| Comparar las dos fuerzas | | | |
+| Ley de Ohm | | | |
+| Resistencias en serie | | | |
+| Resistencias en paralelo | | | |
+| Magnetismo y corriente | | | |
+| Seguridad eléctrica | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Kit de construcción de circuitos: CC"** — PhET Interactive Simulations, Universidad de Colorado. Permite montar circuitos en serie y en paralelo con amperímetro y voltímetro, y comprobar las fórmulas del apartado 5 midiendo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/circuit-construction-kit-dc>
+- **Simulación "Ley de Ohm"** — PhET, Universidad de Colorado. Se manipulan voltaje y resistencia y se ve la intensidad resultante al instante. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/ohms-law>
+- **Simulación "Globos y electricidad estática"** — PhET, Universidad de Colorado. Muestra los electrones pasando de un cuerpo a otro al frotar: es el apartado 1 a nivel de partículas. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/balloons-and-static-electricity>

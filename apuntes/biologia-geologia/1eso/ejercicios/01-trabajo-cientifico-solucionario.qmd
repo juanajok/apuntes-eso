@@ -1,0 +1,88 @@
+---
+title: "Solucionario — El trabajo científico"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/01-trabajo-cientifico-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué hace distinta a la ciencia
+
+1. De estas cuatro etapas, el orden correcto es: **observación → toma de datos → análisis → comunicación**. La observación va primero porque es lo que dispara la pregunta inicial; la toma de datos y el análisis van después y en ese orden, porque no se puede analizar lo que todavía no se ha medido; la comunicación cierra el proceso, porque es lo último que se hace, una vez interpretados los resultados.
+
+2. En la etapa de **análisis**, que es precisamente cuando los datos sueltos se ordenan en tablas y se representan en gráficas para que se vea el patrón.
+
+3. Porque en la práctica los resultados no siempre confirman la hipótesis de partida: muchas veces obligan a modificarla y volver a experimentar, o un dato inesperado abre una pregunta que nadie se había planteado. Si se pensara como una lista fija, de la 1 a la 7 sin vuelta atrás, parecería que un resultado distinto al esperado es un fallo del proceso, cuando en realidad es parte normal de investigar.
+
+4. Por ejemplo, en un experimento sobre el crecimiento de unas plantas, la **variable** sería la cantidad de agua de riego (algo que puede cambiar), y el **dato** sería cada medida concreta que se anota, como «la planta A mide 14 cm el día 6».
+
+5. No ha fracasado. Un resultado que contradice la hipótesis es información tan válida como uno que la confirma: indica que la explicación propuesta no es correcta y que hay que revisarla o proponer otra. El experimento solo fracasa si está mal diseñado (por ejemplo, si cambia más de una variable a la vez), no por el resultado que dé.
+
+## Soluciones — 2. Preguntas que se pueden investigar
+
+6. Es investigable **«¿cuánto tarda un cubito de hielo en derretirse a temperatura ambiente?»**, porque se puede medir el tiempo con un cronómetro y repetir la prueba.
+
+7. «¿Cuál es la estación del año más bonita?» no es investigable porque «bonita» no se puede medir ni observar de forma objetiva: depende del gusto de cada persona, y dos personas pueden responder cosas opuestas sin que ninguna esté equivocada.
+
+8. Por ejemplo: *«las plantas que reciben más horas de sol directo florecen antes que las que reciben menos»*. La hipótesis debe decir qué se compara (exposición al sol) y qué se mediría (el momento de la floración).
+
+9. Por ejemplo: *«¿recorren las palomas de la plaza mayor distancia por la mañana o por la tarde?»* Es investigable porque se puede observar y medir (contando metros recorridos o tiempo en movimiento).
+
+10. La ciencia puede aportar datos objetivos: cuánta contaminación generan los coches, cómo cambia la calidad del aire, cuánto tiempo se tarda en llegar al centro en transporte público o a pie. Decidir si, con esos datos, conviene o no prohibir los coches es una decisión de la sociedad, que depende también de valores y prioridades (economía, comodidad, salud) que la ciencia por sí sola no puede resolver.
+
+## Soluciones — 3. Un experimento se diseña, no se improvisa
+
+11. La variable que se cambia a propósito es la **cantidad de sal disuelta en el agua** (agua salada frente a agua dulce).
+
+12. Porque si la cantidad de agua fuera distinta en cada recipiente, el huevo podría hundirse más o menos por esa diferencia y no por la sal. Manteniendo la misma cantidad de agua, cualquier diferencia en la flotación solo puede deberse a la sal.
+
+13. **Cambiaría**: la temperatura del agua de remojo. **Mantendría constante**: el tipo de garbanzo, la cantidad de agua, el tamaño del recipiente y el tiempo de remojo. **Mediría**: el tiempo que tardan en germinar (o el porcentaje de garbanzos germinados a un tiempo fijo).
+
+14. Ha cambiado **varias variables a la vez**: el envase (bolsa cerrada o al aire), la marca del pan y el tiempo de horneado. Si al final un trozo tiene más moho que el otro, no se puede saber si se debe al envase, a la marca o al horneado. Para que el experimento sirva, solo debería cambiar una cosa —el envase— y mantener igual todo lo demás, incluida la marca y el tipo de pan.
+
+15. Porque con un solo huevo por grupo, cualquier huevo con una cáscara distinta de lo normal (más gruesa, más fina, con una grieta) falsearía el resultado. Con diez huevos por grupo, un caso raro no cambia la conclusión general, y el resultado es más fiable.
+
+## Soluciones — 4. Los datos: medir, anotar, dibujar
+
+16. Según la tabla, a los 10 minutos el café sin tapa estaba a **55 ºC**.
+
+17. Con tapa: en el minuto 0 estaba a 90 ºC y en el minuto 20 a 61 ºC. Bajó $90 - 61 = 29$ ºC.
+
+18. En el eje X iría el **tiempo** (en minutos), y en el eje Y la **temperatura** (en ºC), cada uno con su unidad indicada.
+
+19. Sin tapa: en el minuto 5 estaba a 70 ºC y en el minuto 15 a 45 ºC. Se enfrió $70 - 45 = 25$ ºC en ese tramo.
+
+20. Por ejemplo, medir el **sabor** mediante una cata a ciegas, o la **cantidad de aroma** que se aprecia al acercar la nariz a la taza; la temperatura por sí sola no dice si el café sabe mejor o peor, solo cuánto se ha enfriado.
+
+## Soluciones — 5. De dónde sacas la información
+
+21. ¿Quién lo firma? ¿Está actualizado? ¿Dice de dónde saca la información?
+
+22. Porque en ciencia el conocimiento cambia con el tiempo: una página sin fecha no permite saber si los datos que ofrece siguen siendo válidos o han quedado desfasados por descubrimientos posteriores.
+
+23. Como mínimo hay que indicar el autor o canal que lo publica, el título del vídeo, dónde está (la plataforma o el enlace) y la fecha en que se consultó.
+
+24. Antes de usar ninguno, comprobaría quién firma cada artículo, si están actualizados y si citan de dónde sacan sus cifras. Si sigue habiendo contradicción entre fuentes fiables, buscaría una tercera fuente independiente o indicaría en el trabajo que existen datos distintos según la fuente consultada.
+
+25. Debería haber leído varias fuentes, entendido la información y escrito el texto **con sus propias palabras**, citando de dónde procede el dato. Cambiar solo un par de palabras de un texto ajeno sigue siendo plagio, no un resumen propio.
+
+## Soluciones — 6. Quién hace la ciencia
+
+26. Suelen trabajar en **equipo**, a menudo formado por personas de especialidades y países distintos.
+
+27. Por ejemplo, estudiar por qué se derrite un glaciar necesita biólogos (para ver el efecto en la fauna y flora), físicos (para entender el calor y el cambio de estado del hielo) y también geólogos y químicos.
+
+28. Porque durante mucho tiempo las mujeres tuvieron prohibido o muy dificultado el acceso a universidades y academias científicas, así que aunque hicieran descubrimientos importantes, no se les permitía formar parte de las instituciones que daban reconocimiento oficial ni firmar sus trabajos en igualdad de condiciones.
+
+29. Respuesta libre: debe incluir el nombre de la persona, su campo de investigación y la cita de la fuente (autor o institución, título, dónde se ha consultado y fecha).
+
+30. Significa que lo que se estudia hoy es la mejor explicación disponible **con las pruebas actuales**, no una verdad definitiva e inmutable; según aparecen datos nuevos, las ideas científicas se corrigen o se sustituyen por otras que expliquen mejor lo observado.
+
+## Soluciones — Reto final
+
+31. Por ejemplo: **variable independiente**, el tipo de música (clásica frente a silencio); **variable dependiente**, el tiempo que tarda el perro en dormirse o las horas de sueño; **constantes**, la hora a la que se pone la música, la habitación, la cama y la cantidad de ejercicio previo del perro; **grupo de control**, el que duerme sin música, en las mismas condiciones que el otro grupo salvo por ese detalle.
+
+32. Según el método científico, un resultado que contradice la hipótesis no se descarta ni se oculta: forma parte del **análisis**, y lleva a una **conclusión** honesta que reconozca que la hipótesis inicial no se sostiene, proponiendo una explicación alternativa si es posible. Después, en la **comunicación**, habría que explicar el experimento y sus resultados tal cual, sin maquillarlos. Si para interpretar los resultados se usa información de otra persona (por ejemplo, un estudio sobre el sueño canino), habría que citarla indicando autor, título, dónde se ha consultado y la fecha, igual que con cualquier otra fuente.

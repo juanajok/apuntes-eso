@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las dos gráficas de un movimiento rectilíneo y uniforme</title>
+  <desc id="desc">A la izquierda, la gráfica espacio-tiempo del mismo movimiento: una recta que sube desde el origen, con un triángulo punteado que marca el incremento de tiempo y el de distancia, porque la pendiente de esa recta es la velocidad. En esta gráfica una línea plana significaría que el cuerpo está parado. A la derecha, la gráfica velocidad-tiempo: una recta horizontal a la altura de cinco metros por segundo. Aquí la línea plana significa lo contrario, que el cuerpo se mueve a velocidad constante. Las dos tienen el tiempo en el eje horizontal, y por eso se confunden.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejem" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="190" y="34" class="tt" text-anchor="middle">Espacio – tiempo</text>
+  <line x1="90" y1="258" x2="90" y2="66" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejem)"/>
+  <line x1="82" y1="250" x2="304" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejem)"/>
+  <text x="84" y="58" class="et" text-anchor="middle">e (m)</text>
+  <text x="302" y="240" class="et" text-anchor="end">t (s)</text>
+  <line x1="85" y1="250" x2="90" y2="250" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="79" y="255" class="num" text-anchor="end">0</text>
+  <line x1="85" y1="182" x2="90" y2="182" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="79" y="187" class="num" text-anchor="end">10</text>
+  <line x1="85" y1="114" x2="90" y2="114" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="79" y="119" class="num" text-anchor="end">20</text>
+  <line x1="90" y1="250" x2="250" y2="114" stroke="#c0563a" stroke-width="3"/>
+  <path d="M 170 182 H 250 V 114" fill="none" stroke="#3d7ea6" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="210" y="196" class="pq" text-anchor="middle">Δt</text>
+  <text x="268" y="144" class="pq" text-anchor="middle">Δe</text>
+  <text x="190" y="288" class="et" text-anchor="middle">La pendiente ES la velocidad</text>
+  <text x="190" y="306" class="pq" text-anchor="middle">línea plana = cuerpo parado</text>
+  <text x="570" y="34" class="tt" text-anchor="middle">Velocidad – tiempo</text>
+  <line x1="470" y1="258" x2="470" y2="66" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejem)"/>
+  <line x1="462" y1="250" x2="684" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejem)"/>
+  <text x="464" y="58" class="et" text-anchor="middle">v (m/s)</text>
+  <text x="682" y="240" class="et" text-anchor="end">t (s)</text>
+  <line x1="465" y1="250" x2="470" y2="250" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="459" y="255" class="num" text-anchor="end">0</text>
+  <line x1="465" y1="182" x2="470" y2="182" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="459" y="187" class="num" text-anchor="end">5</text>
+  <line x1="465" y1="114" x2="470" y2="114" stroke="#1f2933" stroke-width="1.3"/>
+  <text x="459" y="119" class="num" text-anchor="end">10</text>
+  <line x1="470" y1="182" x2="650" y2="182" stroke="#c0563a" stroke-width="3"/>
+  <text x="560" y="170" class="pq" text-anchor="middle">v = 5 m/s</text>
+  <text x="570" y="288" class="et" text-anchor="middle">Línea plana = velocidad constante</text>
+  <text x="570" y="306" class="pq" text-anchor="middle">es decir: el cuerpo SÍ se mueve</text>
+  <text x="60" y="332" class="pq" text-anchor="start">El mismo movimiento contado dos veces. Mira siempre el eje vertical antes de interpretar.</text>
+</svg>

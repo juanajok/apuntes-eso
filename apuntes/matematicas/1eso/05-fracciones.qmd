@@ -1,0 +1,557 @@
+---
+title: "Las fracciones"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 5
+sesiones_estimadas: 12
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Uso de los números fraccionarios en la expresión de cantidades en contextos de
+  la vida cotidiana. Reconocimiento y aplicación de diferentes formas de
+  representación, incluida la recta numérica. Comparación y ordenación de
+  fracciones: situación exacta o aproximada en la recta numérica. Reconocimiento
+  y aplicación de las operaciones con números fraccionarios en situaciones
+  contextualizadas sencillas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartado 7: los problemas de fracción de una cantidad y de fracciones sucesivas, donde lo que decide no es la cuenta sino identificar cuál es el todo en cada paso."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartados 3 y 4: simplificar usa el máximo común divisor y comparar usa el mínimo común múltiplo, los dos del tema 2. Aquí se ve para qué servían."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartados 1 y 4: el rectángulo dividido y la recta numérica se usan para decidir qué fracción es mayor y para entender por qué no se suman los denominadores."
+objetivos:
+  - "Interpretar una fracción como parte de un todo y como división"
+  - "Obtener fracciones equivalentes y simplificar hasta la irreducible"
+  - "Comparar y ordenar fracciones y situarlas en la recta numérica"
+  - "Sumar, restar, multiplicar y dividir fracciones"
+  - "Calcular la fracción de una cantidad y resolver problemas con ella"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 05 Fracciones.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de fracciones de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se secuencian la equivalencia y las operaciones. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Interpretar una fracción como parte de un todo y como división"
+    actividades: "Apartado 1 (Qué es una fracción), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Obtener fracciones equivalentes y simplificar hasta la irreducible"
+    actividades: "Apartado 2 (Fracciones equivalentes), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Comparar y ordenar fracciones y situarlas en la recta numérica"
+    actividades: "Apartado 3 (Comparar y ordenar), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Sumar, restar, multiplicar y dividir fracciones"
+    actividades: "Apartado 4 (Sumar y restar), ejercicios de esa sección"
+    criterio: "5.1, 7.1"
+  - objetivo: "Calcular la fracción de una cantidad y resolver problemas con ella"
+    actividades: "Apartado 6 (La fracción de una cantidad), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Media pizza no siempre es media pizza\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 12 |
+| **Se da por sabido** | Máximo común divisor y mínimo común múltiplo (tema 2); operaciones con enteros (tema 4) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Interpretar** una fracción como parte de un todo y como división.
+2. **Simplificar** hasta la fracción irreducible.
+3. **Comparar** y ordenar fracciones, y situarlas en la recta.
+4. **Operar** con fracciones: las cuatro operaciones.
+5. **Calcular** la fracción de una cantidad y resolver problemas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: calcula el m.c.d. de 12 y 18.
+2. Del tema 2: calcula el m.c.m. de 4 y 5.
+3. ¿Cuánto es la mitad de 200? ¿Y la cuarta parte?
+4. Si tres personas se reparten dos pizzas iguales, ¿le toca a cada una más o menos de una pizza?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\text{m.c.d.}(12, 18) = 6$.
+2. $\text{m.c.m.}(4, 5) = 20$.
+3. La mitad es 100 y la cuarta parte, 50.
+4. **Menos**: hay dos pizzas para tres personas, así que a cada una le toca
+   menos de una entera. Concretamente $2/3$.
+
+Las respuestas 1 y 2 son las dos herramientas del tema. Si no te han salido,
+vuelve al tema 2 antes de seguir.
+:::
+
+## Media pizza no siempre es media pizza
+
+Dos amigos piden una pizza mediana y se la reparten a la mitad. Cada uno se come
+$\frac{1}{2}$.
+
+En la mesa de al lado, otros dos piden una familiar y también van a mitades.
+Cada uno se come $\frac{1}{2}$.
+
+**Los cuatro se han comido «la mitad», y sin embargo dos han cenado bastante más
+que los otros dos.**
+
+Ahí está la primera idea del tema, y la que más problemas da todo el curso: una
+fracción **no es una cantidad**, es una **cantidad relativa a un todo**. Sin
+saber de qué es la mitad, «un medio» no dice cuánto es.
+
+## 1. Qué es una fracción
+
+Una **fracción** expresa una parte de un todo que se ha dividido en partes
+iguales:
+
+$$\frac{3}{4} \quad \longrightarrow \quad
+\begin{cases}
+4 & \text{el } \textbf{denominador}: \text{en cuántas partes se divide el todo} \\
+3 & \text{el } \textbf{numerador}: \text{cuántas de esas partes se toman}
+\end{cases}$$
+
+Se lee «tres cuartos». El denominador da **nombre** a las partes —de ahí
+*denominador*— y el numerador las **cuenta**.
+
+```
+todo dividido en 4 partes iguales, tomamos 3:
+
+  ┌────┬────┬────┬────┐
+  │▓▓▓▓│▓▓▓▓│▓▓▓▓│    │      3/4
+  └────┴────┴────┴────┘
+```
+
+### 1.1 Una fracción también es una división
+
+Esta segunda lectura es la que hace falta a partir del tema siguiente:
+
+$$\frac{3}{4} = 3 : 4 = 0{,}75$$
+
+Y explica el reparto de las pizzas: repartir 2 pizzas entre 3 personas es
+$2 : 3 = \frac{2}{3}$ de pizza para cada una.
+
+### 1.2 Tres tipos
+
+| Tipo | Cuándo | Ejemplo | Vale |
+|---|---|---|---|
+| **Propia** | Numerador menor que denominador | $\frac{3}{4}$ | Menos de 1 |
+| **Igual a la unidad** | Numerador igual que denominador | $\frac{5}{5}$ | Exactamente 1 |
+| **Impropia** | Numerador mayor que denominador | $\frac{7}{4}$ | Más de 1 |
+
+::: {.callout-note title="Vocabulario"}
+- **Numerador**: cuántas partes se toman.
+- **Denominador**: en cuántas partes iguales se divide el todo. **Nunca puede ser cero.**
+- **Fracción irreducible**: la que ya no se puede simplificar más.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar que las partes tienen que ser **iguales**.
+
+```
+  ┌──────────┬──┐
+  │▓▓▓▓▓▓▓▓▓▓│  │     esto NO es 1/2
+  └──────────┴──┘
+```
+
+Está dividido en dos trozos, sí, pero no iguales. Sin partes iguales no hay
+fracción: solo hay dos trozos.
+:::
+
+### Ejercicios
+
+1. ● Indica numerador y denominador de $\frac{5}{8}$ y léela en voz alta.
+2. ● Clasifica en propia, impropia o igual a la unidad: $\frac{2}{7}$, $\frac{9}{9}$, $\frac{11}{4}$.
+3. ●● Escribe la fracción que representa: de 12 alumnos, 5 son zurdos.
+4. ●● Expresa como fracción y como división: repartir 3 tartas entre 5 personas.
+5. ●●● ¿Por qué el denominador no puede ser cero? Piensa qué significaría dividir el todo en cero partes.
+
+## 2. Fracciones equivalentes
+
+Dos fracciones son **equivalentes** cuando representan la misma cantidad, aunque
+estén escritas distinto:
+
+$$\frac{1}{2} = \frac{2}{4} = \frac{3}{6} = \frac{50}{100}$$
+
+```
+  ┌────────┬────────┐        ┌────┬────┬────┬────┐
+  │▓▓▓▓▓▓▓▓│        │   =    │▓▓▓▓│▓▓▓▓│    │    │
+  └────────┴────────┘        └────┴────┴────┴────┘
+        1/2                          2/4
+```
+
+### 2.1 Cómo comprobarlo: la multiplicación en cruz
+
+$$\frac{a}{b} = \frac{c}{d} \quad \text{si y solo si} \quad a \cdot d = b \cdot c$$
+
+*Ejemplo:* ¿son $\frac{8}{12}$ y $\frac{2}{3}$ equivalentes?
+
+$$8 \cdot 3 = 24 \qquad 12 \cdot 2 = 24$$
+
+Coinciden, así que **sí** lo son.
+
+### 2.2 Amplificar y simplificar
+
+Se obtienen fracciones equivalentes multiplicando o dividiendo **los dos
+términos por el mismo número**:
+
+| | Qué se hace | Ejemplo |
+|---|---|---|
+| **Amplificar** | Multiplicar arriba y abajo | $\frac{2}{3} = \frac{2 \cdot 5}{3 \cdot 5} = \frac{10}{15}$ |
+| **Simplificar** | Dividir arriba y abajo | $\frac{10}{15} = \frac{10 : 5}{15 : 5} = \frac{2}{3}$ |
+
+Y aquí aparece el tema 2: para llegar de una vez a la **irreducible**, se divide
+entre el **máximo común divisor**.
+
+### Ejemplo resuelto
+
+*Simplifica $\dfrac{12}{18}$ hasta la irreducible.*
+
+Calculo el máximo común divisor:
+
+$$12 = 2^2 \cdot 3 \qquad 18 = 2 \cdot 3^2 \qquad
+\text{m.c.d.}(12,18) = 2 \cdot 3 = 6$$
+
+Divido los dos términos entre 6:
+
+$$\frac{12}{18} = \frac{12 : 6}{18 : 6} = \frac{2}{3}$$
+
+Y $\frac{2}{3}$ es irreducible, porque 2 y 3 no tienen divisores comunes salvo
+el 1.
+
+Fíjate en la ventaja de usar el m.c.d.: dividiendo entre 2 o entre 3 habría
+hecho falta simplificar dos veces.
+
+### Ejercicios
+
+1. ● ¿Son equivalentes $\frac{3}{5}$ y $\frac{9}{15}$? Compruébalo en cruz.
+2. ● Amplifica $\frac{3}{4}$ multiplicando por 3.
+3. ●● Simplifica hasta la irreducible: $\frac{20}{30}$.
+4. ●● Simplifica hasta la irreducible: $\frac{36}{48}$.
+5. ●●● Escribe tres fracciones equivalentes a $\frac{5}{7}$ y explica por qué hay infinitas.
+
+## 3. Comparar y ordenar
+
+### 3.1 Casos fáciles
+
+- **Mismo denominador**: es mayor la de mayor numerador. $\frac{5}{7} > \frac{3}{7}$.
+- **Mismo numerador**: es mayor la de **menor** denominador. $\frac{3}{4} > \frac{3}{8}$.
+
+El segundo caso choca al principio y tiene una explicación clarísima: si repartes
+la misma tarta entre menos gente, cada trozo es más grande. Tres octavos son tres
+trozos pequeños; tres cuartos son tres trozos grandes.
+
+### 3.2 Caso general: reducir a común denominador
+
+Cuando no coinciden ni numerador ni denominador, se busca el **mínimo común
+múltiplo** de los denominadores —otra vez el tema 2— y se amplifican las dos.
+
+### Ejemplo resuelto
+
+*¿Cuál es mayor, $\dfrac{3}{4}$ o $\dfrac{5}{7}$?*
+
+$$\text{m.c.m.}(4, 7) = 28$$
+
+Amplifico cada una hasta denominador 28:
+
+$$\frac{3}{4} = \frac{3 \cdot 7}{4 \cdot 7} = \frac{21}{28}
+\qquad
+\frac{5}{7} = \frac{5 \cdot 4}{7 \cdot 4} = \frac{20}{28}$$
+
+Ahora sí se pueden comparar: $21 > 20$, luego
+
+$$\frac{3}{4} > \frac{5}{7}$$
+
+### 3.3 En la recta numérica
+
+Para situar $\frac{3}{4}$: se divide el segmento de 0 a 1 en **4 partes** y se
+cuentan **3**.
+
+```
+  0                                   1
+  ├──────┬──────┬──────┬──────┤
+  0     1/4    2/4    3/4     1
+                       ▲
+```
+
+Las impropias se salen del primer tramo: $\frac{7}{4}$ está entre 1 y 2, porque
+$\frac{7}{4} = \frac{4}{4} + \frac{3}{4} = 1 + \frac{3}{4}$.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 2: para comparar $\frac{5}{6}$ y $\frac{7}{9}$ hace falta el m.c.m. de
+6 y 9. Calcúlalo descomponiendo en factores primos y termina la comparación.
+:::
+
+### Ejercicios
+
+1. ● Compara: $\frac{4}{9}$ y $\frac{7}{9}$.
+2. ● Compara: $\frac{2}{5}$ y $\frac{2}{11}$. Explica por qué.
+3. ●● Compara reduciendo a común denominador: $\frac{2}{3}$ y $\frac{5}{8}$.
+4. ●● Ordena de menor a mayor: $\frac{1}{2}$, $\frac{3}{5}$, $\frac{2}{5}$.
+5. ●●● Sitúa en la recta numérica $\frac{5}{3}$ y explica entre qué dos enteros cae.
+
+## 4. Sumar y restar
+
+### 4.1 Mismo denominador
+
+Se suman o restan los numeradores y **el denominador no se toca**:
+
+$$\frac{2}{7} + \frac{3}{7} = \frac{5}{7}
+\qquad
+\frac{9}{10} - \frac{4}{10} = \frac{5}{10} = \frac{1}{2}$$
+
+Tiene sentido: dos séptimos más tres séptimos son cinco séptimos, igual que dos
+manzanas más tres manzanas son cinco manzanas. **El denominador es el nombre de
+la parte**, y los nombres no se suman.
+
+### 4.2 Distinto denominador
+
+Si los trozos no son del mismo tamaño, no se pueden juntar directamente. Hay que
+**reducir a común denominador** primero.
+
+### Ejemplo resuelto
+
+*Calcula $\dfrac{3}{4} + \dfrac{2}{5}$.*
+
+$$\text{m.c.m.}(4,5) = 20$$
+
+$$\frac{3}{4} = \frac{15}{20} \qquad \frac{2}{5} = \frac{8}{20}$$
+
+$$\frac{15}{20} + \frac{8}{20} = \frac{23}{20}$$
+
+El resultado es impropio: vale algo más que 1. Y es correcto, porque
+$\frac{3}{4}$ ya era casi 1.
+
+### Ejemplo a medias
+
+*Calcula $\dfrac{5}{6} - \dfrac{1}{4}$.*
+
+$$\text{m.c.m.}(6,4) = \underline{\phantom{12}}
+\qquad
+\frac{5}{6} = \frac{\underline{\phantom{10}}}{12}
+\qquad
+\frac{1}{4} = \frac{\underline{\phantom{3}}}{12}$$
+
+$$\Longrightarrow \quad \frac{\underline{\phantom{7}}}{12}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar numeradores **y** denominadores:
+
+$$\frac{1}{2} + \frac{1}{3} \neq \frac{2}{5}$$
+
+Compruébalo con sentido común: $\frac{1}{2}$ ya es mayor que $\frac{2}{5}$, así
+que sumarle algo no puede dar menos.
+
+Con el dibujo se ve por qué: medio y un tercio son trozos de tamaños distintos,
+y no se pueden contar juntos hasta que los conviertas al mismo tamaño. El
+resultado correcto es $\frac{3}{6} + \frac{2}{6} = \frac{5}{6}$.
+:::
+
+### Ejercicios
+
+1. ● Calcula: $\frac{3}{8} + \frac{2}{8}$.
+2. ● Calcula: $\frac{7}{9} - \frac{4}{9}$ y simplifica si puedes.
+3. ●● Calcula: $\frac{1}{2} + \frac{1}{3}$.
+4. ●● Calcula: $\frac{5}{6} - \frac{1}{4}$.
+5. ●●● Calcula: $\frac{2}{3} + \frac{1}{4} - \frac{1}{6}$.
+
+## 5. Multiplicar y dividir
+
+Buena noticia: estas dos son **más fáciles** que sumar.
+
+### 5.1 Multiplicar
+
+Numerador por numerador y denominador por denominador. **No hace falta común
+denominador.**
+
+$$\frac{a}{b} \cdot \frac{c}{d} = \frac{a \cdot c}{b \cdot d}$$
+
+$$\frac{2}{3} \cdot \frac{3}{5} = \frac{6}{15} = \frac{2}{5}$$
+
+### 5.2 Dividir
+
+Se multiplica la primera por la **inversa** de la segunda. En la práctica:
+multiplicación en cruz.
+
+$$\frac{a}{b} : \frac{c}{d} = \frac{a \cdot d}{b \cdot c}$$
+
+$$\frac{3}{4} : \frac{2}{5} = \frac{3 \cdot 5}{4 \cdot 2} = \frac{15}{8}$$
+
+::: {.callout-tip title="Recuerda"}
+Multiplicar por una fracción **propia** hace el resultado **más pequeño**, y
+dividir entre una fracción propia lo hace **más grande**.
+
+$$10 \cdot \frac{1}{2} = 5 \qquad 10 : \frac{1}{2} = 20$$
+
+No es raro: «la mitad de 10» son 5, y «cuántas mitades caben en 10» son 20. Lo
+que engaña es la costumbre de que multiplicar aumenta, y eso solo pasa con
+números mayores que 1.
+:::
+
+### Ejercicios
+
+1. ● Calcula: $\frac{2}{5} \cdot \frac{3}{7}$.
+2. ● Calcula: $\frac{4}{9} : \frac{2}{3}$ y simplifica.
+3. ●● Calcula: $\frac{3}{4} \cdot \frac{8}{9}$ y simplifica.
+4. ●● Calcula $6 : \frac{1}{3}$ y explica el resultado con palabras.
+5. ●●● ¿Por qué multiplicar por $\frac{3}{4}$ da un resultado menor que el número inicial?
+
+## 6. La fracción de una cantidad
+
+Es lo que más se usa fuera de clase. Para calcular $\frac{a}{b}$ de una cantidad:
+
+$$\frac{a}{b} \ \text{de} \ N = \frac{a \cdot N}{b}$$
+
+O, dicho en dos pasos: **divide entre el denominador y multiplica por el
+numerador**.
+
+### Ejemplo resuelto
+
+*Calcula $\dfrac{3}{5}$ de 200.*
+
+Dos pasos:
+
+$$200 : 5 = 40 \qquad\text{(una quinta parte)}$$
+$$40 \cdot 3 = 120 \qquad\text{(tres quintas partes)}$$
+
+Son **120**.
+
+Comprobación de sentido: $\frac{3}{5}$ es algo más de la mitad, y 120 es algo más
+de 100. Encaja.
+
+### Ejemplo resuelto
+
+*En un instituto hay 350 alumnos. $\frac{2}{5}$ van en autobús. ¿Cuántos van
+andando?*
+
+Primero los del autobús:
+
+$$350 : 5 = 70 \qquad 70 \cdot 2 = 140$$
+
+Los que van andando son el resto:
+
+$$350 - 140 = 210$$
+
+También se podía hacer directamente: si $\frac{2}{5}$ van en autobús, el resto es
+$\frac{3}{5}$, y $\frac{3}{5}$ de 350 son $70 \cdot 3 = 210$. Mismo resultado por
+dos caminos, que es la mejor comprobación.
+
+### Ejercicios
+
+1. ● Calcula $\frac{1}{4}$ de 80.
+2. ● Calcula $\frac{2}{3}$ de 90.
+3. ●● En una clase de 30 alumnos, $\frac{3}{5}$ son chicas. ¿Cuántos chicos hay?
+4. ●● Un depósito de 400 L está lleno hasta $\frac{7}{8}$. ¿Cuántos litros hay?
+5. ●●● Me gasto $\frac{1}{3}$ de mi dinero y luego $\frac{1}{2}$ de lo que me queda. Si empecé con 60 €, ¿cuánto me queda? Cuidado: el segundo «todo» no es el mismo que el primero.
+
+## Resumen visual
+
+**Qué es**
+
+$$\frac{\text{numerador}}{\text{denominador}} =
+\frac{\text{partes que tomo}}{\text{partes iguales en que divido}} =
+\text{numerador} : \text{denominador}$$
+
+**Equivalentes**
+
+Multiplicar o dividir **los dos** términos por lo mismo. Para llegar a la
+irreducible de una vez, dividir entre el **m.c.d.**
+
+**Comparar**
+
+| Mismo denominador | Mayor numerador, mayor fracción |
+|---|---|
+| Mismo numerador | **Menor** denominador, mayor fracción |
+| Distintos | Reducir a común denominador con el **m.c.m.** |
+
+**Operar**
+
+| | |
+|---|---|
+| Sumar y restar | Hace falta **común denominador** |
+| Multiplicar | Directo: arriba por arriba, abajo por abajo |
+| Dividir | En cruz |
+
+$$\frac{1}{2} + \frac{1}{3} = \frac{5}{6} \quad \text{(nunca } \tfrac{2}{5})$$
+
+**Fracción de una cantidad**
+
+Divide entre el denominador, multiplica por el numerador.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una fracción no es una cantidad: es una cantidad **respecto a un todo**.
+2. El denominador es el nombre de la parte, y los nombres no se suman.
+3. Simplificar usa el m.c.d. y comparar usa el m.c.m.: para eso servía el tema 2.
+4. Multiplicar y dividir son más fáciles que sumar, y no necesitan común denominador.
+5. Multiplicar por una fracción propia **reduce**, y dividir entre ella **aumenta**.
+:::
+
+## Autoevaluación
+
+1. Explica qué indican el numerador y el denominador, y por qué el denominador no puede ser cero.
+2. Clasifica en propia o impropia: $\frac{4}{9}$, $\frac{13}{6}$, $\frac{7}{7}$.
+3. ¿Son equivalentes $\frac{6}{10}$ y $\frac{9}{15}$? Compruébalo en cruz.
+4. Simplifica hasta la irreducible: $\frac{24}{36}$.
+5. **Verdadero o falso, justificando:** «$\frac{3}{8}$ es mayor que $\frac{3}{5}$ porque 8 es mayor que 5».
+6. Compara reduciendo a común denominador: $\frac{4}{7}$ y $\frac{3}{5}$.
+7. **Encuentra el error.** Un alumno escribe: $\frac{2}{3} + \frac{1}{4} = \frac{3}{7}$. ¿Dónde falla y cuál es el resultado correcto?
+8. Calcula: $\frac{3}{5} \cdot \frac{10}{9}$ y simplifica.
+9. Calcula: $\frac{5}{6} : \frac{2}{3}$.
+10. Un libro tiene 240 páginas y he leído $\frac{5}{8}$. ¿Cuántas me quedan?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **denominador** indica en cuántas partes iguales se divide el todo y el **numerador** cuántas de esas partes se toman. El denominador no puede ser cero porque no tiene sentido dividir algo en cero partes: no quedaría nada que contar.
+
+2. Propias: $\frac{4}{9}$. Impropias: $\frac{13}{6}$. Igual a la unidad: $\frac{7}{7}$.
+
+3. $6 \cdot 15 = 90$ y $10 \cdot 9 = 90$. Coinciden, así que **sí** son equivalentes.
+
+4. $\text{m.c.d.}(24,36) = 12$, luego $\frac{24}{36} = \frac{2}{3}$.
+
+5. **Falso.** Con el mismo numerador, es mayor la de **menor** denominador: $\frac{3}{5} > \frac{3}{8}$. Repartir entre menos partes hace los trozos más grandes.
+
+6. $\text{m.c.m.}(7,5) = 35$. $\frac{4}{7} = \frac{20}{35}$ y $\frac{3}{5} = \frac{21}{35}$. Como $21 > 20$, resulta $\frac{3}{5} > \frac{4}{7}$.
+
+7. Ha sumado numeradores con numeradores y denominadores con denominadores, que no es una operación válida. Hay que reducir a común denominador: $\text{m.c.m.}(3,4) = 12$, luego $\frac{8}{12} + \frac{3}{12} = \frac{11}{12}$.
+
+8. $\frac{3 \cdot 10}{5 \cdot 9} = \frac{30}{45} = \frac{2}{3}$.
+
+9. $\frac{5 \cdot 3}{6 \cdot 2} = \frac{15}{12} = \frac{5}{4}$.
+
+10. He leído $240 : 8 = 30$, y $30 \cdot 5 = 150$ páginas. Me quedan $240 - 150 = 90$. (También: me queda $\frac{3}{8}$, y $30 \cdot 3 = 90$.)
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Interpretar una fracción | | | |
+| Simplificar con el m.c.d. | | | |
+| Comparar con el m.c.m. | | | |
+| Sumar y restar | | | |
+| Multiplicar y dividir | | | |
+| Fracción de una cantidad | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Fracciones: intro"** — PhET Interactive Simulations, Universidad de Colorado. Permite construir fracciones con figuras y comprobar equivalencias moviendo piezas. Es la mejor manera de ver lo del apartado 2. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/fractions-intro>
+- **Simulación "Igualdad de fracciones"** — PhET, Universidad de Colorado. Trabaja específicamente la equivalencia y la comparación. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/fractions-equality>

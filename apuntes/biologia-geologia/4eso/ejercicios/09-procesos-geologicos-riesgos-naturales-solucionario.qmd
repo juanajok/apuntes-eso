@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Procesos geológicos y riesgos naturales"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/09-procesos-geologicos-riesgos-naturales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Peligro no es lo mismo que desastre
+
+1. riesgo = peligrosidad × exposición × vulnerabilidad.
+
+2. Respuesta abierta con ejemplo propio. Por ejemplo: dos naves industriales situadas junto a la misma falla, con la misma probabilidad de sufrir un terremoto de igual magnitud (misma peligrosidad); si una está construida con estructura reforzada y la otra con muros de carga sin ningún refuerzo, la primera resistirá mejor el mismo movimiento, porque tiene menor vulnerabilidad aunque la peligrosidad sea idéntica en ambas.
+
+3. Aunque la peligrosidad de la avalancha sea alta, la exposición es prácticamente nula porque no hay población ni infraestructuras en la zona en ese periodo. Al multiplicar los tres factores, si la exposición tiende a cero, el riesgo también tiende a cero, por muy intensa que sea la avalancha.
+
+4. El rompeolas y la vigilancia actúan reduciendo la vulnerabilidad del acantilado frente al oleaje y avisando con tiempo de un posible desprendimiento. La exposición queda igual, porque el mismo número de viviendas y personas sigue estando en la zona expuesta al acantilado.
+
+5. La peligrosidad del río (la probabilidad de que se desborde cada cierto tiempo) no cambia, porque el comportamiento del cauce es el mismo de siempre. La exposición aumenta, porque hay más población y más viviendas en la orilla. La vulnerabilidad también puede aumentar, porque pavimentar más calles reduce la capacidad del suelo para absorber agua, lo que agrava el efecto de una crecida sobre la ciudad.
+
+6. La frase es incorrecta. La ausencia de víctimas no significa que la peligrosidad del terremoto fuera baja: puede haber sido un terremoto de magnitud considerable (alta peligrosidad) que no causó daños porque ocurrió en una zona con exposición muy baja (pocas personas o construcciones cerca) o con vulnerabilidad muy baja (construcciones preparadas). El riesgo, no la peligrosidad, es lo que determina si hay o no consecuencias.
+
+## Soluciones — 2. El riesgo sísmico
+
+7. La rotura de la roca se origina en un punto interior llamado foco o hipocentro, y el punto de la superficie terrestre que queda justo por encima de él recibe el nombre de epicentro.
+
+8. La magnitud se mide con la escala de Richter o con escalas modernas de momento sísmico; la intensidad se mide con la escala de Mercalli.
+
+9. Un mismo terremoto tiene una sola magnitud (la energía liberada en el foco), pero la intensidad percibida varía según el tipo de terreno: un suelo de relleno blando amplifica la sacudida y provoca daños visibles («caen objetos»), mientras que la roca firme transmite el movimiento de forma mucho más atenuada, por lo que en ese barrio solo se notan vibraciones leves, aunque el terremoto de origen sea idéntico para los dos barrios.
+
+10. El edificio antiguo sin refuerzo antisísmico tiene más probabilidades de sufrir daños graves. Esa diferencia corresponde a la vulnerabilidad: ambos edificios están sometidos a la misma peligrosidad (el mismo terremoto), pero uno está preparado para resistirlo y el otro no.
+
+11. El sistema de alerta no impide que el terremoto ocurra ni cambia su magnitud, así que la peligrosidad sigue siendo exactamente la misma. Sin embargo, al avisar con unos segundos de margen, permite detener trenes o parar ascensores antes de que llegue la sacudida más fuerte, reduciendo así la vulnerabilidad de las personas y equipos expuestos en ese instante, lo que hace que el riesgo real disminuya aunque el fenómeno en sí no cambie.
+
+## Soluciones — 3. El riesgo volcánico
+
+12. Dos cualesquiera: series de temblores menores provocados por el magma al abrirse paso, un abombamiento del suelo medible con instrumentos de precisión, o una variación notable en los gases que emite el volcán.
+
+13. Corresponde a una erupción explosiva.
+
+14. Los pequeños temblores cada vez más frecuentes indican que el magma está ascendiendo y fracturando la roca a su paso; la elevación del terreno indica que se está acumulando magma bajo la superficie, lo que abomba el suelo. Con esa información, sería razonable activar un plan de vigilancia reforzada y preparar una posible evacuación preventiva antes de que la actividad aumente más.
+
+15. En el primer caso (magma fluido), la peligrosidad para las personas es menor a pesar de que el fenómeno dure semanas, porque la lentitud de la colada permite reducir la exposición evacuando con calma; en el segundo caso (magma viscoso), aunque la exposición y la vulnerabilidad de partida sean las mismas, la falta de aviso previo impide reducir la exposición a tiempo, por lo que el riesgo real resulta mucho mayor. Sería en el volcán explosivo donde resultaría más difícil reducir el riesgo actuando a tiempo, precisamente por la escasez de señales previas claras.
+
+## Soluciones — 4. Riesgos geológicos externos
+
+16. Dos cualesquiera: deslizamientos, desprendimientos, retroceso costero.
+
+17. Aunque el cauce esté seco la mayor parte del año, la peligrosidad de una riada repentina sigue existiendo en los días de lluvia intensa, y construir justo en ese cauce coloca viviendas y personas directamente en la trayectoria del agua cuando eso ocurre. El riesgo no depende de la frecuencia del fenómeno, sino de que, cuando se produce, haya exposición justo en ese punto.
+
+18. El riesgo que más probablemente aumentará son los desprendimientos y deslizamientos. Al cortar el pie de la ladera se elimina el apoyo natural que sostenía el material situado por encima, dejando un talud sin la base que lo sujetaba; combinado con la deforestación, que retira las raíces que fijaban el suelo, el conjunto de roca y tierra pierde estabilidad y tiene mucha más facilidad para desprenderse o deslizar ladera abajo.
+
+## Soluciones — 5. Qué agrava un riesgo: litología, relieve, vegetación y factores socioeconómicos
+
+19. Litología, relieve, vegetación y factores socioeconómicos.
+
+20. Litología: roca compacta y poco fracturada, reduce el riesgo. Relieve: terreno llano, reduce el riesgo de deslizamiento. Vegetación: masa forestal densa, reduce el riesgo al sujetar el suelo. Factores socioeconómicos: normativa cumplida y recursos para el mantenimiento, reducen la vulnerabilidad. Las cuatro características apuntan en la misma dirección: riesgo global bajo.
+
+21. La ladera cubierta de matorral mantiene un entramado de raíces que sujeta el suelo y frena la escorrentía superficial del agua de lluvia. La ladera arrasada por el incendio pierde esa protección de golpe: sin raíces vivas que retengan las partículas de suelo, el agua corre con más fuerza y arrastra material con mayor facilidad, aunque la pendiente y el tipo de roca sean exactamente los mismos en ambas.
+
+22. Litología: arcillas expansivas, que pierden resistencia al empaparse, agrava el riesgo. Relieve: fuerte pendiente, facilita deslizamientos, agrava el riesgo. Vegetación: no se indica ningún dato favorable, por lo que no compensa los factores anteriores. Factores socioeconómicos: pocos ingresos, sin recursos para reforzar viviendas ni contratar seguros, agrava mucho la vulnerabilidad. El riesgo global es muy alto porque los cuatro factores apuntan en la misma dirección. El papel del factor socioeconómico en este caso es decisivo para la vulnerabilidad: aunque la comunidad no pueda cambiar ni la roca ni la pendiente del terreno, la falta de recursos le impide reforzar las viviendas o asegurarse frente al daño, lo que multiplica las consecuencias del mismo fenómeno físico.
+
+23. Respuesta abierta. Por ejemplo: sobre la litología o el relieve, construir muros de contención o terrazas que reduzcan la pendiente efectiva; sobre la vegetación, un programa de reforestación con especies de raíz profunda adaptadas a la zona; sobre el factor socioeconómico, líneas de ayuda pública para reforzar viviendas o subvencionar seguros frente a deslizamientos.
+
+## Soluciones — 6. Mapas de riesgo y prevención
+
+24. Una escala de colores, habitualmente de verde (riesgo bajo) a rojo (riesgo alto).
+
+25. Al no existir ninguna construcción previa en la parcela, lo coherente con la función de un mapa de riesgos es no autorizar el polideportivo en esa ubicación y buscar una parcela alternativa con menor riesgo. Es una situación distinta de cuando la zona roja ya tiene un barrio construido: allí el dilema es qué hacer con algo que ya existe (reforzar, expropiar, convivir con el riesgo), mientras que aquí se trata simplemente de evitar crear una exposición nueva donde todavía no la hay.
+
+26. El mapa de riesgos cumplió su función: la información sobre el riesgo medio de esa zona existía y estaba disponible antes de autorizar las viviendas. El problema no fue la falta de información, sino la decisión de construir igualmente por motivos económicos (terreno barato, demanda alta), asumiendo un riesgo conocido. La riada posterior no fue una sorpresa desde el punto de vista geológico: fue la consecuencia de haber decidido aumentar la exposición en una zona ya señalada como de riesgo medio.
+
+## Reto final
+
+27. El barrio Y sufrirá previsiblemente más daño. Del apartado 2: el terreno blando de relleno amplifica la sacudida sísmica, mientras que la roca firme del barrio X la atenúa; los edificios antiguos sin refuerzo del barrio Y son mucho más vulnerables que los del barrio X, que cumplen la normativa sismorresistente. Del apartado 5: la ladera del barrio Y añade riesgo de deslizamiento asociado al propio terremoto, frente al terreno llano del barrio X; y la falta de recursos de la población del barrio Y limita su capacidad de reforzar viviendas o recuperarse tras el suceso, a diferencia de la comunidad con recursos del barrio X. Todos los factores, de ambos apartados, apuntan a un daño mucho mayor en el barrio Y.
+
+28. Como la peligrosidad del volcán no se puede reducir y el traslado permanente de toda la población no es viable a corto plazo, las medidas prioritarias deben concentrarse en la exposición y la vulnerabilidad de forma combinada: por un lado, un sistema de vigilancia y alerta temprana (sismógrafos, GPS, sensores de gases) que permita decretar evacuaciones temporales solo cuando las señales indiquen actividad creciente, reduciendo la exposición en los momentos de mayor peligro sin desplazar a la población de forma permanente; por otro lado, invertir en infraestructuras y planes de emergencia (rutas de evacuación, refugios, formación de la población) que reduzcan la vulnerabilidad del día a día, priorizando los recursos allí donde la comunidad agrícola tiene menos capacidad propia de prepararse.

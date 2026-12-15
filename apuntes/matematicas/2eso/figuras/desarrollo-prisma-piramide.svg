@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">El desarrollo plano de un prisma y de una pirámide</title>
+  <desc id="desc">A la izquierda, el desarrollo de un prisma triangular: tres rectángulos iguales colocados en fila, que son las caras laterales, y dos triángulos, uno pegado al borde superior del primer rectángulo y otro pegado a su borde inferior, que son las dos bases triangulares. Al plegar los rectángulos y levantar los triángulos, se forma el prisma. A la derecha, el desarrollo de una pirámide de base cuadrada: un cuadrado central, que es la base, con un triángulo pegado a cada uno de sus cuatro lados. Al plegar los cuatro triángulos hacia arriba hasta que sus vértices se junten en un punto, se forma la pirámide.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="130" y="30" class="tt" text-anchor="middle">Desarrollo de un prisma triangular</text>
+  <polygon class="caja" points="30,110 90,110 90,230 30,230"/>
+  <polygon class="caja" points="90,110 150,110 150,230 90,230"/>
+  <polygon class="caja" points="150,110 210,110 210,230 150,230"/>
+  <polygon points="30,110 90,110 60,60" fill="#cfe4f0" stroke="#52606d" stroke-width="1.6"/>
+  <polygon points="30,230 90,230 60,280" fill="#f3e3c3" stroke="#52606d" stroke-width="1.6"/>
+  <text x="60" y="175" class="pq" text-anchor="middle">cara 1</text>
+  <text x="120" y="175" class="pq" text-anchor="middle">cara 2</text>
+  <text x="180" y="175" class="pq" text-anchor="middle">cara 3</text>
+  <text x="60" y="88" class="pq" text-anchor="middle">base</text>
+  <text x="60" y="260" class="pq" text-anchor="middle">base</text>
+  <text x="120" y="360" class="et" text-anchor="middle">3 rectángulos + 2 triángulos</text>
+  <text x="530" y="30" class="tt" text-anchor="middle">Desarrollo de una pirámide cuadrada</text>
+  <polygon class="caja" points="480,150 580,150 580,250 480,250"/>
+  <polygon points="480,150 580,150 530,90" fill="#cfe4f0" stroke="#52606d" stroke-width="1.6"/>
+  <polygon points="480,250 580,250 530,310" fill="#f3e3c3" stroke="#52606d" stroke-width="1.6"/>
+  <polygon points="480,150 480,250 410,200" fill="#e3d3ee" stroke="#52606d" stroke-width="1.6"/>
+  <polygon points="580,150 580,250 650,200" fill="#f5d0c5" stroke="#52606d" stroke-width="1.6"/>
+  <text x="530" y="204" class="pq" text-anchor="middle">base</text>
+  <text x="530" y="120" class="pq" text-anchor="middle">cara</text>
+  <text x="530" y="290" class="pq" text-anchor="middle">cara</text>
+  <text x="445" y="204" class="pq" text-anchor="middle">cara</text>
+  <text x="618" y="204" class="pq" text-anchor="middle">cara</text>
+  <text x="530" y="345" class="et" text-anchor="middle">1 cuadrado + 4 triángulos</text>
+</svg>

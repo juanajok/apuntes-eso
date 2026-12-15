@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Los gases y el modelo cinético-molecular"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/02-gases-modelo-cinetico-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El modelo cinético-molecular
+
+1. En un líquido las partículas están juntas, pero las fuerzas de atracción entre ellas no son lo bastante fuertes como para impedir que se deslicen unas sobre otras, así que el conjunto se adapta a la forma del recipiente. En un sólido, las fuerzas de atracción mantienen a las partículas en posiciones prácticamente fijas, sin permitirles ese deslizamiento, por lo que conserva una forma propia.
+
+2. Disminuye: al enfriarse, las partículas del gas se mueven, por término medio, más despacio.
+
+3. Aunque el globo parezca cerrado, el material con el que está fabricado no es una barrera perfecta: las diminutas partículas de helio, en su movimiento continuo, pueden ir atravesando poco a poco los huecos microscópicos del material del globo hasta escapar al exterior, lo que explica que se deshinche lentamente incluso sin ningún agujero visible.
+
+4. No, la energía cinética media dependerá únicamente de la temperatura, que es la misma en ambos recipientes. Tener el doble de partículas significa que habrá el doble de energía cinética total en ese recipiente, pero el valor medio por partícula, que es lo que define la temperatura en este modelo, no cambia por el simple hecho de haber más partículas a la misma temperatura.
+
+## Soluciones — 2. La presión de un gas
+
+5. $3 \cdot 101\,325 = 303\,975$ Pa.
+
+6. $0{,}25 \cdot 760 = 190$ mmHg.
+
+7. Al reducir el volumen, cada partícula dispone de menos espacio para desplazarse antes de chocar contra una pared, así que recorre una distancia menor entre choque y choque y golpea las paredes con más frecuencia por segundo. Ese aumento del número de choques por unidad de tiempo es, precisamente, lo que se traduce en una presión mayor.
+
+8. La presión es la fuerza dividida entre la superficie sobre la que se reparte. Al usar raquetas de nieve, el mismo peso corporal (la misma fuerza) se reparte sobre una superficie de apoyo mucho más grande que la de una bota normal, por lo que la presión ejercida sobre la nieve en cada punto es mucho menor, y la persona se hunde menos.
+
+## Soluciones — 3. La ley de Boyle-Mariotte
+
+9. $1{,}5 \cdot 8 = 3 \cdot V_2 \Rightarrow V_2 = 4$ L.
+
+10. $2{,}5 \cdot 2 = p_2 \cdot 5 \Rightarrow p_2 = 1$ atm.
+
+11. A medida que el aire dentro de la jeringuilla ocupa menos volumen, sus partículas quedan cada vez más apretadas entre sí y chocan con mucha más frecuencia contra el émbolo y las paredes; esa mayor frecuencia de choques se traduce en una presión interna cada vez más alta, que se opone con más fuerza a seguir comprimiendo el aire, por lo que hace falta aplicar cada vez más fuerza para reducir un poco más el volumen.
+
+12. A medida que la burbuja asciende, la presión del agua que la rodea disminuye progresivamente (hay menos columna de agua por encima). Como la temperatura del agua no cambia de forma relevante en el trayecto, al disminuir la presión externa el volumen de la burbuja debe aumentar para mantener constante el producto presión por volumen, por lo que la burbuja se va haciendo cada vez más grande según se acerca a la superficie.
+
+## Soluciones — 4. Las leyes de Gay-Lussac y de Charles
+
+13. $48 + 273 = 321$ K. $-60 + 273 = 213$ K. $150 + 273 = 423$ K.
+
+14. $90 - 273 = -183$ °C. $320 - 273 = 47$ °C.
+
+15. $\frac{400}{280} = \frac{V_2}{350} \Rightarrow V_2 = 500$ mL.
+
+16. Pasando las temperaturas a kelvin: $T_1 = 25 + 273 = 298$ K, $T_2 = 65 + 273 = 338$ K. Como el recipiente es rígido, se conserva $p/T$: $\frac{1{,}8}{298} = \frac{p_2}{338} \Rightarrow p_2 \approx 2{,}04$ atm.
+
+17. Habría que colocar la temperatura en el eje horizontal y el volumen en el eje vertical, marcar los tres puntos dados y trazar la recta que mejor los une, prolongándola hacia la izquierda hasta que corte el eje horizontal (volumen cero). Con estos datos, que aumentan de forma aproximadamente lineal (10 mL cada 25 °C), la recta cortaría el eje en torno a los −273 °C, el mismo valor del cero absoluto que se obtiene con cualquier gas.
+
+## Soluciones — 5. La ecuación general de los gases
+
+18. $\frac{1{,}5 \cdot 3}{280} = \frac{1 \cdot V_2}{350} \Rightarrow V_2 = \frac{1{,}5 \cdot 3 \cdot 350}{280 \cdot 1} \approx 5{,}6$ L.
+
+19. $\frac{1 \cdot 8}{290} = \frac{0{,}2 \cdot V_2}{230} \Rightarrow V_2 = \frac{1 \cdot 8 \cdot 230}{290 \cdot 0{,}2} \approx 31{,}7$ L.
+
+20. En el congelador, la temperatura del aire encerrado en la bolsa baja mucho mientras la cantidad de gas y el volumen del envase (si es flexible pero cerrado) tienden a mantenerse; en realidad, lo esperable es que la bolsa se quede más floja al enfriarse, porque el gas interior reduce su presión (o su volumen, según cuánto pueda ceder el envase). Al sacarla al sol en pleno verano, ocurre justo lo contrario: el fuerte aumento de temperatura hace que la presión (o el volumen, si el envase cede) del gas encerrado aumente considerablemente, pudiendo llegar a hinchar la bolsa mucho más de lo habitual e incluso a hacerla reventar si el envase no puede expandirse más.
+
+## Soluciones — 6. Los cambios de estado, revisados
+
+21. De sólido a líquido: fusión. De líquido a sólido: solidificación. De gas a sólido: sublimación regresiva (o deposición).
+
+22. Mientras dura la fusión, toda la energía que se aporta al hielo se invierte en debilitar el entramado de fuerzas que sujetan a las partículas en su posición dentro de la red sólida, y no en aumentar su velocidad media; como la temperatura depende precisamente de esa velocidad media, el termómetro se mantiene fijo en 0 °C hasta que todo el hielo ha pasado a estado líquido, por mucho calor que se siga aplicando.
+
+23. En la superficie de la toalla mojada, en todo momento hay algunas partículas de agua con energía suficiente para escapar al aire, aunque la mayoría no la tenga; esas partículas más rápidas se evaporan de forma continua incluso a temperatura ambiente, sin que haga falta que el conjunto del agua alcance los 100 °C ni que se produzca ebullición.
+
+24. Ha ocurrido una sublimación: el paso directo de estado sólido a estado gaseoso, sin pasar por el estado líquido intermedio.
+
+## Reto final
+
+25. Aplicando primero Boyle (temperatura constante, de 6 L a 3 L): $2 \cdot 6 = p' \cdot 3 \Rightarrow p' = 4$ atm. Aplicando después Gay-Lussac (volumen constante en 3 L, de 300 K a 450 K): $\frac{4}{300} = \frac{p_2}{450} \Rightarrow p_2 = 6$ atm. Aplicando directamente la ecuación general desde el estado inicial: $\frac{2 \cdot 6}{300} = \frac{p_2 \cdot 3}{450} \Rightarrow p_2 = \frac{2 \cdot 6 \cdot 450}{300 \cdot 3} = 6$ atm. Ambos caminos coinciden, como tenía que ocurrir, ya que la ecuación general no es más que la combinación de las leyes parciales.
+
+26. Mientras el agua hierve a una presión fija, la temperatura permanece constante en su punto de ebullición porque toda la energía que se sigue aportando se invierte en separar las partículas de agua líquida entre sí, venciendo las fuerzas de atracción que las mantenían unidas, en vez de aumentar su velocidad media (que es lo que elevaría la temperatura). Esto es equivalente a lo que ocurre en la ley de Charles cuando se mantiene fija la presión: allí toda la energía aportada al calentar el gas se traduce en un aumento del volumen, no en un cambio de otra magnitud; aquí, al mantenerse fija la presión durante la ebullición, la energía aportada se traduce en cambio de estado en vez de en un aumento de temperatura, hasta que todo el líquido pasa a vapor.

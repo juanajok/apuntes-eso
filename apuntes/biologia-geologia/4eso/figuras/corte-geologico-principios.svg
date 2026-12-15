@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Corte geológico esquemático para aplicar los principios de datación relativa</title>
+  <desc id="desc">Un bloque diagrama con cuatro capas horizontales apiladas, etiquetadas de la 1, abajo y más antigua, a la 4, arriba y más moderna, siguiendo el principio de superposición. Una falla, dibujada como una línea oscura diagonal, atraviesa las cuatro capas de lado a lado, lo que indica que es posterior a todas ellas según el principio de intersección. Una intrusión ígnea, dibujada como una franja roja sinuosa, atraviesa tanto las capas como la propia falla, lo que indica que es la estructura más reciente de todo el corte.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="26" class="tt" text-anchor="middle">Corte geológico esquemático</text>
+  <rect x="60" y="240" width="420" height="40" fill="#c9dce8" stroke="#52606d" stroke-width="1.2"/>
+  <text x="490" y="265.0" class="pq" text-anchor="start">Capa 1 (la más antigua)</text>
+  <rect x="60" y="200" width="420" height="40" fill="#a9c9dd" stroke="#52606d" stroke-width="1.2"/>
+  <text x="490" y="225.0" class="pq" text-anchor="start">Capa 2</text>
+  <rect x="60" y="160" width="420" height="40" fill="#89b6d2" stroke="#52606d" stroke-width="1.2"/>
+  <text x="490" y="185.0" class="pq" text-anchor="start">Capa 3</text>
+  <rect x="60" y="120" width="420" height="40" fill="#6aa3c7" stroke="#52606d" stroke-width="1.2"/>
+  <text x="490" y="145.0" class="pq" text-anchor="start">Capa 4 (la más moderna)</text>
+  <path d="M 240 120 L 290 280" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <text x="305" y="200" class="et" text-anchor="start">Falla</text>
+  <path d="M 380 280 C 360 200, 400 160, 390 120" fill="none" stroke="#c0563a" stroke-width="10" stroke-linecap="round"/>
+  <text x="320" y="100" class="et" text-anchor="start">Intrusión ígnea</text>
+  <text x="20" y="315" class="pq" text-anchor="start">Orden de formación (superposición e intersección): capa 1 → capa 2</text>
+  <text x="20" y="333" class="pq" text-anchor="start">→ capa 3 → capa 4 → falla (corta las capas) → intrusión (corta todo).</text>
+</svg>

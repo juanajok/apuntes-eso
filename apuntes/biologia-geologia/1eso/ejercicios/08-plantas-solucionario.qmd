@@ -1,0 +1,86 @@
+---
+title: "Solucionario — El reino de las plantas"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/08-plantas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Las partes de una planta
+
+1. El **tallo** es la parte que sostiene la planta y transporta las dos savias entre la raíz y las hojas.
+
+2. Los estomas son unos poros diminutos situados en el envés de las hojas, que se abren y se cierran para regular el intercambio de gases: por ellos entra el CO₂, y salen el oxígeno y el vapor de agua.
+
+3. Porque una forma plana y ancha ofrece la mayor superficie posible para captar luz, que es la fuente de energía que necesita la planta para hacer la fotosíntesis.
+
+4. Los órganos vegetativos son los que sirven para que la planta viva y se mantenga: por ejemplo, la **raíz** (fija y absorbe agua) y el **tallo** (sostiene y transporta). Los órganos reproductores son los que intervienen en la formación de nuevas plantas: por ejemplo, la **flor** (produce las semillas) y el **fruto** (protege y dispersa la semilla).
+
+5. La fotosíntesis sigue ocurriendo en las **hojas**, porque esta planta, a diferencia de un cactus, conserva hojas verdaderas con cloroplastos; lo que cambia es su grosor. La ventaja de tener hojas gruesas y carnosas es que puede **almacenar agua** en su interior, un recurso que le permite sobrevivir largos periodos sin lluvia en un ambiente muy seco.
+
+## Soluciones — 2. Las dos savias
+
+6. La savia elaborada transporta la **materia orgánica fabricada** durante la fotosíntesis, y procede de las **hojas**.
+
+7. La savia elaborada se reparte **en todas direcciones**, desde las hojas hacia el resto de la planta, allá donde haga falta alimento.
+
+8. La savia bruta sube porque las hojas están transpirando continuamente: al evaporarse el agua por los estomas, se genera una especie de succión que tira de toda la columna de agua situada por debajo, de forma parecida a beber con una pajita muy larga. Así la planta consigue subir el agua sin gastar energía en bombearla.
+
+9. Se queda antes sin alimento la parte de **abajo** del corte. La savia elaborada se fabrica en las hojas, en la parte alta de la planta, y desciende por la corteza hacia el resto del vegetal; si se corta esa capa externa, la parte situada por debajo del corte deja de recibir alimento, aunque durante un tiempo siga viva gracias a sus reservas.
+
+10. Ha subido la **savia bruta**, que es la que circula por el interior del tallo llevando agua (en este caso, agua con colorante) desde la base del tallo hasta las hojas y, en este caso, hasta los pétalos de la flor. Por eso el colorante disuelto en el agua llega a teñir los pétalos.
+
+## Soluciones — 3. La fotosíntesis, y por qué no es lo único
+
+11. La planta libera **oxígeno** a la atmósfera durante la fotosíntesis.
+
+12. La respiración de la célula vegetal ocurre en las **mitocondrias**.
+
+13. Es una idea incorrecta: la **respiración** sigue activa durante toda la noche, igual que durante el día, porque es el proceso mediante el cual la planta obtiene energía de su alimento y no depende de la luz. Durante la noche, al no haber fotosíntesis, la planta solo respira: toma **oxígeno** del aire y libera **dióxido de carbono**, justo lo contrario de lo que ocurre de día, cuando la fotosíntesis (mucho más intensa) hace que el balance neto sea de producción de oxígeno.
+
+14. La mayor parte de la masa de un árbol adulto procede del **dióxido de carbono del aire**, que se incorpora a la materia orgánica durante la fotosíntesis. Esto se explica con el experimento del sauce de van Helmont: el árbol ganó unos 75 kg de masa en cinco años mientras la tierra de la maceta apenas perdía unos gramos, así que esa masa no podía venir del suelo.
+
+15. En la maceta dejada **al sol**, el oxígeno **aumenta**, porque con luz la fotosíntesis (que produce oxígeno) es mucho más intensa que la respiración (que lo consume), y el balance neto es positivo. En la maceta a **oscuras**, el oxígeno **disminuye**, porque al no haber luz no hay fotosíntesis, pero la respiración sigue consumiendo oxígeno y liberando CO₂ sin que nada lo compense.
+
+## Soluciones — 4. Los cuatro grupos
+
+16. Las **gimnospermas** (por ejemplo, un pino) se reproducen con la semilla desnuda sobre las escamas de una piña.
+
+17. Los dos rasgos son si la planta tiene **vasos conductores** o no, y **cómo se reproduce** (por esporas o por semilla, y en este último caso si la semilla está desnuda o protegida en un fruto).
+
+18. Los musgos no tienen raíz verdadera porque, al no tener vasos conductores, el agua tendría que recorrer una distancia mayor de la que puede avanzar célula a célula; en su lugar usan unos filamentos sencillos, llamados rizoides, que solo sirven para fijarse al sustrato, no para absorber agua de manera eficiente en profundidad.
+
+19. Pertenece al grupo de los **helechos**: tiene vasos conductores (a diferencia de los musgos) y se reproduce por esporas, no por semilla (a diferencia de gimnospermas y angiospermas).
+
+20. El fruto protege la semilla en su interior y, al ser a menudo dulce y de colores llamativos, consigue que un animal se lo coma. El animal transporta así la semilla lejos de la planta madre y la expulsa en sus excrementos, junto con un abono natural. Esta estrategia de dispersión tan eficaz es una de las razones por las que las angiospermas se han convertido en el grupo de plantas más numeroso, muy por delante de musgos, helechos y gimnospermas.
+
+## Soluciones — 5. Cómo se reproducen las angiospermas
+
+21. Ese proceso se llama **polinización**.
+
+22. El orden correcto es: **polinización → fecundación → formación del fruto y la semilla → dispersión → germinación**.
+
+23. Porque el animal que se come el fruto transporta la semilla en su interior durante un tiempo y la expulsa después, con los excrementos, en un lugar distinto de donde creció la planta madre; esos excrementos actúan además como abono natural para la semilla que empieza a germinar.
+
+24. Al no depender de un animal para transportar el polen, estas flores no necesitan gastar recursos en atraerlo con colores llamativos ni con néctar, así que resultan pequeñas y poco vistosas. En cambio, como el viento es mucho menos preciso que un animal a la hora de llevar el polen hasta otra flor de la misma especie, la planta compensa esa falta de precisión produciendo muchísimo más polen del que haría falta si lo transportara un animal.
+
+## Soluciones — 6. Qué aportan las plantas
+
+25. Dos productos cualesquiera de los mencionados en el apartado: madera, fibras, medicamentos, papel o alimento.
+
+26. Que una especie vegetal sea endémica significa que solo existe de forma natural en un lugar concreto del mundo y en ningún otro; si desaparece de ese lugar, desaparece del planeta entero.
+
+27. Porque las raíces de los árboles del bosque sujetan el suelo e impiden que la lluvia se lo lleve, y porque la transpiración de las hojas participa en el ciclo del agua de la zona; al desaparecer el bosque se pierde tanto la sujeción del suelo como esa aportación de humedad al ambiente, y la zona tiende a volverse más seca y erosionada.
+
+28. Por ejemplo, si desaparecieran las plantas que retiran CO₂ del aire, se perdería uno de los mecanismos que frenan el aumento del efecto invernadero, y la concentración de ese gas en la atmósfera aumentaría más deprisa, agravando el calentamiento global. (Cualquier otro aporte del apartado —sujeción del suelo, regulación del ciclo del agua, alimento, materiales— desarrollado con el mismo tipo de razonamiento es igualmente válido.)
+
+## Soluciones — Reto final
+
+29. El **abeto** tiene vasos conductores y se reproduce por semilla desnuda sobre las escamas de una piña, así que es una **gimnosperma**. El **helecho** también tiene vasos conductores, pero se reproduce por **esporas**, no por semilla. Comparten, por tanto, el primer criterio (los dos tienen vasos conductores, lo que les permite crecer más que un musgo), pero se diferencian en el segundo criterio, la forma de reproducirse.
+
+30. Es incorrecta porque mezcla dos procesos distintos. La **fotosíntesis** sí depende de la luz y produce oxígeno, pero la **respiración** —que consume oxígeno y libera CO₂— ocurre en la planta las 24 horas del día, tanto de día como de noche; no es que de noche la planta «revierta» de golpe todo el oxígeno producido, sino que sin luz deja de fotosintetizar y solo queda su respiración, que es mucho menos intensa que la fotosíntesis diurna. Además, las plantas llevan produciendo oxígeno en la atmósfera desde hace millones de años sin agotarlo nunca, precisamente porque de día generan mucho más del que consumen de noche.
+
+31. Es importante porque demuestra que la planta no «roba» materia del suelo para crecer, sino que la fabrica ella misma a partir de un gas del aire (el CO₂) y agua, usando la energía de la luz. Esa misma materia orgánica fabricada por las plantas es la que, después, sirve de alimento —directa o indirectamente— a todos los seres heterótrofos del planeta, como se explicaba en el tema 7. Si esa materia orgánica dependiera del suelo en vez del aire, la cantidad de vida que un territorio podría sostener estaría mucho más limitada por la pobreza o riqueza de su tierra.

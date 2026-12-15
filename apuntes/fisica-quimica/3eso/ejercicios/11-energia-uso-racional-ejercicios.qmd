@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — La energía y su uso racional"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/11-energia-uso-racional.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/11-energia-uso-racional-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Identificar en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución."
+  - codigo: "5.2"
+    texto: "Desarrollar, empleando la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad."
+  - codigo: "6.2"
+    texto: "Analizar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`11-energia-uso-racional-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Las formas de la energía
+
+1. ● Di qué forma de energía predomina en cada caso: una batería de coche, una flecha en pleno vuelo, una olla de agua hirviendo.
+2. ●● ¿Qué energía tiene un esquiador parado en lo alto de una pista? ¿Y mientras desciende por ella?
+3. ●●● Una pelota rueda cuesta abajo por una ladera. Explica qué dos formas de energía tiene a la vez en un punto intermedio de la bajada.
+
+## 2. Transformaciones
+
+4. ● Describe la cadena de transformaciones energéticas que ocurre en una tostadora eléctrica.
+5. ●● Un motor recibe 600 J de energía eléctrica y produce 450 J de energía cinética útil. Calcula su rendimiento y explica qué ha pasado con el resto de la energía.
+6. ●● ¿Por qué un motor de combustión de un coche se calienta mucho más, en proporción, que un motor eléctrico?
+7. ●●● ¿Podría fabricarse algún día una máquina con un rendimiento superior al 100 %, si la tecnología mejorara lo suficiente? Explica por qué no, sea cual sea el avance técnico.
+
+## 3. Las fuentes de energía
+
+8. ● Clasifica en renovable o no renovable: petróleo, energía solar térmica, gas natural, biomasa.
+9. ●● Una presa hidroeléctrica apenas emite CO₂ al generar electricidad, pero inunda un valle entero y altera el ecosistema del río. Explica por qué esto muestra que no basta con mirar solo las emisiones para valorar una fuente de energía.
+10. ●● ¿Qué tienen en común, como limitación técnica, la energía solar y la energía eólica frente a una central que quema combustible?
+11. ●●● Elige dos fuentes de energía distintas de las citadas en el apunte y compáralas dando, para cada una, un argumento a favor y otro en contra desde criterios distintos.
+
+## 4. Cuánto gasta tu casa
+
+12. ● Una estufa eléctrica de 1 200 W funciona 4 h. Calcula la energía consumida en kWh.
+13. ●● Calcula el coste de esa estufa con el kWh a 0,18 €.
+14. ●● Un LED de 9 W sustituye a una bombilla incandescente de 75 W. Si ambas están encendidas 500 h al año, ¿cuántos kWh se ahorran al cambiar?
+15. ●●● Busca la potencia de tres aparatos distintos de tu casa (no los citados en el apunte ni en este cuaderno) y estima su consumo semanal en kWh.
+16. ●●● Compara, con el kWh a 0,18 €, el gasto anual de un router wifi de 6 W que permanece encendido las 24 horas del día frente al de una bombilla LED de 9 W que solo se usa 2 horas diarias. ¿Cuál de los dos gasta más al año?
+
+## 5. Usar la energía con criterio
+
+17. ● ¿Qué indica que un frigorífico tenga la letra G en su etiqueta energética?
+18. ●● Explica por qué, a veces, el electrodoméstico más barato de comprar acaba siendo el más caro de usar.
+19. ●● Ordena de mayor a menor ahorro esperado en una vivienda media: cambiar la iluminación a LED, aislar las ventanas, apagar los aparatos en espera.
+20. ●●● Una bombilla LED cuesta 6 € y una incandescente 1 €. Sabiendo que la incandescente consume 60 W y el LED 10 W, que ambas se usan 3 h diarias y que el kWh cuesta 0,18 €, calcula en cuántos días se amortiza la diferencia de precio del LED gracias al ahorro en la factura.
+
+## 6. Proyecto: la energía de tu centro
+
+21. ●● Propón qué datos recogerías para hacer una auditoría energética del uso del proyector y las pantallas de tu instituto durante una semana.
+22. ●● A partir de esos datos hipotéticos, explica cómo calcularías el consumo anual actual y el ahorro que supondría apagar los proyectores en los cambios de clase.
+23. ●●● Redacta una propuesta de ahorro completa para tu centro, distinta de la iluminación, indicando qué se propone, quién debería aplicarla, cuánto costaría aproximadamente y cuánto se ahorraría.
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 2 y 4: un secador de pelo de 1 800 W tiene un rendimiento del 90 % en convertir energía eléctrica en aire caliente útil (el resto se pierde como otras formas de calor disperso). Si se usa 10 minutos al día durante un mes de 30 días, calcula la energía eléctrica total consumida en kWh y la energía que se ha degradado sin aprovechar.
+25. ●●● Une lo aprendido en los apartados 3 y 5: explica por qué sustituir una central térmica de carbón por un parque solar no es tan sencillo como apagar una y encender otra, aunque el parque solar no emita apenas CO₂, relacionando tu respuesta con el problema del almacenamiento y con la necesidad de comparar las fuentes con varios criterios a la vez.

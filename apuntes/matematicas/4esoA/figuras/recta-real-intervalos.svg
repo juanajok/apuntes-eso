@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Cuatro intervalos representados sobre la recta real</title>
+  <desc id="desc">Una recta numérica horizontal graduada de menos seis a seis, con una flecha en cada extremo. Sobre ella, a distintas alturas y colores, se representan cuatro intervalos. El intervalo A, en azul, va de menos cuatro a menos uno con un segmento y un círculo relleno en cada extremo: es el intervalo cerrado A igual a corchete menos cuatro, menos uno, corchete, que incluye ambos extremos. El intervalo B, en naranja, va de menos uno a dos con círculos vacíos en ambos extremos: es el intervalo abierto B igual a paréntesis menos uno, dos, paréntesis, que no incluye ninguno de los dos extremos. El intervalo C, en dorado, va de cero a cuatro con un círculo relleno en el cero y un círculo vacío en el cuatro: es el intervalo semiabierto C igual a corchete cero, cuatro, paréntesis, que incluye el cero pero no el cuatro. El intervalo D, en azul con trazo discontinuo, empieza en el tres con un círculo relleno y continúa con una flecha hacia la derecha sin final: es la semirrecta D igual a corchete tres, más infinito, paréntesis, que incluye el tres y continúa indefinidamente. Al pie se explica que un círculo relleno indica que ese extremo se incluye en el intervalo, y un círculo vacío indica que no se incluye.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="flecharecta" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <marker id="flechaD" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d7ea6"/>
+  </marker>
+  <line x1="30" y1="250" x2="690" y2="250" stroke="#1f2933" stroke-width="1.8"
+        marker-start="url(#flecharecta)" marker-end="url(#flecharecta)"/>
+  <line x1="60" y1="245" x2="60" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="60" y="272" class="num" text-anchor="middle">−6</text>
+  <line x1="110" y1="245" x2="110" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="110" y="272" class="num" text-anchor="middle">−5</text>
+  <line x1="160" y1="245" x2="160" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="160" y="272" class="num" text-anchor="middle">−4</text>
+  <line x1="210" y1="245" x2="210" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="210" y="272" class="num" text-anchor="middle">−3</text>
+  <line x1="260" y1="245" x2="260" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="260" y="272" class="num" text-anchor="middle">−2</text>
+  <line x1="310" y1="245" x2="310" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="310" y="272" class="num" text-anchor="middle">−1</text>
+  <line x1="360" y1="245" x2="360" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="360" y="272" class="num" text-anchor="middle">0</text>
+  <line x1="410" y1="245" x2="410" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="410" y="272" class="num" text-anchor="middle">1</text>
+  <line x1="460" y1="245" x2="460" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="460" y="272" class="num" text-anchor="middle">2</text>
+  <line x1="510" y1="245" x2="510" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="510" y="272" class="num" text-anchor="middle">3</text>
+  <line x1="560" y1="245" x2="560" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="560" y="272" class="num" text-anchor="middle">4</text>
+  <line x1="610" y1="245" x2="610" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="610" y="272" class="num" text-anchor="middle">5</text>
+  <line x1="660" y1="245" x2="660" y2="255" stroke="#1f2933" stroke-width="1.4"/>
+  <text x="660" y="272" class="num" text-anchor="middle">6</text>
+  <line x1="160" y1="210" x2="310" y2="210" stroke="#3d7ea6" stroke-width="4"/>
+  <circle cx="160" cy="210" r="6" fill="#3d7ea6"/>
+  <circle cx="310" cy="210" r="6" fill="#3d7ea6"/>
+  <text x="235" y="198" class="et" text-anchor="middle" fill="#3d7ea6">A = [−4, −1]</text>
+  <line x1="310" y1="170" x2="460" y2="170" stroke="#c0563a" stroke-width="4"/>
+  <circle cx="310" cy="170" r="6" fill="#ffffff" stroke="#c0563a" stroke-width="2.4"/>
+  <circle cx="460" cy="170" r="6" fill="#ffffff" stroke="#c0563a" stroke-width="2.4"/>
+  <text x="385" y="158" class="et" text-anchor="middle" fill="#c0563a">B = (−1, 2)</text>
+  <line x1="360" y1="130" x2="560" y2="130" stroke="#c99a2e" stroke-width="4"/>
+  <circle cx="360" cy="130" r="6" fill="#c99a2e"/>
+  <circle cx="560" cy="130" r="6" fill="#ffffff" stroke="#c99a2e" stroke-width="2.4"/>
+  <text x="460" y="118" class="et" text-anchor="middle" fill="#c99a2e">C = [0, 4)</text>
+  <line x1="510" y1="90" x2="670" y2="90" stroke="#3d7ea6" stroke-width="4" stroke-dasharray="6 4" marker-end="url(#flechaD)"/>
+  <circle cx="510" cy="90" r="6" fill="#3d7ea6"/>
+  <text x="585" y="78" class="et" text-anchor="middle" fill="#3d7ea6">D = [3, +∞)</text>
+  <text x="360" y="300" class="pq" text-anchor="start">Círculo relleno: el extremo se incluye. Círculo vacío: el extremo no se incluye.</text>
+</svg>

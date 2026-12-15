@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — La organización del cuerpo humano"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/04-organizacion-cuerpo-humano.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/04-organizacion-cuerpo-humano-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "1.2"
+    texto: "Facilitar la comprensión y análisis de información sobre procesos biológicos y geológicos o trabajos científicos transmitiéndola de forma clara y utilizando la terminología y los formatos adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`04-organizacion-cuerpo-humano-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Los niveles de organización
+
+1. ● Ordena de menor a mayor estos cuatro términos referidos al pulmón: pulmón, célula pulmonar, tejido pulmonar, aparato respiratorio.
+2. ● ¿En qué nivel de organización se agrupan células parecidas que cumplen la misma tarea?
+3. ●● Un compañero afirma que el hígado es un tejido «porque está hecho de una sola sustancia». Corrígele: indica a qué nivel de organización pertenece realmente y justifícalo.
+4. ●● El riñón contiene tejido epitelial en sus túbulos, tejido conjuntivo y vasos sanguíneos, todo trabajando junto para filtrar la sangre. Indica de qué nivel de organización se trata y explica por qué.
+5. ●●● El sistema óseo está formado casi enteramente por tejido óseo, mientras que el aparato urinario reúne riñones, uréteres, vejiga y uretra, construidos con tejidos muy distintos entre sí. Usa esta comparación para explicar por qué uno se llama sistema y el otro aparato.
+6. ●●● Piensa en una biblioteca: libros sueltos, estanterías que agrupan libros del mismo tema, salas de lectura y el edificio completo. Propón una correspondencia razonada entre esos cuatro elementos y cuatro niveles de organización del cuerpo humano, justificando cada pareja.
+
+## 2. Los cuatro tejidos
+
+7. ● ¿Qué tipo de tejido forma la mayor parte de los huesos y del cartílago?
+8. ● Cita dos estructuras del cuerpo donde encontremos tejido nervioso.
+9. ●● Un análisis de sangre muestra que el plasma ocupa buena parte del volumen total y que los glóbulos rojos y blancos quedan dispersos dentro de él. Explica por qué esa disposición encaja con la definición de tejido conjuntivo.
+10. ●● Usando la idea de que la forma de una célula explica su función, razona por qué las células del tejido nervioso tienen prolongaciones tan largas en lugar de ser redondeadas y compactas.
+11. ●● En una quemadura profunda se destruye la capa de células que recubre la piel y queda expuesta la carne viva de debajo. ¿Qué tejido se ha dañado y qué función pierde temporalmente esa zona del cuerpo?
+12. ●●● Los ligamentos de la rodilla aguantan tirones intensos al correr o saltar, y al observarlos al microscopio se ven pocas células rodeadas de abundante material fibroso. ¿A qué tejido pertenecen y por qué esa disposición celular explica su resistencia?
+13. ●●● Compara con tus propias palabras el tejido epitelial y el tejido muscular a partir de tres criterios: cómo están dispuestas sus células, qué función cumple cada tejido y en qué órgano del cuerpo aparece.
+
+## 3. Por qué salen células distintas del mismo ADN
+
+14. ● ¿Cómo se llama el proceso por el cual una célula se va especializando hasta convertirse en un tipo celular concreto?
+15. ● Una célula del hígado y un glóbulo blanco de la misma persona, ¿tienen el mismo ADN o un ADN distinto?
+16. ●● Un espermatozoide y una célula de la córnea del mismo hombre son radicalmente distintos en forma y función. Explica cómo es posible eso si ambos proceden, en último término, de la misma célula inicial con idéntico ADN.
+17. ●● Imagina una orquesta en la que cada músico tiene delante la partitura completa de la sinfonía, pero cada uno toca solo la parte de su instrumento. Relaciona esa imagen con lo que ocurre en la diferenciación celular.
+18. ●●● En investigación médica se estudia el uso de células madre para regenerar tejido del corazón dañado tras un infarto. A partir de lo que sabes sobre diferenciación celular, explica por qué esas células resultan especialmente útiles para ese fin.
+19. ●●● **Encuentra el error.** Un alumno escribe: «El estómago y el páncreas hacen funciones distintas porque, aunque parten del mismo ADN, cada célula fabrica después su propia versión del ADN según lo que necesita». Localiza el fallo y corrígelo.
+
+## 4. Los aparatos y las tres funciones
+
+20. ● ¿A qué función vital pertenece el aparato reproductor?
+21. ● Nombra los aparatos que participan en la función de nutrición.
+22. ●● Una persona pasa un día entero haciendo senderismo bajo el sol y bebe muy poca agua. Explica qué aparatos de la nutrición se ven especialmente exigidos en esa situación y por qué.
+23. ●● Explica por qué decir «he cenado» no es lo mismo que decir «he conseguido que mis células reciban lo que necesitan», relacionándolo con la diferencia entre alimentación y nutrición.
+24. ●● ¿A qué función vital pertenecen los órganos de los sentidos? Justifica tu respuesta con lo que hacen.
+25. ●●● Un corredor está terminando una maratón. Describe, aparato por aparato, el camino que sigue el oxígeno que respira desde que entra por la nariz hasta que llega al músculo de su pierna y le permite obtener energía.
+26. ●●● Un buceador aguanta la respiración durante dos minutos bajo el agua. Explica qué les ocurre a sus células si el aparato respiratorio deja de aportar oxígeno, aunque el resto de aparatos de la nutrición sigan funcionando con normalidad.
+
+## Reto final
+
+27. ●●● Una enfermedad autoinmune destruye poco a poco el tejido nervioso de la médula espinal de un paciente. Combinando lo que sabes de niveles de organización y de tejidos, explica por qué ese daño afecta a todo un sistema y no solo a un punto aislado del cuerpo.
+28. ●●● Describe, para la acción de «subir corriendo un tramo de escaleras», qué aparatos intervienen, a qué función vital pertenece cada uno y en qué orden actúan, desde que el cerebro decide moverse hasta que el músculo de la pierna obtiene la energía necesaria.

@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — El origen de la vida y la astrobiología"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/12-origen-vida-astrobiologia.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/12-origen-vida-astrobiologia-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "2.2"
+    texto: "Contrastar la veracidad de la información sobre temas biológicos y geológicos o trabajos científicos, utilizando fuentes fiables y adoptando una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+casos, experimentos y ejemplos de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-origen-vida-astrobiologia-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. El problema del origen de la vida
+
+1. ● Nombra las tres explicaciones que se dieron antiguamente al problema del origen de la vida, hoy abandonadas por la ciencia.
+2. ● ¿Qué requisito debe cumplir hoy cualquier paso de una hipótesis científica sobre el origen de la vida?
+3. ●● Un compañero defiende que, como la panspermia sigue mencionándose en algunos documentales, debe ser una explicación tan válida como cualquier otra sobre el origen de la vida en la Tierra. Explica por qué esta idea es incompleta.
+4. ●●● Un experimento del siglo XIX demostró que, en un recipiente sellado y esterilizado, no aparecen microorganismos por generación espontánea, aunque se deje pasar mucho tiempo. Explica qué tipo de explicación histórica queda desmentida por este resultado y por qué ese experimento sí se considera científico.
+
+## 2. De la química a la primera célula
+
+5. ● Enumera, en el orden correcto, las tres etapas por las que pasaría la materia hasta llegar a formar una célula, según la explicación actualmente aceptada.
+6. ● Cita dos fuentes de energía que se manejan como posibles desencadenantes de las primeras reacciones químicas en la Tierra primitiva.
+7. ●● Un laboratorio recrea una atmósfera con los gases que se supone que tenía la Tierra hace miles de millones de años y le aplica calor volcánico simulado durante varias semanas, obteniendo azúcares sencillos. Sitúa este resultado dentro de la secuencia de tres pasos y explica qué paso queda respaldado.
+8. ●●● Un equipo de investigación logra, en un experimento de laboratorio, que un conjunto de biomoléculas se agrupe dentro de una membrana artificial y mantenga esa estructura de forma estable durante varios días, aunque sin capacidad de replicarse todavía. Valora hasta qué punto ese resultado se acerca al tercer paso de la secuencia y qué le faltaría para completarlo del todo.
+
+## 3. Ciencia y pseudociencia: distinguir una hipótesis de un bulo
+
+9. ● Cita dos de los cuatro rasgos que distinguen una explicación científica de una pseudociencia.
+10. ● ¿Por qué el hecho de que una idea use vocabulario técnico no es suficiente para considerarla científica?
+11. ●● Una página web afirma tener la explicación definitiva sobre el origen de la vida, no menciona ningún experimento, no ha sido revisada por ninguna institución científica y no cambia su contenido pase lo que pase, incluso cuando se le señalan errores. Valora esta información aplicando los rasgos vistos en este apartado.
+12. ●●● Un divulgador publica un vídeo muy popular en el que mezcla datos reales sobre el experimento de Miller y Urey con afirmaciones no comprobadas sobre supuestos mensajes ocultos en el ADN. Explica por qué mezclar información verificada con afirmaciones sin base hace que el conjunto del vídeo merezca una actitud crítica, y no solo la parte falsa.
+
+## 4. La astrobiología: buscar vida en otros mundos
+
+13. ● Define con tus palabras qué estudia la astrobiología.
+14. ● Cita tres disciplinas distintas que colaboran en la investigación astrobiológica.
+15. ●● Una misión robótica que explora directamente el suelo de un satélite helado de Júpiter y un telescopio que analiza a distancia la luz de la atmósfera de un exoplaneta representan dos estrategias distintas de búsqueda de vida. Identifica cuál es cuál y explica la diferencia principal entre ambas.
+16. ●●● Un telescopio detecta en la atmósfera de un planeta lejano una combinación inusual de gases que, en la Tierra, solo se produce por procesos industriales humanos. Redacta una conclusión prudente sobre qué se podría afirmar y qué no, aplicando el mismo rigor visto en el apartado anterior sobre ciencia y pseudociencia.
+
+## 5. La ciencia como tarea colectiva
+
+17. ● Pon un ejemplo, citado en el tema, de una investigación que requirió la colaboración de varias personas o disciplinas.
+18. ●● Explica por qué decir que «las hipótesis actuales sobre el origen de la vida son definitivas» contradice la propia forma en que avanza el conocimiento científico.
+19. ●●● Un gran proyecto internacional para analizar muestras traídas de Marte reúne a geólogos, químicos, biólogos e ingenieros de varios países durante más de una década. Explica, con tus propias palabras, por qué un proyecto así sería inviable si dependiera del trabajo de una sola persona o de un único campo científico.
+
+## 6. Un planeta frágil: cerrar el curso
+
+20. ● Cita dos cambios provocados por la actividad humana que puedan poner en peligro el equilibrio actual de la Tierra, distintos de los mencionados en el apunte.
+21. ●● Argumenta, con tus propias palabras, por qué conviene hablar de la habitabilidad de un planeta como algo que se puede perder, y no como una propiedad fija adquirida para siempre.
+22. ●●● En un texto breve (5-6 líneas), relaciona lo excepcional que resulta que todas las condiciones necesarias para la vida coincidan en un mismo planeta con un hábito cotidiano concreto, tuyo o de tu entorno, que ayude a proteger alguna de esas condiciones.
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 3: un artículo divulgativo afirma que un nuevo experimento de laboratorio «ha creado vida artificial de la nada», basándose en que se logró que unas biomoléculas formaran una estructura con membrana. Evalúa esta afirmación aplicando tanto la secuencia de pasos del apartado 2 como los rasgos de una explicación científica rigurosa del apartado 3, y redacta una versión más precisa y prudente de lo que ese resultado realmente demostraría.
+24. ●●● Une lo aprendido en los apartados 4 y 5: explica por qué la búsqueda de biofirmas en un exoplaneta lejano es, a la vez, un buen ejemplo de investigación interdisciplinar (apartado 5) y una tarea que exige un rigor científico especialmente alto (apartado 3), teniendo en cuenta que no es posible visitar físicamente ese planeta para comprobar los resultados de forma directa.

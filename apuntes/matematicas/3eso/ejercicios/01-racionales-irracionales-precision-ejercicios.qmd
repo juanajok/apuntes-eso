@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Números racionales e irracionales: notación científica y precisión"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/01-racionales-irracionales-precision.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/01-racionales-irracionales-precision-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar los enunciados de problemas matemáticos con variedad de datos y preguntas encadenadas, organizando y estableciendo las relaciones entre los datos dados y aquellos que se deben obtener, categorizando y comprendiendo las diferentes preguntas formuladas y estableciendo una secuencia adecuada para la resolución completa del problema."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema y expresarla de forma adecuada al contexto, empleando las unidades y la forma de escribir el resultado más conveniente."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático apropiado, utilizando diferentes medios, incluidos los digitales, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-racionales-irracionales-precision-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. De los racionales a los irracionales
+
+1. ● Clasifica en racional o irracional: $7$; $-\frac{2}{9}$; $\sqrt{49}$; $\sqrt{11}$.
+2. ● Clasifica: $0{,}75$; $0{,}1\widehat{8}$; $\pi$; $\sqrt{3}$.
+3. ●● Justifica, sin usar la calculadora, si $\sqrt{49}$ es racional y si $\sqrt{50}$ también lo es.
+4. ●● Investiga qué es la constante de Champernowne ($0{,}1234567891011\ldots$) y argumenta por qué no admite fracción generatriz.
+
+## 2. Intervalos numéricos
+
+5. ● El conjunto de números comprendidos entre $-4$ y $2$, con los dos extremos incluidos, se expresa como un intervalo: escríbelo con la notación adecuada.
+6. ● Escribe con desigualdades el intervalo $(-5,3]$.
+7. ●● Representa en la recta real el intervalo $[-2,4)$.
+8. ●● Decide si el número $-3$ forma parte del intervalo $(-3,5)$ y, después, si forma parte de $[-3,5)$. Explica la diferencia.
+
+## 3. La fracción generatriz
+
+9. ● Halla la fracción generatriz de $0{,}\widehat{8}$ (periódico puro).
+10. ● Halla la fracción generatriz de $0{,}64$ (decimal exacto).
+11. ●● Halla la fracción generatriz de $0{,}\widehat{18}$ (periódico puro, dos cifras).
+12. ●● Halla la fracción generatriz de $0{,}5\widehat{1}$ (periódico mixto).
+13. ●●● Divide $23$ entre $45$ con la calculadora y confirma que el resultado es $0{,}5\widehat{1}$. A partir de tu propia experiencia con los ejercicios anteriores, argumenta por qué multiplicar por potencias de 10 y restar siempre cancela el periodo, sea cual sea el número de cifras periódicas.
+
+## 4. Cifras significativas
+
+14. ● ¿Cuántas cifras significativas tiene $480$?
+15. ● ¿Cuántas cifras significativas tiene $0{,}00093$?
+16. ●● ¿Cuántas cifras significativas tiene $7{,}00 \times 10^3$?
+17. ●● $50\,000$ tiene, escrito así, un número de cifras significativas ambiguo. Reescríbelo en notación científica dejando claras sus 4 cifras significativas.
+
+## 5. Errores de redondeo: absoluto y relativo
+
+18. ● Un valor real es 60 y se aproxima a 59,7. Calcula el error absoluto.
+19. ● Con los datos del ejercicio anterior, obtén el error relativo, expresado tanto en tanto por uno como en tanto por ciento.
+20. ●● Una habitación mide en realidad 4,20 m de largo, pero al medirla sale 4,15 m. ¿A cuánto ascienden el error absoluto y el error relativo de esa medición?
+21. ●● Una regla de 20 cm y una valla de 2000 cm se miden ambas con un error absoluto de 1 cm. ¿En cuál de las dos mediciones pesa más ese error, en términos relativos?
+
+## Reto final
+
+22. ●●● Une lo aprendido en los apartados 1 y 3: clasifica $0{,}\widehat{45}$ en racional o irracional y, si es racional, halla su fracción generatriz.
+23. ●●● Une lo aprendido en los apartados 3 y 5: la fracción generatriz de $0{,}\widehat{5}$ es $\frac{5}{9}$. Si se aproxima ese valor por $0{,}56$, calcula el error absoluto y el error relativo cometidos.
+24. ●●● Une lo aprendido en los apartados 2 y 4: escribe con notación de intervalo el conjunto de números entre 100 y 1000, con el 100 incluido y el 1000 excluido, y di cuántas cifras significativas tendría el extremo 100 si se escribiera como $1{,}00 \times 10^2$.
+25. ●●● Une lo aprendido en los apartados 1 y 4: ¿tiene sentido preguntarse cuántas cifras significativas tiene $\sqrt{2}$? Razona tu respuesta pensando en qué son las cifras significativas y qué es un número irracional.

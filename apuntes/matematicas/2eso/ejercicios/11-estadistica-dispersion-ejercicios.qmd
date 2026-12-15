@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Estadística: tablas, gráficos y dispersión"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/11-estadistica-dispersion.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/11-estadistica-dispersion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar y analizar detenidamente enunciados de problemas matemáticos de diversa índole organizando los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema, su aplicación en situaciones de la vida cotidiana, y su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`11-estadistica-dispersion-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Tablas de frecuencias completas
+
+1. ● Datos: 1, 1, 2, 3, 3, 3, 4, 4. Elabora la tabla de frecuencias absolutas y relativas.
+2. ● Retoma los datos del ejercicio anterior y añade la columna de frecuencias acumuladas.
+3. ●● Las edades de nueve amigos son 12, 13, 13, 13, 14, 14, 15, 16, 16. ¿Qué proporción del grupo tiene 14 años o menos?
+4. ●● ¿En qué se diferencian, con tus propias palabras, la frecuencia acumulada y la frecuencia relativa acumulada?
+
+## 2. Gráficos: barras, sectores y polígono de frecuencias
+
+5. ● Una frecuencia relativa vale 0,2. ¿Qué ángulo de sector le corresponde en un diagrama circular?
+6. ● En un diagrama de sectores, ¿qué ángulo ocupa una categoría con $h_i=0{,}6$?
+7. ●● En el reparto de gustos musicales de una clase, el pop representa $h_i=0{,}45$. ¿Qué ángulo abarca su sector?
+8. ●● ¿Qué tipo de gráfico usarías para mostrar la evolución del número de goles marcados por un equipo a lo largo de 10 jornadas: barras, sectores o polígono de frecuencias? Justifica tu elección.
+
+## 3. Medidas de centralización: media, mediana y moda
+
+9. ● Datos: 2, 3, 3, 5, 7, 7, 7, 9. Halla la media, la mediana y la moda.
+10. ● Datos: 1, 4, 6, 9, 12. Halla la mediana.
+11. ●● Un grupo de datos es 2, 3, 4, 5, 60. Calcula su media y su mediana, y razona cuál de las dos describe mejor la situación típica del grupo.
+12. ●● Sustituye el 60 del ejercicio anterior por 6 000 y recalcula la media y la mediana. ¿Cuál de las dos apenas se altera, y por qué crees que ocurre eso?
+
+## 4. Medidas de dispersión: rango y desviación típica
+
+13. ● Calcula el rango de: 4, 8, 11, 15, 25.
+14. ● Datos: 2, 4, 6, 8. Halla la media y la desviación típica.
+15. ●● Datos: 7, 7, 7, 7. Halla la media y la desviación típica. ¿Qué te indica que la desviación típica salga 0?
+16. ●● Dos grupos comparten media (10). El grupo M tiene $\sigma=0{,}8$ y el grupo N tiene $\sigma=4$. ¿Cuál de los dos está menos disperso?
+
+## 5. Comparar dos conjuntos de datos
+
+17. ● Dos grupos tienen media 12. El grupo G tiene rango 3 y el grupo H tiene rango 10. ¿Cuál es más homogéneo?
+18. ●● Grupo I: 6, 7, 8, 9, 10. Grupo J: 1, 4, 8, 12, 15. Obtén la media y el rango de cada grupo y comenta qué diferencia observas entre ambos.
+19. ●● Con los datos del ejercicio anterior, calcula la desviación típica de los dos grupos y confirma lo que ya indicaba el rango.
+20. ●●● Explica por qué, al comparar los tiempos de dos corredores en varias carreras, no basta con decir que tienen el mismo tiempo medio. ¿Qué aporta la desviación típica que la media no aporta?
+
+## Reto final
+
+21. ●●● Une lo aprendido en los apartados 1 y 3: con los datos 4, 4, 5, 6, 6, 6, 7, 9, construye la tabla de frecuencias absolutas y, a partir de ella, calcula la media, la mediana y la moda del conjunto.
+22. ●●● Une lo aprendido en los apartados 3 y 4: para el conjunto 3, 5, 5, 7, 10, calcula la media, la mediana, el rango y la desviación típica.
+23. ●●● Une lo aprendido en los apartados 2 y 5: el aula X reparte sus aficiones en dos categorías con frecuencias relativas 0,25 y 0,75; el aula Y las reparte al 0,5 y 0,5. Calcula el ángulo de sector de cada categoría en las dos aulas y decide cuál de ellas tiene un reparto más equilibrado.
+24. ●●● Une lo aprendido en los apartados 1 y 4: con los datos 2, 2, 3, 4, 4, 4, 5, halla la frecuencia relativa de cada valor y, con esos mismos datos originales, calcula el rango y la desviación típica.
+25. ●●● Une lo aprendido en los apartados 1 y 2: tres categorías de una encuesta tienen frecuencias relativas 0,1, 0,3 y 0,6. Calcula el ángulo de sector de cada una y comprueba que los tres ángulos suman 360°.

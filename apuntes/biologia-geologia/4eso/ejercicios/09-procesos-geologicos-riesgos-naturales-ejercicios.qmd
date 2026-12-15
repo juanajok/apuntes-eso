@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Procesos geológicos y riesgos naturales"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/09-procesos-geologicos-riesgos-naturales.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/09-procesos-geologicos-riesgos-naturales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "5.1"
+    texto: "Identificar los posibles riesgos naturales potenciados por determinadas acciones humanas sobre una zona geográfica, teniendo en cuenta sus características litológicas, relieve, vegetación y factores socioeconómicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+pueblos, terremotos y erupciones de este cuaderno son ficticios o distintos
+de los casos resueltos en el apunte (Lorca, Cumbre Vieja, El Hierro), así que
+tendrás que aplicar tú mismo el razonamiento. Las soluciones desarrolladas
+están en un fichero aparte:
+`09-procesos-geologicos-riesgos-naturales-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Peligro no es lo mismo que desastre
+
+1. ● Escribe la fórmula que relaciona el riesgo geológico con sus tres factores.
+2. ● Explica con un ejemplo propio (no el de los pueblos A y B del apunte) qué significa que dos lugares tengan la misma peligrosidad pero distinta vulnerabilidad.
+3. ●● Una avalancha de nieve muy potente se produce cada invierno en una ladera situada a 40 km de cualquier núcleo habitado. Ningún senderista transita esa zona en invierno. Calcula, razonando sobre la fórmula, qué le ocurre al riesgo en este caso y por qué.
+4. ●● Un pueblo de pescadores, situado justo al borde de un acantilado inestable, decide construir un rompeolas y un sistema de vigilancia del talud, pero no cambia el tipo de vivienda ni forma a la población. ¿Qué factor del riesgo se reduce con esta medida y cuál queda igual?
+5. ●●● Una ciudad de tamaño medio se construye junto a un río que históricamente se ha desbordado cada 25-30 años. Con el paso de las décadas, la ciudad crece, se pavimentan más calles y aumenta la población en la orilla. Explica qué le ocurre a cada uno de los tres factores del riesgo con ese crecimiento, aunque el río se comporte exactamente igual que siempre.
+6. ●●● Argumenta si esta frase es correcta o incorrecta: «Si un terremoto no causa ninguna víctima, es que no ha sido peligroso». Apóyate en los tres factores del riesgo para justificar tu respuesta.
+
+## 2. El riesgo sísmico
+
+7. ● ¿Qué nombre recibe el punto donde se origina la rotura de un terremoto, y qué nombre recibe el punto de la superficie situado justo encima?
+8. ● Indica qué escala se usa habitualmente para medir la magnitud y cuál para medir la intensidad de un terremoto.
+9. ●● Una misma sacudida sísmica es sentida con fuerza «muy fuerte, caen objetos» en un barrio construido sobre terreno de relleno blando, y solo como «leve, se notan vibraciones» en otro barrio de la misma ciudad situado sobre roca firme, a igual distancia del epicentro. Explica cómo es posible que un único terremoto produzca esas dos percepciones tan distintas.
+10. ●● Un edificio de los años sesenta, sin refuerzo antisísmico, y un edificio de nueva construcción, diseñado según la normativa vigente, reciben el mismo terremoto. Indica cuál de los dos tiene más probabilidades de sufrir daños graves y a qué factor del riesgo corresponde esa diferencia.
+11. ●●● Un país instala una red de sensores que detecta las primeras ondas sísmicas, más rápidas pero menos destructivas, y envía una alerta a los trenes y a los ascensores unos segundos antes de que lleguen las ondas más lentas y dañinas. Explica por qué este sistema no reduce la peligrosidad del terremoto y, sin embargo, sí reduce el riesgo real para la población.
+
+## 3. El riesgo volcánico
+
+12. ● Nombra dos tipos de señales que suelen detectarse antes de que un volcán entre en erupción.
+13. ● Indica qué tipo de erupción (efusiva o explosiva) corresponde a un magma muy viscoso y rico en gases.
+14. ●● Un volcán situado en una isla habitada comienza a registrar, durante varias semanas, pequeños temblores cada vez más frecuentes y una ligera elevación del terreno medida por GPS. Explica qué está indicando cada una de esas dos señales y qué decisión sería razonable tomar con esa información.
+15. ●●● Un volcán de magma muy fluido entra en erupción y expulsa coladas de lava que avanzan a poca velocidad durante semanas, dando tiempo de sobra para evacuar. Otro volcán, de magma muy viscoso, entra en erupción sin apenas aviso previo y genera una explosión y una columna de ceniza en minutos. Compara el riesgo de ambos casos suponiendo que las dos zonas tienen la misma exposición y vulnerabilidad, y explica en cuál sería más difícil reducir el riesgo actuando a tiempo.
+
+## 4. Riesgos geológicos externos
+
+16. ● Cita dos riesgos geológicos externos distintos de las inundaciones.
+17. ●● Una urbanización se construye en el cauce seco de un antiguo barranco que solo lleva agua unos pocos días al año, en episodios de lluvia muy intensa. Explica qué riesgo se corre y por qué elegir ese emplazamiento resulta más peligroso de lo que parece a simple vista la mayor parte del año.
+18. ●●● Una empresa de construcción corta el pie de una ladera boscosa para abrir una carretera de montaña, dejando un talud vertical sin ningún tipo de refuerzo. Relaciona esta acción humana con el riesgo geológico externo que más probablemente aumentará, y explica el mecanismo físico por el que ese corte favorece el proceso.
+
+## 5. Qué agrava un riesgo: litología, relieve, vegetación y factores socioeconómicos
+
+19. ● Enumera las cuatro características que hay que valorar, en conjunto, para estimar el nivel de riesgo de una zona.
+20. ●● Una urbanización se construye sobre roca granítica compacta y poco fracturada, en terreno llano, con una masa forestal densa alrededor, y con viviendas que cumplen toda la normativa y una comunidad de vecinos con recursos suficientes para el mantenimiento. Valora, característica por característica, si cada una agrava o reduce el riesgo.
+21. ●● Explica por qué dos taludes de idéntica inclinación y compuestos por el mismo tipo de roca pueden presentar un riesgo de deslizamiento muy diferente si uno conserva su cubierta de matorral y el otro ha quedado arrasado por un incendio reciente.
+22. ●●● Una comunidad rural, situada sobre un terreno de arcillas expansivas y en una zona de fuerte pendiente, recibe pocos ingresos y no puede permitirse reforzar sus viviendas ni contratar seguros. Valora el nivel de riesgo global de esta comunidad razonando cada una de las cuatro características por separado, y explica qué papel juega en concreto el factor socioeconómico en este caso, sin que cambie ni la roca ni el relieve.
+23. ●●● Propón, para el caso del ejercicio anterior, una medida de prevención distinta para cada una de las cuatro características (una que actúe sobre la litología o el relieve, otra sobre la vegetación y otra sobre el factor socioeconómico).
+
+## 6. Mapas de riesgo y prevención
+
+24. ● ¿Qué tipo de escala se usa habitualmente para representar el nivel de riesgo en un mapa de riesgos?
+25. ●● Un ayuntamiento recibe un mapa de riesgos que marca en rojo una parcela vacía donde un promotor quiere construir un polideportivo nuevo. A diferencia del caso planteado en el apunte, aquí no hay ninguna construcción previa. Explica qué decisión sería coherente con la función de un mapa de riesgos en este caso, y por qué es distinta de la que se plantea cuando la zona roja ya está construida.
+26. ●●● Un municipio dispone de un mapa de riesgos, pero decide autorizar la construcción de varias viviendas en una zona marcada en naranja (riesgo medio) porque el terreno es barato y hay mucha demanda. Años después, una riada afecta a esas viviendas. Analiza esta situación distinguiendo entre la existencia de la información (el mapa) y la decisión tomada con ella.
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 2 y 5: un mismo terremoto de magnitud 5,5 afecta a dos barrios de una misma ciudad. El barrio X está sobre roca firme, en terreno llano, con edificios que cumplen la normativa sismorresistente y una comunidad con recursos para el mantenimiento. El barrio Y está sobre un relleno de terreno blando, en una ladera, con edificios antiguos sin refuerzo y una población con pocos recursos. Predice en cuál de los dos barrios esperarías más daño y enumera, uno por uno, todos los factores (de los dos apartados) que apuntan en esa dirección.
+28. ●●● Une lo aprendido en los apartados 1, 3 y 6: un mapa de riesgos volcánicos marca en rojo una franja alrededor de un volcán activo donde vive una pequeña población agrícola con pocos recursos. Explica, usando la fórmula del riesgo, qué combinación de medidas (sobre la peligrosidad, la exposición o la vulnerabilidad) recomendarías priorizar, teniendo en cuenta que la peligrosidad del volcán no se puede reducir y que trasladar a toda la población de forma permanente no es una opción realista a corto plazo.

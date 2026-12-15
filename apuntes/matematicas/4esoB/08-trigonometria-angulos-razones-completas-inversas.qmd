@@ -1,0 +1,274 @@
+---
+title: "Trigonometría: ángulos, razones completas y funciones inversas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 8
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido de la medida"
+saberes_basicos: >
+  Medida de ángulos en el sistema sexagesimal y en radianes. Razones
+  trigonométricas completas y funciones trigonométricas inversas: seno,
+  coseno, tangente, secante, cosecante, cotangente, arcoseno, arcocoseno y
+  arcotangente. Relaciones trigonométricas de un ángulo cualquiera:
+  comprensión y reducción al estudio de un ángulo agudo.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+    donde: "Apartado 1: elegir el sistema de medida de ángulos (sexagesimal o radianes) y configurar la calculadora en el modo adecuado según el contexto del problema."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+    donde: "Apartado 2: investigar, a partir de la circunferencia trigonométrica, la conjetura sobre el signo de seno, coseno y tangente en cada uno de los cuatro cuadrantes."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 3: explicar con terminología apropiada (arcoseno, ángulo de referencia, cuadrante) el razonamiento seguido para hallar todos los ángulos que cumplen una razón trigonométrica dada."
+objetivos:
+  - "Convertir medidas de ángulos entre el sistema sexagesimal y los radianes, eligiendo el sistema adecuado según el contexto"
+  - "Calcular las razones trigonométricas completas (seno, coseno, tangente, secante, cosecante, cotangente) de un ángulo cualquiera, determinando su signo según el cuadrante"
+  - "Utilizar las funciones trigonométricas inversas (arcoseno, arcocoseno, arcotangente) para hallar todos los ángulos de un intervalo que cumplen una razón trigonométrica dada"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/08_Trigonometria.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la medida de ángulos en radianes (apartado 1), las razones trigonométricas de un ángulo cualquiera y la reducción al primer cuadrante (apartado 3.1 a 3.3 de la fuente) en 4º ESO B. Se comprobó que las razones trigonométricas de un ángulo agudo (seno, coseno, tangente) y la ecuación fundamental ya se cubrieron en 3º de ESO y se repasaron en la opción A (no compartida por el alumnado de B), por lo que este apunte da por conocidas esas razones básicas y se centra en lo nuevo: la medida en radianes, las razones completas (incluidas secante, cosecante y cotangente) de un ángulo de cualquier cuadrante, y las funciones trigonométricas inversas para hallar todos los ángulos solución. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Convertir medidas de ángulos entre el sistema sexagesimal y los radianes, eligiendo el sistema adecuado según el contexto"
+    actividades: "Apartado 1 (Sexagesimal y radianes), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular las razones trigonométricas completas (seno, coseno, tangente, secante, cosecante, cotangente) de un ángulo cualquiera, determinando su signo según el cuadrante"
+    actividades: "Apartado 2 (Razones trigonométricas completas), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Utilizar las funciones trigonométricas inversas (arcoseno, arcocoseno, arcotangente) para hallar todos los ángulos de un intervalo que cumplen una razón trigonométrica dada"
+    actividades: "Apartado 3 (Funciones trigonométricas inversas), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+dua:
+  representacion: "La circunferencia trigonométrica se describe verbalmente cuadrante a cuadrante y se resume en una tabla de signos, para que quien no pueda visualizar bien el dibujo disponga igualmente de la información en forma de tabla."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 plantea encontrar «todos» los ángulos solución, no solo uno, conectando con la idea de que un problema puede tener más de una respuesta correcta y hay que buscarlas todas de forma sistemática."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | B · Medida y geometría |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Razones trigonométricas (seno, coseno, tangente) de un ángulo agudo y ecuación fundamental $\sin^2\alpha+\cos^2\alpha=1$ (3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Convertir** medidas de ángulos entre grados sexagesimales y radianes.
+2. **Calcular** las razones trigonométricas completas de un ángulo cualquiera.
+3. **Hallar**, con las funciones inversas, todos los ángulos que cumplen una razón dada.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $\sin30^{\circ}$, $\cos30^{\circ}$ y $\tan30^{\circ}$ (valores memorizados en 3º ESO).
+2. Si $\sin\alpha=0{,}6$, usa la ecuación fundamental $\sin^2\alpha+\cos^2\alpha=1$ para calcular $\cos\alpha$ (con $\alpha$ agudo).
+3. Calcula el perímetro de una circunferencia de radio 1.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\sin30^{\circ}=0{,}5$; $\cos30^{\circ}\approx0{,}866$; $\tan30^{\circ}\approx0{,}577$.
+2. $\cos^2\alpha=1-0{,}36=0{,}64 \Rightarrow \cos\alpha=\sqrt{0{,}64}=0{,}8$ (positivo, porque $\alpha$ es agudo).
+3. $2\pi\cdot1=2\pi\approx6{,}283$.
+
+Este tema amplía las razones trigonométricas que ya conoces (válidas solo
+para ángulos agudos, entre $0^{\circ}$ y $90^{\circ}$) a ángulos
+cualesquiera, y añade una nueva forma de medirlos: los radianes.
+:::
+
+## Más allá del triángulo rectángulo
+
+Hasta ahora, el seno, el coseno y la tangente solo tenían sentido para un
+ángulo agudo dentro de un triángulo rectángulo. Pero, ¿qué significa
+$\sin150^{\circ}$ o $\cos(-30^{\circ})$? En este tema verás que las razones
+trigonométricas se pueden definir para **cualquier ángulo**, usando una
+circunferencia en vez de un triángulo, y que existe un segundo sistema para
+medir ángulos —el radián— imprescindible en cursos posteriores.
+
+## 1. Sistema sexagesimal y radianes
+
+::: {.callout-note title="Vocabulario"}
+El **sistema sexagesimal** mide ángulos en grados, minutos y segundos. El
+**radián** mide un ángulo por la longitud de arco que abarca en una
+circunferencia de radio 1: una vuelta completa ($360^{\circ}$) mide $2\pi$
+radianes. Para convertir:
+
+$$\text{radianes}=\text{grados}\cdot\frac{\pi}{180} \qquad \text{grados}=\text{radianes}\cdot\frac{180}{\pi}$$
+:::
+
+### Ejemplo resuelto
+
+*Convierte $150^{\circ}$ a radianes, y $2$ radianes a grados sexagesimales.*
+
+$$150^{\circ}\cdot\frac{\pi}{180}=\frac{150\pi}{180}=\frac{5\pi}{6}\text{ rad}\approx2{,}618\text{ rad}$$
+
+$$2\text{ rad}\cdot\frac{180}{\pi}=\frac{360}{\pi}\approx114{,}6^{\circ}$$
+
+::: {.callout-tip title="Recuerda"}
+La calculadora tiene un modo de ángulos en grados (DEG) y otro en radianes
+(RAD). Antes de calcular una razón trigonométrica, comprueba en qué modo
+está: el mismo cálculo da resultados distintos en cada modo.
+:::
+
+### Ejercicios
+
+1. ● Convierte a radianes: $45^{\circ}$, $90^{\circ}$, $270^{\circ}$.
+2. ● Convierte a grados sexagesimales: $\dfrac{\pi}{3}$ rad, $\dfrac{5\pi}{4}$ rad.
+3. ●● Un ángulo mide $2{,}5$ radianes. Exprésalo en grados sexagesimales (redondea a décimas).
+4. ●●● Explica qué error se comete al calcular $\sin(30)$ con la calculadora en modo radianes en vez de en modo grados.
+
+### Ejemplo a medias
+
+*Convierte $210^{\circ}$ a radianes.*
+
+$$210^{\circ}\cdot\frac{\pi}{180}=\frac{210}{180}\pi=\frac{\underline{\phantom{7}}}{6}\pi\text{ rad}$$
+
+## 2. Razones trigonométricas completas
+
+::: {.callout-note title="Vocabulario"}
+En la **circunferencia trigonométrica** (radio 1, centro en el origen), un
+ángulo $\alpha$ medido desde el eje X en sentido antihorario determina un
+punto de coordenadas $(\cos\alpha,\sin\alpha)$. Los cuatro **cuadrantes**
+determinan el signo de las razones:
+
+| Cuadrante | Ángulos | $\sin$ | $\cos$ | $\tan$ |
+|---|---|---|---|---|
+| I | $0^{\circ}$ a $90^{\circ}$ | + | + | + |
+| II | $90^{\circ}$ a $180^{\circ}$ | + | − | − |
+| III | $180^{\circ}$ a $270^{\circ}$ | − | − | + |
+| IV | $270^{\circ}$ a $360^{\circ}$ | − | + | − |
+
+Además, se definen tres razones inversas: $\sec\alpha=\dfrac{1}{\cos\alpha}$,
+$\csc\alpha=\dfrac{1}{\sin\alpha}$, $\cot\alpha=\dfrac{1}{\tan\alpha}$.
+:::
+
+![El punto P se mueve por la circunferencia; sus coordenadas son, por definición, el coseno y el seno del ángulo.](figuras/circunferencia-trigonometrica.svg){#fig-circunferencia-trigonometrica fig-alt="Una circunferencia de radio 1 centrada en el origen, con los ejes X e Y dividiéndola en cuatro cuadrantes rotulados I, II, III y IV, cada uno con el signo de seno y coseno en esa zona. Un ángulo de 150° se marca con un pequeño arco dorado desde el eje X positivo hasta un punto P en el segundo cuadrante, de coordenadas (cos α, sen α). Una línea de puntos azul vertical baja de P al eje X mostrando que cos 150° es negativo, y una línea de puntos teja horizontal va de P al eje Y mostrando que sen 150° es positivo."}
+
+### Ejemplo resuelto
+
+*Calcula $\sin150^{\circ}$, $\cos150^{\circ}$ y $\tan150^{\circ}$.*
+
+$150^{\circ}$ está en el segundo cuadrante, así que $\sin$ es positivo y
+$\cos$, $\tan$ son negativos. Reduzco al primer cuadrante con el **ángulo
+de referencia** $180^{\circ}-150^{\circ}=30^{\circ}$:
+
+$$\sin150^{\circ}=\sin30^{\circ}=0{,}5 \qquad \cos150^{\circ}=-\cos30^{\circ}\approx-0{,}866 \qquad \tan150^{\circ}=-\tan30^{\circ}\approx-0{,}577$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Calcular el ángulo de referencia sin tener en cuenta el cuadrante, y
+olvidar el signo negativo que corresponde a algunas razones en los
+cuadrantes II, III y IV.
+:::
+
+### Ejercicios
+
+1. ● Indica el cuadrante y el signo de $\sin$, $\cos$ y $\tan$ de $200^{\circ}$.
+2. ● Calcula $\sin315^{\circ}$, $\cos315^{\circ}$ y $\tan315^{\circ}$ reduciendo al primer cuadrante.
+3. ●● Calcula la secante, la cosecante y la cotangente de $60^{\circ}$.
+4. ●●● Sabiendo que $\cos\alpha=-0{,}6$ y que $\alpha$ está en el segundo cuadrante, calcula $\sin\alpha$ y $\tan\alpha$ con la ecuación fundamental.
+
+## 3. Funciones trigonométricas inversas
+
+::: {.callout-note title="Vocabulario"}
+El **arcoseno** ($\arcsin$), el **arcocoseno** ($\arccos$) y la
+**arcotangente** ($\arctan$) son las funciones inversas que dan el ángulo
+correspondiente a una razón trigonométrica. La calculadora devuelve un solo
+ángulo (el **valor principal**), pero **hay más de un ángulo** con la misma
+razón: hay que usar el cuadrante y la tabla de signos para encontrarlos
+todos dentro del intervalo pedido.
+:::
+
+### Ejemplo resuelto
+
+*Halla todos los ángulos entre $0^{\circ}$ y $360^{\circ}$ cuyo seno vale $0{,}5$.*
+
+Con la calculadora: $\arcsin(0{,}5)=30^{\circ}$ (ángulo del primer
+cuadrante). El seno es positivo en el primer y en el segundo cuadrante, así
+que hay otra solución con el mismo ángulo de referencia en el segundo
+cuadrante:
+
+$$180^{\circ}-30^{\circ}=150^{\circ}$$
+
+Las soluciones son $\alpha=30^{\circ}$ y $\alpha=150^{\circ}$.
+
+### Ejercicios
+
+1. ● Halla todos los ángulos entre $0^{\circ}$ y $360^{\circ}$ cuya tangente vale $1$ (la tangente es positiva en el primer y el tercer cuadrante).
+2. ● Halla todos los ángulos entre $0^{\circ}$ y $360^{\circ}$ cuyo coseno vale $-0{,}5$.
+3. ●● Halla todos los ángulos entre $0^{\circ}$ y $360^{\circ}$ cuyo seno vale $-0{,}707$ (aproximadamente $-\frac{\sqrt{2}}{2}$).
+4. ●●● Un ángulo agudo cumple $\tan\alpha=2{,}5$. Usa la calculadora para hallar $\alpha$ en grados (redondea a décimas) y comprueba el resultado calculando de nuevo $\tan\alpha$.
+
+## Resumen visual
+
+**Ángulos**: $\text{radianes}=\text{grados}\cdot\dfrac{\pi}{180}$, una vuelta completa mide $360^{\circ}=2\pi$ rad.
+
+**Razones completas**: el signo de $\sin$, $\cos$, $\tan$ depende del cuadrante; se calculan reduciendo al ángulo de referencia del primer cuadrante. $\sec=1/\cos$, $\csc=1/\sin$, $\cot=1/\tan$.
+
+**Funciones inversas**: la calculadora da un solo ángulo; hay que usar el cuadrante para encontrar todas las soluciones del intervalo pedido.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. $\text{radianes}=\text{grados}\cdot\pi/180$; una vuelta completa son $2\pi$ radianes.
+2. El signo de seno, coseno y tangente depende del cuadrante del ángulo.
+3. Toda razón de un ángulo cualquiera se reduce a la razón de un ángulo agudo (el ángulo de referencia).
+4. $\sec\alpha=1/\cos\alpha$, $\csc\alpha=1/\sin\alpha$, $\cot\alpha=1/\tan\alpha$.
+5. Las funciones inversas ($\arcsin$, $\arccos$, $\arctan$) dan un solo ángulo; hay que buscar los demás con la tabla de signos.
+:::
+
+## Autoevaluación
+
+1. Convierte $60^{\circ}$ a radianes.
+2. Convierte $\dfrac{3\pi}{2}$ rad a grados sexagesimales.
+3. Indica el cuadrante y el signo de $\sin$, $\cos$ y $\tan$ de $250^{\circ}$.
+4. Calcula $\sin(-30^{\circ})$ (un ángulo negativo se mide en sentido horario).
+5. Calcula la cotangente de $45^{\circ}$.
+6. Sabiendo que $\sin\alpha=0{,}8$ y que $\alpha$ está en el segundo cuadrante, calcula $\cos\alpha$.
+7. Halla todos los ángulos entre $0^{\circ}$ y $360^{\circ}$ cuyo coseno vale $0{,}5$.
+8. Halla todos los ángulos entre $0^{\circ}$ y $360^{\circ}$ cuya tangente vale $-1$.
+9. **Encuentra el error.** Un alumno calcula $\cos200^{\circ}$ y, como $200^{\circ}-180^{\circ}=20^{\circ}$, escribe $\cos200^{\circ}=\cos20^{\circ}$ sin cambiar el signo. ¿Qué falla?
+10. Explica con tus palabras por qué la ecuación $\sin\alpha=0{,}7$ tiene, en general, dos soluciones entre $0^{\circ}$ y $360^{\circ}$, y no una sola.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $60^{\circ}\cdot\dfrac{\pi}{180}=\dfrac{\pi}{3}\approx1{,}047$ rad.
+
+2. $\dfrac{3\pi}{2}\cdot\dfrac{180}{\pi}=3\cdot90^{\circ}=270^{\circ}$.
+
+3. $250^{\circ}$ está en el tercer cuadrante ($180^{\circ}$ a $270^{\circ}$): $\sin-$, $\cos-$, $\tan+$.
+
+4. $\sin(-30^{\circ})=-\sin30^{\circ}=-0{,}5$ ($-30^{\circ}$ equivale a $330^{\circ}$, en el cuarto cuadrante, donde el seno es negativo).
+
+5. $\cot45^{\circ}=\dfrac{1}{\tan45^{\circ}}=\dfrac{1}{1}=1$.
+
+6. $\cos^2\alpha=1-0{,}8^2=1-0{,}64=0{,}36 \Rightarrow \cos\alpha=\pm0{,}6$. En el segundo cuadrante el coseno es negativo: $\cos\alpha=-0{,}6$.
+
+7. $\arccos(0{,}5)=60^{\circ}$. El coseno es positivo en el primer y en el cuarto cuadrante: soluciones $60^{\circ}$ y $360^{\circ}-60^{\circ}=300^{\circ}$.
+
+8. $\arctan(-1)=-45^{\circ}$, es decir, $315^{\circ}$ (cuarto cuadrante, donde la tangente es negativa). La tangente también es negativa en el segundo cuadrante: $180^{\circ}-45^{\circ}=135^{\circ}$. Soluciones: $135^{\circ}$ y $315^{\circ}$.
+
+9. Le falta cambiar el signo del coseno. $200^{\circ}$ está en el tercer cuadrante, donde el coseno es negativo: $\cos200^{\circ}=-\cos20^{\circ}$, no $+\cos20^{\circ}$.
+
+10. Porque, salvo casos particulares (como $\sin\alpha=1$ o $\sin\alpha=-1$), cada valor del seno entre $-1$ y $1$ corresponde a dos ángulos distintos dentro de una vuelta completa: uno en el cuadrante donde ese valor es "de subida" y otro, con el mismo ángulo de referencia, en el cuadrante simétrico donde el seno tiene el mismo signo. La calculadora solo devuelve uno de los dos, así que hay que razonar el cuadrante para encontrar el otro.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Convertir entre grados y radianes | | | |
+| Calcular razones trigonométricas completas | | | |
+| Usar las funciones trigonométricas inversas | | | |
+:::
+
+## Para ampliar
+
+- **Circunferencia goniométrica interactiva — Proyecto Descartes (RED Descartes)** — Escena manipulable para visualizar el signo de las razones en cada cuadrante. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clasificación: Trigonometría** — Applets para explorar la circunferencia trigonométrica y las funciones inversas. <https://www.geogebra.org/m/trigonometria>

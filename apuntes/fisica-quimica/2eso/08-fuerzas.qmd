@@ -1,0 +1,500 @@
+---
+title: "Las fuerzas"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 8
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La interacción"
+saberes_basicos: >
+  Concepto de fuerza y sus efectos. Medida de fuerzas: el dinamómetro y el
+  newton. Fuerzas y deformaciones. Composición sencilla de fuerzas de la misma
+  dirección. Ley de la palanca. Las fuerzas en la naturaleza: gravitatoria,
+  eléctrica y magnética. Masa y peso.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Apartado 6: lo que la balanza del baño llama «peso» es en realidad masa, y aprender a decirlo bien es el objetivo del apartado."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Apartado 3: la tabla del muelle es un experimento real, y el ejercicio ●●● pide diseñar cómo calibrar un dinamómetro casero."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 3: los mismos datos del muelle en tabla y en gráfica, y la lectura de un valor intermedio en ella."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+    donde: "Apartado 3: el dinamómetro, cómo se lee y por qué tiene un límite que no conviene superar."
+objetivos:
+  - "Describir los dos efectos de una fuerza y representarla indicando módulo, dirección y sentido"
+  - "Medir una fuerza con un dinamómetro y expresarla en newtons"
+  - "Relacionar la fuerza aplicada a un muelle con su alargamiento a partir de una tabla o una gráfica"
+  - "Calcular la resultante de dos fuerzas de la misma dirección"
+  - "Aplicar la ley de la palanca para calcular una fuerza o una distancia"
+  - "Distinguir masa de peso y calcular el peso de un cuerpo en la Tierra"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/Fuerzas.pdf, 2-eso/FuerzasMasasCargas.pdf y 2-eso/Maquinas.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: mareaverde
+    documento: "cn/Temas_2/T7_2ESO_Fuerzas_y_aplicaciones_v1.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del orden de presentación y del tipo de aplicaciones cotidianas empleadas. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Describir los dos efectos de una fuerza y representarla indicando módulo, dirección y sentido"
+    actividades: "Apartado 1 (Qué es una fuerza), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Medir una fuerza con un dinamómetro y expresarla en newtons"
+    actividades: "Apartado 3 (Medir fuerzas: el dinamómetro), ejercicios de esa sección"
+    criterio: "2.2, 3.1, 3.2"
+  - objetivo: "Relacionar la fuerza aplicada a un muelle con su alargamiento a partir de una tabla o una gráfica"
+    actividades: "Apartado 3 (Medir fuerzas: el dinamómetro), ejercicios de esa sección"
+    criterio: "2.2, 3.1, 3.2"
+  - objetivo: "Calcular la resultante de dos fuerzas de la misma dirección"
+    actividades: "Apartado 4 (Sumar fuerzas), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Aplicar la ley de la palanca para calcular una fuerza o una distancia"
+    actividades: "Apartado 5 (La ley de la palanca), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir masa de peso y calcular el peso de un cuerpo en la Tierra"
+    actividades: "Apartado 6 (Masa y peso no son lo mismo), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La puerta y el pomo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La interacción |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Multiplicar y dividir con decimales; masa y su unidad (tema 1); leer una gráfica (tema 1); movimiento y velocidad (tema 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** los dos efectos de una fuerza y representarla con su módulo, dirección y sentido.
+2. **Medir** una fuerza con un dinamómetro y expresarla en newtons.
+3. **Relacionar** la fuerza sobre un muelle con su alargamiento usando una tabla o una gráfica.
+4. **Calcular** la resultante de dos fuerzas de la misma dirección.
+5. **Aplicar** la ley de la palanca para hallar una fuerza o una distancia.
+6. **Distinguir** masa de peso y calcular el peso de un cuerpo.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $600 \cdot 20 : 120$.
+2. Del tema 1: ¿cuál es la unidad de masa en el SI?
+3. Del tema 7: ¿qué es la velocidad y en qué se mide?
+4. Si tiras de una cuerda hacia la izquierda y otro tira hacia la derecha con la misma intensidad, ¿qué pasa?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $600 \cdot 20 = 12\,000$, y $12\,000 : 120 = 100$.
+2. El **kilogramo (kg)**.
+3. La distancia recorrida en cada unidad de tiempo; en m/s.
+4. No se mueve nada: las dos fuerzas se anulan.
+
+La 4 es la idea del apartado 4, y la 1 es exactamente la cuenta de la palanca.
+:::
+
+## La puerta y el pomo
+
+Empuja una puerta por el pomo, en el borde más alejado de las bisagras. Se abre
+sin esfuerzo.
+
+Ahora inténtalo empujando **junto a las bisagras**, con la misma mano y las
+mismas ganas. Cuesta muchísimo más, y probablemente no se mueva.
+
+Es la misma puerta y eres tú el que empuja las dos veces.
+
+**¿Por qué el sitio donde empujas cambia tanto el resultado?**
+
+Ese detalle —que una fuerza no es solo un número, sino un número **aplicado en un
+sitio y en una dirección**— es lo que hace que existan las palancas, y con ellas
+las tijeras, los alicates y los remos.
+
+## 1. Qué es una fuerza
+
+Una **fuerza** es toda acción capaz de producir uno de estos dos efectos, o los
+dos a la vez:
+
+- **Deformar** un cuerpo: cambiar su forma o su tamaño. Al apretar una esponja o
+  estirar una goma.
+- **Cambiar su movimiento**: ponerlo en marcha, frenarlo o desviarlo. Al chutar
+  un balón parado o al pararlo con el pie.
+
+Las fuerzas no se ven. Lo que se ve son **sus efectos**, y de ahí deducimos que
+hay una fuerza actuando.
+
+::: {.callout-note title="Vocabulario"}
+- **Fuerza**: acción que deforma un cuerpo o cambia su movimiento.
+- **Newton (N)**: unidad de fuerza en el Sistema Internacional. Va con mayúscula porque viene de un apellido.
+- **Dinamómetro**: instrumento para medir fuerzas.
+:::
+
+### 1.1 Una fuerza necesita tres datos
+
+Decir "he empujado con 20 N" no basta para saber qué va a pasar. Hacen falta tres
+cosas:
+
+| Dato | Qué indica | Ejemplo |
+|---|---|---|
+| **Módulo** | Cuánto vale, con su unidad | 20 N |
+| **Dirección** | La recta a lo largo de la cual actúa | Horizontal |
+| **Sentido** | Hacia dónde, dentro de esa recta | Hacia la derecha |
+
+Por eso las fuerzas se dibujan con **flechas**: la longitud de la flecha es el
+módulo, la recta que sigue es la dirección y la punta marca el sentido.
+
+Dos fuerzas de 20 N pueden dar resultados opuestos según su sentido, y eso es
+exactamente lo que verás en el apartado 4.
+
+### Ejemplo resuelto
+
+*Un futbolista para un balón que venía hacia él y lo devuelve. ¿Qué efectos ha
+producido su fuerza?*
+
+Los dos a la vez:
+
+- **Cambio de movimiento**: el balón venía en un sentido y sale en el contrario.
+- **Deformación**: durante el instante del contacto el balón se aplasta contra la
+  bota. Se ve en las fotos a cámara lenta.
+
+### Ejercicios
+
+1. ● Nombra los dos efectos que puede producir una fuerza.
+2. ● ¿Cuál es la unidad de fuerza en el SI? ¿Cómo se escribe su símbolo?
+3. ●● Di qué efecto predomina: estirar una goma, empujar un carrito parado, apretar plastilina, frenar en bicicleta.
+4. ●●● ¿Puede haber una fuerza actuando sobre un cuerpo sin que este se mueva ni se deforme a simple vista? Piensa en un libro sobre la mesa.
+
+## 2. Las fuerzas de la naturaleza
+
+Todas las fuerzas que vas a ver este curso son de uno de estos tres tipos:
+
+| Fuerza | Actúa entre… | Se nota en… |
+|---|---|---|
+| **Gravitatoria** | Cuerpos con masa | Todo lo que cae; la Luna girando |
+| **Eléctrica** | Cuerpos con carga | Un globo frotado que atrae papelitos |
+| **Magnética** | Imanes y algunos metales | Un imán en la nevera |
+
+Hay una diferencia importante entre la primera y las otras dos: la fuerza
+gravitatoria **siempre atrae**, nunca repele. Las eléctricas y las magnéticas
+pueden atraer o repeler según los signos o los polos.
+
+Y otra: las tres actúan **a distancia**, sin necesidad de tocarse. La Luna no
+está enganchada a la Tierra con nada, y sin embargo no se va.
+
+### Ejercicios
+
+1. ● ¿Qué tipo de fuerza hace que una manzana caiga del árbol?
+2. ●● ¿Qué fuerza puede atraer y repeler: la gravitatoria o la magnética?
+3. ●● Un globo frotado con el pelo atrae trocitos de papel. ¿Qué fuerza actúa?
+4. ●●● ¿Por qué no notamos la atracción gravitatoria entre dos personas, si las dos tienen masa?
+
+## 3. Medir fuerzas: el dinamómetro
+
+Un **dinamómetro** es, por dentro, un muelle metido en un tubo con una escala. Se
+cuelga la fuerza que se quiere medir y se lee cuánto se ha estirado.
+
+Funciona porque los muelles cumplen una regla muy cómoda: **el alargamiento es
+proporcional a la fuerza aplicada**. Al doble de fuerza, doble de alargamiento.
+
+Compruébalo con estos datos de un muelle de laboratorio:
+
+| Fuerza (N) | 0 | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|---|
+| **Alargamiento (cm)** | 0 | 4 | 8 | 12 | 16 |
+
+Cada 2 N estiran 4 cm, siempre lo mismo. Si llevas estos puntos a una gráfica
+—fuerza en el eje X, alargamiento en el eje Y— sale una **recta que pasa por el
+origen**, igual que en el ejemplo del muelle del tema 1.
+
+### Ejemplo resuelto
+
+*Con el muelle de la tabla, ¿cuánto se estirará al colgar 5 N?*
+
+5 N está entre 4 y 6, así que el alargamiento estará entre 8 y 12 cm. Como la
+relación es proporcional, basta con una regla de tres:
+
+$$\text{alargamiento} = \frac{5\ \text{N}}{2\ \text{N}} \cdot 4\ \text{cm} = 10\ \text{cm}$$
+
+Y ese es el valor que aparecería en la escala del dinamómetro.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Suponer que la proporción se mantiene siempre, por mucha fuerza que apliques.
+
+**No es así.** Todo muelle tiene un **límite**. Si lo superas, el muelle se
+deforma para siempre y ya no vuelve a su longitud original: se ha pasado de la
+zona en la que la regla vale.
+
+Por eso cada dinamómetro lleva escrito su fondo de escala. Colgar 50 N de un
+dinamómetro de 10 N lo estropea y además da una medida falsa.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué mide un dinamómetro? ¿En qué unidad?
+2. ●● Con el muelle de la tabla, ¿cuánto se estira con 3 N?
+3. ●● Un muelle se estira 6 cm con 3 N. ¿Cuánto se estiraría con 7 N?
+4. ●● ¿Por qué la gráfica fuerza-alargamiento pasa por el punto (0, 0)?
+5. ●●● Diseña cómo fabricar y calibrar un dinamómetro casero con una goma elástica. Di qué usarías como fuerzas conocidas.
+
+## 4. Sumar fuerzas
+
+Sobre un mismo cuerpo suelen actuar varias fuerzas a la vez. El efecto de todas
+ellas juntas equivale al de una sola, la **resultante**.
+
+Cuando las fuerzas tienen la **misma dirección**, hallarla es sumar o restar:
+
+- **Mismo sentido** → se **suman**, y la resultante va en ese sentido.
+  $$F_R = F_1 + F_2$$
+- **Sentidos contrarios** → se **restan**, y la resultante va en el sentido de la
+  mayor.
+  $$F_R = F_1 - F_2$$
+
+Si las dos son iguales y de sentidos contrarios, la resultante es **cero**: el
+cuerpo se queda como estaba. Eso es lo que pasa en un empate a la cuerda.
+
+### Ejemplo resuelto
+
+*Dos personas empujan un armario en la misma dirección. Una con 30 N y otra con
+20 N, las dos hacia la derecha. ¿Cuál es la resultante?*
+
+Mismo sentido, así que se suman:
+
+$$F_R = 30 + 20 = 50\ \text{N hacia la derecha}$$
+
+*¿Y si la segunda empujara hacia la izquierda?*
+
+Sentidos contrarios, así que se restan:
+
+$$F_R = 30 - 20 = 10\ \text{N hacia la derecha}$$
+
+Hacia la derecha porque ese es el sentido de la fuerza mayor.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si dos fuerzas iguales y de sentidos contrarios dan resultante
+cero, ¿significa eso que no producen **ningún** efecto sobre el cuerpo? Piensa en
+lo que le pasa a una goma cuando dos personas tiran de ella en sentidos
+opuestos.
+:::
+
+### Ejercicios
+
+1. ● Dos fuerzas de 15 N y 25 N actúan en el mismo sentido. Calcula la resultante.
+2. ● Las mismas dos fuerzas, ahora en sentidos contrarios. Calcula la resultante y di hacia dónde va.
+3. ●● Un cuerpo está quieto aunque actúan fuerzas sobre él. ¿Cuánto vale la resultante?
+4. ●●● Tres personas tiran de una cuerda: dos hacia la derecha con 40 N cada una y una hacia la izquierda con 90 N. ¿Hacia dónde se mueve la cuerda?
+
+## 5. La ley de la palanca
+
+Una **palanca** es una barra rígida que gira alrededor de un punto de apoyo, el
+**fulcro**. Sirve para mover con poca fuerza algo que pesa mucho, y la puerta del
+principio es un caso de esto.
+
+Lo que importa no es solo la fuerza, sino **a qué distancia del apoyo la
+aplicas**. La regla es:
+
+$$F_1 \cdot d_1 = F_2 \cdot d_2$$
+
+donde $F_1$ es la fuerza que haces tú y $d_1$ su distancia al apoyo, y $F_2$ es
+la resistencia que quieres vencer y $d_2$ la suya.
+
+De aquí sale lo interesante: **cuanto más lejos del apoyo empujes, menos fuerza
+necesitas**. Por eso la puerta se abre fácil por el pomo, que es el punto más
+alejado de las bisagras.
+
+![Arriba, cómo se suman dos fuerzas de la misma dirección. Abajo, por qué 100 N pueden con 600 N: la distancia al apoyo compensa la diferencia.](figuras/fuerzas-palanca.svg){#fig-palanca fig-alt="Arriba, dos casos con una caja y fuerzas de 30 y 20 newtons: en el mismo sentido la resultante es 50 newtons; en sentidos contrarios, 10 newtons en el sentido de la mayor. Abajo, una palanca apoyada en un punto: a 120 centímetros del apoyo se aplica una fuerza de 100 newtons y a solo 20 centímetros al otro lado hay una resistencia de 600 newtons. Cien por ciento veinte es igual a seiscientos por veinte."}
+
+### Ejemplo resuelto
+
+*Queremos levantar una piedra de 600 N con una barra. La piedra está a 20 cm del
+punto de apoyo y nosotros empujamos a 120 cm. ¿Qué fuerza hay que hacer?*
+
+Identificamos los datos: la resistencia es $F_2 = 600$ N con $d_2 = 20$ cm, y
+nuestra fuerza es $F_1$ con $d_1 = 120$ cm.
+
+$$F_1 \cdot 120 = 600 \cdot 20$$
+$$F_1 = \frac{600 \cdot 20}{120} = \frac{12\,000}{120} = 100\ \text{N}$$
+
+Con **100 N** basta, seis veces menos que el peso de la piedra. Y no hay truco:
+la barra no crea fuerza de la nada. Lo que ocurre es que tú recorres seis veces
+más camino que la piedra.
+
+::: {.callout-tip title="Recuerda"}
+Las distancias se miden **desde el punto de apoyo**, no desde el extremo de la
+barra ni entre las dos fuerzas. Es el error que más veces estropea el
+resultado.
+
+Y las dos distancias tienen que ir en la misma unidad; si una está en cm y otra
+en m, iguálalas antes.
+:::
+
+### Ejemplo a medias
+
+*Una palanca sostiene 200 N a 30 cm del apoyo. ¿Qué fuerza hay que hacer a 60 cm?*
+
+$$F_1 \cdot 60 = 200 \cdot 30 \quad\Longrightarrow\quad
+F_1 = \frac{6\,000}{60} = \underline{\phantom{100}}\ \text{N}$$
+
+### Ejercicios
+
+1. ● ¿Cómo se llama el punto alrededor del cual gira una palanca?
+2. ●● Una palanca soporta 400 N a 25 cm del apoyo. ¿Qué fuerza hace falta a 100 cm?
+3. ●● Aplicas 50 N a 80 cm del apoyo. ¿Qué resistencia puedes vencer a 20 cm?
+4. ●● ¿Por qué es más fácil abrir una puerta por el pomo que por el centro?
+5. ●●● Unas tijeras de podar tienen los mangos largos y las hojas cortas. Explica por qué, usando la ley de la palanca.
+
+## 6. Masa y peso no son lo mismo
+
+Esta es la distinción más importante del tema, y la que más se confunde.
+
+- La **masa** es la cantidad de materia de un cuerpo. Se mide en **kilogramos** y
+  **no cambia** vayas donde vayas.
+- El **peso** es la fuerza con que un planeta atrae a ese cuerpo. Se mide en
+  **newtons** y **sí cambia** según dónde estés.
+
+Se relacionan así:
+
+$$P = m \cdot g$$
+
+donde $g$ vale **9,8 N/kg** en la Tierra. Es decir, cada kilogramo de materia es
+atraído con 9,8 N.
+
+| | Masa | Peso |
+|---|---|---|
+| **Qué es** | Cantidad de materia | Fuerza de atracción |
+| **Unidad** | kg | N |
+| **Se mide con** | Balanza | Dinamómetro |
+| **En la Luna** | La misma | Unas seis veces menor |
+
+### Ejemplo resuelto
+
+*Una persona tiene 60 kg de masa. Calcula su peso en la Tierra.*
+
+$$P = m \cdot g = 60\ \text{kg} \cdot 9{,}8\ \text{N/kg} = 588\ \text{N}$$
+
+*¿Y en la Luna, donde $g = 1{,}6$ N/kg?*
+
+$$P = 60 \cdot 1{,}6 = 96\ \text{N}$$
+
+Su masa sigue siendo 60 kg —tiene la misma materia—, pero pesa mucho menos. De
+ahí los saltos de los astronautas.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir "peso 60 kilos". Es lo que dice todo el mundo, pero mezcla las dos cosas:
+el kilogramo es unidad de **masa**, no de peso.
+
+Lo correcto es *"mi masa es de 60 kg"* y *"mi peso es de 588 N"*.
+
+La balanza del baño, en realidad, mide la fuerza con que la aprietas —o sea, tu
+peso— y luego divide entre 9,8 para mostrarte kilos. Por eso en la Luna marcaría
+10 kg, y no porque hubieras adelgazado.
+:::
+
+### Ejercicios
+
+1. ● ¿En qué unidad se mide la masa? ¿Y el peso?
+2. ● Calcula el peso en la Tierra de un cuerpo de 12 kg.
+3. ●● Un objeto pesa 245 N en la Tierra. ¿Cuál es su masa?
+4. ●● Un astronauta lleva a la Luna una caja de 20 kg. Di su masa y su peso allí, con $g = 1{,}6$ N/kg.
+5. ●●● Si la masa no cambia y el peso sí, ¿qué mide realmente una balanza de baño? ¿Y una balanza de dos platos?
+
+## Resumen visual
+
+**Una fuerza**
+
+Deforma o cambia el movimiento · Se mide en newtons con un dinamómetro ·
+Necesita módulo, dirección y sentido, y por eso se dibuja como una flecha.
+
+**Sumar fuerzas de la misma dirección**
+
+| Sentidos | Resultante |
+|---|---|
+| Iguales | $F_1 + F_2$ |
+| Contrarios | $F_1 - F_2$, en el sentido de la mayor |
+| Contrarios e iguales | 0 |
+
+**Las dos fórmulas del tema**
+
+$$F_1 \cdot d_1 = F_2 \cdot d_2
+\qquad\qquad
+P = m \cdot g \quad (g = 9{,}8\ \text{N/kg})$$
+
+**Masa frente a peso**
+
+| Masa | Peso |
+|---|---|
+| Cantidad de materia | Fuerza de atracción del planeta |
+| kg | N |
+| No cambia de sitio | Cambia de sitio |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una fuerza deforma un cuerpo o cambia su movimiento, y se mide en newtons con un dinamómetro.
+2. Toda fuerza tiene módulo, dirección y sentido; por eso se representa con una flecha.
+3. Fuerzas de la misma dirección: mismo sentido se suman, sentidos contrarios se restan.
+4. Ley de la palanca: $F_1 \cdot d_1 = F_2 \cdot d_2$, con las distancias medidas desde el apoyo.
+5. La masa va en kg y no cambia; el peso es una fuerza, va en newtons y vale $P = m \cdot g$.
+:::
+
+## Autoevaluación
+
+1. Explica los dos efectos que puede producir una fuerza, con un ejemplo de cada uno.
+2. ¿Qué tres datos hacen falta para describir una fuerza por completo?
+3. **Verdadero o falso, justificando:** *"Si la resultante de las fuerzas sobre un cuerpo es cero, sobre él no actúa ninguna fuerza"*.
+4. Con el muelle del apartado 3, ¿cuánto se estira al colgar 7 N?
+5. Calcula la resultante de una fuerza de 45 N hacia la derecha y otra de 18 N hacia la izquierda.
+6. Una palanca sostiene 900 N a 15 cm del apoyo. ¿Qué fuerza hay que aplicar a 90 cm?
+7. **Encuentra el error.** Un alumno escribe: *"La masa de la caja es 40 N"*. ¿Qué falla?
+8. Calcula el peso en la Tierra de un cuerpo de 7 kg.
+9. Un cuerpo pesa 98 N en la Tierra. ¿Cuál es su masa?
+10. **Empareja** cada fuerza con lo que la produce: gravitatoria · eléctrica · magnética → un imán en la nevera · una manzana que cae · un globo frotado que atrae papel.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Deformar**: apretar una esponja cambia su forma. **Cambiar el movimiento**: chutar un balón parado lo pone en marcha. Una misma fuerza puede producir los dos a la vez, como al parar un balón con el pie.
+
+2. El **módulo** (cuánto vale, en newtons), la **dirección** (la recta en que actúa) y el **sentido** (hacia dónde dentro de esa recta).
+
+3. **Falso.** Que la resultante sea cero significa que las fuerzas se compensan entre sí, no que no existan. Sobre un libro apoyado en la mesa actúan su peso hacia abajo y la fuerza de la mesa hacia arriba: se anulan, pero las dos están ahí, y de hecho pueden deformar el cuerpo aunque no lo muevan.
+
+4. Cada 2 N estiran 4 cm, luego $\frac{7}{2} \cdot 4 = 14$ cm.
+
+5. Sentidos contrarios, así que se restan: $45 - 18 = 27$ N **hacia la derecha**, que es el sentido de la mayor.
+
+6. $F_1 \cdot 90 = 900 \cdot 15$, luego $F_1 = \frac{13\,500}{90} = 150$ N.
+
+7. El newton es unidad de **fuerza**, no de masa. La masa se expresa en kilogramos. O bien quería decir "la masa es 40 kg", o bien "el **peso** es 40 N".
+
+8. $P = 7 \cdot 9{,}8 = 68{,}6$ N.
+
+9. De $P = m \cdot g$ se despeja $m = P : g = 98 : 9{,}8 = 10$ kg.
+
+10. Gravitatoria → una manzana que cae. Eléctrica → un globo frotado que atrae papel. Magnética → un imán en la nevera.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir los efectos de una fuerza | | | |
+| Usar el dinamómetro y el newton | | | |
+| Leer la tabla o la gráfica del muelle | | | |
+| Calcular la resultante | | | |
+| Aplicar la ley de la palanca | | | |
+| Distinguir masa y peso | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Fuerzas y movimiento: conceptos básicos"** — PhET Interactive Simulations, Universidad de Colorado. Se aplican fuerzas a un objeto y se ve la resultante y el efecto sobre su movimiento. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/forces-and-motion-basics>
+- **Simulación "Ley de Hooke"** — PhET, Universidad de Colorado. Para experimentar con muelles de distinta rigidez y ver la relación entre fuerza y alargamiento. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/hookes-law>

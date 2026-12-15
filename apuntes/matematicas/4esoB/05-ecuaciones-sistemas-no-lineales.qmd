@@ -1,0 +1,293 @@
+---
+title: "Ecuaciones y sistemas no lineales"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 5
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Resolución de ecuaciones polinómicas de grado superior a dos. Ecuaciones
+  bicuadradas. Sistemas de ecuaciones no lineales: planteamiento y
+  resolución de problemas de contexto real mediante sistemas de
+  ecuaciones no lineales.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema movilizando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 1: resolver una ecuación de grado 3 o 4 exige encontrar todas sus soluciones, no detenerse en la primera que se encuentra."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+    donde: "Apartado 2: al resolver un sistema no lineal por sustitución, hay que comprobar cada solución en las dos ecuaciones originales, porque el proceso puede introducir soluciones que no cumplen ambas a la vez."
+  - codigo: "3.2"
+    texto: "Plantear variantes de un problema que lleven a una generalización."
+    donde: "Apartado 3: variar el término independiente de la recta y estudiar el discriminante generaliza cuántas soluciones tiene un sistema recta-parábola."
+objetivos:
+  - "Resolver ecuaciones polinómicas de grado 3 y 4 combinando factor común y Ruffini, obteniendo todas sus soluciones"
+  - "Resolver sistemas de ecuaciones no lineales (recta-parábola, recta-circunferencia) por sustitución, comprobando las soluciones en las dos ecuaciones"
+  - "Generalizar, mediante el discriminante, cuántas soluciones tiene un sistema recta-parábola según la posición de la recta"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/04_Ecuaciones_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las ecuaciones de grado superior a dos y de los sistemas no lineales en 4º ESO B. Se comprobó que las ecuaciones de segundo grado, el discriminante y los sistemas de ecuaciones lineales ya se cubrieron en 2º y 3º de ESO, por lo que este apunte se centra en las ecuaciones de grado 3 y 4 (con varios pasos de Ruffini) y en los sistemas no lineales (recta-parábola, recta-circunferencia), que no forman parte de la opción A. El apartado 3 (generalizar el número de soluciones mediante el discriminante al variar un parámetro) es de elaboración propia, pensado para practicar la generalización de un patrón, no solo su aplicación puntual. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver ecuaciones polinómicas de grado 3 y 4 combinando factor común y Ruffini, obteniendo todas sus soluciones"
+    actividades: "Apartado 1 (Ecuaciones de grado 3 y 4), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+  - objetivo: "Resolver sistemas de ecuaciones no lineales (recta-parábola, recta-circunferencia) por sustitución, comprobando las soluciones en las dos ecuaciones"
+    actividades: "Apartado 2 (Sistemas no lineales), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+  - objetivo: "Generalizar, mediante el discriminante, cuántas soluciones tiene un sistema recta-parábola según la posición de la recta"
+    actividades: "Apartado 3 (Variantes: cuántas soluciones), ejemplo resuelto y ejercicios"
+    criterio: "3.2"
+dua:
+  representacion: "La misma pareja recta-parábola ($y=x^2$ y $y=2x+k$) se reutiliza en los apartados 2 y 3, para que el apartado 3 se perciba como una continuación natural, no como un contenido aislado."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 conecta el álgebra (discriminante) con la geometría (recta secante, tangente o exterior a una parábola), ofreciendo una segunda vía de entender el mismo resultado."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Ecuaciones de segundo grado y discriminante (tema 5, 2º ESO); sistemas de ecuaciones lineales (tema 6, 2º ESO); Ruffini y factorización (tema 4 de este curso) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** ecuaciones de grado 3 y 4, obteniendo todas las soluciones.
+2. **Resolver** sistemas de ecuaciones no lineales por sustitución.
+3. **Generalizar** cuántas soluciones tiene un sistema según un parámetro.
+
+## ¿Qué necesitas recordar?
+
+1. Resuelve $x^2-5x+6=0$ (tema 5, 2º ESO).
+2. Calcula el discriminante de $x^2-2x-3=0$.
+3. Resuelve el sistema $y=2x+1$, $y=3x-2$ (tema 6, 2º ESO).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x=2$ o $x=3$.
+2. $\Delta=(-2)^2-4\cdot1\cdot(-3)=4+12=16$.
+3. $2x+1=3x-2 \Rightarrow x=3$, $y=7$.
+
+Este tema retoma esas tres ideas: resolver ecuaciones, usar el
+discriminante, y resolver sistemas, ahora con polinomios de grado mayor
+y con una ecuación no lineal en el sistema.
+:::
+
+## Cuando la recta ya no basta
+
+Ya sabes resolver ecuaciones de segundo grado y sistemas de dos rectas.
+Pero, ¿qué pasa si una ecuación tiene grado 3 o 4? ¿Y si en un sistema
+una de las dos ecuaciones es una parábola o una circunferencia, no una
+recta? Este tema extiende ambas ideas a lo no lineal.
+
+## 1. Ecuaciones de grado 3 y 4
+
+::: {.callout-note title="Vocabulario"}
+Para resolver una ecuación polinómica de grado superior a dos, se
+factoriza completamente (factor común, Ruffini) y se iguala cada factor a
+cero, obteniendo **todas** las soluciones.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $x^4-3x^3-4x^2+12x=0$.*
+
+Saco factor común $x$:
+
+$$x(x^3-3x^2-4x+12)=0$$
+
+Una solución es $x=0$. Para el resto, pruebo $x=2$: $8-12-8+12=0$. Es
+raíz. Ruffini con $a=2$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & -3 & -4 & 12 \\
+2 & & 2 & -2 & -12 \\
+\hline
+ & 1 & -1 & -6 & 0
+\end{array}
+$$
+
+Cociente: $x^2-x-6=(x-3)(x+2)$. Todas las soluciones:
+
+$$x=0,\ x=2,\ x=3,\ x=-2$$
+
+::: {.callout-tip title="Recuerda"}
+Un polinomio de grado $n$ tiene, como mucho, $n$ soluciones reales
+distintas. Aquí, la ecuación es de grado 4 y hemos encontrado 4
+soluciones: ya hemos terminado.
+:::
+
+### Ejercicios
+
+1. ● Comprueba que $x=3$ es raíz de $x^3-6x^2+11x-6$, evaluando el polinomio en $x=3$.
+2. ● Resuelve $x^3-6x^2+11x-6=0$ (ya sabes que $x=3$ es raíz: aplica Ruffini y factoriza el resto).
+3. ●● Resuelve $x^4-3x^3-4x^2+12x=0$ del ejemplo, pero esta vez comprobando tú mismo, con Ruffini, que $x=3$ también es raíz del cociente cúbico.
+4. ●●● Resuelve la ecuación bicuadrada $x^4-29x^2+100=0$.
+
+### Ejemplo a medias
+
+*Resuelve $x^3-4x^2+x+6=0$ sabiendo que $x=-1$ es raíz.*
+
+Ruffini con $a=-1$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & -4 & 1 & 6 \\
+-1 & & -1 & 5 & -6 \\
+\hline
+ & 1 & -5 & \underline{\phantom{6}} & 0
+\end{array}
+$$
+
+Cociente: $x^2-5x+6=(x-\underline{\phantom{2}})(x-\underline{\phantom{3}})$.
+Todas las soluciones: $x=-1$, $x=\underline{\phantom{2}}$, $x=\underline{\phantom{3}}$.
+
+## 2. Sistemas no lineales
+
+::: {.callout-note title="Vocabulario"}
+Un **sistema de ecuaciones no lineales** incluye al menos una ecuación
+que no es de primer grado (una parábola, una circunferencia...). Se
+resuelve por **sustitución**: se despeja una incógnita en la ecuación más
+simple y se sustituye en la otra.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve el sistema $y=x^2$, $y=2x$.*
+
+Sustituyo $y=x^2$ en la segunda ecuación:
+
+$$x^2=2x \Rightarrow x^2-2x=0 \Rightarrow x(x-2)=0 \Rightarrow x=0 \text{ o } x=2$$
+
+Para cada $x$, calculo $y=2x$: si $x=0$, $y=0$; si $x=2$, $y=4$.
+Soluciones: $(0,0)$ y $(2,4)$.
+
+Compruebo en la parábola: $0^2=0$ ✓; $2^2=4$ ✓.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar por buena una solución sin comprobarla en **las dos** ecuaciones del
+sistema. Al elevar al cuadrado o sustituir, a veces se introducen
+soluciones que cumplen una ecuación pero no la otra.
+:::
+
+![Cada punto de corte del dibujo es, algebraicamente, una solución del sistema.](figuras/recta-parabola-circunferencia.svg){#fig-recta-parabola-circunferencia fig-alt="Dos paneles con ejes de coordenadas. A la izquierda, la parábola y=x² en azul y la recta y=2x en color teja se cortan en dos puntos: (0,0) y (2,4), las soluciones del ejemplo resuelto. A la derecha, la circunferencia x²+y²=25 en azul y la recta y=x−1 en color teja se cortan en dos puntos: (4,3) y (−3,−4), las soluciones del sistema recta-circunferencia del ejercicio 4."}
+
+### Ejercicios
+
+1. ● Resuelve el sistema $y=x^2$, $y=3x$.
+2. ● Resuelve el sistema $y=x^2-1$, $y=x+1$.
+3. ●● Resuelve el sistema $y=x^2+1$, $y=2x+4$.
+4. ●●● Resuelve el sistema $x^2+y^2=25$, $y=x-1$ (una circunferencia y una recta; comprueba ambas soluciones en las dos ecuaciones).
+
+## 3. Variantes: número de puntos de corte
+
+::: {.callout-note title="Vocabulario"}
+Al sustituir una recta $y=2x+k$ en una parábola $y=x^2$, se obtiene una
+ecuación de segundo grado. Su **discriminante** dice cuántas soluciones
+tiene el sistema: $\Delta>0$ (dos, recta **secante**), $\Delta=0$ (una,
+recta **tangente**), $\Delta<0$ (ninguna, recta **exterior**).
+:::
+
+### Ejemplo resuelto
+
+*Estudia el sistema $y=x^2$, $y=2x+k$ para $k=-1$ y para $k=-3$.*
+
+Sustituyo: $2x+k=x^2 \Rightarrow x^2-2x-k=0$.
+
+Para $k=-1$: $x^2-2x+1=0 \Rightarrow (x-1)^2=0 \Rightarrow x=1$ (doble).
+Con $y=2(1)-1=1$: un único punto de corte, $(1,1)$. La recta es
+**tangente** a la parábola.
+
+Para $k=-3$: $x^2-2x+3=0$. Discriminante: $\Delta=(-2)^2-4\cdot1\cdot3=4-12=-8<0$.
+No hay solución real: la recta **no corta** a la parábola.
+
+::: {.callout-tip title="Recuerda"}
+El discriminante de $x^2-2x-k=0$ es $\Delta=4+4k$. Estudiar su signo en
+función de $k$ generaliza, de una vez, el número de soluciones para
+**cualquier** valor de $k$, sin tener que resolver caso por caso.
+:::
+
+### Ejercicios
+
+1. ● Con el sistema $y=x^2-4$, $y=2x+k$, sustituye y obtén la ecuación de segundo grado en función de $k$.
+2. ● Con $k=-4$ en el sistema anterior, resuelve el sistema y di cuántas soluciones tiene.
+3. ●● Con $k=-8$ en el mismo sistema, calcula el discriminante y comprueba que no hay solución real.
+4. ●●● Calcula para qué valor de $k$ el sistema $y=x^2-4$, $y=2x+k$ tiene una única solución (recta tangente), y halla el punto de tangencia.
+
+## Resumen visual
+
+**Ecuaciones de grado 3 y 4**: factor común → Ruffini → factorizar el cociente, hasta agotar todas las soluciones reales.
+
+**Sistemas no lineales**: sustituir una ecuación en la otra → resolver → comprobar cada solución en **ambas** ecuaciones.
+
+**Variantes**: el discriminante de la ecuación resultante generaliza cuántas soluciones tiene el sistema según un parámetro.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una ecuación de grado 3 o 4 se resuelve factorizando completamente (factor común y Ruffini).
+2. Un sistema no lineal se resuelve por sustitución.
+3. Toda solución de un sistema debe comprobarse en las dos ecuaciones originales.
+4. El discriminante de la ecuación resultante de la sustitución indica cuántas soluciones tiene el sistema.
+5. $\Delta>0$: dos soluciones; $\Delta=0$: una; $\Delta<0$: ninguna.
+:::
+
+## Autoevaluación
+
+1. Resuelve $x^4-5x^3+4x^2=0$ (saca factor común $x^2$).
+2. Comprueba que $x=1$ es raíz de $x^3-2x^2-5x+6$, y resuelve la ecuación completa.
+3. Resuelve la ecuación bicuadrada $x^4-10x^2+9=0$.
+4. Resuelve el sistema $y=x^2$, $y=4x$.
+5. Resuelve el sistema $y=x^2-2$, $y=x$.
+6. Resuelve el sistema $x^2+y^2=13$, $y=x-1$.
+7. Con el sistema $y=x^2$, $y=2x+k$, calcula el discriminante de la ecuación resultante en función de $k$.
+8. **Verdadero o falso, justificando:** «Un sistema formado por una recta y una parábola siempre tiene dos soluciones».
+9. **Encuentra el error.** Un alumno resuelve $y=x^2$, $y=2x-1$ y obtiene $x=1$ como única solución de $x^2-2x+1=0$, pero da como solución del sistema únicamente "$x=1$", sin calcular $y$. ¿Qué le falta a su respuesta?
+10. Explica con tus palabras por qué hay que comprobar las soluciones de un sistema no lineal en las dos ecuaciones originales, y no basta con haberlas obtenido correctamente de la ecuación de sustitución.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $x^2(x^2-5x+4)=x^2(x-1)(x-4)=0$. Soluciones: $x=0$ (doble), $x=1$, $x=4$.
+
+2. $P(1)=1-2-5+6=0$. Ruffini: cociente $x^2-x-6=(x-3)(x+2)$. Soluciones: $x=1,3,-2$.
+
+3. $z^2-10z+9=0 \Rightarrow z=9$ o $z=1$. Soluciones: $x=\pm3,\pm1$.
+
+4. $x^2=4x \Rightarrow x^2-4x=0 \Rightarrow x(x-4)=0 \Rightarrow x=0,4$. Con $y=4x$: $(0,0)$ y $(4,16)$.
+
+5. $x=x^2-2 \Rightarrow x^2-x-2=0 \Rightarrow (x-2)(x+1)=0 \Rightarrow x=2,-1$. Con $y=x$: $(2,2)$ y $(-1,-1)$.
+
+6. $x^2+(x-1)^2=13 \Rightarrow x^2+x^2-2x+1=13 \Rightarrow 2x^2-2x-12=0 \Rightarrow x^2-x-6=0 \Rightarrow (x-3)(x+2)=0 \Rightarrow x=3,-2$. Con $y=x-1$: $(3,2)$ y $(-2,-3)$. Compruebo: $3^2+2^2=9+4=13$ ✓; $(-2)^2+(-3)^2=4+9=13$ ✓.
+
+7. $x^2-2x-k=0$, $\Delta=4+4k$.
+
+8. **Falso.** Depende de la posición relativa: puede tener dos soluciones (secante), una (tangente) o ninguna (exterior), según el discriminante de la ecuación resultante.
+
+9. Le falta calcular el valor de $y$ correspondiente ($y=2(1)-1=1$) y dar la solución completa como el punto $(1,1)$, no solo el valor de $x$.
+
+10. Porque el proceso de sustitución transforma el sistema en una única ecuación, pero esa ecuación por sí sola no garantiza que el punto obtenido cumpla **ambas** condiciones originales a la vez; solo comprobándolo en las dos ecuaciones se confirma que es realmente un punto de corte de ambas curvas.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver ecuaciones de grado 3 y 4 | | | |
+| Resolver sistemas no lineales por sustitución | | | |
+| Generalizar el número de soluciones con el discriminante | | | |
+:::
+
+## Para ampliar
+
+- **Sistemas no lineales — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre rectas, parábolas y circunferencias. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar sistemas no lineales y visualizar cuántas veces se cortan las curvas. <https://www.geogebra.org/classic>

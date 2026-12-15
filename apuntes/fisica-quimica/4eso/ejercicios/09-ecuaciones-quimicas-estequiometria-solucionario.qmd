@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Ecuaciones químicas y estequiometría"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/09-ecuaciones-quimicas-estequiometria-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ajustar ecuaciones con compuestos ternarios
+
+1. $$\text{Mg(OH)}_2 + 2 \ \text{HCl} \rightarrow \text{MgCl}_2 + 2 \ \text{H}_2\text{O}$$
+
+2. $$3 \ \text{Zn} + 2 \ \text{H}_3\text{PO}_4 \rightarrow \text{Zn}_3(\text{PO}_4)_2 + 3 \ \text{H}_2$$
+
+3. $$2 \ \text{Al(OH)}_3 + 3 \ \text{H}_2\text{SO}_4 \rightarrow \text{Al}_2(\text{SO}_4)_3 + 6 \ \text{H}_2\text{O}$$
+
+4. $$3 \ \text{NaOH} + \text{H}_3\text{PO}_4 \rightarrow \text{Na}_3\text{PO}_4 + 3 \ \text{H}_2\text{O}$$
+
+5. $$2 \ \text{C}_4\text{H}_{10} + 13 \ \text{O}_2 \rightarrow 8 \ \text{CO}_2 + 10 \ \text{H}_2\text{O}$$
+
+Recuento: carbono ($2\times4=8$ y $8$), hidrógeno ($2\times10=20$ y $10\times2=20$), oxígeno ($13\times2=26$ y $8\times2+10=26$). Todo cuadra. ✓
+
+## Soluciones — 2. De la ecuación ajustada a los moles
+
+6. La proporción Na:O₂ es 4:1, así que para 8 mol de sodio hacen falta $8 \div 4 = 2$ mol de O₂.
+
+7. La proporción Na:Na₂O es 4:2, es decir 2:1, así que 6 mol de sodio dan $6 \div 2 = 3$ mol de Na₂O.
+
+8. La proporción SO₂:SO₃ es 2:2, es decir 1:1, así que 7 mol de SO₂ dan 7 mol de SO₃.
+
+9. Tiene razón quien dice que la proporción **no** vale para repartir gramos directamente. El sodio (masa molar 23 g/mol) y el óxido de sodio (masa molar 62 g/mol) no pesan lo mismo por mol, así que aunque 4 mol de Na reaccionen con 1 mol de O₂ para dar 2 mol de Na₂O, esos moles corresponden a masas completamente distintas en gramos: la proporción 4:1:2 solo es literal cuando se mide en moles, nunca en gramos.
+
+## Soluciones — 3. Cálculos estequiométricos masa-masa
+
+10. $n_{\text{CH}_4} = \dfrac{16}{16} = 1$ mol. Con proporción 1 a 1, sale 1 mol de CO₂: $m = 1 \cdot 44 = 44$ g.
+
+11. $n_{\text{Na}} = \dfrac{23}{23} = 1$ mol. Con proporción Na:Na₂O de 4:2 (es decir 2:1), salen $1 \div 2 = 0{,}5$ mol de Na₂O: $m = 0{,}5 \cdot 62 = 31$ g.
+
+12. $n_{\text{CaCO}_3} = \dfrac{50}{100} = 0{,}5$ mol. Con proporción 1 a 1, se desprenden 0,5 mol de CO₂: $m = 0{,}5 \cdot 44 = 22$ g.
+
+13. Para obtener 40 g de SO₃: $n_{\text{SO}_3} = \dfrac{40}{80} = 0{,}5$ mol. Con proporción SO₂:O₂:SO₃ de 2:1:2, hacen falta $0{,}5 \div 2 = 0{,}25$ mol de O₂: $m = 0{,}25 \cdot 32 = 8$ g. Comprobación: el SO₂ necesario es también 0,5 mol ($0{,}5 \cdot 64 = 32$ g); reactivos $32 + 8 = 40$ g, igual a los 40 g de producto. ✓
+
+## Soluciones — 4. El reactivo limitante y el reactivo en exceso
+
+14. Con 18 rebanadas de pan se podrían montar $18 \div 2 = 9$ sándwiches; con 7 lonchas de queso, solo $7 \div 1 = 7$. El queso es el ingrediente limitante: se pueden preparar **7 sándwiches completos**, y sobran $18 - 14 = 4$ rebanadas de pan.
+
+15. La proporción N₂:O₂ es 1 a 1. Con 3 mol de O₂ solo se pueden combinar 3 mol de N₂, así que sobran 2 mol de N₂ sin reaccionar: el **oxígeno** es el reactivo limitante.
+
+16. $n_{\text{Zn}} = \dfrac{13}{65} = 0{,}2$ mol; $n_{\text{HCl}} = \dfrac{21{,}9}{36{,}5} = 0{,}6$ mol. La proporción de la ecuación es 1 a 2 (Zn a HCl): con 0,2 mol de Zn harían falta $0{,}2 \times 2 = 0{,}4$ mol de HCl. Como hay 0,6 mol de HCl disponibles, sobra ácido: el **cinc** es el reactivo limitante.
+
+17. Los 0,2 mol de Zn (limitante) dan, con proporción 1 a 1, 0,2 mol de ZnCl₂: $m = 0{,}2 \cdot 136 = 27{,}2$ g. El HCl realmente consumido es $0{,}2 \times 2 = 0{,}4$ mol, es decir $0{,}4 \cdot 36{,}5 = 14{,}6$ g; como había 21,9 g, sobran $21{,}9 - 14{,}6 = 7{,}3$ g de HCl sin reaccionar.
+
+## Soluciones — 5. El rendimiento de una reacción
+
+18. $r = \dfrac{56}{64} \cdot 100 = 87{,}5 \ \%$.
+
+19. $m_{\text{real}} = \dfrac{65 \cdot 36}{100} = 23{,}4$ g.
+
+20. $r = \dfrac{79{,}2}{88} \cdot 100 = 90 \ \%$.
+
+21. $m_{\text{teórica}} = \dfrac{27 \cdot 100}{45} = 60$ g.
+
+## Soluciones — 6. Cálculos combinados: reactivo limitante y rendimiento
+
+22. $n_{\text{Mg}} = \dfrac{4{,}8}{24} = 0{,}2$ mol; $n_{\text{HCl}} = \dfrac{18{,}25}{36{,}5} = 0{,}5$ mol. La proporción es 1 a 2, así que con 0,2 mol de Mg harían falta 0,4 mol de HCl; como hay 0,5 mol, sobra ácido y el magnesio es el limitante. Masa teórica de MgCl₂ (proporción 1 a 1 con el Mg): $m_{\text{teórica}} = 0{,}2 \cdot 95 = 19$ g. Con un rendimiento del 92 %: $m_{\text{real}} = \dfrac{92 \cdot 19}{100} = 17{,}48$ g.
+
+23. $n_{\text{NaOH}} = \dfrac{12}{40} = 0{,}3$ mol. La proporción NaOH:Na₃PO₄ es 3 a 1, así que se forman $0{,}3 \div 3 = 0{,}1$ mol de Na₃PO₄: $m_{\text{teórica}} = 0{,}1 \cdot 164 = 16{,}4$ g. Con un rendimiento del 88 %: $m_{\text{real}} = \dfrac{88 \cdot 16{,}4}{100} = 14{,}43$ g.
+
+## Reto final
+
+24. Ajustando la combustión: $2 \ \text{C}_2\text{H}_6 + 7 \ \text{O}_2 \rightarrow 4 \ \text{CO}_2 + 6 \ \text{H}_2\text{O}$. Con 30 g de etano: $n_{\text{C}_2\text{H}_6} = \dfrac{30}{30} = 1$ mol. La proporción etano:CO₂ es 2 a 4, es decir 1 a 2, así que se producen $1 \times 2 = 2$ mol de CO₂: $m = 2 \cdot 44 = 88$ g.
+
+25. La proporción N₂:O₂ es 1 a 1. Con 4 mol de N₂ harían falta 4 mol de O₂; como hay 6 mol de O₂, sobran 2 mol sin reaccionar: el **N₂ es el reactivo limitante**. Con proporción N₂:NO de 1 a 2, la cantidad teórica de NO es $4 \times 2 = 8$ mol. Aplicando un rendimiento del 75 %: $n_{\text{real}} = \dfrac{75 \cdot 8}{100} = 6$ mol de NO.

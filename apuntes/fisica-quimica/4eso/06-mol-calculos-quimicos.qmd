@@ -1,0 +1,484 @@
+---
+title: "El mol y los cálculos químicos"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 6
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Cuantificación de la cantidad de materia: cálculo del número de moles de
+  sistemas materiales de diferente naturaleza, manejando con soltura las
+  diferentes formas de medida y expresión de la misma en el entorno
+  científico. Masa atómica y molecular. Concepto de mol. Constante de
+  Avogadro. Concentración molar de una disolución.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 3 y 5: los cálculos que convierten masa en moles, moles en número de partículas y datos de una disolución en concentración molar, razonando cada paso."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 2 y 4: el mol como unidad del Sistema Internacional y la concentración molar expresada correctamente en mol/L."
+objetivos:
+  - "Calcular la masa molecular de un compuesto aplicando correctamente subíndices y paréntesis"
+  - "Convertir entre masa, cantidad de sustancia (mol) y número de partículas usando la constante de Avogadro"
+  - "Calcular la concentración molar de una disolución a partir de su composición"
+  - "Resolver problemas combinados de cantidad de sustancia en contextos cotidianos"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/Mol.pdf y 4-eso/Mol3.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del mol y la concentración molar en 4º ESO, y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Calcular la masa molecular de un compuesto aplicando correctamente subíndices y paréntesis"
+    actividades: "Apartado 1 (Masa atómica y masa molecular: repaso y un paso más), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Convertir entre masa, cantidad de sustancia (mol) y número de partículas usando la constante de Avogadro"
+    actividades: "Apartado 2 (El mol y la constante de Avogadro) y apartado 3 (Conversiones entre masa, mol y número de partículas)"
+    criterio: "3.2, 1.2"
+  - objetivo: "Calcular la concentración molar de una disolución a partir de su composición"
+    actividades: "Apartado 4 (La concentración molar de una disolución), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Resolver problemas combinados de cantidad de sustancia en contextos cotidianos"
+    actividades: "Apartado 5 (Cálculos combinados: de la etiqueta a las partículas), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas, el diagrama de conversión masa-mol-partículas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Nueve gramos justos\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Masa molecular y una primera aproximación al mol (3º ESO, tema 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** la masa molecular de un compuesto.
+2. **Convertir** entre masa, mol y número de partículas.
+3. **Calcular** la concentración molar de una disolución.
+4. **Resolver** problemas combinados de cantidad de sustancia.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7 de 3º ESO: ¿cuántas partículas hay, aproximadamente, en un mol de cualquier sustancia?
+2. Del tema 7 de 3º ESO: calcula la masa molecular del CO₂ (C = 12, O = 16).
+3. ¿Qué significa que una etiqueta de zumo diga «100 ml»? ¿Es lo mismo que «100 g»?
+4. Si tienes una bolsa de 1 kg de arroz y otra de 1 kg de garbanzos, ¿tienen el mismo número de granos?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $6{,}022 \cdot 10^{23}$, la constante de Avogadro.
+2. $12 + 2 \cdot 16 = 44$ u.
+3. **No.** El mililitro mide volumen y el gramo mide masa; solo coinciden en
+   número si la densidad es exactamente 1 g/ml, como pasa con el agua pura.
+4. **No.** Un garbanzo pesa mucho más que un grano de arroz, así que 1 kg de
+   garbanzos tiene muchos menos granos que 1 kg de arroz. Esta idea, aplicada
+   a átomos, es el corazón del apartado 2.
+:::
+
+## Nueve gramos justos
+
+En una bolsa de suero fisiológico pone «NaCl 0,9 %». Eso significa que hay
+exactamente 9 gramos de sal por cada litro de agua: ni 8, ni 10.
+
+Ese número no es capricho. Si la concentración de sal fuera distinta a la
+del interior de tus células, el agua se movería a través de sus membranas
+buscando igualar concentraciones, y las células se hincharían o se
+encogerían. En un hospital eso no es un detalle menor.
+
+Para fabricar ese suero con precisión no basta con pesar sal en una
+balanza: hace falta comparar el **número de partículas** de sal que hay en
+esos 9 gramos con el número de partículas que hay disueltas en tu sangre.
+Pesar es fácil. Contar partículas de un tamaño invisible, no tanto.
+
+La herramienta que resuelve ese problema es el **mol**, y este tema explica
+cómo se usa para pasar de una báscula de laboratorio a un recuento exacto
+de átomos y moléculas.
+
+## 1. Masa atómica y masa molecular: repaso y un paso más
+
+Recuerdas del curso pasado que la **masa atómica** es la que aparece en la
+tabla periódica, medida en **unidades de masa atómica (u)**, y que la
+**masa molecular** de un compuesto es la suma de las masas atómicas de su
+fórmula, contando los subíndices y lo que haya dentro de los paréntesis.
+
+Este curso vas a aplicar la misma idea a fórmulas algo más largas, porque
+manejarás compuestos con dos o tres elementos y varios paréntesis.
+
+### Ejemplo resuelto
+
+*Calcula la masa molecular del nitrato de calcio, Ca(NO₃)₂.* Datos:
+Ca = 40, N = 14, O = 16.
+
+El paréntesis multiplica a todo el grupo NO₃, y hay dos grupos:
+
+$$40 + 2 \cdot (14 + 3 \cdot 16) = 40 + 2 \cdot 62 = 40 + 124 = 164 \ \text{u}$$
+
+### Ejemplo resuelto
+
+*Calcula la masa molecular del compuesto de fórmula Al₂(SO₄)₃.* Datos:
+Al = 27, S = 32, O = 16.
+
+Dentro del paréntesis hay un azufre y cuatro oxígenos, y el paréntesis se
+repite tres veces:
+
+$$2 \cdot 27 + 3 \cdot (32 + 4 \cdot 16) = 54 + 3 \cdot 96 = 54 + 288 = 342 \ \text{u}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Multiplicar el paréntesis solo por el subíndice de dentro, y olvidar el de
+fuera.
+
+En Al₂(SO₄)₃ hay que aplicar **dos multiplicaciones distintas**: el 4 de
+dentro del paréntesis (que afecta solo al oxígeno) y el 3 de fuera (que
+afecta a todo el grupo SO₄, es decir, a un azufre y cuatro oxígenos). El
+resultado son **3 átomos de azufre y 12 de oxígeno**, no 3 y 4.
+:::
+
+### Ejercicios
+
+Masas atómicas: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27,
+S = 32, Cl = 35,5, K = 39, Ca = 40, Fe = 56.
+
+1. ● Calcula la masa molecular del H₂SO₄.
+2. ● Calcula la masa molecular del NaCl.
+3. ●● Calcula la masa molecular del Mg(OH)₂.
+4. ●● Calcula la masa molecular del KNO₃.
+5. ●●● Calcula la masa molecular del Fe₂(SO₄)₃ y cuenta cuántos átomos de oxígeno tiene en total.
+
+## 2. El mol y la constante de Avogadro
+
+Un átomo pesa tan poco que ni la balanza más precisa del mundo puede
+pesarlo de uno en uno. La solución de la química es la misma que usas en
+la frutería: en vez de contar naranja a naranja, se agrupan en un paquete
+y se pesa el paquete.
+
+> Un **mol** es la cantidad de sustancia que contiene $6{,}022 \cdot 10^{23}$
+> partículas elementales (átomos, moléculas, iones...). Ese número se llama
+> **constante de Avogadro** ($N_A$) y es la unidad de cantidad de sustancia
+> del Sistema Internacional.
+
+El número está elegido a propósito: si tomas de cualquier sustancia tantas
+unidades como marca $N_A$, la masa de ese conjunto en **gramos** coincide
+con la masa atómica o molecular en **u**. A esa masa se le llama
+**masa molar** y se mide en **g/mol**.
+
+$$\text{H}_2\text{O}: \ 18 \ \text{u} \ \longrightarrow \
+1 \ \text{mol de H}_2\text{O pesa } 18 \ \text{g}$$
+
+### 2.1 Un mol no pesa siempre lo mismo
+
+| | Partículas | Masa de 1 mol |
+|---|---|---|
+| Hidrógeno (H₂) | $6{,}022 \cdot 10^{23}$ moléculas | 2 g |
+| Agua (H₂O) | $6{,}022 \cdot 10^{23}$ moléculas | 18 g |
+| Hierro (Fe) | $6{,}022 \cdot 10^{23}$ átomos | 56 g |
+
+Es exactamente el mismo caso que la bolsa de arroz y la de garbanzos del
+repaso inicial: **el mismo número de partículas, distinta masa**, porque
+cada tipo de partícula pesa lo suyo.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **mol** con **molécula**, o **masa molar** con **masa molecular**.
+
+- Una **molécula** es una partícula suelta. Un **mol** son
+  $6{,}022 \cdot 10^{23}$ de ellas.
+- La **masa molecular** se mide en **u** y es la masa de una sola molécula.
+- La **masa molar** se mide en **g/mol** y es la masa de un mol entero.
+
+El número puede coincidir (18 y 18 en el agua), pero **la unidad es la que
+te dice de qué estás hablando**. Escríbela siempre.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuál es la masa molar del CO₂? ¿Y la del NaCl?
+2. ● ¿Cuántas partículas hay en 2 moles de cualquier sustancia?
+3. ●● Explica con tus palabras por qué 1 mol de agua y 1 mol de hierro tienen el mismo número de partículas pero distinta masa.
+4. ●●● Un compañero dice: «Cuantas más gramos tiene un mol de una sustancia, más partículas contiene». ¿Es correcto? Justifica tu respuesta.
+
+## 3. Conversiones entre masa, mol y número de partículas
+
+Con la masa molar ya puedes moverte entre las tres magnitudes que
+interesan en un laboratorio: lo que pesas, lo que cuenta como cantidad de
+sustancia y el número real de partículas.
+
+$$n \ (\text{mol}) = \frac{m \ (\text{g})}{M \ (\text{g/mol})}
+\qquad\qquad
+N \ (\text{partículas}) = n \cdot N_A$$
+
+Conviene verlo como un camino de dos pasos, nunca como un salto directo:
+
+$$\text{gramos} \ \xrightarrow{\ \div M\ } \ \text{mol}
+\ \xrightarrow{\ \times N_A \ } \ \text{partículas}$$
+
+### Ejemplo resuelto
+
+*¿Cuántos moles hay en 46 g de sodio? ¿Y cuántos átomos?* Dato: Na = 23.
+
+$$n = \frac{46}{23} = 2 \ \text{mol}$$
+$$N = 2 \cdot 6{,}022 \cdot 10^{23} = 1{,}2044 \cdot 10^{24} \ \text{átomos}$$
+
+### Ejemplo resuelto
+
+*¿Cuántos gramos pesan $3{,}011 \cdot 10^{23}$ moléculas de amoniaco (NH₃)?*
+Datos: N = 14, H = 1.
+
+Primero se pasa de partículas a moles, y luego de moles a gramos:
+
+$$n = \frac{3{,}011 \cdot 10^{23}}{6{,}022 \cdot 10^{23}} = 0{,}5 \ \text{mol}$$
+$$m = n \cdot M = 0{,}5 \cdot 17 = 8{,}5 \ \text{g}$$
+
+### Ejemplo a medias
+
+*¿Cuántos moles hay en 80 g de óxido de calcio, CaO? ¿Y cuántas moléculas?*
+Datos: Ca = 40, O = 16.
+
+La masa molar del CaO es $40 + 16 = \underline{\phantom{56}}$ g/mol.
+
+$$n = \frac{80}{\underline{\phantom{56}}} = \underline{\phantom{1,43}} \ \text{mol}$$
+
+$$N = \underline{\phantom{1,43}} \cdot 6{,}022 \cdot 10^{23} =
+\underline{\phantom{8,6 \cdot 10^{23}}} \ \text{unidades fórmula}$$
+
+### Ejercicios
+
+Masas atómicas: H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, S = 32,
+Cl = 35,5, Ca = 40, Fe = 56.
+
+1. ● ¿Cuántos moles hay en 88 g de CO₂?
+2. ● ¿Cuántos gramos pesan 4 moles de agua?
+3. ●● ¿Cuántas moléculas hay en 9 g de agua?
+4. ●● ¿Cuántos átomos de hierro hay en un clavo de 5,6 g?
+5. ●●● Una pastilla efervescente contiene 0,5 g de bicarbonato de sodio, NaHCO₃ (masa molar 84 g/mol). ¿Cuántas moléculas de esa sustancia hay en la pastilla?
+
+## 4. La concentración molar de una disolución
+
+Cuando disuelves un soluto en un disolvente, no basta con saber cuánta masa
+has echado: lo útil en química es saber **cuántas partículas de soluto hay
+por cada litro de disolución**, porque eso es lo que determina cómo se
+comporta esa disolución.
+
+> La **concentración molar** (o molaridad) de una disolución es el número
+> de moles de soluto que hay en cada litro de disolución:
+> $$c \ (\text{mol/L}) = \frac{n \ (\text{mol de soluto})}{V \ (\text{L de disolución})}$$
+
+Fíjate en un detalle que se pasa por alto con facilidad: el volumen del
+denominador es el de la **disolución entera**, ya con el soluto disuelto
+dentro, no el volumen de disolvente que había antes de añadir el soluto.
+
+### Ejemplo resuelto
+
+*Se disuelven 20 g de NaOH (masa molar 40 g/mol) en agua hasta completar
+500 ml de disolución. Calcula su concentración molar.*
+
+Primero se pasa la masa a moles:
+
+$$n = \frac{20}{40} = 0{,}5 \ \text{mol}$$
+
+Después se pasan los 500 ml a litros ($0{,}5$ L) y se aplica la fórmula:
+
+$$c = \frac{0{,}5}{0{,}5} = 1 \ \text{mol/L}$$
+
+### Ejemplo resuelto
+
+*¿Cuántos gramos de cloruro de sodio (masa molar 58,5 g/mol) hacen falta
+para preparar 2 L de disolución 0,5 mol/L?*
+
+Primero se despeja el número de moles necesarios:
+
+$$n = c \cdot V = 0{,}5 \cdot 2 = 1 \ \text{mol}$$
+
+Y después se pasa a gramos:
+
+$$m = n \cdot M = 1 \cdot 58{,}5 = 58{,}5 \ \text{g}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar el volumen en mililitros directamente en la fórmula de la
+concentración molar.
+
+La molaridad se define en **mol por litro**, así que cualquier volumen dado
+en ml hay que pasarlo a L **antes** de dividir. Olvidarlo multiplica o
+divide el resultado por 1000, y en una disolución de laboratorio ese
+factor de error puede ser peligroso.
+:::
+
+### Ejemplo a medias
+
+*Una disolución de ácido clorhídrico (masa molar 36,5 g/mol) tiene una
+concentración de 2 mol/L. ¿Cuántos gramos de HCl hay en 250 ml de esa
+disolución?*
+
+Primero se pasan los 250 ml a litros:
+$$V = \underline{\phantom{0,25}} \ \text{L}$$
+
+Se despejan los moles de la fórmula de la concentración:
+$$n = c \cdot V = 2 \cdot \underline{\phantom{0,25}} =
+\underline{\phantom{0,5}} \ \text{mol}$$
+
+Y se pasa a gramos:
+$$m = \underline{\phantom{0,5}} \cdot 36{,}5 = \underline{\phantom{18,25}} \ \text{g}$$
+
+### Ejercicios
+
+1. ● Calcula la concentración molar de una disolución que tiene 1 mol de soluto en 1 L de disolución.
+2. ● ¿Cuántos moles de soluto hay en 3 L de una disolución 2 mol/L?
+3. ●● Se disuelven 4 g de NaOH (masa molar 40 g/mol) hasta completar 200 ml de disolución. Calcula su concentración molar.
+4. ●● ¿Cuántos gramos de glucosa (masa molar 180 g/mol) hacen falta para preparar 1 L de disolución 0,1 mol/L, como la que se usa en algunos sueros?
+5. ●●● Tienes 250 ml de una disolución 0,4 mol/L de cloruro de potasio (masa molar 74,5 g/mol). ¿Cuántos gramos de soluto contiene y cuántas fórmulas unitarias de KCl hay disueltas?
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: explica con tus propias palabras por qué 1 mol de NaOH y
+1 mol de HCl no pesan lo mismo, aunque los dos sean «un mol».
+:::
+
+## 5. Cálculos combinados: de la etiqueta a las partículas
+
+Un problema real casi nunca da directamente el dato que necesitas: hay que
+encadenar dos o tres de las conversiones que ya conoces. El truco es
+identificar qué magnitud tienes y cuál te piden, y dibujar el camino entre
+las dos antes de calcular nada.
+
+### Ejemplo resuelto
+
+*Una bebida isotónica indica en su etiqueta que contiene sodio en
+concentración 0,02 mol/L. Si un bidón tiene 1,5 L, ¿cuántos gramos de sodio
+contiene y cuántos iones sodio hay disueltos?* Dato: Na = 23.
+
+**Paso 1. Moles de sodio en el bidón**, a partir de la concentración:
+
+$$n = c \cdot V = 0{,}02 \cdot 1{,}5 = 0{,}03 \ \text{mol}$$
+
+**Paso 2. Masa**, con la masa molar del sodio:
+
+$$m = n \cdot M = 0{,}03 \cdot 23 = 0{,}69 \ \text{g}$$
+
+**Paso 3. Número de iones**, con la constante de Avogadro:
+
+$$N = n \cdot N_A = 0{,}03 \cdot 6{,}022 \cdot 10^{23} = 1{,}81 \cdot 10^{22}
+\ \text{iones Na}^+$$
+
+### Ejemplo a medias
+
+*El suero fisiológico del gancho inicial tiene 9 g de NaCl (masa molar
+58,5 g/mol) por litro. Calcula su concentración molar y cuántas fórmulas
+unitarias de NaCl hay disueltas en una bolsa de 250 ml.*
+
+**Moles en 1 L**, para obtener la concentración:
+$$n = \frac{9}{\underline{\phantom{58,5}}} = \underline{\phantom{0,154}}
+\ \text{mol} \qquad\Longrightarrow\qquad
+c = \underline{\phantom{0,154}} \ \text{mol/L}$$
+
+**Moles en la bolsa de 250 ml** (0,25 L):
+$$n_{\text{bolsa}} = c \cdot 0{,}25 = \underline{\phantom{0,0385}} \ \text{mol}$$
+
+**Número de fórmulas unitarias**:
+$$N = \underline{\phantom{0,0385}} \cdot 6{,}022 \cdot 10^{23} =
+\underline{\phantom{2,3 \cdot 10^{22}}}$$
+
+### Ejercicios
+
+1. ●● En 200 g de agua de mar hay disueltos 7 g de NaCl (masa molar
+   58,5 g/mol). ¿Cuántos moles de NaCl hay y cuántos iones cloruro?
+2. ●● Un comprimido de vitamina C (ácido ascórbico, masa molar 176 g/mol)
+   contiene 500 mg de esa sustancia. ¿Cuántas moléculas de vitamina C hay
+   en el comprimido?
+3. ●●● Se preparan 500 ml de una disolución de cloruro de calcio, CaCl₂
+   (masa molar 111 g/mol), disolviendo 5,55 g de sal. Calcula su
+   concentración molar y el número de iones Cl⁻ disueltos, sabiendo que
+   cada fórmula unitaria de CaCl₂ libera dos iones cloruro al disolverse.
+
+## Resumen visual
+
+**Las tres magnitudes y sus puentes**
+
+$$\text{gramos} \ \xrightarrow{\ \div M \ } \ \text{mol}
+\ \xrightarrow{\ \times N_A \ } \ \text{partículas}$$
+
+**El mol**
+
+$$1 \ \text{mol} = 6{,}022 \cdot 10^{23} \ \text{partículas}$$
+
+Es una unidad de contar, como una docena, pero enorme: por eso su masa
+depende de qué estés contando.
+
+**La concentración molar**
+
+$$c \ (\text{mol/L}) = \frac{n \ (\text{mol de soluto})}{V \ (\text{L de disolución})}$$
+
+El volumen es el de la disolución completa, nunca solo el del disolvente.
+
+**El orden que nunca falla en un problema combinado**
+
+Identifica el dato, identifica la pregunta, y dibuja qué conversiones hacen
+falta para llegar de una a otra antes de calcular.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El mol es un paquete de $6{,}022 \cdot 10^{23}$ partículas, igual que una docena es un paquete de 12.
+2. La masa de un mol en gramos coincide con la masa molecular en u: por eso la masa molar cambia de una sustancia a otra.
+3. Para pasar de gramos a partículas siempre hay que cruzar por los moles: nunca hay un atajo directo.
+4. La concentración molar cuenta moles de soluto por litro de disolución completa, no por litro de disolvente.
+5. En un problema combinado, primero se identifica qué conversión hace falta y después se calcula.
+:::
+
+## Autoevaluación
+
+1. Calcula la masa molecular del Ca(OH)₂ (Ca = 40, O = 16, H = 1).
+2. Explica con tus palabras la diferencia entre masa molecular y masa molar.
+3. ¿Cuántas partículas hay en 0,5 mol de cualquier sustancia?
+4. ¿Cuántos moles hay en 32 g de metano, CH₄ (masa molar 16 g/mol)?
+5. ¿Cuántos gramos pesan 2 moles de cloruro de sodio (masa molar 58,5 g/mol)?
+6. **Verdadero o falso, justificando:** «Un mol de hierro y un mol de agua contienen el mismo número de partículas».
+7. Calcula la concentración molar de una disolución con 2 moles de soluto en 4 L de disolución.
+8. ¿Cuántos gramos de glucosa (masa molar 180 g/mol) hacen falta para preparar 500 ml de disolución 0,2 mol/L?
+9. **Encuentra el error.** Un alumno calcula la concentración de una disolución con 100 ml de disolvente antes de añadir el soluto, en vez de con el volumen final de la disolución. ¿Por qué está mal?
+10. Un frasco de suero contiene sodio a 0,15 mol/L. Calcula cuántos gramos de sodio hay en 100 ml de ese suero (Na = 23).
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $40 + 2 \cdot (16+1) = 40 + 34 = 74$ u.
+
+2. La masa molecular se mide en u y es la masa de una sola molécula. La masa molar se mide en g/mol y es la masa de un mol completo de esa sustancia (6,022·10²³ partículas). El número puede coincidir, pero la unidad indica de cuál se habla.
+
+3. $0{,}5 \cdot 6{,}022 \cdot 10^{23} = 3{,}011 \cdot 10^{23}$ partículas.
+
+4. $n = \frac{32}{16} = 2$ mol.
+
+5. $m = 2 \cdot 58{,}5 = 117$ g.
+
+6. **Verdadero.** Un mol es siempre $6{,}022 \cdot 10^{23}$ partículas, sea cual sea la sustancia. Lo que cambia es la masa de ese mol, no el número de partículas.
+
+7. $c = \frac{2}{4} = 0{,}5$ mol/L.
+
+8. $n = c \cdot V = 0{,}2 \cdot 0{,}5 = 0{,}1$ mol. $m = 0{,}1 \cdot 180 = 18$ g.
+
+9. Está mal porque la concentración molar se define con el volumen de la **disolución final**, que incluye el soluto disuelto. Si el soluto ocupa un volumen apreciable, usar solo el disolvente da un volumen menor que el real y la concentración calculada sale más alta de lo que es en realidad.
+
+10. $n = c \cdot V = 0{,}15 \cdot 0{,}1 = 0{,}015$ mol. $m = 0{,}015 \cdot 23 = 0{,}345$ g.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular masas moleculares | | | |
+| Convertir masa, mol y partículas | | | |
+| Calcular la concentración molar | | | |
+| Resolver problemas combinados | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Concentración molar"** — PhET Interactive Simulations, Universidad de Colorado. Deja variar la cantidad de soluto y el volumen de disolución y ver en tiempo real cómo cambia la concentración, exactamente lo que trabaja el apartado 4. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/molarity>
+- **Calculadora de masa molar de FisQuiWeb** — Luis Ignacio García González, IES La Magdalena (Avilés). Herramienta de comprobación para practicar el cálculo de masas moleculares del apartado 1 con corrección inmediata. Licencia CC BY-NC-SA 2.5 España. <https://fisquiweb.es/>

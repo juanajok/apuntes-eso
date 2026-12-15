@@ -1,0 +1,309 @@
+---
+title: "Funciones definidas a trozos y derivación aproximada"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 9
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Funciones definidas a trozos a partir de funciones lineales y
+  cuadráticas. Crecimiento y decrecimiento, máximos y mínimos.
+  Aproximación a la derivación de funciones.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+    donde: "Apartado 1: escribir y evaluar la función a trozos de una tarifa real (eléctrica, de gimnasio...) es reconocer el lenguaje matemático detrás de una situación cotidiana."
+  - codigo: "5.2"
+    texto: "Analizar y poner en práctica conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 2: clasificar los máximos y mínimos de una función conecta con la monotonía estudiada en el tema anterior y con el vértice de la parábola (3º ESO)."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 3: usar la calculadora para obtener la tasa de variación media en intervalos cada vez más pequeños, como forma de aproximar la derivada en un punto."
+objetivos:
+  - "Evaluar y representar funciones definidas a trozos combinando tramos lineales y/o cuadráticos, en contextos cotidianos como tarifas por tramos"
+  - "Determinar los máximos y mínimos (relativos y absolutos) de una función, relacionándolos con los intervalos de crecimiento y decrecimiento"
+  - "Aproximar la derivada de una función en un punto calculando la tasa de variación media en intervalos cada vez más pequeños, con ayuda de la calculadora"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/06_Funciones4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las funciones definidas a trozos (apartado 3.1) y de los extremos relativos y absolutos (apartado 2.4) en 4º ESO A. Se comprobó que el vértice de la parábola como máximo o mínimo absoluto ya se vio en 3º de ESO (tema 8), por lo que este apunte generaliza la idea de extremo a funciones cualesquiera dadas por tabla, distinguiendo relativo de absoluto. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/07_Derivadas4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la \"tasa de variación instantánea\" (apartados 1.1 y 1.2) en 4º ESO A. Ese documento es un capítulo completo de derivadas que incluye la definición formal de derivada y las reglas de derivación de potencias, logaritmos y funciones trigonométricas; según la tabla de reparto de 4º A, el tema 9 se limita a la \"derivación aproximada\", así que este apunte solo toma la idea introductoria (calcular la tasa de variación media en intervalos cada vez más pequeños para aproximar la variación en un punto) y deja fuera, deliberadamente, la definición formal de derivada y todas las reglas de derivación simbólica. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Evaluar y representar funciones definidas a trozos combinando tramos lineales y/o cuadráticos, en contextos cotidianos como tarifas por tramos"
+    actividades: "Apartado 1 (Funciones definidas a trozos), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+  - objetivo: "Determinar los máximos y mínimos (relativos y absolutos) de una función, relacionándolos con los intervalos de crecimiento y decrecimiento"
+    actividades: "Apartado 2 (Máximos y mínimos), ejemplo resuelto y ejercicios"
+    criterio: "5.2"
+  - objetivo: "Aproximar la derivada de una función en un punto calculando la tasa de variación media en intervalos cada vez más pequeños, con ayuda de la calculadora"
+    actividades: "Apartado 3 (Derivación aproximada), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+dua:
+  representacion: "Las funciones a trozos se presentan con fórmula y con evaluación numérica paso a paso; los extremos se leen sobre una tabla de valores en vez de una gráfica, para no depender de la lectura visual de una imagen."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 1 usa contextos de tarifas (electricidad, gimnasio) que el alumnado reconoce de su vida cotidiana, mostrando que las funciones a trozos no son un artificio matemático sino una forma habitual de cobrar por un servicio."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Funciones lineales (tema 7, 2º ESO); vértice de la parábola (tema 8, 3º ESO); monotonía y tasa de variación media (tema 8 de este curso) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Evaluar y representar** funciones definidas a trozos.
+2. **Determinar** los máximos y mínimos, relativos y absolutos, de una función.
+3. **Aproximar** la derivada de una función en un punto.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $f(3)$ si $f(x)=2x+1$.
+2. En la tabla $x=\{0,2,4\}$, $f(x)=\{6,2,8\}$, ¿es la función creciente o decreciente entre $x=0$ y $x=2$?
+3. Calcula la TVM de $f(x)=3x-1$ entre $x=1$ y $x=4$ (tema 8 de este curso).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $f(3)=2\cdot3+1=7$.
+2. Decreciente (baja de $6$ a $2$).
+3. $f(1)=2$, $f(4)=11$; $\text{TVM}=\dfrac{11-2}{4-1}=3$.
+
+Este tema combina esas tres ideas: evaluar una función, decidir si crece
+o decrece, y usar la tasa de variación media, ahora en intervalos cada
+vez más pequeños.
+:::
+
+## Tres formas de mirar una función
+
+Ya sabes representar rectas y parábolas, y sabes cuándo una función crece
+o decrece. Este tema añade tres herramientas: qué pasa cuando una función
+cambia de fórmula según el tramo (como muchas tarifas reales), cómo
+distinguir un máximo "del barrio" de un máximo "de todos los tiempos", y
+cómo aproximar, con la calculadora, la variación de una función justo en
+un punto.
+
+## 1. Funciones definidas a trozos
+
+::: {.callout-note title="Vocabulario"}
+Una función está **definida a trozos** cuando su fórmula cambia según el
+intervalo en el que se encuentre la variable independiente.
+:::
+
+![El punto de cambio de tramo puede pertenecer a uno de los dos, no a los dos a la vez.](figuras/funcion-a-trozos.svg){#fig-funcion-trozos fig-alt="Un plano cartesiano con la gráfica de una función a trozos. Para x menor o igual que 2, en azul, la gráfica es un tramo recto que sube desde el punto (−4, −1) hasta el punto (2, 5). En ese punto, marcado con un círculo relleno porque x igual a 2 pertenece a este primer tramo, la fórmula cambia. Para x mayor que 2, en naranja, la gráfica es un tramo curvo (una parábola que se abre hacia abajo) que baja desde ese mismo punto hasta, aproximadamente, el punto (6, −3). Una línea vertical de puntos en x igual a 2 marca el punto exacto donde la fórmula deja de ser la recta y pasa a ser la curva, y debajo del eje X se indica el intervalo de validez de cada tramo."}
+
+### Ejemplo resuelto
+
+*Una compañía eléctrica cobra 15 € fijos al mes si el consumo es de hasta
+200 kWh; a partir de ahí, cobra 15 € más 0,10 € por cada kWh que supere
+los 200. Escribe la función y calcula el coste de consumir 150 kWh y de
+consumir 350 kWh.*
+
+$$
+f(x)=
+\begin{cases}
+15 & \text{si } 0\le x\le200 \\
+15+0{,}10\,(x-200) & \text{si } x>200
+\end{cases}
+$$
+
+Para $x=150$ (está en el primer tramo, $150\le200$):
+
+$$f(150)=15 \text{ €}$$
+
+Para $x=350$ (está en el segundo tramo, $350>200$):
+
+$$f(350)=15+0{,}10\cdot(350-200)=15+0{,}10\cdot150=15+15=30 \text{ €}$$
+
+::: {.callout-tip title="Recuerda"}
+Antes de sustituir, comprueba **en qué tramo** cae el valor de $x$: cada
+tramo tiene su propia fórmula, y solo una de ellas es la que corresponde.
+:::
+
+### Ejercicios
+
+1. ● Calcula $f(200)$ y $f(180)$ para la función del ejemplo.
+2. ● Calcula $f(400)$ para la función del ejemplo.
+3. ●● Una plataforma de streaming cobra 8 €/mes si se ven hasta 20 horas, y 8 € más 0,50 € por cada hora que supere las 20. Escribe la función a trozos y calcula el coste de ver 35 horas en un mes.
+4. ●●● Una empresa de mensajería cobra 5 € fijos por el primer kilo, más 2 € por cada kilo adicional, hasta un máximo de 6 kilos; a partir de 6 kilos cobra una tarifa plana de 25 €. Escribe la función a trozos $m(x)$ y calcula $m(4)$ y $m(8)$.
+
+### Ejemplo a medias
+
+*Un gimnasio cobra 20 € fijos al mes por hasta 4 clases, y 20 € más 3 €
+por cada clase adicional a partir de la cuarta:*
+
+$$
+f(x)=
+\begin{cases}
+20 & \text{si } 0\le x\le4 \\
+20+3\,(x-4) & \text{si } x>4
+\end{cases}
+$$
+
+*Calcula $f(6)$.*
+
+Como $6>4$, uso el segundo tramo:
+
+$$f(6)=20+3\cdot(6-\underline{\phantom{4}})=20+3\cdot\underline{\phantom{2}}=20+\underline{\phantom{6}}=\underline{\phantom{26}} \text{ €}$$
+
+## 2. Máximos y mínimos
+
+::: {.callout-note title="Vocabulario"}
+Una función tiene un **máximo relativo** en un punto si su valor allí es
+mayor que en los puntos vecinos (uno a cada lado). Tiene un **mínimo
+relativo** si su valor es menor que en los vecinos. Si, además, ese valor
+es el mayor (o el menor) de **todos** los de la función, el extremo es,
+además, **absoluto**.
+:::
+
+### Ejemplo resuelto
+
+*Estudia los máximos y mínimos de la función dada por esta tabla.*
+
+| $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|---|---|
+| $f(x)$ | $2$ | $5$ | $7$ | $6$ | $3$ | $1$ | $4$ |
+
+La función crece de $x=0$ a $x=2$ ($2\to5\to7$), y decrece de $x=2$ a
+$x=5$ ($7\to6\to3\to1$). En $x=2$, el valor $7$ es mayor que sus dos
+vecinos ($5$ y $6$): hay un **máximo relativo** en $(2,7)$.
+
+Luego decrece hasta $x=5$ y vuelve a crecer hasta $x=6$ ($1\to4$). En
+$x=5$, el valor $1$ es menor que sus dos vecinos ($3$ y $4$): hay un
+**mínimo relativo** en $(5,1)$.
+
+Comparando con todos los valores de la tabla ($2,5,7,6,3,1,4$), el mayor
+es $7$ y el menor es $1$: ambos extremos relativos son, además,
+**absolutos** dentro de los valores mostrados.
+
+::: {.callout-tip title="Recuerda"}
+Los extremos de la tabla (el primer y el último valor) **no** se pueden
+clasificar como relativos, porque solo tienen un vecino, no dos. Sí
+pueden ser el valor más alto o más bajo mostrado (absolutos), pero eso es
+distinto de ser un extremo relativo.
+:::
+
+### Ejercicios
+
+1. ● Con la tabla $x=\{0,1,2,3\}$, $f(x)=\{3,6,4,1\}$, indica si hay algún máximo o mínimo relativo.
+2. ● Con la tabla $x=\{0,1,2,3\}$, $f(x)=\{7,3,5,2\}$, indica si hay algún máximo o mínimo relativo.
+3. ●● Con la tabla $x=\{0,1,2,3,4\}$, $f(x)=\{4,1,6,3,5\}$, indica todos los máximos y mínimos relativos.
+4. ●●● Explica por qué el vértice de una parábola (tema 8, 3º ESO) es siempre un extremo **absoluto** de la función, y nunca solo relativo.
+
+## 3. Derivación aproximada
+
+::: {.callout-note title="Vocabulario"}
+La tasa de variación media (TVM, tema 8) se calcula en un intervalo
+$[a, a+h]$. Si se calcula con un $h$ cada vez más pequeño, la TVM se
+**aproxima** a un valor: ese valor es una aproximación a la **derivada**
+de la función en el punto $a$, es decir, a su variación instantánea.
+:::
+
+### Ejemplo resuelto
+
+*Aproxima la derivada de $f(x)=x^2$ en el punto $a=3$, calculando la TVM
+en intervalos cada vez más pequeños.*
+
+$$\text{TVM}[3,4] = \frac{f(4)-f(3)}{4-3} = \frac{16-9}{1} = 7$$
+
+$$\text{TVM}[3,3{,}1] = \frac{f(3{,}1)-f(3)}{0{,}1} = \frac{9{,}61-9}{0{,}1} = 6{,}1$$
+
+$$\text{TVM}[3,3{,}01] = \frac{f(3{,}01)-f(3)}{0{,}01} = \frac{9{,}0601-9}{0{,}01} = 6{,}01$$
+
+$$\text{TVM}[3,3{,}001] = \frac{f(3{,}001)-f(3)}{0{,}001} = \frac{9{,}006001-9}{0{,}001} = 6{,}001$$
+
+Los valores $7$; $6{,}1$; $6{,}01$; $6{,}001$ se aproximan cada vez más a
+$6$. Decimos que la derivada de $f(x)=x^2$ en $x=3$ es, **aproximadamente**, $6$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir la TVM en un intervalo grande (por ejemplo, $[3,4]$) con la
+derivada en el punto $a=3$. La derivada no es la TVM de un intervalo
+cualquiera: es el valor al que se **aproximan** las TVM cuando el
+intervalo se hace cada vez más pequeño.
+:::
+
+### Ejercicios
+
+1. ● Calcula la TVM de $f(x)=x^2$ en el intervalo $[2,3]$.
+2. ● Calcula la TVM de $f(x)=x^2$ en el intervalo $[2,2{,}1]$.
+3. ●● Calcula la TVM de $f(x)=x^2$ en los intervalos $[2,2{,}01]$ y $[2,2{,}001]$, y di a qué valor parecen aproximarse.
+4. ●●● Repite el proceso del ejemplo resuelto para $f(x)=x^2$ en $a=5$, calculando la TVM en $[5,6]$, $[5,5{,}1]$ y $[5,5{,}01]$, y comprueba que los valores se aproximan a $10$.
+
+## Resumen visual
+
+**Funciones a trozos**: identificar en qué tramo cae la $x$ → aplicar solo la fórmula de ese tramo.
+
+**Máximos y mínimos**: comparar cada valor con sus dos vecinos → relativo si es mayor/menor que ambos → además absoluto si es el mayor/menor de toda la función.
+
+**Derivación aproximada**: calcular la TVM en $[a, a+h]$ con $h$ cada vez más pequeño → observar a qué valor se aproxima → esa es la derivada aproximada en $a$.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En una función a trozos, hay que identificar primero en qué tramo cae la $x$ antes de aplicar la fórmula correspondiente.
+2. Un extremo relativo se compara con sus vecinos inmediatos; un extremo absoluto se compara con todos los valores de la función.
+3. Los extremos de una tabla de valores no se pueden clasificar como relativos, al tener un solo vecino.
+4. La derivada de una función en un punto se aproxima calculando la TVM en intervalos cada vez más pequeños alrededor de ese punto.
+5. Cuanto más pequeño el intervalo, más se acerca la TVM al valor de la derivada en ese punto.
+:::
+
+## Autoevaluación
+
+1. Con $f(x)=20$ si $x\le4$, $f(x)=20+3(x-4)$ si $x>4$ (tarifa del gimnasio), calcula $f(4)$ y $f(9)$.
+2. Con la misma función, ¿cuánto cuesta si solo se hacen 2 clases al mes?
+3. Con la tabla $x=\{0,1,2,3,4\}$, $f(x)=\{2,5,8,4,1\}$, indica el máximo relativo y di si es también el máximo absoluto de la tabla.
+4. Con la tabla $x=\{0,1,2,3,4\}$, $f(x)=\{6,2,5,1,4\}$, hay dos mínimos relativos (en $x=1$ y en $x=3$). ¿Cuál de los dos es también el mínimo absoluto de la tabla?
+5. Calcula la TVM de $f(x)=x^2$ en el intervalo $[1,2]$.
+6. Calcula la TVM de $f(x)=x^2$ en el intervalo $[1,1{,}1]$.
+7. Calcula la TVM de $f(x)=x^2$ en el intervalo $[1,1{,}01]$ y compárala con las anteriores. ¿A qué valor parecen aproximarse?
+8. **Verdadero o falso, justificando:** «El valor mínimo de una tabla de valores es siempre un mínimo relativo».
+9. **Encuentra el error.** Un alumno calcula la TVM de $f(x)=x^2$ en $[3,3{,}1]$, $[3,3{,}01]$ y $[3,3{,}001]$, obtiene valores que se acercan a $6$, y concluye que «la derivada de cualquier función siempre vale el doble del punto donde se calcula». ¿Qué falla en su razonamiento?
+10. Explica con tus palabras qué significa "aproximar la derivada" de una función en un punto, usando la idea de tasa de variación media en intervalos cada vez más pequeños.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $f(4)=20$ (usa el primer tramo, $4\le4$). $f(9)=20+3\cdot(9-4)=20+15=35$.
+
+2. $f(2)=20$ €: la tarifa es fija hasta 4 clases, aunque solo se usen 2.
+
+3. La función crece de $x=0$ a $x=2$ y decrece de $x=2$ a $x=4$: máximo relativo en $x=2$, valor $8$. Como $8$ es el mayor valor de toda la tabla, también es el máximo absoluto.
+
+4. El de $x=3$ (valor $1$): es menor que el de $x=1$ (valor $2$) y que todos los demás valores de la tabla ($6,2,5,1,4$).
+
+5. $f(1)=1$, $f(2)=4$. $\text{TVM}=\dfrac{4-1}{2-1}=3$.
+
+6. $f(1{,}1)=1{,}21$. $\text{TVM}=\dfrac{1{,}21-1}{0{,}1}=2{,}1$.
+
+7. $f(1{,}01)=1{,}0201$. $\text{TVM}=\dfrac{1{,}0201-1}{0{,}01}=2{,}01$. Los valores $3$; $2{,}1$; $2{,}01$ se aproximan a $2$.
+
+8. **Falso.** Si el valor mínimo está en un extremo de la tabla (sin vecino a ambos lados), no puede clasificarse como mínimo relativo, aunque sea el valor más bajo mostrado.
+
+9. Generaliza a partir de un único caso ($f(x)=x^2$ en $a=3$). El patrón "el doble del punto" es específico de esa función; no es una regla válida para cualquier función, y no puede afirmarse sin comprobarlo en otras funciones.
+
+10. Significa calcular la tasa de variación media de la función en intervalos $[a, a+h]$ cada vez más pequeños (con $h$ acercándose a $0$) y observar el valor al que se van acercando esos resultados: ese valor límite es la aproximación a la variación instantánea de la función justo en el punto $a$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Evaluar funciones definidas a trozos | | | |
+| Determinar máximos y mínimos relativos y absolutos | | | |
+| Aproximar la derivada en un punto | | | |
+:::
+
+## Para ampliar
+
+- **Funciones a trozos y extremos — Proyecto Descartes (RED Descartes)** — Escenas interactivas para practicar con tarifas y gráficas por tramos. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar funciones a trozos y comprobar visualmente sus máximos, mínimos y su comportamiento cerca de un punto. <https://www.geogebra.org/classic>

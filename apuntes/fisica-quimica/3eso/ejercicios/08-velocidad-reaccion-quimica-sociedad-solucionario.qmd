@@ -1,0 +1,74 @@
+---
+title: "Solucionario — Velocidad de reacción, química y sociedad"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/08-velocidad-reaccion-quimica-sociedad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es la velocidad de reacción
+
+1. De más rápida a más lenta: la explosión del globo de gas, el fraguado del cemento, la maduración del plátano.
+
+2. En una escala de meses o años: una tubería de cobre expuesta al aire tarda bastante tiempo en desarrollar una capa visible de óxido.
+
+3. Ambos son cambios químicos porque en los dos se forman sustancias nuevas, pero la velocidad depende de las condiciones concretas de cada proceso (concentración de reactivos, temperatura, energía de activación), no del hecho de ser una reacción química; una estalactita se forma por la reacción lentísima entre el agua con dióxido de carbono disuelto y la roca caliza, gota a gota durante miles de años, mientras que la combustión de una cerilla libera de golpe mucha energía y ocurre en un segundo.
+
+## Soluciones — 2. El modelo de colisiones
+
+4. Que las partículas choquen, que choquen con energía suficiente (por encima de la energía de activación) y que choquen con la orientación adecuada.
+
+5. A temperatura ambiente, la mayoría de los choques entre moléculas de metano y de oxígeno no superan la energía de activación necesaria para romper sus enlaces, así que la reacción no avanza de forma perceptible; la chispa aporta de golpe la energía que le faltaba a un primer grupo de choques, y el calor que libera esa primera combustión basta para que los choques siguientes también superen esa barrera, propagándose la reacción a gran velocidad.
+
+6. La luz aporta energía a las moléculas de cloro, ayudando a romper su enlace y a generar partículas muy reactivas que inician la reacción en cadena; es decir, la luz actúa aportando la energía que en otras reacciones aporta el calor, permitiendo que los choques que antes no eran eficaces (les faltaba energía) pasen a serlo.
+
+## Soluciones — 3. Los factores
+
+7. Porque en un ambiente cálido las partículas responsables de la fermentación se mueven más deprisa y chocan con más frecuencia y energía, lo que acelera las reacciones químicas de la fermentación; en un lugar fresco esas mismas reacciones avanzan mucho más despacio.
+
+8. Porque al soplar se aumenta la concentración de oxígeno que llega a las brasas, y al haber más partículas de oxígeno por unidad de volumen, se producen más choques por segundo entre el oxígeno y el combustible, avivando la combustión.
+
+9. Las virutas arden mucho más deprisa porque, para la misma masa de madera, presentan una superficie de contacto con el aire mucho mayor que el tronco entero; como la combustión solo ocurre en la superficie expuesta al oxígeno, más superficie significa más choques eficaces por segundo.
+
+10. Las enzimas actúan como catalizadores biológicos: rebajan la energía de activación necesaria para las reacciones que descomponen la suciedad, de modo que esas reacciones pueden avanzar a buena velocidad incluso a una temperatura más baja que la que haría falta sin ellas.
+
+11. Al aumentar la temperatura del agua, las partículas de agua y de la pastilla se mueven más deprisa y chocan con más frecuencia, y al mismo tiempo cada uno de esos choques transporta más energía, de modo que un porcentaje más alto llega a superar el umbral necesario para que la pastilla se disuelva; ambos efectos suman sus fuerzas para acelerar el proceso.
+
+12. Un posible diseño: se cortan varios trozos de patata cruda del mismo tipo y del mismo peso total, unos en trozos grandes y otros troceados muy finos, y se introducen por separado en la misma cantidad de agua oxigenada a la misma concentración y temperatura, midiendo el tiempo que tarda en dejar de producirse burbujeo (o el volumen de gas desprendido en un tiempo fijo) en cada caso. Se mantiene fija la cantidad y concentración de agua oxigenada, la temperatura y la masa total de patata, y solo se cambia el grado de troceado.
+
+13. Se equivoca porque ha cambiado dos variables a la vez (la concentración del agua oxigenada y el tamaño de los trozos de patata), así que no puede saber si el aumento de velocidad se debe a una, a la otra o a las dos combinadas; para poder atribuir el efecto a la concentración, tendría que haber mantenido fijo el tamaño de los trozos y cambiado solo la concentración.
+
+## Soluciones — 4. La química y el medio ambiente
+
+14. Los CFC (clorofluorocarbonos), utilizados en aerosoles y en frigoríficos.
+
+15. Porque atacaron directamente la causa del problema: al reducir el azufre presente en los combustibles antes de quemarlos y al retener con filtros el SO₂ que aun así se generaba, se evitó que ese gas llegara a la atmósfera y se transformara en ácido sulfúrico.
+
+16. Ambas prohibiciones resultaron relativamente fáciles porque en los dos casos existía ya una alternativa técnica viable (otros aditivos para mejorar el rendimiento de la gasolina, y otros gases para aerosoles y frigoríficos) y el número de fabricantes que tenían que cambiar su proceso era manejable, lo que abarataba y facilitaba vigilar el cumplimiento de la prohibición.
+
+17. Porque el efecto invernadero no tiene un único sustituto técnico ni un puñado reducido de responsables: el CO₂ procede a la vez de la generación de energía, del transporte, de la agricultura y de procesos industriales como el del cemento, así que resolverlo exige cambiar buena parte de la base energética de la sociedad, mientras que el problema del ozono se resolvió sustituyendo un grupo concreto de sustancias con alternativas ya disponibles.
+
+## Soluciones — 5. La química y la sociedad
+
+18. Respuesta abierta. Por ejemplo: los antibióticos, que redujeron enormemente la mortalidad por infecciones; y la cloración del agua potable, que evitó epidemias.
+
+19. La química verde consiste en diseñar los procesos químicos para que generen el menor problema ambiental posible desde el principio, en vez de limpiar después la contaminación que producen. Respuesta abierta para el ejemplo; por ejemplo, fabricar un producto de limpieza biodegradable a partir de materias primas vegetales en vez de derivados del petróleo.
+
+20. Al sustituir el disolvente tóxico por agua está aplicando el principio de usar disolventes menos peligrosos; al introducir un catalizador que permite trabajar a menor temperatura está aplicando el principio de aprovechar catalizadores para gastar menos energía en cada proceso.
+
+## Soluciones — 6. Tu proyecto: un problema del entorno
+
+21. Respuesta abierta. Por ejemplo: qué productos de limpieza se usan en el instituto y si llevan pictogramas de peligrosidad, o cuánta agua embotellada de un solo uso se consume en un día en la cafetería.
+
+22. Respuesta abierta, coherente con el problema elegido en el ejercicio anterior; por ejemplo, contar cuántas botellas de plástico se tiran en los contenedores de la cafetería cada día durante una semana completa.
+
+23. No es una propuesta válida porque no dice quién debería hacerlo, cómo ni con qué recursos; es una declaración de intenciones, no una actuación. Una reformulación más concreta sería, por ejemplo: «colocar contenedores separados de papel, plástico y orgánico en cada aula y encargar a un alumno responsable por semana de vaciarlos en los contenedores generales del centro».
+
+## Reto final
+
+24. Al subir la temperatura, las partículas se mueven más deprisa, lo que aumenta el número de choques por segundo; pero además cada uno de esos choques lleva más energía, lo que hace que una fracción mayor de ellos supere la energía de activación necesaria para reaccionar. Como los dos efectos —más choques y choques más energéticos— actúan a la vez y en la misma dirección, el aumento de velocidad al subir la temperatura es mayor que si solo actuara uno de los dos motivos.
+
+25. La condición que hizo posible el éxito del Protocolo de Montreal fue que existía una alternativa técnica disponible para sustituir los CFC y que el número de fabricantes afectados era pequeño, lo que abarataba tanto la transición como la vigilancia del cumplimiento. Esa condición no se cumple todavía en el caso del cambio climático porque las emisiones de CO₂ proceden de fuentes muy diversas (energía, transporte, agricultura, industria) sin un único sustituto que sirva para todas ellas, lo que exige cambios mucho más profundos y coordinados en la base energética de la sociedad.

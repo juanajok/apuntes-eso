@@ -1,0 +1,334 @@
+---
+title: "Proporcionalidad compuesta y porcentajes encadenados"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 3
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Desarrollo y análisis de métodos para resolver problemas de proporcionalidad
+  compuesta, directa e inversa. Elaboración de estrategias de resolución de
+  problemas mediante el establecimiento de relaciones entre distintas
+  magnitudes, incluidas las cadenas de porcentajes sucesivos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar los enunciados de problemas matemáticos con variedad de datos y preguntas encadenadas, organizando y estableciendo las relaciones entre los datos dados y aquellos que se deben obtener, categorizando y comprendiendo las diferentes preguntas formuladas y estableciendo una secuencia adecuada para la resolución completa del problema."
+    donde: "Apartado 1: antes de aplicar la regla de tres compuesta hay que decidir, magnitud a magnitud, si cada una es directa o inversamente proporcional a la que se busca."
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartado 2: la regla de tres compuesta, y apartado 3: la cadena de porcentajes, son las herramientas de cálculo del tema."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+    donde: "Apartado 4: comparar dos ofertas comerciales exige juzgar cuál es realmente más ventajosa, no solo calcular cada índice por separado."
+objetivos:
+  - "Identificar si cada magnitud de un problema de proporcionalidad compuesta es directa o inversamente proporcional a la magnitud buscada"
+  - "Aplicar la regla de tres compuesta para resolver problemas con tres o más magnitudes"
+  - "Calcular el precio final de un producto tras aplicar una cadena de porcentajes de distinto signo, y obtener el precio original a partir del final"
+  - "Comparar dos ofertas comerciales expresadas como cadenas de porcentajes y justificar cuál es más ventajosa"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/06 proporciones 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia de la proporcionalidad compuesta y los porcentajes en 3º de ESO; se comprobó que ese capítulo repasa proporcionalidad directa/inversa simple, regla de tres simple y repartos ya vistos en 1º y 2º ESO, por lo que este apunte centra su contenido nuevo en la regla de tres compuesta y en las cadenas de porcentajes de distinto signo aplicadas a la comparación de ofertas, que en esa fuente aparecen solo esbozados. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Identificar si cada magnitud de un problema de proporcionalidad compuesta es directa o inversamente proporcional a la magnitud buscada"
+    actividades: "Apartado 1 (Reconocer las relaciones), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Aplicar la regla de tres compuesta para resolver problemas con tres o más magnitudes"
+    actividades: "Apartado 2 (Regla de tres compuesta), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular el precio final de un producto tras aplicar una cadena de porcentajes de distinto signo, y obtener el precio original a partir del final"
+    actividades: "Apartado 3 (Cadenas de porcentajes), ejemplo resuelto y ejercicios"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Comparar dos ofertas comerciales expresadas como cadenas de porcentajes y justificar cuál es más ventajosa"
+    actividades: "Apartado 4 (Comparar ofertas), ejemplo resuelto y ejercicios"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de relaciones directa/inversa y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho parte de un problema con tres magnitudes a la vez (pintores, días y horas), una situación que hace evidente que la regla de tres simple ya no basta y que hace falta una herramienta nueva."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Proporcionalidad directa e inversa, regla de tres simple, repartos proporcionales, porcentaje equivalente a una cadena (tema 7, 1º ESO; tema 3, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** si cada magnitud es directa o inversamente proporcional a la que buscas.
+2. **Aplicar** la regla de tres compuesta con tres o más magnitudes.
+3. **Calcular** el precio final tras una cadena de porcentajes, y deshacerla.
+4. **Comparar** dos ofertas comerciales y justificar cuál conviene más.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7 (1º ESO): 15 paquetes pesan 330 kg. ¿Cuánto pesan 6 paquetes?
+2. Del tema 3 (2º ESO): ¿qué índice multiplica un precio que baja un 15 %?
+3. Si 4 grifos llenan un depósito en 6 horas, ¿tardarán más o menos 8 grifos?
+4. Del tema 3 (2º ESO): un precio sube un 10 % y luego baja un 10 %. ¿El índice total es exactamente 1?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\frac{330}{15}=22$ kg/paquete; $22 \cdot 6 = 132$ kg.
+2. $0{,}85$.
+3. **Menos**: es proporcionalidad inversa (más grifos, menos tiempo).
+4. **No**: $1{,}10 \cdot 0{,}90 = 0{,}99$, un 1 % menos que el precio original.
+
+Si las cuatro te han salido, este tema no repite nada de eso: lo da por sabido
+y añade una magnitud más a la vez.
+:::
+
+## Cuando una magnitud ya no es suficiente
+
+Cinco pintores pintan una casa en 6 días, trabajando 6 horas cada día. La
+regla de tres simple relaciona **dos** magnitudes, pero aquí hay **tres**:
+número de pintores, días y horas diarias.
+
+Si ahora la cuadrilla pasa a ser de 9 pintores, pero por normativa solo
+pueden trabajar 4 horas al día, ¿cuántos días tardarán en pintar la misma
+casa? Ya no basta con una regla de tres: hace falta decidir, para cada
+magnitud, si ayuda o si frena, y combinar las tres relaciones a la vez.
+
+## 1. Reconocer las relaciones
+
+En un problema de **proporcionalidad compuesta** intervienen tres o más
+magnitudes. Antes de calcular nada, hay que decidir cómo se relaciona cada
+una con la magnitud que se busca:
+
+- **Directamente proporcional**: si esa magnitud aumenta, la buscada también aumenta.
+- **Inversamente proporcional**: si esa magnitud aumenta, la buscada disminuye.
+
+### Ejemplo resuelto
+
+*8 máquinas fabrican 200 piezas en 5 horas. Si quiero saber cuántas piezas
+fabricarán 6 máquinas en 8 horas, ¿cómo se relaciona cada magnitud con las
+piezas fabricadas?*
+
+- **Máquinas y piezas**: más máquinas, más piezas → **directamente proporcional**.
+- **Horas y piezas**: más horas trabajando, más piezas → **directamente proporcional**.
+
+Aquí las dos magnitudes conocidas son directas a la buscada. En el ejemplo
+del apartado 2 aparecerá también una magnitud inversa.
+
+::: {.callout-note title="Vocabulario"}
+- **Magnitud**: cada una de las cantidades que intervienen (pintores, días, horas, piezas...).
+- **Proporcionalidad compuesta**: la relación conjunta entre tres o más magnitudes.
+:::
+
+### Ejercicios
+
+1. ● En «6 grifos llenan un depósito en 4 horas», ¿los grifos son directa o inversamente proporcionales al tiempo?
+2. ● En «4 obreros hacen una zanja en 10 días», ¿los obreros son directa o inversamente proporcionales a los días?
+3. ●● Un coche recorre una distancia fija. Si aumenta la velocidad, ¿el tiempo que tarda es directa o inversamente proporcional a la velocidad?
+4. ●● En «9 pintores pintan una casa en menos días que 5 pintores», si además reducen las horas diarias de 6 a 4, ¿esa reducción de horas hace que tarden más o menos días? ¿Es directa o inversa esa relación?
+
+## 2. Regla de tres compuesta
+
+Para resolver, se compara cada magnitud conocida con su valor nuevo,
+invirtiendo la fracción si la relación es inversa, y se multiplican todas
+las fracciones por el valor de partida de la magnitud buscada.
+
+### Ejemplo resuelto
+
+*5 pintores pintan una casa en 6 días trabajando 6 horas diarias. Si pasan a
+ser 9 pintores trabajando 4 horas al día, ¿cuántos días tardarán en pintar
+la misma casa?*
+
+Relaciono cada magnitud con los días:
+
+- **Pintores y días**: más pintores, menos días → inversa.
+- **Horas diarias y días**: menos horas al día, más días → inversa.
+
+$$d_2 = d_1 \cdot \frac{\text{pintores}_1}{\text{pintores}_2} \cdot \frac{\text{horas}_1}{\text{horas}_2}
+= 6 \cdot \frac{5}{9} \cdot \frac{6}{4}$$
+
+$$d_2 = 6 \cdot \frac{5}{9} \cdot \frac{3}{2} = 6 \cdot \frac{15}{18} = 6 \cdot \frac{5}{6} = 5 \ \text{días}$$
+
+Compruebo con el trabajo total: $5 \cdot 6 \cdot 6 = 180$ pintor-horas.
+Con la nueva cuadrilla: $9 \cdot 4 = 36$ pintor-horas por día.
+$180 : 36 = 5$ días. ✓
+
+::: {.callout-tip title="Recuerda"}
+Si dudas si invertir una fracción, pregúntate: «si esta magnitud aumenta,
+¿la que busco aumenta o disminuye?». Si disminuye, la relación es inversa y
+la fracción va invertida.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aplicar siempre la fracción «tal cual», sin comprobar si la relación es
+directa o inversa. En el ejemplo anterior, escribir $\frac{9}{5}$ en vez de
+$\frac{5}{9}$ da un resultado absurdo (más de 6 días con más pintores), una
+señal clara de que algo se ha invertido mal.
+:::
+
+### Ejercicios
+
+1. ● 3 grifos llenan un depósito de 500 L en 4 horas. ¿Cuántas horas tardarán 5 grifos en llenar un depósito de 750 L?
+2. ● 8 máquinas fabrican 200 piezas en 5 horas. ¿Cuántas piezas fabricarán 6 máquinas en 8 horas?
+3. ●● 4 obreros hacen una zanja de 20 m en 6 días trabajando 8 horas diarias. ¿Cuántos días tardarán 6 obreros en hacer una zanja de 45 m trabajando 6 horas diarias?
+4. ●●● 10 grifos iguales llenan una piscina en 12 horas. Si se estropean 4 grifos y además se decide llenar una piscina con el doble de capacidad, ¿cuántas horas se tardará?
+
+### Ejemplo a medias
+
+*6 obreros hacen una obra en 15 días. ¿Cuántos días tardarán 9 obreros en hacer la misma obra?*
+
+Más obreros, `______` días: relación `____________`.
+
+$$d_2 = 15 \cdot \frac{\underline{\phantom{6}}}{\underline{\phantom{9}}} = \underline{\phantom{10}} \ \text{días}$$
+
+## 3. Cadenas de porcentajes
+
+Cuando a un precio se le aplican varias variaciones porcentuales seguidas
+(un descuento y después un impuesto, por ejemplo), el precio final se
+obtiene multiplicando el precio inicial por **todos los índices de
+variación**, en cualquier orden: la multiplicación no depende del orden en
+que se aplique cada variación.
+
+### Ejemplo resuelto
+
+*Una tablet cuesta 100 € antes de impuestos. La tienda aplica un descuento
+del 20 % y después el IVA del 21 %. Calcula el precio final. Comprueba que
+da lo mismo si primero se aplica el IVA y después el descuento.*
+
+$$100 \cdot 0{,}80 \cdot 1{,}21 = 96{,}80 \ €$$
+
+En el otro orden:
+
+$$100 \cdot 1{,}21 \cdot 0{,}80 = 96{,}80 \ €$$
+
+El resultado es idéntico: multiplicar en distinto orden no cambia el
+producto. Ahora, el paso inverso: si el precio final con descuento e IVA ya
+incluidos es 96,80 €, para recuperar el precio original se **divide** entre
+los mismos índices:
+
+$$P = \frac{96{,}80}{0{,}80 \cdot 1{,}21} = \frac{96{,}80}{0{,}968} = 100 \ €$$
+
+### Ejercicios
+
+1. ● Un artículo cuesta 50 € antes de impuestos. Se le aplica un descuento del 10 % y después el IVA del 21 %. Calcula el precio final.
+2. ● Un producto cuesta 200 € y se le aplica primero el IVA del 21 % y después un descuento del 25 %. Calcula el precio final.
+3. ●● El precio final de un artículo, con un 30 % de descuento y el IVA del 21 % ya aplicados, es 84,70 €. Calcula el precio original.
+4. ●●● Un salario bruto sube un 4 % un año, pero ese mismo año la retención de impuestos aumenta, de forma que el salario neto queda multiplicado por $0{,}98$ tras aplicar la subida bruta. Calcula el índice total sobre el salario neto final y di si, en conjunto, el salario neto sube o baja respecto al año anterior.
+
+## 4. Comparar ofertas
+
+Para decidir qué oferta es mejor, se calcula el índice total de cada una (o
+el porcentaje único equivalente) y se comparan: **cuanto menor sea el
+índice, más barato sale el producto**.
+
+### Ejemplo resuelto
+
+*Una tienda ofrece un 30 % de descuento directo. Otra ofrece un 15 % de
+descuento y, sobre el precio ya rebajado, un 20 % adicional. ¿Cuál conviene
+más?*
+
+Tienda A: índice $= 0{,}70$ (un 30 % de descuento).
+
+Tienda B: índice $= 0{,}85 \cdot 0{,}80 = 0{,}68$.
+
+Como $0{,}68 < 0{,}70$, la **tienda B** es más barata: su descuento
+equivalente es del $(1-0{,}68)\cdot100 = 32$ %, dos puntos más que el 30 % de
+la tienda A, aunque a primera vista «15 % + 20 %» parezca menos que «30 %».
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar los porcentajes de la tienda B como si fueran $15+20=35$ % de
+descuento. Los descuentos encadenados **no se suman**: el segundo se aplica
+sobre el precio ya rebajado, así que el descuento total real es del 32 %,
+no del 35 %.
+:::
+
+### Ejercicios
+
+1. ● Compara un descuento único del 25 % con dos descuentos seguidos del 10 % y del 15 %. ¿Cuál es más barato?
+2. ● Calcula el porcentaje de descuento equivalente a aplicar un 20 % y después otro 10 % sobre el precio ya rebajado.
+3. ●● Una tienda anuncia «40 % de descuento» y otra «25 % + 20 % adicional». Calcula el índice de cada una y decide cuál conviene más.
+4. ●●● Dos bancos ofrecen: banco A, un 3 % de interés simple anual; banco B, un 1,5 % el primer semestre y un 1,4 % el segundo, aplicados sobre el capital inicial cada vez (no acumulativo). Compara el interés total al cabo de un año para un capital de 1 000 €.
+
+## Resumen visual
+
+**Proporcionalidad compuesta**
+
+$$\text{Si aumenta} \to \text{aumenta la buscada: directa (fracción tal cual)}$$
+$$\text{Si aumenta} \to \text{disminuye la buscada: inversa (fracción invertida)}$$
+
+**Regla de tres compuesta**
+
+$$\text{valor}_2 = \text{valor}_1 \cdot \prod \text{(fracciones directas o invertidas)}$$
+
+**Cadenas de porcentajes**
+
+$$\text{Precio final} = \text{Precio inicial} \cdot (\text{índice}_1 \cdot \text{índice}_2 \cdots)$$
+
+El orden de los índices no altera el resultado; para deshacer la cadena, se
+divide entre el producto de los índices.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Antes de calcular, decide si cada magnitud es directa o inversamente proporcional a la que buscas.
+2. En la regla de tres compuesta, cada magnitud aporta una fracción: tal cual si es directa, invertida si es inversa.
+3. Una cadena de porcentajes se calcula multiplicando todos los índices, en cualquier orden.
+4. Para deshacer una cadena de porcentajes y hallar el precio original, se divide entre el producto de los índices.
+5. Al comparar ofertas, los descuentos encadenados no se suman: hay que multiplicar los índices y comparar.
+:::
+
+## Autoevaluación
+
+1. En «12 grifos llenan un depósito en 5 horas», ¿los grifos son directa o inversamente proporcionales al tiempo?
+2. 4 máquinas fabrican 300 piezas en 6 horas. ¿Cuántas piezas fabricarán 3 máquinas en 8 horas?
+3. 6 obreros hacen una obra en 20 días. ¿Cuántos días tardarán 8 obreros en hacer la misma obra?
+4. 5 grifos llenan un depósito de 400 L en 3 horas. ¿Cuántas horas tardarán 4 grifos en llenar un depósito de 600 L?
+5. Un artículo cuesta 60 € antes de impuestos. Se le aplica un descuento del 15 % y después el IVA del 21 %. Calcula el precio final.
+6. El precio final de un artículo, con un 20 % de descuento y el IVA del 21 % ya aplicados, es 96,80 €. Calcula el precio original.
+7. Compara un descuento único del 30 % con dos descuentos seguidos del 15 % y del 15 %. ¿Cuál es más barato?
+8. **Verdadero o falso, justificando:** «Aplicar un 20 % de descuento y luego un 10 % adicional equivale a un 30 % de descuento único».
+9. **Encuentra el error.** Un alumno calcula que si 3 grifos llenan un depósito en 8 horas, 6 grifos tardarán 16 horas. ¿Dónde falla?
+10. Dos tiendas ofrecen: tienda A, un 35 % de descuento directo; tienda B, un 20 % de descuento y, sobre el precio ya rebajado, un 15 % adicional. ¿Cuál conviene más?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Inversamente proporcional**: más grifos, menos horas.
+
+2. $300 \cdot \frac{3}{4} \cdot \frac{8}{6} = 300 \cdot 0{,}75 \cdot 1{,}3\overline{3} = 300$. Comprobación por trabajo: $\frac{300}{4\cdot6}=12{,}5$ piezas/máquina-hora; $3\cdot8=24$ máquina-horas; $12{,}5\cdot24=300$ piezas.
+
+3. $20 \cdot \frac{6}{8} = 15$ días.
+
+4. $3 \cdot \frac{600}{400} \cdot \frac{5}{4} = 3 \cdot 1{,}5 \cdot 1{,}25 = 5{,}625$ horas.
+
+5. $60 \cdot 0{,}85 \cdot 1{,}21 = 61{,}71$ €.
+
+6. $\frac{96{,}80}{0{,}80 \cdot 1{,}21} = \frac{96{,}80}{0{,}968} = 100$ €.
+
+7. Descuento único: índice $0{,}70$. Dos descuentos: $0{,}85 \cdot 0{,}85 = 0{,}7225$. Como $0{,}70 < 0{,}7225$, el **descuento único del 30 %** es más barato.
+
+8. **Falso.** $0{,}80 \cdot 0{,}90 = 0{,}72$: el descuento total equivalente es del 28 %, no del 30 %.
+
+9. Ha tratado la relación como directa. Es inversa: más grifos llenan el depósito en **menos** tiempo, no en más. El cálculo correcto es $8 \cdot \frac{3}{6} = 4$ horas.
+
+10. Tienda A: índice $0{,}65$. Tienda B: $0{,}80 \cdot 0{,}85 = 0{,}68$. Como $0{,}65 < 0{,}68$, la **tienda A** conviene más.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Identificar relación directa o inversa | | | |
+| Aplicar la regla de tres compuesta | | | |
+| Calcular y deshacer una cadena de porcentajes | | | |
+| Comparar ofertas comerciales | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Proporciones: juego"** — PhET Interactive Simulations, Universidad de Colorado. Refuerza la constante de proporcionalidad que subyace a cada fracción de la regla de tres compuesta. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/proportion-playground>
+- **Porcentajes y proporcionalidad — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

@@ -1,0 +1,85 @@
+---
+title: "Solucionario — La célula: ciclo celular, mitosis y meiosis"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/02-celula-ciclo-mitosis-meiosis-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El núcleo celular
+
+1. La envoltura nuclear rodea el núcleo con dos membranas y aísla su contenido del resto de la célula. Los poros de esa envoltura dejan entrar y salir moléculas concretas hacia el citoplasma. La cromatina es el ADN cuando está desenrollado, la situación habitual mientras la célula no se divide. El nucleolo es la zona donde se montan las piezas que después formarán los ribosomas.
+
+2. La envoltura nuclear se **disuelve**: desaparece justo cuando el ADN empieza a condensarse en cromosomas, al principio de la división celular.
+
+3. No, esa célula no se está dividiendo. Un núcleo granuloso y difuso corresponde a cromatina, la forma dispersa del material genético propia de una célula que funciona con normalidad; los cromosomas, en cambio, se ven como bastoncillos gruesos y bien definidos, y solo aparecen así cuando la célula se prepara para dividirse.
+
+4. Respuesta orientativa: la cromatina es como una manguera larga estirada por el suelo, ocupando mucho espacio pero fácil de usar en cualquier punto; el cromosoma es esa misma manguera enrollada y recogida, compacta y ordenada, pero no utilizable mientras está así enrollada. La célula la mantiene «estirada» (cromatina) mientras necesita leerla constantemente, y la enrolla (cromosoma) solo para moverla de forma segura durante la división.
+
+5. Mientras la célula fabrica ribosomas necesita leer activamente los genes implicados en esa tarea, algo que exige que el ADN esté disperso y accesible. Durante la división, toda la energía y la maquinaria de la célula se dedican a condensar el ADN y repartirlo correctamente; mantener el nucleolo activo en ese momento sería un gasto innecesario, así que la fabricación de ribosomas se detiene temporalmente y se retoma cuando el núcleo se reconstruye en las células hijas.
+
+6. Respuesta abierta: un esquema válido debe mostrar la envoltura nuclear como línea exterior con pequeños huecos (los poros), el nucleolo como una mancha densa dentro del núcleo, y la cromatina representada como hilos finos y dispersos que, en otro recuadro del mismo esquema, aparecen enrollados y compactos como cromosomas, con una flecha que indique el paso de un estado al otro al dividirse la célula.
+
+## Soluciones — 2. El ciclo celular
+
+7. G1: la célula crece y fabrica lo que necesita. S: se duplica todo el ADN. G2: se comprueba que la copia es correcta y la célula se prepara para dividirse. Fase M: se reparte el material genético entre dos células hijas.
+
+8. En la etapa **G2**.
+
+9. La interfase completa suma 9 + 7 + 3 = 19 horas de las 20 totales, es decir, el 95 % del ciclo (19/20 × 100).
+
+10. Perder el control en G2 es más grave porque esa comprobación es la última oportunidad de detectar un ADN mal copiado antes de repartirlo entre las células hijas; si falla, el error pasa directamente a la siguiente generación de células. Acortar G1, en cambio, retrasa el crecimiento y la preparación de la célula, pero no deja pasar directamente un ADN defectuoso a la división.
+
+11. La fase que más depende de que las reacciones químicas vayan rápido es la fase **S**, donde se duplica el ADN mediante reacciones enzimáticas sensibles a la temperatura. Si baja mucho la temperatura ambiente, esas reacciones se ralentizan, la fase S tardará más tiempo en completarse y, en consecuencia, todo el ciclo celular de la levadura se alargará y la gemación será más lenta.
+
+12. Las células de la médula ósea deben reponer constantemente los glóbulos rojos, que tienen una vida corta y se destruyen a diario en grandes cantidades, así que necesitan un ciclo celular rápido y frecuente. Las células del músculo cardíaco, en cambio, son en su mayoría células maduras que casi no se dividen tras el desarrollo, porque su función prioritaria es contraerse de forma continua y sincronizada, no producir copias de sí mismas.
+
+## Soluciones — 3. La mitosis: fases y función
+
+13. Respuesta abierta: cualquier regla mnemotécnica propia es válida si respeta el orden profase → metafase → anafase → telofase.
+
+14. Crecimiento: por ejemplo, el aumento de tamaño de las uñas o del pelo por producción continua de nuevas células. Reparación y renovación: la cicatrización de una herida en la piel mediante nuevas células que sustituyen a las dañadas. Reproducción asexual: una planta que se multiplica a partir de un esqueje, generando individuos genéticamente idénticos al original.
+
+15. Está en **metafase**. Las dos pistas son: los cromosomas ya están condensados (descarta la interfase, donde estarían dispersos como cromatina) y están alineados en una sola fila en el centro de la célula, sin separación todavía (lo que descarta la anafase, donde ya se estarían separando hacia los polos).
+
+16. Cada célula hija tendrá **78** cromosomas, igual que la célula de partida. La razón está en un paso previo a la propia mitosis: durante la fase S de la interfase ya se generó una copia entera de cada cromosoma, así que hay material de sobra para repartir uno completo a cada una de las dos células nuevas.
+
+17. Si la envoltura nuclear no se reconstruye bien en la telofase, las células hijas resultantes tendrían el material genético mal protegido o mal organizado dentro de un núcleo defectuoso. Eso podría impedir que esas células funcionen con normalidad o se dividan correctamente después, lo que retrasaría o dificultaría la regeneración completa del tejido dañado.
+
+18. Es posible porque la mitosis no ocurre de forma sincronizada en todas las células de un tejido: cada célula entra en su fase M en un momento distinto, según en qué punto de su propio ciclo celular se encontraba. Por eso, al observar un tejido en un instante concreto, se capturan células «congeladas» en distintas fases a la vez.
+
+## Soluciones — 4. La meiosis: fases y variabilidad genética
+
+19. Cuenta **2** divisiones sucesivas, y al final se obtienen **4** células hijas por cada célula que entra en el proceso.
+
+20. Lo que se separa ahí, y que la mitosis nunca separa, son los **cromosomas homólogos**: las dos parejas se distribuyen una a cada célula. En la mitosis, en cambio, lo único que se separa son las copias duplicadas de un mismo cromosoma, fabricadas en la fase S.
+
+21. Primera fuente: qué miembro de cada pareja de homólogos termina en un gameto concreto se decide de forma aleatoria, así que dos gametos de la misma persona pueden llevar combinaciones muy distintas de cromosomas heredados del padre y de la madre. Segunda fuente: durante la profase I, cromosomas homólogos intercambian trozos entre sí, de modo que un mismo cromosoma puede terminar llevando información mezclada de ambos progenitores en lugar de la de uno solo.
+
+22. Cada gameto tendrá **9** cromosomas, la mitad de los 18 originales: la primera división separa las 9 parejas de homólogos y la segunda reparte las copias de cada cromosoma sin reducir más el número.
+
+23. No son genéticamente idénticos porque cada óvulo y cada espermatozoide ya es único de partida: el reparto al azar de los cromosomas homólogos durante la meiosis hace que cada gameto reciba una combinación distinta, y el intercambio de fragmentos entre homólogos en la profase I mezcla aún más esa información. Al proceder de dos óvulos y dos espermatozoides distintos, cada mellizo hereda una combinación genética propia, distinta a la de su hermano, aunque ambos compartan los mismos padres.
+
+24. Se representaría un par de cromosomas homólogos, cada uno con un color de goma distinto (por ejemplo, rojo para el heredado de un progenitor y azul para el del otro). Materiales: gomas elásticas de colores, cinta adhesiva y unas tijeras. Montaje: colocar las dos gomas alineadas y cortar un tramo de cada una a la misma altura, intercambiando después los tramos cortados entre las dos gomas, de modo que cada una quede con un fragmento del color contrario. Comprobación: pedir a un compañero que identifique qué tramo procede de cada color original; si lo distingue con claridad, el modelo representa bien el intercambio.
+
+## Soluciones — 5. Mitosis y meiosis, cara a cara
+
+25. | | Mitosis | Meiosis |
+|---|---|---|
+| Nº de divisiones | Una | Dos |
+| Células hijas | 2 | 4 |
+| Nº de cromosomas | Igual que la madre | La mitad |
+| Para qué sirve | Que un organismo crezca, repare sus tejidos o se reproduzca sin pareja | Generar los óvulos y espermatozoides con información genética distinta entre sí |
+
+26. La **meiosis**, por el reparto al azar de los homólogos y el intercambio de fragmentos entre ellos.
+
+27. La célula que fabrica glóbulos rojos procede de **mitosis**: pertenece a un tejido que se renueva sin parar, y sus dos células resultantes conservan la dotación cromosómica completa, sin reducirla. El óvulo en formación procede de **meiosis**: está destinado a convertirse en gameto, así que necesita quedarse con solo la mitad de los cromosomas y ser genéticamente único, no una copia de las células que lo rodean en el ovario.
+
+28. La mitosis conserva porque produce células hijas genéticamente idénticas a la célula madre, útiles para crecer o reparar tejidos sin introducir cambios. La meiosis mezcla porque combina al azar los cromosomas de cada pareja e intercambia fragmentos entre homólogos, generando gametos todos distintos entre sí, lo que aporta variabilidad genética a la siguiente generación.
+
+29. Si el fallo ocurre en una célula que va a hacer **meiosis**, las cuatro células hijas (los gametos) tendrían un ADN incompleto o mal copiado, y esa carencia se transmitiría a la descendencia si ese gameto participa en una fecundación. Si el mismo fallo ocurre en una célula que va a hacer **mitosis**, el problema afecta solo a las dos células hijas de ese tejido concreto (por ejemplo, un fallo en una célula de la piel), sin ninguna consecuencia para la descendencia del organismo, aunque sí pueda perjudicar al propio individuo.
+
+30. Está al revés: la **mitosis** es la que produce dos células idénticas y sirve, entre otras cosas, para reparar tejidos; la **meiosis** es la que produce cuatro gametos genéticamente distintos entre sí. El compañero ha intercambiado las funciones de las dos divisiones.

@@ -1,0 +1,83 @@
+---
+title: "Cuaderno de ejercicios — Mutaciones, cáncer y biodiversidad"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/04-mutaciones-cancer-biodiversidad.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/04-mutaciones-cancer-biodiversidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`04-mutaciones-cancer-biodiversidad-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+:::
+
+## 1. Qué es una mutación y de dónde viene
+
+1. ● Define «mutación» con tus propias palabras, en una sola frase.
+2. ● Una enfermedad hereditaria se debe a la pérdida de un fragmento de cromosoma que arrastra doce genes seguidos. Clasifica el tipo de mutación.
+3. ● Ordena, de menor a mayor alcance sobre el material genético, los tres tipos de mutación según su clasificación.
+4. ●● Explica con tus propias palabras por qué una mutación génica puede cambiar la secuencia de un triplete sin que cambie el aminoácido que ese triplete codifica.
+5. ●● En una planta de trigo, una mutación cambia una única base de un gen que fabrica una enzima implicada en la fotosíntesis, y el nuevo triplete codifica un aminoácido distinto al original. Clasifica el tipo de mutación y explica si tendrá o no consecuencias sobre la proteína.
+6. ●●● Una célula de médula ósea recibe, tras una meiosis con reparto defectuoso de cromosomas, una copia de más del cromosoma 21. Clasifica el tipo de mutación según su alcance y explica en qué momento del proceso meiótico pudo producirse el fallo.
+
+## 2. Causas de las mutaciones
+
+7. ● Diferencia, en una frase cada una, mutación espontánea de mutación inducida.
+8. ● Nombra tres agentes mutagénicos distintos.
+9. ●● Explica por qué la mayoría de las mutaciones que sufre una persona a lo largo de su vida ocurren sin que exista ningún agente externo identificable.
+10. ●● Un cultivo de bacterias se expone en el laboratorio a rayos X y, tras el tratamiento, aparece un número mayor de colonias con mutaciones que en un cultivo de control sin exponer. Justifica qué tipo de causa está actuando aquí y si este resultado prueba que todas las mutaciones de ese cultivo son inducidas.
+11. ●●● Una fábrica vierte de forma continuada una sustancia sospechosa de ser mutagénica en un río. Describe, en pocas líneas, qué datos compararías entre una población de peces que vive río abajo de la fábrica y otra que vive río arriba para respaldar o descartar esa sospecha.
+12. ●●● Un anuncio de una crema solar afirma: «Elimina por completo el riesgo de mutaciones en la piel». Con lo aprendido sobre el origen de las mutaciones espontáneas, explica por qué ese titular es, como mínimo, engañoso.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si una mutación cambia una sola base de un gen pero el aminoácido resultante es el mismo que antes, ¿qué nombre recibe ese tipo concreto de mutación y por qué ocurre?
+:::
+
+## 3. Mutación y cáncer: el ciclo celular descontrolado
+
+13. ● Nombra los dos tipos de genes de control del ciclo celular que se mencionan en el apartado e indica qué función cumple cada uno quimicamente normal.
+14. ● ¿Es correcto afirmar que basta con una sola mutación para que se desarrolle un cáncer? Justifica tu respuesta.
+15. ●● El tejido del hígado tiene capacidad de regenerarse dividiendo sus células muchas veces a lo largo de la vida de una persona; el músculo cardíaco, en cambio, apenas divide sus células una vez alcanzada la edad adulta. Explica por qué el primero acumula, en general, más riesgo de mutaciones cancerígenas que el segundo.
+16. ●● En una célula aparece una mutación que deja permanentemente activado un gen que impulsa la división celular. En otra célula distinta aparece una mutación que apaga un gen que frena el ciclo. ¿Basta con cualquiera de las dos mutaciones, por separado, para producir un cáncer? Razona tu respuesta.
+17. ●●● Algunas personas nacen ya con una copia defectuosa de un gen supresor de tumores, de modo que les basta con que falle la segunda copia para perder toda protección frente a errores del ciclo celular. Explica por qué estas personas suelen desarrollar determinados tipos de cáncer a edades más tempranas que el resto de la población.
+18. ●●● Un estudio compara el número de mutaciones acumuladas en biopsias de piel de dos grupos de personas de la misma edad: un grupo trabaja en oficinas y el otro en la construcción, al aire libre. Predice qué grupo presentará, en general, más mutaciones acumuladas y relaciona tu respuesta con el mayor riesgo de cáncer de piel en profesiones expuestas al sol.
+
+## 4. Mutación, variabilidad y biodiversidad
+
+19. ● Explica por qué se dice que las mutaciones son la única fuente de variación genética genuinamente nueva en una población.
+20. ● Nombra los tres posibles efectos de una mutación sobre la capacidad de sobrevivir o reproducirse de un individuo.
+21. ●● En una población de caracoles de jardín, la mayoría tiene la concha rayada, lo que los camufla entre la hierba seca de su hábitat. Una mutación hace que, raramente, nazca algún caracol de concha lisa y sin rayas. Si un cambio en el clima favorece el crecimiento de un musgo liso y uniforme en la zona, explica qué ocurrirá, con el paso de las generaciones, con la proporción de caracoles de concha lisa.
+22. ●● Explica, con un ejemplo propio distinto al de los caracoles del ejercicio anterior, cómo una mutación que resultaba prácticamente irrelevante en un ambiente puede volverse beneficiosa si ese ambiente cambia.
+23. ●●● El uso masivo de un insecticida agrícola provoca que, en pocos años, la mayoría de una plaga de pulgones sea resistente a ese producto. Explica, paso a paso, cómo ha podido ocurrir esto sin que el insecticida haya «creado» la mutación de resistencia en los pulgones.
+24. ●●● Argumenta por qué una especie con muy poca variabilidad genética (por ejemplo, por conservar muy pocos individuos) corre más riesgo de extinguirse ante un cambio ambiental brusco que una especie con mucha variabilidad genética.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: una mutación que apaga un gen supresor de tumores no basta, por sí sola, para producir un cáncer. ¿Qué tienen que pasar además, según lo visto en ese apartado, para que la enfermedad llegue a desarrollarse?
+:::
+
+## 5. Investigar el cáncer: una labor colectiva
+
+25. ● ¿Qué descubrieron Michael Bishop y Harold Varmus, y en qué año lo hicieron?
+26. ● Nombra tres especialidades o profesiones distintas que pueden formar parte de un equipo de investigación sobre el cáncer.
+27. ●● Explica por qué no existe «una cura única» para el cáncer, relacionándolo con lo aprendido sobre los distintos genes que pueden mutar y originar la enfermedad.
+28. ●● Un vídeo que circula por redes sociales asegura que «una universidad ha encontrado la cura definitiva del cáncer, pero las farmacéuticas la ocultan». Señala, con dos argumentos basados en este apartado, por qué esa afirmación resulta poco creíble.
+29. ●●● Razona qué papel podría desempeñar un perfil de bioinformático o bioinformática, capaz de analizar con ordenadores enormes cantidades de datos genéticos, dentro de un equipo de investigación oncológica moderno.
+30. ●●● Redacta un texto breve (4-5 líneas), dirigido a un familiar que ha compartido por redes sociales un bulo sobre una «cura milagrosa» del cáncer, explicando con tus propias palabras por qué la investigación científica real avanza de una forma muy distinta a la que describe ese bulo.
+
+## Reto final
+
+31. ●●● Un periódico digital titula: «Descubierta una mutación que hace inmunes al cáncer a unos ratones de laboratorio». Redacta, combinando lo aprendido en los apartados 3, 4 y 5, tres preguntas que le harías al equipo de investigación antes de dar por buena esa noticia (piensa en el número de mutaciones implicadas, en si el hallazgo se ha repetido en otros laboratorios y en si es aplicable directamente a humanos).
+32. ●●● Explica, uniendo ideas de los apartados 3 y 4, por qué el mismo fenómeno —la aparición de mutaciones al azar— puede describirse a la vez como «la causa del cáncer» y como «la base de la biodiversidad», sin que eso sea una contradicción.

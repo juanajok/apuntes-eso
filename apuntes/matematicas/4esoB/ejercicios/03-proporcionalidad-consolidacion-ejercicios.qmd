@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Proporcionalidad: consolidación"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/03-proporcionalidad-consolidacion.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/03-proporcionalidad-consolidacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.2"
+    texto: "Justificar las soluciones óptimas de un problema desde diferentes perspectivas."
+  - codigo: "6.3"
+    texto: "Valorar la aportación de las matemáticas al progreso de la humanidad y su contribución a la superación de los retos que demanda la sociedad actual."
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+precios, pesos y porcentajes de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`03-proporcionalidad-consolidacion-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Mezclas
+
+1. ● Se mezclan 5 kg de frutos secos de 5 €/kg con 5 kg de 9 €/kg. Obtén el precio de la mezcla.
+2. ● Se mezclan 4 L de zumo puro (100 % de concentración) con 6 L de agua (0 %). Obtén la concentración de la mezcla.
+3. ●● Un tendero quiere combinar café de 6 €/kg y café de 10 €/kg hasta reunir 8 kg de mezcla que le salgan a 7 €/kg. Determina qué cantidad necesita de cada variedad.
+4. ●●● A partir de la fórmula de la media ponderada, argumenta por qué el resultado de combinar dos productos jamás puede quedar por encima del precio del ingrediente más caro.
+5. ● Se mezclan 3 kg de té de 12 €/kg con 7 kg de té de 4 €/kg. Obtén el precio de la mezcla.
+
+## 2. Aleaciones: ley y quilates
+
+1. ● De los 90 g que pesa una pulsera de plata, 63 g son plata pura. Halla la ley de la pieza.
+2. ● Un anillo de oro de 16 quilates pesa 60 g. Determina qué cantidad, en gramos, corresponde a oro puro.
+3. ●● Una pieza de 80 g tiene una ley de $0{,}65$. Determina qué peso, en gramos, corresponde a metal puro.
+4. ●●● Un colgante de oro pesa 48 g, de los cuales 30 g son oro puro. Halla la ley de la pieza y, a partir de ella, en cuántos quilates se expresaría.
+5. ● De los 120 g que pesa un lingote de plata, 108 g son plata pura. Halla la ley del lingote.
+
+## 3. Directa o inversa: decide antes de resolver
+
+1. ● Clasifica esta relación como directa o inversa: "cuantas más manzanas compro, más pago".
+2. ● Clasifica esta relación como directa o inversa: "cuantos más obreros trabajen en una obra, menos días se tardará en acabarla".
+3. ●● Un único grifo llena un depósito en 8 horas. Identifica el tipo de proporcionalidad que relaciona el número de grifos con el tiempo de llenado, y averigua cuánto tardarían 4 grifos idénticos abiertos a la vez.
+4. ●●● Una impresora saca 150 páginas con 3 cartuchos de tinta. Identifica el tipo de proporcionalidad que relaciona las páginas impresas con los cartuchos consumidos, y obtén cuántos cartuchos se necesitarían para imprimir 250 páginas.
+5. ● Clasifica esta relación como directa o inversa: "cuantas más cajas iguales se reparten entre los camiones disponibles, menos cajas lleva cada camión".
+
+## 4. Educación financiera: comparar antes de decidir
+
+1. ● Una tienda rebaja un artículo de 250 € un $20\%$, y esa misma semana añade otro $5\%$ de rebaja adicional. Halla el precio final y el porcentaje de descuento que representa en total.
+2. ● Si un precio de 200 € sube un $25\%$ y después baja otro $25\%$, ¿se recupera el valor original? Compruébalo con los números.
+3. ●● Comparando un depósito al $4\%$ de interés simple anual con otro al $3{,}9\%$ de interés compuesto anual, ¿cuál resulta más rentable para $2\,000$ € invertidos durante 3 años?
+4. ●●● De una nómina de $1\,800$ € brutos se descuenta un $12\%$ para IRPF y, por separado, un $6{,}4\%$ para la Seguridad Social (los dos porcentajes se calculan sobre el bruto). Obtén el importe que finalmente se cobra.
+5. ● Un artículo de 300 € sube un $10\%$ y, más tarde, baja otro $10\%$. Halla el precio final resultante y compáralo con los 300 € iniciales.
+
+## Reto final
+
+1. ●●● Con la mezcla de té del ejercicio 5 del apartado 1, indica si aumentar la cantidad del té más barato (manteniendo fija la del más caro) acercaría el precio final hacia arriba o hacia abajo, sin volver a resolver ningún cálculo.
+2. ●●● Retoma la joya de oro del ejercicio 4 del apartado 2 (ley $0{,}625$, $15$ quilates). Indica si esa relación entre el peso de oro puro y el peso total es un ejemplo de proporcionalidad directa o inversa, y justifica tu respuesta.
+3. ●●● El descuento sucesivo del ejercicio 1 del apartado 4 (un $20\%$ y luego un $5\%$) se puede entender como dos proporcionalidades directas aplicadas una tras otra. Explica por qué encadenar así dos proporcionalidades directas no equivale a sumar sin más los dos porcentajes.
+4. ●●● Compara el ejercicio 3 del apartado 3 (los grifos) con el ejercicio 3 del apartado 4 (interés simple frente a compuesto): en el primero, aumentar el número de grifos reduce el tiempo necesario; en el segundo, aumentar el tiempo hace que el interés compuesto crezca más deprisa que el simple. Explica a qué se debe esa diferencia en cómo influye el paso de las magnitudes en cada caso.
+5. ●●● Sintetiza los cuatro apartados: explica por qué, en mezclas, aleaciones, proporcionalidad directa o inversa, y en finanzas, el primer paso realmente decisivo es identificar qué relación (una proporción fija, un cociente constante, un producto constante, o una aplicación sucesiva) conecta las magnitudes, antes de hacer ningún cálculo.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Composición de una traslación y un giro sobre un triángulo</title>
+  <desc id="desc">Un triángulo ABC en tres posiciones sucesivas, cada una en un color distinto. La primera, en negro con trazo continuo, es la figura original, con vértices A, B y C. Una flecha indica el primer movimiento, una traslación, que lleva la figura hasta una segunda posición, dibujada en azul con trazo discontinuo, con vértices A', B' y C'; el vértice C' pasa a ser, además, el centro del segundo movimiento. El segundo movimiento es un giro de 90 grados alrededor de ese punto, marcado con un pequeño arco, que lleva la figura azul hasta una tercera posición, dibujada en naranja con trazo continuo, con vértices A'', B'' y C''. El vértice C'' coincide exactamente con el centro de giro, por lo que no se desplaza en este segundo paso. El resultado final, el triángulo naranja, es la composición de los dos movimientos aplicados uno detrás del otro sobre la figura original en negro.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejecomp" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="350" y="24" class="tt" text-anchor="middle">Traslación seguida de un giro de 90°</text>
+  <polygon points="100,300 160,300 130,240" fill="none" stroke="#1f2933" stroke-width="2.4"/>
+  <circle cx="100" cy="300" r="4" fill="#1f2933"/>
+  <circle cx="160" cy="300" r="4" fill="#1f2933"/>
+  <circle cx="130" cy="240" r="4" fill="#1f2933"/>
+  <text x="92" y="320" class="et" text-anchor="end">A</text>
+  <text x="168" y="320" class="et" text-anchor="start">B</text>
+  <text x="130" y="224" class="et" text-anchor="middle">C</text>
+  <text x="130" y="336" class="pq" text-anchor="middle">1. Figura original</text>
+  <line x1="112" y1="288" x2="242" y2="220" stroke="#3d7ea6" stroke-width="2" marker-end="url(#ejecomp)"/>
+  <text x="175" y="240" class="pq" text-anchor="middle" fill="#3d7ea6">2. Traslación</text>
+  <polygon points="250,220 310,220 280,160" fill="#3d7ea6" fill-opacity="0.15" stroke="#3d7ea6" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <circle cx="250" cy="220" r="4" fill="#3d7ea6"/>
+  <circle cx="310" cy="220" r="4" fill="#3d7ea6"/>
+  <circle cx="280" cy="160" r="4" fill="#3d7ea6"/>
+  <text x="250" y="206" class="et" text-anchor="middle" fill="#3d7ea6">A′</text>
+  <text x="322" y="224" class="et" text-anchor="start" fill="#3d7ea6">B′</text>
+  <text x="272" y="150" class="et" text-anchor="end" fill="#3d7ea6">C′</text>
+  <text x="280" y="256" class="pq" text-anchor="middle" fill="#3d7ea6">3. Posición intermedia</text>
+  <path d="M264.4,191.3 A35,35 0 0,0 248.7,144.4" fill="none" stroke="#c99a2e" stroke-width="2"/>
+  <text x="215" y="180" class="pq" text-anchor="end" fill="#c99a2e">4. Giro de 90° en O</text>
+  <line x1="285" y1="155" x2="330" y2="140" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="334" y="140" class="pq" text-anchor="start" fill="#7b8794">O = C′ = C″ (centro de giro)</text>
+  <polygon points="220,130 220,190 280,160" fill="#c0563a" fill-opacity="0.18" stroke="#c0563a" stroke-width="2.4"/>
+  <circle cx="220" cy="130" r="4" fill="#c0563a"/>
+  <circle cx="220" cy="190" r="4" fill="#c0563a"/>
+  <circle cx="280" cy="160" r="4" fill="#c0563a"/>
+  <text x="206" y="126" class="et" text-anchor="end" fill="#c0563a">A″</text>
+  <text x="206" y="196" class="et" text-anchor="end" fill="#c0563a">B″</text>
+  <text x="220" y="108" class="pq" text-anchor="middle" fill="#c0563a">5. Posición final</text>
+  <rect x="460" y="220" width="215" height="120" rx="8" class="caja"/>
+  <line x1="478" y1="244" x2="510" y2="244" stroke="#1f2933" stroke-width="2.4"/>
+  <text x="518" y="248" class="pq" text-anchor="start">Original</text>
+  <line x1="478" y1="272" x2="510" y2="272" stroke="#3d7ea6" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <text x="518" y="276" class="pq" text-anchor="start">Tras la traslación</text>
+  <line x1="478" y1="300" x2="510" y2="300" stroke="#c0563a" stroke-width="2.4"/>
+  <text x="518" y="304" class="pq" text-anchor="start">Tras el giro (resultado final)</text>
+  <text x="567" y="326" class="pq" text-anchor="middle">La composición equivale</text>
+  <text x="567" y="338" class="pq" text-anchor="middle">a un único movimiento.</text>
+</svg>

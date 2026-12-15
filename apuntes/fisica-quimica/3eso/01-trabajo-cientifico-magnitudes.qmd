@@ -1,0 +1,684 @@
+---
+title: "El trabajo científico, magnitudes y unidades"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 1
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Las destrezas científicas básicas"
+saberes_basicos: >
+  Utilización de metodologías de la investigación científica para la
+  identificación y formulación de cuestiones, la elaboración de hipótesis y la
+  comprobación experimental de las mismas. El trabajo en el laboratorio. Normas
+  de seguridad en un laboratorio. Identificación e interpretación del etiquetado
+  de productos químicos. Reciclaje y eliminación de residuos en el laboratorio.
+  Magnitudes derivadas. Sistema Internacional de Unidades. Cambio de unidades.
+  Factores de conversión. Notación científica. Cifras significativas. Registro
+  de datos y resultados empleando tablas, gráficos y expresiones matemáticas.
+  Introducción a la elaboración de un informe científico. Selección e
+  interpretación de la información relevante de un texto de divulgación
+  científica.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental."
+    donde: "Apartado 1, y en particular 1.3: el criterio de falsabilidad aplicado a cuatro afirmaciones reales, dos científicas y dos que no lo son."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Apartado 1.4 y los ejercicios ●●● del apartado 7: diseñar el experimento, no solo ejecutarlo. En 3º ya sin guion previo."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 2 a 5: magnitudes derivadas, factores de conversión encadenados, notación científica y cifras significativas. Es el núcleo del tema."
+  - codigo: "3.3"
+    texto: "Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud, la conservación del medio ambiente y el cuidado de las instalaciones."
+    donde: "Apartado 6: normas, pictogramas del etiquetado y qué se hace con los residuos al terminar."
+objetivos:
+  - "Distinguir una hipótesis comprobable de una afirmación que no admite refutación"
+  - "Diferenciar magnitudes fundamentales y derivadas y expresarlas en unidades del SI"
+  - "Convertir unidades, incluidas las compuestas, mediante factores de conversión"
+  - "Expresar cantidades en notación científica y con las cifras significativas correctas"
+  - "Interpretar los pictogramas de peligro y gestionar los residuos de una práctica"
+  - "Elaborar un informe científico a partir de datos experimentales propios"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/MetodoCientifico3.pdf y 3-eso/LaMedida3.pdf; 4-eso/Magnitudes.pdf, 4-eso/CifrasErrores.pdf y 4-eso/NormasLab.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_el_trabajo_cientifico-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de la secuencia con que se introducen las magnitudes derivadas y la notación científica. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/actividad-cientifica/actividad-cientifica-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de las etapas del método científico. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Distinguir una hipótesis comprobable de una afirmación que no admite refutación"
+    actividades: "Apartado 1 (Cómo trabaja la ciencia), ejercicios de esa sección"
+    criterio: "2.1, 2.2"
+  - objetivo: "Diferenciar magnitudes fundamentales y derivadas y expresarlas en unidades del SI"
+    actividades: "Apartado 2 (Magnitudes fundamentales y derivadas), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Convertir unidades, incluidas las compuestas, mediante factores de conversión"
+    actividades: "Apartado 3 (Factores de conversión), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+  - objetivo: "Expresar cantidades en notación científica y con las cifras significativas correctas"
+    actividades: "Apartado 4 (Notación científica), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+  - objetivo: "Interpretar los pictogramas de peligro y gestionar los residuos de una práctica"
+    actividades: "Apartado 6 (El laboratorio), ejercicios de esa sección"
+    criterio: "3.3"
+  - objetivo: "Elaborar un informe científico a partir de datos experimentales propios"
+    actividades: "Apartado 7 (Comunicar: del dato al informe), ejercicios de esa sección"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un experimento que costó 125 millones de dólares\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | A · Las destrezas científicas básicas |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Método científico y unidades básicas (FyQ 2º ESO); potencias de 10 y proporcionalidad (Matemáticas) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** una hipótesis comprobable de una que no lo es.
+2. **Diferenciar** magnitudes fundamentales y derivadas.
+3. **Convertir** unidades, incluidas las compuestas como km/h.
+4. **Expresar** cantidades en notación científica y con las cifras correctas.
+5. **Trabajar** con seguridad en el laboratorio y gestionar los residuos.
+6. **Elaborar** un informe científico con datos propios.
+
+## ¿Qué necesitas recordar?
+
+1. De 2º ESO: ¿cuáles son las etapas del método científico?
+2. De 2º ESO: ¿cuántos metros son 3,5 km?
+3. De Matemáticas: ¿cuánto vale $10^{-3}$?
+4. ¿Cuántos segundos tiene una hora?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Observación, pregunta, hipótesis, experimentación, análisis y conclusión. El
+   orden importa menos de lo que parece; lo que no se puede saltar es la
+   comprobación.
+2. $3\,500$ m.
+3. $10^{-3} = \dfrac{1}{1\,000} = 0{,}001$.
+4. $60 \cdot 60 = 3\,600$ s. Ese número aparecerá en todos los cambios de
+   unidad de velocidad del tema.
+:::
+
+## Un experimento que costó 125 millones de dólares
+
+En septiembre de 1999 la NASA perdió la sonda *Mars Climate Orbiter*, que había
+costado 125 millones de dólares. Según el informe de la comisión de
+investigación, un programa de tierra entregaba el impulso de los propulsores en
+**libras-fuerza · segundo** y el que lo recibía esperaba **newton · segundo**.
+Nadie cruzó los datos, y la sonda llegó a Marte con la trayectoria mal
+calculada.
+
+En 2º ESO las unidades eran la parte aburrida del final del ejercicio. En 3º
+dejan de serlo: **buena parte de los errores de este curso serán errores de
+unidades**, no de razonamiento.
+
+## 1. Cómo trabaja la ciencia
+
+### 1.1 Las etapas, otra vez
+
+Ya las conoces de 2º ESO:
+
+$$\text{observación} \to \text{pregunta} \to \text{hipótesis} \to
+\text{experimento} \to \text{análisis} \to \text{conclusión}$$
+
+Pero el decreto de 3º quita una expresión que sí estaba en 2º: **«de forma
+guiada»**. Ahora se espera que seas tú quien decide qué medir y cómo, no que
+sigas un guion.
+
+### 1.2 Qué hace que una hipótesis sea científica
+
+Una **hipótesis** es una respuesta provisional que se puede poner a prueba. Y
+«poner a prueba» significa algo muy concreto:
+
+> Una hipótesis es científica si se puede imaginar un **resultado empírico** que
+> la **demostraría falsa**.
+
+Dice «empírico» y no «de laboratorio» a propósito. En astronomía o en geología
+no se pueden montar experimentos, y aun así se contrastan hipótesis: con
+observaciones sistemáticas que podrían haber salido de otra manera.
+
+Eso se llama **falsabilidad**, y es una idea del filósofo Karl Popper. No basta
+con que una afirmación tenga palabras técnicas o con que mucha gente la crea.
+
+Ahora bien, ser falsable es **necesario pero no suficiente**. Una afirmación
+científica bien asentada además se ha comprobado varias veces, la han repetido
+otros equipos, encaja con lo que ya se sabe y explica cosas que antes no se
+explicaban. La falsabilidad es la puerta de entrada, no el sello de calidad.
+
+### 1.3 Cuatro afirmaciones
+
+| Afirmación | ¿Se puede refutar? |
+|---|---|
+| «Un cuerpo en caída libre acelera 9,8 m/s² cada segundo» | **Sí**: mides y compruebas |
+| «Este jarabe cura el resfriado en una semana» | **Sí**: grupo con jarabe y grupo sin él |
+| «Los cristales energéticos mejoran tu aura» | **No**: nadie puede medir un aura |
+| «Todo ocurre por una razón» | **No**: cualquier resultado la confirma |
+
+Fíjate en la segunda fila: el jarabe **es** una hipótesis científica, y resulta
+que al comprobarla sale falsa —el resfriado dura una semana con jarabe y sin
+él—. Que una hipótesis sea científica no significa que sea verdad. Significa que
+la realidad puede llevarle la contraria.
+
+Y fíjate en la cuarta: parece inofensiva, pero **cualquier** cosa que pase la
+confirma. Una afirmación que no puede fallar nunca no informa de nada.
+
+::: {.callout-note title="Vocabulario"}
+- **Hipótesis**: respuesta provisional que se puede poner a prueba.
+- **Falsable**: que se puede imaginar un resultado que la refutaría.
+- **Pseudociencia**: lo que imita la forma de la ciencia sin admitir comprobación.
+- **Variable controlada**: la que se mantiene fija para poder atribuir el efecto a otra.
+- **Grupo de control**: en un estudio de tratamiento, el que no lo recibe.
+:::
+
+### 1.4 Diseñar el experimento
+
+Para que un experimento diga algo hay que **cambiar una sola cosa cada vez**:
+
+- **Variable independiente**: la que tú cambias.
+- **Variable dependiente**: la que mides.
+- **Variables controladas**: todas las demás, que dejas fijas.
+- **Referencia de comparación**: aquello con lo que contrastas el resultado.
+
+Ese último punto necesita un matiz. Cuando pruebas un **tratamiento** —un
+fertilizante, un medicamento, un método de estudio— la referencia tiene que ser
+un **grupo de control** que no lo recibe; sin él no sabrías qué habría pasado de
+todos modos.
+
+Pero no todos los experimentos son así. Si mides la dilatación de una varilla al
+calentarla, tu referencia es **la medida inicial**; si calibras una balanza, es
+una **masa patrón**. La regla no es «siempre grupo de control», sino **siempre
+algo con lo que comparar**.
+
+### Ejercicios
+
+1. ● Di si son falsables: «el agua hierve a 100 °C al nivel del mar»; «los astros influyen en tu carácter».
+2. ●● Formula una hipótesis comprobable sobre qué hace que un azucarillo se disuelva más deprisa.
+3. ●● En el experimento anterior, identifica la variable independiente, la dependiente y dos controladas.
+4. ●●● Un anuncio dice que una crema «reduce las arrugas en un 87 % de los casos». ¿Qué información te faltaría para saber si el dato significa algo?
+
+## 2. Magnitudes fundamentales y derivadas
+
+Una **magnitud** es cualquier propiedad que se puede medir. El Sistema
+Internacional elige **siete magnitudes fundamentales** y define todas las demás a
+partir de ellas.
+
+Cuatro de ellas aparecerán constantemente este curso:
+
+| Magnitud fundamental | Unidad | Símbolo |
+|---|---|---|
+| Tiempo | segundo | s |
+| Longitud | metro | m |
+| Masa | kilogramo | kg |
+| Temperatura | kelvin | K |
+
+La cuarta llegará en el tema 2, y verás allí por qué la temperatura del SI no se
+mide en grados centígrados.
+
+Las tres restantes se usan menos, pero conviene saber que están:
+
+| Magnitud fundamental | Unidad | Símbolo |
+|---|---|---|
+| Cantidad de sustancia | mol | mol |
+| Intensidad de corriente | amperio | A |
+| Intensidad luminosa | candela | cd |
+
+El **mol** es la protagonista del tema 7 y el **amperio**, la del tema 12. La
+candela no la usarás, pero está ahí porque medir la luz que percibe un ojo humano
+resultó no poder deducirse de las demás.
+
+Todo lo demás es **derivado**: se obtiene combinando las anteriores.
+
+| Magnitud derivada | Se calcula | Unidad SI |
+|---|---|---|
+| Superficie | $l \cdot l$ | m² |
+| Volumen | $l \cdot l \cdot l$ | m³ |
+| Velocidad | $\dfrac{\text{espacio}}{\text{tiempo}}$ | m/s |
+| Aceleración | $\dfrac{\text{velocidad}}{\text{tiempo}}$ | m/s² |
+| Densidad | $\dfrac{\text{masa}}{\text{volumen}}$ | kg/m³ |
+| Fuerza | $m \cdot a$ | N (newton) |
+
+::: {.callout-tip title="Recuerda"}
+La unidad de una magnitud derivada **se deduce de su fórmula**, no se memoriza.
+
+Si la densidad es masa entre volumen, su unidad tiene que ser una de masa entre
+una de volumen: kg/m³. Si la aceleración es velocidad entre tiempo, su unidad es
+(m/s)/s, es decir m/s².
+
+Esto además sirve de comprobación: si al resolver un problema de densidad te
+salen kg·m³, has multiplicado donde tocaba dividir.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **masa** y **peso**.
+
+La masa es la cantidad de materia y se mide en kilogramos; el peso es la fuerza
+con que la Tierra la atrae y se mide en **newtons**. Tu masa es la misma en la
+Luna y en la Tierra; tu peso, no.
+
+Que en la báscula del baño ponga «kg» es un uso coloquial, no físico. En este
+curso se distinguen, y en el tema 10 verás que $P = m \cdot g$.
+:::
+
+### Ejercicios
+
+1. ● Di si son fundamentales o derivadas: tiempo, superficie, temperatura, velocidad.
+2. ● Deduce la unidad SI del caudal, que es volumen entre tiempo.
+3. ●● Un cuerpo tiene 250 g de masa y ocupa 100 cm³. Calcula su densidad en g/cm³.
+4. ●●● La presión es fuerza entre superficie. Deduce su unidad SI a partir de que la fuerza se mide en newtons.
+
+## 3. Factores de conversión
+
+Un **factor de conversión** es una fracción que vale 1 porque arriba y abajo hay
+la misma cantidad escrita de dos maneras:
+
+$$\frac{1\,000 \ \text{m}}{1 \ \text{km}} = 1
+\qquad\qquad
+\frac{1 \ \text{h}}{3\,600 \ \text{s}} = 1$$
+
+Multiplicar por 1 no cambia el valor, solo la forma de escribirlo. Y como las
+unidades se simplifican igual que los números, basta con **colocar el factor de
+modo que se tache lo que sobra**.
+
+### Ejemplo resuelto
+
+*Pasa 45 km a metros.*
+
+$$45 \ \cancel{\text{km}} \cdot \frac{1\,000 \ \text{m}}{1 \ \cancel{\text{km}}}
+= 45\,000 \ \text{m}$$
+
+El km está arriba en el dato, así que en el factor tiene que ir abajo para
+cancelarse. Si lo pones al revés te salen «km²/m», que no es nada, y eso mismo te
+avisa del error.
+
+### Ejemplo a medias
+
+*Pasa 54 km/h a m/s. Completa los huecos.*
+
+$$54 \ \frac{\text{km}}{\text{h}}
+\cdot \frac{\underline{\phantom{1\,000}} \ \text{m}}{1 \ \text{km}}
+\cdot \frac{1 \ \text{h}}{\underline{\phantom{3\,600}} \ \text{s}}
+= \underline{\phantom{15}} \ \text{m/s}$$
+
+Y comprueba el resultado con el atajo: $54 : 3{,}6$.
+
+### 3.1 Unidades compuestas: dos factores a la vez
+
+Aquí está lo nuevo de 3º. Para pasar de km/h a m/s hay que convertir **el
+numerador y el denominador**.
+
+### Ejemplo resuelto
+
+*Pasa 72 km/h a m/s.*
+
+$$72 \ \frac{\cancel{\text{km}}}{\cancel{\text{h}}}
+\cdot \frac{1\,000 \ \text{m}}{1 \ \cancel{\text{km}}}
+\cdot \frac{1 \ \cancel{\text{h}}}{3\,600 \ \text{s}}
+= \frac{72 \cdot 1\,000}{3\,600} \ \frac{\text{m}}{\text{s}} = 20 \ \text{m/s}$$
+
+**Comprobación de sentido**: 72 km/h es la velocidad de un coche por carretera, y
+20 m/s significa que recorre veinte metros cada segundo. Un campo de fútbol en
+cinco segundos. Encaja.
+
+::: {.callout-tip title="Recuerda"}
+$$\text{de km/h a m/s} \ \longrightarrow \ \text{dividir entre } 3{,}6$$
+$$\text{de m/s a km/h} \ \longrightarrow \ \text{multiplicar por } 3{,}6$$
+
+Ese 3,6 sale de $\frac{3\,600}{1\,000}$, es decir, de los dos factores juntos. Es
+un atajo legítimo **si sabes de dónde viene**; si lo memorizas suelto, el día que
+te pidan pasar g/cm³ a kg/m³ no te servirá de nada.
+:::
+
+### Ejemplo resuelto
+
+*Pasa 1,5 g/cm³ a kg/m³.*
+
+$$1{,}5 \ \frac{\cancel{\text{g}}}{\cancel{\text{cm}^3}}
+\cdot \frac{1 \ \text{kg}}{1\,000 \ \cancel{\text{g}}}
+\cdot \frac{10^6 \ \cancel{\text{cm}^3}}{1 \ \text{m}^3}
+= \frac{1{,}5 \cdot 10^6}{1\,000} \ \frac{\text{kg}}{\text{m}^3}
+= 1\,500 \ \text{kg/m}^3$$
+
+El $10^6$ del segundo factor viene de que un metro cúbico son un millón de
+centímetros cúbicos: la unidad va al cubo, así que el factor va al cubo.
+
+De aquí sale un dato que conviene tener en la cabeza: la densidad del agua es
+**1 g/cm³ = 1 000 kg/m³**.
+
+### Ejercicios
+
+1. ● Pasa a metros: 0,8 km; 350 cm.
+2. ● Pasa 2,5 h a segundos.
+3. ●● Pasa 90 km/h a m/s.
+4. ●● Pasa 15 m/s a km/h.
+5. ●●● Pasa 0,92 g/cm³ (la densidad del hielo) a kg/m³ y explica, comparándola con la del agua, por qué el hielo flota.
+
+## 4. Notación científica
+
+La ciencia maneja números absurdamente grandes y absurdamente pequeños:
+
+$$\text{distancia a la Luna} \approx 384\,000\,000 \ \text{m}$$
+$$\text{diámetro de un átomo} \approx 0{,}000\,000\,000\,1 \ \text{m}$$
+
+Escribirlos así es incómodo y se presta a contar ceros mal. La **notación
+científica** los escribe como
+
+$$a \cdot 10^n \qquad \text{con} \quad 1 \leq a < 10$$
+
+$$384\,000\,000 = 3{,}84 \cdot 10^8
+\qquad
+0{,}000\,000\,000\,1 = 1 \cdot 10^{-10}$$
+
+**La coma se mueve hasta dejar una sola cifra delante**, y el exponente cuenta
+cuántos lugares se movió: positivo si el número era grande, negativo si era
+pequeño.
+
+### 4.1 Operar
+
+| | Cómo |
+|---|---|
+| **Multiplicar** | Se multiplican los números y **se suman** los exponentes |
+| **Dividir** | Se dividen los números y **se restan** los exponentes |
+| **Sumar o restar** | Hay que **igualar antes los exponentes** |
+
+$$(3 \cdot 10^5) \cdot (2 \cdot 10^3) = 6 \cdot 10^8$$
+$$(8 \cdot 10^7) : (2 \cdot 10^4) = 4 \cdot 10^3$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar directamente sin igualar los exponentes:
+
+$$3 \cdot 10^5 + 2 \cdot 10^4 \neq 5 \cdot 10^9$$
+
+Hay que ponerlos en la misma potencia primero:
+
+$$3 \cdot 10^5 + 0{,}2 \cdot 10^5 = 3{,}2 \cdot 10^5$$
+
+Compruébalo en números normales: $300\,000 + 20\,000 = 320\,000$. ✓
+
+Es lo mismo que con las fracciones en Matemáticas: para sumar hace falta un
+denominador común; aquí hace falta un exponente común.
+:::
+
+### Ejercicios
+
+1. ● Escribe en notación científica: 45 000; 0,0032.
+2. ● Escribe en notación decimal: $2{,}7 \cdot 10^4$; $5 \cdot 10^{-3}$.
+3. ●● Calcula: $(4 \cdot 10^6) \cdot (2{,}5 \cdot 10^{-2})$.
+4. ●● Calcula: $(9 \cdot 10^{-4}) : (3 \cdot 10^{-6})$.
+5. ●●● Calcula: $6 \cdot 10^3 + 4 \cdot 10^2$ y comprueba el resultado en notación decimal.
+
+## 5. Cifras significativas
+
+Una regla o una balanza no dan cifras infinitas. Las **cifras significativas** de
+una medida son las que se conocen con seguridad más la primera dudosa: dicen
+**cuánta información hay realmente** en el número.
+
+### 5.1 Cuáles cuentan
+
+| Regla | Ejemplo | Cifras |
+|---|---|---|
+| Toda cifra distinta de cero cuenta | 3,47 | 3 |
+| Los ceros **entre** cifras cuentan | 2,05 | 3 |
+| Los ceros **a la izquierda** no cuentan | 0,0034 | 2 |
+| Los ceros **finales tras la coma** sí cuentan | 0,00340 | 3 |
+
+Ese último caso es el que más sorprende y el más importante: escribir 0,0034 y
+0,00340 **no es lo mismo**. El cero final dice que has medido hasta ahí y que
+salió cero, no que no lo sepas.
+
+### 5.2 Al operar
+
+- **Multiplicar y dividir**: el resultado lleva tantas cifras significativas como
+  el dato que menos tenga.
+- **Sumar y restar**: el resultado lleva tantos decimales como el dato que menos
+  tenga.
+
+### Ejemplo resuelto
+
+*Un rectángulo mide 2,5 cm × 1,20 cm. ¿Cuál es su superficie?*
+
+$$2{,}5 \cdot 1{,}20 = 3{,}00 \ \text{cm}^2$$
+
+Pero el 2,5 solo tiene **dos** cifras significativas, así que el resultado no
+puede tener tres:
+
+$$A = 3{,}0 \ \text{cm}^2$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Copiar todos los decimales de la calculadora.
+
+Si mides con una regla milimetrada y escribes que un lápiz mide
+$14{,}2857142857$ cm, estás afirmando que conoces su longitud con una precisión
+de una diezmilmillonésima de centímetro. Con una regla del instituto.
+
+**Un resultado no puede ser más preciso que la peor de sus medidas.** Dar cifras
+de más no es ser cuidadoso: es afirmar algo falso.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántas cifras significativas tienen: 4,06; 0,00250; 78,0?
+2. ●● Calcula con las cifras correctas: $3{,}2 \cdot 4{,}157$.
+3. ●● Calcula con las cifras correctas: $12{,}4 + 3{,}26$.
+4. ●●● Explica por qué 5,0 cm y 5,00 cm no expresan la misma información aunque el número sea el mismo.
+
+## 6. El laboratorio
+
+### 6.1 Normas
+
+- Bata y gafas de seguridad siempre que se manipulen reactivos.
+- El pelo largo, recogido.
+- **Nunca** se prueba ni se huele directamente un producto.
+- No se devuelve un reactivo sobrante a su frasco original.
+- Al diluir un ácido, **el ácido se echa sobre el agua**, nunca al revés.
+- Se avisa de cualquier incidente, por pequeño que parezca.
+
+La quinta merece explicación, porque parece un capricho: al mezclarse, el ácido y
+el agua desprenden mucho calor. Si echas agua sobre ácido concentrado, ese calor
+se libera en la superficie y puede salpicar ácido hirviendo. Al revés, el agua
+—que hay en mucha más cantidad— absorbe el calor sin llegar a hervir.
+
+### 6.2 El etiquetado
+
+Los productos químicos llevan **pictogramas** en forma de rombo rojo, definidos
+por el reglamento europeo CLP. Hay **nueve** en total; en un laboratorio escolar
+se ven sobre todo estos:
+
+| Pictograma | Significa | Ejemplo |
+|---|---|---|
+| Llama | Inflamable | Etanol |
+| Llama sobre un círculo | Comburente: aviva el fuego | Agua oxigenada concentrada |
+| Líquido corroyendo una mano | Corrosivo | Ácido clorhídrico, sosa |
+| Calavera | Toxicidad aguda | Metanol |
+| Signo de exclamación | Irritante o nocivo | Muchos disolventes |
+| Árbol y pez muertos | Peligroso para el medio ambiente | Sales de metales pesados |
+
+Además del pictograma, la etiqueta lleva **frases H** (indicaciones de peligro) y
+**frases P** (consejos de prudencia). El pictograma te avisa; las frases te dicen
+qué hacer.
+
+### 6.3 Los residuos
+
+Lo que sobra de una práctica **no va al fregadero**. Cada tipo de residuo tiene
+su contenedor: disolventes orgánicos, restos ácidos, restos básicos, sales de
+metales pesados, vidrio roto.
+
+Quién decide dónde va cada cosa es **el protocolo del centro y el profesorado**,
+no el alumnado. Y en particular, **neutralizar un residuo no es algo que puedas
+hacer por tu cuenta**: mezclar un ácido y una base concentrados desprende mucho
+calor y puede proyectar líquido.
+
+La razón no es burocrática. Una depuradora urbana está diseñada para materia
+orgánica, no para disolventes ni metales pesados: lo que echas por el desagüe
+sale casi intacto al río. Y esto conecta con el criterio 3.3 del decreto, que une
+en la misma frase «la salud» y «la conservación del medio ambiente».
+
+### Ejercicios
+
+1. ● Nombra tres normas de seguridad y explica el motivo de una de ellas.
+2. ● ¿Qué significa el pictograma de la calavera? ¿Y el del árbol y el pez?
+3. ●● Explica con tus palabras por qué el ácido se echa sobre el agua.
+4. ●●● Busca la etiqueta de un producto de limpieza de tu casa, identifica sus pictogramas y localiza una frase H.
+
+## 7. Comunicar: del dato al informe
+
+### 7.1 Tabla y gráfica
+
+Los datos se registran en una **tabla** y se representan en una **gráfica**, con
+la variable independiente en el eje horizontal y la dependiente en el vertical.
+Ambos ejes llevan **magnitud y unidad**.
+
+Una gráfica bien hecha permite leer valores que no se midieron: eso es
+**interpolar**, si el valor cae entre dos medidas, y **extrapolar**, si cae
+fuera. Lo primero es razonablemente seguro; lo segundo, mucho menos.
+
+### 7.2 Las partes de un informe
+
+| Parte | Qué contiene |
+|---|---|
+| **Título y objetivo** | Qué se quiere averiguar |
+| **Fundamento** | La teoría de partida |
+| **Material y método** | Qué se usó y qué se hizo, con detalle suficiente para repetirlo |
+| **Resultados** | Tablas y gráficas, sin interpretar todavía |
+| **Discusión y conclusión** | Qué significan los resultados y si confirman la hipótesis |
+
+El requisito de «detalle suficiente para repetirlo» es el que da valor al
+informe. Un experimento que nadie más puede repetir no ha demostrado nada.
+
+### 7.3 Leer divulgación con criterio
+
+Ante una noticia científica, cuatro preguntas:
+
+1. ¿Quién lo dice y dónde se ha publicado?
+2. ¿Se cita un estudio concreto o solo «los científicos»?
+3. ¿Cuántos casos se estudiaron? ¿Había grupo de control?
+4. ¿El titular dice lo mismo que el cuerpo de la noticia?
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: una noticia afirma que un complemento alimenticio «refuerza las
+defensas». Reformúlala como una hipótesis falsable y describe qué experimento
+haría falta para comprobarla.
+:::
+
+### Ejercicios
+
+1. ●● Con estos datos de un muelle, haz la gráfica: 0 g → 0 cm; 100 g → 2 cm; 200 g → 4 cm; 300 g → 6 cm.
+2. ●● En la gráfica anterior, estima el alargamiento para 150 g. ¿Interpolas o extrapolas?
+3. ●● Estima el alargamiento para 900 g. ¿Por qué es mucho menos fiable?
+4. ●●● Diseña y describe en formato de informe un experimento para medir la densidad de una piedra irregular.
+
+## Resumen visual
+
+**La ciencia**
+
+Una hipótesis vale si se puede imaginar cómo **refutarla**. Un experimento vale
+si cambia **una sola variable** y tiene grupo de control.
+
+**Magnitudes**
+
+| Fundamentales | 7 en el SI: m, kg, s, K, A, mol, cd |
+|---|---|
+| Derivadas | Salen de combinarlas. Su unidad se deduce de la fórmula |
+
+**Factores de conversión**
+
+$$72 \ \frac{\text{km}}{\text{h}} \cdot \frac{1\,000 \ \text{m}}{1 \ \text{km}}
+\cdot \frac{1 \ \text{h}}{3\,600 \ \text{s}} = 20 \ \text{m/s}$$
+
+Coloca cada factor para que **se tache** lo que sobra.
+
+**Notación científica**
+
+$$a \cdot 10^n \quad \text{con} \quad 1 \leq a < 10$$
+
+Al multiplicar se suman exponentes; al sumar hay que **igualarlos** antes.
+
+**Cifras significativas**
+
+Al multiplicar, manda el dato con menos cifras. Al sumar, el que tiene menos
+decimales. **Nunca copies la calculadora entera.**
+
+**Laboratorio**
+
+Ácido sobre agua. Pictogramas del rombo rojo. Los residuos, a su contenedor.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Lo que hace científica a una hipótesis no es sonar técnica, sino poder fallar.
+2. La unidad de una magnitud derivada se deduce de su fórmula, no se memoriza.
+3. Un factor de conversión es un 1 disfrazado: colócalo para que se tachen las unidades.
+4. Un resultado no puede ser más preciso que la peor de sus medidas.
+5. Casi todos los errores de este curso serán errores de unidades. Escríbelas siempre.
+:::
+
+## Autoevaluación
+
+1. Explica qué significa que una hipótesis sea falsable y pon un ejemplo de afirmación que no lo sea.
+2. En un experimento sobre si la luz afecta al crecimiento de las plantas, identifica las tres clases de variables.
+3. Clasifica en fundamentales o derivadas: masa, densidad, tiempo, aceleración.
+4. Deduce la unidad SI de la densidad a partir de su fórmula.
+5. Pasa 108 km/h a m/s.
+6. Pasa 2,7 g/cm³ a kg/m³.
+7. Escribe en notación científica: 0,000 62 y 7 400 000.
+8. **Encuentra el error.** Un alumno calcula $2 \cdot 10^3 + 5 \cdot 10^2 = 7 \cdot 10^5$. ¿Dónde falla y cuál es el resultado?
+9. Un objeto mide 3,0 cm de largo y 1,25 cm de ancho. Da su superficie con las cifras significativas correctas.
+10. **Verdadero o falso, justificando:** «Escribir 2,5 g y 2,50 g es exactamente lo mismo».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Falsable significa que se puede imaginar un resultado experimental que la demostraría falsa. No lo es, por ejemplo, «todo pasa por algo»: cualquier cosa que ocurra la confirma, así que no informa de nada.
+
+2. **Independiente**: la cantidad de luz. **Dependiente**: el crecimiento (altura, número de hojas). **Controladas**: la especie de planta, el riego, la tierra, la temperatura. Y hace falta un **grupo de control** en oscuridad.
+
+3. Fundamentales: masa y tiempo. Derivadas: densidad y aceleración.
+
+4. Densidad = masa : volumen, luego kg : m³, es decir **kg/m³**.
+
+5. $108 : 3{,}6 = 30$ m/s. (O con los dos factores: $\frac{108 \cdot 1\,000}{3\,600} = 30$.)
+
+6. $2{,}7$ g/cm³ $= 2\,700$ kg/m³. Basta multiplicar por 1 000, porque 1 g/cm³ = 1 000 kg/m³.
+
+7. $6{,}2 \cdot 10^{-4}$ y $7{,}4 \cdot 10^6$.
+
+8. Ha sumado los números y los exponentes por separado, y sumar no funciona así. Hay que igualar exponentes: $2 \cdot 10^3 + 0{,}5 \cdot 10^3 = 2{,}5 \cdot 10^3$. Comprobación: $2\,000 + 500 = 2\,500$. ✓
+
+9. $3{,}0 \cdot 1{,}25 = 3{,}75$, pero el 3,0 solo tiene dos cifras significativas, así que $A = 3{,}8$ cm².
+
+10. **Falso.** 2,50 g dice que se ha medido hasta las centésimas y que la última salió cero, es decir, con una balanza más precisa. 2,5 g solo garantiza las décimas. El número es el mismo; la información, no.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Reconocer una hipótesis falsable | | | |
+| Diseñar un experimento controlado | | | |
+| Magnitudes fundamentales y derivadas | | | |
+| Factores de conversión compuestos | | | |
+| Notación científica | | | |
+| Cifras significativas | | | |
+| Seguridad y residuos | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Estimación de unidades: densidad"** — PhET Interactive Simulations, Universidad de Colorado. Permite medir masa y volumen de objetos y comprobar cuáles flotan, que es el ejercicio ●●● del apartado 3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/density>
+- **Las unidades del SI** — Oficina Internacional de Pesas y Medidas (BIPM). Las definiciones oficiales de las siete unidades básicas del apartado 2. <https://www.bipm.org/en/measurement-units>
+- **Clasificación y etiquetado CLP** — Agencia Europea de Sustancias y Mezclas Químicas (ECHA). Los nueve pictogramas y el significado de las frases H y P. <https://echa.europa.eu/es/regulations/clp/understanding-clp>

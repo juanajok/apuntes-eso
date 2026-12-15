@@ -1,0 +1,488 @@
+---
+title: "Formulación y nomenclatura inorgánica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 7
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Nomenclatura inorgánica: denominación de sustancias simples, iones y
+  compuestos químicos binarios y ternarios mediante las normas de la IUPAC.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Todo el tema. El decreto dedica a este criterio, en su formulación de 4º ESO, expresamente las «reglas de la nomenclatura avanzadas», que en este curso son los compuestos ternarios de los apartados 2, 3 y 4."
+objetivos:
+  - "Formular y nombrar hidróxidos a partir de la valencia del metal"
+  - "Formular y nombrar ácidos oxácidos representativos"
+  - "Deducir la fórmula de una sal ternaria a partir de su ácido oxácido"
+  - "Nombrar sales ternarias de metales con valencia variable"
+  - "Distinguir el tipo de compuesto, binario o ternario, a partir de su fórmula"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Compuestos.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del nivel de exigencia habitual en la formulación binaria de repaso del apartado 1. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_nomenclatura_formulacion_inorganica-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se introducen los compuestos ternarios (hidróxidos, oxoácidos y sales) siguiendo las normas IUPAC de 2005. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Formular y nombrar hidróxidos a partir de la valencia del metal"
+    actividades: "Apartado 2 (Los hidróxidos), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Formular y nombrar ácidos oxácidos representativos"
+    actividades: "Apartado 3 (Los ácidos oxácidos), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Deducir la fórmula de una sal ternaria a partir de su ácido oxácido"
+    actividades: "Apartado 4 (Las sales ternarias), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Nombrar sales ternarias de metales con valencia variable"
+    actividades: "Apartado 4 (Las sales ternarias), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Distinguir el tipo de compuesto, binario o ternario, a partir de su fórmula"
+    actividades: "Apartado 5 (De la fórmula al nombre y del nombre a la fórmula), ejercicios de esa sección"
+    criterio: "3.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas de fórmulas y nombres, un esquema de cómo se genera cada familia de compuestos a partir de la anterior, y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El nombre que va dentro del paquete de gaseosas\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Valencias, formulación de óxidos, hidruros y sales binarias (3º ESO, tema 6) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Formular** y **nombrar** hidróxidos.
+2. **Formular** y **nombrar** ácidos oxácidos.
+3. **Deducir** la fórmula de una sal ternaria.
+4. **Nombrar** sales ternarias de metales con varias valencias.
+5. **Distinguir** el tipo de compuesto a partir de su fórmula.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 6 de 3º ESO: ¿qué valencia tiene el calcio? ¿Y el hierro?
+2. Del tema 6 de 3º ESO: formula el óxido de sodio y nómbralo por Stock.
+3. Del tema 6 de 3º ESO: ¿cuál es la regla que permite comprobar si una fórmula está bien deducida?
+4. Cuando compras bicarbonato en el supermercado, en la etiqueta pone «bicarbonato de sodio». ¿Sabrías decir cuántos elementos distintos tiene esa sustancia solo por el nombre?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Calcio: +2. Hierro: +2 o +3, según el compuesto.
+2. Na₂O, óxido de sodio (no hace falta número romano: el sodio solo tiene una valencia).
+3. Que la suma de los números de oxidación de la fórmula sea cero.
+4. **Probablemente no todavía**, y es una pregunta legítima: «bicarbonato» no
+   suena a «óxido» ni a «sal binaria». Al final de este tema podrás
+   responder que tiene cuatro: sodio, hidrógeno, carbono y oxígeno.
+:::
+
+## El nombre que va dentro del paquete de gaseosas
+
+En un paquete de gaseosas para hacer bizcochos pone «bicarbonato sódico».
+Es un nombre curioso: no se parece a «cloruro de sodio» ni a «óxido de
+hierro», los compuestos que formulaste el curso pasado.
+
+Eso es porque «bicarbonato sódico» no es un compuesto **binario**, de dos
+elementos, sino uno con **tres**: sodio, y un grupo formado por carbono,
+oxígeno e hidrógeno que viene, en realidad, de un ácido.
+
+La química de la cocina, del hospital o de la piscina está llena de estos
+nombres: hidróxido de sodio en la sosa cáustica, sulfato de calcio en el
+yeso, hipoclorito de sodio en la lejía. Todos comparten una lógica común, y
+este tema te la va a dar: cómo se construyen y se nombran los compuestos de
+tres elementos a partir de las mismas reglas de valencia que ya conoces.
+
+## 1. Recordamos: valencia y compuestos binarios
+
+Antes de dar el salto a tres elementos, conviene tener muy afianzado lo de
+dos. Recuerda las ideas clave del curso pasado:
+
+- La **valencia** (o número de oxidación) de un elemento es el número de
+  electrones que gana, pierde o comparte al combinarse.
+- En un compuesto neutro, **la suma de los números de oxidación es cero**.
+- Para deducir una fórmula, se intercambian las valencias como subíndices y
+  se simplifica si se puede.
+
+| Elementos | Valencia |
+|---|---|
+| H | +1 (−1 frente a un metal) |
+| O | −2 |
+| Grupo 1 (Li, Na, K...) | +1 |
+| Grupo 2 (Mg, Ca, Ba...) | +2 |
+| Al | +3 |
+| Fe, Co, Ni | +2, +3 |
+| Cu, Hg | +1, +2 |
+
+Los compuestos binarios que ya sabes formular —óxidos, hidruros y sales
+binarias— van a ser la base de casi todo lo que viene: los oxoácidos de
+este tema, sin ir más lejos, se obtienen a partir de un óxido no metálico.
+
+### Ejercicios
+
+1. ● Formula el óxido de calcio y el cloruro de potasio.
+2. ● Nombra por Stock: FeO y Fe₂O₃.
+3. ●● Formula el óxido de azufre con el azufre actuando con valencia +6.
+4. ●●● Explica, sin mirar el tema 6, por qué en CaCl₂ hay dos cloros y no dos calcios.
+
+## 2. Los hidróxidos
+
+Un **hidróxido** es el compuesto que resulta de combinar un metal con el
+**ion hidroxilo**, OH⁻, formado por un oxígeno y un hidrógeno unidos con
+carga −1 en conjunto.
+
+Se formula igual que una sal binaria: se intercambian las valencias, pero
+tratando **todo el grupo OH como una sola unidad** que hay que encerrar
+entre paréntesis si se repite.
+
+$$\text{metal}^{n+} + n \ \text{OH}^- \ \longrightarrow \ \text{metal(OH)}_n$$
+
+Se nombra igual que un óxido: «hidróxido de + nombre del metal», con el
+número romano de Stock solo si el metal tiene más de una valencia posible.
+
+### Ejemplo resuelto
+
+*Formula el hidróxido de aluminio.*
+
+El aluminio tiene valencia +3 y el hidroxilo, −1. Hacen falta tres OH para
+compensar el +3:
+
+$$\text{Al}^{3+} + 3 \ \text{OH}^- \ \longrightarrow \ \text{Al(OH)}_3$$
+
+**Comprobación**: $(+3) + 3 \cdot (-1) = 0$. ✓
+
+### Ejemplo resuelto
+
+*Nombra el compuesto Cu(OH)₂.*
+
+El cobre puede tener valencia +1 o +2. Para que las cargas cuadren con dos
+OH⁻ (carga total −2), el cobre debe estar actuando con +2:
+
+$$\text{hidróxido de cobre(II)}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar el paréntesis cuando hay más de un grupo OH.
+
+$$\text{Ca(OH)}_2 \quad \text{(correcto)} \qquad\qquad
+\text{CaOH}_2 \quad \text{(incorrecto)}$$
+
+Sin el paréntesis, CaOH₂ da a entender que hay dos hidrógenos sueltos y un
+solo oxígeno, que es otra cosa completamente distinta. El paréntesis avisa
+de que el subíndice 2 multiplica **al grupo entero** OH, exactamente igual
+que en el Ca(NO₃)₂ del tema anterior.
+:::
+
+### Ejemplo a medias
+
+*Formula el hidróxido de hierro con el hierro actuando con valencia 3, y
+nómbralo por Stock.*
+
+El hierro tiene valencia $+\underline{\phantom{3}}$ y el hidroxilo,
+$\underline{\phantom{-1}}$.
+
+$$\text{Fe(OH)}_{\underline{\phantom{3}}}$$
+
+Comprobación: $(+3) + \underline{\phantom{3}} \cdot (-1) =
+\underline{\phantom{0}}$.
+
+Nombre: hidróxido de hierro(`___`).
+
+### Ejercicios
+
+1. ● Formula el hidróxido de sodio y el hidróxido de calcio.
+2. ● Nombra: KOH, Mg(OH)₂.
+3. ●● Formula el hidróxido de plomo con el plomo actuando con valencia 4.
+4. ●● Nombra por Stock: Ni(OH)₃, Sn(OH)₂.
+5. ●●● ¿Por qué el hidróxido de sodio no necesita número romano y el hidróxido de níquel sí?
+
+## 3. Los ácidos oxácidos
+
+Hay una familia de ácidos que **no** son los hidrácidos del curso pasado
+(HCl, H₂S...), porque llevan oxígeno además de hidrógeno. Se llaman
+**ácidos oxácidos**, y la forma más sencilla de entender de dónde salen es
+esta:
+
+> Un ácido oxácido se obtiene sumando **agua** a un **óxido no metálico**.
+
+$$\text{óxido no metálico} + \text{H}_2\text{O} \ \longrightarrow \
+\text{ácido oxácido}$$
+
+Es literalmente lo que hace ese óxido al disolverse en el aire húmedo o en
+el agua de lluvia, y es la razón química de que la lluvia normal ya sea
+ligeramente ácida antes incluso de hablar de contaminación.
+
+### 3.1 Cómo se nombran
+
+Cuando el no metal tiene **dos valencias posibles**, el ácido con la
+valencia más alta termina en **-ico**, y el de la valencia más baja, en
+**-oso**. Es el mismo patrón que ya conoces de «férrico y ferroso», pero
+aplicado a un ácido en vez de a un catión.
+
+| Óxido de partida | + agua | Ácido | Nombre |
+|---|---|---|---|
+| SO₃ (S con +6) | H₂O | H₂SO₄ | ácido sulfúrico |
+| SO₂ (S con +4) | H₂O | H₂SO₃ | ácido sulfuroso |
+| N₂O₅ (N con +5) | H₂O | HNO₃ | ácido nítrico |
+| N₂O₃ (N con +3) | H₂O | HNO₂ | ácido nitroso |
+| CO₂ (C con +4) | H₂O | H₂CO₃ | ácido carbónico |
+
+### Ejemplo resuelto
+
+*Obtén el ácido oxácido que corresponde al P₂O₅ (fósforo con valencia +5) y
+nómbralo.*
+
+Se suma una molécula de agua y se ajusta la ecuación para que cuadren los
+átomos:
+
+$$\text{P}_2\text{O}_5 + 3 \ \text{H}_2\text{O} \ \longrightarrow \
+2 \ \text{H}_3\text{PO}_4$$
+
+Como el fósforo está con su valencia más alta, el nombre termina en -ico:
+**ácido fosfórico**.
+
+### Ejemplo resuelto
+
+*¿Qué ácido se obtiene a partir del Cl₂O (cloro con valencia +1)?*
+
+$$\text{Cl}_2\text{O} + \text{H}_2\text{O} \ \longrightarrow \ 2 \ \text{HClO}$$
+
+El cloro puede llegar a tener hasta +7, así que +1 es su valencia más baja
+de todas: el nombre lleva el prefijo **hipo-** además del sufijo -oso:
+**ácido hipocloroso**.
+
+::: {.callout-tip title="Recuerda"}
+No hace falta memorizar una tabla larguísima: con los cinco no metales más
+frecuentes en 4º ESO —carbono, nitrógeno, azufre, fósforo y cloro— y la
+regla óxido + agua, puedes reconstruir el ácido que te pidan sin
+aprenderlo de memoria.
+:::
+
+### Ejemplo a medias
+
+*Obtén el ácido oxácido que corresponde al SO₂ y nómbralo, sabiendo que el
+azufre puede actuar con +4 o con +6.*
+
+$$\text{SO}_2 + \text{H}_2\text{O} \ \longrightarrow \
+\text{H}_{\underline{\phantom{2}}}\text{SO}_{\underline{\phantom{3}}}$$
+
+El azufre está actuando con valencia $\underline{\phantom{+4}}$, que es su
+valencia **más baja**. Por tanto el nombre termina en
+`______` : ácido sulfu`______`.
+
+### Ejercicios
+
+1. ● Obtén el ácido a partir del CO₂ y nómbralo.
+2. ● Obtén el ácido a partir del N₂O₅ y nómbralo.
+3. ●● Obtén el ácido a partir del SO₃ y nómbralo.
+4. ●● El cloro puede formar Cl₂O₃ (con valencia +3) y Cl₂O₇ (con valencia +7). Obtén sus dos ácidos y nómbralos.
+5. ●●● ¿Por qué el ácido carbónico (H₂CO₃) es tan inestable que casi siempre se descompone de nuevo en CO₂ y agua? Relaciónalo con cómo se ha formado.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: formula el hidróxido de bario y explica qué diferencia hay,
+en cuanto a los elementos que contienen, entre un hidróxido y un ácido
+oxácido.
+:::
+
+## 4. Las sales ternarias
+
+Si a un ácido oxácido le quitas todos los hidrógenos y los sustituyes por
+un metal, obtienes una **sal ternaria** (también llamada **oxisal**).
+
+El procedimiento tiene dos pasos:
+
+1. **Nombra el anión** que queda al quitar los hidrógenos del ácido,
+   cambiando el sufijo: **-oso pasa a -ito**, y **-ico pasa a -ato**.
+2. **Combina ese anión con el metal**, aplicando la misma regla de siempre:
+   las cargas totales deben sumar cero.
+
+| Ácido | Anión que deja | Ejemplo de sal | Nombre |
+|---|---|---|---|
+| H₂SO₄ (sulfúrico) | sulfato, SO₄²⁻ | Na₂SO₄ | sulfato de sodio |
+| H₂SO₃ (sulfuroso) | sulfito, SO₃²⁻ | CaSO₃ | sulfito de calcio |
+| HNO₃ (nítrico) | nitrato, NO₃⁻ | AgNO₃ | nitrato de plata |
+| H₂CO₃ (carbónico) | carbonato, CO₃²⁻ | CaCO₃ | carbonato de calcio |
+
+### Ejemplo resuelto
+
+*Deduce la fórmula del carbonato de hierro(III).*
+
+El ion carbonato es CO₃²⁻ y el hierro, en este compuesto, es Fe³⁺. Para que
+las cargas sumen cero hacen falta dos hierros por cada tres carbonatos:
+
+$$2 \cdot (+3) + 3 \cdot (-2) = 6 - 6 = 0$$
+
+$$\text{Fe}_2(\text{CO}_3)_3$$
+
+### Ejemplo resuelto
+
+*Nombra el compuesto Ca₃(PO₄)₂.*
+
+El anión es PO₄³⁻, fosfato (viene del ácido fosfórico, H₃PO₄). El calcio
+tiene valencia +2, y no hace falta número romano porque solo tiene una:
+
+$$\text{fosfato de calcio}$$
+
+::: {.callout-tip title="Curiosidad: la sal del bicarbonato"}
+El bicarbonato de sodio del gancho inicial, NaHCO₃, es una variante en la
+que **no se han sustituido todos** los hidrógenos del ácido carbónico: se
+llama sal ácida y se nombra «hidrogenocarbonato de sodio». No es un caso
+distinto de lo que has aprendido, es exactamente el mismo mecanismo con un
+hidrógeno que se ha quedado a medio camino.
+:::
+
+### Ejemplo a medias
+
+*Deduce la fórmula del sulfato de aluminio.*
+
+El ion sulfato es SO₄²⁻ y el aluminio es Al³⁺.
+
+Busca cuántos iones de cada uno hacen que las cargas sumen cero:
+
+$$\underline{\phantom{2}} \cdot (+3) + \underline{\phantom{3}} \cdot (-2) = 0$$
+
+$$\text{Al}_{\underline{\phantom{2}}}(\text{SO}_4)_{\underline{\phantom{3}}}$$
+
+### Ejercicios
+
+1. ● Nombra: Na₂CO₃, KNO₃.
+2. ● Formula: sulfato de calcio, nitrato de sodio.
+3. ●● Deduce la fórmula del sulfito de hierro(II).
+4. ●● Nombra por Stock: Cu(NO₃)₂, PbSO₄.
+5. ●●● Deduce la fórmula del fosfato de hierro(III) y comprueba que las cargas suman cero.
+
+## 5. De la fórmula al nombre y del nombre a la fórmula
+
+Con seis familias de compuestos ya en la mochila —óxidos, hidruros, sales
+binarias, hidróxidos, ácidos oxácidos y sales ternarias—, lo que más cuesta
+no es formular una familia sola, sino **reconocer cuál te están pidiendo**
+en medio de todas las demás.
+
+Un camino que funciona:
+
+1. **Cuenta los elementos distintos.** Dos elementos: es un compuesto
+   binario. Tres: es de los de este tema.
+2. **Si es binario**, mira si lleva oxígeno (óxido), hidrógeno con un metal
+   (hidruro) o ninguno de los dos (sal binaria).
+3. **Si es ternario**, mira si lleva el grupo OH (hidróxido), si tiene
+   hidrógeno delante de un no metal y oxígeno (ácido oxácido) o si tiene un
+   metal junto a un grupo con no metal y oxígeno (sal ternaria).
+
+| Pista en la fórmula | Familia |
+|---|---|
+| Metal + O | Óxido |
+| Metal + H | Hidruro |
+| Metal + no metal (sin O) | Sal binaria |
+| Metal + (OH) | Hidróxido |
+| H + no metal + O | Ácido oxácido |
+| Metal + no metal + O | Sal ternaria |
+
+![Cómo se llega a un hidróxido, un oxoácido o una sal ternaria a partir de un metal o un no metal.](figuras/arbol-nomenclatura-inorganica.svg){#fig-arbol-nomenclatura fig-alt="Diagrama de flujo con dos caminos que empiezan separados y convergen al final. El camino superior parte de metal más oxígeno, que da un óxido metálico, y con agua se convierte en un hidróxido. El camino inferior parte de no metal más oxígeno, que da un óxido no metálico, y con agua se convierte en un oxoácido. Una flecha final conecta el oxoácido con una caja de sal ternaria, mostrando que se forma cuando el oxoácido cede un hidrógeno y lo ocupa un metal procedente del primer camino."}
+
+### Ejercicios
+
+1. ● Clasifica: NaCl, HNO₃, Fe(OH)₃, CaO.
+2. ●● Clasifica y nombra: MgSO₄, HCl, KOH, Al₂O₃.
+3. ●● Formula: hidruro de calcio, hidróxido de potasio, sulfato de sodio.
+4. ●●● Clasifica y nombra: H₂SO₃, NaH, CuSO₄, HBr. Explica en cada caso qué pista de la tabla has usado.
+
+## Resumen visual
+
+**De dónde sale cada familia**
+
+$$\text{metal} + \text{O}_2 \ \to \ \text{óxido}
+\qquad
+\text{óxido no metálico} + \text{H}_2\text{O} \ \to \ \text{ácido oxácido}$$
+
+$$\text{metal} + \text{OH}^- \ \to \ \text{hidróxido}
+\qquad
+\text{ácido oxácido} - \text{H} + \text{metal} \ \to \ \text{sal ternaria}$$
+
+**Los cambios de sufijo**
+
+| Del ácido | A la sal | Ejemplo |
+|---|---|---|
+| -oso | -ito | sulfuroso → sulfito |
+| -ico | -ato | sulfúrico → sulfato |
+
+**La regla que nunca cambia**
+
+$$\sum \text{números de oxidación} = 0$$
+
+**Las seis familias, de un vistazo**
+
+| Binarios | Óxido | Hidruro | Sal binaria |
+|---|---|---|---|
+| **Ternarios** | Hidróxido | Ácido oxácido | Sal ternaria |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todo compuesto ternario de este tema sale de uno binario: los hidróxidos del metal y el OH⁻, los oxoácidos de un óxido no metálico más agua.
+2. El nombre de un ácido oxácido depende de la valencia del no metal: la más alta termina en -ico, la más baja en -oso.
+3. Una sal ternaria es un ácido oxácido al que se le han cambiado los hidrógenos por un metal: -oso pasa a -ito, -ico pasa a -ato.
+4. La regla de siempre sigue mandando: las cargas de una fórmula deben sumar cero.
+5. Para no perderte entre familias, cuenta primero cuántos elementos distintos hay en la fórmula.
+:::
+
+## Autoevaluación
+
+1. Formula el hidróxido de magnesio.
+2. Nombra por Stock: Fe(OH)₂ y Fe(OH)₃.
+3. Obtén el ácido oxácido a partir del N₂O₃ y nómbralo.
+4. ¿Qué anión se obtiene al quitar los hidrógenos del ácido nítrico? Nómbralo y escribe su fórmula con la carga.
+5. Deduce la fórmula del carbonato de sodio.
+6. Nombra por Stock: Cu(NO₃)₂.
+7. **Verdadero o falso, justificando:** «Todos los ácidos con oxígeno se nombran igual, terminando siempre en -ico».
+8. **Encuentra el error.** Un alumno formula el hidróxido de calcio como CaOH₂. ¿Qué falla?
+9. Clasifica en binario o ternario, y di la familia: KBr, Ca(OH)₂, H₂SO₄, MgO.
+10. Deduce la fórmula del sulfato de aluminio y comprueba que las cargas suman cero.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Mg(OH)₂.
+
+2. Fe(OH)₂: hidróxido de hierro(II). Fe(OH)₃: hidróxido de hierro(III).
+
+3. $\text{N}_2\text{O}_3 + \text{H}_2\text{O} \to 2 \ \text{HNO}_2$. Como el nitrógeno está con su valencia más baja (+3), es el **ácido nitroso**.
+
+4. Se obtiene el ion **nitrato**, NO₃⁻.
+
+5. El ion carbonato es CO₃²⁻ y el sodio es Na⁺: hacen falta dos sodios. **Na₂CO₃**.
+
+6. **Nitrato de cobre(II)**, porque con dos NO₃⁻ (carga total −2) el cobre debe estar con +2.
+
+7. **Falso.** Depende de la valencia del no metal: la más alta termina en -ico (sulfúrico) y la más baja en -oso (sulfuroso), y en algunos casos hace falta además el prefijo hipo- o per-.
+
+8. Falta el paréntesis: sin él, CaOH₂ sugiere dos hidrógenos sueltos y un solo oxígeno. Lo correcto es **Ca(OH)₂**, con el subíndice 2 multiplicando a todo el grupo OH.
+
+9. KBr: binario, sal binaria. Ca(OH)₂: ternario, hidróxido. H₂SO₄: ternario, ácido oxácido. MgO: binario, óxido.
+
+10. El sulfato es SO₄²⁻ y el aluminio es Al³⁺. Hacen falta dos aluminios y tres sulfatos: **Al₂(SO₄)₃**. Comprobación: $2(+3) + 3(-2) = 6 - 6 = 0$. ✓
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Formular y nombrar hidróxidos | | | |
+| Formular y nombrar oxoácidos | | | |
+| Deducir sales ternarias | | | |
+| Nombrar sales de metales con varias valencias | | | |
+| Distinguir el tipo de compuesto | | | |
+:::
+
+## Para ampliar
+
+- **Nomenclatura y formulación inorgánica — Proyecto Descartes (RED Descartes)** — Generador de ejercicios de compuestos ternarios con corrección inmediata, útil para automatizar los apartados 2 a 4. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Recomendaciones de la IUPAC de 2005 (traducción al español)** — Real Sociedad Española de Química. La fuente original de las reglas de nomenclatura, por si quieres comprobar un caso dudoso. <https://www.rseq.org/>

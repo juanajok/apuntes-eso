@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">El discriminante y el número de soluciones</title>
+  <desc id="desc">Tres parábolas, una junto a otra, muestran los tres casos posibles según el signo del discriminante de una ecuación de segundo grado ax al cuadrado más bx más c igual a cero. En el panel izquierdo, con discriminante mayor que cero, la parábola corta al eje X en dos puntos distintos, cada uno marcado con un punto: hay dos soluciones reales diferentes. En el panel central, con discriminante igual a cero, la parábola es tangente al eje X, lo toca en un único punto marcado con un punto de otro color: es la solución doble. En el panel derecho, con discriminante menor que cero, la parábola entera queda por encima del eje X sin tocarlo en ningún punto: la ecuación no tiene ninguna solución real.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejecar" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="18" class="pq" text-anchor="middle">Δ = b² − 4ac</text>
+  <text x="120" y="38" class="tt" text-anchor="middle">Δ &gt; 0</text>
+  <line x1="10" y1="215" x2="235" y2="215" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejecar)"/>
+  <text x="241" y="219" class="et" text-anchor="start">X</text>
+  <path d="M 20 90 Q 120 440 220 90" fill="none" stroke="#52606d" stroke-width="2.4"/>
+  <circle cx="66.6" cy="215" r="4.5" fill="#3d7ea6"/>
+  <circle cx="173.4" cy="215" r="4.5" fill="#3d7ea6"/>
+  <text x="120" y="300" class="pq" text-anchor="middle">dos soluciones reales distintas</text>
+  <text x="350" y="38" class="tt" text-anchor="middle">Δ = 0</text>
+  <line x1="240" y1="215" x2="465" y2="215" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejecar)"/>
+  <text x="471" y="219" class="et" text-anchor="start">X</text>
+  <path d="M 250 90 Q 350 340 450 90" fill="none" stroke="#52606d" stroke-width="2.4"/>
+  <circle cx="350" cy="215" r="4.5" fill="#c99a2e"/>
+  <text x="350" y="300" class="pq" text-anchor="middle">una solución (doble)</text>
+  <text x="580" y="38" class="tt" text-anchor="middle">Δ &lt; 0</text>
+  <line x1="470" y1="215" x2="695" y2="215" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejecar)"/>
+  <text x="701" y="219" class="et" text-anchor="end">X</text>
+  <path d="M 480 15 Q 580 315 680 15" fill="none" stroke="#52606d" stroke-width="2.4"/>
+  <circle cx="580" cy="165" r="4.5" fill="#c0563a"/>
+  <text x="586" y="150" class="pq" text-anchor="start" fill="#c0563a">no toca al eje</text>
+  <text x="580" y="300" class="pq" text-anchor="middle">ninguna solución real</text>
+</svg>

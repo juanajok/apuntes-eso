@@ -1,0 +1,626 @@
+---
+title: "Las reacciones químicas, el mol y las leyes ponderales"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 7
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "El cambio"
+saberes_basicos: >
+  Interpretación microscópica de las reacciones químicas: explicación de las
+  relaciones de la química con el medio ambiente, la tecnología y la sociedad.
+  Ajuste de reacciones químicas sencillas. Aplicación de la ley de conservación
+  de la masa (Ley de Lavoisier) y de la ley de las proporciones definidas (Ley de
+  Proust): aplicación de estas leyes como evidencias experimentales que permitan
+  validar el modelo atómico-molecular de la materia. Cálculos estequiométricos
+  sencillos. Aproximación al concepto de mol.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+    donde: "Apartado 6: los cálculos estequiométricos completos, con el camino gramos → mol → mol → gramos y la comprobación por Lavoisier al final."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+    donde: "Apartado 2: el caso de la lana de acero que gana masa al arder. Se pide predecir el resultado con Lavoisier antes de pesar, y diseñar cómo cerrar el sistema para comprobarlo."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 3 y 4: escribir una ecuación química ajustada y manejar el mol como unidad del SI, con su masa molar en g/mol."
+objetivos:
+  - "Interpretar una reacción química como reordenación de átomos"
+  - "Aplicar las leyes de Lavoisier y de Proust y explicar aparentes excepciones"
+  - "Ajustar ecuaciones químicas sencillas"
+  - "Relacionar masa, mol y número de partículas"
+  - "Resolver cálculos estequiométricos con masas"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/ReacQui3.pdf, 3-eso/ReacQui3Calculos.pdf y 3-eso/Mol3.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_reacciones_quimicas_1-JS y EDAD_3eso_reacciones_quimicas_2-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se introducen el ajuste y los cálculos y de las escenas interactivas disponibles. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/reacciones-quimicas/reacciones-quimicas-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual del ajuste de ecuaciones. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Interpretar una reacción química como reordenación de átomos"
+    actividades: "Apartado 1 (Qué es una reacción química), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Aplicar las leyes de Lavoisier y de Proust y explicar aparentes excepciones"
+    actividades: "Apartado 2 (Las dos leyes ponderales), ejercicios de esa sección"
+    criterio: "2.3"
+  - objetivo: "Ajustar ecuaciones químicas sencillas"
+    actividades: "Apartado 3 (Ajustar una ecuación química), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Relacionar masa, mol y número de partículas"
+    actividades: "Apartado 4 (El mol), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Resolver cálculos estequiométricos con masas"
+    actividades: "Apartado 6 (Cálculos estequiométricos), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Lana de acero que engorda al arder\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · La materia · C · El cambio |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Formulación binaria (tema 6); masas moleculares (tema 5); notación científica (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Interpretar** una reacción como reordenación de átomos.
+2. **Aplicar** las leyes de Lavoisier y de Proust.
+3. **Ajustar** ecuaciones químicas.
+4. **Relacionar** masa, mol y número de partículas.
+5. **Resolver** cálculos estequiométricos.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5: calcula la masa molecular del H₂O y la del CO₂.
+2. Del tema 6: formula el óxido de hierro(III) y el cloruro de sodio.
+3. Del tema 6: ¿cómo se formula el oxígeno del aire?
+4. Al arder un tronco queda un puñado de ceniza que pesa mucho menos. ¿Se ha destruido materia?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. H₂O: $2 \cdot 1 + 16 = 18$ u. CO₂: $12 + 2 \cdot 16 = 44$ u.
+2. Fe₂O₃ y NaCl.
+3. **O₂**, no O. Es una de las siete moléculas diatómicas, y olvidarlo estropea
+   todos los ajustes del tema.
+4. **No.** Lo que falta se ha ido por el aire en forma de gases. El apartado 2
+   explica cómo se demuestra.
+:::
+
+## Lana de acero que engorda al arder
+
+Coge un poco de lana de acero, pésala y quémala. Al terminar tendrás un polvo
+rojizo y quebradizo, que ya no es hierro sino óxido de hierro.
+
+Pésalo. **Pesa más que antes.**
+
+Esto parece contradecir la idea de que la materia no se crea. Y durante siglos se
+usó como argumento a favor de una teoría hoy olvidada, el flogisto, que explicaba
+la combustión como la pérdida de una sustancia invisible.
+
+Lo que Lavoisier hizo en 1785 fue algo aparentemente trivial y en realidad
+decisivo: **pesar el recipiente cerrado, con el aire dentro**. Y entonces la masa
+total no cambiaba. El hierro había ganado exactamente lo que el aire del interior
+había perdido.
+
+La lección es doble. Primero: en química, lo que parece desaparecer casi siempre
+se ha ido en forma de gas. Y segundo, más importante: **el experimento correcto no
+es el más elaborado, sino el que cierra el sistema.**
+
+## 1. Qué es una reacción química
+
+En una **reacción química**, unas sustancias (**reactivos**) se transforman en
+otras distintas (**productos**).
+
+$$\underbrace{\text{CH}_4 + 2 \ \text{O}_2}_{\text{reactivos}}
+\ \longrightarrow \
+\underbrace{\text{CO}_2 + 2 \ \text{H}_2\text{O}}_{\text{productos}}$$
+
+La flecha se lee «se transforma en», y **no es un signo igual**: la reacción va en
+un sentido.
+
+### 1.1 Qué ocurre por dentro
+
+Con el modelo del tema 2, una reacción química es esto:
+
+1. Los enlaces de los reactivos **se rompen**.
+2. Los átomos **se reordenan**.
+3. Se forman **enlaces nuevos**.
+
+Y de ahí sale la idea que gobierna todo el tema: **los átomos no se crean ni se
+destruyen, solo cambian de pareja**. Los mismos átomos que entran salen, agrupados
+de otra manera.
+
+### 1.2 Cómo distinguirla de un cambio físico
+
+| | Cambio físico | Cambio químico |
+|---|---|---|
+| Qué cambia | El estado o la forma | **La sustancia** |
+| Los enlaces | No se tocan | Se rompen y se forman |
+| ¿Reversible? | Normalmente sí, fácil | Normalmente no |
+| Ejemplo | Fundir hielo | Quemar papel |
+
+Señales de que ha habido reacción: cambio de color, desprendimiento de gas,
+formación de un sólido, o desprendimiento o absorción de calor.
+
+### Ejercicios
+
+1. ● Clasifica en físico o químico: hervir agua, oxidarse un clavo, romper un vaso, digerir la comida.
+2. ● Identifica reactivos y productos en $2 \ \text{H}_2 + \text{O}_2 \rightarrow 2 \ \text{H}_2\text{O}$.
+3. ●● ¿Por qué disolver azúcar en agua es un cambio físico si el azúcar «desaparece»?
+4. ●●● Da dos señales que te harían sospechar que en un vaso ha ocurrido una reacción química.
+
+## 2. Las dos leyes ponderales
+
+### 2.1 Ley de Lavoisier (1785)
+
+> En una reacción química, **la masa total de los reactivos es igual a la masa
+> total de los productos**.
+
+Con el modelo atómico se ve por qué tenía que ser así: si los átomos solo se
+reordenan, y cada átomo tiene su masa, la suma no puede cambiar.
+
+**El caso de la lana de acero.** El hierro no ganó masa de la nada: la tomó del
+oxígeno del aire.
+
+$$4 \ \text{Fe} + 3 \ \text{O}_2 \ \longrightarrow \ 2 \ \text{Fe}_2\text{O}_3$$
+
+Si pesas solo el sólido, parece que gana. Si pesas **todo el sistema** —hierro,
+aire y recipiente cerrado—, la masa se mantiene.
+
+Y al revés con el tronco: la ceniza pesa menos porque el CO₂ y el vapor de agua
+se han marchado por el aire. En los dos casos, la aparente excepción es un sistema
+mal cerrado.
+
+::: {.callout-tip title="Recuerda"}
+Cuando un experimento parece violar una ley bien establecida, la primera pregunta
+no es «¿estará mal la ley?», sino **«¿qué se me está escapando del sistema?»**.
+
+En química la respuesta suele ser: un gas. Es invisible, no se ve entrar ni
+salir, y pesa.
+:::
+
+### 2.2 Ley de Proust (1799)
+
+> Dos elementos que dan lugar a un mismo compuesto se combinan **siempre guardando
+> la misma proporción entre sus masas**.
+
+En el agua, por cada **1 g de hidrógeno** hay siempre **8 g de oxígeno**. Ni más
+ni menos, venga de donde venga el agua.
+
+Y esa proporción sale directamente de la fórmula: en H₂O hay 2 u de hidrógeno por
+cada 16 de oxígeno, y $2 : 16 = 1 : 8$.
+
+**Consecuencia práctica**: si mezclas 2 g de hidrógeno con 20 g de oxígeno, no
+reaccionará todo. Solo se combinarán 2 g de H con 16 g de O, y **sobrarán 4 g de
+oxígeno**. El que sobra se llama *reactivo en exceso*, y el que se agota,
+*reactivo limitante*.
+
+### 2.3 Por qué estas dos leyes cambiaron la química
+
+El decreto pide tratarlas como «evidencias experimentales que permitan validar el
+modelo atómico-molecular», y merece la pena entender por qué.
+
+Nadie había visto un átomo en 1800. Pero si la materia estuviera hecha de una
+pasta continua, no habría ninguna razón para que las proporciones fueran
+**siempre exactamente las mismas**: podrías mezclar en cualquier proporción, como
+haces con el café y la leche.
+
+Que la naturaleza insista en 1 a 8 solo se explica si hay **unidades indivisibles
+que se combinan de una en una**. Dalton lo entendió así en 1803, y por eso su
+modelo atómico no fue una ocurrencia: fue la única explicación posible de un
+resultado experimental.
+
+### Ejercicios
+
+1. ● Al quemar 12 g de carbono con 32 g de oxígeno se forman 44 g de CO₂. Comprueba la ley de Lavoisier.
+2. ●● En un recipiente cerrado reaccionan 10 g de A con 15 g de B. ¿Cuánta masa habrá de productos?
+3. ●● Si 1 g de H se combina con 8 g de O, ¿cuánto oxígeno necesitan 3 g de hidrógeno?
+4. ●● Se mezclan 4 g de hidrógeno con 40 g de oxígeno. ¿Cuánto sobra y de qué?
+5. ●●● Diseña un experimento que demuestre la ley de Lavoisier en una reacción que desprenda gas. ¿Qué precaución es imprescindible?
+
+## 3. Ajustar una ecuación química
+
+Una ecuación está **ajustada** cuando hay el mismo número de átomos de cada
+elemento a los dos lados. No es una formalidad: es la ley de Lavoisier escrita.
+
+### 3.1 La regla de oro
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Cambiar los **subíndices** para ajustar.
+
+$$\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}_2 \quad
+\text{(mal: eso ya no es agua)}$$
+
+Los subíndices son parte de la fórmula y **definen la sustancia**. H₂O es agua y
+H₂O₂ es agua oxigenada, que es otra cosa y además tóxica para beber.
+
+Para ajustar **solo se tocan los coeficientes**, los números grandes de delante:
+
+$$2 \ \text{H}_2 + \text{O}_2 \rightarrow 2 \ \text{H}_2\text{O} \quad \text{(bien)}$$
+
+Un coeficiente dice «cuántas de estas»; un subíndice dice «cómo es esta». Cambiar
+lo segundo es cambiar de sustancia.
+:::
+
+### 3.2 Un orden que funciona
+
+1. Deja para el final los elementos que aparezcan **solos** (O₂, H₂, los metales).
+2. Empieza por el elemento que aparezca en **menos sitios**.
+3. Ajusta el carbono, luego el hidrógeno y por último el oxígeno: es el orden que
+   menos vueltas atrás obliga a dar.
+4. **Cuenta al final** los átomos de cada elemento a los dos lados.
+
+### Ejemplo resuelto
+
+*Ajusta la combustión del metano: $\text{CH}_4 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$*
+
+**Carbono**: 1 a la izquierda y 1 a la derecha. Ya está.
+
+**Hidrógeno**: 4 a la izquierda y 2 a la derecha. Pongo un 2 al agua:
+
+$$\text{CH}_4 + \text{O}_2 \rightarrow \text{CO}_2 + 2 \ \text{H}_2\text{O}$$
+
+**Oxígeno**: ahora a la derecha hay $2 + 2 = 4$. A la izquierda tengo O₂, así que
+necesito un 2:
+
+$$\text{CH}_4 + 2 \ \text{O}_2 \rightarrow \text{CO}_2 + 2 \ \text{H}_2\text{O}$$
+
+**Recuento final**:
+
+| | Izquierda | Derecha |
+|---|---|---|
+| C | 1 | 1 |
+| H | 4 | 4 |
+| O | 4 | 4 |
+
+Ajustada. ✓
+
+![La combustión del metano: los mismos átomos a los dos lados de la flecha.](figuras/ecuacion-quimica-ajustada.svg){#fig-ecuacion-quimica-ajustada fig-alt="A la izquierda, los reactivos: una molécula de metano con un carbono central y cuatro hidrógenos, y dos moléculas de oxígeno. A la derecha, tras la flecha de reacción, los productos: una molécula de dióxido de carbono y dos moléculas de agua. El recuento de átomos de cada color es igual a los dos lados: 1 carbono, 4 hidrógenos y 4 oxígenos."}
+
+### Ejemplo resuelto
+
+*Ajusta: $\text{N}_2 + \text{H}_2 \rightarrow \text{NH}_3$*
+
+**Nitrógeno**: 2 a la izquierda, así que necesito 2 a la derecha:
+
+$$\text{N}_2 + \text{H}_2 \rightarrow 2 \ \text{NH}_3$$
+
+**Hidrógeno**: ahora hay 6 a la derecha, y a la izquierda vienen de dos en dos:
+
+$$\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$$
+
+Esta reacción tiene nombre propio: es el **proceso de Haber-Bosch**, con el que se
+fabrican los fertilizantes que alimentan a buena parte de la humanidad. Y también
+sirvió para fabricar explosivos. Es el mismo doble filo del carbono-14 del tema 4.
+
+### Ejercicios
+
+1. ● Ajusta: $\text{Fe} + \text{S} \rightarrow \text{FeS}$.
+2. ● Ajusta: $\text{Na} + \text{Cl}_2 \rightarrow \text{NaCl}$.
+3. ●● Ajusta: $\text{Al} + \text{O}_2 \rightarrow \text{Al}_2\text{O}_3$.
+4. ●● Ajusta: $\text{KClO}_3 \rightarrow \text{KCl} + \text{O}_2$.
+5. ●●● Ajusta la combustión del propano: $\text{C}_3\text{H}_8 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$.
+
+### Ejemplo a medias
+
+*Ajusta la oxidación del hierro:*
+$\text{Fe} + \text{O}_2 \rightarrow \text{Fe}_2\text{O}_3$
+
+Empiezo por el elemento que aparece en menos sitios y dejo para el final el que
+va suelto, que es el $\text{O}_2$.
+
+**Hierro**: a la derecha hay $\underline{\phantom{2}}$ por cada Fe₂O₃.
+
+**Oxígeno**: a la derecha hay $\underline{\phantom{3}}$ por cada Fe₂O₃, y a la
+izquierda vienen de dos en dos. Para que cuadren hacen falta números pares de
+oxígeno, así que pruebo con **dos** Fe₂O₃:
+
+$$\underline{\phantom{4}} \ \text{Fe} + \underline{\phantom{3}} \ \text{O}_2
+\ \longrightarrow \ 2 \ \text{Fe}_2\text{O}_3$$
+
+**Recuento final**, que no te puedes saltar:
+
+| | Izquierda | Derecha |
+|---|---|---|
+| Fe | `______` | `______` |
+| O | `______` | `______` |
+
+## 4. El mol
+
+Los átomos son tan pequeños que en una cucharada hay más que estrellas en la
+galaxia. Trabajar con ellos de uno en uno es imposible, así que se usa un
+paquete: el **mol**.
+
+> Un **mol** es el paquete que agrupa exactamente $6{,}022 \cdot 10^{23}$
+> partículas.
+
+Ese número se llama **constante de Avogadro** ($N_A$). Es enorme por una razón
+concreta: está elegido para que **la masa de un mol en gramos coincida con la masa
+molecular en u**.
+
+$$\text{H}_2\text{O}: \ 18 \ \text{u} \ \longrightarrow \
+1 \ \text{mol pesa } 18 \ \text{g}$$
+$$\text{CO}_2: \ 44 \ \text{u} \ \longrightarrow \
+1 \ \text{mol pesa } 44 \ \text{g}$$
+
+A esa masa se le llama **masa molar** y se mide en **g/mol**.
+
+### 4.1 Es una unidad de contar
+
+El mol no es raro: es exactamente lo mismo que una docena, solo que más grande.
+
+| | Contiene | Se usa para |
+|---|---|---|
+| Docena | 12 | Huevos |
+| Resma | 500 | Folios |
+| **Mol** | $6{,}022 \cdot 10^{23}$ | **Átomos y moléculas** |
+
+Y una docena de huevos no pesa lo mismo que una de melones. Igual, un mol de
+hidrógeno pesa 2 g y uno de oro pesa 197 g: **misma cantidad de partículas,
+distinta masa**.
+
+### 4.2 Las dos conversiones
+
+$$n \ (\text{mol}) = \frac{m \ (\text{g})}{M \ (\text{g/mol})}
+\qquad\qquad
+N \ (\text{partículas}) = n \cdot N_A$$
+
+### Ejemplo resuelto
+
+*¿Cuántos moles hay en 36 g de agua? ¿Y cuántas moléculas?*
+
+$$n = \frac{36}{18} = 2 \ \text{mol}$$
+$$N = 2 \cdot 6{,}022 \cdot 10^{23} = 1{,}2 \cdot 10^{24} \ \text{moléculas}$$
+
+### Ejemplo resuelto
+
+*¿Cuánto pesan 0,5 mol de CO₂?*
+
+$$m = n \cdot M = 0{,}5 \cdot 44 = 22 \ \text{g}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **mol** con **molécula**, o **masa molar** con **masa molecular**.
+
+- Una **molécula** es una partícula. Un **mol** son $6{,}022 \cdot 10^{23}$.
+- La **masa molecular** se mide en **u** y es la de una molécula.
+- La **masa molar** se mide en **g/mol** y es la de un mol.
+
+El número es el mismo (18 y 18), y por eso confunde. Pero **las unidades no lo
+son**, y en un problema es la unidad la que te dice qué estás manejando. Escríbela
+siempre: es el consejo del tema 1 y aquí salva de la mitad de los errores.
+:::
+
+### Ejercicios
+
+Masas atómicas: H = 1, C = 12, N = 14, O = 16, Na = 23, S = 32, Cl = 35,5,
+Ca = 40, Fe = 56.
+
+1. ● ¿Cuál es la masa molar del NaCl? ¿Y la del CaCO₃?
+2. ● ¿Cuántos moles hay en 88 g de CO₂?
+3. ●● ¿Cuánto pesan 3 mol de agua?
+4. ●● ¿Cuántas moléculas hay en 0,25 mol de metano?
+5. ●●● ¿Qué pesa más: un mol de agua o un mol de hierro? ¿Cuál contiene más partículas?
+
+## 5. Qué dice realmente una ecuación ajustada
+
+Una ecuación ajustada se puede leer de dos maneras, y la segunda es la que sirve
+para calcular:
+
+$$2 \ \text{H}_2 + \text{O}_2 \ \longrightarrow \ 2 \ \text{H}_2\text{O}$$
+
+- **En moléculas**: 2 moléculas de hidrógeno reaccionan con 1 de oxígeno y dan 2
+  de agua.
+- **En moles**: 2 mol de hidrógeno reaccionan con 1 mol de oxígeno y dan 2 mol de
+  agua.
+
+El salto de lo uno a lo otro es lo que hace útil al mol: **los coeficientes de una
+ecuación son directamente una proporción en moles**. Y los moles sí se pueden
+pesar.
+
+En gramos, en cambio, la proporción **no** es 2:1:2. Es $4 : 32 : 36$, y esos
+números hay que calcularlos.
+
+## 6. Cálculos estequiométricos
+
+El camino es siempre el mismo, y conviene dibujarlo:
+
+$$\text{gramos del dato} \ \xrightarrow{\ : M \ } \ \text{moles}
+\ \xrightarrow{\ \text{coeficientes} \ } \ \text{moles}
+\ \xrightarrow{\ \cdot M \ } \ \text{gramos de la pregunta}$$
+
+**Nunca se pasa directamente de gramos a gramos.** El puente son los moles,
+porque es ahí donde la ecuación dice la proporción.
+
+### Ejemplo resuelto
+
+*¿Cuánta agua se obtiene al quemar 4 g de hidrógeno?*
+
+$$2 \ \text{H}_2 + \text{O}_2 \ \longrightarrow \ 2 \ \text{H}_2\text{O}$$
+
+**Paso 1. A moles.** La masa molar del H₂ es 2 g/mol:
+
+$$n = \frac{4}{2} = 2 \ \text{mol de H}_2$$
+
+**Paso 2. Proporción de la ecuación.** Los coeficientes de H₂ y H₂O son 2 y 2, es
+decir 1 a 1:
+
+$$2 \ \text{mol de H}_2 \ \longrightarrow \ 2 \ \text{mol de H}_2\text{O}$$
+
+**Paso 3. A gramos.** La masa molar del agua es 18 g/mol:
+
+$$m = 2 \cdot 18 = 36 \ \text{g de agua}$$
+
+**Comprobación por Lavoisier.** Si han reaccionado 4 g de H₂, hacía falta 1 mol de
+O₂, o sea 32 g. Y en efecto:
+
+$$4 + 32 = 36 \ \checkmark$$
+
+Esa comprobación es gratuita y detecta casi cualquier error de cálculo. Hazla
+siempre.
+
+### Ejemplo a medias
+
+*¿Cuánto óxido de magnesio se obtiene al quemar 48 g de magnesio?* Datos:
+Mg = 24, O = 16.
+
+$$2 \ \text{Mg} + \text{O}_2 \ \longrightarrow \ 2 \ \text{MgO}$$
+
+**Paso 1. A moles.** La masa molar del Mg es 24 g/mol:
+
+$$n = \frac{48}{\underline{\phantom{24}}} = \underline{\phantom{2}} \ \text{mol de Mg}$$
+
+**Paso 2. Proporción.** Los coeficientes de Mg y MgO son 2 y 2, es decir
+$\underline{\phantom{1 \text{ a } 1}}$, así que salen
+$\underline{\phantom{2}}$ mol de MgO.
+
+**Paso 3. A gramos.** La masa molar del MgO es
+$24 + 16 = \underline{\phantom{40}}$ g/mol:
+
+$$m = \underline{\phantom{2}} \cdot \underline{\phantom{40}} = \underline{\phantom{80}} \ \text{g}$$
+
+**Comprobación por Lavoisier.** Han reaccionado 48 g de Mg con 1 mol de O₂, o sea
+32 g. ¿Suma tu resultado?
+
+### Ejemplo resuelto
+
+*Al calcular caliza (CaCO₃) se descompone según
+$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$. ¿Cuánto CO₂ se desprende de
+100 g de caliza?*
+
+Masa molar del CaCO₃: $40 + 12 + 3 \cdot 16 = 100$ g/mol.
+
+$$n = \frac{100}{100} = 1 \ \text{mol de CaCO}_3$$
+
+Los coeficientes son 1 a 1, así que sale 1 mol de CO₂:
+
+$$m = 1 \cdot 44 = 44 \ \text{g de CO}_2$$
+
+**Comprobación**: quedarían $100 - 44 = 56$ g de CaO, y la masa molar del CaO es
+$40 + 16 = 56$ g/mol. Justo 1 mol. ✓
+
+Esta reacción no es un ejercicio de laboratorio: es cómo se fabrica el **cemento**,
+y por eso la industria cementera es una de las mayores emisoras de CO₂ del mundo.
+El gas no sale del combustible, sale de la propia piedra.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: en el ejemplo anterior, si el dato fueran 100,0 g, ¿con cuántas cifras
+significativas habría que dar la respuesta? Y del tema 5: comprueba tú la masa
+molar del CaCO₃ contando bien el subíndice del oxígeno.
+:::
+
+### Ejercicios
+
+1. ●● En $\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$, ¿cuántos moles de amoniaco salen de 3 mol de hidrógeno?
+2. ●● ¿Cuántos gramos de amoniaco son esos?
+3. ●● En $\text{C} + \text{O}_2 \rightarrow \text{CO}_2$, ¿cuánto CO₂ se obtiene de 24 g de carbono?
+4. ●●● En la combustión del metano, ¿cuánto oxígeno hace falta para quemar 16 g de metano? Comprueba el resultado con Lavoisier.
+
+## Resumen visual
+
+**Una reacción**
+
+Los átomos **se reordenan**: no se crean ni se destruyen.
+
+**Las dos leyes**
+
+| **Lavoisier** | La masa total se conserva |
+|---|---|
+| **Proust** | La proporción de masas es siempre la misma |
+
+Si parece que fallan, **el sistema estaba abierto**: se escapó un gas.
+
+**Ajustar**
+
+Solo se tocan los **coeficientes**, nunca los subíndices.
+
+$$\text{CH}_4 + 2 \ \text{O}_2 \rightarrow \text{CO}_2 + 2 \ \text{H}_2\text{O}$$
+
+**El mol**
+
+$$1 \ \text{mol} = 6{,}022 \cdot 10^{23} \ \text{partículas}$$
+$$n = \frac{m}{M} \qquad M \ \text{en g/mol} = \text{masa molecular en u}$$
+
+**Estequiometría**
+
+$$\text{g} \ \to \ \text{mol} \ \to \ \text{mol} \ \to \ \text{g}$$
+
+Nunca de gramos a gramos directamente. Y al final, **comprueba con Lavoisier**.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En una reacción los átomos cambian de pareja, no de existencia.
+2. Cuando una ley parece fallar, busca el gas que se escapa antes de dudar de la ley.
+3. Al ajustar solo se tocan los coeficientes: los subíndices definen la sustancia.
+4. Un mol es una forma de contar, como una docena; su masa depende de qué cuentes.
+5. Los coeficientes dan proporción en moles, no en gramos: por eso hay que pasar por el mol.
+:::
+
+## Autoevaluación
+
+1. Clasifica en cambio físico o químico: evaporar alcohol, fermentar el mosto, doblar un alambre.
+2. Enuncia la ley de Lavoisier y explica por qué la ceniza pesa menos que el tronco.
+3. Al quemar 4 g de azufre con 4 g de oxígeno se forman 8 g de SO₂. Comprueba la ley.
+4. Si en el agua hay 1 g de H por cada 8 g de O, ¿cuánta agua se forma con 5 g de hidrógeno?
+5. **Encuentra el error.** Un alumno ajusta $\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}$ escribiendo $\text{H}_2 + \text{O}_2 \rightarrow \text{H}_2\text{O}_2$. ¿Dónde falla?
+6. Ajusta: $\text{Ca} + \text{O}_2 \rightarrow \text{CaO}$.
+7. Ajusta: $\text{C}_2\text{H}_6 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$.
+8. ¿Cuántos moles hay en 90 g de agua? ¿Y cuántas moléculas?
+9. ¿Cuánto pesan 2 mol de CO₂?
+10. En $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$, ¿cuánto CaO se obtiene de 200 g de caliza? Comprueba con Lavoisier.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Evaporar alcohol: físico. Fermentar el mosto: químico. Doblar un alambre: físico.
+
+2. La masa total de los reactivos es igual a la de los productos. La ceniza pesa menos porque una parte de la madera se ha convertido en CO₂ y vapor de agua, que se han ido por el aire. Si se pesara el sistema cerrado, la masa no cambiaría.
+
+3. $4 + 4 = 8$ g. ✓ Se cumple.
+
+4. Cada gramo de H necesita 8 de O y da 9 de agua. Con 5 g de H: $5 \cdot 8 = 40$ g de O, y $5 + 40 = 45$ g de agua.
+
+5. Ha cambiado un **subíndice** en vez de un coeficiente, y con eso ha convertido el agua en agua oxigenada, que es otra sustancia. Lo correcto es $2 \ \text{H}_2 + \text{O}_2 \rightarrow 2 \ \text{H}_2\text{O}$.
+
+6. $2 \ \text{Ca} + \text{O}_2 \rightarrow 2 \ \text{CaO}$.
+
+7. $2 \ \text{C}_2\text{H}_6 + 7 \ \text{O}_2 \rightarrow 4 \ \text{CO}_2 + 6 \ \text{H}_2\text{O}$. (Recuento: C 4 y 4; H 12 y 12; O 14 y $8+6=14$.)
+
+8. $n = \frac{90}{18} = 5$ mol. $N = 5 \cdot 6{,}022 \cdot 10^{23} = 3{,}0 \cdot 10^{24}$ moléculas.
+
+9. $m = 2 \cdot 44 = 88$ g.
+
+10. $n = \frac{200}{100} = 2$ mol de CaCO₃, que dan 2 mol de CaO: $m = 2 \cdot 56 = 112$ g. Comprobación: salen además 2 mol de CO₂, o sea 88 g, y $112 + 88 = 200$ g. ✓
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir cambio físico y químico | | | |
+| Aplicar Lavoisier y Proust | | | |
+| Ajustar ecuaciones | | | |
+| Pasar de gramos a moles | | | |
+| Cálculos estequiométricos | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Ecuaciones balanceadas"** — PhET Interactive Simulations, Universidad de Colorado. Muestra los átomos en una balanza mientras ajustas, así que se ve por qué el ajuste **es** la ley de Lavoisier. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/balancing-chemical-equations>
+- **Simulación "Reactivos, productos y sobrantes"** — PhET, Universidad de Colorado. Trabaja el reactivo limitante y el exceso del apartado 2.2 con bocadillos antes que con moléculas. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/reactants-products-and-leftovers>

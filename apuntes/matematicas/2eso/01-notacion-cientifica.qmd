@@ -1,0 +1,454 @@
+---
+title: "Números grandes y pequeños: notación científica"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 1
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Interpretación de números grandes y pequeños, reconocimiento y utilización
+  de la notación exponencial o científica. Realización de estimaciones con la
+  precisión requerida en función del contexto. Adaptación del conteo al
+  tamaño de los números en problemas de la vida cotidiana.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar y analizar detenidamente enunciados de problemas matemáticos de diversa índole organizando los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+    donde: "Apartado 1 y apartado 5: extraer el orden de magnitud real de una cantidad (población, distancia, tamaño) antes de operar con ella, y decidir si tiene sentido contarla una a una o estimarla."
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+    donde: "Apartados 2, 3 y 4: convertir un número a notación científica y operar en ella son las herramientas de cálculo de todo el tema."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartados 2 y 3: escribir con mantisa y exponente en lugar de encadenar ceros es, precisamente, ganar precisión en el lenguaje matemático."
+objetivos:
+  - "Interpretar y escribir en notación científica números muy grandes y muy pequeños"
+  - "Pasar un número de notación decimal a notación científica y viceversa"
+  - "Multiplicar, dividir, sumar y restar números en notación científica"
+  - "Estimar el orden de magnitud de una cantidad y elegir la precisión adecuada al contexto"
+  - "Adaptar la forma de contar al tamaño de los números de un problema"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_02_Numeros.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del apartado de notación científica dentro del capítulo de Números de 2º de ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Interpretar y escribir en notación científica números muy grandes y muy pequeños"
+    actividades: "Apartado 2 (mantisa y exponente) y apartado 3 (exponente negativo), ejercicios de esas secciones"
+    criterio: "8.1"
+  - objetivo: "Pasar un número de notación decimal a notación científica y viceversa"
+    actividades: "Apartado 2 y apartado 3, ejemplo resuelto y ejemplo a medias de cada uno"
+    criterio: "1.2"
+  - objetivo: "Multiplicar, dividir, sumar y restar números en notación científica"
+    actividades: "Apartado 4 (Operar en notación científica), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Estimar el orden de magnitud de una cantidad y elegir la precisión adecuada al contexto"
+    actividades: "Apartado 1 (Cuando los números se hacen enormes) y apartado 5, ejercicios de orden de magnitud"
+    criterio: "1.1"
+  - objetivo: "Adaptar la forma de contar al tamaño de los números de un problema"
+    actividades: "Apartado 5 (Estimar y contar a lo grande), ejemplo resuelto, ejemplo a medias y ejercicio ●●●"
+    criterio: "1.1" # inferido, no citado literalmente en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas de tamaños reales y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho contrasta una cifra enorme (la deuda pública) con una diminuta (un virus) para mostrar, antes de la teoría, por qué hace falta una herramienta común para ambos extremos."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Potencias de 10 (tema 3, 1º ESO); qué le pasa a la coma al multiplicar o dividir por 10 (tema 6, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Interpretar** y escribir en notación científica números muy grandes y muy pequeños.
+2. **Convertir** un número entre su forma decimal habitual y la notación científica.
+3. **Operar** (multiplicar, dividir, sumar y restar) con números en notación científica.
+4. **Estimar** el orden de magnitud de una cantidad y elegir la precisión adecuada al contexto.
+5. **Adaptar** la forma de contar al tamaño de los números de un problema.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 3 (1º ESO): ¿cuánto vale $10^5$?
+2. ¿Qué le pasa a la coma de un número cuando lo multiplicas por 10? ¿Y cuando lo divides entre 10?
+3. Del tema 6 (1º ESO): redondea 3,847 a las centésimas.
+4. ¿Qué fracción representa 0,001?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $10^5 = 100\,000$.
+2. Al multiplicar por 10, la coma se desplaza **un lugar a la derecha**. Al dividir entre 10, se desplaza **un lugar a la izquierda**.
+3. $3{,}847 \approx 3{,}85$.
+4. $0{,}001 = \frac{1}{1\,000}$.
+
+La 2 es la clave de todo el tema: la notación científica no es más que aprovechar, de forma organizada, ese desplazamiento de la coma.
+:::
+
+## Un número con muchos ceros
+
+La deuda pública de España supera el billón de euros. En español, un billón se
+escribe con un uno seguido de doce ceros:
+
+$$1\,000\,000\,000\,000$$
+
+Si escribieras un cero por segundo, tardarías más de tres horas solo en
+terminar de escribir el número.
+
+Y en el extremo opuesto, el virus más pequeño conocido mide unos
+0,00000002 metros. Escribir esa cantidad de ceros a mano es tan incómodo como
+leerla, y es igual de fácil equivocarse contando ceros de más o de menos.
+
+Ningún astrónomo, ni ingeniero, ni bióloga trabaja así. Cuando los números se
+hacen enormes o diminutos, las matemáticas cambian de herramienta: dejan de
+escribir ceros y empiezan a contar **potencias de 10**.
+
+Eso es la **notación científica**: una forma de escribir cualquier número, por
+grande o pequeño que sea, con solo un par de cifras significativas y un
+exponente.
+
+## 1. Cuando los números se hacen enormes (o diminutos)
+
+Compara estas tres cantidades:
+
+| Cantidad | Valor aproximado |
+|---|---|
+| Distancia de la Tierra al Sol | 150 000 000 km |
+| Población mundial | 8 000 000 000 personas |
+| Tamaño de un virus habitual | 0,0000001 m |
+
+Todas comparten un problema: tienen demasiados ceros para leerlas o
+compararlas de un vistazo. ¿Cuál es mayor, 150 000 000 o 8 000 000 000? Hay que
+pararse a contar cifras para saberlo, y eso, con números aún más largos, deja
+de ser práctico.
+
+::: {.callout-note title="Vocabulario"}
+**Orden de magnitud**: la potencia de 10 que mejor representa el tamaño de una
+cantidad, sin fijarse en los decimales. Sirve para comparar cantidades muy
+distintas de un vistazo, antes de calcular nada con precisión.
+:::
+
+Fíjate en que la distancia Tierra-Sol y la población mundial se parecen en
+algo: ambas tienen un puñado de cifras significativas seguidas de muchos
+ceros. Y el tamaño del virus tiene el problema simétrico: un puñado de cifras
+significativas precedidas de muchos ceros tras la coma. La notación científica
+trata ambos casos con la misma herramienta.
+
+### Ejercicios
+
+1. ● Sin contar cifra a cifra, ¿cuál te parece mayor, 150 000 000 o
+   8 000 000 000? Ahora cuenta las cifras y comprueba tu respuesta.
+2. ● ¿Cuántos ceros tiene un millón? ¿Y un billón (en español)?
+3. ●● ¿Por qué escribir 0,0000001 es tan incómodo como escribir 150 000 000, aunque uno sea «grande» y el otro «pequeño»?
+
+## 2. La notación científica: mantisa y exponente
+
+Un número en notación científica se escribe siempre así:
+
+$$a \times 10^{n}$$
+
+donde:
+
+- $a$ es la **mantisa**: un número con **una sola cifra distinta de cero antes
+  de la coma**, es decir, $1 \le a < 10$.
+- $n$ es el **exponente**: un número entero que indica cuántos lugares se ha
+  desplazado la coma.
+
+Para pasar un número grande a notación científica, desplaza la coma hacia la
+izquierda hasta dejar una sola cifra antes de ella, y cuenta cuántos lugares la
+has movido: ese será el exponente, y será **positivo**.
+
+### Ejemplo resuelto
+
+*Expresa en notación científica la distancia media de la Tierra a la Luna:
+384 400 km.*
+
+$$384\,400 \;\longrightarrow\; 3{,}84400 \;\longrightarrow\; 3{,}844$$
+
+He desplazado la coma **5 lugares** hacia la izquierda (de después del último 0
+hasta detrás del 3), así que el exponente es 5:
+
+$$384\,400 = 3{,}844 \times 10^{5} \ \text{km}$$
+
+Compruébalo al revés: $3{,}844 \times 10^{5} = 3{,}844 \times 100\,000 =
+384\,400$. ✓
+
+### Ejercicios
+
+1. ● Escribe en notación científica: 4 500 000.
+2. ● Escribe en notación científica: 72 000.
+3. ●● Escribe en notación científica: 3 200 000 000.
+4. ●●● El número de Avogadro, redondeado, tiene mantisa 6,02 y exponente 23.
+   Sin operar con él, di cuántas cifras tiene su parte entera al escribirlo en
+   notación decimal, y razona cómo lo sabes sin escribir el número completo.
+
+### Ejemplo a medias
+
+*Expresa en notación científica la población de España, aproximadamente
+47 500 000 habitantes.*
+
+$$47\,500\,000 \;\longrightarrow\; \underline{\phantom{4{,}75}} \;\longrightarrow\;
+\underline{\phantom{4{,}75}} \times 10^{\underline{\phantom{7}}}$$
+
+¿Cuántos lugares has desplazado la coma? Ese número es el exponente.
+
+## 3. Números muy pequeños: exponente negativo
+
+La misma idea sirve para números muy pequeños, pero desplazando la coma **hacia
+la derecha** hasta dejar una sola cifra (distinta de cero) antes de ella. Como
+el número original era menor que 1, el exponente sale **negativo**.
+
+### Ejemplo resuelto
+
+*El diámetro aproximado de un glóbulo rojo humano es 0,000007 m. Exprésalo en
+notación científica.*
+
+$$0{,}000007 \;\longrightarrow\; 7{,}0$$
+
+He desplazado la coma **6 lugares** hacia la derecha, así que el exponente es
+$-6$:
+
+$$0{,}000007 = 7 \times 10^{-6} \ \text{m}$$
+
+Compruébalo al revés: $7 \times 10^{-6} = \dfrac{7}{10^{6}} = \dfrac{7}{1\,000\,000} =
+0{,}000007$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el signo del exponente. La regla no depende de si el número «parece
+grande o pequeño de escribir», sino de si es **mayor o menor que 1**:
+
+- Número mayor que 1 → exponente **positivo**.
+- Número entre 0 y 1 → exponente **negativo**.
+
+Y en los dos casos, la mantisa cumple siempre $1 \le a < 10$: nunca se deja
+$0{,}7 \times 10^{n}$ ni $75 \times 10^{n}$, hay que renormalizar.
+:::
+
+### Ejercicios
+
+1. ● Escribe en notación científica: 0,00008.
+2. ● Escribe en notación científica: 0,0000000032.
+3. ●● Escribe en notación científica: 0,000045.
+4. ●●● El diámetro aproximado de un átomo de hidrógeno es $1 \times 10^{-10}$ m.
+   ¿Cuántos átomos de hidrógeno, puestos en fila uno detrás de otro, hacen
+   falta para alcanzar 1 cm (0,01 m)? Pista: expresa 0,01 en notación
+   científica y compara los exponentes.
+
+### Ejemplo a medias
+
+*El tamaño aproximado de una bacteria es 0,0000025 m. Exprésalo en notación
+científica.*
+
+$$0{,}0000025 \;\longrightarrow\; \underline{\phantom{2{,}5}} \;\longrightarrow\;
+\underline{\phantom{2{,}5}} \times 10^{\underline{\phantom{-6}}}$$
+
+¿Hacia dónde se ha desplazado la coma? Eso decide el signo del exponente.
+
+## 4. Operar en notación científica
+
+### 4.1 Multiplicar y dividir
+
+Se opera por separado con las mantisas y con los exponentes:
+
+$$(a \times 10^{m}) \cdot (b \times 10^{n}) = (a \cdot b) \times 10^{m+n}$$
+$$(a \times 10^{m}) : (b \times 10^{n}) = (a : b) \times 10^{m-n}$$
+
+$$
+(3 \times 10^{4}) \cdot (2 \times 10^{3}) = 6 \times 10^{7}
+\qquad\qquad
+(8 \times 10^{9}) : (2 \times 10^{4}) = 4 \times 10^{5}
+$$
+
+Si al multiplicar o dividir las mantisas el resultado se sale del rango
+$[1, 10)$, hay que **renormalizar**:
+
+$$(5 \times 10^{6}) \cdot (4 \times 10^{3}) = 20 \times 10^{9} = 2 \times 10^{10}$$
+
+### 4.2 Sumar y restar
+
+Aquí no basta con operar por separado: hace falta que **los dos números
+tengan el mismo exponente** antes de sumar o restar las mantisas.
+
+$$3 \times 10^{5} + 2 \times 10^{4} = 3 \times 10^{5} + 0{,}2 \times 10^{5} =
+3{,}2 \times 10^{5}$$
+
+::: {.callout-tip title="Recuerda"}
+Para igualar exponentes, ajusta el **menor** al **mayor** desplazando su coma
+(cada lugar que baja el exponente, la coma se mueve un lugar a la izquierda).
+Es el mismo mecanismo del apartado 2, aplicado al revés.
+:::
+
+### Ejemplo resuelto
+
+*La masa de la Tierra es aproximadamente $6 \times 10^{24}$ kg y la de la Luna,
+$7{,}3 \times 10^{22}$ kg. ¿Cuántas veces es más masiva la Tierra que la Luna?*
+
+$$\frac{6 \times 10^{24}}{7{,}3 \times 10^{22}} = \frac{6}{7{,}3} \times 10^{24-22}
+\approx 0{,}82 \times 10^{2} = 8{,}2 \times 10^{1} \approx 82$$
+
+La Tierra es aproximadamente **82 veces** más masiva que la Luna.
+
+### Ejercicios
+
+1. ● Multiplica: $(2 \times 10^{3}) \cdot (3 \times 10^{2})$.
+2. ● Divide: $(9 \times 10^{7}) : (3 \times 10^{2})$.
+3. ●● Multiplica y renormaliza si hace falta: $(4 \times 10^{5}) \cdot (5 \times 10^{6})$.
+4. ●● Suma: $5 \times 10^{3} + 4 \times 10^{2}$.
+5. ●●● Resta: $6 \times 10^{-3} - 2 \times 10^{-4}$.
+
+### Ejemplo a medias
+
+*La distancia de la Tierra al Sol es $1{,}5 \times 10^{8}$ km, y la distancia
+de la Tierra a la Luna es $3{,}84 \times 10^{5}$ km. ¿Cuántas veces es mayor la
+distancia al Sol que la distancia a la Luna?*
+
+$$\frac{1{,}5 \times 10^{8}}{3{,}84 \times 10^{5}} = \frac{1{,}5}{3{,}84} \times
+10^{\underline{\phantom{3}}} \approx \underline{\phantom{0{,}39}} \times 10^{\underline{\phantom{3}}}
+\approx \underline{\phantom{390}}$$
+
+## 5. Estimar y contar a lo grande
+
+::: {.callout-note title="Vocabulario"}
+Para decidir el orden de magnitud de un número ya escrito en notación
+científica $a \times 10^{n}$, se usa esta regla práctica: si $a < 5$, el orden
+de magnitud es $10^{n}$; si $a \ge 5$, es $10^{n+1}$ (se redondea a la potencia
+de 10 más cercana).
+:::
+
+Además, hay una segunda idea en este apartado, tan importante como la
+notación en sí: **cuando una cantidad es enorme, no se cuenta uno a uno**. Se
+cuenta una muestra pequeña y se escala el resultado.
+
+### Ejemplo resuelto
+
+*Un puñado de arroz de 25 g contiene 500 granos. Un paquete pesa 1 kg. Estima
+cuántos granos contiene el paquete completo, sin contarlos uno a uno.*
+
+Primero calculo cuántos granos hay por gramo:
+
+$$500 : 25 = 20 \ \text{granos por gramo}$$
+
+El paquete pesa $1\,000$ g, así que:
+
+$$1\,000 \cdot 20 = 20\,000 \ \text{granos} = 2 \times 10^{4} \ \text{granos}$$
+
+No he contado ni un solo grano más de los 500 del puñado: el resto es una
+proporción, la herramienta del tema 3 de este mismo curso.
+
+### Ejercicios
+
+1. ● ¿Cuál es el orden de magnitud de 850?
+2. ● ¿Cuál es el orden de magnitud de 3 400 000?
+3. ●● Un bidón contiene 15 L de agua. Una gota tiene un volumen aproximado de
+   0,00005 L. Estima, sin contarlas una a una, cuántas gotas hay en el bidón.
+4. ●●● Un cuerpo humano adulto tiene del orden de 25 billones de glóbulos
+   rojos. Explica por qué no tendría sentido contarlos uno a uno y qué
+   estrategia (parecida a la del ejemplo resuelto) usarías para estimar ese
+   número a partir de una muestra de sangre.
+
+### Ejemplo a medias
+
+*Un aforo se organiza en 40 bloques idénticos. En un bloque hay 350 asientos
+ocupados. Estima el público total y exprésalo en notación científica.*
+
+$$40 \cdot 350 = \underline{\phantom{14\,000}} = \underline{\phantom{1{,}4}}
+\times 10^{\underline{\phantom{4}}}$$
+
+## Resumen visual
+
+**La forma general**
+
+$$a \times 10^{n} \qquad \text{con} \quad 1 \le a < 10, \quad n \in \mathbb{Z}$$
+
+| Número original | Coma se desplaza | Signo del exponente |
+|---|---|---|
+| Mayor que 1 (grande) | Hacia la izquierda | Positivo |
+| Entre 0 y 1 (pequeño) | Hacia la derecha | Negativo |
+
+**Operar**
+
+| Multiplicar | Mantisas × mantisas, exponentes + exponentes |
+|---|---|
+| Dividir | Mantisas ÷ mantisas, exponentes − exponentes |
+| Sumar o restar | Igualar exponentes primero, luego mantisas ± mantisas |
+
+**Estimar y contar a lo grande**
+
+Muestra pequeña → proporción → escalado al total. Así se cuentan los granos de
+un saco de arroz, el público de un estadio o los glóbulos rojos de la sangre:
+nunca uno a uno.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La notación científica escribe cualquier número como $a \times 10^{n}$, con $1 \le a < 10$.
+2. Número grande → exponente positivo; número pequeño (entre 0 y 1) → exponente negativo.
+3. Al multiplicar o dividir se opera con mantisas y exponentes por separado; al sumar o restar hay que igualar antes los exponentes.
+4. El orden de magnitud es la potencia de 10 que mejor representa una cantidad, útil para comparar de un vistazo.
+5. Las cantidades enormes no se cuentan una a una: se estima a partir de una muestra y se escala.
+:::
+
+## Autoevaluación
+
+1. Escribe en notación científica: 6 300 000.
+2. Escribe en notación científica: 0,000091.
+3. Escribe en notación decimal: $2{,}4 \times 10^{6}$.
+4. Escribe en notación decimal: $5 \times 10^{-4}$.
+5. Multiplica: $(3 \times 10^{5}) \cdot (2 \times 10^{4})$.
+6. Divide: $(6 \times 10^{8}) : (3 \times 10^{5})$.
+7. Suma: $4 \times 10^{6} + 5 \times 10^{5}$.
+8. **Encuentra el error.** Un alumno escribe $45 \times 10^{3}$ como resultado final de una operación. ¿Qué falla y cómo se corrige?
+9. ¿Cuál es el orden de magnitud de 620 000?
+10. Un depósito tiene 200 L de agua. Un vaso tiene una capacidad de 0,25 L.
+    Estima, sin contarlos uno a uno, cuántos vasos se pueden llenar, y expresa
+    el resultado en notación científica.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $6\,300\,000 = 6{,}3 \times 10^{6}$.
+
+2. $0{,}000091 = 9{,}1 \times 10^{-5}$.
+
+3. $2{,}4 \times 10^{6} = 2\,400\,000$.
+
+4. $5 \times 10^{-4} = 0{,}0005$.
+
+5. $(3 \times 10^{5}) \cdot (2 \times 10^{4}) = 6 \times 10^{9}$.
+
+6. $(6 \times 10^{8}) : (3 \times 10^{5}) = 2 \times 10^{3}$.
+
+7. $4 \times 10^{6} + 5 \times 10^{5} = 4 \times 10^{6} + 0{,}5 \times 10^{6} = 4{,}5 \times 10^{6}$.
+
+8. La mantisa 45 no está entre 1 y 10, así que no es notación científica
+   correcta. Hay que renormalizar: $45 \times 10^{3} = 4{,}5 \times 10^{4}$.
+
+9. $620\,000 = 6{,}2 \times 10^{5}$, y como la mantisa (6,2) es mayor o igual
+   que 5, el orden de magnitud es $10^{6}$.
+
+10. $200 : 0{,}25 = 800$ vasos $= 8 \times 10^{2}$ vasos. Se calcula por
+    proporción (cuántos vasos de 0,25 L caben en 200 L), no contando de uno en
+    uno.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Escribir números grandes en notación científica | | | |
+| Escribir números pequeños en notación científica | | | |
+| Multiplicar y dividir en notación científica | | | |
+| Sumar y restar en notación científica | | | |
+| Estimar el orden de magnitud y contar a lo grande | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Estimación"** — PhET Interactive Simulations, Universidad de Colorado. Practica estimar cantidades grandes a partir de muestras, la misma idea del apartado 5. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/estimation>
+- **Notación científica — Proyecto Descartes (RED Descartes)** — Escenas interactivas de conversión y operaciones en notación científica con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

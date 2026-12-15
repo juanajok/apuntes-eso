@@ -1,0 +1,78 @@
+---
+title: "Cuaderno de ejercicios — La hidrosfera"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/05-hidrosfera.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/05-hidrosfera-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+  - codigo: "5.2"
+    texto: "Entender y adoptar hábitos sostenibles analizando las actividades propias y ajenas, a partir de los propios razonamientos y de la información adquirida."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`05-hidrosfera-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. La esfera de agua
+
+1. ● Define qué es la hidrosfera y pon tres ejemplos de dónde se encuentra el agua en la Tierra.
+2. ● ¿Qué porcentaje aproximado de la superficie terrestre está cubierto de agua?
+3. ●● Una imagen tomada por un satélite muestra la Tierra desde el espacio. Explica, con lo aprendido en este apartado, por qué el planeta se ve mayoritariamente de color azul.
+4. ●●● El cuerpo de una persona adulta está formado en gran parte por agua, y esa agua también forma parte de la hidrosfera. Explica por qué el agua que hay «dentro» de un ser vivo se sigue considerando parte de la hidrosfera y no de otra esfera distinta.
+
+## 2. Dónde está el agua
+
+5. ● ¿Qué porcentaje del agua total del planeta es agua dulce?
+6. ● Nombra dos lugares donde se acumula la mayor parte del agua dulce del planeta.
+7. ●● Un depósito de emergencia de un ayuntamiento guarda 100 000 litros de agua. Si esa cantidad representara el total del agua del planeta, ¿cuántos litros corresponderían a agua salada y cuántos a agua dulce?
+8. ●● Explica por qué se dice que el agua dulce de ríos y lagos, aunque es la que más se usa, es «una fracción minúscula» del total del agua del planeta.
+9. ●●● Una comarca agrícola extrae agua de un acuífero subterráneo más deprisa de lo que la lluvia consigue rellenarlo. Explica, con lo aprendido en este apartado, qué puede llegar a ocurrirle a ese recurso a largo plazo.
+
+## 3. El ciclo del agua
+
+10. ● Nombra los seis procesos del ciclo del agua.
+11. ● ¿Qué fuente de energía hace posible que funcione el ciclo del agua?
+12. ●● Una laguna salada situada en una zona muy calurosa se va secando poco a poco a lo largo del verano. Explica qué le ocurre al agua y qué le ocurre a la sal que contiene.
+13. ●● Un campo de cultivo se riega por aspersión a mediodía, con mucho calor, y buena parte del agua se evapora antes de llegar a las raíces de las plantas. ¿A qué proceso del ciclo del agua corresponde esa pérdida?
+14. ●●● Una gran extensión de bosque se tala para construir un polígono industrial con naves y aparcamientos asfaltados. Explica cómo puede afectar ese cambio a la cantidad de agua que se devuelve a la atmósfera y, en consecuencia, a las lluvias de la zona.
+
+## 4. Por qué el agua es especial
+
+15. ● Nombra dos propiedades del agua que la hacen especialmente importante para los seres vivos.
+16. ●● Un estanque de un parque se congela por la superficie durante una ola de frío, pero los peces que viven en su interior sobreviven bajo el hielo. Explica qué propiedad del agua lo permite.
+17. ●● ¿Por qué las localidades situadas junto al mar suelen tener veranos e inviernos menos extremos que las del interior de la península?
+18. ●●● Una maceta con una planta se queda varios días sin regar y sus hojas empiezan a perder firmeza y a caer. Explica qué les ha ocurrido a las células de la planta, relacionándolo con una propiedad del agua explicada en el apartado.
+
+## 5. El agua contaminada
+
+19. ● Nombra tres orígenes distintos de la contaminación del agua.
+20. ● ¿Qué proceso hace que un lago con exceso de nutrientes acabe quedándose sin oxígeno?
+21. ●● Una fábrica textil vierte al río el agua que ha usado para teñir tejidos, cargada de colorantes y otros productos químicos. ¿A qué tipo de contaminación corresponde ese vertido?
+22. ●● Explica por qué el vertido accidental de un fertilizante agrícola en un canal de riego puede acabar provocando la muerte de peces, aunque el fertilizante en sí mismo no sea venenoso para ellos.
+23. ●●● Una central eléctrica devuelve al río el agua que ha usado para refrigerar sus instalaciones, varios grados más caliente que antes de usarla, pero completamente libre de sustancias tóxicas. Explica por qué esto se considera igualmente un problema de contaminación.
+
+## 6. De dónde viene y adónde va el agua del grifo
+
+24. ● ¿Cómo se llama la instalación donde se potabiliza el agua? ¿Y aquella donde se depura?
+25. ● Verdadero o falso, justificando: «El agua que sale de una depuradora ya se puede beber directamente».
+26. ●● Ordena estos elementos según el recorrido real que sigue el agua en una ciudad: EDAR, grifo de casa, río, ETAP.
+27. ●● Una persona tira restos de pintura por el desagüe de su casa pensando: «no pasa nada, luego se depura». Explica por qué esa idea es errónea.
+28. ●●● Indica cuál de estos dos consume probablemente más agua en España: el uso doméstico en las viviendas o el riego agrícola. Justifica tu respuesta con lo explicado en el apartado.
+
+## Reto final
+
+29. ●● Relaciona cada instalación con la función que realiza: ETAP, EDAR → potabilizar el agua antes de consumirla · depurar el agua después de usarla.
+30. ●●● Un municipio sustituye la cuota fija de agua por contadores individuales, de modo que cada vivienda paga según lo que realmente consume. Explica, relacionando el reparto del agua del planeta y el ciclo del agua, por qué esta medida tiene sentido.
+31. ●●● Explica, con un ejemplo inventado por ti, la diferencia entre que «el agua nunca desaparece del planeta» y que «el agua dulce puede faltar en un lugar y un momento concretos».

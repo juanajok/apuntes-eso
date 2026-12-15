@@ -1,0 +1,92 @@
+---
+title: "Cuaderno de ejercicios — La evolución y la hominización"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/07-evolucion-hominizacion.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/07-evolucion-hominizacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+especies, casos y tablas de datos son distintos de los que aparecen resueltos
+en el apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`07-evolucion-hominizacion-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Tres teorías sobre el cambio de las especies
+
+1. ● ¿Qué científico defendió que los caracteres adquiridos durante la vida de un individuo se transmiten a su descendencia?
+2. ● Nombra los dos procesos biológicos que, según el neodarwinismo, están en el origen de toda variación genética dentro de una población.
+3. ●● En una charca que se va llenando de sedimento y se vuelve cada vez más parda, las generaciones sucesivas de una población de ranas van perdiendo el verde brillante original hasta quedar casi todas de un tono tierra. Redacta dos explicaciones distintas y completas de este cambio, una lamarckista y otra neodarwinista, sin mezclar ideas de una en la otra.
+4. ●● Un escalador practica durante veinte años y desarrolla un agarre de manos excepcionalmente fuerte. Indica si esa fuerza de agarre pasará a su descendencia por simple herencia biológica, y explica con qué concepto genético (visto en el tema 4) queda mejor explicado el porqué.
+5. ●● Explica con tus propias palabras por qué decir "antes de Darwin nadie creía que las especies cambiaban" es un error histórico, y qué aportó realmente cada uno de los tres momentos (Lamarck, Darwin, neodarwinismo).
+6. ●●● Elige un caso real de pérdida de un sentido o de un órgano en una especie que vive en un ambiente extremo (por ejemplo, en total oscuridad o en condiciones de aislamiento prolongado) e infórmate sobre él. A partir de lo que encuentres, construye tú mismo las dos explicaciones alternativas —una lamarckista, otra neodarwinista— siguiendo la misma estructura de razonamiento que has usado en el ejercicio 3.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 5: recuerda qué diferencia hay entre genotipo y fenotipo. La vas a necesitar en el apartado 2 para distinguir qué cambia realmente en una población cuando actúa un mecanismo evolutivo.
+:::
+
+## 2. Los mecanismos: selección natural y deriva genética
+
+7. ● ¿Qué mecanismo evolutivo favorece la reproducción de los individuos mejor adaptados a su ambiente?
+8. ● ¿Por qué la deriva genética es más notable en poblaciones pequeñas que en poblaciones grandes?
+9. ●● Una isla volcánica recién formada es colonizada por 4 aves de una especie continental en la que el 50 % tiene el pico grueso y el 50 % el pico fino. Por puro azar, 3 de las 4 aves fundadoras tienen el pico grueso. Generaciones después, la mayoría de las aves de la isla tiene el pico grueso, sin que ese rasgo dé ninguna ventaja especial para el alimento disponible allí. ¿Qué mecanismo evolutivo explica el cambio? Justifica cada paso.
+10. ●● Una plaga de hongos elimina, en pocos meses, al 90 % de una población de caracoles de jardín, sin relación alguna con el color de su concha. De los dos mecanismos vistos en este apartado, indica cuál dejará una huella más marcada en la generación de caracoles que quede, y argumenta tu elección.
+11. ●●● En una región donde el suelo se ha ido oscureciendo por la ceniza de un volcán cercano, una población de orugas que antes era mayoritariamente verde pasa a ser mayoritariamente parda en pocas generaciones, y ese cambio de color reduce claramente la probabilidad de que las aves las detecten. ¿Qué mecanismo evolutivo es este, y en qué se diferenciaría del caso de las aves de pico grueso del ejercicio 9?
+12. ●●● Un equipo de investigación estudia dos poblaciones de la misma especie de escarabajo acuático: una de varios millones de individuos y otra, aislada en una charca pequeña, de apenas 40 individuos. Predice en cuál de las dos poblaciones es más probable observar cambios bruscos en la frecuencia de un alelo sin que exista ninguna ventaja de por medio, y explica por qué.
+
+## 3. Las pruebas de la evolución: leer los datos
+
+13. ● Enumera las cuatro clases de pruebas de la evolución trabajadas en este tema.
+14. ● Define con tus palabras qué es un órgano homólogo y aporta un ejemplo propio, sin repetir ninguno de los tres que aparecen en el apunte.
+15. ●● Un yacimiento contiene una serie de fósiles de una misma línea de aves acuáticas, ordenados cronológicamente durante 10 millones de años, en los que se observa una reducción progresiva del tamaño de las alas y un aumento del tamaño de las patas. Clasifica el tipo de prueba evolutiva que representa esta serie y describe qué tendencia revela sobre esas aves.
+16. ●● Estos son los porcentajes de ADN compartido entre una especie de lobo y otras tres especies de cánidos:
+
+    | Especie | % de ADN compartido con el lobo (aproximado) |
+    |---|---|
+    | Perro doméstico | 99,9 % |
+    | Coyote | 96 % |
+    | Zorro rojo | 90 % |
+
+    Clasifica el tipo de prueba evolutiva al que corresponde esta tabla y ordena las tres especies de la más emparentada con el lobo a la menos emparentada, justificando el orden elegido.
+17. ●●● Una familia de plantas con flores muy características crece hoy, de forma natural, únicamente en el sur de África y en el sur de Australia, dos regiones separadas por miles de kilómetros de océano que en el pasado geológico formaron parte de un mismo continente. Identifica el tipo de prueba evolutiva implicada y da tu propia explicación de por qué la distribución actual encaja con esa historia geológica compartida.
+18. ●●● Un alumno afirma: «Que el ADN del chimpancé se parezca mucho al humano no demuestra nada sobre la evolución; es solo una casualidad estadística, porque todos los seres vivos comparten ADN». Rebate esta afirmación apoyándote en cómo se interpretan los datos de similitud genética entre especies.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Antes de seguir, recuerda de dónde surgen los alelos nuevos de una población (apartado 1): ni la selección natural ni la deriva genética los crean, solo actúan sobre variación que ya estaba ahí.
+:::
+
+## 4. La hominización: el árbol de nuestra propia especie
+
+19. ● Según la tabla del apunte, ¿qué especie tiene la capacidad craneal más reducida de las cinco?
+20. ● Localiza el yacimiento español que ha resultado fundamental para reconstruir nuestra propia evolución.
+21. ●● Un yacimiento contiene fósiles con bipedestación clara, un tamaño de cerebro claramente mayor que el de *Australopithecus afarensis*, herramientas de piedra ya bastante elaboradas (no simples piedras talladas) y una datación de aproximadamente 1,5 millones de años. Determina, descartando el resto de opciones una por una, con qué especie de la tabla encaja mejor este conjunto de rasgos.
+22. ●● Ordena de más reciente a más antigua las cinco especies de la tabla del apunte (es decir, en el orden contrario al habitual) y explica qué tendencia general en el tamaño del cerebro se observa al recorrerlas en ese sentido.
+23. ●●● Explica por qué encontrar un fósil con bipedestación clara pero cerebro muy pequeño no contradice la teoría de la evolución, aunque a primera vista pueda parecer "un humano incompleto".
+24. ●●● Un fósil recién hallado tiene una capacidad craneal intermedia entre *Homo habilis* y *Homo erectus*, y una datación de unos 2 millones de años, justo entre las de ambas especies. Explica por qué este hallazgo, lejos de ser un problema para la ciencia, es exactamente el tipo de dato que se espera encontrar según la teoría de la evolución.
+
+## 5. La ciencia en marcha: cómo se construye este conocimiento
+
+25. ● Nombra tres disciplinas distintas, de las mencionadas en el apunte, que colaboran en el estudio de la hominización.
+26. ● ¿Por qué el hecho de que el árbol de la hominización se revise con cada hallazgo no es una prueba de que "la ciencia no sabe nada seguro"?
+27. ●● En 2015 se anunció el hallazgo de una especie humana muy primitiva en una cueva sudafricana, a la que se accedía por un pasadizo tan estrecho que solo cabían personas de complexión menuda, lo que obligó a formar un equipo de investigación con ese perfil físico muy específico. El hallazgo generó un intenso debate científico sobre cómo habían llegado allí esos restos. Explica qué muestra este caso sobre el trabajo científico como labor colectiva.
+28. ●● Explica, con tus propias palabras, la diferencia entre "una teoría científica que se revisa con nuevos datos" y "una opinión que cambia sin ningún motivo".
+29. ●●● Identifica una noticia científica —reciente o que recuerdes— sobre un descubrimiento ligado a nuestros orígenes evolutivos, y redacta un párrafo que explique qué cambió o se añadió respecto a lo que se sabía anteriormente.
+
+## Reto final
+
+30. ●●● Une lo aprendido en los apartados 2 y 3: un equipo de investigación encuentra que una población de peces de un lago aislado tiene una variante genética rara mucho más frecuente que en cualquier otra población de la misma especie, sin que esa variante aporte ninguna ventaja conocida para la supervivencia en ese lago. Indica qué mecanismo evolutivo es la explicación más probable, qué tipo de prueba (de las cuatro del apartado 3) sería la que ha permitido detectar este dato, y qué información adicional pedirías antes de descartar del todo que la variante diera alguna ventaja no evidente.
+31. ●●● Une lo aprendido en los apartados 4 y 5: al comparar dos yacimientos con fósiles de una antigüedad muy similar (en torno a 1,8 millones de años), uno de ellos en África y otro en Asia, ambos asignados a *Homo erectus*, un equipo de investigación internacional (paleontólogos, geólogos y especialistas en datación) llega a conclusiones distintas sobre cuál de los dos yacimientos es más antiguo, y publica sus discrepancias abiertamente. Explica por qué esta discrepancia pública, lejos de debilitar la credibilidad del hallazgo, es coherente con cómo se construye el conocimiento científico según lo visto en el apartado 5.
+32. ●●● Redacta un párrafo breve (4-6 líneas) explicando, con tus propias palabras y sin copiar la tabla del apunte, la diferencia entre "una teoría científica superada" (como el lamarckismo) y "una teoría científica en revisión constante" (como el árbol actual de la hominización). Usa un ejemplo de cada una tomado de este tema.

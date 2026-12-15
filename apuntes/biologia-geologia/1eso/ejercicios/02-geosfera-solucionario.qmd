@@ -1,0 +1,74 @@
+---
+title: "Solucionario — La geosfera: la Tierra por dentro"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/02-geosfera-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La geosfera y las otras esferas
+
+1. Se llama **biosfera**.
+
+2. La atmósfera se estudia en el **tema 4**.
+
+3. Está a la vez en la **hidrosfera** (rodeada de agua de mar) y en la **atmósfera** (el aire comprimido de la botella que respira); si además toca el fondo marino, también estaría en contacto con la **geosfera**.
+
+4. La geosfera es, con diferencia, la más grande de las cuatro: prácticamente todo el volumen del planeta es geosfera, mientras que la atmósfera, la hidrosfera y la biosfera son capas mucho más finas por encima de ella.
+
+5. Porque aunque la geosfera sea la más grande en volumen, la vida —lo que estudian buena parte de las clases de Biología— se concentra en una franja finísima en la superficie y cerca de ella; el interior de la Tierra, con sus altísimas presiones y temperaturas, no puede albergar seres vivos tal y como los conocemos.
+
+## Soluciones — 2. Tres capas: corteza, manto y núcleo
+
+6. De más profunda a menos profunda: **núcleo interno, núcleo externo, manto, corteza**.
+
+7. La única líquida es el **núcleo externo**.
+
+8. A 100 km de profundidad estarías en el **manto** (empieza a los 70 km). A 3 500 km estarías en el **núcleo externo**, que va de los 2 900 a los 5 150 km.
+
+9. Porque, aunque el manto se deforma y fluye a lo largo de millones de años, lo hace en estado **sólido**, muy despacio, unos pocos centímetros al año, igual que el hielo de un glaciar avanza sin dejar de ser hielo. La lava líquida de los volcanes procede de bolsas concretas de magma, no del manto entero fundido.
+
+10. Ambos núcleos están hechos, en su mayoría, de hierro y níquel, pero el núcleo interno soporta muchísima más presión que el externo por estar más al centro del planeta. Esa presión tan enorme le impide fundirse aunque su temperatura sea mayor; el núcleo externo, con menos presión, sí puede mantenerse en estado líquido pese a estar algo menos caliente.
+
+11. No, no ha llegado a atravesarla del todo. Según la tabla, la corteza continental puede llegar hasta los 70 km de espesor, así que unos 15 km solo alcanzan una parte de esa capa, ni siquiera en el caso de que fuera la corteza oceánica más fina.
+
+## Soluciones — 3. La corteza no es igual en todas partes
+
+12. En la corteza continental predomina el **granito**.
+
+13. Es más antigua la corteza **continental**, que puede alcanzar hasta 4 000 millones de años, frente a los menos de 200 millones de la oceánica.
+
+14. Porque la corteza oceánica se forma y se destruye constantemente en un ciclo geológico mucho más rápido, mientras que la corteza continental, una vez formada, tiende a mantenerse durante muchísimo más tiempo sin destruirse.
+
+15. Se debe a que las cordilleras tienen, además de lo que sobresale por encima, una raíz que se hunde hacia abajo: la corteza es más gruesa justo donde hay montañas, así que bajo la cordillera el espesor aumenta respecto a una zona llana cercana.
+
+16. Como lo menos denso tiende a quedar por encima y lo más denso por debajo, la corteza continental, al ser menos densa, queda más alta; la corteza oceánica, al ser más densa, queda hundida y forma el fondo de los océanos.
+
+17. La más fina es la corteza **oceánica** (5-10 km, frente a los 30-70 km de la continental).
+
+## Soluciones — 4. Cómo se sabe todo esto
+
+18. La prueba principal son las **ondas sísmicas** generadas por los terremotos.
+
+19. Se puede deducir que en el interior del planeta, entre Islandia y Australia, hay una capa que ese tipo de ondas no puede atravesar; como ese tipo de onda no se propaga por los líquidos, la conclusión es que existe una capa **líquida** en el interior de la Tierra.
+
+20. Porque al calcular la masa y el volumen del planeta sale una densidad media mucho mayor que la de las rocas que se observan en la superficie. Eso solo se explica si en el interior hay materiales más densos que las rocas superficiales, como el hierro.
+
+21. La Tierra se comporta como un imán gigante, y eso requiere metal líquido en movimiento; ese comportamiento encaja exactamente con un núcleo externo hecho de hierro fundido que gira con el planeta.
+
+22. Muchos meteoritos se formaron a la vez que la Tierra y a partir del mismo material que ella. Como los hay rocosos y también metálicos, de hierro y níquel, sirven como pista de qué materiales pudo tener el planeta al formarse, incluido lo que hoy forma su núcleo.
+
+23. La dedujo la sismóloga danesa **Inge Lehmann**, en 1936, a partir del análisis de ondas sísmicas que llegaban a lugares donde, según lo que se sabía hasta entonces, no deberían haber llegado.
+
+## Soluciones — Reto final
+
+24. Se encontraría en el **manto**, porque este empieza a los 70 km de profundidad como máximo (en la corteza continental más gruesa) y la corteza oceánica es todavía más fina (5-10 km). A 150 km de profundidad ya se ha superado, de sobra, el espesor máximo de cualquiera de las dos cortezas, así que no importa si está bajo un océano o bajo un continente: en ambos casos esa profundidad cae dentro del manto.
+
+25. La corteza oceánica es muy fina, como mucho unos 10 km, y ocupa solo una franja muy superficial del planeta. Una capa tan delgada y cercana a la superficie no podría producir una "zona de sombra" tan amplia como la que se observa en el lado opuesto del planeta; para bloquear las ondas en un área tan extensa hace falta una capa mucho más gruesa y profunda, como el núcleo externo, que ocupa un rango de 2 900 a 5 150 km.
+
+26. Por ejemplo: **corteza** (0-70 km, sólida); **manto** (70-2 900 km, sólido que fluye muy despacio); **núcleo externo** (2 900-5 150 km, líquido); **núcleo interno** (5 150-6 371 km, sólido).
+
+27. **Falso.** La corteza es la única capa parcialmente accesible mediante pozos o minas, pero eso no la convierte en la más importante: el manto es, con diferencia, la capa que ocupa más volumen del planeta, y la corteza es más bien "la línea del borde" en comparación. Además, ni siquiera la corteza se ha estudiado del todo de forma directa, ya que el pozo más profundo excavado no llegó a atravesarla por completo.

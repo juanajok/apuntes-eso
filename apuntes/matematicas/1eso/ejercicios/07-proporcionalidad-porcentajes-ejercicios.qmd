@@ -1,0 +1,78 @@
+---
+title: "Cuaderno de ejercicios — Proporcionalidad, porcentajes y consumo"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/07-proporcionalidad-porcentajes.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/07-proporcionalidad-porcentajes-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar enunciados de problemas matemáticos sencillos organizando los datos dados, estableciendo las relaciones básicas y directas entre ellos y analizando las preguntas formuladas."
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema sencillo usando las estrategias adecuadas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`07-proporcionalidad-porcentajes-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+:::
+
+## 1. Razón y proporción
+
+1. ● En un huerto hay 16 tomateras y 24 lechugas. Escribe la razón entre tomateras y lechugas, y simplifícala.
+2. ● Comprueba, usando la multiplicación en cruz, si $\frac{6}{9}$ y $\frac{14}{21}$ son proporcionales.
+3. ●● Encuentra el valor de $x$ que hace cierta la igualdad: $\frac{2}{7} = \frac{x}{35}$.
+4. ●●● Una mezcla lleva 3 partes de agua por cada 1 parte de zumo concentrado. Escribe la razón entre agua y concentrado, y calcula cuánta agua hace falta si usas 250 mL de concentrado.
+
+## 2. Proporcionalidad directa
+
+5. ● Completa la tabla si son directamente proporcionales: 3 → 12, 6 → ?, 9 → ?
+6. ● 5 cuadernos cuestan 6 €. ¿Cuánto cuestan 8 cuadernos?
+7. ●● Una furgoneta recorre 210 km con 15 L de combustible. ¿Cuántos litros necesita para 350 km?
+8. ●● En un plano, 3 cm equivalen a 8 m en la realidad. ¿A cuántos metros equivalen 10,5 cm?
+9. ●●● Con 4 kg de tomate se elaboran 10 kg de salsa embotada. ¿Cuántos kilos de tomate hacen falta para obtener 35 kg de salsa?
+
+## 3. Proporcionalidad inversa (y lo que no es proporcional)
+
+10. ● Completa la tabla si son inversamente proporcionales: 3 → 40, 4 → ?, 5 → ?
+11. ●● 6 grifos llenan una piscina en 9 horas. ¿Cuánto tardarían 4 grifos abiertos a la vez?
+12. ●● Un almacén de pienso da de comer a 12 animales durante 18 días. ¿Para cuántos días llegaría con 9 animales?
+13. ●●● Clasifica en directa, inversa o ninguna: (a) páginas leídas y tiempo empleado leyendo a ritmo constante; (b) número de personas contratadas y tiempo necesario para completar una mudanza; (c) el mes de nacimiento de una persona y su estatura.
+
+## 4. Porcentajes
+
+14. ● Calcula el 40 % de 90.
+15. ● Calcula el 20 % de 65 y el 5 % de 65.
+16. ●● Una camiseta de 25 € tiene un 30 % de descuento. ¿Cuánto se paga por ella?
+17. ●● Un alquiler de 650 € sube un 4 %. ¿Cuál es la nueva mensualidad?
+18. ●●● Un pantalón sube de precio un 10 % y, más adelante, baja un 15 % respecto al nuevo precio. ¿Qué variación total supone respecto al precio inicial? Pista: no es una bajada del 5 %.
+
+## 5. Cuatro contextos donde se usa
+
+19. ● En un mapa a escala 1 : 40 000, ¿cuántos metros representan 6 cm?
+20. ●● Si 1 € equivale a 1,10 francos suizos, ¿cuántos euros son 220 francos?
+21. ●● Un ciclista circula a 24 km/h. ¿Cuánto tarda en recorrer 30 km?
+22. ●●● Una tablet cuesta 242 € con el IVA del 21 % ya incluido. ¿Cuánto costaba antes de aplicar el IVA?
+
+## 6. Decidir bien: consumo responsable
+
+23. ● Un bote de 800 g de legumbres cuesta 2,40 €. ¿Cuánto cuesta el kilo?
+24. ●● Compara: 8 bricks de leche por 6,40 € frente a 5 bricks por 4,25 €. ¿Cuál sale más a cuenta por brick?
+25. ●● Una oferta anuncia «segunda unidad gratis» en un producto de 8 € comprando dos. ¿Qué descuento porcentual supone en realidad sobre el total pagado?
+26. ●●● Una oferta anuncia «tercera unidad gratis» comprando tres unidades. ¿Qué porcentaje de descuento supone sobre el importe total? ¿Sale a cuenta si solo necesitas dos unidades?
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 1 y 4: en un equipo hay 9 chicas y 15 chicos. Calcula qué porcentaje del equipo son chicas.
+28. ●●● Une lo aprendido en los apartados 2 y 3: para 8 excursionistas la comida preparada alcanza para 5 días. Decide primero si la relación entre número de personas y días de comida es directa o inversa, y calcula para cuántos días alcanzaría esa misma comida con 10 excursionistas.
+29. ●●● Une lo aprendido en los apartados 4 y 6: un paquete de café de 250 g cuesta 3,50 € y otro de 500 g tiene un 20 % de descuento sobre un precio de referencia de 8 €. ¿Cuál de los dos sale más barato por kilo?

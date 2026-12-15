@@ -1,0 +1,76 @@
+---
+title: "Cuaderno de ejercicios — El átomo y los elementos"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/05-atomo-elementos.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/05-atomo-elementos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "6.1"
+    texto: "Entender la ciencia como un proceso en construcción a través del análisis histórico de algunos hitos científicos, y las repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`05-atomo-elementos-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. La materia está hecha de átomos
+
+1. ● ¿Qué es un átomo? Defínelo con tus palabras.
+2. ● ¿Qué significa la palabra "átomo" en su origen griego, y por qué se ha mantenido el nombre aunque hoy sepamos que no es del todo exacto?
+3. ●● Explica qué es un "modelo" en ciencias y por qué hace falta uno para hablar del átomo.
+4. ●● Si un átomo cupiera exactamente dentro de una canica diminuta, ¿tendría sentido decir que alguien lo ha "visto" alguna vez? Razona tu respuesta.
+5. ●●● Un compañero afirma que, como hoy sabemos que el átomo se puede dividir en partículas más pequeñas, su nombre "está mal puesto y habría que cambiarlo". ¿Estás de acuerdo? Argumenta tu postura.
+
+## 2. Dos modelos y un experimento
+
+6. ● ¿Qué zona del átomo, según el modelo de Rutherford, ocupa casi todo su volumen?
+7. ● Nombra las dos zonas en que Rutherford dividió el átomo y di qué hay en cada una.
+8. ●● Un alumno dice que "el modelo de Thomson era una tontería porque no se parece nada al átomo real". Explícale por qué esa afirmación no es justa.
+9. ●● Rutherford repitió el experimento disparando partículas contra láminas de otros metales, no solo de oro, y obtuvo el mismo tipo de resultado: casi todas las partículas atravesaban y muy pocas rebotaban. ¿Qué conclusión general sobre la estructura del átomo confirma esto?
+10. ●●● Imagina que en el experimento de la lámina no se hubiera observado nunca ningún rebote, por gruesa que fuera la lámina de oro. ¿Qué modelo del átomo apoyaría ese resultado, el de Thomson o el de Rutherford? Explica por qué.
+
+## 3. Las tres partículas
+
+11. ● ¿Qué partícula subatómica tiene una masa unas 2 000 veces menor que las otras dos?
+12. ● Un átomo tiene número atómico 9. ¿Cuántos protones tiene?
+13. ●● Observa la @fig-atomo-capas-fluor. Cuenta los electrones de cada capa para averiguar $Z$ y, sabiendo que $A = 19$, calcula los protones, neutrones y electrones de este átomo.
+
+   ![Diagrama de capas electrónicas de un átomo neutro, con el número másico como dato aparte.](figuras/atomo-capas-fluor.svg){#fig-atomo-capas-fluor fig-alt="Un átomo representado con su núcleo en el centro y dos capas electrónicas alrededor. En la primera capa, la más cercana al núcleo, hay dos electrones. En la segunda, más alejada, hay siete electrones. Se indica aparte que el número másico de este átomo es diecinueve."}
+14. ●● Un átomo neutro de silicio tiene 14 electrones y 14 neutrones. Calcula $Z$ y $A$.
+15. ●● El cinc tiene $Z = 30$ y $A = 65$. Calcula sus protones, neutrones y electrones.
+16. ●●● Dos átomos tienen 20 neutrones cada uno, pero uno tiene $Z = 17$ y otro $Z = 20$. ¿Son del mismo elemento? Calcula el número másico de cada uno.
+
+## 4. La tabla periódica
+
+17. ● ¿Cuántos periodos tiene la tabla periódica?
+18. ● ¿En qué zona de la tabla periódica se sitúan los no metales?
+19. ●● El potasio está en el grupo 1. ¿Es metal o no metal? ¿A qué otro elemento se parecerá por estar en el mismo grupo?
+20. ●● Escribe correctamente estos símbolos: `k` (potasio), `AU` (oro). Indica también si `Mg` (magnesio) ya está bien escrito.
+21. ●●● Dos elementos están en el mismo periodo pero en grupos distintos. ¿Se parecerán mucho entre sí? Razona tu respuesta comparándolo con dos elementos del mismo grupo.
+
+## 5. Sustancias simples y compuestos
+
+22. ● ¿Cuántos átomos tiene una molécula de $\text{N}_2$?
+23. ● Clasifica en simple o compuesto: $\text{Ag}$, $\text{NH}_3$, $\text{He}$.
+24. ●● Di cuántos átomos de cada elemento hay en una molécula de $\text{C}_6\text{H}_{12}\text{O}_6$.
+25. ●● Explica la diferencia entre el compuesto dióxido de carbono ($\text{CO}_2$) y una mezcla de carbono y oxígeno sueltos.
+26. ●●● El diamante y el grafito están formados solo por átomos de carbono, pero tienen propiedades muy distintas: uno es transparente y durísimo, el otro es negro y se puede rayar con la uña. ¿Son sustancias simples los dos? ¿Contradice esto lo que has aprendido sobre las sustancias simples?
+
+## Reto final
+
+27. ●● Un átomo tiene $Z = 17$. Indica cuántos electrones tiene si es neutro, en qué zona de la tabla periódica esperarías encontrarlo (metal o no metal) y si formaría parte de una sustancia simple o de un compuesto al aparecer en la molécula $\text{Cl}_2$.
+28. ●●● Rutherford dedujo que el átomo es casi todo vacío gracias a su experimento. Relaciona esa conclusión con el hecho de que protones y neutrones pesen unas 2 000 veces más que un electrón.
+29. ●● Clasifica cada fórmula en simple o compuesto y, en cada caso, di cuántos átomos hay en total: $\text{O}_3$, $\text{MgO}$, $\text{He}$.

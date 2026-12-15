@@ -1,0 +1,476 @@
+---
+title: "Magnitudes y unidades de medida"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 10
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido de la medida"
+saberes_basicos: >
+  Atributos mensurables de los objetos físicos y matemáticos: relación entre los
+  mismos. Concepto de magnitud. Estrategias de elección de las unidades y
+  operaciones adecuadas en problemas sencillos que impliquen medida. Formulación
+  de conjeturas sobre medidas o relaciones entre las mismas basadas en
+  estimaciones. Aplicación a objetos cotidianos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartado 3: elegir la unidad adecuada antes de calcular. En los problemas de medida, la mitad del trabajo es poner todos los datos en la misma unidad."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+    donde: "Apartado 5: estimar antes de convertir. Si un cambio de unidad te da una persona de 175 kilómetros, el error salta a la vista sin repasar la cuenta."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Todo el tema: una medida sin unidad no comunica nada. Se exige escribir la unidad en cada resultado y usar los símbolos del Sistema Internacional, no abreviaturas inventadas."
+objetivos:
+  - "Identificar magnitudes y distinguirlas de los atributos no medibles"
+  - "Usar las unidades del Sistema Internacional y sus múltiplos y submúltiplos"
+  - "Convertir unidades de longitud, masa, capacidad, superficie y volumen"
+  - "Operar con medidas de tiempo y ángulos en forma compleja"
+  - "Estimar medidas de objetos cotidianos y detectar resultados absurdos"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 09 Medida.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: fiquipedia
+    documento: "material de 2º ESO sobre el Sistema Internacional de unidades"
+    autoria: "FiQuiPedia"
+    uso: "consulta de la nomenclatura correcta de símbolos y prefijos del SI. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Identificar magnitudes y distinguirlas de los atributos no medibles"
+    actividades: "Apartado 1 (Qué es una magnitud), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Usar las unidades del Sistema Internacional y sus múltiplos y submúltiplos"
+    actividades: "Apartado 2 (El Sistema Internacional), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Convertir unidades de longitud, masa, capacidad, superficie y volumen"
+    actividades: "Apartado 3 (Cambiar de unidad), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Operar con medidas de tiempo y ángulos en forma compleja"
+    actividades: "Apartado 4 (Tiempo y ángulos: el sistema sexagesimal), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Estimar medidas de objetos cotidianos y detectar resultados absurdos"
+    actividades: "Apartado 5 (Estimar: la defensa contra el disparate), ejercicios de esa sección"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un rover que se estrelló por una unidad\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | B · Medida y geometría |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Potencias de 10 (tema 3); decimales (tema 6); proporcionalidad (tema 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** qué se puede medir y qué no.
+2. **Usar** las unidades del Sistema Internacional.
+3. **Convertir** unidades de longitud, masa, capacidad, superficie y volumen.
+4. **Operar** con medidas de tiempo y ángulos.
+5. **Estimar** medidas cotidianas y detectar resultados absurdos.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 3: ¿cuánto vale $10^3$?
+2. Del tema 6: pasa 2,5 a fracción o explica cuánto vale la coma.
+3. ¿Cuántos metros tiene un kilómetro?
+4. ¿Cuántos minutos son dos horas y media?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $10^3 = 1\,000$.
+2. $2{,}5$ son dos unidades y cinco décimas, es decir $2 + \frac{1}{2}$.
+3. Mil metros.
+4. **150 minutos**, no 250. El tiempo no funciona en base 10, y ese es el
+   apartado que más errores da del tema.
+:::
+
+## Un rover que se estrelló por una unidad
+
+En 1999 la NASA perdió una sonda enviada a Marte, que había costado 125 millones
+de dólares. Según el informe de la comisión de investigación, un programa de
+tierra daba el impulso de los propulsores en **libras-fuerza · segundo** y el que
+lo recibía esperaba **newton · segundo**. Nadie cruzó los datos, y la sonda llegó
+con la trayectoria mal calculada.
+
+La lección no es que las unidades sean un trámite del final del ejercicio. Es
+que **una medida sin unidad no significa nada**, y dos medidas en unidades
+distintas no se pueden sumar por mucho que los números parezcan compatibles.
+
+## 1. Qué es una magnitud
+
+Una **magnitud** es cualquier propiedad de un objeto o un fenómeno que **se puede
+medir**, es decir, comparar con una unidad y expresar con un número.
+
+| Sí son magnitudes | No lo son |
+|---|---|
+| Longitud, masa, tiempo | La belleza de un cuadro |
+| Superficie, volumen, capacidad | La simpatía de una persona |
+| Temperatura, velocidad | El sabor de una comida |
+
+**Medir** es comparar con una unidad y contar cuántas veces cabe. Por eso toda
+medida tiene dos partes:
+
+$$\underbrace{3{,}5}_{\text{número}} \ \underbrace{\text{m}}_{\text{unidad}}$$
+
+Y por eso el número solo no dice nada: 3,5 puede ser una altura razonable en
+metros y absurda en kilómetros.
+
+::: {.callout-note title="Vocabulario"}
+- **Magnitud**: propiedad que se puede medir.
+- **Unidad**: cantidad que se toma como referencia para comparar.
+- **Medida**: número más unidad.
+- **Sistema Internacional (SI)**: el sistema de unidades acordado internacionalmente.
+:::
+
+### Ejercicios
+
+1. ● Di si son magnitudes: la altura de un árbol, la bondad de una persona, la masa de un libro.
+2. ● Nombra tres magnitudes que se midan en tu casa a diario.
+3. ●● ¿Por qué «pesa 60» no es una medida completa? ¿Qué falta?
+4. ●●● El número de alumnos de una clase, ¿es una magnitud medible o algo que se cuenta? Explica la diferencia.
+
+## 2. El Sistema Internacional
+
+Las unidades básicas que usarás este curso:
+
+| Magnitud | Unidad | Símbolo |
+|---|---|---|
+| Tiempo | segundo | s |
+| Longitud | metro | m |
+| Masa | kilogramo | kg |
+| Superficie | metro cuadrado | m² |
+| Volumen | metro cúbico | m³ |
+| Capacidad | litro | L |
+
+Las tres primeras son **básicas** y las tres siguientes salen de ellas: la
+superficie y el volumen son el metro elevado al cuadrado y al cubo, y el litro
+es otro nombre para el decímetro cúbico.
+
+### 2.1 Múltiplos y submúltiplos
+
+Sobre cada unidad se construyen otras multiplicando o dividiendo por potencias
+de 10 —de ahí el tema 3—:
+
+| Prefijo | Símbolo | Factor |
+|---|---|---|
+| kilo- | k | $\times 1\,000$ |
+| hecto- | h | $\times 100$ |
+| deca- | da | $\times 10$ |
+| **unidad** | | $\times 1$ |
+| deci- | d | $: 10$ |
+| centi- | c | $: 100$ |
+| mili- | m | $: 1\,000$ |
+
+::: {.callout-tip title="Recuerda"}
+Los símbolos del SI **no llevan punto y no tienen plural**: se escribe `5 kg`,
+nunca `5 kgs.` ni `5 Kg`. Y va un espacio entre el número y el símbolo.
+
+Las mayúsculas importan: `m` es metro y `M` es mega. La única excepción habitual
+es el litro, que admite `L` o `l`; se usa `L` porque la ele minúscula se confunde
+con un uno.
+:::
+
+### Ejercicios
+
+1. ● Escribe el símbolo de: kilómetro, centímetro, miligramo.
+2. ● Corrige lo que esté mal escrito: `5 Kg`, `12 cms.`, `3M`.
+3. ●● ¿Cuántos gramos tiene un kilogramo? ¿Y cuántos miligramos un gramo?
+4. ●●● ¿Por qué la unidad de masa del SI es el kilogramo y no el gramo, si «kilo» ya es un prefijo? Busca la respuesta y explícala en dos líneas.
+
+## 3. Cambiar de unidad
+
+### 3.1 Longitud, masa y capacidad: de 10 en 10
+
+$$\text{km} \ \xrightarrow{\times 10} \ \text{hm} \ \xrightarrow{\times 10} \
+\text{dam} \ \xrightarrow{\times 10} \ \text{m} \ \xrightarrow{\times 10} \
+\text{dm} \ \xrightarrow{\times 10} \ \text{cm} \ \xrightarrow{\times 10} \
+\text{mm}$$
+
+**Al bajar se multiplica por 10** en cada escalón; al subir, se divide.
+
+$$3{,}5 \ \text{km} = 3\,500 \ \text{m}
+\qquad
+250 \ \text{cm} = 2{,}5 \ \text{m}
+\qquad
+4\,500 \ \text{g} = 4{,}5 \ \text{kg}$$
+
+### 3.2 Superficie: de 100 en 100
+
+Aquí está el error más repetido del tema, y tiene una explicación visual:
+
+```
+  1 m = 10 dm                    1 m² = 10 × 10 = 100 dm²
+
+     ┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤       un cuadrado de 1 m de lado
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤       contiene 100 cuadraditos
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤       de 1 dm de lado
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤
+     ├─┼─┼─┼─┼─┼─┼─┼─┼─┼─┤
+     └─┴─┴─┴─┴─┴─┴─┴─┴─┴─┘
+```
+
+Como la superficie tiene **dos dimensiones**, cada escalón multiplica por
+$10 \cdot 10 = 100$:
+
+$$1 \ \text{m}^2 = 100 \ \text{dm}^2 = 10\,000 \ \text{cm}^2$$
+
+### 3.3 Volumen: de 1 000 en 1 000
+
+Por el mismo motivo, con **tres dimensiones** cada escalón multiplica por
+$10 \cdot 10 \cdot 10 = 1\,000$:
+
+$$1 \ \text{m}^3 = 1\,000 \ \text{dm}^3 = 1\,000\,000 \ \text{cm}^3$$
+
+![Contando cuadraditos se ve el 100; contando capas, el 1 000.](figuras/factores-superficie-volumen.svg){#fig-factores fig-alt="A la izquierda, un cuadrado de un metro de lado dividido en una cuadrícula de diez filas por diez columnas. Uno de esos cuadraditos aparece resaltado en otro color y etiquetado como un decímetro cuadrado. Contando la cuadrícula salen cien, y por eso un metro cuadrado son cien decímetros cuadrados y no diez. A la derecha, el mismo razonamiento con un cubo de un metro de arista dibujado en perspectiva, con la cara frontal dividida en la misma cuadrícula de diez por diez. Al haber además diez capas de profundidad, el total es diez por diez por diez, es decir mil decímetros cúbicos."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Cambiar unidades de superficie o volumen de 10 en 10.
+
+$$2 \ \text{m}^2 \neq 20 \ \text{dm}^2 \qquad\text{sino}\qquad
+2 \ \text{m}^2 = 200 \ \text{dm}^2$$
+
+Si dudas, **no memorices el factor: cuéntalo**. El exponente de la unidad te
+dice cuántas veces se multiplica el 10. Al cuadrado, $10^2 = 100$. Al cubo,
+$10^3 = 1\,000$. Es el tema 3 otra vez.
+:::
+
+### 3.4 El puente entre volumen y capacidad
+
+$$1 \ \text{L} = 1 \ \text{dm}^3 \qquad\qquad 1 \ \text{mL} = 1 \ \text{cm}^3$$
+
+De ahí sale que un metro cúbico son mil litros, y por eso el agua se factura en
+metros cúbicos aunque se beba en litros.
+
+### Ejemplo resuelto
+
+*Un depósito mide 2 m × 1,5 m × 1 m. ¿Cuántos litros caben?*
+
+$$V = 2 \cdot 1{,}5 \cdot 1 = 3 \ \text{m}^3$$
+
+Paso a litros usando el puente:
+
+$$3 \ \text{m}^3 = 3\,000 \ \text{dm}^3 = 3\,000 \ \text{L}$$
+
+### Ejercicios
+
+1. ● Pasa a metros: 2,3 dam; 450 cm.
+2. ● Pasa a gramos: 0,75 kg; 3 200 mg.
+3. ●● Pasa a cm²: 2 m²; 0,5 dm².
+4. ●● Pasa a litros: 4 m³; 2 500 cm³.
+5. ●●● Una parcela mide 3 hectáreas. Sabiendo que 1 ha = 10 000 m², ¿cuántos m² son? ¿Y cuántos km²?
+
+### Ejemplo a medias
+
+*Pasa 0,5 m³ a litros.*
+
+Primero a decímetros cúbicos. El volumen tiene **tres** dimensiones, así que el
+factor de cada escalón es $10^{\underline{\phantom{3}}} = \underline{\phantom{1000}}$:
+
+$$0{,}5 \ \text{m}^3 = \underline{\phantom{500}} \ \text{dm}^3$$
+
+Y ahora el puente entre volumen y capacidad: $1 \ \text{dm}^3 = \underline{\phantom{1}} \ \text{L}$, luego
+
+$$0{,}5 \ \text{m}^3 = \underline{\phantom{500}} \ \text{L}$$
+
+Comprobación: ¿te parece razonable que en medio metro cúbico quepan esos litros?
+Piensa en una bañera.
+
+## 4. Tiempo y ángulos: el sistema sexagesimal
+
+El tiempo y los ángulos **no van de 10 en 10**, sino de 60 en 60. Es el sistema
+más antiguo que seguimos usando, heredado de Babilonia.
+
+$$1 \ \text{h} = 60 \ \text{min} \qquad 1 \ \text{min} = 60 \ \text{s}$$
+$$1° = 60' \qquad 1' = 60''$$
+
+### 4.1 Forma compleja e incompleja
+
+- **Compleja**: 2 h 45 min 30 s (varias unidades).
+- **Incompleja**: 9 930 s (una sola).
+
+### Ejemplo resuelto
+
+*Pasa 2 h 45 min a minutos.*
+
+$$2 \cdot 60 + 45 = 120 + 45 = 165 \ \text{min}$$
+
+### Ejemplo resuelto
+
+*Suma 3 h 20 min + 1 h 50 min.*
+
+Sumo por columnas:
+
+$$3 \ \text{h} \ 20 \ \text{min} + 1 \ \text{h} \ 50 \ \text{min}
+= 4 \ \text{h} \ 70 \ \text{min}$$
+
+Pero 70 min pasan de 60, así que llevo una hora:
+
+$$= 5 \ \text{h} \ 10 \ \text{min}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Tratar la coma del reloj como una coma decimal.
+
+$$2{,}5 \ \text{h} = 2 \ \text{h} \ 30 \ \text{min} \qquad\text{y no } 2 \ \text{h} \ 50 \ \text{min}$$
+
+Porque media hora son 30 minutos, no 50. Y al revés: **2 h 30 min = 2,5 h**,
+mientras que 2 h 15 min son 2,25 h.
+
+La regla: para pasar los minutos a fracción de hora, divide entre 60.
+$45 : 60 = 0{,}75$, así que 2 h 45 min = 2,75 h.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 7: un tren va a 90 km/h y tarda 1 h 40 min. ¿Cuántos kilómetros
+recorre? Cuidado con el dato del tiempo antes de multiplicar.
+:::
+
+### Ejercicios
+
+1. ● Pasa a minutos: 3 h 15 min.
+2. ● Pasa a segundos: 5 min 20 s.
+3. ●● Suma: 2 h 40 min + 3 h 35 min.
+4. ●● Pasa 1 h 12 min a horas en forma decimal.
+5. ●●● Una película empieza a las 20:45 y dura 2 h 25 min. ¿A qué hora acaba?
+
+## 5. Estimar: la defensa contra el disparate
+
+**Estimar** es dar un valor aproximado sin medir. Sirve para dos cosas: para
+cuando no hay instrumento a mano, y —sobre todo— para **detectar errores**.
+
+Referencias que conviene tener en la cabeza:
+
+| Objeto | Medida aproximada |
+|---|---|
+| Un folio A4 | 30 cm de alto |
+| La puerta de un aula | 2 m de alto |
+| Una botella de agua grande | 1,5 L |
+| Una manzana | 150 g |
+| Un paso tuyo | 60-70 cm |
+| Un aula | 50 m² |
+
+### Ejemplo resuelto
+
+*Un alumno convierte la altura de una persona, 1,75 m, y escribe 175 km.
+¿Cómo detectarlo sin repasar la cuenta?*
+
+175 km es la distancia de Madrid a Segovia y vuelta. Ninguna persona mide eso.
+
+El error está en haber subido escalones en vez de bajarlos: pasar de metros a
+kilómetros hace el número **más pequeño**, no más grande, porque el kilómetro es
+una unidad más grande y hacen falta menos.
+
+Esa es la comprobación general: **al pasar a una unidad mayor, el número baja; al
+pasar a una menor, sube.**
+
+### Ejercicios
+
+1. ● Estima la longitud de tu mesa en cm y luego mídela. ¿Cuánto te has desviado?
+2. ●● Estima cuántos pasos hay de la puerta del aula a la pizarra y calcula la distancia.
+3. ●● ¿Es razonable que un coche pese 1 200 kg? ¿Y 1 200 g?
+4. ●●● Estima cuántos litros de agua consume tu casa al día y compáralo con el dato de una factura si tienes acceso a ella.
+
+## Resumen visual
+
+**Medida = número + unidad.** Sin unidad no hay medida.
+
+**Cambios de unidad**
+
+| Magnitud | Cada escalón | Porque |
+|---|---|---|
+| Longitud, masa, capacidad | $\times 10$ | Una dimensión |
+| Superficie | $\times 100$ | Dos dimensiones: $10^2$ |
+| Volumen | $\times 1\,000$ | Tres dimensiones: $10^3$ |
+
+**El puente**
+
+$$1 \ \text{L} = 1 \ \text{dm}^3 \qquad 1 \ \text{m}^3 = 1\,000 \ \text{L}$$
+
+**Sexagesimal**
+
+$$1 \ \text{h} = 60 \ \text{min} \qquad 1° = 60'$$
+
+$$2{,}5 \ \text{h} = 2 \ \text{h} \ 30 \ \text{min}$$
+
+**La comprobación**
+
+A unidad **mayor**, número **menor**. Si al pasar de metros a kilómetros el
+número crece, hay un error.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un número sin unidad no es una medida.
+2. Longitud, masa y capacidad van de 10 en 10; superficie de 100 en 100; volumen de 1 000 en 1 000.
+3. El factor no se memoriza: sale del exponente de la unidad.
+4. 1 litro es 1 dm³, y ese puente conecta capacidad con volumen.
+5. Estima antes: un resultado absurdo se ve sin repasar la cuenta.
+:::
+
+## Autoevaluación
+
+1. Explica qué es una magnitud y pon un ejemplo de propiedad que no lo sea.
+2. Corrige lo mal escrito: `7 Kgs.`, `20cm`, `3 l`.
+3. Pasa a metros: 0,4 km; 3 200 mm.
+4. Pasa a kilogramos: 2 500 g; 0,8 t (1 t = 1 000 kg).
+5. **Verdadero o falso, justificando:** «5 m² son 50 dm²».
+6. Pasa a cm³: 3 dm³; 0,2 m³.
+7. Un bidón tiene 25 L. ¿Cuántos dm³ son? ¿Y cuántos cm³?
+8. **Encuentra el error.** Un alumno escribe: «1 h 30 min = 1,3 h». ¿Dónde falla y cuál es el valor correcto?
+9. Suma: 4 h 50 min + 2 h 25 min.
+10. Un aula mide 8 m × 6 m. ¿Cuál es su superficie en m² y en cm²? ¿Te parece razonable el segundo número?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Una magnitud es una propiedad que se puede medir comparándola con una unidad, como la longitud o la masa. No lo es, por ejemplo, la simpatía de una persona: no hay unidad con la que compararla.
+
+2. `7 kg` (minúscula, sin punto y sin plural), `20 cm` (con espacio) y `3 L` (mejor mayúscula, para no confundir con un uno).
+
+3. $0{,}4$ km $= 400$ m. $3\,200$ mm $= 3{,}2$ m.
+
+4. $2\,500$ g $= 2{,}5$ kg. $0{,}8$ t $= 800$ kg.
+
+5. **Falso.** La superficie va de 100 en 100: $5$ m² $= 500$ dm². Un cuadrado de 1 m de lado contiene 100 cuadrados de 1 dm de lado, no 10.
+
+6. $3$ dm³ $= 3\,000$ cm³. $0{,}2$ m³ $= 200\,000$ cm³.
+
+7. $25$ L $= 25$ dm³ $= 25\,000$ cm³.
+
+8. Ha tratado los minutos como decimales. Media hora es $30 : 60 = 0{,}5$ h, así que **1 h 30 min = 1,5 h**. (1,3 h serían 1 h 18 min.)
+
+9. $6$ h $75$ min, y como 75 pasa de 60, llevo una hora: **7 h 15 min**.
+
+10. $8 \cdot 6 = 48$ m². Y $48$ m² $= 480\,000$ cm². El segundo número es enorme pero **correcto**: un centímetro cuadrado es diminuto, así que caben muchísimos. Aquí lo razonable es dar la respuesta en m², que es la unidad adecuada al contexto.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Identificar magnitudes | | | |
+| Escribir bien las unidades | | | |
+| Cambios de longitud y masa | | | |
+| Cambios de superficie y volumen | | | |
+| Tiempo en sexagesimal | | | |
+| Estimar y detectar disparates | | | |
+:::
+
+## Para ampliar
+
+- **Las unidades del SI** — Oficina Internacional de Pesas y Medidas (BIPM). La fuente original: aquí están las definiciones oficiales de las siete unidades básicas y los prefijos del apartado 2. <https://www.bipm.org/en/measurement-units>
+- **El Sistema Internacional de Unidades** — Centro Español de Metrología. La misma información en español y con la normativa española. <https://www.cem.es/>

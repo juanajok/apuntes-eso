@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">La ley de Boyle-Mariotte: el mismo gas, menos volumen, más presión</title>
+  <desc id="desc">Dos recipientes cerrados con émbolo, a la misma temperatura y con las mismas diez partículas de gas dentro. En el de la izquierda el émbolo está poco hundido, el gas ocupa 2 litros y las partículas están separadas; un manómetro esquemático marca 1 atmósfera. En el de la derecha el émbolo está mucho más hundido, el gas ocupa solo 0,5 litros y las mismas diez partículas están muy juntas; el manómetro marca 4 atmósferas, cuatro veces más. Al reducir el volumen a la cuarta parte, la presión se multiplica por cuatro: el producto presión por volumen se mantiene constante.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="boyle" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Ley de Boyle-Mariotte: menos volumen, más presión</text>
+  <rect x="125.0" y="110" width="130" height="180" fill="none" stroke="#52606d" stroke-width="2"/>
+  <rect x="128.0" y="170" width="124" height="117" fill="#9fbdd1" fill-opacity="0.35"/>
+  <circle cx="185.1" cy="236.0" r="6" fill="#3d6b8c"/>
+  <circle cx="233.3" cy="226.6" r="6" fill="#3d6b8c"/>
+  <circle cx="190.8" cy="238.7" r="6" fill="#3d6b8c"/>
+  <circle cx="157.8" cy="231.2" r="6" fill="#3d6b8c"/>
+  <circle cx="203.2" cy="259.3" r="6" fill="#3d6b8c"/>
+  <circle cx="148.6" cy="210.3" r="6" fill="#3d6b8c"/>
+  <circle cx="148.2" cy="261.0" r="6" fill="#3d6b8c"/>
+  <circle cx="209.7" cy="184.2" r="6" fill="#3d6b8c"/>
+  <circle cx="239.2" cy="276.5" r="6" fill="#3d6b8c"/>
+  <circle cx="205.7" cy="241.6" r="6" fill="#3d6b8c"/>
+  <rect x="121.0" y="162" width="138" height="8" fill="#52606d"/>
+  <rect x="183.0" y="55" width="14" height="40" fill="none" stroke="#52606d" stroke-width="1.4"/>
+  <rect x="185.0" y="87.0" width="10" height="8.0" fill="#c0563a"/>
+  <text x="190" y="111" class="pq" text-anchor="middle">1 atm</text>
+  <text x="190" y="312" class="et" text-anchor="middle">V = 2 L</text>
+  <rect x="465.0" y="110" width="130" height="180" fill="none" stroke="#52606d" stroke-width="2"/>
+  <rect x="468.0" y="260" width="124" height="27" fill="#9fbdd1" fill-opacity="0.35"/>
+  <circle cx="495.1" cy="270.2" r="6" fill="#3d6b8c"/>
+  <circle cx="532.9" cy="270.6" r="6" fill="#3d6b8c"/>
+  <circle cx="498.4" cy="272.4" r="6" fill="#3d6b8c"/>
+  <circle cx="482.1" cy="274.6" r="6" fill="#3d6b8c"/>
+  <circle cx="523.9" cy="278.4" r="6" fill="#3d6b8c"/>
+  <circle cx="532.0" cy="276.4" r="6" fill="#3d6b8c"/>
+  <circle cx="530.0" cy="276.6" r="6" fill="#3d6b8c"/>
+  <circle cx="525.6" cy="272.8" r="6" fill="#3d6b8c"/>
+  <circle cx="580.8" cy="280.0" r="6" fill="#3d6b8c"/>
+  <circle cx="564.7" cy="277.1" r="6" fill="#3d6b8c"/>
+  <rect x="461.0" y="252" width="138" height="8" fill="#52606d"/>
+  <rect x="523.0" y="55" width="14" height="40" fill="none" stroke="#52606d" stroke-width="1.4"/>
+  <rect x="525.0" y="63.0" width="10" height="32.0" fill="#c0563a"/>
+  <text x="530" y="111" class="pq" text-anchor="middle">4 atm</text>
+  <text x="530" y="312" class="et" text-anchor="middle">V = 0,5 L</text>
+  <line x1="280" y1="200" x2="420" y2="200" stroke="#c0563a" stroke-width="2.2" marker-end="url(#boyle)"/>
+  <text x="350" y="190" class="et" text-anchor="middle">se comprime</text>
+  <text x="350" y="214" class="pq" text-anchor="middle">(misma T)</text>
+  <text x="60" y="372" class="pq" text-anchor="start">Diez partículas en los dos recipientes. Al bajar el volumen quedan más</text>
+  <text x="60" y="390" class="pq" text-anchor="start">juntas: chocan más veces por segundo contra las paredes, y eso es la presión.</text>
+</svg>

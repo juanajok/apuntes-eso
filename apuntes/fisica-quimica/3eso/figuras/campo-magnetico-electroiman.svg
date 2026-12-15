@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Un electroimán: una bobina con corriente alrededor de un núcleo de hierro</title>
+  <desc id="desc">Un núcleo de hierro rodeado por una bobina de cable, dibujada como una serie de espiras, conectada a una pila mediante dos cables. Al circular la corriente por la bobina aparece un campo magnético, representado con líneas curvas azules que salen de un extremo del núcleo, marcado como polo norte, rodean el conjunto por fuera y entran por el otro extremo, marcado como polo sur, igual que ocurriría con un imán corriente. La diferencia es que este campo solo existe mientras hay corriente: apagar la pila apaga el imán.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="cme" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">El electroimán: una corriente que crea un campo magnético</text>
+  <rect x="260.0" y="175.0" width="200" height="30" rx="4" fill="#7b8794" fill-opacity="0.4" stroke="#52606d" stroke-width="1.6"/>
+  <text x="360" y="195" class="pq" text-anchor="middle">núcleo de hierro</text>
+  <ellipse cx="290" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <ellipse cx="310" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <ellipse cx="330" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <ellipse cx="350" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <ellipse cx="370" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <ellipse cx="390" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <ellipse cx="410" cy="190" rx="9" ry="26" fill="none" stroke="#c0563a" stroke-width="2.4"/>
+  <line x1="290" y1="164" x2="230" y2="100" stroke="#c0563a" stroke-width="2"/>
+  <line x1="410" y1="164" x2="470" y2="100" stroke="#c0563a" stroke-width="2"/>
+  <line x1="216" y1="80" x2="216" y2="120" stroke="#1f2933" stroke-width="4"/>
+  <line x1="244" y1="88" x2="244" y2="112" stroke="#1f2933" stroke-width="2"/>
+  <line x1="216" y1="100" x2="244" y2="100" stroke="#c0563a" stroke-width="2"/>
+  <text x="230" y="70" class="pq" text-anchor="middle">pila</text>
+  <text x="246.0" y="250" class="et" text-anchor="middle">N</text>
+  <text x="474.0" y="250" class="et" text-anchor="middle">S</text>
+  <path d="M 460.0 182 C 540.0 150, 180.0 150, 260.0 182" fill="none" stroke="#3d7ea6" stroke-width="1.4" marker-end="url(#cme)"/>
+  <path d="M 260.0 198 C 180.0 230, 540.0 230, 460.0 198" fill="none" stroke="#3d7ea6" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <path d="M 460.0 182 C 560.0 130, 160.0 130, 260.0 182" fill="none" stroke="#3d7ea6" stroke-width="1.4" marker-end="url(#cme)"/>
+  <path d="M 260.0 198 C 160.0 250, 560.0 250, 460.0 198" fill="none" stroke="#3d7ea6" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <path d="M 460.0 182 C 580.0 110, 140.0 110, 260.0 182" fill="none" stroke="#3d7ea6" stroke-width="1.4" marker-end="url(#cme)"/>
+  <path d="M 260.0 198 C 140.0 270, 580.0 270, 460.0 198" fill="none" stroke="#3d7ea6" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <text x="60" y="300" class="pq" text-anchor="start">Las líneas de campo salen del polo norte, rodean la bobina y</text>
+  <text x="60" y="318" class="pq" text-anchor="start">entran por el polo sur, igual que en un imán normal.</text>
+</svg>

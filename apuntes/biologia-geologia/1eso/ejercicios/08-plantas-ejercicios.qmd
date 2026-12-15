@@ -1,0 +1,78 @@
+---
+title: "Cuaderno de ejercicios — El reino de las plantas"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/08-plantas.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/08-plantas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`08-plantas-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Las partes de una planta
+
+1. ● ¿Qué parte de la planta la sostiene y transporta las savias?
+2. ● ¿Qué son los estomas y dónde se encuentran?
+3. ●● ¿Por qué las hojas suelen ser planas y anchas?
+4. ●● Explica la diferencia entre los órganos vegetativos y los reproductores de una planta, con dos ejemplos de cada tipo.
+5. ●●● Una planta crasa (suculenta) tiene hojas gruesas y carnosas, capaces de almacenar mucha agua, y vive en zonas muy secas. ¿En qué parte de la planta ocurre la fotosíntesis y qué ventaja obtiene esta planta al tener las hojas así?
+
+## 2. Las dos savias
+
+6. ● ¿Qué transporta la savia elaborada y de dónde procede?
+7. ● ¿En qué dirección se reparte la savia elaborada por la planta?
+8. ●● Explica cómo consigue subir la savia bruta desde la raíz hasta las hojas sin que la planta gaste energía en bombearla.
+9. ●● Si se hace un corte anular en la corteza de un tronco, cortando solo la capa más externa por donde circula la savia elaborada, ¿qué parte de la planta se queda antes sin alimento: la de arriba o la de abajo del corte?
+10. ●●● Un floristero corta un ramo de claveles blancos y lo coloca en un jarrón con agua teñida de un colorante. Al cabo de un día, los pétalos empiezan a teñirse del mismo color. Explica qué savia ha subido por el tallo y por qué.
+
+## 3. La fotosíntesis, y por qué no es lo único
+
+11. ● ¿Qué gas libera la planta a la atmósfera durante la fotosíntesis?
+12. ● ¿En qué orgánulo de la célula vegetal ocurre la respiración?
+13. ●● Un compañero afirma: «de noche las plantas no hacen nada, están dormidas». Explica qué proceso sigue activo durante toda la noche y qué gases intercambia entonces la planta.
+14. ●● ¿De dónde procede la mayor parte de la masa de un árbol adulto? Relaciona tu respuesta con un experimento histórico.
+15. ●●● Dos macetas con la misma especie de planta se colocan dentro de sendas cajas transparentes y cerradas: una se deja al sol y la otra se cubre con un paño negro para dejarla completamente a oscuras. Al cabo de unas horas, ¿en cuál de las dos ha aumentado el oxígeno y en cuál ha disminuido? Justifícalo.
+
+## 4. Los cuatro grupos
+
+16. ● ¿Qué grupo de plantas se reproduce con la semilla desnuda sobre las escamas de una piña?
+17. ● ¿Qué dos rasgos se usan para separar los cuatro grupos de plantas?
+18. ●● Explica por qué los musgos no tienen nunca una raíz verdadera y qué usan en su lugar para fijarse al sustrato.
+19. ●● Un ejemplar de cola de caballo tiene hojas divididas, tiene vasos conductores y se reproduce por esporas, sin flores ni piñas. ¿A qué grupo pertenece?
+20. ●●● Explica por qué el fruto ha sido clave para que las angiospermas se convirtieran en el grupo de plantas más numeroso, relacionándolo con el papel de los animales.
+
+## 5. Cómo se reproducen las angiospermas
+
+21. ● ¿Cómo se llama el proceso por el que el polen viaja desde una flor hasta otra?
+22. ●● Ordena estos procesos en el orden en que ocurren: dispersión, germinación, fecundación, polinización.
+23. ●● ¿Por qué muchas semillas dispersadas por animales acaban germinando lejos de la planta que las produjo y, además, con abono incluido?
+24. ●●● Las flores polinizadas por el viento suelen ser pequeñas, sin colores llamativos y sin néctar, pero producen cantidades enormes de polen. Explica a qué se debe esto.
+
+## 6. Qué aportan las plantas
+
+25. ● Nombra dos productos que obtenemos directamente de las plantas.
+26. ● ¿Qué significa que una especie vegetal sea endémica?
+27. ●● Explica por qué la desaparición de un bosque afecta también al ciclo del agua de la zona.
+28. ●●● Elige uno de los aportes de las plantas mencionados en el apartado 6, distinto del oxígeno, y explica qué consecuencias tendría su desaparición repentina.
+
+## Reto final
+
+29. ●● Un abeto crece junto a un helecho en un bosque de montaña. Compara ambas plantas usando los dos criterios de clasificación del apartado 4: presencia de vasos conductores y forma de reproducirse.
+30. ●●● Un compañero afirma: «las plantas fabrican oxígeno de día y por la noche lo consumen todo, así que dejan el aire sin oxígeno». Usa lo aprendido en los apartados 3 y 6 para explicar por qué esa afirmación es incorrecta.
+31. ●●● Relaciona el experimento del sauce con el que se abre este tema y el papel de las plantas como base de la alimentación de todos los seres vivos (apartado 6): ¿por qué es tan importante que la mayor parte de la masa de una planta proceda del aire y no de la tierra?

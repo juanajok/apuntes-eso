@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — Potencias, raíces y jerarquía"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/02-potencias-raices-jerarquia.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/02-potencias-raices-jerarquia-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`02-potencias-raices-jerarquia-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Repaso exprés: las propiedades de las potencias
+
+1. ● Simplifica: $5^3 \cdot 5^2$.
+2. ● Simplifica: $7^6 : 7^4$.
+3. ●● Simplifica: $(3^2)^3$.
+4. ●● Obtén el valor de $3^3 + 3^2$. ¿Coincide con $3^5$? Razona tu respuesta.
+
+## 2. Potencias de exponente negativo
+
+5. ● Halla el valor de estas potencias: $3^{-3}$ y $10^{-3}$.
+6. ● ¿Qué fracción representa $6^{-2}$?
+7. ●● Calcula: $2^{-1} + 2^{0}$.
+8. ●● Demuestra, aplicando el significado de exponente negativo, que $10^{-5} = 0{,}00001$.
+9. ●●● Aplica las propiedades vistas en el apartado 1 para simplificar: $3^{4} \cdot 3^{-6}$.
+
+## 3. Raíces cuadradas: exactas y aproximadas
+
+10. ● ¿Entre qué dos naturales consecutivos se encuentra $\sqrt{30}$?
+11. ● ¿Entre qué dos naturales consecutivos se encuentra $\sqrt{85}$?
+12. ●● Sitúa $\sqrt{95}$ entre dos naturales consecutivos y da una estimación con un decimal, razonando como en el ejemplo resuelto.
+13. ●● Usa la calculadora para hallar $\sqrt{48}$ y aproxímalo a dos cifras decimales.
+14. ●●● Con la calculadora, obtén tantas cifras decimales de $\sqrt{3}$ como puedas ver en pantalla. Observa si en algún momento las cifras empiezan a repetirse en bloque o si el número parece no terminar nunca, y decide a qué tipo de número (racional o irracional) corresponde ese comportamiento.
+
+## 4. Patrones con cuadrados y triangulares
+
+15. ● Escribe en fila los cuadrados de los números del 7 al 12 y anota, debajo de cada uno, la diferencia con el cuadrado anterior. Comprueba que esas diferencias son números impares consecutivos.
+16. ●● Los números pentagonales son 1, 5, 12, 22, 35… (se construyen con una regla propia, distinta de los triangulares). Anota cuánto aumenta cada término respecto al anterior y, a partir de esas cantidades, propón una regla para obtener el término que vendría después de 35.
+17. ●● Aplica la regla que propusiste en el ejercicio 16 para predecir el término que sigue a 35 en esa misma lista.
+18. ●●● Escribe, con palabras o con una expresión algebraica, cómo se relacionan $n^2$ y $(n+2)^2$, apoyándote en algún caso numérico concreto para verificarlo.
+
+## 5. Jerarquía, ahora con todo junto
+
+19. ● Calcula: $4^2 + \sqrt{25}$.
+20. ● Calcula: $(6-2)^2 - \sqrt{16}$.
+21. ●● Calcula: $3 \cdot 2^2 - \sqrt{36} : 3$.
+22. ●● Calcula: $(2{,}5 + 0{,}5)^2 \cdot 2 - \sqrt{9}$.
+23. ●●● Coloca paréntesis en $4 + 3 \cdot 2^3$ para que el resultado sea 56.
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 2 y 5: calcula $2^{-2} + 3^{0} \cdot 5$ respetando la jerarquía de operaciones.
+25. ●●● Une lo aprendido en los apartados 3 y 4: calcula $\sqrt{81}$ y $\sqrt{64}$. Después halla la diferencia entre los cuadrados de esas dos raíces (es decir, $9^2-8^2$) y comprueba que coincide con el patrón de diferencias impares visto en el apartado 4.
+26. ●●● Une lo aprendido en los apartados 1 y 2: simplifica $6^{3} \cdot 6^{-5}$ aplicando las propiedades del apartado 1, y expresa el resultado final como fracción.

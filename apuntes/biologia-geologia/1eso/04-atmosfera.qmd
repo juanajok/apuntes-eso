@@ -1,0 +1,460 @@
+---
+title: "La atmósfera"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 4
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Ecología y sostenibilidad"
+saberes_basicos: >
+  Análisis de las funciones de la atmósfera y su papel esencial para la vida en
+  la Tierra. Composición, características y contaminación de la atmósfera.
+  Principales contaminantes. Efecto invernadero. Interpretación y relación de
+  los principales contaminantes con los problemas causados y con su origen.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartados 1 y 2: leer la tabla de composición del aire y el corte por capas, y deducir de ellos en qué capa ocurre un fenómeno dado."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartados 3 y 4: por qué la capa de ozono y el efecto invernadero natural hacen posible la vida, y qué ocurre al alterarlos."
+  - codigo: "5.2"
+    texto: "Entender y adoptar hábitos sostenibles analizando las actividades propias y ajenas, a partir de los propios razonamientos y de la información adquirida."
+    donde: "Apartado 5: el origen concreto de cada contaminante del aire y qué decisiones cotidianas y colectivas lo reducen."
+objetivos:
+  - "Indicar la composición del aire y el papel de cada gas principal"
+  - "Nombrar las capas de la atmósfera y situar en ellas un fenómeno concreto"
+  - "Explicar las funciones de la atmósfera que hacen posible la vida"
+  - "Distinguir el efecto invernadero natural del aumentado por la actividad humana"
+  - "Relacionar los principales contaminantes del aire con su origen y sus efectos"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_03_La_atmosfera.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_la_atmosfera"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta de qué actividades y qué enfoque de indagación se proponen sobre la atmósfera. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Indicar la composición del aire y el papel de cada gas principal"
+    actividades: "Apartado 1 (De qué está hecho el aire), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Nombrar las capas de la atmósfera y situar en ellas un fenómeno concreto"
+    actividades: "Apartado 2 (Las capas de la atmósfera), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar las funciones de la atmósfera que hacen posible la vida"
+    actividades: "Apartado 3 (Para qué sirve la atmósfera), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Distinguir el efecto invernadero natural del aumentado por la actividad humana"
+    actividades: "Apartado 4 (El efecto invernadero), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Relacionar los principales contaminantes del aire con su origen y sus efectos"
+    actividades: "Apartado 5 (La contaminación del aire), ejercicios de esa sección"
+    criterio: "5.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un cielo azul y muy fino\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | E · Ecología y sostenibilidad |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Porcentajes sencillos; leer una tabla; las esferas de la Tierra (tema 2) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Indicar** la composición del aire y para qué sirve cada gas principal.
+2. **Nombrar** las capas de la atmósfera y situar en ellas un fenómeno.
+3. **Explicar** las funciones de la atmósfera que hacen posible la vida.
+4. **Distinguir** el efecto invernadero natural del aumentado por nosotros.
+5. **Relacionar** cada contaminante del aire con su origen y sus efectos.
+
+## ¿Qué necesitas recordar?
+
+1. ¿Cuánto es el 78 % de 100? ¿Y el 21 %?
+2. Del tema 2: ¿qué esfera está formada por gases?
+3. ¿Qué gas necesitas para respirar? ¿Y cuál expulsas?
+4. ¿Por qué en un coche cerrado al sol hace tanto calor?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. 78 y 21. La suma de los dos es 99, y ahí está casi todo el aire.
+2. La **atmósfera**.
+3. Necesitas **oxígeno** y expulsas **dióxido de carbono**.
+4. Porque la luz entra por los cristales, calienta el interior y el calor no
+   consigue salir con la misma facilidad.
+
+La 4 es exactamente el efecto invernadero, y va a salir en el apartado 4.
+:::
+
+## Un cielo azul y muy fino
+
+Si la Tierra fuera una manzana, la atmósfera sería la piel. Y eso no es una
+metáfora exagerada: es la proporción real.
+
+El radio de la Tierra son 6 371 km. La capa donde ocurre prácticamente todo el
+tiempo atmosférico —nubes, lluvia, viento— tiene unos 12 km de espesor. Es el
+**0,2 %** del radio.
+
+Sobre esa película delgadísima descansa que este planeta tenga vida y el de al
+lado no.
+
+**¿Qué hace exactamente esa capa de gases para que eso sea así?**
+
+## 1. De qué está hecho el aire
+
+El aire no es una sustancia: es una **mezcla** de gases, y siempre en
+proporciones muy parecidas.
+
+| Gas | Proporción | Para qué es importante |
+|---|---|---|
+| **Nitrógeno** (N₂) | 78 % | Las plantas lo necesitan para fabricar proteínas |
+| **Oxígeno** (O₂) | 21 % | Lo usan casi todos los seres vivos para respirar |
+| Argón | 0,9 % | Gas noble; no reacciona con nada |
+| **Dióxido de carbono** (CO₂) | 0,04 % | Las plantas lo usan en la fotosíntesis; retiene calor |
+| Otros y vapor de agua | Variable | El vapor de agua forma las nubes |
+
+Dos cosas llaman la atención de esta tabla:
+
+- **El gas mayoritario no es el oxígeno**, aunque sea el que necesitamos. El aire
+  es sobre todo nitrógeno.
+- **El CO₂ es una cantidad ridícula**: cuatro moléculas de cada diez mil. Y aun
+  así, como verás en el apartado 4, mueve el clima del planeta entero.
+
+::: {.callout-note title="Vocabulario"}
+- **Atmósfera**: capa de gases que rodea la Tierra y la acompaña en su giro.
+- **Aire**: la mezcla de gases que forma la atmósfera.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que respiramos oxígeno puro.
+
+Respiramos **aire**, que es solo un 21 % de oxígeno. De hecho, respirar oxígeno
+puro durante mucho tiempo es perjudicial: se usa en medicina en dosis
+controladas, no como si fuera aire mejorado.
+
+Y el nitrógeno que entra en tus pulmones sale casi entero tal cual: tu cuerpo no
+lo aprovecha.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuál es el gas más abundante del aire?
+2. ● ¿Qué porcentaje de oxígeno tiene el aire?
+3. ●● Suma los porcentajes de nitrógeno, oxígeno y argón. ¿Qué queda para todo lo demás?
+4. ●●● El vapor de agua aparece como «variable» y los otros no. ¿Por qué crees que cambia tanto?
+
+## 2. Las capas de la atmósfera
+
+La atmósfera se divide en capas según cómo cambia la **temperatura** con la
+altura. Y no cambia siempre en el mismo sentido: sube, baja, vuelve a subir.
+
+| Capa | Desde | Hasta | Qué ocurre allí |
+|---|---|---|---|
+| **Troposfera** | 0 km | 12 km | Todo el tiempo atmosférico: nubes, lluvia, viento |
+| **Estratosfera** | 12 km | 50 km | Está la **capa de ozono**; vuelan los aviones |
+| **Mesosfera** | 50 km | 80 km | Se desintegran los meteoritos |
+| **Termosfera** | 80 km | 500 km | Auroras boreales; orbita la estación espacial |
+| **Exosfera** | 500 km | — | Se pierde poco a poco en el espacio |
+
+![Aviso: aquí las bandas **no** están a escala. Si lo estuvieran, la troposfera sería una raya de un par de milímetros bajo los 500 km de la termosfera.](figuras/capas-atmosfera.svg){#fig-atmosfera fig-alt="Cinco bandas horizontales sobre la superficie terrestre. Abajo la troposfera, de 0 a 12 kilómetros, con nubes, lluvia y viento, donde está el 75 por ciento de la masa de la atmósfera. Encima la estratosfera, de 12 a 50 kilómetros, con la capa de ozono y los aviones. Después la mesosfera, de 50 a 80, donde se queman los meteoritos. Luego la termosfera, de 80 a 500, con auroras y satélites. Y arriba la exosfera. Las alturas no están a escala."}
+
+La **troposfera** es la importante para nosotros. En esos 12 km está el 75 % de
+toda la masa de la atmósfera y ocurre todo lo que llamamos «tiempo». Ahí vives,
+y ahí respira todo lo que respira.
+
+En ella la temperatura **baja** según subes, unos 6 ºC por cada kilómetro. Por
+eso hay nieve en las cumbres aunque en el valle sea primavera.
+
+### Ejemplo resuelto
+
+*Si en la base de una montaña hay 20 ºC, ¿qué temperatura hará en una cima
+situada 3 km más arriba?*
+
+La temperatura baja unos 6 ºC por kilómetro:
+
+$$3\ \text{km} \cdot 6\ \text{ºC/km} = 18\ \text{ºC de bajada}$$
+$$20 - 18 = 2\ \text{ºC}$$
+
+Unos **2 ºC**. Casi a punto de helar, con veinte grados abajo. Por eso a la
+montaña se sube con abrigo aunque salgas de casa en manga corta.
+
+### Ejercicios
+
+1. ● ¿En qué capa se forman las nubes?
+2. ● ¿En qué capa está la capa de ozono?
+3. ●● En la base de un monte hay 15 ºC. ¿Cuánto hará 2 km más arriba?
+4. ●● ¿Por qué los aviones de pasajeros vuelan en la estratosfera y no en la troposfera?
+5. ●●● Las estrellas fugaces son meteoritos que se desintegran. ¿En qué capa las ves?
+
+## 3. Para qué sirve la atmósfera
+
+La atmósfera hace cuatro cosas, y sin cualquiera de ellas la vida en la
+superficie sería imposible:
+
+1. **Proporciona los gases** que necesitan los seres vivos: oxígeno para respirar
+   y CO₂ para la fotosíntesis.
+2. **Filtra la radiación peligrosa.** La capa de ozono de la estratosfera absorbe
+   la mayor parte de la radiación ultravioleta del Sol, que daña la piel y los
+   ojos y destruye el material genético.
+3. **Regula la temperatura.** Gracias al efecto invernadero natural, el planeta
+   mantiene una media de unos 15 ºC. Sin atmósfera estaría en torno a los −18 ºC.
+4. **Nos protege de los impactos.** Casi todos los meteoritos se desintegran por
+   rozamiento antes de llegar al suelo.
+
+### 3.1 La capa de ozono
+
+El ozono (O₃) es una molécula de tres átomos de oxígeno. Está muy repartido, pero
+en la estratosfera hay bastante más, y ahí es donde hace su trabajo: **absorber
+la radiación ultravioleta**.
+
+En los años ochenta se descubrió que sobre la Antártida esa capa se estaba
+adelgazando peligrosamente. La causa eran unos gases llamados CFC, usados en
+aerosoles y neveras.
+
+Y aquí viene lo interesante: en 1987 se firmó un acuerdo internacional —el
+Protocolo de Montreal— que prohibió esos gases, casi todos los países lo
+cumplieron y **el agujero está recuperándose**.
+
+Es el mejor ejemplo que existe de que un problema ambiental global se puede
+resolver cuando se decide resolverlo.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el **agujero de la capa de ozono** con el **cambio climático**. Son dos
+problemas distintos, con causas distintas y soluciones distintas.
+
+- El agujero de ozono lo causaron los **CFC**, afecta al filtro de radiación
+  ultravioleta y va camino de resolverse.
+- El cambio climático lo causan los **gases de efecto invernadero**, sobre todo
+  el CO₂, afecta a la temperatura del planeta y sigue empeorando.
+
+Que el ozono se recupere no significa que el clima esté arreglado.
+:::
+
+### Ejercicios
+
+1. ● Nombra dos funciones de la atmósfera.
+2. ● ¿Qué radiación absorbe la capa de ozono?
+3. ●● ¿Por qué se desintegran los meteoritos antes de llegar al suelo?
+4. ●● ¿Qué diferencia hay entre el agujero de ozono y el cambio climático?
+5. ●●● El agujero de ozono se está recuperando. ¿Qué lección se puede sacar de eso para otros problemas ambientales?
+
+### Ejemplo a medias
+
+*Un globo sonda sube a 30 km de altura. ¿Por qué capas ha pasado y en cuál está?*
+
+Ordena de abajo arriba y anota hasta dónde llega cada una:
+
+| Capa | Llega hasta |
+|---|---|
+| Troposfera | ≈ `______` km |
+| Estratosfera | ≈ 50 km |
+
+A 30 km ya ha atravesado la `________________` y se encuentra en la
+`________________`.
+
+Y ahí está lo interesante: en esa capa se concentra el `______________`, que es
+lo que filtra la radiación ultravioleta.
+
+## 4. El efecto invernadero
+
+Vuelve al coche aparcado al sol de la pregunta inicial. Los cristales dejan
+entrar la luz, esa luz calienta los asientos y el salpicadero, y el calor que
+desprenden ya no atraviesa el cristal con la misma facilidad. Resultado: dentro
+hace mucho más calor que fuera.
+
+La atmósfera hace algo parecido:
+
+1. La radiación del Sol atraviesa la atmósfera y llega al suelo.
+2. El suelo se calienta y emite calor hacia arriba.
+3. Algunos gases —CO₂, vapor de agua, metano— **retienen parte de ese calor** en
+   lugar de dejarlo escapar al espacio.
+
+Eso es el **efecto invernadero**, y es **bueno**. Sin él, la temperatura media
+del planeta sería de unos −18 ºC en lugar de los 15 ºC actuales: un desierto
+helado.
+
+### 4.1 El problema no es el efecto, es el aumento
+
+Al quemar carbón, petróleo y gas soltamos CO₂ a un ritmo muy superior al que el
+planeta puede retirar. Ese CO₂ de más retiene más calor, y la temperatura media
+sube.
+
+$$\text{más CO}_2 \rightarrow \text{más calor retenido} \rightarrow
+\text{sube la temperatura media}$$
+
+Las consecuencias, que estudiarás con detalle en el tema 11, incluyen el deshielo
+de los polos, la subida del nivel del mar y fenómenos meteorológicos más
+extremos.
+
+::: {.callout-tip title="Recuerda"}
+El efecto invernadero **no es la contaminación**. Es un fenómeno natural,
+antiguo y necesario.
+
+El problema es que lo estamos **aumentando**. La frase correcta no es «hay que
+eliminar el efecto invernadero», sino «hay que dejar de intensificarlo».
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: el CO₂ es solo el 0,04 % del aire. ¿Cómo puede algo tan escaso
+cambiar la temperatura del planeta entero? Piensa en lo que hace, no en cuánto
+hay.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué gas es el principal responsable del aumento del efecto invernadero?
+2. ●● Explica el efecto invernadero comparándolo con un coche al sol.
+3. ●● ¿Cuál sería la temperatura media de la Tierra sin efecto invernadero?
+4. ●●● ¿Por qué es incorrecto decir «hay que acabar con el efecto invernadero»?
+
+## 5. La contaminación del aire
+
+Un aire está **contaminado** cuando contiene sustancias que no le corresponden, o
+las suyas en cantidades que hacen daño.
+
+| Contaminante | De dónde sale | Qué provoca |
+|---|---|---|
+| **Dióxido de carbono (CO₂)** | Quemar combustibles fósiles | Aumento del efecto invernadero |
+| **Óxidos de nitrógeno (NOₓ)** | Motores, sobre todo diésel | Problemas respiratorios; lluvia ácida |
+| **Óxidos de azufre (SO₂)** | Carbón y petróleo con azufre | Lluvia ácida |
+| **Partículas en suspensión** | Tráfico, obras, calefacciones | Enfermedades respiratorias |
+| **Ozono troposférico** | Reacción de otros contaminantes con el sol | Irrita ojos y vías respiratorias |
+| **CFC** | Antiguos aerosoles y neveras | Destrucción de la capa de ozono |
+
+Fíjate en el ozono: **arriba nos protege y abajo nos perjudica**. El mismo gas, y
+todo depende de dónde esté. En la estratosfera filtra el ultravioleta; a ras de
+suelo es un irritante, y por eso en verano se dan avisos por ozono.
+
+### 5.1 La lluvia ácida
+
+Los óxidos de nitrógeno y de azufre reaccionan con el agua de las nubes y forman
+ácidos. Cuando llueve, esos ácidos caen sobre bosques, lagos, cultivos y
+edificios.
+
+Los efectos son visibles: árboles que se secan, lagos donde deja de haber peces
+y estatuas de piedra caliza que se corroen. Ese último caso lo entiendes ya con
+el tema 3: la caliza reacciona con los ácidos, igual que en la prueba de la gota.
+
+### 5.2 Qué se puede hacer
+
+Conviene separar las dos escalas, porque hacen falta las dos:
+
+**Lo que depende de cada uno**: usar transporte público, bici o ir andando en
+trayectos cortos; no abusar de la calefacción y el aire acondicionado; consumir
+menos y reciclar más.
+
+**Lo que depende de decisiones colectivas**: filtros y catalizadores obligatorios
+en vehículos e industrias, sustituir carbón y petróleo por renovables, zonas de
+bajas emisiones en las ciudades, acuerdos internacionales.
+
+Ninguna de las dos basta sola. Que una persona vaya en bici no arregla el aire de
+Madrid; que se aprueben leyes que nadie cumple, tampoco.
+
+### Ejercicios
+
+1. ● Nombra tres contaminantes del aire.
+2. ● ¿Qué contaminantes provocan la lluvia ácida?
+3. ●● ¿Por qué el ozono es bueno en la estratosfera y malo en la troposfera?
+4. ●● Explica por qué la lluvia ácida daña las estatuas de caliza. Usa lo que aprendiste en el tema 3.
+5. ●●● Elige una medida individual y otra colectiva contra la contaminación del aire y explica por qué hacen falta las dos.
+
+## Resumen visual
+
+**El aire**
+
+Nitrógeno 78 % · Oxígeno 21 % · Argón 0,9 % · CO₂ 0,04 % · vapor de agua variable
+
+**Las capas, de abajo arriba**
+
+| Capa | Altura | Qué hay |
+|---|---|---|
+| Troposfera | 0-12 km | El tiempo atmosférico; el 75 % de la masa |
+| Estratosfera | 12-50 km | Capa de ozono; aviones |
+| Mesosfera | 50-80 km | Meteoritos |
+| Termosfera | 80-500 km | Auroras; satélites |
+| Exosfera | +500 km | Frontera con el espacio |
+
+**Cuatro funciones**
+
+Aporta gases · filtra el ultravioleta · regula la temperatura · frena meteoritos
+
+**Los dos problemas, que no son el mismo**
+
+| | Agujero de ozono | Cambio climático |
+|---|---|---|
+| **Causa** | CFC | CO₂ y otros gases de efecto invernadero |
+| **Afecta a** | El filtro de radiación UV | La temperatura del planeta |
+| **Situación** | Recuperándose | Empeorando |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El aire es una mezcla: 78 % nitrógeno, 21 % oxígeno y cantidades pequeñas de todo lo demás.
+2. En la troposfera, los 12 km de abajo, ocurre todo el tiempo atmosférico y la temperatura baja 6 ºC por kilómetro.
+3. La atmósfera aporta gases, filtra el ultravioleta, regula la temperatura y nos protege de los meteoritos.
+4. El efecto invernadero es natural y necesario; el problema es que lo estamos aumentando con CO₂.
+5. El agujero de ozono y el cambio climático son problemas distintos: el primero va camino de resolverse.
+:::
+
+## Autoevaluación
+
+1. Escribe la composición del aire con sus porcentajes aproximados.
+2. Nombra las capas de la atmósfera de abajo arriba.
+3. **Verdadero o falso, justificando:** «Respiramos oxígeno puro».
+4. En un valle hay 24 ºC. ¿Qué temperatura hará en una cima 4 km más arriba?
+5. Enumera las cuatro funciones de la atmósfera.
+6. Explica con tus palabras el efecto invernadero y di si es bueno o malo.
+7. **Encuentra el error.** Un alumno escribe: «Hay que eliminar el efecto invernadero para frenar el cambio climático». ¿Dónde falla?
+8. ¿Por qué el ozono es beneficioso a 30 km de altura y perjudicial a ras de suelo?
+9. **Empareja** cada contaminante con su efecto: SO₂ · CO₂ · CFC → destrucción de la capa de ozono · lluvia ácida · aumento del efecto invernadero.
+10. Explica por qué contra la contaminación hacen falta a la vez medidas individuales y colectivas.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Nitrógeno 78 %, oxígeno 21 %, argón 0,9 %, dióxido de carbono 0,04 %, más otros gases y vapor de agua en cantidad variable.
+
+2. Troposfera, estratosfera, mesosfera, termosfera y exosfera.
+
+3. **Falso.** Respiramos aire, que solo tiene un 21 % de oxígeno; el resto es sobre todo nitrógeno, que expulsamos sin aprovechar. Respirar oxígeno puro de forma prolongada es además perjudicial.
+
+4. Baja 6 ºC por kilómetro: $4 \cdot 6 = 24$ ºC de bajada. $24 - 24 = 0$ ºC.
+
+5. Aporta los gases necesarios para la vida; filtra la radiación ultravioleta; regula la temperatura mediante el efecto invernadero; y desintegra los meteoritos antes de que lleguen al suelo.
+
+6. La radiación del Sol atraviesa la atmósfera, calienta el suelo, y algunos gases retienen parte del calor que el suelo devuelve en lugar de dejarlo escapar. Es **bueno y necesario**: sin él la temperatura media sería de −18 ºC en vez de 15 ºC.
+
+7. Confunde el efecto con su aumento. El efecto invernadero es natural e imprescindible; sin él el planeta estaría helado. Lo que hay que frenar es su **intensificación** por las emisiones de CO₂.
+
+8. En la estratosfera absorbe la radiación ultravioleta y nos protege. A ras de suelo, donde lo respiramos, es un gas irritante que daña ojos y vías respiratorias. Es el mismo gas; lo que cambia es dónde está.
+
+9. SO₂ → lluvia ácida. CO₂ → aumento del efecto invernadero. CFC → destrucción de la capa de ozono.
+
+10. Porque actúan a escalas distintas y ninguna basta sola. Las individuales —ir en bici, moderar la calefacción— suman poco de una en una pero cambian la demanda; las colectivas —filtros obligatorios, renovables, zonas de bajas emisiones— tienen efecto masivo pero necesitan que la gente las acepte y las cumpla.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Decir la composición del aire | | | |
+| Nombrar y situar las capas | | | |
+| Explicar las funciones de la atmósfera | | | |
+| Distinguir efecto invernadero natural y aumentado | | | |
+| Relacionar contaminante, origen y efecto | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Efecto invernadero"** — PhET Interactive Simulations, Universidad de Colorado. Permite cambiar la concentración de gases y ver cómo responde la temperatura. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/greenhouse-effect>
+- **Índice de calidad del aire de la Comunidad de Madrid** — Datos oficiales en tiempo real de los contaminantes que se miden en la región. Sirve para comprobar hoy mismo lo que dice el apartado 5. <https://www.comunidad.madrid/servicios/urbanismo-medio-ambiente/calidad-aire>

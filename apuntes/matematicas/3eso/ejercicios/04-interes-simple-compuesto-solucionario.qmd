@@ -1,0 +1,104 @@
+---
+title: "Solucionario — Interés simple y compuesto"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/04-interes-simple-compuesto-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Repaso: interés simple
+
+1. $I=3\,000\cdot0{,}03\cdot4=360$ €.
+
+2. $I=2\,500\cdot0{,}02\cdot5=250$ €; total: $2\,500+250=2\,750$ €.
+
+3. 30 meses son 2,5 años: $I=1\,200\cdot0{,}035\cdot2{,}5=105$ €.
+
+4. $r=\dfrac{I}{C\cdot t}=\dfrac{108}{900\cdot4}=0{,}03$, es decir, un 3 %
+   anual.
+
+5. $C=\dfrac{I}{r\cdot t}=\dfrac{60}{0{,}03\cdot2}=1\,000$ €.
+
+## Soluciones — 2. Interés compuesto
+
+6. $C_f=800\cdot1{,}03^2=800\cdot1{,}0609=848{,}72$ €.
+
+7. $C_f=1\,500\cdot1{,}02^3=1\,500\cdot1{,}061208=1\,591{,}81$ €.
+
+8. $C_f=2\,400\cdot1{,}05^3=2\,400\cdot1{,}157625=2\,778{,}30$ €; el interés
+   generado es $2\,778{,}30-2\,400=378{,}30$ €.
+
+9. $C_f=4\,000\cdot1{,}03^6\approx4\,000\cdot1{,}194052=4\,776{,}21$ €.
+
+10. $(1+r)^2=\dfrac{1\,210}{1\,000}=1{,}21$, así que $1+r=\sqrt{1{,}21}=1{,}1$,
+    de donde $r=0{,}1$: un tipo del 10 % anual.
+
+## Soluciones — 3. Simple frente a compuesto
+
+11. Simple: $2\,000\cdot(1+0{,}04\cdot5)=2\,000\cdot1{,}2=2\,400$ €.
+    Compuesto: $2\,000\cdot1{,}04^5\approx2\,000\cdot1{,}216653=2\,433{,}31$
+    €. Diferencia: $2\,433{,}31-2\,400=33{,}31$ €.
+
+12. En el primer año, aplicar el tipo de interés una sola vez es idéntico
+    en los dos métodos, porque todavía no hay intereses previos sobre los
+    que generar nuevos intereses. A partir del segundo año, el interés
+    compuesto empieza a calcularse sobre un capital que ya incluye los
+    intereses del año anterior, así que cada año genera un poco más que
+    el simple, que siempre calcula sobre el capital original sin tocar.
+
+13. Como deudor, conviene el interés **simple**: cada año se suma siempre
+    idéntica cantidad, calculada sobre el capital de partida sin tocar,
+    mientras que con interés compuesto lo que ya se debe también genera
+    nuevos intereses sobre sí mismo, así que al cabo de 6 años se debería
+    más dinero con el compuesto que con el simple.
+
+14. Año 1: $100\cdot1{,}10=110$ €, que coincide con la fórmula
+    $100\cdot(1{,}10)^1=110$ €. Año 2: aplicando otra vez el 10 % sobre
+    110 €, $110\cdot1{,}10=121$ €, que también coincide con
+    $100\cdot(1{,}10)^2=121$ €.
+
+## Soluciones — 4. Cambios de divisas
+
+15. $200\cdot160=32\,000$ JPY.
+
+16. $8\,000:160=50$ €.
+
+17. $45\,000:160=281{,}25$ €.
+
+18. Al cambiar: $300\cdot155=46\,500$ JPY. Al volver a cambiar:
+    $46\,500:165\approx281{,}82$ €. **No recuperas los 300 €**: pierdes
+    aproximadamente $300-281{,}82=18{,}18$ €, porque la casa de cambio usa
+    un tipo distinto (peor) en cada sentido.
+
+19. $200\cdot1{,}08=216$ USD; $216\cdot148=31\,968$ JPY.
+
+## Reto final
+
+20. $1\,000\cdot1{,}04^3=1\,000\cdot1{,}124864=1\,124{,}86$ USD. Pasando a
+    euros: $1\,124{,}86:1{,}08\approx1\,041{,}54$ €.
+
+21. Capital final en euros: $600\cdot(1+0{,}02\cdot4)=600\cdot1{,}08=648$
+    €. Su equivalente en libras: $648\cdot0{,}86=557{,}28$ GBP.
+
+22. Simple: $2\,000\cdot(1+0{,}03\cdot3)=2\,000\cdot1{,}09=2\,180$ €.
+    Compuesto: $2\,000\cdot1{,}03^3\approx2\,000\cdot1{,}092727=2\,185{,}45$
+    €. Diferencia: $2\,185{,}45-2\,180=5{,}45$ €, que supone
+    $\dfrac{5{,}45}{2\,180}\cdot100\approx0{,}25\ \%$ del capital simple.
+
+23. Compuesto: $500\cdot1{,}08^2=500\cdot1{,}1664=583{,}20$ €. Simple:
+    $500\cdot(1+0{,}08\cdot2)=500\cdot1{,}16=580$ €. En efecto,
+    $583{,}20>580$: el compuesto supera al simple ya en el segundo año.
+
+24. Sí, da exactamente lo mismo: convertir a dólares, aplicar el índice de
+    variación compuesto y volver a convertir a euros con el mismo tipo de
+    cambio equivale a multiplicar y dividir por el mismo número (1,08),
+    lo que no cambia el resultado final. El tipo de cambio y el interés
+    compuesto son dos multiplicaciones independientes, y el orden en que
+    se aplican multiplicaciones no altera el producto final.
+
+25. $r=\dfrac{96}{800\cdot4}=0{,}03$, un 3 % anual. Con ese tipo, en
+    interés compuesto: $C_f=800\cdot1{,}03^4\approx800\cdot1{,}125509=
+    900{,}41$ €.

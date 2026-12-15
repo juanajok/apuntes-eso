@@ -1,0 +1,131 @@
+---
+title: "Solucionario — Inecuaciones y sistemas de inecuaciones"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/06-inecuaciones-sistemas-inecuaciones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Inecuaciones de primer y segundo grado
+
+1. $3x-12>0 \Rightarrow 3x>12 \Rightarrow x>4$. Solución: $(4,+\infty)$.
+
+2. $-2x+10\le0 \Rightarrow -2x\le-10 \Rightarrow x\ge5$ (al dividir por un
+   número negativo, la desigualdad cambia de sentido). Solución:
+   $[5,+\infty)$.
+
+3. Raíces de $x^2-25=0$: $x=\pm5$. Coeficiente principal positivo:
+   negativa entre las raíces. Como es $\le0$: $[-5,5]$.
+
+4. $x(x-7)>0$: raíces $0$ y $7$. Coeficiente positivo: positiva fuera de
+   las raíces. Solución: $(-\infty,0)\cup(7,+\infty)$.
+
+5. $-x^2+36\ge0 \Leftrightarrow x^2-36\le0$ (multiplicando por $-1$ e
+   invirtiendo el signo). Raíces $\pm6$: negativa entre ellas. Solución:
+   $[-6,6]$.
+
+6. $x^2+6x+9=(x+3)^2$: raíz doble $x=-3$. Al ser un cuadrado, la
+   expresión nunca es negativa; vale $0$ solo en $x=-3$ y es positiva en
+   cualquier otro punto. Como se pide $>0$, la solución es toda la recta
+   real salvo ese punto: $(-\infty,-3)\cup(-3,+\infty)$.
+
+7. La regla falla porque el intervalo entre las raíces no es siempre el
+   que resuelve la desigualdad: el signo del coeficiente principal decide
+   cuál de los dos trozos (el de dentro o el de fuera) es el que sirve, y
+   ese signo invierte por completo el resultado según sea positivo o
+   negativo. Por eso, antes de dar una respuesta hay que mirar primero
+   ese coeficiente, o bien tomar un valor cualquiera de cada tramo y
+   sustituirlo directamente en la expresión original para ver si la
+   cumple.
+
+## Soluciones — 2. Sistemas de inecuaciones con una variable
+
+1. De la primera: $x>-5$. De la segunda: $x\le9$. Intersección:
+   $(-5,9]$.
+
+2. De la primera: $4x\ge-16 \Rightarrow x\ge-4$. De la segunda:
+   $3x<21 \Rightarrow x<7$. Intersección: $[-4,7)$.
+
+3. $x^2-36\le0 \Rightarrow [-6,6]$. Junto con $x>1$: la intersección es
+   $(1,6]$.
+
+4. Por ejemplo, $\begin{cases}x+2\ge0\\x-10<0\end{cases}$: la primera da
+   $x\ge-2$, la segunda da $x<10$, y su intersección es exactamente
+   $[-2,10)$.
+
+5. De la primera: $x>10$. De la segunda: $x+2\le15 \Rightarrow x\le13$.
+   Intersección: $(10,13]$.
+
+6. De la primera: $5x+15\ge0 \Rightarrow x\ge-3$. De la segunda:
+   $x^2-49<0 \Rightarrow (-7,7)$. Intersección: $[-3,7)$.
+
+7. Si los dos intervalos no comparten ningún punto, su intersección es el
+   conjunto vacío: no existe ningún valor de $x$ que cumpla las dos
+   condiciones a la vez, así que el sistema formado por ambas
+   inecuaciones no tiene solución.
+
+## Soluciones — 3. Sistemas de inecuaciones con dos variables
+
+1. $2+2=4\le10$ ✓; $x=2\ge0$ ✓; $y=2\ge0$ ✓. Se satisfacen las tres
+   condiciones a la vez, así que este punto sí forma parte de la región
+   solución.
+
+2. $9+9=18\le10$? No se cumple. Al fallar ya la primera de las tres
+   condiciones, este punto queda fuera de la región solución, sin
+   necesidad de comprobar las otras dos.
+
+3. La recta frontera $x-y=3$ corta al eje $X$ en $(3,0)$ y al eje $Y$ en
+   $(0,-3)$; el punto de prueba $(0,0)$ cumple $0-0\le3$, así que su
+   semiplano contiene el origen. La recta $y=5$ es horizontal, y el
+   semiplano $y\le5$ queda por debajo de ella (incluida la propia recta).
+   La región solución es la franja común a ambos semiplanos: todo punto
+   por debajo de $y=5$ que además esté en el semiplano de $x-y\le3$.
+
+4. $3(20)+5(6)=60+30=90\le90$ ✓; $x=20\ge0$ ✓; $y=6\ge0$ ✓. Cumple las
+   tres (justo en el límite, sobre la propia recta frontera): sí es
+   posible.
+
+5. $3(4)+5(4)=12+20=32\le90$ ✓; $x=4\ge0$ ✓; $y=4\ge0$ ✓. Cumple las
+   tres: también es posible.
+
+6. Con $x=0$: $5y=90 \Rightarrow y=18$, punto $(0,18)$. Con $y=0$:
+   $3x=90 \Rightarrow x=30$, punto $(30,0)$. La región solución es el
+   triángulo de vértices $(0,0)$, $(30,0)$ y $(0,18)$, incluidos sus
+   bordes.
+
+7. Cada inecuación nueva recorta el plano a uno de sus semiplanos, y la
+   región final es la parte común a todas las condiciones. Añadir una
+   condición más solo puede mantener los puntos que ya cumplían todas las
+   anteriores y que, además, cumplen la nueva; nunca puede incorporar
+   puntos que antes quedaban fuera, así que la región resultante, como
+   mucho, se queda igual, y en general se reduce.
+
+## Reto final
+
+1. La expresión $(x+3)^2$ vale exactamente $0$ cuando $x=-3$; en ese
+   único punto la inecuación estricta $>0$ no se cumple, aunque en
+   cualquier otro valor de $x$ el cuadrado sea positivo y sí se cumpla.
+
+2. La inecuación $x^2-36\le0$ resuelta sola tiene como solución
+   $[-6,6]$; al añadir la condición $x>1$, el sistema se queda con
+   $(1,6]$. Se ha perdido toda la parte del intervalo original entre
+   $-6$ y $1$ (el tramo $[-6,1]$), que cumplía la primera condición pero
+   no la segunda.
+
+3. Con $x=0$, la restricción $3(0)+5y\le90$ se reduce a $5y\le90
+   \Rightarrow y\le18$: como máximo, 18 tartas en un día sin elaborar
+   ningún pan.
+
+4. En los tres casos, "intersección" significa quedarse solo con lo que
+   cumple **todas** las condiciones a la vez, ya sea el punto común de
+   dos intervalos en una recta (apartado 2) o la región común de varios
+   semiplanos en el plano (apartado 3), y la misma idea aparece ya, en su
+   forma más simple, al aceptar únicamente los valores que hacen cierta
+   una sola desigualdad (apartado 1). Cada condición adicional actúa como
+   un filtro más estricto que los anteriores: nunca puede admitir un
+   valor que ya había sido descartado, así que el conjunto de soluciones
+   solo puede mantenerse igual o hacerse más pequeño a medida que se
+   añaden condiciones, jamás crecer.

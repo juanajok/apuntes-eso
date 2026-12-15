@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Números grandes y pequeños: notación científica"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/01-notacion-cientifica.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/01-notacion-cientifica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar y analizar detenidamente enunciados de problemas matemáticos de diversa índole organizando los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-notacion-cientifica-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Cuando los números se hacen enormes (o diminutos)
+
+1. ● Sin contar las cifras una a una, ¿cuál te parece mayor: 92 000 000 o 4 000 000 000? Comprueba después contando las cifras de cada uno.
+2. ● ¿Cuántos ceros tiene un millar? ¿Y un millón?
+3. ●● Explica por qué escribir 0,00000004 resulta tan incómodo como escribir 92 000 000, aunque el primero sea "pequeño" y el segundo "grande".
+4. ●●● Ordena de menor a mayor, sin contar cifra a cifra, estas tres cantidades: 15 000 000; 900 000; 3 000 000 000. Comprueba después tu respuesta contando las cifras de cada una.
+
+## 2. La notación científica: mantisa y exponente
+
+5. ● Convierte a notación científica: 6 100 000.
+6. ● Pasa a notación científica: 830 000.
+7. ●● Expresa en notación científica: 2 700 000 000.
+8. ●●● La velocidad de la luz en el vacío, redondeada, tiene mantisa 3 y exponente 8. Sin escribir el número completo, indica cuántas cifras tiene su parte entera en notación decimal y razona cómo lo sabes.
+
+## 3. Números muy pequeños: exponente negativo
+
+9. ● Convierte a notación científica: 0,00006.
+10. ● Pasa a notación científica: 0,0000000041.
+11. ●● Expresa en notación científica: 0,000037.
+12. ●●● El grosor aproximado de una lámina de papel de aluminio es $1 \times 10^{-5}$ m. Calcula cuántas láminas apiladas serían necesarias para alcanzar un grosor de 1 cm (0,01 m).
+
+## 4. Operar en notación científica
+
+13. ● Calcula este producto: $(4 \times 10^{3}) \cdot (2 \times 10^{2})$.
+14. ● Calcula este cociente: $(8 \times 10^{7}) : (4 \times 10^{2})$.
+15. ●● Multiplica estas cantidades y renormaliza el resultado si hace falta: $(6 \times 10^{5}) \cdot (3 \times 10^{6})$.
+16. ●● Resuelve esta suma: $7 \times 10^{3} + 6 \times 10^{2}$.
+17. ●●● Resuelve esta resta: $5 \times 10^{-3} - 3 \times 10^{-4}$.
+
+## 5. Estimar y contar a lo grande
+
+18. ● Indica el orden de magnitud de 730.
+19. ● Indica el orden de magnitud de 5 600 000.
+20. ●● Un depósito contiene 20 L de aceite. Una gota tiene un volumen aproximado de 0,00004 L. Estima cuántas gotas caben en el depósito, sin contarlas una a una.
+21. ●● Una caja contiene 60 tornillos idénticos y pesa 300 g en total. Estima, sin pesarlos uno a uno, cuántos tornillos habría en un lote de 15 kg de esos mismos tornillos.
+22. ●●● Un organismo tiene del orden de 30 billones de células. Explica por qué no tiene sentido contarlas una a una y describe, con tus propias palabras, qué estrategia usarías para estimar esa cifra a partir de una muestra pequeña.
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 4: convierte a notación científica las cantidades 5 400 000 000 y 90 000, y calcula después su producto expresando también el resultado en notación científica.
+24. ●●● Une lo aprendido en los apartados 3 y 4: convierte a notación científica 0,00072 y 0,00000012, y calcula su cociente.
+25. ●●● Une lo aprendido en los apartados 1 y 5: una empresa vende 4 000 000 de unidades de un producto al año. Indica su orden de magnitud y, si cada caja contiene 250 unidades, estima cuántas cajas necesita al año.

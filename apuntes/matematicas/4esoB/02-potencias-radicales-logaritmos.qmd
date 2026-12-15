@@ -1,0 +1,271 @@
+---
+title: "Potencias, radicales y logaritmos"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 2
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Expresión de los números irracionales como potencias de exponente
+  racional. Racionalización, propiedades de los radicales y aplicaciones.
+  Logaritmos: definición y propiedades. Aplicación a contextos sencillos
+  como la escala de pH o la escala Richter, valorando el concepto de
+  orden de magnitud.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+    donde: "Apartado 1: elegir multiplicar por el propio radical o por el conjugado, según el denominador sea un monomio o un binomio irracional."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 2: interpretar y comunicar qué significa un valor de pH o de magnitud Richter exige terminología matemática apropiada aplicada a un contexto real."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 3: usar la calculadora para aplicar la fórmula del cambio de base y comprobar el resultado elevando la base al exponente obtenido."
+objetivos:
+  - "Racionalizar denominadores con un monomio o un binomio irracional, aplicando la estrategia adecuada en cada caso"
+  - "Aplicar la definición y las propiedades de los logaritmos a escalas reales (pH, Richter, decibelios), interpretando su significado"
+  - "Calcular un logaritmo en una base cualquiera mediante la fórmula del cambio de base, comprobando el resultado con la calculadora"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/02_POTENCIAS_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la racionalización (apartado 4.2) y de las aplicaciones de los logaritmos a pH y Richter en 4º ESO B. Se comprobó que las potencias, los radicales, la notación científica, y la definición y propiedades de los logaritmos ya se cubrieron en 3º de ESO (tema 2), por lo que este apunte se centra en la racionalización de binomios (con conjugado) y en la aplicación de logaritmos a escalas reales. La fuente no incluye en ningún apartado la fórmula del cambio de base, así que el apartado 3 de este apunte es de elaboración propia, pensado como una aplicación natural de las propiedades de los logaritmos ya conocidas, útil para calcular logaritmos en bases sin tecla propia en la calculadora. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Racionalizar denominadores con un monomio o un binomio irracional, aplicando la estrategia adecuada en cada caso"
+    actividades: "Apartado 1 (Racionalización), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Aplicar la definición y las propiedades de los logaritmos a escalas reales (pH, Richter, decibelios), interpretando su significado"
+    actividades: "Apartado 2 (Logaritmos y escalas reales), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+  - objetivo: "Calcular un logaritmo en una base cualquiera mediante la fórmula del cambio de base, comprobando el resultado con la calculadora"
+    actividades: "Apartado 3 (Cambio de base), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+dua:
+  representacion: "Cada apartado combina la fórmula simbólica con un ejemplo numérico completo y verificado, y el resumen visual conecta los tres apartados como distintas formas de manejar números que no son \"cómodos\" en su forma original."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 2 conecta los logaritmos con la vida real (el pH de una disolución, la magnitud de un terremoto), mostrando que la escala logarítmica no es un capricho matemático sino una herramienta para comparar magnitudes muy dispares."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Potencias, radicales, notación científica, definición y propiedades de los logaritmos (tema 2, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Racionalizar** denominadores con monomios y binomios irracionales.
+2. **Aplicar** los logaritmos a escalas reales como el pH o la Richter.
+3. **Calcular** un logaritmo en cualquier base con el cambio de base.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $\log_2 8$ (tema 2, 3º ESO).
+2. Aplica la propiedad del logaritmo de un producto: expresa $\log(3\cdot4)$ en función de $\log3$ y $\log4$.
+3. Multiplica $\sqrt{5}\cdot\sqrt{5}$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\log_2 8=3$, porque $2^3=8$.
+2. $\log(3\cdot4)=\log3+\log4$.
+3. $\sqrt{5}\cdot\sqrt{5}=5$.
+
+Este tema retoma esas tres ideas para racionalizar denominadores más
+complejos, aplicar los logaritmos a contextos reales, y calcularlos en
+bases distintas de 10.
+:::
+
+## Números que se resisten a la forma cómoda
+
+Ya sabes simplificar radicales y calcular logaritmos. Pero, ¿qué pasa
+cuando un radical aparece en un denominador, como $\dfrac{1}{\sqrt{2}-1}$?
+¿Y si necesitas un logaritmo en una base que no tiene tecla en tu
+calculadora, como $\log_2 20$? Este tema da las herramientas para esos
+casos, y muestra que los logaritmos aparecen en escalas reales como el
+pH o la magnitud de un terremoto.
+
+## 1. Racionalización
+
+::: {.callout-note title="Vocabulario"}
+**Racionalizar** un denominador es transformar una fracción para que su
+denominador ya no tenga raíces. Si el denominador es un **monomio**
+(como $\sqrt{3}$), se multiplica por ese mismo radical. Si es un
+**binomio** (como $\sqrt{7}-2$), se multiplica por su **conjugado**
+(cambiando el signo central), usando que $(a-b)(a+b)=a^2-b^2$.
+:::
+
+### Ejemplo resuelto
+
+*Racionaliza: a) $\dfrac{5}{\sqrt{3}}$; b) $\dfrac{4}{\sqrt{7}-2}$.*
+
+a) Multiplico numerador y denominador por $\sqrt{3}$:
+
+$$\frac{5}{\sqrt{3}} = \frac{5\sqrt{3}}{\sqrt{3}\cdot\sqrt{3}} = \frac{5\sqrt{3}}{3}$$
+
+b) Multiplico por el conjugado, $\sqrt{7}+2$:
+
+$$\frac{4}{\sqrt{7}-2} = \frac{4(\sqrt{7}+2)}{(\sqrt{7}-2)(\sqrt{7}+2)} = \frac{4(\sqrt{7}+2)}{7-4} = \frac{4\sqrt{7}+8}{3}$$
+
+::: {.callout-tip title="Recuerda"}
+$(a-b)(a+b)=a^2-b^2$: al multiplicar por el conjugado, el radical del
+denominador desaparece porque $(\sqrt{7})^2=7$, un número racional.
+:::
+
+### Ejercicios
+
+1. ● Racionaliza $\dfrac{3}{\sqrt{2}}$.
+2. ● Racionaliza $\dfrac{6}{\sqrt{5}}$.
+3. ●● Racionaliza $\dfrac{2}{\sqrt{3}+1}$.
+4. ●●● Racionaliza $\dfrac{5}{\sqrt{6}-\sqrt{2}}$ (usa el conjugado $\sqrt{6}+\sqrt{2}$).
+
+### Ejemplo a medias
+
+*Racionaliza $\dfrac{7}{\sqrt{5}-1}$.*
+
+Multiplico por el conjugado, $\sqrt{5}+1$:
+
+$$\frac{7}{\sqrt{5}-1} = \frac{7(\sqrt{5}+\underline{\phantom{1}})}{(\sqrt{5}-1)(\sqrt{5}+1)} = \frac{7\sqrt{5}+\underline{\phantom{7}}}{\underline{\phantom{4}}}$$
+
+## 2. Logaritmos y escalas reales
+
+::: {.callout-note title="Vocabulario"}
+Muchas escalas científicas usan logaritmos para poder comparar magnitudes
+muy dispares con números manejables: el **pH** ($\text{pH}=-\log[\text{H}^+]$)
+y la **escala de Richter** ($M=\log(A/A_0)$) son dos ejemplos.
+:::
+
+### Ejemplo resuelto
+
+*Calcula el pH de una disolución con $[\text{H}^+]=10^{-5}$ mol/L. Después,
+compara la amplitud de un terremoto de magnitud 6 con uno de magnitud 4.*
+
+$$\text{pH}=-\log(10^{-5})=-(-5)=5$$
+
+Como $M=\log(A/A_0)$, la diferencia de magnitudes es
+$6-4=2=\log(A_6/A_4)$, así que:
+
+$$\frac{A_6}{A_4}=10^2=100$$
+
+El terremoto de magnitud 6 tiene una amplitud **100 veces mayor** que el
+de magnitud 4.
+
+::: {.callout-tip title="Recuerda"}
+Cada unidad que sube la escala de Richter multiplica la amplitud por
+$10$. Por eso una diferencia de solo 2 grados representa una amplitud
+100 veces mayor: es una **escala logarítmica**, no lineal.
+:::
+
+### Ejercicios
+
+1. ● Calcula el pH de una disolución con $[\text{H}^+]=10^{-3}$.
+2. ● Calcula el pH de una disolución con $[\text{H}^+]=10^{-8}$. ¿Es ácida o básica? (el agua pura tiene pH 7).
+3. ●● Un sonido de 80 dB, ¿cuántas veces más intenso es que uno de 60 dB, si cada 10 dB de diferencia multiplican la intensidad por 10?
+4. ●●● Dos terremotos difieren en 1,5 grados en la escala Richter. ¿Cuántas veces mayor es la amplitud del más fuerte? ($10^{1{,}5}\approx31{,}6$).
+
+## 3. Cambio de base
+
+::: {.callout-note title="Vocabulario"}
+La calculadora solo tiene teclas para logaritmos en base 10 ($\log$) y en
+base $e$ ($\ln$). Para calcular un logaritmo en otra base, se usa la
+**fórmula del cambio de base**:
+
+$$\log_a b = \frac{\log b}{\log a}$$
+:::
+
+### Ejemplo resuelto
+
+*Calcula $\log_2 20$.*
+
+$$\log_2 20 = \frac{\log 20}{\log 2} \approx \frac{1{,}301}{0{,}301} \approx 4{,}32$$
+
+Compruebo: $2^{4{,}32}\approx16\cdot2^{0{,}32}\approx16\cdot1{,}25\approx20$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir $\dfrac{\log b}{\log a}$ con $\log(b/a)$: son expresiones muy
+distintas. La primera es un cociente de dos logaritmos (el cambio de
+base); la segunda es el logaritmo de un cociente, y por propiedades sería
+$\log b - \log a$.
+:::
+
+### Ejercicios
+
+1. ● Calcula $\log_3 15$ usando el cambio de base.
+2. ● Calcula $\log_5 100$ usando el cambio de base.
+3. ●● Comprueba tu resultado del ejercicio 2 elevando 5 al resultado obtenido, y verifica que da aproximadamente 100.
+4. ●●● Calcula $\log_7 50$ usando el cambio de base, y comprueba con la calculadora que $7$ elevado a ese resultado da aproximadamente $50$.
+
+## Resumen visual
+
+**Racionalización**: monomio → multiplica por el radical; binomio → multiplica por el conjugado.
+
+**Logaritmos aplicados**: pH, Richter y decibelios son escalas logarítmicas; comparar dos valores es restar (o dividir) sus logaritmos.
+
+**Cambio de base**: $\log_a b = \dfrac{\log b}{\log a}$, usando el $\log$ de la calculadora.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Para racionalizar un monomio, se multiplica por el propio radical; para un binomio, por su conjugado.
+2. $(a-b)(a+b)=a^2-b^2$ es la clave para que el radical desaparezca del denominador.
+3. El pH y la escala de Richter son escalas logarítmicas: cada unidad multiplica la magnitud real por un factor fijo.
+4. El cambio de base permite calcular cualquier logaritmo con la tecla $\log$ de la calculadora: $\log_a b=\dfrac{\log b}{\log a}$.
+5. Conviene comprobar el resultado de un cambio de base elevando la base al exponente obtenido.
+:::
+
+## Autoevaluación
+
+1. Racionaliza $\dfrac{4}{\sqrt{6}}$.
+2. Racionaliza $\dfrac{3}{\sqrt{2}+1}$.
+3. Racionaliza $\dfrac{6}{\sqrt{10}-\sqrt{6}}$.
+4. Calcula el pH de una disolución con $[\text{H}^+]=10^{-6}$.
+5. Un terremoto de magnitud 7, comparado con uno de magnitud 5, ¿cuántas veces mayor tiene la amplitud?
+6. Calcula $\log_2 50$ usando el cambio de base.
+7. Calcula $\log_4 30$ usando el cambio de base.
+8. **Verdadero o falso, justificando:** «$\dfrac{\log 12}{\log 3}$ es lo mismo que $\log(12/3)$».
+9. **Encuentra el error.** Un alumno racionaliza $\dfrac{3}{\sqrt{5}-2}$ multiplicando numerador y denominador por $\sqrt{5}-2$ (el mismo denominador, no el conjugado). ¿Qué falla en su procedimiento?
+10. Explica con tus palabras por qué una escala logarítmica, como la de Richter, permite comparar magnitudes muy dispares con números pequeños y manejables.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\dfrac{4}{\sqrt{6}}=\dfrac{4\sqrt{6}}{6}=\dfrac{2\sqrt{6}}{3}$.
+
+2. $\dfrac{3}{\sqrt{2}+1}=\dfrac{3(\sqrt{2}-1)}{(\sqrt{2}+1)(\sqrt{2}-1)}=\dfrac{3\sqrt{2}-3}{2-1}=3\sqrt{2}-3$.
+
+3. $\dfrac{6}{\sqrt{10}-\sqrt{6}}=\dfrac{6(\sqrt{10}+\sqrt{6})}{10-6}=\dfrac{6(\sqrt{10}+\sqrt{6})}{4}=\dfrac{3(\sqrt{10}+\sqrt{6})}{2}$.
+
+4. $\text{pH}=-\log(10^{-6})=6$.
+
+5. Diferencia de magnitud $=2$, así que $10^2=100$ veces mayor.
+
+6. $\log_2 50=\dfrac{\log50}{\log2}\approx\dfrac{1{,}699}{0{,}301}\approx5{,}64$.
+
+7. $\log_4 30=\dfrac{\log30}{\log4}\approx\dfrac{1{,}477}{0{,}602}\approx2{,}45$.
+
+8. **Falso.** $\dfrac{\log12}{\log3}$ es un cociente de dos logaritmos (cambio de base); $\log(12/3)=\log4$ es el logaritmo de un cociente. Son expresiones distintas que, en general, dan resultados distintos.
+
+9. Le falta usar el **conjugado** ($\sqrt{5}+2$, cambiando el signo), no el mismo denominador. Multiplicar por $\sqrt{5}-2$ otra vez no elimina la raíz del denominador: hay que usar $(\sqrt{5}-2)(\sqrt{5}+2)=5-4=1$, que sí es racional.
+
+10. Porque cada unidad de la escala logarítmica corresponde a multiplicar la magnitud real por un factor fijo (por ejemplo, por 10 en la escala de Richter). Así, diferencias enormes en la magnitud real (como la energía liberada por dos terremotos) se representan con diferencias pequeñas y fáciles de comparar en la escala logarítmica.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Racionalizar denominadores monomios y binomios | | | |
+| Aplicar logaritmos a escalas reales | | | |
+| Calcular logaritmos con el cambio de base | | | |
+:::
+
+## Para ampliar
+
+- **Radicales y logaritmos — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra CAS Calculadora** — Para racionalizar expresiones y comprobar logaritmos en distintas bases simbólicamente. <https://www.geogebra.org/cas>

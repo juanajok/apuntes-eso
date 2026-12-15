@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — Las fuerzas y las leyes de Newton"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/10-fuerzas-leyes-newton.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/10-fuerzas-leyes-newton-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`10-fuerzas-leyes-newton-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Qué es una fuerza
+
+1. ● Indica si cada una de estas acciones deforma el cuerpo, cambia su movimiento, o produce las dos cosas a la vez: aplastar una lata de refresco, lanzar una jabalina, acelerar una moto.
+2. ●● Un compañero dice que una fuerza queda descrita del todo diciendo «300 newtons». Explica qué información le falta.
+3. ●●● Un coche choca contra un poste de hormigón y queda con el morro hundido. ¿Qué dos efectos de una fuerza aparecen a la vez en esta situación?
+
+## 2. La ley de Hooke
+
+4. ● Un muelle se alarga 2 cm al colgarle 8 N. Calcula su constante en N/m.
+5. ●● Un muelle de $k = 150$ N/m se alarga 10 cm. ¿Qué fuerza actúa sobre él?
+6. ●● Un muelle mide 15 cm en reposo y 21 cm al colgarle 3 N. Halla su constante elástica.
+7. ●●● Con estos datos —0 N y 0 cm, 2 N y 5 cm, 4 N y 10 cm, 6 N y 15 cm, 8 N y 20 cm—, describe cómo sería la gráfica fuerza-alargamiento y calcula la constante del muelle a partir de la pendiente.
+
+## 3. La resultante
+
+8. ● Calcula la resultante de 55 N y 35 N actuando en el mismo sentido.
+9. ● Calcula la resultante de 55 N y 35 N actuando en sentidos opuestos, e indica hacia dónde apunta.
+10. ●● En una partida de tira y afloja, cada equipo tira con 250 N. ¿Cuál es la resultante? ¿Se mueve la cuerda?
+11. ●●● Una lámpara cuelga inmóvil del techo sujeta por un cable. Describe con palabras las fuerzas que actúan sobre ella y razona por qué se mantiene suspendida sin subir ni bajar.
+
+## 4. Las tres leyes de Newton
+
+12. ● Explica, con tus propias palabras, en qué consiste la ley de la inercia.
+13. ● ¿Qué fuerza hace falta aplicar a una masa de 25 kg para que adquiera una aceleración de 6 m/s²?
+14. ●● Sobre un cuerpo actúa una fuerza de 80 N y adquiere una aceleración de 4 m/s². Determina su masa.
+15. ●● Explica con la tercera ley por qué, al saltar desde una barca pequeña hacia el muelle, la barca sale despedida hacia atrás.
+16. ●●● Una persona sobre patines lanza con fuerza un balón medicinal pesado hacia delante. Explica, con la tercera ley, por qué esa persona retrocede.
+
+## 5. Masa, peso y gravitación
+
+17. ● ¿Cuánto pesa en la Tierra un cuerpo cuya masa es de 8 kg?
+18. ●● Un objeto pesa 294 N en la Tierra. ¿Cuál es su masa?
+19. ●● ¿Cuánto pesaría ese mismo objeto en la Luna?
+20. ●●● Si te alejas de la Tierra hasta el triple de la distancia a su centro, ¿a qué fracción se reduce tu peso? Justifícalo con la ley de la gravitación universal.
+
+## 6. Las máquinas simples
+
+21. ● Nombra dos máquinas simples que uses habitualmente y explica qué cambia cada una: la fuerza, la dirección o el punto de aplicación.
+22. ●● En una palanca, la resistencia de 400 N está a 0,3 m del punto de apoyo y tú empujas a 1,2 m. ¿Qué fuerza necesitas?
+23. ●● ¿Por qué resulta más fácil empujar una carretilla cargada por una rampa larga y suave que subirla directamente por un escalón alto de la misma altura?
+24. ●●● Si una máquina te permite hacer solo la cuarta parte de la fuerza que necesitarías sin ella, ¿qué tienes que dar a cambio? Justifícalo con la idea de que una máquina no crea energía.
+
+## 7. Fuerzas y seguridad vial
+
+25. ●● Explica, con la primera ley de Newton, por qué llevar a un bebé en brazos dentro de un coche es mucho más peligroso que llevarlo en una sillita homologada bien sujeta, aunque en los dos casos los brazos del adulto sujeten al bebé con fuerza.
+26. ●●● Explica con la segunda ley por qué las zonas delanteras y traseras de un coche moderno están diseñadas para deformarse y arrugarse en un choque, en vez de fabricarse todo lo rígidas posible.
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 4 y 5: un objeto de 4 kg de masa se deja caer libremente cerca de la superficie terrestre. Calcula la fuerza que actúa sobre él usando $P = m \cdot g$, calcula después su aceleración usando $F = m \cdot a$, y explica por qué esa aceleración no depende de la masa del objeto.
+28. ●●● Une lo aprendido en los apartados 2 y 6: un muelle de constante 80 N/m se usa como parte de una balanza de palanca. Si al colgar cierto objeto el muelle se alarga 6 cm, calcula la fuerza que soporta y, sabiendo que esa fuerza actúa como resistencia a 0,2 m del punto de apoyo de una palanca, calcula qué fuerza habría que aplicar a 0,8 m del apoyo para equilibrarla.

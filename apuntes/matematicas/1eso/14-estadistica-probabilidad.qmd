@@ -1,0 +1,455 @@
+---
+title: "Estadística y probabilidad"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 14
+sesiones_estimadas: 12
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Elaboración de tablas estadísticas sencillas para variables cualitativas y
+  cuantitativas discretas. Estrategias de recogida y organización de datos de
+  situaciones de la vida cotidiana que involucran una sola variable. Diferencia
+  entre variable y valores individuales. Medidas de localización
+  (centralización y dispersión): interpretación y cálculo. Media aritmética y
+  ponderada, moda y rango o recorrido. Comparación de dos conjuntos de datos
+  sencillos atendiendo a las medidas de localización y dispersión. Cálculo de
+  probabilidades mediante el concepto de frecuencia relativa y la regla de
+  Laplace.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar enunciados de problemas matemáticos sencillos organizando los datos dados, estableciendo las relaciones básicas y directas entre ellos y analizando las preguntas formuladas."
+    donde: "Apartado 2: organizar una lista desordenada de datos en una tabla de frecuencias es literalmente ordenar los datos antes de responder a nada."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 3: elegir el gráfico adecuado a cada tipo de variable, y el apartado 5, donde el recuento de casos posibles se organiza en un esquema antes de aplicar Laplace."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 4: comparar dos conjuntos exige decir a la vez el centro y la dispersión. Dar solo la media es comunicar mal, aunque el número sea correcto."
+objetivos:
+  - "Distinguir población, muestra y tipos de variable"
+  - "Elaborar tablas de frecuencias e interpretarlas"
+  - "Elegir y construir el gráfico adecuado a cada variable"
+  - "Calcular media, moda y rango, y comparar dos conjuntos con ellos"
+  - "Calcular probabilidades por frecuencia relativa y por la regla de Laplace"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 13 Estadistica.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "REA de matemáticas de 1º ESO sobre estadística y azar"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de proyecto de recogida de datos propios. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Distinguir población, muestra y tipos de variable"
+    actividades: "Apartado 1 (De qué habla la estadística), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Elaborar tablas de frecuencias e interpretarlas"
+    actividades: "Apartado 2 (Tablas de frecuencias), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Elegir y construir el gráfico adecuado a cada variable"
+    actividades: "Apartado 3 (Gráficos: cuál usar), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Calcular media, moda y rango, y comparar dos conjuntos con ellos"
+    actividades: "Apartado 4 (Medidas: centro y dispersión), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Calcular probabilidades por frecuencia relativa y por la regla de Laplace"
+    actividades: "Apartado 5 (Probabilidad), ejercicios de esa sección"
+    criterio: "7.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Todos por encima de la media\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | E · Estadística |
+| **Sesiones** | 12 |
+| **Se da por sabido** | Fracciones (tema 5); decimales (tema 6); porcentajes (tema 7); gráficas (tema 13) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** población, muestra y tipos de variable.
+2. **Elaborar** tablas de frecuencias.
+3. **Elegir** el gráfico adecuado a cada variable.
+4. **Calcular** media, moda y rango, y comparar con ellos.
+5. **Calcular** probabilidades por frecuencia relativa y por Laplace.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7: ¿qué porcentaje representa $\frac{1}{4}$?
+2. Del tema 6: pasa $\frac{3}{10}$ a decimal.
+3. Calcula la media de 4, 6 y 8.
+4. Si lanzas una moneda, ¿qué es más probable, cara o cruz?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. El **25 %**.
+2. $0{,}3$.
+3. $(4+6+8) : 3 = 6$.
+4. **Igual de probable**, si la moneda no está trucada. Y si te ha salido cruz
+   cinco veces seguidas, la sexta sigue estando al 50 %: la moneda no recuerda.
+:::
+
+## Todos por encima de la media
+
+Un titular real que se repite cada pocos años: *«El 70 % de los conductores se
+considera mejor que la media»*.
+
+Eso es imposible como autopercepción realista, pero **como dato estadístico no es
+contradictorio en absoluto**. Si en un grupo de diez personas nueve ganan 1 000 €
+y una gana 100 000 €, la media es 10 900 €, y **nueve de cada diez están por
+debajo**. La media se ha ido detrás del caso extremo.
+
+Ese es el aviso del tema: la media es útil pero no es «lo normal», y un único
+número nunca describe bien un conjunto de datos. Hace falta saber también **cómo
+de repartidos están**.
+
+## 1. De qué habla la estadística
+
+| Término | Qué es |
+|---|---|
+| **Población** | Todo el conjunto que se quiere estudiar |
+| **Muestra** | La parte de la población de la que se toman datos |
+| **Individuo** | Cada elemento de la población |
+| **Variable** | La característica que se estudia |
+
+*Ejemplo:* para saber cuánto duermen los alumnos de un instituto, la **población**
+son todos los alumnos, la **muestra** podrían ser 100 de ellos y la **variable**
+son las horas de sueño.
+
+### 1.1 Tipos de variable
+
+| Tipo | Qué mide | Ejemplos |
+|---|---|---|
+| **Cualitativa** | Cualidades, no números | Color de ojos, deporte favorito |
+| **Cuantitativa discreta** | Números que se cuentan | Número de hermanos, goles |
+| **Cuantitativa continua** | Números que se miden | Altura, peso |
+
+La distinción no es un capricho: **decide qué gráfico y qué medidas puedes usar**.
+No tiene sentido calcular la media del color de ojos.
+
+::: {.callout-note title="Vocabulario"}
+- **Variable**: la característica estudiada (por ejemplo, «número de hermanos»).
+- **Valor**: cada resultado concreto (0, 1, 2, 3…).
+- **Dato**: cada respuesta individual recogida.
+:::
+
+### Ejercicios
+
+1. ● Distingue población y muestra: se pregunta a 200 vecinos de un barrio de 5 000.
+2. ● Clasifica: color favorito, número de mascotas, estatura, marca de móvil.
+3. ●● ¿Por qué se usan muestras en vez de preguntar a toda la población?
+4. ●●● Una encuesta sobre hábitos de estudio se hace solo a la salida de la biblioteca. ¿Qué problema tiene esa muestra?
+
+## 2. Tablas de frecuencias
+
+Organizan una lista desordenada de datos.
+
+| Nombre | Símbolo | Qué es |
+|---|---|---|
+| **Frecuencia absoluta** | $f_i$ | Cuántas veces aparece cada valor |
+| **Frecuencia relativa** | $h_i$ | $\dfrac{f_i}{N}$, la proporción sobre el total |
+| **Porcentaje** | | $h_i \cdot 100$ |
+
+### Ejemplo resuelto
+
+*Las notas de 10 alumnos son: 5, 7, 7, 8, 9, 6, 7, 10, 4, 7. Haz la tabla.*
+
+| Nota | $f_i$ | $h_i$ | % |
+|---|---|---|---|
+| 4 | 1 | 0,1 | 10 % |
+| 5 | 1 | 0,1 | 10 % |
+| 6 | 1 | 0,1 | 10 % |
+| 7 | 4 | 0,4 | 40 % |
+| 8 | 1 | 0,1 | 10 % |
+| 9 | 1 | 0,1 | 10 % |
+| 10 | 1 | 0,1 | 10 % |
+| **Total** | **10** | **1** | **100 %** |
+
+::: {.callout-tip title="Recuerda"}
+Las dos comprobaciones que siempre tienen que salir:
+
+$$\sum f_i = N \qquad\qquad \sum h_i = 1$$
+
+Si las frecuencias absolutas no suman el total de datos, has contado mal. Y si
+las relativas no suman 1 (o los porcentajes 100), hay un error de división.
+
+Es una comprobación gratuita: úsala siempre antes de seguir.
+:::
+
+### Ejercicios
+
+1. ● Haz la tabla de frecuencias de: 2, 3, 2, 5, 3, 2, 4.
+2. ●● Con los datos anteriores, calcula las frecuencias relativas y los porcentajes.
+3. ●● Pregunta en tu clase el número de hermanos y construye la tabla.
+4. ●●● En una tabla, la frecuencia relativa de un valor es 0,25 y su frecuencia absoluta es 8. ¿Cuántos datos hay en total?
+
+## 3. Gráficos: cuál usar
+
+| Gráfico | Para qué variable | Cuándo |
+|---|---|---|
+| **Diagrama de barras** | Cualitativa o discreta | Comparar cantidades |
+| **Diagrama de sectores** | Cualquiera | Ver proporciones sobre el total |
+| **Histograma** | Continua agrupada | Ver la distribución |
+| **Polígono de frecuencias** | Discreta o continua | Ver la evolución |
+
+Para el **diagrama de sectores**, cada categoría ocupa una porción proporcional al
+total de 360°:
+
+$$\text{ángulo} = h_i \cdot 360°$$
+
+*Ejemplo:* una categoría con el 25 % ocupa $0{,}25 \cdot 360 = 90°$, un cuarto de
+la tarta. Es la proporcionalidad del tema 7 otra vez.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar un diagrama de sectores cuando las categorías **no** forman un total
+completo.
+
+Si preguntas «¿qué deportes practicas?» y la gente puede marcar varios, los
+porcentajes suman más de 100 y la tarta miente: dará la impresión de que quien
+hace baloncesto no hace natación.
+
+En ese caso, barras.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué gráfico usarías para el deporte favorito de la clase?
+2. ●● Calcula el ángulo del sector de una categoría con el 40 %.
+3. ●● Con la tabla de notas del apartado 2, dibuja el diagrama de barras.
+4. ●●● ¿Por qué en un diagrama de sectores los ángulos tienen que sumar 360°? Relaciónalo con que las frecuencias relativas sumen 1.
+
+## 4. Medidas: centro y dispersión
+
+### 4.1 El centro
+
+**Media aritmética** ($\bar{x}$): se suman todos los datos y se divide entre
+cuántos son.
+
+$$\bar{x} = \frac{\text{suma de los datos}}{N}$$
+
+**Moda**: el valor que más se repite. Es la única medida que sirve para
+variables **cualitativas**.
+
+### 4.2 La dispersión
+
+**Rango** o recorrido: la diferencia entre el mayor y el menor.
+
+$$R = x_{\max} - x_{\min}$$
+
+Dice **cómo de repartidos** están los datos, que es lo que la media no cuenta.
+
+### Ejemplo resuelto
+
+*Con las notas 5, 7, 7, 8, 9, 6, 7, 10, 4, 7:*
+
+$$\bar{x} = \frac{5+7+7+8+9+6+7+10+4+7}{10} = \frac{70}{10} = 7$$
+
+$$\text{Moda} = 7 \quad\text{(aparece 4 veces)}
+\qquad
+R = 10 - 4 = 6$$
+
+### 4.3 Por qué hacen falta las dos
+
+*Compara estos dos grupos de notas:*
+
+| Grupo | Notas | Media | Rango |
+|---|---|---|---|
+| **A** | 5, 5, 5, 5, 5 | 5 | 0 |
+| **B** | 1, 3, 5, 7, 9 | 5 | 8 |
+
+**La misma media y situaciones opuestas.** En el A todos van igual; en el B hay
+alumnos que necesitan ayuda urgente y otros que se aburren.
+
+Si comunicas solo la media, has dicho algo cierto y has ocultado lo importante.
+
+![La marca roja está en el mismo sitio en las dos. Lo que cambia es todo lo demás.](figuras/media-y-dispersion.svg){#fig-dispersion fig-alt="Dos escalas numeradas del cero al diez, una encima de la otra. En la de arriba, el grupo A, los cinco datos son todos un cinco y se apilan en una única columna sobre ese valor; su rango es cero. En la de abajo, el grupo B, los cinco datos son uno, tres, cinco, siete y nueve, repartidos por toda la escala; su rango es ocho. Una única línea vertical de puntos atraviesa las dos escalas marcando la media, y en las dos cae exactamente sobre el cinco."}
+
+### 4.4 Media ponderada
+
+Cuando unos datos pesan más que otros:
+
+*Ejemplo:* la nota es 60 % exámenes y 40 % trabajos. Con un 7 en exámenes y un 8
+en trabajos:
+
+$$\bar{x} = 0{,}6 \cdot 7 + 0{,}4 \cdot 8 = 4{,}2 + 3{,}2 = 7{,}4$$
+
+Fíjate en que **no** es 7,5, que sería la media simple. El 7 pesa más.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 7: la media ponderada usa los porcentajes como pesos. Comprueba que
+$0{,}6 + 0{,}4 = 1$ y explica por qué esa suma tiene que dar 1 para que el
+resultado sea una media.
+:::
+
+### Ejercicios
+
+1. ● Calcula la media de 3, 5, 7, 9.
+2. ● Halla la moda y el rango de 2, 4, 4, 5, 7, 4, 9.
+3. ●● Calcula media, moda y rango de: 6, 8, 6, 9, 6, 7, 10.
+4. ●● Dos grupos tienen media 6. Uno tiene rango 1 y el otro rango 9. ¿Qué se puede decir de cada uno?
+5. ●●● Una asignatura pondera 70 % examen y 30 % trabajo. Con un 5 en el examen y un 9 en el trabajo, ¿se aprueba con un 6?
+
+### Ejemplo a medias
+
+*Calcula la media, la moda y el rango de: 3, 5, 5, 6, 8, 9.*
+
+$$\bar{x} = \frac{3+5+5+6+8+9}{\underline{\phantom{6}}}
+= \frac{\underline{\phantom{36}}}{6} = \underline{\phantom{6}}$$
+
+$$\text{Moda} = \underline{\phantom{5}}
+\qquad
+R = \underline{\phantom{9}} - \underline{\phantom{3}} = \underline{\phantom{6}}$$
+
+Y la pregunta que de verdad se evalúa: con esa media y ese rango, ¿dirías que
+los datos están agrupados o repartidos?
+
+## 5. Probabilidad
+
+Un **suceso aleatorio** es el que no se puede predecir con certeza: el resultado
+de un dado, el tiempo que hará el mes que viene.
+
+### 5.1 Por frecuencia relativa: experimentando
+
+Si lanzas una chincheta 500 veces y cae de punta 180, estimas:
+
+$$P(\text{punta}) \approx \frac{180}{500} = 0{,}36$$
+
+Cuantas más veces repitas, mejor la estimación. Es lo único que se puede hacer
+cuando no todos los resultados son igual de probables, como con esa chincheta.
+
+### 5.2 Por la regla de Laplace: contando
+
+Cuando todos los resultados son **igual de probables**, no hace falta
+experimentar:
+
+$$P(A) = \frac{\text{casos favorables}}{\text{casos posibles}}$$
+
+*Ejemplos:*
+
+$$P(\text{sacar un 5 en un dado}) = \frac{1}{6}$$
+$$P(\text{sacar par en un dado}) = \frac{3}{6} = \frac{1}{2}$$
+$$P(\text{sacar oros en una baraja española de 40}) = \frac{10}{40} = \frac{1}{4}$$
+
+La probabilidad siempre está **entre 0 y 1**: 0 es imposible y 1 es seguro. Y se
+puede expresar como fracción, decimal o porcentaje, que son los temas 5, 6 y 7.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que el azar «se compensa».
+
+Si sales cruz cinco veces seguidas, la sexta tirada **sigue estando al 50 %**. La
+moneda no recuerda las anteriores y no le debe nada a nadie.
+
+Se llama *falacia del jugador*, y es el error que sostiene buena parte de la
+industria del juego. Cada tirada es independiente: la probabilidad de las cinco
+cruces **antes** de empezar era baja, pero una vez ocurridas no cambian nada de
+lo que viene.
+:::
+
+### Ejercicios
+
+1. ● Halla $P(\text{sacar un 3 en un dado})$.
+2. ● Halla $P(\text{cara al lanzar una moneda})$.
+3. ●● En una bolsa hay 3 bolas rojas, 5 azules y 2 verdes. Halla $P(\text{roja})$ y $P(\text{no roja})$.
+4. ●● Halla $P(\text{sacar una figura})$ en una baraja española de 40 cartas (hay 12 figuras).
+5. ●●● Si $P(A) = 0{,}3$, ¿cuánto vale la probabilidad de que **no** ocurra $A$? Justifícalo.
+
+## Resumen visual
+
+**Vocabulario**
+
+Población · muestra · individuo · variable (cualitativa, discreta, continua).
+
+**Tabla de frecuencias**
+
+$$h_i = \frac{f_i}{N} \qquad\qquad \sum f_i = N \qquad \sum h_i = 1$$
+
+**Medidas**
+
+| Media | Suma entre número de datos | El centro |
+|---|---|---|
+| Moda | El valor más repetido | Vale para cualitativas |
+| Rango | Máximo menos mínimo | La dispersión |
+
+Dos conjuntos con la **misma media** pueden ser opuestos. Da siempre las dos.
+
+**Probabilidad**
+
+$$P(A) = \frac{\text{favorables}}{\text{posibles}} \qquad 0 \leq P(A) \leq 1$$
+
+Solo si todos los casos son igual de probables. Si no, frecuencia relativa.
+
+**Y el azar no se compensa.**
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El tipo de variable decide qué gráfico y qué medidas puedes usar.
+2. Las frecuencias absolutas suman $N$ y las relativas suman 1: compruébalo siempre.
+3. La media no es «lo normal»: un dato extremo se la lleva.
+4. Sin la dispersión, la media puede ocultar lo importante.
+5. Laplace solo vale si todos los casos son igual de probables, y el azar no tiene memoria.
+:::
+
+## Autoevaluación
+
+1. En un estudio sobre el ocio de 3 000 jóvenes se encuesta a 250. Di cuál es la población y cuál la muestra.
+2. Clasifica las variables: número de goles, ciudad de nacimiento, temperatura corporal.
+3. Con los datos 1, 2, 2, 3, 2, 4, 1, haz la tabla de frecuencias absolutas y relativas.
+4. Comprueba que las relativas del ejercicio anterior suman 1.
+5. Calcula la media, la moda y el rango de: 4, 6, 6, 7, 9, 10.
+6. **Verdadero o falso, justificando:** «Si dos grupos tienen la misma media, los datos son parecidos».
+7. Una nota se calcula con 50 % examen, 30 % trabajos y 20 % actitud. Con 6, 8 y 9, ¿cuál es la nota?
+8. **Encuentra el error.** Un alumno dice: «he sacado cara cuatro veces seguidas, así que ahora es más probable que salga cruz». ¿Dónde falla?
+9. En una bolsa hay 4 bolas blancas y 6 negras. Halla $P(\text{blanca})$ en fracción, decimal y porcentaje.
+10. ¿Qué gráfico usarías para representar el reparto del gasto mensual de una familia? ¿Por qué?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Población: los 3 000 jóvenes. Muestra: los 250 encuestados.
+
+2. Número de goles: **cuantitativa discreta**. Ciudad de nacimiento: **cualitativa**. Temperatura corporal: **cuantitativa continua**.
+
+3. Con $N = 7$: el 1 aparece 2 veces ($h = \frac{2}{7} \approx 0{,}29$), el 2 aparece 3 ($h = \frac{3}{7} \approx 0{,}43$), el 3 una ($\approx 0{,}14$) y el 4 una ($\approx 0{,}14$).
+
+4. $\frac{2}{7} + \frac{3}{7} + \frac{1}{7} + \frac{1}{7} = \frac{7}{7} = 1$. ✓ (En decimales redondeados sale 1,00 salvo el error de redondeo, lo cual es normal: por eso conviene comprobar con las fracciones.)
+
+5. Media: $\frac{4+6+6+7+9+10}{6} = \frac{42}{6} = 7$. Moda: 6. Rango: $10-4 = 6$.
+
+6. **Falso.** Los grupos 5, 5, 5, 5, 5 y 1, 3, 5, 7, 9 tienen los dos media 5 y son completamente distintos: sus rangos son 0 y 8. Hace falta mirar también la dispersión.
+
+7. $0{,}5 \cdot 6 + 0{,}3 \cdot 8 + 0{,}2 \cdot 9 = 3 + 2{,}4 + 1{,}8 = 7{,}2$.
+
+8. Es la falacia del jugador. Cada lanzamiento es **independiente** de los anteriores: la moneda no recuerda nada, así que sigue habiendo un 50 % de cruz. Lo improbable era la racha vista **desde el principio**, no lo que viene ahora.
+
+9. $P = \frac{4}{10} = \frac{2}{5} = 0{,}4 = 40 \%$.
+
+10. Un **diagrama de sectores**, porque interesa ver qué proporción del total se lleva cada partida y las categorías sí forman un total completo (todo el gasto). Un diagrama de barras compararía las cantidades pero no mostraría tan bien el reparto.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Población, muestra y variables | | | |
+| Tablas de frecuencias | | | |
+| Elegir el gráfico | | | |
+| Media, moda y rango | | | |
+| Comparar dos conjuntos | | | |
+| Calcular probabilidades | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Distribuciones de probabilidad"** — PhET Interactive Simulations, Universidad de Colorado. Deja caer miles de bolas y muestra cómo la frecuencia relativa se acerca a la probabilidad teórica, que es la conexión de los apartados 5.1 y 5.2. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/plinko-probability>
+- **Simulación "Media y mediana"** — PhET, Universidad de Colorado. Se arrastran los datos y se ve cómo un valor extremo mueve la media pero no el centro. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/mean-share-and-balance>

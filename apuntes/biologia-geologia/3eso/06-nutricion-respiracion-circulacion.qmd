@@ -1,0 +1,545 @@
+---
+title: "La nutrición II: respiración, circulación y excreción"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 6
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Cuerpo humano"
+saberes_basicos: >
+  Anatomía y fisiología básicas del aparato respiratorio. Anatomía y fisiología
+  básicas del aparato circulatorio. Anatomía y fisiología básicas del aparato
+  excretor. Relación entre los principales sistemas y aparatos implicados en la
+  función de nutrición.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 3: seguir el esquema de la doble circulación y deducir en qué vasos hay sangre oxigenada y en cuáles no, sin fiarse del código de colores."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante modelos y diagramas, utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+    donde: "Apartados 2 y 3: los tres aparatos se presentan como soluciones a un mismo problema de ingeniería —llevar oxígeno a treinta billones de células y retirar los residuos—, no como listas de órganos."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e información proporcionados por el docente, el razonamiento lógico, el pensamiento computacional o recursos digitales."
+    donde: "Apartados 3 y 4: explicar qué ocurre si una válvula no cierra bien, si falta hierro o si un riñón deja de reabsorber."
+objetivos:
+  - "Describir el recorrido del aire y explicar dónde ocurre el intercambio gaseoso"
+  - "Distinguir ventilación pulmonar de respiración celular"
+  - "Explicar la doble circulación e identificar dónde hay sangre oxigenada"
+  - "Nombrar los componentes de la sangre y su función"
+  - "Describir cómo se forma la orina y por qué el riñón reabsorbe casi todo"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales de estos tres aparatos en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/proyecto_ciborg"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque integrador de los aparatos del cuerpo humano. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Describir el recorrido del aire y explicar dónde ocurre el intercambio gaseoso"
+    actividades: "Apartado 1 (El aparato respiratorio), ejercicios de esa sección"
+    criterio: "1.3" # inferido, no citado en `donde`
+  - objetivo: "Distinguir ventilación pulmonar de respiración celular"
+    actividades: "Apartado 1 (El aparato respiratorio), ejercicios de esa sección"
+    criterio: "1.3" # inferido, no citado en `donde`
+  - objetivo: "Explicar la doble circulación e identificar dónde hay sangre oxigenada"
+    actividades: "Apartado 3 (La doble circulación), ejercicios de esa sección"
+    criterio: "1.1, 1.3, 4.1"
+  - objetivo: "Nombrar los componentes de la sangre y su función"
+    actividades: "Apartado 2 (El aparato circulatorio), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Describir cómo se forma la orina y por qué el riñón reabsorbe casi todo"
+    actividades: "Apartado 4 (El aparato excretor), ejercicios de esa sección"
+    criterio: "4.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un problema de reparto\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Cuerpo humano |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Absorción intestinal (tema 5); tejidos (tema 4); la sangre como tejido conjuntivo (tema 4) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** el recorrido del aire y dónde ocurre el intercambio.
+2. **Distinguir** ventilación pulmonar de respiración celular.
+3. **Explicar** la doble circulación y localizar la sangre oxigenada.
+4. **Nombrar** los componentes de la sangre y su función.
+5. **Describir** cómo se forma la orina.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5: ¿dónde se absorben los nutrientes y adónde van?
+2. Del tema 4: ¿de qué tipo de tejido es la sangre?
+3. De 1º ESO: ¿qué gas necesitan las células para obtener energía?
+4. ¿Qué crees que lleva la arteria que sale del corazón hacia los pulmones: sangre con oxígeno o sin él?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En las vellosidades del intestino delgado, y pasan a la sangre y a la linfa.
+2. **Conjuntivo**.
+3. **Oxígeno**.
+4. Sin oxígeno. Si has dicho lo contrario, no pasa nada: es el error más común
+   del tema y el apartado 3 lo desmonta.
+:::
+
+## Un problema de reparto
+
+Tienes del orden de decenas de billones de células. Cada una necesita oxígeno y
+glucosa continuamente, y cada una produce residuos que hay que retirar antes de
+que la envenenen.
+
+Ninguna puede salir a buscarlos. Casi ninguna está en contacto con el exterior.
+
+Así que hay que **llevárselo todo a domicilio**, a cada una de ellas, sin parar,
+durante toda la vida. Y retirar la basura al mismo tiempo.
+
+**¿Cómo se resuelve un problema logístico de ese tamaño?** Con tres aparatos que
+funcionan como uno solo, y de eso trata este tema.
+
+## 1. El aparato respiratorio
+
+Su trabajo es meter oxígeno en la sangre y sacar dióxido de carbono.
+
+### 1.1 El recorrido del aire
+
+$$\text{fosas nasales} \rightarrow \text{faringe} \rightarrow \text{laringe}
+\rightarrow \text{tráquea} \rightarrow \text{bronquios} \rightarrow
+\text{bronquiolos} \rightarrow \textbf{alvéolos}$$
+
+| Órgano | Qué hace |
+|---|---|
+| **Fosas nasales** | Filtran, calientan y humedecen el aire |
+| **Faringe** | Vía común con el digestivo; la epiglotis separa |
+| **Laringe** | Contiene las cuerdas vocales |
+| **Tráquea** | Tubo reforzado con anillos de cartílago para que no se cierre |
+| **Bronquios y bronquiolos** | Se ramifican como un árbol invertido |
+| **Alvéolos** | Sacos diminutos donde ocurre **todo** el intercambio |
+
+Por eso conviene respirar por la nariz y no por la boca: la nariz filtra,
+calienta y humedece; la boca no hace nada de eso.
+
+### 1.2 Los alvéolos
+
+Son unos **300 millones** de saquitos, y su diseño responde al mismo principio
+que las vellosidades intestinales del tema anterior: **maximizar la superficie**.
+
+Desplegados sumarían del orden de **70 m²**, mucho más que la piel de una
+persona, metidos dentro del tórax.
+
+Su pared es de una sola célula de espesor y está envuelta en capilares, también
+de una célula. El oxígeno solo tiene que atravesar dos capas celulares para pasar
+del aire a la sangre.
+
+### 1.3 Ventilación y respiración celular no son lo mismo
+
+Esta distinción es la que separa el aprobado del entendimiento:
+
+| | **Ventilación pulmonar** | **Respiración celular** |
+|---|---|---|
+| **Qué es** | Meter y sacar aire | Obtener energía de los nutrientes |
+| **Dónde** | Pulmones | **Mitocondrias de cada célula** |
+| **Qué consume** | — | Glucosa y oxígeno |
+| **Qué produce** | — | Energía, CO₂ y agua |
+
+$$\text{glucosa} + \text{oxígeno} \longrightarrow
+\text{CO}_2 + \text{agua} + \textbf{energía}$$
+
+Lo que llamamos «respirar» en el lenguaje corriente es solo la ventilación. La
+respiración de verdad, la que produce energía, ocurre **dentro de cada célula**,
+y no para nunca.
+
+### 1.4 Cómo se mueve el aire
+
+Los pulmones no tienen músculos propios. El que trabaja es el **diafragma**,
+junto con los músculos intercostales:
+
+- **Inspiración**: el diafragma baja, el tórax aumenta de volumen, la presión
+  interior disminuye y el aire entra. Es un movimiento **activo**.
+- **Espiración**: el diafragma sube, el tórax se reduce y el aire sale. En reposo
+  es **pasivo**: basta con relajarse.
+
+| | Aire inspirado | Aire espirado |
+|---|---|---|
+| Oxígeno | 21 % | ~16 % |
+| Dióxido de carbono | 0,04 % | ~4 % |
+
+Fíjate en que el aire que expulsas **todavía tiene mucho oxígeno**: un 16 %. Por
+eso funciona la respiración boca a boca en una reanimación.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que «los pulmones se hinchan y por eso entra el aire».
+
+Es al revés. Primero el **diafragma** aumenta el volumen del tórax, con lo que
+baja la presión dentro; y entonces el aire entra empujado por la presión
+atmosférica exterior. Los pulmones se expanden **porque** ha entrado el aire, no
+al contrario.
+
+Los pulmones son pasivos: no tienen músculo propio.
+:::
+
+### Ejercicios
+
+1. ● Ordena el recorrido del aire desde la nariz hasta el alvéolo.
+2. ● ¿Dónde ocurre el intercambio de gases?
+3. ●● ¿Por qué es mejor respirar por la nariz que por la boca?
+4. ●● Explica la diferencia entre ventilación pulmonar y respiración celular.
+5. ●●● ¿Por qué la tráquea tiene anillos de cartílago y el esófago no?
+
+## 2. El aparato circulatorio
+
+Es el sistema de reparto: lleva a cada célula lo que necesita y retira lo que le
+sobra.
+
+### 2.1 El corazón
+
+Es un músculo hueco con **cuatro cavidades**:
+
+| | Derecha | Izquierda |
+|---|---|---|
+| **Arriba** | Aurícula derecha | Aurícula izquierda |
+| **Abajo** | Ventrículo derecho | Ventrículo izquierdo |
+
+Las **válvulas** entre aurícula y ventrículo, y a la salida de cada ventrículo,
+impiden que la sangre retroceda. El sonido del latido es precisamente el de esas
+válvulas al cerrarse.
+
+Las dos mitades **no se comunican** en el corazón sano: la sangre con oxígeno y
+la que no lo tiene nunca se mezclan.
+
+El ventrículo izquierdo tiene la pared mucho más gruesa que el derecho, y por una
+razón sencilla: tiene que impulsar sangre a todo el cuerpo, mientras que el
+derecho solo la manda a los pulmones, que están al lado.
+
+### 2.2 Los vasos
+
+| Vaso | Qué hace | Cómo es |
+|---|---|---|
+| **Arterias** | **Salen** del corazón | Pared gruesa y elástica: aguantan la presión |
+| **Venas** | **Vuelven** al corazón | Pared fina; tienen **válvulas** que impiden el retroceso |
+| **Capilares** | Unen arterias y venas | Una sola célula de pared: aquí ocurre el intercambio |
+
+::: {.callout-tip title="Recuerda"}
+La definición correcta es por **dirección**, no por contenido:
+
+- **Arteria** = sale del corazón.
+- **Vena** = vuelve al corazón.
+
+Da igual qué sangre lleven. Es la clave del error frecuente del apartado
+siguiente.
+:::
+
+### 2.3 La sangre
+
+Es tejido conjuntivo, como viste en el tema 4. Un adulto tiene unos **5 litros**.
+
+| Componente | Proporción | Función |
+|---|---|---|
+| **Plasma** | ~55 % | Líquido: transporta nutrientes, hormonas y residuos |
+| **Glóbulos rojos** | Los más numerosos | Transportan **oxígeno** gracias a la **hemoglobina** |
+| **Glóbulos blancos** | Muchos menos | **Defensa**: los verás en el tema 10 |
+| **Plaquetas** | Fragmentos celulares | **Coagulación** |
+
+La **hemoglobina** contiene hierro, y de ahí que la falta de hierro cause
+**anemia**: menos hemoglobina significa menos capacidad de transportar oxígeno, y
+eso se nota como cansancio y falta de aire.
+
+Los glóbulos rojos humanos maduros **no tienen núcleo**: lo pierden al madurar
+para hacer sitio a más hemoglobina. Es una especialización extrema.
+
+### Ejercicios
+
+1. ● ¿Cuántas cavidades tiene el corazón y cómo se llaman?
+2. ● ¿Qué diferencia hay entre una arteria y una vena?
+3. ●● ¿Por qué el ventrículo izquierdo tiene la pared más gruesa?
+4. ●● ¿Qué componente de la sangre transporta el oxígeno y gracias a qué molécula?
+5. ●●● ¿Por qué las venas de las piernas tienen válvulas y las arterias no las necesitan?
+
+## 3. La doble circulación
+
+La sangre recorre **dos circuitos** y pasa por el corazón **dos veces** en cada
+vuelta completa.
+
+### 3.1 Circulación menor o pulmonar
+
+$$\text{ventrículo derecho} \rightarrow \text{arteria pulmonar} \rightarrow
+\text{PULMONES} \rightarrow \text{venas pulmonares} \rightarrow
+\text{aurícula izquierda}$$
+
+Objetivo: **oxigenar** la sangre. Sale sin oxígeno y vuelve con él.
+
+### 3.2 Circulación mayor o general
+
+$$\text{ventrículo izquierdo} \rightarrow \text{arteria aorta} \rightarrow
+\text{TODO EL CUERPO} \rightarrow \text{venas cavas} \rightarrow
+\text{aurícula derecha}$$
+
+Objetivo: **repartir** oxígeno y nutrientes y recoger residuos.
+
+### 3.3 El error de los colores
+
+Aquí está la respuesta a la pregunta del principio, y el error más extendido de
+todo el curso.
+
+En los esquemas, las arterias se pintan de rojo y las venas de azul. De ahí mucha
+gente deduce que «las arterias llevan sangre oxigenada». **Es falso**, y hay dos
+excepciones que lo demuestran:
+
+| Vaso | ¿Arteria o vena? | ¿Lleva oxígeno? |
+|---|---|---|
+| Arteria aorta | Arteria | Sí |
+| **Arteria pulmonar** | **Arteria** | **NO** |
+| Vena cava | Vena | No |
+| **Venas pulmonares** | **Venas** | **SÍ** |
+
+La arteria pulmonar es arteria porque **sale** del corazón, y lleva la sangre que
+hay que oxigenar. Las venas pulmonares son venas porque **vuelven** al corazón, y
+traen la sangre ya oxigenada.
+
+![Las dos excepciones están en la mitad de arriba: la arteria pulmonar sale del corazón **sin** oxígeno y las venas pulmonares vuelven **con** él.](figuras/doble-circulacion.svg){#fig-circulacion fig-alt="Esquema con el corazón en el centro dividido en cuatro cavidades, los pulmones arriba y el resto del cuerpo abajo. La circulación menor sale del ventrículo derecho por la arteria pulmonar con sangre sin oxígeno hacia los pulmones y vuelve por las venas pulmonares ya oxigenada a la aurícula izquierda. La circulación mayor sale del ventrículo izquierdo por la aorta con sangre oxigenada hacia el cuerpo y regresa por las venas cavas sin oxígeno a la aurícula derecha."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que la sangre sin oxígeno es azul.
+
+**No lo es.** Es de un rojo oscuro, granate. Las venas se ven azuladas a través
+de la piel por cómo se dispersa la luz al atravesar el tejido, no porque la
+sangre lo sea.
+
+El azul de los esquemas es un convenio para distinguir, igual que en un mapa el
+mar se pinta azul y no lo es.
+:::
+
+### Ejemplo resuelto
+
+*Una persona tiene una válvula del corazón que no cierra bien y deja pasar sangre
+hacia atrás. ¿Qué consecuencia tendrá?*
+
+Las válvulas garantizan que la sangre avance en un solo sentido. Si una no cierra:
+
+- Parte de la sangre **retrocede** en cada latido.
+- El corazón tiene que bombear más veces o con más fuerza para mover la misma
+  cantidad hacia delante.
+- Con el tiempo el músculo se **agota** y llega menos sangre al cuerpo.
+
+Se notará como fatiga, falta de aire al esfuerzo y, escuchando con fonendoscopio,
+un **soplo**: el ruido de la sangre pasando por donde no debe.
+
+### Ejercicios
+
+1. ● ¿Qué vaso sale del ventrículo derecho? ¿Adónde va?
+2. ● ¿Cuántas veces pasa la sangre por el corazón en una vuelta completa?
+3. ●● ¿Qué arteria lleva sangre sin oxígeno? ¿Y qué venas la llevan con oxígeno?
+4. ●● ¿Por qué es incorrecto decir que las arterias llevan sangre oxigenada?
+5. ●●● Si las dos mitades del corazón se comunicaran por un orificio, ¿qué le pasaría a la sangre y qué síntoma esperarías?
+
+### Ejemplo a medias
+
+*Sigue una molécula de oxígeno desde que entra por la nariz hasta una célula del
+pie.*
+
+$$\text{nariz} \to \text{tráquea} \to \text{bronquios} \to \text{______}
+\to \text{capilares} \to \text{______} \to \text{aurícula ______}$$
+
+Sigue tú desde ahí:
+
+- De la aurícula izquierda pasa al `________________` izquierdo.
+- De ahí sale por la `________` hacia todo el cuerpo.
+- Llega al pie por los `________________`, donde pasa a la célula.
+
+¿Qué circulación has recorrido en la primera parte y cuál en la segunda?
+
+## 4. El aparato excretor
+
+Toda la actividad celular genera residuos. La **excreción** es retirarlos de la
+sangre.
+
+::: {.callout-tip title="Recuerda"}
+No confundas **excreción** con **egestión**:
+
+- **Excreción**: eliminar residuos que estaban **en la sangre**, producidos por
+  las células. La orina.
+- **Egestión**: expulsar lo que **nunca entró** al cuerpo, lo que no se absorbió.
+  Las heces.
+
+Las heces no son un residuo del metabolismo: son comida que no se aprovechó.
+:::
+
+### 4.1 Los riñones
+
+Son dos, tienen forma de judía y contienen alrededor de **un millón de nefronas**
+cada uno. La **nefrona** es la unidad que filtra, y trabaja en dos tiempos:
+
+1. **Filtración.** La sangre llega a presión a un ovillo de capilares y se filtra:
+   pasa agua, sales, glucosa, aminoácidos y urea. Se filtra **de todo**, salvo
+   células y proteínas grandes.
+2. **Reabsorción.** A lo largo del tubo, el cuerpo **recupera** lo que le
+   interesa: casi toda el agua, la glucosa entera, las sales que necesita. Lo que
+   no se reabsorbe forma la orina.
+
+Los números son espectaculares: los riñones filtran del orden de **180 litros al
+día** y producen alrededor de **1,5 litros** de orina. Es decir, **reabsorben más
+del 99 %** de lo filtrado.
+
+Puede parecer un despilfarro filtrar tanto para recuperarlo casi todo. Pero es
+justo lo que da un control finísimo: el cuerpo puede ajustar con precisión cuánta
+agua y cuántas sales retiene, según lo que necesite en cada momento.
+
+### 4.2 El resto del aparato
+
+$$\text{riñones} \rightarrow \text{uréteres} \rightarrow \text{vejiga}
+\rightarrow \text{uretra}$$
+
+Y hay más órganos que excretan, aunque no los llamemos aparato excretor:
+
+| Órgano | Qué elimina |
+|---|---|
+| **Pulmones** | CO₂ y vapor de agua |
+| **Piel** | Agua y sales por el sudor |
+| **Hígado** | Transforma sustancias tóxicas para que el riñón pueda eliminarlas |
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: la respiración celular produce CO₂ y agua. Del apartado 3: la
+sangre lo recoge. ¿Por qué el CO₂ se elimina por los pulmones y la urea por los
+riñones, si los dos son residuos que van en la sangre?
+:::
+
+### Ejercicios
+
+1. ● ¿Cuál es la unidad funcional del riñón?
+2. ● Ordena: uretra, riñones, vejiga, uréteres.
+3. ●● Explica las dos fases de la formación de la orina.
+4. ●● ¿Por qué el cuerpo filtra 180 litros para producir solo 1,5?
+5. ●●● Si en la orina de alguien aparece glucosa, ¿qué está fallando? Piensa en la fase de reabsorción.
+
+## 5. Los cuatro aparatos, un solo trabajo
+
+Ya puedes cerrar el circuito completo del bocadillo del tema anterior:
+
+1. El **digestivo** descompone y absorbe: la glucosa pasa a la sangre.
+2. El **respiratorio** mete oxígeno en la sangre en los alvéolos.
+3. El **circulatorio** lleva glucosa y oxígeno hasta cada célula por los
+   capilares.
+4. Cada **célula** hace la respiración celular y obtiene energía.
+5. El **circulatorio** recoge los residuos: CO₂ y urea.
+6. El **respiratorio** expulsa el CO₂; el **excretor**, la urea.
+
+Los cuatro aparatos son cuatro tramos de **un mismo recorrido**. Ninguno tiene
+sentido por separado, y por eso el currículo los agrupa bajo una sola función:
+la nutrición.
+
+### Ejercicios
+
+1. ● ¿Qué aparato lleva la glucosa desde el intestino hasta las células?
+2. ●● Explica el camino completo del oxígeno desde el aire hasta una célula del pie.
+3. ●● Explica el camino completo del CO₂ desde una célula hasta el exterior.
+4. ●●● Alguien tiene los riñones dañados. ¿Por qué eso afecta al conjunto del organismo y no solo a la orina?
+
+## Resumen visual
+
+**Respiratorio**
+
+Nariz → faringe → laringe → tráquea → bronquios → bronquiolos → **alvéolos**
+(unos 300 millones, ~70 m²)
+
+| Ventilación pulmonar | Respiración celular |
+|---|---|
+| Meter y sacar aire, en los pulmones | Obtener energía, en las mitocondrias |
+
+**Circulatorio**
+
+| Arterias | Venas | Capilares |
+|---|---|---|
+| **Salen** del corazón | **Vuelven** al corazón | Pared de una célula: intercambio |
+
+$$\text{VD} \rightarrow \text{art. pulmonar} \rightarrow \text{pulmones}
+\rightarrow \text{v. pulmonares} \rightarrow \text{AI}\ \text{(menor)}$$
+$$\text{VI} \rightarrow \text{aorta} \rightarrow \text{cuerpo}
+\rightarrow \text{v. cavas} \rightarrow \text{AD}\ \text{(mayor)}$$
+
+**Las dos excepciones que hay que saber**
+
+Arteria pulmonar: arteria **sin** oxígeno · Venas pulmonares: venas **con**
+oxígeno
+
+**Excretor**
+
+Filtración (180 L/día) → reabsorción (más del 99 %) → orina (1,5 L/día)
+
+| Excreción | Egestión |
+|---|---|
+| Residuos que estaban en la sangre | Lo que nunca se absorbió |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Alvéolos y vellosidades resuelven el mismo problema: conseguir muchísima superficie en poco sitio.
+2. Ventilar no es respirar: la respiración celular ocurre en las mitocondrias y no para nunca.
+3. Arteria significa que sale del corazón, no que lleve oxígeno.
+4. La arteria pulmonar lleva sangre sin oxígeno y las venas pulmonares la llevan con él.
+5. El riñón filtra 180 litros y reabsorbe el 99 %, y ese aparente despilfarro es lo que permite el control fino.
+:::
+
+## Autoevaluación
+
+1. Ordena el recorrido del aire y di dónde ocurre el intercambio gaseoso.
+2. Explica la diferencia entre ventilación pulmonar y respiración celular.
+3. **Verdadero o falso, justificando:** «Los pulmones se hinchan y por eso entra el aire».
+4. Escribe la reacción de la respiración celular indicando qué entra y qué sale.
+5. Nombra las cuatro cavidades del corazón y explica para qué sirven las válvulas.
+6. Describe la circulación menor y la mayor, nombrando los vasos.
+7. **Encuentra el error.** Un alumno escribe: «Las arterias llevan siempre sangre rica en oxígeno». Corrígelo con dos ejemplos.
+8. Nombra los componentes de la sangre y la función de cada uno.
+9. Explica las dos fases de la formación de la orina y por qué se reabsorbe tanto.
+10. Explica la diferencia entre excreción y egestión con un ejemplo de cada una.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Fosas nasales → faringe → laringe → tráquea → bronquios → bronquiolos → **alvéolos**. El intercambio ocurre **solo en los alvéolos**.
+
+2. La **ventilación** es el movimiento de aire dentro y fuera de los pulmones. La **respiración celular** es el proceso por el que cada célula obtiene energía combinando glucosa y oxígeno, y ocurre en las mitocondrias.
+
+3. **Falso.** Primero el diafragma baja y aumenta el volumen del tórax, con lo que la presión interior disminuye; entonces el aire entra empujado por la presión atmosférica. Los pulmones se expanden porque entra el aire, no al revés: no tienen músculo propio.
+
+4. Glucosa + oxígeno → dióxido de carbono + agua + **energía**.
+
+5. Aurícula derecha, aurícula izquierda, ventrículo derecho y ventrículo izquierdo. Las **válvulas** impiden que la sangre retroceda, garantizando que circule en un solo sentido.
+
+6. **Menor**: ventrículo derecho → arteria pulmonar → pulmones → venas pulmonares → aurícula izquierda; sirve para oxigenar la sangre. **Mayor**: ventrículo izquierdo → arteria aorta → todo el cuerpo → venas cavas → aurícula derecha; reparte oxígeno y nutrientes y recoge residuos.
+
+7. Arteria significa que **sale del corazón**, no que lleve oxígeno. Dos contraejemplos: la **arteria pulmonar** lleva sangre **sin** oxígeno hacia los pulmones, y las **venas pulmonares** llevan sangre **con** oxígeno hacia el corazón.
+
+8. **Plasma**: transporta nutrientes, hormonas y residuos. **Glóbulos rojos**: transportan oxígeno mediante la hemoglobina. **Glóbulos blancos**: defensa. **Plaquetas**: coagulación.
+
+9. **Filtración**: la sangre llega a presión al ovillo de capilares de la nefrona y pasa agua, sales, glucosa, aminoácidos y urea. **Reabsorción**: el cuerpo recupera casi toda el agua, toda la glucosa y las sales que necesita. Se reabsorbe tanto porque filtrar todo y recuperar selectivamente permite ajustar con enorme precisión cuánta agua y cuántas sales conserva el organismo.
+
+10. La **excreción** elimina residuos producidos por las células y que viajaban en la sangre, como la urea en la orina. La **egestión** expulsa lo que nunca llegó a absorberse ni entró en la sangre, como las heces.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Recorrido del aire y alvéolos | | | |
+| Distinguir ventilación de respiración celular | | | |
+| Explicar la doble circulación | | | |
+| Localizar la sangre oxigenada | | | |
+| Componentes de la sangre | | | |
+| Formación de la orina | | | |
+:::
+
+## Para ampliar
+
+- **Fundación Española del Corazón** — Material divulgativo con base médica sobre cómo funciona el corazón y qué lo daña. <https://fundaciondelcorazon.com/>
+- **Organización Nacional de Trasplantes (ONT)** — Datos y explicaciones sobre donación y trasplante en España, que se retoma en el tema 10. <https://www.ont.es/>

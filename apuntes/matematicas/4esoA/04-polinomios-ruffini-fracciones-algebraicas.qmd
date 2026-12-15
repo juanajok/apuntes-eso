@@ -1,0 +1,366 @@
+---
+title: "Polinomios: Ruffini, teorema del resto y fracciones algebraicas"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 4
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Patrones, pautas y regularidades: observación, generalización y término
+  general en casos sencillos. Continuación y profundización en el cálculo
+  con polinomios. División de polinomios. Regla de Ruffini. Teorema del
+  resto. Factorización de polinomios y aplicación de la misma a la
+  simplificación de fracciones algebraicas y operaciones sencillas como la
+  suma.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada estudiando patrones, propiedades y relaciones."
+    donde: "Apartado 1: probar candidatos a raíz con Ruffini y confirmar la factorización completa es formular y comprobar una conjetura sobre los factores de un polinomio. Apartado 5: observar una secuencia numérica y conjeturar su término general es la misma habilidad aplicada a patrones."
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    donde: "Apartados 2 y 4: factorizar para simplificar, y multiplicar o dividir fracciones algebraicas, son las herramientas de cálculo centrales del tema."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 3: dejar el denominador factorizado en el resultado de una suma, en vez de desarrollarlo, es una forma de representación que muestra directamente para qué valores la fracción no está definida."
+objetivos:
+  - "Aplicar Ruffini y el teorema del resto para factorizar completamente un polinomio"
+  - "Simplificar una fracción algebraica factorizando numerador y denominador y cancelando factores comunes"
+  - "Sumar y restar fracciones algebraicas hallando un denominador común mediante factorización"
+  - "Multiplicar y dividir fracciones algebraicas"
+  - "Observar el patrón de una secuencia numérica sencilla y expresarlo mediante su término general"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/03_Polinomios4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de polinomios y fracciones algebraicas en 4º ESO A. Se comprobó que la división de polinomios, la regla de Ruffini, el teorema del resto y la factorización completa ya se cubrieron en 3º de ESO (tema 6), por lo que el apartado 1 de este apunte es solo un repaso breve con un ejemplo nuevo, y el resto del tema se centra en el contenido genuinamente nuevo: simplificar, sumar, restar, multiplicar y dividir fracciones algebraicas usando la factorización de polinomios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: decreto65-2022
+    documento: "BOCM-20220726-2.PDF, anexo II, Matemáticas A, 4º ESO, bloque D.1"
+    autoria: "Comunidad de Madrid (texto legal)"
+    uso: "el apartado 5 (patrones y término general) cubre el bloque D.1 del Decreto 65/2022, que no tenía tema asignado en ningún tema de 4º ESO A. No procede de Marea Verde ni de ninguna otra fuente didáctica externa: contenido, ejemplos y actividades de elaboración propia a partir directamente del texto del decreto (secuencias aritméticas sencillas, término general $a_n=an+b$)."
+trazabilidad:
+  - objetivo: "Aplicar Ruffini y el teorema del resto para factorizar completamente un polinomio"
+    actividades: "Apartado 1 (Repaso: Ruffini y factorización), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Simplificar una fracción algebraica factorizando numerador y denominador y cancelando factores comunes"
+    actividades: "Apartado 2 (Simplificar fracciones algebraicas), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Sumar y restar fracciones algebraicas hallando un denominador común mediante factorización"
+    actividades: "Apartado 3 (Suma y resta de fracciones algebraicas), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Multiplicar y dividir fracciones algebraicas"
+    actividades: "Apartado 4 (Multiplicación y división de fracciones algebraicas), ejemplo resuelto y ejercicios"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Observar el patrón de una secuencia numérica sencilla y expresarlo mediante su término general"
+    actividades: "Apartado 5 (Patrones y término general), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, comprobaciones numéricas explícitas sustituyendo un valor concreto y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "Cada ejemplo resuelto se comprueba sustituyendo un valor numérico concreto en la expresión original y en la simplificada, dando una forma sencilla de verificar el resultado sin depender solo de la manipulación simbólica."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 11 |
+| **Se da por sabido** | División de polinomios, regla de Ruffini, teorema del resto, factorización completa (tema 6, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Factorizar** completamente un polinomio con Ruffini.
+2. **Simplificar** una fracción algebraica.
+3. **Sumar y restar** fracciones algebraicas.
+4. **Multiplicar y dividir** fracciones algebraicas.
+5. **Observar** el patrón de una secuencia numérica y **expresarlo** con su término general.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 6 (3º ESO): factoriza $x^2-x-6$.
+2. Del tema 6 (3º ESO): calcula el resto de dividir $P(x)=x^2-4$ entre $x-2$ evaluando $P(2)$.
+3. Simplifica la fracción numérica $\frac{12}{18}$ dividiendo numerador y denominador entre su factor común.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x^2-x-6=(x-3)(x+2)$.
+2. $P(2)=4-4=0$: el resto es 0, y $x=2$ es raíz.
+3. $\frac{12}{18}=\frac{12:6}{18:6}=\frac{2}{3}$.
+
+La tercera respuesta contiene la idea de todo el tema: simplificar una
+fracción algebraica es lo mismo que simplificar una fracción numérica,
+pero cancelando factores que son polinomios en vez de números.
+:::
+
+## Fracciones que no son de números
+
+$\frac{12}{18}$ se simplifica dividiendo por el factor común 6. La
+fracción $\frac{x^2-4}{x^2+x-2}$ se simplifica exactamente igual, solo que
+el "6" ahora es un polinomio, y hay que factorizar antes de poder verlo.
+Este tema retoma la factorización del curso pasado para operar con estas
+**fracciones algebraicas**.
+
+## 1. Repaso: Ruffini y factorización completa
+
+Para factorizar completamente un polinomio: se saca factor común si lo
+hay, se comprueba si es una igualdad notable, y si no, se buscan raíces
+enteras (divisores del término independiente) aplicando Ruffini,
+repitiendo el proceso con el cociente.
+
+### Ejemplo resuelto
+
+*Factoriza completamente $P(x)=x^3-7x-6$.*
+
+Pruebo $x=-1$: $P(-1)=-1+7-6=0$. Es raíz. Ruffini con $a=-1$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & 0 & -7 & -6 \\
+-1 & & -1 & 1 & 6 \\
+\hline
+ & 1 & -1 & -6 & 0
+\end{array}
+$$
+
+Cociente: $x^2-x-6=(x-3)(x+2)$. Factorización completa:
+
+$$P(x) = (x+1)(x-3)(x+2)$$
+
+### Ejercicios
+
+1. ● Factoriza completamente $P(x)=x^3-2x^2-x+2$ (prueba si $x=1$ es raíz).
+2. ● Factoriza $P(x)=x^3-4x$ (factor común).
+3. ●● Factoriza completamente $P(x)=x^3+x^2-4x-4$ (prueba si $x=-1$ es raíz).
+4. ●●● Factoriza completamente $P(x)=x^4-5x^2+4$ (pista: es bicuadrada; sustituye $t=x^2$).
+
+## 2. Simplificar fracciones algebraicas
+
+Para simplificar una fracción algebraica, se factorizan completamente el
+numerador y el denominador, y se cancelan los factores que se repiten en
+ambos.
+
+### Ejemplo resuelto
+
+*Simplifica $\dfrac{x^2-4}{x^2+x-2}$.*
+
+$$x^2-4 = (x-2)(x+2) \qquad\qquad x^2+x-2 = (x+2)(x-1)$$
+
+$$\frac{x^2-4}{x^2+x-2} = \frac{(x-2)\cancel{(x+2)}}{\cancel{(x+2)}(x-1)} = \frac{x-2}{x-1}$$
+
+Compruebo con $x=3$: original $\frac{9-4}{9+3-2}=\frac{5}{10}=0{,}5$;
+simplificada $\frac{3-2}{3-1}=\frac{1}{2}=0{,}5$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Cancelar términos sueltos en vez de factores completos. En
+$\dfrac{x^2-4}{x^2+x-2}$ no se puede tachar el $x^2$ de arriba con el $x^2$
+de abajo: solo se cancelan factores que multiplican a toda la expresión,
+y para verlos hay que factorizar primero.
+:::
+
+### Ejercicios
+
+1. ● Simplifica $\dfrac{x^2-9}{x^2+5x+6}$.
+2. ● Simplifica $\dfrac{x^2-x}{x^2-1}$.
+3. ●● Simplifica $\dfrac{x^3-x}{x^2+x}$.
+4. ●●● Simplifica $\dfrac{x^2-5x+6}{x^2-4}$ e indica un valor de $x$ para el que la fracción original no esté definida, pero la simplificada sí.
+
+## 3. Suma y resta de fracciones algebraicas
+
+Igual que con fracciones numéricas, para sumar o restar hace falta un
+denominador común. Se factoriza cada denominador para encontrar el
+denominador común más sencillo, y se deja factorizado en el resultado.
+
+### Ejemplo resuelto
+
+*Suma $\dfrac{1}{x^2+x}+\dfrac{2}{x^2-1}$.*
+
+$$x^2+x = x(x+1) \qquad\qquad x^2-1 = (x-1)(x+1)$$
+
+Denominador común: $x(x+1)(x-1)$.
+
+$$\frac{1}{x(x+1)}+\frac{2}{(x-1)(x+1)} = \frac{x-1}{x(x+1)(x-1)}+\frac{2x}{x(x+1)(x-1)} = \frac{3x-1}{x(x+1)(x-1)}$$
+
+Compruebo con $x=2$: original $\frac{1}{4+2}+\frac{2}{4-1}=\frac{1}{6}+\frac{2}{3}=\frac{5}{6}$;
+resultado $\frac{3\cdot2-1}{2\cdot3\cdot1}=\frac{5}{6}$. ✓
+
+### Ejercicios
+
+1. ● Suma $\dfrac{1}{x}+\dfrac{1}{x+1}$.
+2. ● Resta $\dfrac{2}{x-1}-\dfrac{1}{x+1}$.
+3. ●● Suma $\dfrac{1}{x^2-x}+\dfrac{1}{x^2-1}$ (factoriza antes ambos denominadores).
+4. ●●● Explica por qué, al sumar fracciones algebraicas, conviene dejar el denominador factorizado en el resultado en vez de desarrollarlo.
+
+### Ejemplo a medias
+
+*Resta $\dfrac{3}{x}-\dfrac{1}{x+2}$.*
+
+Denominador común: $x(x+\underline{\phantom{2}})$.
+
+$$\frac{3(x+2)-1\cdot\underline{\phantom{x}}}{x(x+2)} = \frac{3x+6-\underline{\phantom{x}}}{x(x+2)} = \frac{\underline{\phantom{2x+6}}}{x(x+2)}$$
+
+## 4. Multiplicación y división de fracciones algebraicas
+
+Para multiplicar, se multiplican numeradores y denominadores; para
+dividir, se multiplica por la fracción inversa. Conviene factorizar antes
+de multiplicar, para poder simplificar directamente.
+
+### Ejemplo resuelto
+
+*Multiplica $\dfrac{x+2}{x-1}\cdot\dfrac{x^2-1}{x^2-4}$.*
+
+$$x^2-1=(x-1)(x+1) \qquad\qquad x^2-4=(x-2)(x+2)$$
+
+$$\frac{x+2}{x-1}\cdot\frac{(x-1)(x+1)}{(x-2)(x+2)} = \frac{x+1}{x-2}$$
+
+Compruebo con $x=3$: original $\frac{5}{2}\cdot\frac{8}{5}=4$; simplificado
+$\frac{4}{1}=4$. ✓
+
+### Ejercicios
+
+1. ● Multiplica $\dfrac{x}{x+1}\cdot\dfrac{x+1}{x-2}$ y simplifica.
+2. ● Divide $\dfrac{x-3}{x}:\dfrac{x-3}{2x}$ y simplifica.
+3. ●● Multiplica $\dfrac{x^2-4}{x}\cdot\dfrac{x}{x-2}$ y simplifica.
+4. ●●● Divide $\dfrac{x^2-1}{x^2-x}:\dfrac{x+1}{x}$ y simplifica.
+
+## 5. Patrones y término general
+
+Factorizar y operar con polinomios son herramientas. Este apartado cambia
+de pregunta: dada una secuencia de números que sigue una pauta, ¿cómo se
+escribe una fórmula —el **término general**— que la genere entera, sin
+tener que listar los términos uno a uno?
+
+Para encontrarlo, se observa cómo cambia cada término respecto al
+anterior y se generaliza esa regla usando $n$ para representar "la
+posición que ocupa el término".
+
+### Ejemplo resuelto
+
+*Encuentra el término general de la secuencia $3, 7, 11, 15, 19, \ldots$*
+
+Primero se observa el patrón: cada término es el anterior más 4. Es una
+secuencia que **crece siempre lo mismo**, así que su término general será
+de la forma $an+b$.
+
+- El coeficiente $a$ es lo que crece cada vez: $a=4$.
+- Para hallar $b$, se sustituye $n=1$ (el primer término, que vale 3):
+  $4\cdot1+b=3 \Rightarrow b=-1$.
+
+$$a_n = 4n-1$$
+
+Se comprueba con $n=1,2,3$: $4\cdot1-1=3$; $4\cdot2-1=7$;
+$4\cdot3-1=11$. ✓ Coincide con la secuencia de partida.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Quedarse en "observar" el patrón sin llegar a generalizarlo. Decir "cada
+término es el anterior más 4" describe la secuencia, pero no permite
+calcular directamente el término 100 sin sumar 4 noventa y nueve veces. El
+término general $a_n=4n-1$ sí lo permite: $a_{100}=4\cdot100-1=399$.
+:::
+
+### Ejercicios
+
+1. ● Observa el patrón de $5, 8, 11, 14, \ldots$ y da su término general.
+2. ● Observa el patrón de $2, 4, 6, 8, \ldots$ y da su término general.
+3. ●● Halla el término general de $10, 7, 4, 1, \ldots$ (el patrón también
+   puede decrecer).
+4. ●●● Con el término general que hayas hallado en el ejercicio 1, calcula
+   directamente el término que ocupa la posición 50, sin escribir los 50
+   términos.
+
+### Ejemplo a medias
+
+*Encuentra el término general de $6, 10, 14, 18, \ldots$*
+
+Cada término es el anterior más $\underline{\phantom{4}}$, así que
+$a = \underline{\phantom{4}}$.
+
+Sustituyendo $n=1$ (el término vale 6): $\underline{\phantom{4}}\cdot1+b=6
+\Rightarrow b=\underline{\phantom{2}}$.
+
+$$a_n = \underline{\phantom{4n+2}}$$
+
+## Resumen visual
+
+**Factorizar**: factor común → igualdad notable → raíces enteras con Ruffini.
+
+**Simplificar**: factorizar numerador y denominador, cancelar factores comunes.
+
+**Sumar/restar**: factorizar denominadores, hallar el denominador común, dejarlo factorizado.
+
+**Multiplicar/dividir**: multiplicar (o invertir y multiplicar), factorizando antes para simplificar.
+
+**Término general**: observar cuánto cambia cada término ($a$) y ajustar con el primer término para hallar $b$ en $a_n=an+b$.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Factorizar completamente sigue siendo: factor común, igualdad notable, raíces con Ruffini.
+2. Simplificar una fracción algebraica es cancelar los factores que se repiten en numerador y denominador, tras factorizar ambos.
+3. Para sumar o restar hace falta un denominador común factorizado; para multiplicar o dividir, se multiplica (o se invierte y se multiplica).
+4. Siempre conviene factorizar antes de operar: simplifica el cálculo y deja ver para qué valores la fracción no está definida.
+5. El término general de un patrón que crece siempre lo mismo es $a_n=an+b$, con $a$ el incremento constante.
+:::
+
+## Autoevaluación
+
+1. Factoriza completamente $P(x)=x^3-3x^2-x+3$ (prueba si $x=1$ es raíz).
+2. Simplifica $\dfrac{x^2-1}{x^2+2x+1}$.
+3. Simplifica $\dfrac{x^2+3x}{x^2-9}$.
+4. Suma $\dfrac{1}{x-1}+\dfrac{1}{x+1}$.
+5. Resta $\dfrac{2}{x}-\dfrac{1}{x-2}$.
+6. Multiplica $\dfrac{x-2}{x}\cdot\dfrac{x^2}{x^2-4}$ y simplifica.
+7. Divide $\dfrac{x+1}{x-1}:\dfrac{x+1}{2x-2}$ y simplifica.
+8. **Verdadero o falso, justificando:** «En $\frac{x^2-4}{x^2}$ se puede cancelar el $x^2$ de arriba con el de abajo, dejando $\frac{-4}{1}$».
+9. **Encuentra el error.** Un alumno simplifica $\dfrac{x+3}{x}$ como $3$, cancelando la $x$. ¿Por qué no es correcto?
+10. Explica con tus palabras por qué hay que factorizar antes de sumar dos fracciones algebraicas, igual que hay que hacerlo con fracciones numéricas.
+11. Halla el término general de la secuencia $4, 9, 14, 19, \ldots$
+12. Con el término general del ejercicio anterior, calcula directamente el término que ocupa la posición 20.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $P(1)=1-3-1+3=0$, raíz. Ruffini: cociente $x^2-2x-3=(x-3)(x+1)$. Factorización completa: $(x-1)(x-3)(x+1)$.
+
+2. $\dfrac{x^2-1}{x^2+2x+1}=\dfrac{(x-1)(x+1)}{(x+1)^2}=\dfrac{x-1}{x+1}$.
+
+3. $\dfrac{x^2+3x}{x^2-9}=\dfrac{x(x+3)}{(x-3)(x+3)}=\dfrac{x}{x-3}$.
+
+4. $\dfrac{(x+1)+(x-1)}{(x-1)(x+1)}=\dfrac{2x}{(x-1)(x+1)}$.
+
+5. $\dfrac{2(x-2)-x}{x(x-2)}=\dfrac{x-4}{x(x-2)}$.
+
+6. $\dfrac{(x-2)\cdot x^2}{x\cdot(x-2)(x+2)}=\dfrac{x}{x+2}$.
+
+7. $\dfrac{x+1}{x-1}\cdot\dfrac{2x-2}{x+1}=\dfrac{2(x-1)}{x-1}=2$.
+
+8. **Falso.** No se puede cancelar un término sumado; solo se cancelan factores completos que multiplican a toda la expresión, y en $x^2-4$ el $x^2$ no es un factor de todo el numerador, es un término de una resta.
+
+9. Porque $x$ no es un factor de todo el numerador $x+3$ (es un término de una suma): no se puede cancelar. La fracción $\dfrac{x+3}{x}$ ya está simplificada al máximo.
+
+10. Porque una fracción algebraica representa un cociente, igual que una fracción numérica, y la única forma de sumar cocientes con distinto denominador (numérico o algebraico) es expresarlos primero con el mismo denominador.
+
+11. Cada término es el anterior más 5, así que $a=5$. Con $n=1$: $5\cdot1+b=4 \Rightarrow b=-1$. Término general: $a_n=5n-1$.
+
+12. $a_{20}=5\cdot20-1=99$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Factorizar completamente con Ruffini | | | |
+| Simplificar fracciones algebraicas | | | |
+| Sumar y restar fracciones algebraicas | | | |
+| Multiplicar y dividir fracciones algebraicas | | | |
+| Hallar el término general de un patrón sencillo | | | |
+:::
+
+## Para ampliar
+
+- **Fracciones algebraicas — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra CAS Calculadora** — Para comprobar simplificaciones y operaciones con fracciones algebraicas simbólicamente. <https://www.geogebra.org/cas>

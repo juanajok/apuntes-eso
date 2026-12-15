@@ -1,0 +1,343 @@
+---
+title: "Límites, el número e y derivación aproximada"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 14
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Patrones, pautas y regularidades: observación, generalización y término
+  general en casos sencillos. Introducción intuitiva al concepto de límite.
+  El número irracional e. Aproximación a la derivación de funciones
+  mediante la tasa de variación media en intervalos cada vez más pequeños.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+    donde: "Apartado 1: investigar, probando valores de $x$ cada vez más próximos a un punto, a qué valor se acerca una función, y comprobar la conjetura factorizando cuando la sustitución directa da una indeterminación."
+  - codigo: "5.2"
+    texto: "Analizar y poner en práctica conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 2: conectar el número $e$, definido como un límite, con las potencias y las funciones exponenciales ya estudiadas (temas 2 y 13 de este curso)."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 3: usar una tabla de valores con la calculadora, con $h$ cada vez más pequeño, para aproximar la derivada de una función en un punto."
+objetivos:
+  - "Observar el patrón de una secuencia numérica sencilla y expresarlo mediante su término general"
+  - "Calcular el límite de una función sencilla cuando $x$ tiende a un valor, resolviendo indeterminaciones del tipo $0/0$ por factorización"
+  - "Reconocer el número $e$ como el límite de $\\left(1+\\frac{1}{n}\\right)^n$ cuando $n$ tiende a infinito, y relacionarlo con fenómenos de crecimiento"
+  - "Aproximar la derivada de una función en un punto calculando la tasa de variación media en intervalos cada vez más pequeños"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/13_Derivadas_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la tasa de variación media e instantánea (apartados 1.1 y 1.2 de la fuente) en 4º ESO B. La fuente desarrolla a continuación un curso completo de cálculo de derivadas (derivada de la potencial, la suma, el producto, el cociente, la regla de la cadena, apartados 2.1 a 2.6), que excede claramente el alcance del currículo LOMLOE para 4º de ESO (contenido D.5, que solo pide una «aproximación» a la derivación); por eso este apunte se limita a la aproximación mediante tasas de variación media en intervalos decrecientes, sin introducir ninguna regla de derivación formal. Contenido, ejemplos y actividades de este apunte son de elaboración propia, con valores numéricos distintos a los de la fuente."
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/12_Exponencial_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance del número $e$ (apartado 1.3 de la fuente) en 4º ESO B, definido allí como el límite de $(1+1/n)^n$ cuando $n$ tiende a infinito. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: decreto65-2022
+    documento: "BOCM-20220726-2.PDF, anexo II, Matemáticas B, 4º ESO, bloque D.1"
+    autoria: "Comunidad de Madrid (texto legal)"
+    uso: "el apartado 1 (patrones y término general) cubre el bloque D.1 del Decreto 65/2022, que no tenía tema asignado en ningún tema de 4º ESO B; se sitúa aquí porque conceptualmente es el paso previo a los límites de sucesiones (el número $e$ del apartado 3 es precisamente el límite de una secuencia). No procede de Marea Verde ni de ninguna otra fuente didáctica externa: contenido, ejemplos y actividades de elaboración propia a partir directamente del texto del decreto."
+trazabilidad:
+  - objetivo: "Observar el patrón de una secuencia numérica sencilla y expresarlo mediante su término general"
+    actividades: "Apartado 1 (Patrones y término general), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Calcular el límite de una función sencilla cuando $x$ tiende a un valor, resolviendo indeterminaciones del tipo $0/0$ por factorización"
+    actividades: "Apartado 1 (Límite de una función en un punto), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Reconocer el número $e$ como el límite de $\\left(1+\\frac{1}{n}\\right)^n$ cuando $n$ tiende a infinito, y relacionarlo con fenómenos de crecimiento"
+    actividades: "Apartado 2 (El número e), ejemplo resuelto y ejercicios"
+    criterio: "5.2"
+  - objetivo: "Aproximar la derivada de una función en un punto calculando la tasa de variación media en intervalos cada vez más pequeños"
+    actividades: "Apartado 3 (Derivación aproximada), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+dua:
+  representacion: "Los apartados 2 y 3 usan el mismo formato de tabla (valores que se acercan cada vez más a un resultado), para que la idea de límite se reconozca como un patrón repetido en dos contextos distintos: el número $e$ y la derivada."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 2 menciona explícitamente fenómenos reales (interés bancario, crecimiento de poblaciones) donde aparece el número $e$, para anclar un concepto abstracto a situaciones tangibles."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra (funciones) |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Tasa de variación media (tema 12 de este curso); funciones exponenciales (tema 13 de este curso); factorización de la diferencia de cuadrados |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Observar** el patrón de una secuencia numérica y **expresarlo** con su término general.
+2. **Calcular** el límite de una función sencilla en un punto.
+3. **Reconocer** el número $e$ como un límite.
+4. **Aproximar** la derivada de una función en un punto.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula la TVM de $f(x)=x^2$ entre $x=1$ y $x=3$ (tema 12 de este curso).
+2. Factoriza $x^2-9$ (diferencia de cuadrados).
+3. Calcula $f(5)$ si $f(x)=x^2-4$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $f(1)=1$, $f(3)=9$. $\text{TVM}=\dfrac{9-1}{3-1}=\dfrac{8}{2}=4$.
+2. $x^2-9=(x-3)(x+3)$.
+3. $f(5)=5^2-4=25-4=21$.
+
+La factorización de la diferencia de cuadrados va a ser la herramienta
+clave del primer apartado de este tema.
+:::
+
+## Acercarse sin llegar
+
+¿Qué le pasa a una función cuando $x$ se acerca mucho a un valor, sin
+llegar a alcanzarlo del todo? Esa pregunta —el concepto de **límite**—
+es la base de dos ideas que verás en este tema: el número $e$ y la
+derivada, ambos definidos como el resultado de un proceso que se
+aproxima cada vez más a un valor, sin necesariamente llegar a él.
+
+Antes de llegar ahí, un paso previo: encontrar la fórmula que genera una
+secuencia de números que sigue un patrón. Es la misma idea de fondo —una
+regla que se repite— aplicada a algo mucho más sencillo.
+
+## 1. Patrones y término general
+
+Dada una secuencia de números que sigue una pauta, el **término
+general** es una fórmula que genera cualquier término sin tener que
+listarlos uno a uno. Para hallarlo, se observa cuánto cambia cada
+término respecto al anterior y se generaliza esa regla usando $n$ para
+representar la posición del término.
+
+### Ejemplo resuelto
+
+*Encuentra el término general de la secuencia $5, 9, 13, 17, 21, \ldots$*
+
+Cada término es el anterior más 4: el patrón **crece siempre lo
+mismo**, así que su término general es de la forma $a_n=an+b$.
+
+- Lo que crece cada vez es el coeficiente: $a=4$.
+- Sustituyendo $n=1$ (el primer término, que vale 5):
+  $4\cdot1+b=5 \Rightarrow b=1$.
+
+$$a_n = 4n+1$$
+
+Compruebo con $n=1,2,3$: $4\cdot1+1=5$; $4\cdot2+1=9$; $4\cdot3+1=13$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Quedarse en describir el patrón ("cada vez suma 4") sin generalizarlo a
+una fórmula. Describir la regla no permite calcular directamente, por
+ejemplo, el término 200; el término general $a_n=4n+1$ sí:
+$a_{200}=4\cdot200+1=801$.
+:::
+
+### Ejercicios
+
+1. ● Observa el patrón de $2, 6, 10, 14, \ldots$ y da su término general.
+2. ● Observa el patrón de $7, 10, 13, 16, \ldots$ y da su término general.
+3. ●● Halla el término general de $20, 17, 14, 11, \ldots$ (el patrón
+   también puede decrecer).
+4. ●●● Con el término general del ejercicio 2, calcula directamente el
+   término que ocupa la posición 100, sin escribir los 100 términos.
+
+### Ejemplo a medias
+
+*Encuentra el término general de $8, 11, 14, 17, \ldots$*
+
+Cada término es el anterior más $\underline{\phantom{3}}$, así que
+$a=\underline{\phantom{3}}$.
+
+Sustituyendo $n=1$ (el término vale 8): $\underline{\phantom{3}}\cdot1+b=8
+\Rightarrow b=\underline{\phantom{5}}$.
+
+$$a_n = \underline{\phantom{3n+5}}$$
+
+## 2. Límite de una función en un punto
+
+::: {.callout-note title="Vocabulario"}
+El **límite** de $f(x)$ cuando $x$ tiende a $a$, escrito
+$\lim_{x\to a}f(x)$, es el valor al que se acerca $f(x)$ cuando $x$ se
+acerca a $a$. Si la función está bien definida en $a$, el límite se
+calcula por **sustitución directa**. Si al sustituir se obtiene
+$\dfrac{0}{0}$ (una **indeterminación**), hay que transformar la
+expresión —normalmente factorizando y simplificando— antes de calcular
+el límite.
+:::
+
+### Ejemplo resuelto
+
+*Calcula $\lim_{x\to3}(2x+1)$ y $\lim_{x\to2}\dfrac{x^2-4}{x-2}$.*
+
+El primero se calcula por sustitución directa:
+
+$$\lim_{x\to3}(2x+1)=2\cdot3+1=7$$
+
+En el segundo, sustituir $x=2$ da $\dfrac{4-4}{2-2}=\dfrac{0}{0}$: una
+indeterminación. Factorizo el numerador (diferencia de cuadrados) y
+simplifico:
+
+$$\frac{x^2-4}{x-2}=\frac{(x-2)(x+2)}{x-2}=x+2 \quad (\text{para } x\neq2)$$
+
+$$\lim_{x\to2}\frac{x^2-4}{x-2}=\lim_{x\to2}(x+2)=2+2=4$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Interpretar $\dfrac{0}{0}$ como si fuera igual a $0$. $\dfrac{0}{0}$ no
+es un número: es una indeterminación que señala que hace falta
+transformar la expresión antes de poder calcular el verdadero valor
+del límite.
+:::
+
+### Ejercicios
+
+1. ● Calcula $\lim_{x\to5}(3x-4)$ (sustitución directa).
+2. ● Calcula $\lim_{x\to0}(x^2+2x+1)$.
+3. ●● Calcula $\lim_{x\to3}\dfrac{x^2-9}{x-3}$ (factoriza antes de sustituir).
+4. ●●● Calcula $\lim_{x\to1}\dfrac{x^2-1}{x-1}$ y explica por qué no se puede sustituir directamente $x=1$ en la expresión original.
+
+### Ejemplo a medias
+
+*Calcula $\lim_{x\to4}\dfrac{x^2-16}{x-4}$.*
+
+$$\frac{x^2-16}{x-4}=\frac{(x-4)(x+\underline{\phantom{4}})}{x-4}=x+\underline{\phantom{4}}$$
+
+$$\lim_{x\to4}(x+4)=\underline{\phantom{8}}$$
+
+## 3. El número e
+
+::: {.callout-note title="Vocabulario"}
+El número $e$ se define como:
+
+$$e=\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n$$
+
+Es un número **irracional**: $e\approx2{,}71828...$. Aparece en
+fenómenos de crecimiento continuo: interés bancario, crecimiento de
+poblaciones, desintegración radiactiva.
+:::
+
+### Ejemplo resuelto
+
+*Completa la tabla de $\left(1+\dfrac{1}{n}\right)^n$ para $n=1,10,100,1\,000$ y observa cómo se acerca al número $e$.*
+
+| $n$ | $1$ | $10$ | $100$ | $1\,000$ |
+|---|---|---|---|---|
+| $\left(1+\dfrac{1}{n}\right)^n$ | $2$ | $2{,}5937$ | $2{,}7048$ | $2{,}7169$ |
+
+A medida que $n$ crece, los valores se acercan cada vez más a
+$e\approx2{,}71828$.
+
+### Ejercicios
+
+1. ● Calcula $\left(1+\dfrac{1}{2}\right)^2$ y compáralo con el valor de $e$.
+2. ● Calcula $\left(1+\dfrac{1}{5}\right)^5$.
+3. ●● Un banco, en un caso extremo, capitaliza el interés de forma continua: si depositas $1$ € al $100\%$ anual capitalizado continuamente, al cabo de un año tendrías aproximadamente $e$ euros. Explica con tus palabras qué representa cada parte de la fórmula $\left(1+\dfrac{1}{n}\right)^n$ en esta situación.
+4. ●●● Usa la calculadora para comprobar que $e^1\approx2{,}71828$ y que $e^0=1$.
+
+## 4. Derivación aproximada
+
+::: {.callout-note title="Vocabulario"}
+La **derivada** de una función en un punto $x=a$ es la TVM entre $a$ y
+$a+h$ cuando $h$ se hace cada vez más pequeño (tiende a $0$). Se
+**aproxima** calculando la TVM para valores de $h$ cada vez más
+próximos a $0$.
+:::
+
+### Ejemplo resuelto
+
+*Aproxima la derivada de $f(x)=x^2$ en $x=3$, calculando la TVM entre $x=3$ y $x=3+h$ para $h=1$, $h=0{,}1$ y $h=0{,}01$.*
+
+$$h=1:\ \text{TVM}=\frac{f(4)-f(3)}{1}=\frac{16-9}{1}=7$$
+
+$$h=0{,}1:\ \text{TVM}=\frac{f(3{,}1)-f(3)}{0{,}1}=\frac{9{,}61-9}{0{,}1}=6{,}1$$
+
+$$h=0{,}01:\ \text{TVM}=\frac{f(3{,}01)-f(3)}{0{,}01}=\frac{9{,}0601-9}{0{,}01}=6{,}01$$
+
+Los valores se acercan a $6$: la derivada de $f(x)=x^2$ en $x=3$ es,
+aproximadamente, $6$.
+
+### Ejercicios
+
+1. ● Calcula la TVM de $f(x)=x^2$ entre $x=2$ y $x=2+h$ para $h=0{,}1$.
+2. ● Calcula la TVM de $f(x)=x^2$ entre $x=2$ y $x=2+h$ para $h=0{,}01$, y compárala con el resultado anterior.
+3. ●● A partir de los dos ejercicios anteriores, ¿a qué valor crees que se aproxima la derivada de $f(x)=x^2$ en $x=2$?
+4. ●●● Aproxima la derivada de $f(x)=x^3$ en $x=1$, calculando la TVM entre $x=1$ y $x=1+h$ para $h=0{,}1$ y $h=0{,}01$.
+
+## Resumen visual
+
+**Término general**: observar cuánto cambia cada término ($a$) y ajustar con el primer término para hallar $b$ en $a_n=an+b$.
+
+**Límite**: $\lim_{x\to a}f(x)$ se calcula por sustitución directa, o factorizando y simplificando si aparece la indeterminación $0/0$.
+
+**Número $e$**: $e=\lim_{n\to\infty}\left(1+\dfrac{1}{n}\right)^n\approx2{,}71828$, ligado al crecimiento continuo.
+
+**Derivada aproximada**: TVM entre $a$ y $a+h$, con $h$ cada vez más próximo a $0$.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El término general de un patrón que crece siempre lo mismo es $a_n=an+b$, con $a$ el incremento constante.
+2. $\lim_{x\to a}f(x)$ es el valor al que se acerca $f(x)$ cuando $x$ se acerca a $a$; la indeterminación $0/0$ indica que hay que simplificar antes de calcularlo.
+3. $e=\lim_{n\to\infty}\left(1+\dfrac{1}{n}\right)^n\approx2{,}71828$, un número irracional ligado al crecimiento continuo.
+4. La derivada de una función en un punto es la TVM en un intervalo que tiende a $0$.
+5. Cuanto más pequeño es $h$, mejor es la aproximación de la TVM a la derivada.
+:::
+
+## Autoevaluación
+
+1. Halla el término general de la secuencia $3, 8, 13, 18, \ldots$
+2. Con el término general del ejercicio anterior, calcula directamente el término que ocupa la posición 30.
+3. Calcula $\lim_{x\to2}(4x-3)$.
+4. Calcula $\lim_{x\to5}\dfrac{x^2-25}{x-5}$.
+5. Explica qué significa una indeterminación del tipo $0/0$ al calcular un límite.
+6. Calcula $\left(1+\dfrac{1}{4}\right)^4$.
+7. ¿A qué número se van acercando los valores de $\left(1+\dfrac{1}{n}\right)^n$ cuando $n$ es cada vez más grande?
+8. Nombra dos fenómenos reales en los que aparece el número $e$.
+9. Calcula la TVM de $f(x)=x^2$ entre $x=1$ y $x=1+h$ para $h=0{,}1$.
+10. Calcula la TVM de $f(x)=x^2$ entre $x=1$ y $x=1+h$ para $h=0{,}01$.
+11. **Encuentra el error.** Para calcular $\lim_{x\to3}\dfrac{x^2-9}{x-3}$, un alumno sustituye directamente $x=3$ y escribe que el límite es $\dfrac{0}{0}=0$. ¿Qué está mal en su razonamiento?
+12. A partir de los ejercicios 9 y 10, ¿a qué valor se aproxima la derivada de $f(x)=x^2$ en $x=1$?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Cada término es el anterior más 5, así que $a=5$. Con $n=1$: $5\cdot1+b=3 \Rightarrow b=-2$. Término general: $a_n=5n-2$.
+
+2. $a_{30}=5\cdot30-2=148$.
+
+3. $4\cdot2-3=5$.
+
+4. $\dfrac{x^2-25}{x-5}=\dfrac{(x-5)(x+5)}{x-5}=x+5$. $\lim_{x\to5}(x+5)=5+5=10$.
+
+5. Significa que la sustitución directa no proporciona el resultado del límite: $\dfrac{0}{0}$ no es un número, sino una señal de que hay que transformar la expresión (por ejemplo, factorizando y simplificando) antes de poder calcularlo.
+
+6. $\left(1+\dfrac{1}{4}\right)^4=1{,}25^4=1{,}5625^2=2{,}44140625$.
+
+7. Se acercan al número $e\approx2{,}71828$.
+
+8. Por ejemplo, el interés bancario capitalizado de forma continua y el crecimiento de poblaciones (también sirven la desintegración radiactiva u otros fenómenos de crecimiento o decrecimiento continuo).
+
+9. $f(1{,}1)=1{,}21$, $f(1)=1$. $\text{TVM}=\dfrac{0{,}21}{0{,}1}=2{,}1$.
+
+10. $f(1{,}01)=1{,}0201$, $f(1)=1$. $\text{TVM}=\dfrac{0{,}0201}{0{,}01}=2{,}01$.
+
+11. El error es escribir $\dfrac{0}{0}=0$: esa expresión no es un número, es una indeterminación. Hay que factorizar el numerador, $x^2-9=(x-3)(x+3)$, simplificar la fracción a $x+3$, y calcular el límite de esta nueva expresión, que da $6$, no $0$.
+
+12. Los valores $2{,}1$ y $2{,}01$ se acercan cada vez más a $2$ a medida que $h$ se hace más pequeño: la derivada de $f(x)=x^2$ en $x=1$ es, aproximadamente, $2$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Hallar el término general de un patrón sencillo | | | |
+| Calcular el límite de una función en un punto | | | |
+| Reconocer el número $e$ como un límite | | | |
+| Aproximar la derivada de una función en un punto | | | |
+:::
+
+## Para ampliar
+
+- **Límites y el número e — Proyecto Descartes (RED Descartes)** — Escenas interactivas para explorar cómo se aproxima $\left(1+\frac{1}{n}\right)^n$ al número $e$. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra: Recta tangente y derivada aproximada** — Applets para visualizar cómo la TVM en intervalos cada vez más pequeños se acerca a la pendiente de la recta tangente. <https://www.geogebra.org/m/derivada-aproximada>

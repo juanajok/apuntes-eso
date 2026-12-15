@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — El trabajo científico en 4º ESO"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/01-trabajo-cientifico-4eso.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/01-trabajo-cientifico-4eso-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones y profundizar en aspectos biológicos y geológicos localizando, seleccionando, organizando y analizando críticamente la información de distintas fuentes y citándolas con respeto por la propiedad intelectual."
+  - codigo: "2.2"
+    texto: "Contrastar la veracidad de la información sobre temas biológicos y geológicos o trabajos científicos, utilizando fuentes fiables y adoptando una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc."
+  - codigo: "3.1"
+    texto: "Plantear preguntas e hipótesis que puedan ser respondidas o contrastadas utilizando métodos científicos, en la explicación de fenómenos biológicos y geológicos y la realización de predicciones sobre estos."
+  - codigo: "3.2"
+    texto: "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y geológicos de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada evitando sesgos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`01-trabajo-cientifico-4eso-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Preguntas e hipótesis con rigor científico
+
+1. ● Un grupo se pregunta: «¿influye el tipo de levadura en lo que sube una masa de pan?». Señala en ese enunciado qué parte es la pregunta de investigación y explica qué le faltaría para convertirse en una hipótesis.
+2. ● ¿Qué dos datos tiene que llevar siempre una predicción para que sirva de algo, más allá de ser una intuición?
+3. ●● Convierte en hipótesis con predicción: «los rábanos de las macetas con más horas de sol del huerto escolar han crecido más deprisa este mes».
+4. ●● Explica por qué «hacer ejercicio mejora el humor» no es, tal cual, una hipótesis científica útil, y reescríbela añadiendo lo que le falta.
+5. ●●● Quieres averiguar si el material del recipiente (metal o plástico) influye en el tiempo que tarda en derretirse un cubito de hielo. Redacta, para este caso, los tres elementos trabajados en el apartado: qué quieres averiguar, tu explicación provisional y qué compararías para comprobarla.
+6. ●●● Elige un fenómeno cotidiano de tu casa o tu instituto (por ejemplo, cuánto tarda en cargarse tu móvil según el cargador) e inventa, para él, los tres elementos vistos en este apartado: qué querrías averiguar, tu respuesta provisional explicada y qué medirías para comprobarla.
+
+## 2. Variables y sesgos: diseñar sin trampas
+
+7. ● Define «variable extraña» con tus propias palabras y pon un ejemplo distinto a los vistos en el apartado.
+8. ● ¿Qué tipo de sesgo se evita anotando todos los datos de un experimento antes de mirar a qué grupo pertenece cada uno?
+9. ●● Un profesor de educación física cronometra personalmente a los alumnos que estrenan unas zapatillas nuevas, y sabe en todo momento quién las lleva puestas. ¿Qué sesgo puede aparecer y cómo se evitaría?
+10. ●● Un estudio compara las notas de dos clases de 4º para ver si escuchar podcasts educativos mejora el rendimiento, pero una de las dos clases ya tenía, antes de empezar, mejores notas que la otra en el trimestre anterior. ¿Qué sesgo hay en ese diseño?
+11. ●●● Diseña un experimento con tus propias variables para comparar si dos marcas de auriculares aíslan mejor el ruido ambiente. Repasa uno a uno los tres tipos de sesgo de la tabla y, para cada uno, indica en qué parte concreta de tu diseño tendrías que vigilar que no aparezca.
+12. ●●● Un grupo compara el crecimiento de dos macetas de albahaca regadas con agua del grifo y con agua de lluvia recogida, pero coloca la maceta de agua de lluvia en el balcón soleado y la del grifo en un pasillo interior sin apenas luz. Identifica la variable independiente, la dependiente y el sesgo colado, y propón una corrección.
+
+## 3. Control positivo y control negativo
+
+13. ● En una prueba de alcoholemia con etilómetro, el aparato se calibra dos veces antes de usarlo: una soplando aire sin nada de alcohol y otra con una muestra de gas de concentración de alcohol ya conocida. Indica cuál de las dos calibraciones actúa como control negativo y cuál como control positivo.
+14. ● Explica por qué un experimento que solo incluye control negativo, sin ningún control positivo, no permite saber si el método usado es capaz de detectar el efecto que se busca.
+15. ●● Un grupo de instituto compara si un limpiacristales casero hecho con vinagre quita mejor las manchas de grasa que uno comercial, usando tres cristales igual de sucios: uno sin tratar, uno con el producto comercial y uno con el de vinagre. Indica cuál cristal actúa de control negativo, cuál de control positivo y qué demuestra cada uno.
+16. ●● En un análisis rápido del agua de una piscina municipal se incluyen, junto a la muestra de la piscina, dos tiras de referencia: una sumergida en agua sin cloro y otra en una disolución con una concentración de cloro ya conocida. Explica qué comprueba cada una de esas dos tiras.
+17. ●●● Quieres comprobar si un espray casero de canela repele a las hormigas de una cocina. Describe qué le harías al grupo que recibe el tratamiento a estudiar y a los otros dos grupos que necesitas montar en paralelo para que el resultado se pueda interpretar con garantías.
+18. ●●● Un laboratorio escolar quiere comprobar si una tira reactiva casera (con lugol) detecta correctamente la presencia de almidón en distintos alimentos. Diseña sus controles positivo y negativo, y explica qué conclusión sacaríais si los dos controles fallasen a la vez.
+
+## 4. Fuentes fiables en la era digital
+
+19. ● Nombra los cuatro criterios del apartado para evaluar una fuente digital y resume en una frase para qué sirve cada uno.
+20. ● Explica, con un ejemplo propio de nutrición deportiva, por qué la falta de fecha en un artículo genera dudas sobre su fiabilidad.
+21. ●● Encuentras dos blogs de entrenamiento físico que dan exactamente la misma cifra sobre la cantidad de proteína diaria recomendada, y uno de los dos cita al otro como su única fuente. ¿Cuenta eso como una confirmación real? Justifícalo.
+22. ●● Evalúa con los cuatro criterios esta fuente: un vídeo titulado «alimentos que curan enfermedades», subido por un canal sin autor visible ni fecha, que recomienda comprar un libro de recetas al final.
+23. ●●● Busca (o describe razonadamente) una noticia reciente sobre un supuesto avance médico y aplícale los cuatro criterios, indicando dónde la habrías encontrado.
+24. ●●● Compara una web oficial de un organismo sanitario y una publicación de una red social que traten el mismo tema de salud, y explica en qué se diferencian según los cuatro criterios del apartado.
+
+## 5. Citar con respeto a la propiedad intelectual
+
+25. ● Define «paráfrasis» con un ejemplo propio distinto al del apartado.
+26. ● ¿Por qué hay que citar siempre la fuente que tú mismo has leído, y no la que esa fuente menciona a su vez?
+27. ●● Imagina que tienes que enseñarle a un compañero de 1º ESO, que todavía no sabe citar, qué información no puede faltar nunca al construir la cita de una web. Haz una lista con esos datos y, junto a cada uno, una frase que explique por qué se necesita precisamente ese dato y no otro.
+28. ●● Construye la cita completa de un vídeo educativo de un canal de divulgación científica que conozcas, firmado por su autor o autora, publicado hace un año, que consultas hoy.
+29. ●●● Un compañero copia dos frases de una infografía de una ONG sobre reciclaje, cambia el orden de algunas palabras y no cita nada. Explica si eso sigue siendo plagio y por qué.
+30. ●●● Elige un pódcast, documental o libro de divulgación científica que conozcas y redacta su cita completa con los datos que puedas conseguir de él.

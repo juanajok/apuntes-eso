@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Nube de puntos, recta de regresión, interpolación y extrapolación</title>
+  <desc id="desc">Un diagrama de dispersión con seis puntos que muestran una tendencia claramente creciente: las parejas (1,3), (2,4), (3,5), (4,6), (5,7) y (6,9), donde el eje X son las horas de estudio semanales y el eje Y es la nota del examen. Sobre la nube se ha dibujado, en dorado, la recta de regresión y igual a uno coma dos x más dos. El fondo del gráfico está dividido en dos zonas: una zona azul clara, entre x igual a 1 y x igual a 6, que cubre el rango de los datos observados y está etiquetada "datos observados (interpolación)"; y una zona naranja clara, fuera de ese rango (incluido el tramo de x igual a 6 en adelante), etiquetada "extrapolación". Dentro de la zona de interpolación se marca con un círculo hueco dorado la predicción de la recta para tres horas de estudio (nota 5,6), muy cercana al dato real de nota 5, señalada como predicción fiable. En la zona de extrapolación, mucho más allá de los datos, se marca con otro círculo hueco dorado la predicción de la recta para doce horas de estudio (nota 16,4), señalada como predicción no fiable, ya que se aleja mucho del rango observado y da una nota que ni siquiera es posible.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="flechadisp" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <rect x="80" y="40" width="45" height="360" fill="#c0563a" fill-opacity="0.12"/>
+  <rect x="125" y="40" width="225" height="360" fill="#3d7ea6" fill-opacity="0.12"/>
+  <rect x="350" y="40" width="270" height="360" fill="#c0563a" fill-opacity="0.12"/>
+  <line x1="125" y1="40" x2="125" y2="400" stroke="#52606d" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <line x1="350" y1="40" x2="350" y2="400" stroke="#52606d" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <g stroke="#e4e7eb" stroke-width="1">
+    <line x1="170" y1="40" x2="170" y2="400"/>
+    <line x1="260" y1="40" x2="260" y2="400"/>
+    <line x1="440" y1="40" x2="440" y2="400"/>
+    <line x1="530" y1="40" x2="530" y2="400"/>
+    <line x1="80" y1="340" x2="620" y2="340"/>
+    <line x1="80" y1="280" x2="620" y2="280"/>
+    <line x1="80" y1="220" x2="620" y2="220"/>
+    <line x1="80" y1="160" x2="620" y2="160"/>
+    <line x1="80" y1="100" x2="620" y2="100"/>
+  </g>
+  <line x1="70" y1="400" x2="635" y2="400" stroke="#1f2933" stroke-width="1.8" marker-end="url(#flechadisp)"/>
+  <line x1="80" y1="415" x2="80" y2="25" stroke="#1f2933" stroke-width="1.8" marker-end="url(#flechadisp)"/>
+  <text x="647" y="405" class="et" text-anchor="middle">x</text>
+  <text x="80" y="16" class="et" text-anchor="middle">y</text>
+  <text x="70" y="413" class="num" text-anchor="end">O</text>
+  <text x="80" y="418" class="num" text-anchor="middle">0</text>
+  <text x="170" y="418" class="num" text-anchor="middle">2</text>
+  <text x="260" y="418" class="num" text-anchor="middle">4</text>
+  <text x="350" y="418" class="num" text-anchor="middle">6</text>
+  <text x="440" y="418" class="num" text-anchor="middle">8</text>
+  <text x="530" y="418" class="num" text-anchor="middle">10</text>
+  <text x="620" y="418" class="num" text-anchor="middle">12</text>
+  <text x="70" y="404" class="num" text-anchor="end">0</text>
+  <text x="70" y="344" class="num" text-anchor="end">3</text>
+  <text x="70" y="284" class="num" text-anchor="end">6</text>
+  <text x="70" y="224" class="num" text-anchor="end">9</text>
+  <text x="70" y="164" class="num" text-anchor="end">12</text>
+  <text x="70" y="104" class="num" text-anchor="end">15</text>
+  <text x="70" y="44" class="num" text-anchor="end">18</text>
+  <line x1="80" y1="360" x2="620" y2="72" stroke="#c99a2e" stroke-width="3"/>
+  <text x="470" y="150" class="et" text-anchor="start" fill="#c99a2e">y = 1,2x + 2</text>
+  <circle cx="125" cy="340" r="6.5" fill="#3d7ea6"/>
+  <circle cx="170" cy="320" r="6.5" fill="#3d7ea6"/>
+  <circle cx="215" cy="300" r="6.5" fill="#3d7ea6"/>
+  <circle cx="260" cy="280" r="6.5" fill="#3d7ea6"/>
+  <circle cx="305" cy="260" r="6.5" fill="#3d7ea6"/>
+  <circle cx="350" cy="220" r="6.5" fill="#3d7ea6"/>
+  <circle cx="215" cy="288" r="6" fill="#ffffff" stroke="#c99a2e" stroke-width="2.4"/>
+  <text x="228" y="284" class="pq" text-anchor="start" fill="#c99a2e">predicción a 3 h: 5,6 (fiable)</text>
+  <circle cx="597" cy="84" r="6" fill="#ffffff" stroke="#c99a2e" stroke-width="2.4"/>
+  <text x="588" y="72" class="pq" text-anchor="end" fill="#c99a2e">predicción a 12 h: 16,4</text>
+  <text x="588" y="58" class="pq" text-anchor="end" fill="#c99a2e">(no fiable)</text>
+  <text x="237" y="382" class="et" text-anchor="middle" fill="#3d7ea6">datos observados</text>
+  <text x="237" y="398" class="pq" text-anchor="middle" fill="#3d7ea6">(interpolación)</text>
+  <text x="485" y="382" class="et" text-anchor="middle" fill="#c0563a">extrapolación</text>
+  <text x="330" y="440" class="pq" text-anchor="start">x: horas de estudio semanales · y: nota del examen</text>
+</svg>

@@ -1,0 +1,76 @@
+---
+title: "Cuaderno de ejercicios — Energía, trabajo, calor y ondas"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 13
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/13-energia-trabajo-calor-ondas.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/13-energia-trabajo-calor-ondas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+  - codigo: "1.3"
+    texto: "Reconocer y describir situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`13-energia-trabajo-calor-ondas-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Energía cinética y energía potencial
+
+1. ● Obtén la energía cinética de un patinador de 55 kg que se mueve a 6 m/s.
+2. ● Obtén la energía potencial de un jarrón de 4 kg colocado en una estantería situada 6 metros por encima del suelo.
+3. ●● Al reducirse a la mitad la velocidad de un cuerpo, indica en qué proporción queda su energía cinética respecto a la original.
+4. ●●● Dos cuerpos, de 5 kg y de 20 kg, tienen exactamente la misma energía potencial a alturas distintas. Razona cuál de los dos está situado más alto.
+
+## 2. La energía mecánica y su conservación
+
+5. ● Un objeto de 2 kg se deja caer desde 6 m de altura. Obtén su velocidad justo al llegar al suelo, sin rozamiento.
+6. ●● En el punto más bajo de una rampa lisa (sin ningún rozamiento), una bola de 0,4 kg tiene una energía cinética de 8 J. Determina desde qué altura se soltó.
+7. ●● Un ciclista de 75 kg desciende, partiendo del reposo, una pendiente de 12 m de desnivel. Obtén su velocidad al final, sin rozamiento.
+8. ●●● Supón ahora que, por el rozamiento con el aire, el ciclista del ejercicio anterior no alcanza el valor de velocidad obtenido en el cálculo teórico. Indica qué ha sido de la parte de energía que ya no aparece como movimiento.
+
+## 3. El trabajo y la potencia
+
+9. ● Obtén el trabajo realizado al tirar de un trineo con 35 N a lo largo de 10 m, en la dirección del desplazamiento.
+10. ● Alguien lleva una bandeja en horizontal, sin subirla ni bajarla. ¿Cuánto trabajo realiza el peso de la bandeja sobre ella? Justifícalo con el ángulo entre la fuerza y el desplazamiento.
+11. ●● Un motor realiza 9 000 J de trabajo en 15 s. Obtén su potencia.
+12. ●●● Dos ascensores suben la misma carga hasta la misma altura, pero uno tarda solo un tercio del tiempo que el otro. Indica cuál de los dos desarrolla más potencia, y calcula la proporción entre ambas.
+
+## 4. El calor
+
+13. ● ¿En qué se diferencia el calor que recibe un cuerpo del trabajo que se realiza sobre él?
+14. ●● Obtén el calor necesario para elevar 2,5 kg de agua de 15 °C a 95 °C, con $c = 4\,180$ J/(kg·°C).
+15. ●● Un motor de combustión transforma parte del calor liberado en trabajo mecánico útil. Indica por qué esa transformación nunca llega al cien por cien.
+16. ●●● Dos objetos de la misma masa, uno de aluminio y otro de plomo ($c$ mucho menor que el del aluminio), reciben idéntica cantidad de calor. Determina cuál sube más su temperatura, justificándolo con la fórmula.
+
+## 5. Las ondas
+
+17. ● Clasifica en onda mecánica o electromagnética: el eco que rebota en una montaña, la señal de una red wifi, las olas del mar.
+18. ● Los astronautas en el espacio exterior se comunican por radio en lugar de hablar directamente entre sí. Explica el motivo.
+19. ●● Una onda tiene $\lambda = 3$ m y $f = 8$ Hz. Obtén su velocidad de propagación.
+20. ●●● Durante una tormenta lejana, el destello del rayo se percibe antes que el estruendo del trueno, aunque ambos se originan en el mismo instante. Explica por qué ocurre esa diferencia.
+
+## 6. La energía en nuestro mundo
+
+21. ● Sin consultar ningún dato, coloca de más a menos consumo energético estimado: un lavavajillas durante un ciclo completo, encender una vela, cargar un portátil durante una hora.
+22. ●● Busca la potencia de una lavadora en su ficha técnica y estima su consumo mensual suponiendo dos lavados por semana.
+23. ●● Explica qué significa exactamente que una fuente de energía sea renovable sin estar siempre disponible a demanda, poniendo un ejemplo distinto al del Sol.
+24. ●●● Diseña, con datos propios, una comparación entre el consumo de una calefacción eléctrica y el de una bomba de calor para climatizar una misma habitación, aplicando $E = P \cdot t$.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 2: se suelta un objeto de 3 kg desde 15 m de altura. Calcula su energía potencial inicial, su energía cinética justo antes de tocar el suelo y su velocidad en ese instante, sin rozamiento.
+26. ●●● Une lo aprendido en los apartados 3 y 4: una resistencia eléctrica realiza un trabajo de 50 000 J en 25 s para calentar 1 kg de agua que parte de 20 °C. Calcula la potencia desarrollada y hasta qué temperatura llega el agua, con $c = 4\,180$ J/(kg·°C).
+27. ●●● Une lo aprendido en los apartados 5 y 6: una emisora de radio emite a 88 MHz, y las ondas de radio se desplazan a $3 \times 10^8$ m/s. Calcula la longitud de esa onda, y explica por qué esa señal, a diferencia del calor de una estufa, puede atravesar el vacío.

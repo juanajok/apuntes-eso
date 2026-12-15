@@ -1,0 +1,584 @@
+---
+title: "La medida y el trabajo científico"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 1
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Las destrezas científicas básicas"
+saberes_basicos: >
+  El método científico y sus etapas. Magnitudes y unidades del Sistema
+  Internacional. Medidas directas e indirectas. Cambios sencillos de unidades.
+  Material básico de laboratorio e instrumentos de medida. Normas de seguridad,
+  etiquetado de productos químicos y gestión de residuos. Representación
+  gráfica de resultados.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Conocer las metodologías propias de la ciencia para identificar y describir fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental."
+    donde: "Apartado 1 entero, y en particular el criterio de falsabilidad del apartado 1.3, que es lo que separa una hipótesis científica de una que no lo es."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "El caso de las plantas del apartado 1 y los ejercicios ●●● de los apartados 1 y 6, que piden diseñar un experimento con grupo de control."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 6: pasar de una tabla de datos a una gráfica y leer en ella un valor que no se midió."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+    donde: "Apartado 4 (los instrumentos y su precisión) y apartado 5 (las normas y el material)."
+  - codigo: "3.3"
+    texto: "Identificar los símbolos más utilizados en el etiquetado de productos químicos y en las instalaciones de un laboratorio, interpretando su significado."
+    donde: "Apartado 5.2: los seis pictogramas del rombo rojo que se ven en el laboratorio del instituto y en casa."
+  - codigo: "3.4"
+    texto: "Entender y valorar la importancia de la eliminación de residuos y el reciclaje de material en el laboratorio para la protección y conservación del medio ambiente."
+    donde: "Apartado 5.3: qué se hace con lo que sobra al terminar una práctica y por qué el fregadero no es la respuesta."
+objetivos:
+  - "Ordenar las etapas del método científico y distinguir una hipótesis comprobable de una que no lo es"
+  - "Expresar una medida con su número, su unidad del Sistema Internacional y su símbolo"
+  - "Convertir unidades de longitud, masa, tiempo y volumen mediante factores de conversión"
+  - "Elegir el instrumento adecuado para una medida y estimar su precisión"
+  - "Interpretar los pictogramas de peligro y aplicar las normas básicas de seguridad y de residuos"
+  - "Representar unos datos experimentales en una gráfica y leer en ella un valor intermedio"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/MetodoCientifico2.pdf, 2-eso/LaMedida2.pdf, 2-eso/FactoresConversion.pdf, 2-eso/MaterialLab.pdf y 2-eso/NormasLab.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_1eso_la_materia-JS (apartado de unidades de medida)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introducen las magnitudes y los cambios de unidad. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Ordenar las etapas del método científico y distinguir una hipótesis comprobable de una que no lo es"
+    actividades: "Apartado 1 (Cómo trabaja la ciencia), ejercicios de esa sección"
+    criterio: "2.1, 2.1, 2.2, 2.2"
+  - objetivo: "Expresar una medida con su número, su unidad del Sistema Internacional y su símbolo"
+    actividades: "Apartado 2 (Magnitudes y unidades), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+  - objetivo: "Convertir unidades de longitud, masa, tiempo y volumen mediante factores de conversión"
+    actividades: "Apartado 3 (Cambiar de unidad sin equivocarse), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+  - objetivo: "Elegir el instrumento adecuado para una medida y estimar su precisión"
+    actividades: "Apartado 4 (Los instrumentos y su precisión), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Interpretar los pictogramas de peligro y aplicar las normas básicas de seguridad y de residuos"
+    actividades: "Apartado 5 (El laboratorio), ejercicios de esa sección"
+    criterio: "3.2, 3.3, 3.4"
+  - objetivo: "Representar unos datos experimentales en una gráfica y leer en ella un valor intermedio"
+    actividades: "Apartado 6 (Contar el resultado: tablas y gráficas), ejercicios de esa sección"
+    criterio: "2.2, 3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos frascos sin etiqueta\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | Las destrezas científicas básicas |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Multiplicar y dividir por 10, 100 y 1 000; decimales; leer una tabla; dibujar ejes |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Ordenar** las etapas del método científico y distinguir una hipótesis comprobable de una que no lo es.
+2. **Expresar** una medida con su número, su unidad del Sistema Internacional y su símbolo.
+3. **Convertir** unidades de longitud, masa, tiempo y volumen con factores de conversión.
+4. **Elegir** el instrumento adecuado para una medida y estimar su precisión.
+5. **Interpretar** los pictogramas de peligro y aplicar las normas de seguridad y de residuos.
+6. **Representar** unos datos en una gráfica y leer en ella un valor intermedio.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $2{,}5 \cdot 1\,000$ y $340 : 100$.
+2. ¿Cuántos centímetros hay en un metro? ¿Y cuántos gramos en un kilogramo?
+3. ¿Cuántos segundos tiene un minuto? ¿Y cuántos minutos una hora?
+4. Si dibujas unos ejes, ¿qué nombre reciben el horizontal y el vertical?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2{,}5 \cdot 1\,000 = 2\,500$ y $340 : 100 = 3{,}4$.
+2. 100 cm en un metro. 1 000 g en un kilogramo.
+3. 60 segundos en un minuto y 60 minutos en una hora.
+4. El horizontal es el **eje X** o de abscisas; el vertical, el **eje Y** o de ordenadas.
+
+Si has dudado en la 1, repásalo antes de seguir: en este tema vas a multiplicar
+y dividir por potencias de diez todo el rato.
+:::
+
+## Dos frascos sin etiqueta
+
+Entras al laboratorio y encuentras dos frascos idénticos, con un líquido
+transparente cada uno, y sin etiqueta. Alguien ha dejado una nota: *"uno es agua
+y el otro no; no los pruebes"*.
+
+Podrías olerlos, pero eso también está prohibido, y además hay líquidos que no
+huelen a nada. Podrías mirarlos, pero se ven exactamente iguales.
+
+**¿Cómo averiguas cuál es cuál sin correr ningún riesgo?**
+
+La respuesta de este tema es: **midiendo**. Y para que esa medida sirva de algo
+hacen falta tres cosas que vas a aprender aquí — un método para trabajar, unas
+unidades que todos entiendan y unos instrumentos que sepas manejar.
+
+## 1. Cómo trabaja la ciencia
+
+La ciencia no avanza a base de ocurrencias, sino con un procedimiento bastante
+terco: se pregunta, se propone una explicación y **se comprueba**. Ese último
+paso es el importante.
+
+### 1.1 Las etapas
+
+| Etapa | En qué consiste |
+|---|---|
+| **1. Observación** | Fijarse en un hecho y hacerse una pregunta sobre él |
+| **2. Hipótesis** | Proponer una explicación provisional |
+| **3. Experimentación** | Diseñar y realizar una prueba que la ponga a examen |
+| **4. Análisis** | Ordenar los datos obtenidos en tablas y gráficas |
+| **5. Conclusión** | Decidir si la hipótesis se sostiene o hay que cambiarla |
+| **6. Comunicación** | Publicar el resultado para que otros lo repitan |
+
+La etapa 6 no es un adorno burocrático. Un resultado que nadie más puede repetir
+no cuenta como ciencia todavía.
+
+### 1.2 Una hipótesis se comprueba cambiando una sola cosa
+
+Supón que quieres saber si una planta crece más con música clásica. No basta con
+poner música a una planta y ver que crece: las plantas crecen igual.
+
+Necesitas **dos grupos**:
+
+- El **grupo experimental**: la planta con música.
+- El **grupo de control**: otra planta idéntica, en la misma maceta, con la misma
+  tierra, la misma luz y el mismo riego, pero sin música.
+
+Todo igual salvo **una** cosa, la que estás investigando. Si al final hay
+diferencia, solo puede deberse a ella. Si cambias dos cosas a la vez, ya no
+sabes a cuál echarle la culpa.
+
+::: {.callout-note title="Vocabulario"}
+- **Hipótesis**: explicación provisional que se propone antes de comprobarla.
+- **Variable**: aquello que puede cambiar en un experimento.
+- **Grupo de control**: el que se deja sin modificar, para comparar.
+:::
+
+### 1.3 Qué NO es una hipótesis científica
+
+Una hipótesis científica tiene que poder **fallar**. Es decir: tiene que existir
+algún resultado imaginable que la dejaría por mentira.
+
+- *"Las plantas crecen más con música clásica"* → **sí** es científica: si medimos
+  y crecen igual, la hipótesis cae.
+- *"Las plantas tienen un espíritu que a veces ayuda y a veces no"* → **no** lo
+  es: crezcan o no crezcan, siempre se puede decir que el espíritu quiso eso.
+
+Esa segunda frase no es científica porque no hay manera de equivocarse con ella,
+y una idea con la que es imposible equivocarse tampoco se puede confirmar.
+
+### Ejemplo resuelto
+
+*Un anuncio dice que una pulsera "equilibra tu energía y te da bienestar". ¿Es
+una afirmación científica?*
+
+Preguntémonos qué medida podría desmentirla. ¿Cómo se mide "el equilibrio de tu
+energía"? ¿En qué unidad? ¿Con qué aparato?
+
+No hay respuesta, y por eso la frase no es comprobable: **no es científica**.
+Otra cosa sería *"quien lleva la pulsera duerme más horas"*, que sí se puede
+medir con un reloj y comparar con un grupo de control.
+
+### Ejercicios
+
+1. ● Ordena estas etapas: conclusión, hipótesis, observación, experimentación.
+2. ● ¿Para qué sirve el grupo de control?
+3. ●● Di si son hipótesis científicas y por qué: *"el agua salada hierve por encima de 100 ºC"*; *"los gatos negros dan mala suerte"*.
+4. ●●● Quieres comprobar si un fertilizante hace crecer más las lentejas. Diseña el experimento: di qué cambias, qué mantienes igual y qué mides.
+
+## 2. Magnitudes y unidades
+
+Todo lo que se puede medir es una **magnitud**: la longitud, la masa, el tiempo,
+la temperatura. El color o la simpatía no lo son, porque no hay manera de darles
+un número.
+
+Medir es comparar una magnitud con otra de la misma clase que tomamos como
+referencia, la **unidad**. Por eso toda medida se escribe con dos partes:
+
+$$\underbrace{2{,}5}_{\text{número}}\ \underbrace{\text{kg}}_{\text{unidad}}$$
+
+Un número solo no es una medida. Si te dicen "he tardado 40", no sabes si son
+segundos, minutos o días.
+
+### 2.1 El Sistema Internacional
+
+Para que una medida hecha en Madrid signifique lo mismo en Tokio hace falta que
+todos usemos las mismas unidades. De eso se ocupa el **Sistema Internacional de
+Unidades (SI)**.
+
+Estas cuatro las usarás este curso:
+
+| Magnitud | Unidad SI | Símbolo |
+|---|---|---|
+| Tiempo | segundo | s |
+| Longitud | metro | m |
+| Masa | kilogramo | kg |
+| Temperatura | kelvin | K |
+
+Y estas tres existen aunque no las toques todavía: **mol** (cantidad de
+sustancia), **amperio** (intensidad de corriente) e **intensidad luminosa**, que
+se mide en candelas.
+
+Hay magnitudes muy usadas que **no** están en esa lista porque se obtienen
+combinando las que sí están: el volumen es longitud al cubo (m³), la velocidad
+es longitud entre tiempo (m/s) y la densidad es masa entre volumen (kg/m³).
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Escribir los símbolos como si fueran abreviaturas. **No lo son**: son símbolos,
+y tienen reglas.
+
+- No llevan punto: se escribe `5 kg`, no `5 kg.`
+- No llevan plural: `5 kg`, nunca `5 kgs`.
+- Van con minúscula, salvo los que vienen de un apellido: `m`, `s`, `kg`, pero
+  `N` (Newton), `A` (Ampère), `K` (Kelvin).
+- Se separan del número con un espacio: `5 kg`, no `5kg`.
+:::
+
+### 2.2 Múltiplos y submúltiplos
+
+Medir la distancia entre dos ciudades en metros da números incómodos. Por eso a
+la unidad se le añade un **prefijo** que la multiplica o la divide:
+
+| Prefijo | Símbolo | Multiplica por |
+|---|---|---|
+| kilo | k | 1 000 |
+| hecto | h | 100 |
+| deca | da | 10 |
+| — | — | 1 |
+| deci | d | 0,1 |
+| centi | c | 0,01 |
+| mili | m | 0,001 |
+
+De cada escalón al siguiente se multiplica o se divide por 10, y el prefijo
+funciona igual con cualquier unidad: un kilómetro son 1 000 metros y un
+kilogramo son 1 000 gramos, por la misma razón.
+
+### Ejercicios
+
+1. ● ¿Cuál es la unidad SI de masa? ¿Y su símbolo?
+2. ● Corrige lo que esté mal escrito: `12 Kg.`, `3 s`, `7m`, `25 Cm`.
+3. ●● ¿Es el litro una unidad del SI? ¿Cuál lo es para el volumen?
+4. ●●● La velocidad se mide en m/s. ¿De qué dos unidades básicas sale, y por qué esa y no otra?
+
+## 3. Cambiar de unidad sin equivocarse
+
+Pasar de una unidad a otra se puede hacer contando escalones, pero eso falla en
+cuanto las unidades se complican. Hay un método que no falla nunca: el **factor
+de conversión**.
+
+Un factor de conversión es una fracción que **vale 1**, porque arriba y abajo hay
+la misma cantidad escrita de dos formas:
+
+$$\frac{1\ \text{km}}{1\,000\ \text{m}} = 1 \qquad\qquad \frac{1\,000\ \text{m}}{1\ \text{km}} = 1$$
+
+Como valen 1, puedes multiplicar por ellos sin cambiar la cantidad: solo cambia
+cómo se escribe. Se elige la fracción que ponga **arriba lo que quieres** y
+**abajo lo que quieres quitar**, para que la unidad vieja se simplifique.
+
+### Ejemplo resuelto
+
+*Pasa 3,5 km a metros.*
+
+Quiero llegar a metros, así que los metros van arriba y los kilómetros abajo:
+
+$$3{,}5\ \cancel{\text{km}} \cdot \frac{1\,000\ \text{m}}{1\ \cancel{\text{km}}} = 3\,500\ \text{m}$$
+
+Los kilómetros se simplifican y queda lo que buscaba. Si hubiera puesto la
+fracción al revés me habría salido 0,0035, y las unidades que quedan —km²/m— me
+habrían avisado de que algo iba mal.
+
+### Ejemplo resuelto
+
+*Pasa 72 km/h a m/s.*
+
+Aquí hay que cambiar dos cosas, arriba y abajo. Se hace con dos factores
+seguidos:
+
+$$72\ \frac{\cancel{\text{km}}}{\cancel{\text{h}}} \cdot
+\frac{1\,000\ \text{m}}{1\ \cancel{\text{km}}} \cdot
+\frac{1\ \cancel{\text{h}}}{3\,600\ \text{s}} =
+\frac{72 \cdot 1\,000}{3\,600}\ \frac{\text{m}}{\text{s}} = 20\ \text{m/s}$$
+
+::: {.callout-tip title="Recuerda"}
+Para pasar de km/h a m/s se divide entre 3,6. Y al revés, de m/s a km/h, se
+multiplica por 3,6. Sale de esa misma cuenta: $1\,000 : 3\,600 = 1 : 3{,}6$.
+:::
+
+### Ejemplo a medias
+
+*Pasa 250 g a kilogramos.*
+
+$$250\ \cancel{\text{g}} \cdot \frac{1\ \text{kg}}{1\,000\ \cancel{\text{g}}}
+= \underline{\phantom{0{,}250}}\ \text{kg}$$
+
+### Ejercicios
+
+1. ● Pasa a metros: 4 km, 250 cm, 78 mm.
+2. ● Pasa a segundos: 5 min, 2 h.
+3. ●● Pasa 90 km/h a m/s.
+4. ●● Pasa 15 m/s a km/h.
+5. ●●● Un grifo llena 3 L cada minuto. ¿Cuántos litros son en una hora? ¿Y cuántos m³? (Recuerda: 1 000 L = 1 m³.)
+
+## 4. Los instrumentos y su precisión
+
+Cada magnitud tiene su instrumento, y cada instrumento tiene un límite: no puede
+apreciar diferencias más pequeñas que su división más pequeña. A eso se le llama
+**precisión** o sensibilidad.
+
+| Magnitud | Instrumento | Precisión habitual en clase |
+|---|---|---|
+| Longitud | Regla | 1 mm |
+| Longitud | Calibre | 0,1 mm |
+| Masa | Balanza | 0,1 g |
+| Tiempo | Cronómetro | 0,01 s |
+| Volumen de líquidos | Probeta | 1 mL |
+| Temperatura | Termómetro | 1 ºC |
+
+Elegir bien importa: pesar una carta con una báscula de baño no sirve de nada,
+porque su precisión es de 100 g y la carta pesa menos que eso.
+
+### 4.1 Medidas directas e indirectas
+
+Una medida es **directa** cuando la lees en el aparato: la masa en la balanza, la
+longitud en la regla.
+
+Es **indirecta** cuando la calculas a partir de otras. El volumen de una caja no
+se mide: se miden tres longitudes y se multiplican. La densidad tampoco: se mide
+masa y volumen y se dividen.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: cuando calculas el volumen de una caja multiplicando
+$3\ \text{cm} \cdot 4\ \text{cm} \cdot 5\ \text{cm}$, ¿por qué el resultado sale
+en cm³ y no en cm? Contéstalo mirando qué pasa con las unidades al multiplicar.
+:::
+
+### Ejemplo resuelto
+
+*Tienes que medir el grosor de una hoja de papel con una regla de 1 mm de
+precisión. ¿Se puede?*
+
+Directamente no: una hoja mide bastante menos de 1 mm y la regla no lo aprecia.
+
+Pero sí de forma **indirecta**. Mide el grosor de un taco de 500 hojas —salen
+unos 50 mm, que la regla sí aprecia— y divide:
+
+$$\text{grosor} = \frac{50\ \text{mm}}{500} = 0{,}1\ \text{mm}$$
+
+El truco es medir muchas veces algo pequeño de una sola vez.
+
+### Ejercicios
+
+1. ● ¿Qué instrumento usarías para medir la masa de una moneda?
+2. ●● Clasifica en directa o indirecta: la temperatura de un vaso; la superficie de la mesa; la duración de una canción.
+3. ●● Una balanza tiene una precisión de 0,1 g. ¿Tiene sentido anotar una masa de 12,346 g con ella?
+4. ●●● Explica cómo medirías el grosor de una moneda de un céntimo con una regla de milímetros.
+
+## 5. El laboratorio
+
+### 5.1 El material básico
+
+Casi todo lo que hay en un laboratorio de instituto cae en tres grupos:
+
+- **Para contener**: vaso de precipitados, matraz Erlenmeyer, tubo de ensayo.
+- **Para medir**: probeta (volumen), balanza (masa), termómetro (temperatura).
+- **Para separar y manipular**: embudo, papel de filtro, cápsula, pinzas, gradilla.
+
+Ojo con una confusión muy común: el **vaso de precipitados** lleva marcas de
+volumen, pero son orientativas. Si necesitas medir un volumen de verdad, usa la
+**probeta**.
+
+### 5.2 Los pictogramas de peligro
+
+Los productos químicos llevan en la etiqueta unos rombos rojos que avisan de qué
+puede pasar. Son los mismos en toda la Unión Europea y también los verás en
+casa, en la lejía o en el desatascador.
+
+| Pictograma | Significa | Ejemplo |
+|---|---|---|
+| Llama | **Inflamable** | Alcohol, acetona |
+| Calavera | **Tóxico** — puede matar | Metanol |
+| Signo de admiración | **Nocivo o irritante** | Lejía diluida |
+| Líquido corroyendo una mano | **Corrosivo** — quema la piel | Ácido clorhídrico |
+| Círculo con llama encima | **Comburente** — aviva el fuego | Agua oxigenada concentrada |
+| Árbol y pez muertos | **Peligroso para el medio ambiente** | Muchos disolventes |
+
+![Se leen **antes** de abrir el frasco, no después. Son los mismos en toda la Unión Europea.](figuras/pictogramas.svg){#fig-pictogramas fig-alt="Seis rombos rojos sobre fondo blanco con un símbolo negro dentro. Una llama: inflamable, como el alcohol. Una calavera sobre dos tibias: tóxico, como el metanol. Dos chorros corroyendo una superficie: corrosivo, como el ácido clorhídrico. Un signo de admiración: nocivo o irritante, como la lejía diluida. Una llama sobre un círculo: comburente, que aviva el fuego aunque no arda, como el agua oxigenada concentrada. Un árbol seco junto a un pez muerto: peligroso para el medio ambiente, como muchos disolventes."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **inflamable** con **comburente**. No son lo mismo:
+
+- El **inflamable** es lo que arde: el alcohol.
+- El **comburente** no arde, pero hace que otras cosas ardan mucho mejor: el
+  oxígeno.
+
+Por eso un frasco con el círculo en llamas es peligroso aunque su contenido no
+prenda por sí solo.
+:::
+
+### 5.3 Normas y residuos
+
+Las reglas del laboratorio son cortas y no se negocian:
+
+1. No se come, no se bebe y no se prueba nada.
+2. No se huele acercando la nariz: se abanica el vapor hacia ti con la mano.
+3. Gafas de seguridad y pelo recogido siempre que haya fuego o ácidos.
+4. Los tubos de ensayo se calientan **inclinados y hacia fuera**, nunca apuntando
+   a nadie.
+5. Al acabar, todo limpio y en su sitio.
+
+Y una que se olvida siempre: **lo que sobra no va al fregadero**. Los restos de
+una práctica se echan en el bidón de residuos que corresponda. Un vaso de
+disolvente por el desagüe llega al río, y allí no hay quien lo separe. El
+material de vidrio roto tampoco va a la papelera normal: tiene su contenedor.
+
+### Ejercicios
+
+1. ● ¿Qué instrumento mide volúmenes con precisión: el vaso de precipitados o la probeta?
+2. ● ¿Qué significa el pictograma de la calavera?
+3. ●● Un frasco lleva el pictograma de la llama y otro el del círculo con llama encima. ¿Cuál de los dos arde? ¿Por qué es peligroso el otro?
+4. ●● ¿Por qué se calienta un tubo de ensayo inclinado y apuntando hacia fuera?
+5. ●●● Acabas una práctica y te sobran restos de ácido, agua con sal y un tubo roto. Di qué haces con cada cosa y por qué.
+
+## 6. Contar el resultado: tablas y gráficas
+
+Un experimento produce números, y los números sueltos no dicen gran cosa. Se
+ordenan primero en una **tabla** y después se dibujan en una **gráfica**, que es
+donde se ve el patrón.
+
+Para construir la gráfica:
+
+1. En el **eje X** (horizontal) va lo que tú controlas: el tiempo, la masa que
+   añades, la temperatura que fijas.
+2. En el **eje Y** (vertical) va lo que sale como resultado.
+3. Cada eje lleva su **nombre y su unidad**. Un eje sin unidad no significa nada.
+4. Se marcan los puntos y se traza la línea que mejor se ajusta a ellos, sin
+   obligarla a pasar por todos.
+
+### Ejemplo resuelto
+
+*Colgamos pesos de un muelle y medimos cuánto se estira:*
+
+| Masa (g) | Alargamiento (cm) |
+|---|---|
+| 0 | 0 |
+| 100 | 2 |
+| 200 | 4 |
+| 300 | 6 |
+| 400 | 8 |
+
+*¿Cuánto se estiraría con 250 g?*
+
+Al llevar los puntos a la gráfica salen alineados: por cada 100 g de más, 2 cm
+de más. La relación es constante.
+
+Con 250 g, que está justo entre 200 y 300, el alargamiento estará entre 4 y 6:
+
+$$\text{alargamiento} = \frac{250}{100} \cdot 2 = 5\ \text{cm}$$
+
+Fíjate en lo que acabas de hacer: **has obtenido un valor que no mediste**. Para
+eso sirve la gráfica.
+
+### Ejercicios
+
+1. ● En la gráfica anterior, ¿qué magnitud va en el eje X?
+2. ●● Usando la tabla, ¿cuánto se estiraría el muelle con 150 g?
+3. ●● ¿Por qué la línea de la gráfica pasa por el punto (0, 0)?
+4. ●●● Diseña una tabla para anotar los datos de un experimento en el que mides cómo se enfría un vaso de agua caliente. Di qué columnas pondrías y cada cuánto medirías.
+
+## Resumen visual
+
+**Cómo se trabaja**
+
+Observación → Hipótesis → Experimentación → Análisis → Conclusión → Comunicación
+
+Y en la experimentación, una regla: se cambia **una sola** variable, y se compara
+con un grupo de control.
+
+**Cómo se mide**
+
+| | |
+|---|---|
+| Toda medida lleva… | número **y** unidad |
+| Longitud, masa, tiempo | m, kg, s |
+| Para cambiar de unidad | factor de conversión: la unidad vieja se simplifica |
+| De km/h a m/s | dividir entre 3,6 |
+| Medida directa | se lee en el aparato |
+| Medida indirecta | se calcula a partir de otras |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una hipótesis científica es la que puede fallar; si nada la desmiente, no es ciencia.
+2. En un experimento se cambia una sola variable y se compara con un grupo de control.
+3. Una medida son dos cosas: un número y una unidad del SI, con su símbolo bien escrito.
+4. Los factores de conversión valen 1: se coloca abajo la unidad que quieres quitar.
+5. En el laboratorio: nada a la boca, nada al fregadero, y los pictogramas se leen antes de abrir el frasco.
+:::
+
+## Autoevaluación
+
+1. Ordena las seis etapas del método científico.
+2. Explica, con un ejemplo propio, para qué sirve un grupo de control.
+3. **Verdadero o falso, justificando:** *"Una hipótesis que nunca se puede desmentir es una hipótesis muy sólida"*.
+4. Escribe correctamente estas medidas: `4 Kg.`, `12m`, `9 Segundos`.
+5. Pasa a metros: 2,4 km y 85 cm.
+6. Pasa 108 km/h a m/s.
+7. **Encuentra el error.** Un alumno escribe: *"He medido la mesa y mide 120"*. ¿Qué le falta y por qué importa?
+8. Clasifica en medida directa o indirecta: la masa de una manzana; el volumen de una caja; la temperatura del aula.
+9. Di qué significa cada pictograma: llama, calavera, líquido corroyendo una mano.
+10. Con la tabla del muelle del apartado 6, calcula el alargamiento para 350 g y explica cómo lo has obtenido.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Observación → hipótesis → experimentación → análisis → conclusión → comunicación.
+
+2. Sirve para tener con qué comparar. Si quiero ver si un abono hace crecer más las plantas, planto dos macetas iguales y solo abono una: la que no lleva abono es el control. Sin ella no sabría si el crecimiento se debe al abono o a que las plantas crecen igualmente.
+
+3. **Falso**, y es justo al revés. Una hipótesis que ningún resultado puede desmentir tampoco puede confirmarse con ningún resultado: no dice nada comprobable. La fortaleza de una hipótesis científica está en que se expone a fallar y aun así aguanta.
+
+4. `4 kg` (sin punto y en minúscula), `12 m` (con espacio), `9 s` (con símbolo, no con la palabra).
+
+5. $2{,}4\ \text{km} = 2\,400$ m. $85\ \text{cm} = 0{,}85$ m.
+
+6. $108 : 3{,}6 = 30$ m/s.
+
+7. Le falta la **unidad**. 120 puede ser 120 cm, 120 mm o 120 m, y son tres mesas muy distintas. Un número sin unidad no es una medida.
+
+8. Masa de una manzana: **directa** (se lee en la balanza). Volumen de una caja: **indirecta** (se miden tres longitudes y se multiplican). Temperatura del aula: **directa** (se lee en el termómetro).
+
+9. Llama → **inflamable**, arde con facilidad. Calavera → **tóxico**, puede causar la muerte. Líquido corroyendo una mano → **corrosivo**, destruye la piel y los materiales.
+
+10. Por cada 100 g el muelle se estira 2 cm, así que con 350 g: $\frac{350}{100} \cdot 2 = 7$ cm. Lo he obtenido de la proporción que muestra la gráfica, sin necesidad de repetir la medida.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Ordenar las etapas del método científico | | | |
+| Distinguir una hipótesis comprobable | | | |
+| Escribir bien una medida y su unidad | | | |
+| Cambiar de unidad con factores de conversión | | | |
+| Elegir instrumento y estimar su precisión | | | |
+| Leer los pictogramas de peligro | | | |
+| Pasar de una tabla a una gráfica | | | |
+:::
+
+## Para ampliar
+
+- **Pictogramas CLP** — Agencia Europea de Sustancias y Mezclas Químicas (ECHA). La lista oficial de los nueve rombos con el significado exacto de cada uno. Es la fuente de la que salen las etiquetas que ves en el laboratorio y en casa. <https://www.echa.europa.eu/es/regulations/clp/clp-pictograms>
+- **Folleto "¿Sabe qué significan estos pictogramas?"** — ECHA y Agencia Europea para la Seguridad y la Salud en el Trabajo. Una hoja para imprimir y colgar en el laboratorio. <https://echa.europa.eu/documents/10162/2621167/eu-osha_chemical_hazard_pictograms_leaflet_es.pdf/dace01ec-f306-4f63-9dcb-3bad7f5a3007>

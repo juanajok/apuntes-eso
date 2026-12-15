@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — Formulación y nomenclatura"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/06-formulacion-nomenclatura.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/06-formulacion-nomenclatura-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+  - codigo: "4.1"
+    texto: "Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+elementos y compuestos de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo las reglas.
+Las soluciones desarrolladas están en un fichero aparte:
+`06-formulacion-nomenclatura-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. La valencia
+
+1. ● Escribe con su signo la valencia habitual de cada uno de estos elementos: Na, Ba, y la del Br cuando se combina con un metal.
+2. ● Enumera las dos valencias posibles del cobalto y las dos del platino.
+3. ●● Comprueba que en $\text{Ba}_3\text{N}_2$ los números de oxidación suman cero.
+4. ●●● Explica por qué el bario, del grupo 2, actúa siempre con valencia $+2$ y no con otra.
+
+## 2. Sustancias simples e iones
+
+5. ● Formula: ion bario, ion yoduro, ion estroncio.
+6. ● Nombra: $\text{Ba}^{2+}$, $\text{Br}^-$, $\text{Al}^{3+}$.
+7. ●● Nombra: $\text{Sn}^{2+}$ y $\text{Sn}^{4+}$. ¿Por qué hace falta el paréntesis en estos dos casos y no en el ion bario?
+8. ●●● ¿Por qué el bromo se formula $\text{Br}_2$ y el cobalto simplemente Co?
+
+## 3. Cómo se escribe una fórmula binaria
+
+9. ● Formula: bario y oxígeno; sodio y azufre.
+10. ●● Formula: aluminio y nitrógeno; estaño (valencia 4) y cloro.
+11. ●● Formula el compuesto de cobalto con valencia 3 y oxígeno.
+12. ●●● Formula el compuesto de platino (valencia 4) y bromo, y explica por qué el resultado no admite ninguna simplificación.
+
+## 4. Las dos nomenclaturas de hoy
+
+13. ● Nombra por sistemática: $\text{SO}_3$, $\text{N}_2\text{O}_3$.
+14. ● Nombra por Stock: $\text{BaO}$, $\text{CoO}$.
+15. ●● Nombra de las dos formas: $\text{Co}_2\text{O}_3$, $\text{PtO}_2$.
+16. ●●● ¿Por qué $\text{PtCl}_2$ necesita el número romano en la nomenclatura de Stock y $\text{BaCl}_2$ no?
+
+## 5. Óxidos e hidruros
+
+17. ● Nombra: $\text{Li}_2\text{O}$, $\text{SrO}$, $\text{AlH}_3$.
+18. ● Formula: óxido de bario, hidruro de magnesio.
+19. ●● Nombra de las dos formas: $\text{CoO}$ y $\text{Co}_2\text{O}_3$.
+20. ●● Formula: pentóxido de dinitrógeno, ácido yodhídrico.
+21. ●●● ¿Por qué el ácido yodhídrico solo recibe ese nombre cuando el $\text{HI}$ está disuelto en agua, y no cuando es un gas puro?
+
+## 6. Sales binarias
+
+22. ● Nombra: $\text{KBr}$, $\text{BaS}$.
+23. ● Formula: fluoruro de sodio, yoduro de calcio.
+24. ●● Nombra de las dos formas: $\text{AlCl}_3$, $\text{CoS}$.
+25. ●● Formula: cloruro de platino(II), sulfuro de cobalto(III).
+26. ●●● Formula el compuesto entre estroncio y nitrógeno, dando su nombre tanto sistemático como de Stock.
+
+## 7. Cómo se automatiza esto
+
+27. ●● Diseña un plan de repaso de diez días para memorizar las valencias de los metales con más de una, indicando cuánto tiempo dedicarías cada día y en qué momento repasarías las que más fallas.
+28. ●●● Un compañero estudia formulación repasando sus apuntes en una sola sesión de dos horas la noche antes del examen. Explica, con lo aprendido en este apartado, por qué es probable que ese método funcione peor que repartir el mismo tiempo en varios días.
+
+## Reto final
+
+29. ●●● Une lo aprendido en los apartados 3 y 6: el compuesto formado por aluminio y azufre tiene fórmula $\text{Al}_2\text{S}_3$. Comprueba que los números de oxidación suman cero y explica, usando el criterio del apartado 3 (orden y subíndices), cómo se llega a esa fórmula a partir de las valencias $+3$ y $-2$.
+30. ●●● Une lo aprendido en los apartados 4 y 5: el mercurio con valencia 2 forma con el oxígeno el compuesto $\text{HgO}$. Nómbralo por sistemática y por Stock, y explica por qué en este caso concreto sí hace falta el número romano en la nomenclatura de Stock.

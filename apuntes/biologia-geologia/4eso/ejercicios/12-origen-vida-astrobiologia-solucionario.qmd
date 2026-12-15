@@ -1,0 +1,72 @@
+---
+title: "Solucionario — El origen de la vida y la astrobiología"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/12-origen-vida-astrobiologia-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El problema del origen de la vida
+
+1. Creacionismo, generación espontánea y panspermia.
+
+2. Cada paso propuesto debe poder comprobarse mediante experimentos, aunque sea en condiciones simuladas de laboratorio, y no darse simplemente por supuesto.
+
+3. La idea es incompleta porque seguir citándose en documentales no la convierte en una explicación con el mismo respaldo científico que otras: la panspermia, aunque no está completamente descartada, tiene un problema de fondo que no comparten las hipótesis más aceptadas: aunque fuera cierta, únicamente trasladaría la pregunta de dónde surgió la vida a otro lugar del universo, sin aportar una explicación de cómo pudo originarse allí.
+
+4. Ese resultado desmiente la generación espontánea, la idea de que los seres vivos podían surgir directamente de la materia inerte. Se considera un experimento científico porque plantea una condición controlada (el recipiente sellado y esterilizado, sin posibilidad de que entren microorganismos del exterior) y permite comprobar mediante observación si aparece o no vida en esas condiciones, en lugar de limitarse a afirmarlo sin más.
+
+## Soluciones — 2. De la química a la primera célula
+
+5. Primero surgen moléculas orgánicas sencillas; a partir de ellas se forman biomoléculas más complejas; y, por último, esas biomoléculas dan lugar a una organización de tipo celular.
+
+6. Dos cualesquiera: descargas eléctricas, radiación ultravioleta, calor volcánico.
+
+7. Los azúcares sencillos obtenidos son biomoléculas, formadas a partir de gases atmosféricos y una fuente de energía (el calor volcánico simulado). Este resultado respalda el segundo paso de la secuencia, el paso de moléculas sencillas a biomoléculas, y no dice nada por sí solo sobre el tercer paso, la organización celular.
+
+8. Este resultado se acerca bastante al tercer paso, ya que logra la parte de la organización celular relacionada con aislar biomoléculas dentro de una membrana y mantener esa estructura de forma estable. Sin embargo, le falta el elemento que completaría ese paso: que la estructura sea capaz de replicarse por sí misma, no solo de mantenerse, ya que la capacidad de reproducirse es una característica central de lo que se entiende por organización celular viva.
+
+## Soluciones — 3. Ciencia y pseudociencia: distinguir una hipótesis de un bulo
+
+9. Dos cualesquiera: que pueda someterse a experimentos u observaciones, que otros especialistas la examinen y valoren antes de darla por buena, que se modifique cuando aparecen datos que la contradicen, o que provenga de organismos o publicaciones con una trayectoria contrastada.
+
+10. Porque la fiabilidad de una explicación no depende de cómo suena ni del vocabulario que emplea, sino de si cumple los rasgos reales de una explicación científica (ser contrastable, revisarse por expertos, corregirse con nuevos datos); un texto puede sonar muy técnico y no cumplir ninguno de esos requisitos.
+
+11. Esta información no cumple ninguno de los rasgos de una explicación científica: no propone nada comprobable con experimentos, no ha pasado ningún control de calidad por parte de instituciones o expertos, y su negativa a cambiar ante correcciones es precisamente lo contrario de cómo funciona la ciencia, que se revisa cuando aparecen datos o errores señalados. Por todo ello, debería tratarse con actitud crítica y escéptica.
+
+12. Mezclar datos verificados con afirmaciones sin base es especialmente problemático porque la parte verdadera del contenido presta credibilidad a la parte falsa, haciendo más difícil para quien lo escucha distinguir dónde termina lo comprobado y dónde empieza la especulación sin respaldo. Por eso conviene evaluar cada afirmación del vídeo por separado, en vez de aceptar o rechazar el conjunto entero solo porque una parte esté bien fundamentada.
+
+## Soluciones — 4. La astrobiología: buscar vida en otros mundos
+
+13. La astrobiología es el campo de investigación dedicado a estudiar cómo se originó la vida, cómo evoluciona y cómo se distribuye, tanto en nuestro planeta como en el resto del universo.
+
+14. Tres cualesquiera: biología, geología, química, física, astronomía.
+
+15. La misión robótica que explora directamente el suelo del satélite helado corresponde a la línea de trabajo dentro del sistema solar, con análisis directo de muestras; el telescopio que estudia la luz de la atmósfera del exoplaneta corresponde a la línea de trabajo fuera del sistema solar, con análisis a distancia. La diferencia principal es que una implica contacto físico con el lugar estudiado y la otra deduce información sin poder acceder directamente a él.
+
+16. Se podría afirmar que se ha detectado una señal indirecta llamativa que merece más investigación, ya que esa combinación de gases resulta difícil de explicar por procesos conocidos no biológicos. No se podría afirmar, con este único dato, que existe vida confirmada en ese planeta: haría falta descartar otras posibles causas no biológicas de esos gases y contrastar el hallazgo mediante observaciones adicionales antes de sacar una conclusión definitiva, igual que exige el rigor científico frente a cualquier explicación insuficientemente comprobada.
+
+## Soluciones — 5. La ciencia como tarea colectiva
+
+17. Respuesta abierta a partir del tema. Por ejemplo: interpretar una posible señal de vida en la atmósfera de un exoplaneta requiere astrónomos, químicos y biólogos trabajando juntos sobre los mismos datos.
+
+18. Afirmar que esas hipótesis son definitivas contradice la propia lógica del conocimiento científico, que avanza precisamente revisando y corrigiendo sus explicaciones cuando aparecen nuevos datos o nuevas técnicas; tratar una hipótesis actual como cerrada para siempre supone dar por finalizado un proceso que, por su propia naturaleza, sigue abierto.
+
+19. Un proyecto de esa envergadura sería inviable con una sola persona o un único campo científico porque analizar muestras marcianas exige competencias muy distintas entre sí: reconocer y clasificar los materiales geológicos, identificar su composición química, buscar posibles indicios biológicos y diseñar los instrumentos y procedimientos técnicos necesarios para hacerlo con garantías. Ninguna de esas tareas sustituye a las demás, así que el resultado final depende de que todas se completen y se combinen correctamente.
+
+## Soluciones — 6. Un planeta frágil: cerrar el curso
+
+20. Dos cualesquiera, distintas de las citadas en el apunte: la deforestación a gran escala, la sobreexplotación de acuíferos, la acidificación de los océanos, la generación masiva de residuos no biodegradables.
+
+21. Se dice que es un equilibrio porque la habitabilidad depende de que varias condiciones (distancia a la estrella, atmósfera, campo magnético, actividad geológica, agua líquida) se mantengan simultáneamente dentro de unos márgenes concretos; si alguna de esas condiciones se altera de forma suficientemente intensa, el conjunto puede dejar de sostener la vida tal y como existe hoy, igual que un equilibrio físico se rompe si se desplaza demasiado uno de sus apoyos.
+
+22. Respuesta personal abierta. Debe conectar, en 5-6 líneas, la dificultad de reunir todas las condiciones necesarias para la vida con una acción concreta de cuidado ambiental (por ejemplo, reducir el consumo de agua, participar en una iniciativa de reforestación local, reducir residuos plásticos, u otra distinta), argumentando por qué esa acción contribuye a proteger alguna de esas condiciones.
+
+## Reto final
+
+23. La secuencia de tres pasos (moléculas sencillas → biomoléculas → organización celular) muestra que lograr una membrana que agrupe biomoléculas corresponde, como mucho, al inicio del tercer paso, no a la creación de vida completa: faltaría, entre otras cosas, la capacidad de esa estructura para replicarse. Además, aplicando los rasgos de una explicación científica rigurosa, una afirmación tan rotunda como «ha creado vida de la nada» debería contrastarse con los detalles exactos del experimento y ser revisada por otros expertos antes de aceptarse sin más. Una versión más precisa sería: «el experimento logró que unas biomoléculas se organizaran dentro de una estructura con membrana estable, un avance relevante hacia el tercer paso de la secuencia, aunque todavía sin capacidad de replicarse ni evidencia de vida completa».
+
+24. Es un buen ejemplo de investigación interdisciplinar porque detectar e interpretar una posible biofirma exige combinar datos de astronomía (para obtener la luz del exoplaneta), de química (para identificar los gases presentes) y de biología (para valorar si esos gases son compatibles con procesos vivos), sin que ninguna de esas disciplinas pueda hacerlo sola. Al mismo tiempo, exige un rigor científico especialmente alto precisamente porque no es posible visitar el planeta ni repetir la observación en condiciones controladas de laboratorio: toda la conclusión depende de descartar con cuidado otras explicaciones no biológicas para esos mismos datos antes de afirmar nada sobre la posible presencia de vida.

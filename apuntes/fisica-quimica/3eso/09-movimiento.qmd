@@ -1,0 +1,535 @@
+---
+title: "El movimiento"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 9
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La interacción"
+saberes_basicos: >
+  Predicción de movimientos sencillos a partir de los conceptos de la cinemática,
+  formulando hipótesis comprobables sobre valores futuros de estas magnitudes,
+  validándolas a través del cálculo numérico, la interpretación de gráficas o el
+  trabajo experimental. Tipos de magnitudes escalares y vectoriales. Concepto de
+  posición, trayectoria y espacio recorrido. Velocidad media, velocidad
+  instantánea y aceleración.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+    donde: "Apartados 4 y 5: los problemas de velocidad y aceleración, con la exigencia de pasar todo a unidades del SI antes de sustituir y de comprobar el signo del resultado."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+    donde: "Apartado 6: la misma situación leída en una tabla, en una gráfica posición-tiempo y en una gráfica velocidad-tiempo, y qué dice cada formato que los otros no dicen."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartado 2 (escalares y vectoriales, y por qué el signo no es decoración) y el paso sistemático de km/h a m/s del apartado 4."
+objetivos:
+  - "Explicar por qué todo movimiento se describe respecto a un sistema de referencia"
+  - "Distinguir magnitudes escalares y vectoriales"
+  - "Diferenciar trayectoria, espacio recorrido y desplazamiento"
+  - "Calcular velocidad media y aceleración en unidades del SI"
+  - "Interpretar gráficas posición-tiempo y velocidad-tiempo"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/VelocAcelFuer.pdf; 4-eso/ConceptosMov.pdf, 4-eso/ApuntesMRU.pdf y 4-eso/ApuntesMRUA.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_4eso_movimiento_rectilineo-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se introducen las gráficas del movimiento. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso/movimiento/movimiento-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de trayectoria y desplazamiento. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Explicar por qué todo movimiento se describe respecto a un sistema de referencia"
+    actividades: "Apartado 1 (El sistema de referencia), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Distinguir magnitudes escalares y vectoriales"
+    actividades: "Apartado 2 (Escalares y vectoriales), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Diferenciar trayectoria, espacio recorrido y desplazamiento"
+    actividades: "Apartado 3 (Trayectoria, espacio recorrido y desplazamiento), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular velocidad media y aceleración en unidades del SI"
+    actividades: "Apartado 4 (La velocidad), ejercicios de esa sección"
+    criterio: "1.2, 3.2"
+  - objetivo: "Interpretar gráficas posición-tiempo y velocidad-tiempo"
+    actividades: "Apartado 6 (Las gráficas dicen cosas distintas), ejercicios de esa sección"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Ahora mismo vas a cien mil kilómetros por hora\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · La interacción |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Velocidad y gráficas del MRU (FyQ 2º ESO); factores de conversión (tema 1); coordenadas y gráficas (Matemáticas) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** por qué el movimiento siempre es relativo.
+2. **Distinguir** magnitudes escalares y vectoriales.
+3. **Diferenciar** trayectoria, espacio recorrido y desplazamiento.
+4. **Calcular** velocidad media y aceleración en unidades del SI.
+5. **Interpretar** gráficas de posición y de velocidad.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 1: pasa 72 km/h a m/s.
+2. De 2º ESO: ¿qué fórmula relaciona espacio, velocidad y tiempo?
+3. Del tema 1: ¿cuál es la unidad SI de la velocidad y de dónde sale?
+4. Vas sentado en un tren. ¿Te estás moviendo?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $72 : 3{,}6 = 20$ m/s.
+2. $v = \dfrac{e}{t}$.
+3. El **m/s**, que sale de dividir una unidad de espacio entre una de tiempo.
+4. **Depende de respecto a qué.** Respecto al asiento, no. Respecto al andén,
+   sí, y muy deprisa. Todo el apartado 1 va de eso, y no es una trampa: es la
+   idea de la que cuelga el resto del tema.
+:::
+
+## Ahora mismo vas a cien mil kilómetros por hora
+
+Estás sentado, quieto. Y sin embargo la Tierra recorre su órbita alrededor del
+Sol a unos **107 000 km/h**, y tú con ella.
+
+¿Entonces estás quieto o te mueves a cien mil por hora? Las dos cosas son
+ciertas, y no hay contradicción: **falta decir respecto a qué**. Respecto a tu
+silla estás quieto. Respecto al Sol vas lanzado.
+
+De ahí sale la primera regla de la física del movimiento: preguntar «¿esto se
+mueve?» sin decir respecto a qué es una pregunta incompleta.
+
+## 1. El sistema de referencia
+
+Un **sistema de referencia** es el punto respecto al cual se describe un
+movimiento. Y **hay que elegirlo antes de decir nada**.
+
+> Un cuerpo está en **movimiento** cuando su posición cambia respecto al sistema
+> de referencia elegido; está en **reposo** cuando no cambia.
+
+Fíjate en la consecuencia: el reposo y el movimiento no son propiedades del
+cuerpo. Son **relaciones** entre el cuerpo y el sistema que has elegido.
+
+*Ejemplo:* un pasajero sentado en un autobús está en reposo respecto al conductor
+y en movimiento respecto a una persona de la acera. Los dos tienen razón, porque
+no están respondiendo a la misma pregunta.
+
+::: {.callout-note title="Vocabulario"}
+- **Sistema de referencia**: el punto u objeto respecto al cual se describe el movimiento.
+- **Posición**: dónde está un cuerpo respecto a ese sistema.
+- **Trayectoria**: la línea que va dibujando al moverse.
+- **Cinemática**: la parte de la física que describe el movimiento sin preguntarse por su causa.
+:::
+
+### Ejercicios
+
+1. ● Pon un ejemplo de un objeto que esté a la vez en reposo y en movimiento según quién lo mire.
+2. ● ¿Qué sistema de referencia usas cuando dices que un coche va a 90 km/h?
+3. ●● Dos trenes van uno junto al otro a la misma velocidad. Describe qué ve un pasajero de uno mirando al otro.
+4. ●●● ¿Tiene sentido preguntar si el Sol se mueve? Explica qué haría falta añadir a la pregunta.
+
+## 2. Escalares y vectoriales
+
+No todas las magnitudes se describen con un número.
+
+| | Qué hace falta para describirla | Ejemplos |
+|---|---|---|
+| **Escalar** | Un número y su unidad | Masa, tiempo, temperatura, volumen |
+| **Vectorial** | Número, unidad, **dirección y sentido** | Posición, desplazamiento, velocidad, fuerza |
+
+Decir «voy a 20 m/s» no basta para saber dónde acabarás: hace falta saber **hacia
+dónde**.
+
+### 2.1 En una recta, el signo hace de dirección
+
+En este curso los movimientos son en línea recta, así que la dirección se reduce
+a **dos sentidos**, y basta con un signo:
+
+```
+        ←  negativo            positivo  →
+    ────┼────┼────┼────┼────┼────┼────┼────
+       -3   -2   -1    0    1    2    3      (m)
+```
+
+$$v = +20 \ \text{m/s} \quad \text{(hacia la derecha)}
+\qquad
+v = -20 \ \text{m/s} \quad \text{(hacia la izquierda)}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Tratar el signo de una magnitud vectorial como si midiera «cuánto».
+
+Una velocidad de $-30$ m/s **no es menor** que una de $+20$ m/s: es mayor en
+módulo y va en sentido contrario. El signo dice **hacia dónde**, no **cuánto**.
+
+Y de ahí sale un aviso para el apartado 5: una aceleración negativa no significa
+siempre «frenar». Significa que apunta hacia el sentido negativo, que es otra
+cosa.
+:::
+
+### Ejercicios
+
+1. ● Clasifica en escalar o vectorial: masa, velocidad, temperatura, desplazamiento.
+2. ●● ¿Por qué la temperatura es escalar y la velocidad no?
+3. ●● Un coche va a $-15$ m/s y otro a $+10$ m/s. ¿Cuál va más rápido? ¿Van en el mismo sentido?
+4. ●●● Da un ejemplo de dos velocidades con el mismo módulo que sean distintas.
+
+## 3. Trayectoria, espacio recorrido y desplazamiento
+
+Tres palabras que en el lenguaje corriente se confunden y en física no son lo
+mismo.
+
+| | Qué es | Tipo |
+|---|---|---|
+| **Trayectoria** | La línea que describe el cuerpo | Es una línea, no un número |
+| **Espacio recorrido** ($e$) | La longitud de esa línea | **Escalar**, nunca negativo |
+| **Desplazamiento** ($\Delta x$) | Del punto inicial al final, en línea recta | **Vectorial**, con signo |
+
+### 3.1 El caso que lo aclara todo
+
+Sales de casa, andas 100 m hasta el quiosco y vuelves.
+
+```
+    casa                                  quiosco
+      ●───────────────────────────────────────●
+      └──────────────  100 m  ────────────────┘
+                    ida y vuelta
+```
+
+$$\text{espacio recorrido} = 100 + 100 = 200 \ \text{m}$$
+$$\text{desplazamiento} = 0 \ \text{m}$$
+
+**Has andado 200 metros y no te has desplazado nada**, porque acabas donde
+empezaste. Las dos afirmaciones son ciertas y miden cosas distintas: una, cuánto
+camino hiciste; otra, cuánto cambió tu posición.
+
+::: {.callout-tip title="Recuerda"}
+El espacio recorrido y el desplazamiento **solo coinciden** cuando el movimiento
+es en línea recta y sin cambiar de sentido.
+
+En cuanto hay una curva o una vuelta atrás, el espacio recorrido es mayor que el
+módulo del desplazamiento. Nunca al revés: el camino más corto entre dos puntos
+es la recta.
+:::
+
+### Ejercicios
+
+1. ● Describe la trayectoria de: una pelota lanzada hacia arriba, la punta de la aguja de un reloj.
+2. ●● Un atleta da una vuelta completa a una pista de 400 m. Di su espacio recorrido y su desplazamiento.
+3. ●● Vas 3 km al norte y luego 4 km al sur. ¿Cuánto has recorrido? ¿Cuál es tu desplazamiento?
+4. ●●● ¿Puede el desplazamiento ser mayor que el espacio recorrido? Justifícalo.
+
+## 4. La velocidad
+
+### 4.1 Velocidad media
+
+$$v_m = \frac{\Delta x}{\Delta t}$$
+
+Mide **el ritmo medio** de todo el trayecto, no lo que marcaba el velocímetro en
+cada instante.
+
+### Ejemplo resuelto
+
+*Un ciclista recorre 300 m en línea recta en 25 s. Calcula su velocidad media en
+m/s y en km/h.*
+
+$$v_m = \frac{300}{25} = 12 \ \text{m/s}$$
+
+Y en km/h, con el factor del tema 1:
+
+$$12 \cdot 3{,}6 = 43{,}2 \ \text{km/h}$$
+
+**Comprobación de sentido**: 43 km/h es una velocidad plausible para un ciclista.
+Si te hubiera salido 4,3 o 432, la coma estaría mal.
+
+### 4.2 Velocidad instantánea
+
+Es la de **un instante concreto**: la que marca el velocímetro. Se obtiene
+calculando la velocidad media en un intervalo de tiempo tan pequeño que la
+velocidad casi no cambie dentro de él.
+
+La distinción importa. Si haces 120 km en 2 h, tu velocidad media es 60 km/h, y
+eso es compatible con haber ido a 120 en la autovía y haber estado media hora
+parado en un atasco. **La media no dice nada de lo que pasó por el camino.**
+
+### Ejemplo a medias
+
+*Un tren recorre 54 km en 30 minutos. Calcula su velocidad media en m/s.*
+
+Primero **todo al SI**, que es donde se pierden la mitad de los puntos:
+
+$$54 \ \text{km} = \underline{\phantom{54\,000}} \ \text{m}
+\qquad
+30 \ \text{min} = \underline{\phantom{1\,800}} \ \text{s}$$
+
+$$v_m = \frac{\underline{\phantom{54\,000}}}{\underline{\phantom{1\,800}}}
+= \underline{\phantom{30}} \ \text{m/s}$$
+
+Y comprueba pasándolo a km/h: ¿sale un número razonable para un tren?
+
+### Ejercicios
+
+1. ● Un coche recorre 240 km en 3 h. Calcula su velocidad media en km/h.
+2. ● Pasa el resultado anterior a m/s.
+3. ●● Un corredor hace 100 m en 12,5 s. Calcula su velocidad media en m/s y en km/h.
+4. ●● ¿Cuánto tarda un tren a 30 m/s en recorrer 9 km?
+5. ●●● Vas 60 km a 60 km/h y otros 60 km a 120 km/h. ¿Es tu velocidad media 90 km/h? Calcúlala de verdad.
+
+## 5. La aceleración
+
+Un cuerpo **acelera** cuando su velocidad cambia: porque aumenta, porque
+disminuye o porque cambia de dirección.
+
+$$a = \frac{\Delta v}{\Delta t} = \frac{v_f - v_i}{t}$$
+
+Su unidad SI sale de la fórmula, como todas las derivadas del tema 1:
+
+$$\frac{\text{m/s}}{\text{s}} = \text{m/s}^2$$
+
+Y significa literalmente **cuántos m/s gana o pierde cada segundo**. Una
+aceleración de 3 m/s² quiere decir que cada segundo va 3 m/s más rápido.
+
+### Ejemplo resuelto
+
+*Un coche pasa de 0 a 100 km/h en 5 s. Calcula su aceleración.*
+
+Primero al SI:
+
+$$v_f = \frac{100}{3{,}6} = 27{,}8 \ \text{m/s}
+\qquad v_i = 0 \qquad t = 5 \ \text{s}$$
+
+$$a = \frac{27{,}8 - 0}{5} = 5{,}6 \ \text{m/s}^2$$
+
+Interpretación: cada segundo gana 5,6 m/s, es decir unos 20 km/h por segundo.
+
+### Ejemplo resuelto
+
+*Un ciclista que va a 20 m/s frena hasta 5 m/s en 3 s. Calcula su aceleración.*
+
+$$a = \frac{5 - 20}{3} = \frac{-15}{3} = -5 \ \text{m/s}^2$$
+
+**Sale negativa, y tiene sentido**: la velocidad disminuye, así que el cambio de
+velocidad apunta en sentido contrario al movimiento.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Traducir «aceleración negativa» por «frenar», siempre.
+
+No siempre. Lo que dice el signo es **hacia dónde apunta la aceleración**:
+
+- Si la aceleración tiene **el mismo signo** que la velocidad, el cuerpo
+  **acelera**.
+- Si tiene **signo contrario**, el cuerpo **frena**.
+
+Un coche que va marcha atrás cada vez más rápido tiene velocidad negativa y
+aceleración negativa, y no está frenando en absoluto.
+
+La regla no es mirar el signo de $a$: es **comparar los signos de $a$ y de $v$**.
+:::
+
+### Ejercicios
+
+1. ● Un coche pasa de 10 a 25 m/s en 5 s. Calcula su aceleración.
+2. ●● Un tren frena de 30 m/s a 0 en 20 s. Calcula su aceleración e interpreta el signo.
+3. ●● Una moto acelera a 4 m/s² durante 6 s partiendo del reposo. ¿Qué velocidad alcanza?
+4. ●●● Un cuerpo tiene $v = -12$ m/s y $a = -3$ m/s². ¿Está frenando o acelerando? Justifícalo.
+
+## 6. Las gráficas dicen cosas distintas
+
+El criterio 3.1 del decreto pide relacionar formatos. Aquí hay tres —tabla,
+gráfica de posición y gráfica de velocidad— y **cada uno enseña algo que los
+otros esconden**.
+
+### 6.1 Los datos
+
+Un coche arranca y se aleja en línea recta:
+
+| Tiempo (s) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Posición (m) | 0 | 10 | 20 | 30 | 40 |
+| Velocidad (m/s) | 10 | 10 | 10 | 10 | 10 |
+
+### 6.2 Gráfica posición-tiempo
+
+```
+  x (m)
+   40 │                        ●
+      │                   ╱
+   30 │              ●
+      │         ╱
+   20 │    ●
+      │ ╱
+   10 ●
+      └───┴───┴───┴───┴────  t (s)
+      0   1   2   3   4
+```
+
+Sale una **recta**. Y su inclinación —la pendiente— **es la velocidad**: cuanto
+más empinada, más deprisa. Una línea horizontal significaría que la posición no
+cambia, es decir, **cuerpo parado**.
+
+### 6.3 Gráfica velocidad-tiempo
+
+```
+  v (m/s)
+   10 ●───●───●───●───●
+      │
+    5 │
+      └───┴───┴───┴───┴────  t (s)
+      0   1   2   3   4
+```
+
+Aquí la recta es **horizontal**, y significa justo lo contrario: velocidad
+constante, es decir, **el cuerpo sí se mueve** y siempre igual de rápido.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Leer las dos gráficas como si fueran la misma.
+
+**Una línea horizontal significa cosas opuestas en cada una:**
+
+| En posición-tiempo | En velocidad-tiempo |
+|---|---|
+| El cuerpo está **parado** | El cuerpo va a **velocidad constante** |
+
+Antes de interpretar cualquier gráfica de este tema, **mira qué pone en el eje
+vertical**. Es el mismo consejo que en Matemáticas, y aquí se paga caro
+saltárselo.
+:::
+
+### 6.4 Y si el cuerpo acelera
+
+Cuando la velocidad no es constante, las dos gráficas cambian de forma:
+
+![Las mismas dos gráficas cuando el movimiento tiene aceleración, en vez de velocidad constante.](figuras/graficas-mrua.svg){#fig-graficas-mrua fig-alt="A la izquierda, la gráfica espacio-tiempo de un cuerpo que acelera: no es una recta sino una curva que se empina cada vez más, porque cada segundo se recorre más espacio. A la derecha, la gráfica velocidad-tiempo del mismo movimiento: una recta inclinada hacia arriba, no horizontal, con un triángulo punteado que marca que la pendiente de esa recta es la aceleración."}
+
+Compara con los apartados 6.2 y 6.3: allí, a velocidad constante, la gráfica
+espacio-tiempo era una recta y la de velocidad era horizontal. En cuanto el
+cuerpo acelera, la primera se curva y la segunda deja de ser horizontal: su
+pendiente pasa a ser la aceleración, igual que antes la pendiente de la
+espacio-tiempo era la velocidad.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: en el ejemplo del coche de 0 a 100 km/h salió $a = 5{,}6$ m/s². ¿Con
+cuántas cifras significativas deberías darlo si el dato fuera «100 km/h» con tres
+cifras? Y del apartado 3: en la tabla de arriba, ¿coinciden espacio recorrido y
+desplazamiento? ¿Por qué?
+:::
+
+### Ejercicios
+
+1. ● En una gráfica posición-tiempo, ¿qué significa un tramo horizontal?
+2. ● En una gráfica velocidad-tiempo, ¿qué significa un tramo horizontal?
+3. ●● Con la tabla del apartado 6.1, comprueba que la velocidad sale 10 m/s usando dos puntos cualesquiera.
+4. ●● Dibuja la gráfica posición-tiempo de alguien que anda 3 s, se para 2 s y sigue andando.
+5. ●●● En una gráfica velocidad-tiempo de un cuerpo que acelera, ¿qué forma tendría la línea? ¿Y en la de posición-tiempo?
+
+## Resumen visual
+
+**Todo es relativo**
+
+Sin **sistema de referencia** no hay respuesta a «¿se mueve?».
+
+**Escalares y vectoriales**
+
+| Escalar | Un número | Masa, tiempo, temperatura |
+|---|---|---|
+| Vectorial | Número **y sentido** | Velocidad, desplazamiento, fuerza |
+
+En línea recta, el **signo** hace de sentido. No mide cuánto.
+
+**Tres cosas distintas**
+
+| Trayectoria | La línea |
+|---|---|
+| Espacio recorrido | Su longitud. Escalar, nunca negativo |
+| Desplazamiento | Del principio al final. Vectorial |
+
+Ida y vuelta: 200 m recorridos, **0 m de desplazamiento**.
+
+**Las fórmulas**
+
+$$v_m = \frac{\Delta x}{\Delta t} \qquad a = \frac{v_f - v_i}{t}$$
+
+$$\text{de km/h a m/s} \ \longrightarrow \ \text{dividir entre } 3{,}6$$
+
+**Las gráficas**
+
+| Línea horizontal en $x$–$t$ | Parado |
+|---|---|
+| Línea horizontal en $v$–$t$ | Velocidad constante |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. «¿Se mueve?» es una pregunta incompleta hasta que dices respecto a qué.
+2. El signo de una magnitud vectorial dice hacia dónde, no cuánto.
+3. Se puede recorrer mucho camino y no desplazarse nada.
+4. Aceleración negativa no es sinónimo de frenar: compara su signo con el de la velocidad.
+5. Una línea horizontal significa lo contrario en cada una de las dos gráficas.
+:::
+
+## Autoevaluación
+
+1. Explica por qué un pasajero de un tren está a la vez en reposo y en movimiento.
+2. Clasifica en escalar o vectorial: tiempo, desplazamiento, masa, aceleración.
+3. Un ciclista da dos vueltas a un circuito de 500 m y vuelve al punto de partida. Di su espacio recorrido y su desplazamiento.
+4. Un coche recorre 150 km en 2 h. Calcula su velocidad media en km/h y en m/s.
+5. **Encuentra el error.** Un alumno calcula la velocidad de un tren que hace 36 km en 20 min como $36 : 20 = 1{,}8$ m/s. ¿Dónde falla?
+6. Un avión pasa de 0 a 270 km/h en 15 s. Calcula su aceleración en m/s².
+7. Un coche que va a 25 m/s frena hasta pararse en 5 s. Calcula su aceleración.
+8. **Verdadero o falso, justificando:** «Si la aceleración es negativa, el cuerpo está frenando».
+9. En una gráfica posición-tiempo la línea es horizontal entre $t = 4$ s y $t = 7$ s. ¿Qué ha hecho el cuerpo?
+10. ¿Puede un cuerpo tener velocidad cero y aceleración distinta de cero? Piensa en una pelota lanzada hacia arriba, justo en el punto más alto.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Porque son dos preguntas distintas. Respecto al vagón su posición no cambia, así que está en reposo. Respecto al andén su posición cambia continuamente, así que está en movimiento. Hace falta decir el sistema de referencia.
+
+2. Escalares: tiempo y masa. Vectoriales: desplazamiento y aceleración.
+
+3. Espacio recorrido: $2 \cdot 500 = 1\,000$ m. Desplazamiento: **0 m**, porque acaba donde empezó.
+
+4. $v_m = \frac{150}{2} = 75$ km/h, y $75 : 3{,}6 = 20{,}8$ m/s.
+
+5. Ha dividido kilómetros entre minutos y ha escrito el resultado en m/s, que son unidades que no ha usado. Hay que pasar todo al SI primero: $36$ km $= 36\,000$ m y $20$ min $= 1\,200$ s, luego $v = \frac{36\,000}{1\,200} = 30$ m/s.
+
+6. $270 : 3{,}6 = 75$ m/s, luego $a = \frac{75 - 0}{15} = 5$ m/s².
+
+7. $a = \frac{0 - 25}{5} = -5$ m/s². El signo negativo indica que la aceleración apunta en sentido contrario al movimiento, que es lo que hace que frene.
+
+8. **Falso.** Depende de con qué signo se compare. Si la velocidad también es negativa, el cuerpo va cada vez más rápido en sentido negativo: está acelerando. Frenar es que $a$ y $v$ tengan **signos contrarios**.
+
+9. Ha estado **parado** durante esos 3 segundos: su posición no cambió.
+
+10. **Sí.** En el punto más alto la pelota se detiene un instante ($v = 0$), pero la gravedad sigue actuando y la aceleración vale unos 9,8 m/s² hacia abajo. Por eso no se queda ahí flotando: al instante siguiente ya baja.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Sistema de referencia | | | |
+| Escalares y vectoriales | | | |
+| Recorrido y desplazamiento | | | |
+| Velocidad media | | | |
+| Aceleración y su signo | | | |
+| Leer las dos gráficas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "El hombre móvil"** — PhET Interactive Simulations, Universidad de Colorado. Se arrastra un muñeco y se ven a la vez las tres gráficas de posición, velocidad y aceleración: es el apartado 6 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/legacy/moving-man>
+- **Simulación "Gráficas del movimiento"** — PhET, Universidad de Colorado. Permite construir un movimiento y comparar los dos tipos de gráfica. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/calculus-grapher>

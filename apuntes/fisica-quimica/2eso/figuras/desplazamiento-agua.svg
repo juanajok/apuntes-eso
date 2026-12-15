@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Medida del volumen de un sólido irregular por desplazamiento de agua</title>
+  <desc id="desc">Dos probetas graduadas de cero a cien mililitros. En la primera hay agua hasta la marca de cincuenta mililitros. En la segunda se ha sumergido por completo una piedra y el nivel ha subido hasta setenta. A la derecha, la resta: setenta menos cincuenta son veinte mililitros, que equivalen a veinte centímetros cúbicos. Ese es el volumen de la piedra.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="paso" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="30" class="tt" text-anchor="middle">Volumen de un cuerpo irregular</text>
+  <text x="142.0" y="56" class="et" text-anchor="middle">1. Solo agua</text>
+  <line x1="96" y1="270.0" x2="110" y2="270.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="275.0" class="num" text-anchor="end">0</text>
+  <line x1="96" y1="230.0" x2="110" y2="230.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="235.0" class="num" text-anchor="end">20</text>
+  <line x1="96" y1="190.0" x2="110" y2="190.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="195.0" class="num" text-anchor="end">40</text>
+  <line x1="96" y1="150.0" x2="110" y2="150.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="155.0" class="num" text-anchor="end">60</text>
+  <line x1="96" y1="110.0" x2="110" y2="110.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="115.0" class="num" text-anchor="end">80</text>
+  <line x1="96" y1="70.0" x2="110" y2="70.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="90" y="75.0" class="num" text-anchor="end">100</text>
+  <rect x="96" y="170.0" width="92" height="100.0" fill="#cfe4f0"/>
+  <path d="M 96 70 L 96 270 L 188 270 L 188 70" fill="none" stroke="#52606d" stroke-width="2"/>
+  <line x1="92" y1="170.0" x2="192" y2="170.0" stroke="#3d7ea6" stroke-width="2.4"/>
+  <text x="142.0" y="296" class="et" text-anchor="middle">50 mL</text>
+  <text x="362.0" y="56" class="et" text-anchor="middle">2. Con el objeto dentro</text>
+  <line x1="316" y1="270.0" x2="330" y2="270.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="275.0" class="num" text-anchor="end">0</text>
+  <line x1="316" y1="230.0" x2="330" y2="230.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="235.0" class="num" text-anchor="end">20</text>
+  <line x1="316" y1="190.0" x2="330" y2="190.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="195.0" class="num" text-anchor="end">40</text>
+  <line x1="316" y1="150.0" x2="330" y2="150.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="155.0" class="num" text-anchor="end">60</text>
+  <line x1="316" y1="110.0" x2="330" y2="110.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="115.0" class="num" text-anchor="end">80</text>
+  <line x1="316" y1="70.0" x2="330" y2="70.0" stroke="#52606d" stroke-width="1.2"/>
+  <text x="310" y="75.0" class="num" text-anchor="end">100</text>
+  <rect x="316" y="130.0" width="92" height="140.0" fill="#cfe4f0"/>
+  <path d="M 346 246 l 12 -26 l 22 -6 l 16 20 l -8 22 z" fill="#7b8794" stroke="#52606d" stroke-width="1.4"/>
+  <path d="M 316 70 L 316 270 L 408 270 L 408 70" fill="none" stroke="#52606d" stroke-width="2"/>
+  <line x1="312" y1="130.0" x2="412" y2="130.0" stroke="#3d7ea6" stroke-width="2.4"/>
+  <text x="362.0" y="296" class="et" text-anchor="middle">70 mL</text>
+  <line x1="228" y1="170" x2="300" y2="170" stroke="#c0563a" stroke-width="2" marker-end="url(#paso)"/>
+  <rect x="500" y="120" width="184" height="104" rx="8" fill="#c0563a" fill-opacity="0.08" stroke="#c0563a" stroke-width="1.6"/>
+  <text x="592" y="148" class="et" text-anchor="middle">3. Resta</text>
+  <text x="592" y="176" class="tt" text-anchor="middle">70 − 50 = 20 mL</text>
+  <text x="592" y="200" class="et" text-anchor="middle">20 mL = 20 cm³</text>
+  <line x1="452" y1="170" x2="492" y2="170" stroke="#c0563a" stroke-width="2" marker-end="url(#paso)"/>
+  <text x="60" y="312" class="pq" text-anchor="start">El objeto empuja tanta agua como espacio ocupa: lo que sube el nivel</text>
+  <text x="60" y="330" class="pq" text-anchor="start">es su volumen. Debe quedar sumergido del todo, o saldrá menor.</text>
+</svg>

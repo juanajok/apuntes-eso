@@ -1,0 +1,305 @@
+---
+title: "Trigonometría: seno, coseno y tangente"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 9
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Razón entre longitudes de lados de triángulos semejantes como fundamento
+  de las razones trigonométricas. Razones trigonométricas básicas: seno,
+  coseno y tangente de un ángulo agudo. Resolución de triángulos
+  rectángulos y aplicación al cálculo de alturas y distancias inaccesibles.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+    donde: "Apartado 1: comprobar con dos triángulos semejantes de distinto tamaño que el cociente entre lados correspondientes es el mismo número, antes de enunciar que las razones trigonométricas dependen solo del ángulo."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 2: nombrar con precisión cateto opuesto, cateto adyacente e hipotenusa respecto a un ángulo concreto, antes de aplicar cualquier razón trigonométrica."
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartados 3 y 4: elegir seno, coseno o tangente según los datos conocidos (y su inversa, para hallar un ángulo) es la herramienta de cálculo del tema."
+objetivos:
+  - "Explicar por qué las razones entre los lados de un triángulo rectángulo dependen solo del ángulo, no del tamaño del triángulo"
+  - "Calcular el seno, el coseno y la tangente de un ángulo agudo de un triángulo rectángulo"
+  - "Calcular un lado desconocido de un triángulo rectángulo conociendo un ángulo y un lado"
+  - "Calcular un ángulo desconocido de un triángulo rectángulo y resolver problemas de alturas y distancias inaccesibles"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/08 Geometria en el plano 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la geometría del plano en 3º de ESO. Se comprobó que el índice de esa fuente (lugares geométricos, semejanza, teorema de Tales, teorema de Pitágoras, ángulos y áreas de polígonos y círculos) no incluye en ningún apartado las razones trigonométricas, y que semejanza, Tales y Pitágoras ya se cubrieron en profundidad en 2º de ESO (tema 8). Por eso esta fuente solo se usa para el repaso muy breve del apartado 1 (semejanza y Pitágoras como fundamento); el resto del tema, la trigonometría propiamente dicha, es contenido añadido de elaboración propia para cubrir el saber básico B.2 del decreto, ausente de esta fuente."
+trazabilidad:
+  - objetivo: "Explicar por qué las razones entre los lados de un triángulo rectángulo dependen solo del ángulo, no del tamaño del triángulo"
+    actividades: "Apartado 1 (Por qué la razón no depende del tamaño), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Calcular el seno, el coseno y la tangente de un ángulo agudo de un triángulo rectángulo"
+    actividades: "Apartado 2 (Seno, coseno y tangente), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+  - objetivo: "Calcular un lado desconocido de un triángulo rectángulo conociendo un ángulo y un lado"
+    actividades: "Apartado 3 (Calcular un lado desconocido), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular un ángulo desconocido de un triángulo rectángulo y resolver problemas de alturas y distancias inaccesibles"
+    actividades: "Apartado 4 (Calcular un ángulo y aplicaciones), ejemplo resuelto y ejercicios"
+    criterio: "1.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, el triángulo 3-4-5 reutilizado en varios apartados y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho parte de comparar dos triángulos de distinto tamaño con el mismo ángulo, para que el alumnado descubra por sí mismo, antes de cualquier definición, que el cociente entre lados no cambia."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Geometría |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Semejanza de triángulos, razón de semejanza, teorema de Pitágoras (tema 8, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** por qué las razones entre los lados de un triángulo rectángulo dependen solo del ángulo.
+2. **Calcular** el seno, el coseno y la tangente de un ángulo agudo.
+3. **Calcular** un lado desconocido de un triángulo rectángulo.
+4. **Calcular** un ángulo desconocido y resolver problemas de alturas y distancias.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 8 (2º ESO): si dos triángulos son semejantes con razón $k=2$, ¿qué relación hay entre sus lados correspondientes?
+2. Del tema 8 (2º ESO): en un triángulo rectángulo de catetos 6 y 8, calcula la hipotenusa con el teorema de Pitágoras.
+3. En un triángulo rectángulo, ¿cómo se llama el lado opuesto al ángulo recto?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Cada lado del triángulo grande mide el doble que su correspondiente en el pequeño.
+2. $\sqrt{6^2+8^2}=\sqrt{36+64}=\sqrt{100}=10$.
+3. La **hipotenusa**.
+
+Este tema usa exactamente esas dos ideas —semejanza y Pitágoras— para
+justificar por qué existen unas razones que dependen solo del ángulo de un
+triángulo rectángulo, sin importar su tamaño.
+:::
+
+## Dos triángulos, un mismo ángulo
+
+Dibuja un triángulo rectángulo de catetos 3 y 4 (hipotenusa 5) y, al lado,
+otro de catetos 6 y 8 (hipotenusa 10): es el mismo triángulo ampliado al
+doble. Los dos comparten el mismo ángulo agudo. Si divides el cateto menor
+entre la hipotenusa en cada uno, ¿obtienes el mismo número en los dos
+casos? Ese cociente, que no cambia aunque el triángulo sea más grande o
+más pequeño, es la base de toda la trigonometría.
+
+## 1. Por qué la razón no depende del tamaño
+
+Dos triángulos rectángulos con el mismo ángulo agudo son **semejantes**
+(tema 8, 2º ESO): tienen la misma forma, aunque distinto tamaño. Por eso,
+el cociente entre dos lados correspondientes cualesquiera es siempre el
+mismo número, sea cual sea la razón de semejanza $k$.
+
+### Ejemplo resuelto
+
+*Comprueba que 3-4-5 y 6-8-10 son triángulos rectángulos (con Pitágoras) y
+que el cociente entre el cateto menor y la hipotenusa es el mismo en
+ambos.*
+
+$$3^2+4^2=9+16=25=5^2 \ ✓ \qquad\qquad 6^2+8^2=36+64=100=10^2 \ ✓$$
+
+$$\frac{3}{5}=0{,}6 \qquad\qquad \frac{6}{10}=0{,}6$$
+
+El cociente coincide: ambos triángulos comparten el mismo ángulo agudo (el
+segundo es el primero ampliado con razón de semejanza $k=2$), así que la
+razón entre sus lados correspondientes es idéntica.
+
+::: {.callout-tip title="Recuerda"}
+Esta es la idea clave de todo el tema: como el cociente entre lados solo
+depende del ángulo, se le puede poner nombre y tabularlo, sin tener que
+dibujar un triángulo nuevo cada vez.
+:::
+
+### Ejercicios
+
+1. ● Comprueba que 5-12-13 es un triángulo rectángulo aplicando Pitágoras.
+2. ● El triángulo 10-24-26 es una ampliación de 5-12-13. Calcula la razón de semejanza.
+3. ●● Calcula el cociente entre el cateto de 12 y la hipotenusa en el triángulo 5-12-13, y el mismo cociente en 10-24-26. ¿Coinciden?
+4. ●●● Explica, usando la razón de semejanza, por qué el cociente entre dos lados correspondientes de dos triángulos rectángulos semejantes es siempre el mismo número.
+
+## 2. Seno, coseno y tangente
+
+Para un ángulo agudo $\alpha$ de un triángulo rectángulo, se definen tres
+razones trigonométricas:
+
+$$\sin\alpha = \frac{\text{cateto opuesto}}{\text{hipotenusa}} \qquad
+\cos\alpha = \frac{\text{cateto adyacente}}{\text{hipotenusa}} \qquad
+\tan\alpha = \frac{\text{cateto opuesto}}{\text{cateto adyacente}}$$
+
+Del teorema de Pitágoras se deduce una relación entre seno y coseno:
+
+$$\sin^2\alpha + \cos^2\alpha = 1$$
+
+### Ejemplo resuelto
+
+*En el triángulo 3-4-5, para el ángulo $\alpha$ opuesto al cateto de 3,
+calcula $\sin\alpha$, $\cos\alpha$ y $\tan\alpha$, y comprueba la relación
+$\sin^2\alpha+\cos^2\alpha=1$.*
+
+$$\sin\alpha=\frac{3}{5}=0{,}6 \qquad\qquad \cos\alpha=\frac{4}{5}=0{,}8 \qquad\qquad \tan\alpha=\frac{3}{4}=0{,}75$$
+
+Compruebo: $0{,}6^2+0{,}8^2 = 0{,}36+0{,}64 = 1$. ✓ También:
+$\frac{\sin\alpha}{\cos\alpha}=\frac{0{,}6}{0{,}8}=0{,}75=\tan\alpha$. ✓
+
+![Hipotenusa, cateto opuesto y cateto adyacente cambian de nombre según el ángulo que se tome como referencia.](figuras/triangulo-rectangulo-razones.svg){#fig-triangulo-razones fig-alt="Un triángulo rectángulo con vértices A, B y C. El ángulo recto está en C, marcado con un pequeño cuadrado, y el ángulo agudo α está en A, marcado con un arco. El lado AC, horizontal en la base, mide 4 unidades y es el cateto adyacente a α. El lado CB, vertical a la derecha, mide 3 unidades y es el cateto opuesto a α. El lado AB, la hipotenusa, mide 5 unidades. A la derecha aparecen las tres razones: seno α = opuesto/hipotenusa = 3/5 = 0,6; coseno α = adyacente/hipotenusa = 4/5 = 0,8; tangente α = opuesto/adyacente = 3/4 = 0,75."}
+
+::: {.callout-note title="Vocabulario"}
+- **Cateto opuesto**: el lado que no toca al ángulo $\alpha$.
+- **Cateto adyacente**: el cateto que sí toca al ángulo $\alpha$ (sin ser la hipotenusa).
+- **Hipotenusa**: el lado opuesto al ángulo recto, siempre el más largo.
+:::
+
+### Ejercicios
+
+1. ● En un triángulo rectángulo de catetos 6 y 8 e hipotenusa 10, calcula el seno, el coseno y la tangente del ángulo opuesto al cateto de 6.
+2. ● Con los datos del ejercicio 1, comprueba que $\sin^2\alpha+\cos^2\alpha=1$.
+3. ●● En un triángulo rectángulo de catetos 5 y 12 e hipotenusa 13, calcula el seno, el coseno y la tangente del ángulo opuesto al cateto de 12.
+4. ●●● Sabiendo que $\sin\alpha=0{,}6$, calcula $\cos\alpha$ sin conocer el triángulo, usando $\sin^2\alpha+\cos^2\alpha=1$.
+
+## 3. Calcular un lado desconocido
+
+Si se conoce un ángulo y un lado de un triángulo rectángulo, se puede
+calcular cualquier otro lado despejando en la razón trigonométrica
+adecuada.
+
+### Ejemplo resuelto
+
+*Una rampa forma un ángulo de 30° con el suelo y mide 4 m de longitud
+(hipotenusa). Calcula la altura que salva, usando $\sin30°=0{,}5$.*
+
+$$\sin30° = \frac{\text{altura}}{\text{hipotenusa}} \Rightarrow \text{altura} = 4 \cdot 0{,}5 = 2 \ \text{m}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar el coseno cuando el dato conocido es el cateto opuesto, o el seno
+cuando es el adyacente. Antes de elegir la razón, identifica qué lado
+buscas y cuál conoces, y elige la razón que los relacione a los dos.
+:::
+
+### Ejercicios
+
+1. ● Un triángulo rectángulo tiene hipotenusa 10 y un ángulo de 30°. Calcula el cateto opuesto a ese ángulo ($\sin30°=0{,}5$).
+2. ● Un triángulo rectángulo tiene hipotenusa 8 y un ángulo de 60°. Calcula el cateto adyacente ($\cos60°=0{,}5$).
+3. ●● Una escalera de 5 m está apoyada contra una pared formando un ángulo de 53° con el suelo. Calcula la altura que alcanza en la pared ($\sin53°\approx0{,}80$).
+4. ●●● Un poste vertical de 6 m proyecta una sombra cuando el sol forma un ángulo de 40° con el horizonte. Calcula la longitud de la sombra ($\tan40°\approx0{,}84$; relaciona el poste y la sombra mediante la tangente).
+
+### Ejemplo a medias
+
+*Un triángulo rectángulo tiene hipotenusa 12 y un ángulo de 60°. Calcula el
+cateto opuesto a ese ángulo ($\sin60°\approx0{,}87$).*
+
+$$\sin60° = \frac{\text{cateto opuesto}}{\underline{\phantom{12}}} \Rightarrow \text{cateto opuesto} = 12 \cdot \underline{\phantom{0{,}87}} = \underline{\phantom{10{,}44}} \ \text{m}$$
+
+## 4. Calcular un ángulo y aplicaciones
+
+Cuando se conocen dos lados pero no el ángulo, se calcula la razón
+trigonométrica correspondiente y se usa su función inversa con la
+calculadora: $\sin^{-1}$ (arcoseno), $\cos^{-1}$ (arcocoseno) o
+$\tan^{-1}$ (arcotangente).
+
+### Ejemplo resuelto
+
+*Desde un punto situado a 20 m de la base de una torre, el ángulo de
+elevación hasta la parte más alta es de 35°. Calcula la altura de la
+torre, usando $\tan35°\approx0{,}70$.*
+
+$$\tan35° = \frac{\text{altura}}{20} \Rightarrow \text{altura} = 20 \cdot 0{,}70 = 14 \ \text{m}$$
+
+::: {.callout-note title="Vocabulario"}
+- **Ángulo de elevación**: el ángulo que forma la visual hacia un punto alto con la horizontal.
+- **Arcotangente** ($\tan^{-1}$): la función inversa de la tangente; da el ángulo a partir del cociente entre catetos.
+:::
+
+### Ejercicios
+
+1. ● Calcula, con la calculadora, el ángulo cuya tangente vale 1 (pista: ¿qué ángulo notable tiene tangente 1?).
+2. ● Un triángulo rectángulo tiene catetos 6 y 8. Calcula el ángulo opuesto al cateto de 6 usando la arcotangente.
+3. ●● Desde un punto situado a 15 m de la base de un árbol, el ángulo de elevación hasta la copa es de 40°. Calcula la altura del árbol ($\tan40°\approx0{,}84$).
+4. ●●● Una persona de 1,70 m observa la punta de un edificio con un ángulo de elevación de 50° desde 30 m de distancia. Calcula la altura total del edificio, sumando la altura de la persona ($\tan50°\approx1{,}19$).
+
+## Resumen visual
+
+**Razones trigonométricas** (ángulo agudo $\alpha$)
+
+$$\sin\alpha=\frac{\text{opuesto}}{\text{hipotenusa}} \qquad
+\cos\alpha=\frac{\text{adyacente}}{\text{hipotenusa}} \qquad
+\tan\alpha=\frac{\text{opuesto}}{\text{adyacente}}=\frac{\sin\alpha}{\cos\alpha}$$
+
+$$\sin^2\alpha+\cos^2\alpha=1$$
+
+**Hallar un lado**: despejar en la razón adecuada, conocido el ángulo.
+
+**Hallar un ángulo**: aplicar la función inversa ($\sin^{-1}$, $\cos^{-1}$, $\tan^{-1}$) sobre el cociente conocido.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En triángulos rectángulos semejantes, el cociente entre lados correspondientes es siempre el mismo, porque depende solo del ángulo.
+2. Seno, coseno y tangente relacionan cateto opuesto, cateto adyacente e hipotenusa con ese ángulo.
+3. $\sin^2\alpha+\cos^2\alpha=1$ es consecuencia directa del teorema de Pitágoras.
+4. Para hallar un lado, se despeja en la razón que relacione el dato conocido con el buscado.
+5. Para hallar un ángulo, se usa la función inversa de la razón correspondiente con la calculadora.
+:::
+
+## Autoevaluación
+
+1. Comprueba que 8-15-17 es un triángulo rectángulo.
+2. En el triángulo 8-15-17, calcula el seno del ángulo opuesto al cateto de 8.
+3. Con los datos del ejercicio 2, calcula el coseno de ese mismo ángulo y comprueba $\sin^2\alpha+\cos^2\alpha=1$.
+4. Un triángulo rectángulo tiene hipotenusa 20 y un ángulo de 30°. Calcula el cateto opuesto ($\sin30°=0{,}5$).
+5. Un triángulo rectángulo tiene hipotenusa 14 y un ángulo de 60°. Calcula el cateto adyacente ($\cos60°=0{,}5$).
+6. Calcula, con la calculadora, el ángulo cuya tangente vale 1.
+7. Desde un punto a 25 m de la base de un edificio, el ángulo de elevación hasta lo más alto es de 35°. Calcula la altura ($\tan35°\approx0{,}70$).
+8. **Verdadero o falso, justificando:** «El seno de un ángulo agudo puede valer más de 1».
+9. **Encuentra el error.** Un alumno, para hallar un cateto conociendo la hipotenusa y un ángulo, usa la tangente en vez del seno o el coseno. ¿Por qué falla ese planteamiento?
+10. Explica con tus palabras por qué dos triángulos rectángulos distintos pueden tener exactamente el mismo seno para uno de sus ángulos.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $8^2+15^2=64+225=289=17^2$. ✓
+
+2. $\sin\alpha=\frac{8}{17}\approx0{,}47$.
+
+3. $\cos\alpha=\frac{15}{17}\approx0{,}88$. Comprobación: $0{,}47^2+0{,}88^2\approx0{,}22+0{,}77=0{,}99\approx1$ (la pequeña diferencia se debe al redondeo de los decimales).
+
+4. $\text{cateto opuesto}=20\cdot0{,}5=10$.
+
+5. $\text{cateto adyacente}=14\cdot0{,}5=7$.
+
+6. $45°$.
+
+7. $\text{altura}=25\cdot0{,}70=17{,}5$ m.
+
+8. **Falso.** El seno es un cociente entre un cateto y la hipotenusa, y en un triángulo rectángulo el cateto siempre es menor que la hipotenusa, así que el seno de un ángulo agudo está siempre entre 0 y 1.
+
+9. La tangente relaciona los dos catetos entre sí, no la hipotenusa. Si el dato conocido es la hipotenusa, hay que usar el seno (si se busca el cateto opuesto) o el coseno (si se busca el adyacente).
+
+10. Porque el seno depende solo del ángulo, no del tamaño del triángulo: dos triángulos rectángulos semejantes, por muy distinto que sea su tamaño, comparten el mismo ángulo y, por tanto, el mismo cociente entre cateto opuesto e hipotenusa.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar por qué la razón no depende del tamaño | | | |
+| Calcular seno, coseno y tangente | | | |
+| Calcular un lado desconocido | | | |
+| Calcular un ángulo y resolver problemas de alturas | | | |
+:::
+
+## Para ampliar
+
+- **Razones trigonométricas — Proyecto Descartes (RED Descartes)** — Escenas interactivas que muestran cómo varían seno, coseno y tangente al cambiar el ángulo. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Gráfica** — Para construir triángulos rectángulos y comprobar razones trigonométricas moviendo el ángulo. <https://www.geogebra.org/graphing>

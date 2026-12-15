@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Los seres vivos y su clasificación"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/07-clasificacion-seres-vivos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué hacen todos los seres vivos
+
+1. La zanahoria tiene nutrición **autótrofa**: fabrica su propia materia orgánica mediante fotosíntesis. La hiena tiene nutrición **heterótrofa**: se alimenta de materia orgánica que ya han fabricado otros seres vivos, en este caso comiendo carne.
+
+2. Por las hojas entra **dióxido de carbono (CO₂)**, tomado del aire, y sale **oxígeno**, como producto de la reacción.
+
+3. El tiburón se alimenta de otros animales (peces, focas, etc.), que a su vez se alimentan de animales más pequeños o de algas y plancton. Siguiendo la cadena hacia atrás se llega siempre a un organismo **autótrofo** —un alga o una bacteria capaz de hacer la fotosíntesis— que es quien fabricó, en origen, la materia orgánica que circula por toda la cadena.
+
+4. Dos ejemplos válidos, entre otros muchos posibles: los zarcillos de una vid se enroscan alrededor de cualquier soporte que tocan; las flores de muchas plantas se abren durante el día y se cierran por la noche. En ambos casos la planta capta un estímulo del medio (contacto, luz) y responde, aunque lo haga despacio y sin desplazarse.
+
+5. El coral en sí mismo es **heterótrofo**: no tiene cloroplastos propios y no puede fabricar su propia materia orgánica. Lo que ocurre es que vive en una asociación con las algas microscópicas que alberga en su interior, y son esas algas —organismos aparte— las que realizan la fotosíntesis y ceden parte del alimento fabricado al coral. Que el coral se beneficie de la fotosíntesis de otro organismo no lo convierte a él en autótrofo.
+
+## Soluciones — 2. Cómo se clasifica
+
+6. Dos criterios cualesquiera de los que aparecen en la tabla del apartado 2: tipo de célula (procariota o eucariota), número de células (unicelular o pluricelular), tipo de nutrición (autótrofa o heterótrofa) o presencia de pared celular.
+
+7. Un reino es cada uno de los grandes grupos en los que se divide el conjunto de todos los seres vivos, agrupando a los organismos que comparten un mismo origen y los mismos rasgos básicos de célula, número de células y nutrición.
+
+8. Porque el criterio científico de clasificación no es el parecido externo ni el medio en que se vive, sino el **parentesco**: se agrupa a los organismos que descienden de un antepasado común. La ballena es un mamífero (tiene pelo, pulmones y amamanta a sus crías) y el pez espada es un pez (branquias, escamas); su parecido de forma se debe a que ambos viven en el agua y han desarrollado un cuerpo hidrodinámico de forma independiente, no a que sean parientes cercanos.
+
+9. «Taxonomía» es la ciencia que se dedica a clasificar los seres vivos: decide en qué grupos se organizan y con qué criterios, de manera que cualquier organismo tenga un lugar preciso dentro de ese sistema.
+
+10. **No son la misma especie.** Según la definición del apartado, una especie es un conjunto de individuos que pueden reproducirse entre sí y tener descendencia **fértil**. El tigre y la leona pueden cruzarse y producir descendencia, pero esa descendencia (el «ligre») es estéril, es decir, no puede a su vez tener hijos. Al fallar la fertilidad de la descendencia, tigre y león se consideran especies distintas.
+
+## Soluciones — 3. Los cinco reinos
+
+11. Todos los organismos del reino moneras tienen célula **procariota**, es decir, sin núcleo diferenciado.
+
+12. El moho del pan pertenece al reino **hongos** (se alimenta absorbiendo materia orgánica, no hace fotosíntesis). El alga verde de la charca pertenece al reino **protoctistas** (es eucariota, no forma tejidos verdaderos y realiza fotosíntesis).
+
+13. Dos razones, entre otras posibles: los hongos no tienen cloroplastos y no realizan fotosíntesis, mientras que todas las plantas sí; y los hongos se alimentan absorbiendo materia orgánica del entorno, mientras que las plantas fabrican su propio alimento. Además, la pared celular de los hongos es de quitina y la de las plantas es de celulosa, otra diferencia que separa claramente ambos reinos.
+
+14. Las arqueas son organismos procariotas, igual que las bacterias, pero forman un grupo distinto porque su composición interna (ciertas moléculas de su membrana y de su material genético) es diferente. Además, muchas arqueas viven en ambientes extremos —aguas muy calientes, zonas muy saladas, medios muy ácidos— donde las bacterias corrientes no sobreviven.
+
+15. Aplicando la cascada de preguntas a cada organismo: **amapola** — eucariota, pluricelular con tejidos, fabrica su alimento → **plantas**. **Paramecio** — eucariota, unicelular, sin tejidos → **protoctistas**. **Champiñón** — eucariota, pluricelular, no fabrica su alimento (se alimenta absorbiendo) → **hongos**. **Hormiga** — eucariota, pluricelular, no fabrica su alimento y lo ingiere → **animales**.
+
+## Soluciones — 4. Ni todo encaja siempre
+
+16. **No.** Como se explica en el apartado, los virus no se consideran seres vivos (ya se vio en el tema 6) y, por tanto, quedan fuera de los cinco reinos, que solo clasifican organismos vivos.
+
+17. Que no se parezcan por fuera no significa que no puedan compartir reino: el reino protoctista es precisamente un grupo muy heterogéneo, formado por todos los organismos eucariotas que no encajan en los otros tres reinos (hongos, plantas o animales). Por eso caben en él desde una ameba microscópica hasta un alga de varios metros: lo que comparten no es el aspecto, sino no cumplir los rasgos que definen a los otros reinos.
+
+18. Porque es una herramienta creada por las personas para poner orden en la enorme diversidad de seres vivos, útil para estudiar y comunicarse, pero no una división que exista objetivamente en la naturaleza. Por eso aparecen casos que no encajan bien del todo, como los protoctistas (un grupo heterogéneo), los virus (que no entran en ningún reino) o los líquenes (que son dos organismos a la vez).
+
+19. El **hongo** aporta la estructura que retiene humedad y sujeta la asociación a una superficie donde apenas hay nutrientes, como la corteza de un tronco o una teja de pizarra. El **alga** (o una bacteria capaz de hacer fotosíntesis) aporta el alimento, porque es la que fabrica materia orgánica mediante fotosíntesis. Gracias a esa colaboración, el liquen resultante puede sobrevivir en superficies donde, por separado, ninguno de los dos organismos podría instalarse.
+
+## Soluciones — 5. Cómo se nombra una especie
+
+20. Un nombre científico tiene **dos palabras**, escritas en **latín**.
+
+21. Las tres formas correctas son: ***Felis catus***, ***Panthera leo***, ***Ursus arctos***. El género siempre lleva la primera letra en mayúscula y el resto en minúscula, la especie va enteramente en minúscula, y las dos palabras se escriben en cursiva.
+
+22. Porque un mismo nombre en latín significa exactamente lo mismo en cualquier país y en cualquier idioma, mientras que los nombres comunes cambian de una lengua a otra e incluso de una región a otra dentro del mismo idioma. Usar el nombre científico evita confusiones cuando científicos de distintos países hablan del mismo organismo.
+
+23. El sistema de nomenclatura binomial lo propuso **Carl von Linné**, en el **siglo XVIII**.
+
+24. Que comparten el mismo **género** (*Felis*), lo que indica un parentesco cercano entre ambos, aunque sean especies distintas (*catus* y *silvestris*). Es una situación parecida a la del lobo y el perro, que también comparten género y están estrechamente emparentados.
+
+## Soluciones — 6. Identificar con una clave
+
+25. Paso 1: ¿columna vertebral? **Sí** → paso 2. Paso 2: ¿plumas? **No** → paso 3. Paso 3: ¿pelo y mama de su madre? **Sí** → **mamífero**.
+
+26. Paso 1: ¿columna vertebral? **No** → paso 4. Paso 4: ¿tres partes y seis patas? **Sí** → **insecto**.
+
+27. Todas se basan en el mismo principio: una serie de preguntas de **dos salidas** (sí/no), cada una contestada observando un rasgo concreto, que van descartando opciones paso a paso hasta llegar a una única respuesta. Cambia lo que se identifica —minerales, seres vivos, animales—, pero la lógica de avanzar por descarte es siempre la misma.
+
+28. Paso 1: sin columna vertebral → paso 4. Paso 4: tres partes y seis patas → **insecto**. Lo que **no** se puede saber solo con estos datos es de qué insecto en concreto se trata (por ejemplo, si es un escarabajo, una hormiga o una mosca): la clave solo sitúa al animal en su grupo, no identifica la especie exacta.
+
+## Soluciones — Reto final
+
+29. Paso 1: ¿tiene núcleo? Sí, es eucariota → sigue. Paso 2: ¿es pluricelular con tejidos? Sí → sigue. Paso 3: ¿fabrica su propio alimento? No, se alimenta absorbiendo materia del tronco → sigue. Paso 4: ¿absorbe el alimento o lo ingiere? Absorbe → pertenece al reino **hongos**.
+
+30. La primera palabra, *Salamandra*, es el **género**; la segunda, *salamandra*, es el nombre de la **especie**. Escrito como «salamandra Salamandra» es incorrecto: hay que corregirlo a ***Salamandra salamandra***, con el género en mayúscula inicial, la especie en minúscula y las dos palabras en cursiva. En cuanto al reino: es un animal eucariota (tiene núcleo), pluricelular con tejidos, que no fabrica su propio alimento sino que lo ingiere, así que pertenece al reino **animales**.
+
+31. No sirve fijarse en el parecido externo porque dos organismos pueden parecerse mucho por fuera y no ser parientes —como el delfín y el tiburón—, o parecerse muy poco y pertenecer al mismo reino —como una ameba microscópica y un alga de varios metros, ambas protoctistas—. El criterio científico de clasificación se basa en rasgos internos que reflejan el parentesco real: el tipo de célula (procariota o eucariota), el número de células (unicelular o pluricelular) y el tipo de nutrición (autótrofa o heterótrofa), que son los que de verdad separan a los cinco reinos.

@@ -1,0 +1,128 @@
+---
+title: "Solucionario — Geometría dinámica: formas, movimientos y modelización"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/11-geometria-dinamica-formas-movimientos-modelizacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Traslaciones en el espacio
+
+1. $E'(2+5,\ -3+2,\ 1-4)=E'(7,-1,-3)$.
+
+2. $F'(-2+1,\ 0-5,\ 3+2)=F'(-1,-5,5)$.
+
+3. $G=(9-4,\ -1-(-2),\ 7-6)=(5,1,1)$.
+
+4. La segunda traslación se aplica sobre el resultado de la primera, así
+   que el vector único equivalente es la suma de ambos:
+   $(2,3,-1)+(-4,1,2)=(-2,4,1)$. Comprobación aplicando ese vector
+   directamente a $H$: $(0-2,\ 1+4,\ -3+1)=(-2,5,-2)$, el mismo resultado
+   que se obtiene aplicando las dos traslaciones por separado.
+
+5. $I'(4-3,\ -1+4,\ -2+0)=I'(1,3,-2)$.
+
+6. $J=(3-2,\ 5-(-4),\ 1-3)=(1,9,-2)$.
+
+7. Habría que aplicar el vector opuesto, $(-a,-b,-c)$: al sumarlo al
+   resultado de la traslación original, cada componente vuelve a su
+   valor de partida, porque $(x+a-a,\ y+b-b,\ z+c-c)=(x,y,z)$.
+
+## Soluciones — 2. Centros, ejes y planos de simetría
+
+1. Sí: el octaedro regular tiene centro de simetría, en su centro
+   geométrico (cada vértice tiene su opuesto exacto al otro lado del
+   centro).
+
+2. No: un prisma triangular regular carece de centro de simetría, porque
+   al invertir cualquier vértice de una base respecto al centro del
+   prisma, el punto resultante no cae sobre ningún vértice de la otra
+   base (las dos bases triangulares no encajan por esa inversión).
+
+3. Sí: el dodecaedro regular tiene centro de simetría, ya que cada
+   vértice, arista y cara tiene su correspondiente opuesto exacto al
+   otro lado del centro del sólido, igual que ocurre con el cubo.
+
+4. Respuesta abierta; ejemplos válidos: una hélice de ventilador de tres
+   aspas (eje de orden 3), una rueda de bicicleta con radios igualmente
+   espaciados (eje de orden alto, según el número de radios), o el
+   mecanismo de una noria (eje de orden igual al número de cabinas).
+
+5. Sí: una esfera tiene **infinitos** planos de simetría, ya que
+   cualquier plano que pase por su centro la divide en dos mitades
+   idénticas.
+
+6. Sí: un cono tiene plano de simetría (de hecho, infinitos), ya que
+   cualquier plano que contenga su eje de simetría refleja una mitad del
+   cono exactamente sobre la otra.
+
+7. Sí, comparten el mismo tipo de centro de simetría (ambos lo tienen,
+   en su centro geométrico). El octaedro regular es el poliedro **dual**
+   del cubo: se obtiene uniendo los centros de las caras del cubo, y
+   viceversa. Por esa relación de dualidad, ambos heredan los mismos
+   elementos de simetría (incluido el centro de simetría), aunque tengan
+   distinto número de caras, aristas y vértices.
+
+## Soluciones — 3. Movimientos directos e inversos en el espacio
+
+1. Es un movimiento **inverso**: una simetría central en el espacio
+   equivale a componer tres simetrías especulares (respecto a los tres
+   planos coordenados que pasan por el centro), y tres es un número
+   impar, así que el resultado invierte el sentido de los ángulos.
+
+2. Es un movimiento **inverso**, por su propia definición: invierte el
+   sentido de los ángulos, igual que cualquier simetría especular.
+
+3. Es **directo**: las traslaciones son movimientos directos, y
+   directo∘directo = directo.
+
+4. Con tres simetrías especulares (número impar) el resultado es
+   **inverso**: cada simetría invierte el sentido de los ángulos, y al
+   componer un número impar de inversiones, el efecto neto sigue siendo
+   una inversión. En general, un número **impar** de simetrías
+   especulares encadenadas da un movimiento inverso, y un número **par**
+   da un movimiento directo (las inversiones se van cancelando de dos en
+   dos).
+
+5. Es **directo**: tanto el giro como la traslación son movimientos
+   directos, y directo∘directo = directo.
+
+6. Es **directo**: la simetría especular es inversa y la simetría
+   central también es inversa (ver ejercicio 1), así que
+   inverso∘inverso = directo.
+
+7. Dos simetrías especulares respecto a planos paralelos producen el
+   mismo efecto que una traslación (en la dirección perpendicular a
+   ambos planos, con módulo el doble de la distancia entre ellos). Al
+   ser la composición de dos movimientos inversos, el resultado es
+   **directo**, lo que coincide con la regla de composición (y también
+   con que una traslación, por sí misma, es siempre un movimiento
+   directo).
+
+## Reto final
+
+1. $E'(2-1,\ -3+3,\ 1+2)=E'(1,0,3)$. Cualquier traslación es siempre un
+   movimiento **directo**, tal y como se ha visto en el apartado 3.
+
+2. La simetría central que define el centro de simetría del octaedro
+   regular equivale, como se explicó en el ejercicio 1 del apartado 3, a
+   componer tres simetrías especulares (un número impar), por lo que es
+   un movimiento **inverso**.
+
+3. Como la traslación es siempre un movimiento directo, y la composición
+   final (traslación seguida de la simetría especular) resulta inversa,
+   la simetría especular tuvo que ser, por sí sola, un movimiento
+   **inverso**: es la única posibilidad, ya que directo∘directo nunca da
+   inverso, así que la segunda parte de la cadena debe aportar la
+   inversión.
+
+4. Las traslaciones y los giros son siempre movimientos directos, así
+   que insertarlos en la cadena no cambia el carácter de directo o
+   inverso del resultado acumulado (directo∘directo sigue siendo
+   directo). Solo las simetrías especulares aportan una inversión cada
+   vez, así que el resultado final depende exclusivamente de si el
+   número total de simetrías especulares de la cadena es par (el
+   resultado es directo) o impar (el resultado es inverso).

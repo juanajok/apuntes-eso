@@ -1,0 +1,52 @@
+# IES La Fortuna — Leganés (Comunidad de Madrid).
+#
+# Dado de alta a partir de colegios/_plantilla_ies/. El reference.docx ya
+# tiene el membrete/pie sustituidos (nombre, dirección, código de centro,
+# web) y los estilos de tabla «Table»/«Compact» aplicados.
+#
+# Datos de contacto verificados en la web oficial del centro en EducaMadrid
+# (https://www.educa2.madrid.org/web/centro.ies.lafortuna.leganes) y
+# contrastados con buscocolegio.com — no se han añadido a este fichero
+# porque identidad.yml no tiene campos para teléfono/fax/correo, solo para
+# lo que aparece en el membrete y el pie de página:
+#   Teléfonos: 91 619 79 12 / 91 619 79 94 · Fax: 91 610 52 28
+#   Correo: ies.lafortuna.leganes@educa.madrid.org
+#   (el dato que se pasó inicialmente, sin «.org» al final, es incorrecto)
+#   Área territorial: Madrid-Sur
+
+colegio:
+  nombre: "IES La Fortuna"
+  nombre_corto: "IES La Fortuna"
+  tagline: "Comunidad de Madrid"
+  direccion: "Calle Castelo Branco, 4 · 28917 Leganés (Madrid)"
+  etiqueta_membrete: "Apuntes de clase"
+  licencia_defecto: "CC BY-SA 4.0"
+  logo: "logo.png"
+  reference_docx: "reference.docx"
+  codigo_centro: "28038872"
+  aviso_legal: "El contenido de este documento es responsabilidad exclusiva del IES emisor y no representa una comunicación oficial de la Consejería de Educación, Ciencia y Universidades."
+
+libro:
+  titulo: "Apuntes de clase — IES La Fortuna"
+  subtitulo: "Apuntes de clase · Docs as Code"
+  autor: "IES La Fortuna"
+
+# Colores oficiales de la Comunidad de Madrid, según el Manual de
+# Identidad Corporativa (BVCM050052, pág. 7 «colores corporativos»): rojo
+# y negro son los únicos dos colores de marca definidos oficialmente; no
+# hay paleta secundaria oficial, así que fondo_pale/borde/aviso son tonos
+# de apoyo derivados, no valores del manual. Se usan sin cambios porque el
+# centro no ha aportado un logo ni una paleta propia todavía —ver nota
+# sobre logo.png más abajo—.
+#   Rojo:  PANTONE 032 · CMYK 0/100/100/0 · RGB 253/0/0 · HTML ff0000
+#   Negro: PANTONE BLACK · CMYK 0/0/0/100 · RGB 0/0/0 · HTML 000000
+colores:
+  primario: "#FF0000"
+  secundario: "#000000"
+  fondo_pale: "#FFEAEA"
+  borde: "#D9A0A5"
+  aviso: "#C9862A"
+
+# logo.png: sigue siendo el escudo genérico de la Comunidad de Madrid (no
+# se ha aportado el escudo digitalizado propio del IES La Fortuna).
+# Sustitúyelo por el real en cuanto se tenga.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">El enlace iónico y el enlace covalente, comparados</title>
+  <desc id="desc">Dos paneles. A la izquierda, el enlace iónico entre sodio y cloro: el sodio, con un electrón de sobra en su última capa, se lo cede por completo al cloro, que tiene un hueco; el electrón viaja de un átomo a otro por una flecha curva. El resultado son un ion sodio positivo y un ion cloro negativo que se atraen eléctricamente. A la derecha, el enlace covalente entre dos átomos de hidrógeno: ninguno cede el electrón, sino que ambos comparten un par de electrones a medio camino entre los dos núcleos, y los dos cuentan ese par como propio. En el iónico hay transferencia completa; en el covalente, reparto.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="enl" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Dos formas de llegar al octeto: transferir o compartir</text>
+  <text x="190" y="54" class="et" text-anchor="middle">Enlace iónico: Na y Cl</text>
+  <circle cx="110" cy="170" r="30" fill="#c0563a" fill-opacity="0.20" stroke="#c0563a" stroke-width="2"/>
+  <text x="110" y="175" class="et" text-anchor="middle">Na</text>
+  <text x="110" y="128" class="pq" text-anchor="middle">2, 8, 1</text>
+  <circle cx="270" cy="170" r="30" fill="#3d7ea6" fill-opacity="0.20" stroke="#3d7ea6" stroke-width="2"/>
+  <text x="270" y="175" class="et" text-anchor="middle">Cl</text>
+  <text x="270" y="128" class="pq" text-anchor="middle">2, 8, 7</text>
+  <path d="M 136 156 Q 190.0 110 244 156" fill="none" stroke="#c99a2e" stroke-width="2" marker-end="url(#enl)"/>
+  <circle cx="190" cy="124" r="4" fill="#c99a2e"/>
+  <text x="190.0" y="104" class="pq" text-anchor="middle">1 electrón</text>
+  <text x="70" y="250" class="et" text-anchor="middle">Na</text>
+  <text x="80" y="240" class="pq" text-anchor="start">+</text>
+  <text x="310" y="250" class="et" text-anchor="middle">Cl</text>
+  <text x="300" y="240" class="pq" text-anchor="start">−</text>
+  <line x1="110" y1="250" x2="150" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#enl)"/>
+  <line x1="270" y1="250" x2="230" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#enl)"/>
+  <text x="190" y="264" class="pq" text-anchor="middle">se atraen: Na⁺Cl⁻</text>
+  <line x1="380" y1="60" x2="380" y2="300" stroke="#7b8794" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="550" y="54" class="et" text-anchor="middle">Enlace covalente: H y H</text>
+  <circle cx="480" cy="170" r="26" fill="#3d6b8c" fill-opacity="0.20" stroke="#3d6b8c" stroke-width="2"/>
+  <text x="480" y="175" class="et" text-anchor="middle">H</text>
+  <circle cx="620" cy="170" r="26" fill="#3d6b8c" fill-opacity="0.20" stroke="#3d6b8c" stroke-width="2"/>
+  <text x="620" y="175" class="et" text-anchor="middle">H</text>
+  <circle cx="544" cy="170" r="4.5" fill="#c99a2e"/>
+  <circle cx="556" cy="170" r="4.5" fill="#c99a2e"/>
+  <text x="550.0" y="130" class="pq" text-anchor="middle">par compartido</text>
+  <text x="550.0" y="232" class="pq" text-anchor="middle">los dos átomos cuentan</text>
+  <text x="550.0" y="248" class="pq" text-anchor="middle">el par como propio</text>
+</svg>

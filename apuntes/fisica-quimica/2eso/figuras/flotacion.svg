@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Relación entre densidad y flotación en agua</title>
+  <desc id="desc">Un recipiente con agua, cuya densidad es 1,00 gramos por centímetro cúbico. Cuatro bloques del mismo tamaño. El corcho, de densidad 0,24, flota asomando casi entero. El hielo, de 0,92, flota pero apenas asoma. El aluminio, de 2,70, y el plomo, de 11,30, están los dos en el fondo. La frontera es la densidad del agua: por debajo se flota, por encima se hunde.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="30" class="tt" text-anchor="middle">Flota lo que tiene menos densidad que el líquido</text>
+  <rect x="70" y="126" width="580" height="154" fill="#cfe4f0"/>
+  <path d="M 70 80 L 70 280 L 650 280 L 650 80" fill="none" stroke="#52606d" stroke-width="2"/>
+  <line x1="70" y1="126" x2="650" y2="126" stroke="#3d7ea6" stroke-width="2.4"/>
+  <text x="642" y="116" class="et" text-anchor="end">agua · d = 1,00 g/cm³</text>
+  <rect x="127.0" y="91.0" width="46" height="46" rx="3" fill="#cbae7f" stroke="#52606d" stroke-width="1.6"/>
+  <text x="150" y="61.03999999999999" class="et" text-anchor="middle">Corcho</text>
+  <text x="150" y="78.03999999999999" class="pq" text-anchor="middle">0,24</text>
+  <rect x="247.0" y="122.3" width="46" height="46" rx="3" fill="#dceaf2" stroke="#52606d" stroke-width="1.6"/>
+  <text x="270" y="92.32" class="et" text-anchor="middle">Hielo</text>
+  <text x="270" y="109.32" class="pq" text-anchor="middle">0,92</text>
+  <rect x="367.0" y="230.0" width="46" height="46" rx="3" fill="#b8bfc6" stroke="#52606d" stroke-width="1.6"/>
+  <text x="390" y="296" class="et" text-anchor="middle">Aluminio</text>
+  <text x="390" y="313" class="pq" text-anchor="middle">2,70</text>
+  <rect x="487.0" y="230.0" width="46" height="46" rx="3" fill="#6b7078" stroke="#52606d" stroke-width="1.6"/>
+  <text x="510" y="296" class="et" text-anchor="middle">Plomo</text>
+  <text x="510" y="313" class="pq" text-anchor="middle">11,30</text>
+  <line x1="70" y1="338" x2="350" y2="338" stroke="#3d7ea6" stroke-width="2"/>
+  <line x1="370" y1="338" x2="650" y2="338" stroke="#c0563a" stroke-width="2"/>
+  <text x="210" y="360" class="et" text-anchor="middle">d &lt; 1,00 g/cm³  →  FLOTA</text>
+  <text x="510" y="360" class="et" text-anchor="middle">d &gt; 1,00 g/cm³  →  SE HUNDE</text>
+</svg>

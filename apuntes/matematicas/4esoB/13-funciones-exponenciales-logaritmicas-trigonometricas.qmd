@@ -1,0 +1,261 @@
+---
+title: "Funciones exponenciales, logarítmicas y trigonométricas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 13
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Funciones exponenciales y logarítmicas. Funciones trigonométricas:
+  identificación de funciones periódicas y sus parámetros. Periodo y
+  frecuencia.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 1: elegir entre una tabla de valores o la fórmula de una función exponencial para describir un crecimiento (de bacterias, de una planta) según lo que se quiera comunicar."
+  - codigo: "5.2"
+    texto: "Analizar y poner en práctica conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 2: conectar la función logarítmica, como inversa de la exponencial, con los logaritmos ya estudiados (tema 2 de este curso)."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+    donde: "Apartado 3: emplear con precisión los términos «periodo» y «frecuencia» al describir un fenómeno periódico real, como la marea de un puerto."
+objetivos:
+  - "Representar mediante una tabla de valores una función exponencial $y=b^x$, distinguiendo el crecimiento del decrecimiento según la base"
+  - "Reconocer la función logarítmica como inversa de la función exponencial y calcular valores de ambas"
+  - "Identificar el periodo y la frecuencia de una función trigonométrica y aplicarlos a un fenómeno periódico real"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/12_Exponencial_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la función exponencial (apartados 1.1 y 1.2), la función logarítmica (apartado 2.3) y las funciones seno y coseno (apartado 3.1) en 4º ESO B. Se comprobó que la definición y las propiedades de los logaritmos (cálculo, cambio de base) ya se cubrieron en profundidad en el tema 2 de este curso, por lo que este apunte no repite esos cálculos y se centra en el aspecto de función: tablas de valores, crecimiento/decrecimiento, y la relación de inversa entre la función exponencial y la logarítmica. Del apartado 3 de la fuente se toma solo la periodicidad de seno y coseno (periodo $2\\pi$), dejando la función tangente fuera por no estar explícitamente en el reparto de este tema. Contenido, ejemplos y actividades de este apunte son de elaboración propia, con valores numéricos distintos a los de la fuente."
+trazabilidad:
+  - objetivo: "Representar mediante una tabla de valores una función exponencial $y=b^x$, distinguiendo el crecimiento del decrecimiento según la base"
+    actividades: "Apartado 1 (Función exponencial), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+  - objetivo: "Reconocer la función logarítmica como inversa de la función exponencial y calcular valores de ambas"
+    actividades: "Apartado 2 (Función logarítmica), ejemplo resuelto y ejercicios"
+    criterio: "5.2"
+  - objetivo: "Identificar el periodo y la frecuencia de una función trigonométrica y aplicarlos a un fenómeno periódico real"
+    actividades: "Apartado 3 (Funciones trigonométricas: periodicidad), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+dua:
+  representacion: "El apartado 3 recuerda explícitamente, en un aviso, la paridad de seno y coseno estudiada en el tema anterior, para que quien no la recuerde disponga de esa información sin tener que volver atrás."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 3 usa la marea de un puerto como fenómeno periódico real, mostrando que el vocabulario de periodo y frecuencia describe situaciones cotidianas y no solo gráficas abstractas."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra (funciones) |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Definición y cálculo de logaritmos (tema 2 de este curso); funciones pares e impares (tema 12 de este curso) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Representar** funciones exponenciales con tablas de valores.
+2. **Reconocer** la función logarítmica como inversa de la exponencial.
+3. **Identificar** el periodo y la frecuencia de una función trigonométrica.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $2^{-1}$ y $2^0$.
+2. Calcula $\log_3 9$ (tema 2 de este curso).
+3. Clasifica $f(x)=x^2$ como par, impar o ninguna (tema anterior).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2^{-1}=0{,}5$; $2^0=1$.
+2. $\log_3 9=2$, porque $3^2=9$.
+3. $f(x)=x^2$ es par, porque $f(-x)=(-x)^2=x^2=f(x)$.
+
+Este tema retoma los logaritmos y la simetría para presentarlos como
+**funciones**, con su gráfica y sus propiedades, y añade un tercer tipo
+de función nueva: las funciones trigonométricas.
+:::
+
+## Tres formas de crecer, deshacer y repetirse
+
+Ya conoces las funciones lineales y cuadráticas. Este tema presenta tres
+tipos de función con comportamientos muy distintos: la exponencial, que
+crece (o decrece) cada vez más deprisa; la logarítmica, que «deshace» a
+la exponencial; y las trigonométricas, que se repiten una y otra vez sin
+parar.
+
+## 1. Función exponencial
+
+::: {.callout-note title="Vocabulario"}
+Una función **exponencial** tiene la forma $y=b^x$, con $b>0$ y
+$b\neq1$. Si $b>1$, la función **crece**; si $0<b<1$, **decrece**.
+Siempre pasa por el punto $(0,1)$ (porque $b^0=1$) y nunca toma el
+valor $y=0$: el eje X es una **asíntota horizontal**.
+:::
+
+### Ejemplo resuelto
+
+*Una población de bacterias se multiplica por $3$ cada hora, empezando con $1$ bacteria: $y=3^x$. Construye una tabla de valores para $x=0,1,2,3,4$.*
+
+| $x$ (horas) | $0$ | $1$ | $2$ | $3$ | $4$ |
+|---|---|---|---|---|---|
+| $y=3^x$ | $1$ | $3$ | $9$ | $27$ | $81$ |
+
+El número de bacterias se multiplica por $3$ en cada hora: es un
+crecimiento exponencial, mucho más rápido que un crecimiento lineal
+(donde se sumaría siempre la misma cantidad).
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir una función **exponencial** ($y=b^x$, la variable en el
+exponente) con una función **potencial** ($y=x^b$, la variable en la
+base). Sus gráficas y su velocidad de crecimiento son muy distintas:
+$2^{10}=1024$, pero $10^2=100$.
+:::
+
+### Ejercicios
+
+1. ● Construye la tabla de valores de $y=2^x$ para $x=0,1,2,3,4$.
+2. ● Construye la tabla de valores de $y=\left(\dfrac{1}{2}\right)^x$ para $x=0,1,2,3,4$.
+3. ●● Explica por qué ninguna función exponencial $y=b^x$ (con $b>0$) puede tomar el valor $y=0$.
+4. ●●● Una planta de bambú crece según $y=100\cdot1{,}5^x$ (altura en cm, $x$ en días). Calcula la altura a los $0$, $2$ y $4$ días.
+
+### Ejemplo a medias
+
+*Construye la tabla de valores de $y=4^x$ para $x=0,1,2$.*
+
+$$y(0)=4^0=\underline{\phantom{1}} \qquad y(1)=4^1=\underline{\phantom{4}} \qquad y(2)=4^2=\underline{\phantom{16}}$$
+
+## 2. Función logarítmica
+
+::: {.callout-note title="Vocabulario"}
+La función **logarítmica** $y=\log_a x$ (con $a>0$, $a\neq1$) es la
+**función inversa** de la exponencial $y=a^x$: deshace lo que hace la
+exponencial. Pasa por el punto $(1,0)$ (porque $\log_a1=0$) y solo está
+definida para $x>0$: el eje Y es una **asíntota vertical**.
+:::
+
+### Ejemplo resuelto
+
+*Comprueba que $f(x)=2^x$ y $g(x)=\log_2x$ son funciones inversas, calculando $f(3)$ y $g(f(3))$.*
+
+$$f(3)=2^3=8$$
+
+$$g(f(3))=g(8)=\log_28=3 \quad (\text{porque } 2^3=8)$$
+
+El resultado, $3$, coincide con el valor de $x$ del que partí: $f$ y
+$g$ se «deshacen» entre sí porque son inversas.
+
+![Las dos curvas son reflejo exacto una de otra respecto a la recta y = x.](figuras/exponencial-logaritmica-inversas.svg){#fig-exponencial-logaritmica fig-alt="Un plano cartesiano con la función exponencial y=2ˣ en azul, pasando por (0,1) y (1,2), y la función logarítmica y=log₂x en color teja, pasando por (1,0) y (2,1). Una línea de puntos gris representa la recta y=x. Los puntos (1,2) de la exponencial y (2,1) de la logarítmica, unidos por una línea de puntos dorada, son simétricos respecto a esa recta, mostrando que ambas curvas son funciones inversas entre sí."}
+
+### Ejercicios
+
+1. ● Calcula $g(x)=\log_2x$ para $x=1,2,4,8$.
+2. ● Comprueba que $f(x)=10^x$ y $g(x)=\log x$ son inversas, calculando $f(2)$ y $g(f(2))$.
+3. ●● Explica por qué la función $y=\log_ax$ no está definida para $x\le0$.
+4. ●●● Sabiendo que $f(x)=3^x$ y $g(x)=\log_3x$ son inversas, calcula $g(f(5))$ sin hacer ningún cálculo intermedio.
+
+## 3. Funciones trigonométricas: periodicidad
+
+::: {.callout-note title="Vocabulario"}
+Las funciones $f(x)=\sin x$ y $f(x)=\cos x$ son **periódicas**: su
+gráfica se repite exactamente cada $2\pi$ radianes, su **periodo**
+($T=2\pi$). Su recorrido es $[-1,1]$. La **frecuencia** es el número de
+repeticiones por unidad, el inverso del periodo: $f=\dfrac{1}{T}$.
+:::
+
+::: {.callout-tip title="Recuerda"}
+El seno es una función **impar** ($\sin(-x)=-\sin x$) y el coseno es
+una función **par** ($\cos(-x)=\cos x$), como viste en el tema
+anterior con las funciones pares e impares.
+:::
+
+### Ejemplo resuelto
+
+*La marea en un puerto sigue aproximadamente $h(t)=3+2\sin\left(\dfrac{2\pi}{12}t\right)$ (altura en metros, $t$ en horas). Calcula el periodo de la marea y la altura a las $t=0$ y $t=3$ horas.*
+
+El periodo $T$ cumple $\dfrac{2\pi}{T}=\dfrac{2\pi}{12}$, así que
+$T=12$ horas: la marea completa un ciclo cada $12$ horas.
+
+$$h(0)=3+2\sin(0)=3+0=3\text{ m}$$
+
+$$h(3)=3+2\sin\left(\frac{2\pi}{12}\cdot3\right)=3+2\sin\left(\frac{\pi}{2}\right)=3+2\cdot1=5\text{ m}$$
+
+### Ejercicios
+
+1. ● Calcula el periodo de $f(t)=\sin\left(\dfrac{2\pi}{6}t\right)$.
+2. ● Calcula la frecuencia de una función con periodo $T=4$ segundos.
+3. ●● Sabiendo que el coseno es una función par y que $\cos(60^{\circ})=0{,}5$, calcula $\cos(-60^{\circ})$.
+4. ●●● Sabiendo que el seno es una función impar y que $\sin(30^{\circ})=0{,}5$, calcula $\sin(-30^{\circ})$.
+
+## Resumen visual
+
+**Función exponencial**: $y=b^x$; crece si $b>1$, decrece si $0<b<1$; pasa por $(0,1)$; el eje X es una asíntota.
+
+**Función logarítmica**: $y=\log_ax$, inversa de la exponencial; pasa por $(1,0)$; el eje Y es una asíntota; solo definida para $x>0$.
+
+**Funciones trigonométricas**: $\sin x$ y $\cos x$ son periódicas, con periodo $T=2\pi$ y recorrido $[-1,1]$; frecuencia $f=1/T$; el seno es impar y el coseno es par.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. $y=b^x$ crece si $b>1$ y decrece si $0<b<1$; siempre pasa por $(0,1)$ y nunca toca el eje X.
+2. $y=\log_ax$ es la inversa de $y=a^x$; siempre pasa por $(1,0)$ y solo está definida para $x>0$.
+3. Si $f$ y $g$ son inversas, aplicar una después de la otra deshace el cambio: $g(f(x))=x$.
+4. Seno y coseno son funciones periódicas con periodo $T=2\pi$ y recorrido $[-1,1]$.
+5. La frecuencia es el inverso del periodo: $f=1/T$.
+:::
+
+## Autoevaluación
+
+1. Construye la tabla de valores de $y=5^x$ para $x=0,1,2$.
+2. Un cultivo de bacterias se multiplica por $2$ cada hora, empezando con $10$ bacterias: $y=10\cdot2^x$. Calcula $y$ a las $3$ horas.
+3. Explica por qué la gráfica de $y=b^x$ (con $b>0$, $b\neq1$) nunca corta al eje X.
+4. Calcula $\log_216$.
+5. Sabiendo que $f(x)=5^x$ y $g(x)=\log_5x$ son inversas, calcula $g(f(7))$.
+6. Explica por qué la gráfica de $y=\log_ax$ nunca corta al eje Y.
+7. Calcula el periodo de $f(t)=\cos\left(\dfrac{2\pi}{8}t\right)$.
+8. Calcula la frecuencia de una señal con periodo $T=5$ ms.
+9. **Encuentra el error.** Un alumno afirma que $\sin(-45^{\circ})=\sin(45^{\circ})$ porque «el seno siempre da el mismo valor, cambie o no de signo el ángulo». ¿Qué propiedad ha aplicado mal?
+10. Explica con tus palabras qué significa que una función sea «periódica» y pon un ejemplo de un fenómeno real periódico distinto de la marea.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $y(0)=1$, $y(1)=5$, $y(2)=25$.
+
+2. $y(3)=10\cdot2^3=10\cdot8=80$ bacterias.
+
+3. Porque $b^x$ es siempre estrictamente positivo para cualquier $x$ real: cuando $x$ es muy negativo, $b^x$ se acerca a $0$ pero nunca llega a valer $0$ (el eje X es una asíntota horizontal); no existe ningún valor de $x$ para el que $b^x=0$.
+
+4. $\log_216=4$, porque $2^4=16$.
+
+5. $g(f(7))=7$: al ser $f$ y $g$ funciones inversas, aplicar una después de la otra deshace el cambio y devuelve el valor de partida.
+
+6. Porque $\log_ax$ solo está definida para $x>0$; cuando $x$ se acerca a $0$ por la derecha, $\log_ax$ se hace tan grande (positivo o negativo, según la base) como se quiera, pero nunca llega a $x=0$: el eje Y es una asíntota vertical.
+
+7. $\dfrac{2\pi}{T}=\dfrac{2\pi}{8} \Rightarrow T=8$.
+
+8. $f=\dfrac{1}{5}=0{,}2$ (ciclos por milisegundo).
+
+9. Ha confundido el seno con el coseno: la propiedad de que $f(-x)=f(x)$ es la del coseno (función **par**), no la del seno. El seno es una función **impar**: $\sin(-x)=-\sin x$, así que $\sin(-45^{\circ})=-\sin(45^{\circ})$, no $\sin(45^{\circ})$.
+
+10. Que una función sea periódica significa que su gráfica repite exactamente el mismo patrón cada cierto intervalo fijo de la variable independiente (el periodo), una y otra vez, sin parar. Otro ejemplo de fenómeno periódico real es el ciclo día-noche (se repite cada 24 horas) o los latidos del corazón en un electrocardiograma.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Representar una función exponencial con una tabla | | | |
+| Reconocer la función logarítmica como inversa de la exponencial | | | |
+| Identificar periodo y frecuencia de una función trigonométrica | | | |
+:::
+
+## Para ampliar
+
+- **Funciones exponencial, logarítmica y trigonométricas — Proyecto Descartes (RED Descartes)** — Escenas interactivas para comparar las tres gráficas y variar sus parámetros. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra: Funciones periódicas** — Applets para explorar el periodo y la amplitud de seno y coseno. <https://www.geogebra.org/m/funciones-periodicas>

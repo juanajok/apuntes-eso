@@ -1,0 +1,84 @@
+---
+title: "Cuaderno de ejercicios — Iones, enlace químico y masa molecular"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/05-iones-enlace-masa-molecular.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/05-iones-enlace-masa-molecular-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+  - codigo: "3.2"
+    texto: "Interpretar y representar gráficas, tablas, esquemas y otros modelos de representación de forma correcta a partir de datos suministrados o extraídos de una investigación relativa a un fenómeno físico o químico."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+elementos, iones y compuestos de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`05-iones-enlace-masa-molecular-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+
+Si necesitas masas atómicas para algún cálculo, redondéalas así: hidrógeno,
+1 u; carbono, 12 u; nitrógeno, 14 u; oxígeno, 16 u; sodio, 23 u; magnesio,
+24 u; aluminio, 27 u; azufre, 32 u; potasio, 39 u.
+:::
+
+## 1. Por qué se unen los átomos
+
+1. ● ¿Qué tienen en común, según la regla del octeto, los gases nobles con las configuraciones electrónicas más estables?
+2. ● Indica si un átomo tiende a ganar, perder o compartir electrones cuando le faltan solo dos electrones para completar su última capa.
+3. ●● Explica por qué dos átomos de un mismo gas noble, como el neón, no forman ningún tipo de enlace entre sí.
+4. ●●● Un compañero afirma que los átomos se unen «porque así son más felices». Reformula esa idea usando el concepto de estabilidad energética y explica por qué la frase original, aunque intuitiva, no es una explicación científica.
+
+## 2. Los iones
+
+5. ● El litio (Z = 3) tiene la configuración 2, 1. Indica qué ion tenderá a formar y escribe su símbolo.
+6. ● El azufre (Z = 16) tiene la configuración 2, 8, 6. Indica qué ion tenderá a formar y escribe su símbolo.
+7. ●● Escribe la configuración electrónica del ion $\text{K}^+$ (K, Z = 19) y comprueba a qué gas noble se parece.
+8. ●●● El aluminio (Z = 13) forma el ion $\text{Al}^{3+}$. Explica, a partir de su configuración electrónica, por qué pierde exactamente tres electrones y no uno o dos.
+
+## 3. El enlace iónico
+
+9. ● Explica por qué el litio y el flúor forman un enlace iónico y no uno covalente.
+10. ● Deduce la fórmula del compuesto iónico formado por $\text{K}^+$ y $\text{Br}^-$.
+11. ●● Deduce la fórmula del compuesto iónico formado por $\text{Mg}^{2+}$ y $\text{Cl}^-$, explicando por qué hacen falta dos iones cloruro por cada ion magnesio.
+12. ●●● Deduce la fórmula del compuesto iónico formado por $\text{Al}^{3+}$ y $\text{S}^{2-}$, razonando cuántos iones de cada tipo se necesitan para que la carga total sea neutra.
+
+## 4. El enlace covalente
+
+13. ● Explica por qué dos átomos de flúor comparten un par de electrones al formar la molécula $\text{F}_2$.
+14. ● ¿Cuántos enlaces covalentes simples formará un átomo de nitrógeno para completar su octeto en una molécula como el $\text{NH}_3$?
+15. ●● Explica, en términos de compartir electrones, por qué el oxígeno forma un enlace doble con el carbono en el dióxido de carbono, $\text{CO}_2$.
+16. ●●● El dióxido de silicio, $\text{SiO}_2$ (componente principal de la arena), es un sólido covalente con un punto de fusión muy elevado (más de 1600 °C), a diferencia del $\text{CO}_2$, que es un gas a temperatura ambiente. Explica a qué se debe esta diferencia tan grande entre dos compuestos que comparten el mismo tipo de enlace.
+
+## 5. El enlace metálico
+
+17. ● Describe, de forma breve, cómo se distribuyen los electrones de valencia en un trozo de cobre metálico.
+18. ●● Explica por qué el hierro puede moldearse en láminas sin romperse, relacionándolo con la forma en que se mueven los iones metálicos dentro del metal.
+19. ●●● El bronce es una aleación de cobre y estaño. Explica por qué introducir átomos de estaño de distinto tamaño entre los de cobre suele dificultar el deslizamiento de las capas de iones metálicos, y qué consecuencia práctica tiene esto sobre la dureza de la aleación frente al cobre puro.
+
+## 6. Enlace y propiedades
+
+20. ● Indica si esperarías que el bromuro de potasio ($\text{KBr}$) sea buen o mal conductor de la electricidad en estado sólido, y por qué.
+21. ●● El nitrógeno molecular ($\text{N}_2$) es un gas a temperatura ambiente, mientras que el óxido de magnesio ($\text{MgO}$) es un sólido que funde a más de 2800 °C. Relaciona esta diferencia con el tipo de enlace de cada sustancia.
+22. ●●● Un compañero mide la conductividad eléctrica de una muestra de aluminio sólido y de una muestra de sulfuro de sodio ($\text{Na}_2\text{S}$) sólido, y comprueba que el aluminio conduce la electricidad y el sulfuro de sodio no. Explica esta diferencia a partir del tipo de enlace de cada sustancia, y predice qué ocurriría con la conductividad del sulfuro de sodio si se fundiera.
+
+## 7. Masa atómica y masa molecular
+
+23. ● Calcula la masa molecular del amoníaco, $\text{NH}_3$.
+24. ● Calcula la masa molecular del dióxido de carbono, $\text{CO}_2$.
+25. ●● Calcula la masa molecular del hidróxido de sodio, $\text{NaOH}$.
+26. ●●● Calcula la masa molecular de la glucosa, $\text{C}_6\text{H}_{12}\text{O}_6$, y compárala con la del agua; explica por qué, a pesar de tener una masa molecular mucho mayor, la glucosa también puede disolverse bien en agua.
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 3 y 6: el óxido de potasio está formado por iones $\text{K}^+$ y $\text{O}^{2-}$. Deduce su fórmula, indica qué tipo de enlace presenta y predice, razonando tu respuesta, si esperas que sea buen conductor de la electricidad en estado sólido y si esperas que tenga un punto de fusión alto o bajo.
+28. ●●● Une lo aprendido en los apartados 4 y 7: la hidracina, de fórmula $\text{N}_2\text{H}_4$, es un compuesto covalente. Calcula su masa molecular y explica, a partir del número de electrones de valencia del nitrógeno, por qué cada átomo de nitrógeno de la molécula forma un enlace covalente con el otro nitrógeno y un enlace covalente con cada uno de los dos átomos de hidrógeno a los que está unido.

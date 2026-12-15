@@ -1,0 +1,64 @@
+---
+title: "Cuaderno de ejercicios — Trigonometría: seno, coseno y tangente"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/09-trigonometria-seno-coseno-tangente.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/09-trigonometria-seno-coseno-tangente-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`09-trigonometria-seno-coseno-tangente-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Por qué la razón no depende del tamaño
+
+1. ● Aplica Pitágoras para verificar que 7-24-25 forma un triángulo rectángulo.
+2. ● El triángulo 14-48-50 amplía a 7-24-25. Obtén su razón de semejanza.
+3. ●● Divide el cateto de 24 entre la hipotenusa en 7-24-25, y repite la división en 14-48-50. ¿Da el mismo resultado?
+4. ●●● Triplica los tres lados de 7-24-25 para construir un tercer triángulo semejante, y confirma que el cociente cateto/hipotenusa se mantiene también en ese tercero.
+
+## 2. Seno, coseno y tangente
+
+1. ● Con catetos 9 y 40 e hipotenusa 41, calcula las tres razones trigonométricas del ángulo opuesto al cateto de 9.
+2. ● A partir de esas tres razones, verifica que se cumple la identidad $\sin^2\alpha+\cos^2\alpha=1$.
+3. ●● Con catetos 20 y 21 e hipotenusa 29, calcula las tres razones trigonométricas del ángulo opuesto al cateto de 20.
+4. ●●● Partiendo de $\cos\alpha=0{,}28$, deduce $\sin\alpha$ sin necesidad de conocer el triángulo.
+
+## 3. Calcular un lado desconocido
+
+1. ● Con hipotenusa 15 y un ángulo de 20°, obtén el cateto opuesto ($\sin20°\approx0{,}34$).
+2. ● Con hipotenusa 9 y un ángulo de 70°, obtén el cateto adyacente ($\cos70°\approx0{,}34$).
+3. ●● Una escalera de 7 m se apoya en una pared formando 62° con el suelo. Calcula la altura que alcanza ($\sin62°\approx0{,}88$).
+4. ●●● Un poste vertical de 9 m proyecta sombra cuando el sol forma un ángulo de 55° con el horizonte. Halla esa sombra relacionando poste y sombra con la tangente ($\tan55°\approx1{,}43$).
+
+## 4. Calcular un ángulo y aplicaciones
+
+1. ● Con la calculadora, obtén el ángulo cuyo seno vale aproximadamente 0,71.
+2. ● Con catetos 7 y 10, obtén el ángulo opuesto al cateto de 7 usando la arcotangente.
+3. ●● Un árbol se observa desde 18 m de su base con un ángulo de elevación de 28° hasta la copa: calcula su altura ($\tan28°\approx0{,}53$).
+4. ●●● Una persona de 1,60 m ve la punta de un edificio con ángulo de elevación de 42° desde 25 m de distancia. Suma la altura de la persona para obtener la altura total del edificio ($\tan42°\approx0{,}90$).
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: verifica que 20-21-29 es un triángulo rectángulo, y calcula las tres razones trigonométricas del ángulo opuesto al cateto de 20.
+2. ●●● Une lo aprendido en los apartados 2 y 3: con un ángulo de 41° cuyo cateto adyacente mide 10 cm ($\tan41°\approx0{,}87$), obtén el cateto opuesto y, a partir de ambos, la hipotenusa con Pitágoras; comprueba después que $\sin^2\alpha+\cos^2\alpha\approx1$ con los tres lados obtenidos.
+3. ●●● Une lo aprendido en los apartados 3 y 4: un cable tensor de 25 m sujeta una antena formando 65° con el suelo. Calcula, con el seno, la altura a la que queda sujeta la antena, y calcula también, con el coseno de 65° o el seno de su ángulo complementario de 25°, la distancia horizontal entre la base del cable y la base de la antena, comprobando que ambos caminos coinciden.
+4. ●●● Une lo aprendido en los apartados 1 y 4: el triángulo 27-120-123 amplía, con razón de semejanza 3, al triángulo 9-40-41. Obtén, con el arcoseno, el ángulo opuesto al cateto menor en cualquiera de los dos triángulos, y explica por qué da igual cuál de ellos elijas.
+5. ●●● Une lo aprendido en los apartados 2 y 4: partiendo de $\cos\alpha=0{,}35$, deduce $\sin\alpha$ con la identidad fundamental, y obtén después el propio ángulo $\alpha$ con el arcocoseno de 0,35, comprobando que su seno coincide con el valor que calculaste antes.

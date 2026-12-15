@@ -1,0 +1,270 @@
+---
+title: "Geometría dinámica: formas, movimientos y modelización"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 11
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Propiedades geométricas de objetos de la vida cotidiana: investigación
+  con programas de geometría dinámica. Transformaciones elementales en la
+  vida cotidiana: investigación con herramientas tecnológicas como
+  programas de geometría dinámica. Elaboración y comprobación de
+  conjeturas sobre propiedades geométricas utilizando programas de
+  geometría dinámica u otras herramientas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 1: elegir entre representar una traslación en el espacio mediante coordenadas o visualizarla con un programa de geometría dinámica en 3D."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+    donde: "Apartado 2: clasificar objetos cotidianos y poliedros según tengan o no centro de simetría, eje de giro o plano de simetría, conectando la geometría con el mundo real."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 3: comprobar con geometría dinámica si la composición de dos movimientos en el espacio es un movimiento directo o inverso."
+objetivos:
+  - "Trasladar un punto en el espacio dado un vector de tres componentes, extendiendo la traslación en el plano ya conocida"
+  - "Identificar si un objeto cotidiano o un poliedro tiene centro de simetría, eje de giro o plano de simetría, clasificándolo y conectándolo con el mundo real"
+  - "Investigar y comprobar, con geometría dinámica, si la composición de dos movimientos en el espacio es un movimiento directo o inverso"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/05_geometria4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de los movimientos y transformaciones en el espacio (apartado 5) en 4º ESO A. Se comprobó que las traslaciones, los giros y las simetrías **en el plano**, con coordenadas, ya se cubrieron en 2º de ESO (tema 10), y que la composición de movimientos y su clasificación en directos/inversos ya se cubrió, para el plano, en 3º de ESO (tema 11); por eso este apunte se centra en la extensión genuinamente nueva de esas ideas al espacio tridimensional: la traslación con un vector de tres componentes, el eje de giro, el centro de simetría, el plano de simetría, y la clasificación de la composición de movimientos espaciales en directos o inversos. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Trasladar un punto en el espacio dado un vector de tres componentes, extendiendo la traslación en el plano ya conocida"
+    actividades: "Apartado 1 (Traslaciones en el espacio), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+  - objetivo: "Identificar si un objeto cotidiano o un poliedro tiene centro de simetría, eje de giro o plano de simetría, clasificándolo y conectándolo con el mundo real"
+    actividades: "Apartado 2 (Centros, ejes y planos de simetría), ejemplo resuelto y ejercicios"
+    criterio: "6.1"
+  - objetivo: "Investigar y comprobar, con geometría dinámica, si la composición de dos movimientos en el espacio es un movimiento directo o inverso"
+    actividades: "Apartado 3 (Movimientos directos e inversos en el espacio), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+dua:
+  representacion: "Cada idea se presenta con coordenadas (apartado 1), con objetos cotidianos y poliedros (apartado 2), y con una regla de signos comparada con la multiplicación (apartado 3), para llegar por más de un camino a la misma noción de movimiento."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 2 pide identificar simetrías en objetos reales del aula o de casa, y el apartado 3 propone construir los casos en un programa de geometría dinámica, dos formas de anclar el contenido abstracto en experiencias manipulables."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | C · Geometría en el plano y el espacio |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Traslaciones, giros y simetrías en el plano, con coordenadas (tema 10, 2º ESO); composición de movimientos y clasificación en directos/inversos, en el plano (tema 11, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Trasladar** un punto en el espacio mediante un vector de tres componentes.
+2. **Identificar** el centro de simetría, el eje de giro o el plano de simetría de un objeto.
+3. **Investigar**, con geometría dinámica, si un movimiento en el espacio es directo o inverso.
+
+## ¿Qué necesitas recordar?
+
+1. Traslada el punto $A(2,3)$ según el vector $(4,-1)$ (tema 10, 2º ESO).
+2. Clasifica una simetría axial en el plano como movimiento directo o inverso (tema 11, 3º ESO).
+3. ¿Cuántos ejes de simetría tiene un cuadrado?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $A'(2+4,\ 3-1)=A'(6,2)$.
+2. Inverso (invierte el sentido de los ángulos).
+3. Cuatro.
+
+Este tema extiende esas tres ideas —traslación, tipo de movimiento y
+simetría— del plano al espacio tridimensional.
+:::
+
+## Del plano al espacio
+
+Ya sabes trasladar, girar y hacer simétrico un punto **en el plano**, y
+sabes distinguir un movimiento directo de uno inverso. En el espacio, las
+mismas ideas funcionan de forma parecida, pero con una dimensión más: un
+vector de traslación tiene tres componentes, un giro necesita un eje (una
+recta) en vez de un centro (un punto), y una simetría puede tener un
+plano de simetría en vez de un eje. Este tema explora esa extensión, con
+ayuda de la geometría dinámica.
+
+## 1. Traslaciones en el espacio
+
+::: {.callout-note title="Vocabulario"}
+Una **traslación en el espacio** desplaza cada punto según un **vector**
+de tres componentes $(a,b,c)$:
+
+$$(x,y,z) \;\longrightarrow\; (x+a,\ y+b,\ z+c)$$
+:::
+
+### Ejemplo resuelto
+
+*Traslada el punto $A(1,3,-2)$ según el vector $(4,-1,5)$.*
+
+$$A'(1+4,\ 3-1,\ -2+5) = A'(5,2,3)$$
+
+::: {.callout-tip title="Recuerda"}
+La traslación en el espacio funciona exactamente igual que en el plano,
+sumando cada componente por separado; solo hay que añadir la tercera
+coordenada, $z$.
+:::
+
+### Ejercicios
+
+1. ● Traslada $B(0,2,4)$ según el vector $(3,1,-2)$.
+2. ● Traslada $C(-1,5,0)$ según el vector $(2,-3,1)$.
+3. ●● Un punto $D$ se traslada según el vector $(2,4,-1)$ y llega a $D'(6,1,3)$. ¿Cuáles eran las coordenadas originales de $D$?
+4. ●●● Explica por qué, igual que en el plano, una traslación en el espacio no deja ningún punto invariante (salvo el caso trivial del vector $(0,0,0)$).
+
+### Ejemplo a medias
+
+*Traslada el punto $P(3,0,2)$ según el vector $(-2,5,1)$.*
+
+$$P'(3+(-2),\ 0+5,\ 2+1) = P'(\underline{\phantom{1}},\underline{\phantom{5}},\underline{\phantom{3}})$$
+
+## 2. Centros, ejes y planos de simetría
+
+::: {.callout-note title="Vocabulario"}
+- **Centro de simetría**: un punto $O$ tal que, para todo punto $P$ del objeto, $O$ es el punto medio de $P$ y su simétrico $P'$.
+- **Eje de giro**: una recta tal que, al girar el objeto un cierto ángulo alrededor de ella, coincide consigo mismo.
+- **Plano de simetría**: un plano tal que refleja una mitad del objeto exactamente sobre la otra, como un espejo.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica si estos objetos tienen centro de simetría: una esfera, un
+cubo, un cono y una pirámide cuadrangular regular.*
+
+- **Esfera**: sí, su centro es centro de simetría (todo punto tiene su opuesto a la misma distancia).
+- **Cubo**: sí, el centro del cubo es su centro de simetría.
+- **Cono**: no, el vértice no tiene ningún punto correspondiente al otro lado del centro.
+- **Pirámide cuadrangular regular**: no, por la misma razón que el cono: el vértice rompe la simetría central.
+
+::: {.callout-tip title="Recuerda"}
+Que un objeto tenga **ejes de simetría en su base** (como un cuadrado)
+no garantiza que tenga **centro de simetría** como sólido completo: hay
+que comprobarlo con el objeto entero, no solo con una de sus caras.
+:::
+
+### Ejercicios
+
+1. ● Indica si un cilindro tiene centro de simetría.
+2. ● Indica si un tetraedro regular tiene centro de simetría.
+3. ●● Un prisma hexagonal regular, ¿tiene centro de simetría? Razona tu respuesta.
+4. ●●● Busca tres objetos cotidianos (no sólidos geométricos "puros": una silla, una puerta, un libro...) que tengan plano de simetría, e indica cuál sería ese plano en cada caso.
+
+## 3. Movimientos directos e inversos en el espacio
+
+::: {.callout-note title="Vocabulario"}
+Un movimiento es **directo** si conserva el sentido de los ángulos (como
+las traslaciones y los giros); es **inverso** si lo invierte (como las
+simetrías especulares). Al **componer** dos movimientos, el resultado
+sigue una regla parecida a la multiplicación de signos: directo con
+directo da directo; inverso con inverso da directo; directo con inverso
+da inverso.
+:::
+
+### Ejemplo resuelto
+
+*¿Es un movimiento directo o inverso la composición de dos simetrías
+especulares (respecto a dos planos distintos) en el espacio?*
+
+Cada simetría especular es, por separado, un movimiento **inverso**
+(invierte el sentido de los ángulos). Al componer dos movimientos
+inversos, el efecto de "invertir" se aplica dos veces y se cancela: la
+composición de dos simetrías especulares es un movimiento **directo**
+(de hecho, es un giro, cuyo eje es la recta donde se cortan los dos
+planos).
+
+Para comprobarlo con geometría dinámica: construye un objeto asimétrico
+(por ejemplo, la letra F en 3D) en un programa como GeoGebra 3D, aplícale
+una simetría respecto a un plano, y después una segunda simetría respecto
+a otro plano que se cruce con el primero. Observa que el resultado final
+tiene el mismo sentido que el objeto original.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que, como cada simetría por separado es un movimiento inverso, la
+composición de dos también lo es. Igual que multiplicar dos números
+negativos da un resultado positivo, componer dos movimientos inversos da
+un movimiento directo.
+:::
+
+### Ejercicios
+
+1. ● Clasifica una traslación como movimiento directo o inverso.
+2. ● Clasifica un giro como movimiento directo o inverso.
+3. ●● Si compones un giro (directo) con una simetría especular (inversa), ¿el resultado es directo o inverso? Razona con la regla de los signos.
+4. ●●● Con geometría dinámica (o papel y un objeto asimétrico recortado, como la letra F), comprueba experimentalmente que dos simetrías axiales sucesivas respecto a dos rectas paralelas equivalen a una traslación. ¿Es un movimiento directo o inverso? Comprueba que coincide con la regla de los signos.
+
+## Resumen visual
+
+**Traslaciones en el espacio**: $(x,y,z)\to(x+a,y+b,z+c)$, igual que en el plano pero con una coordenada más.
+
+**Simetrías en el espacio**: centro de simetría (punto), eje de giro (recta), plano de simetría (plano); no todos los poliedros tienen todos estos elementos.
+
+**Composición de movimientos**: directo∘directo = directo; inverso∘inverso = directo; directo∘inverso = inverso (como la regla de los signos).
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una traslación en el espacio suma un vector de tres componentes a cada coordenada.
+2. Un objeto tiene centro de simetría si cada uno de sus puntos tiene un simétrico dentro del propio objeto, respecto a ese centro.
+3. Un eje de giro es una recta; un plano de simetría es un plano; no todo poliedro los tiene.
+4. Traslaciones y giros son movimientos directos; las simetrías especulares son movimientos inversos.
+5. Al componer dos movimientos, el resultado sigue la regla de los signos: inverso∘inverso da directo.
+:::
+
+## Autoevaluación
+
+1. Traslada el punto $A(2,-1,3)$ según el vector $(1,4,-2)$.
+2. Un punto $B$ se traslada según el vector $(-3,2,5)$ y llega a $B'(0,4,2)$. ¿Cuáles eran las coordenadas originales de $B$?
+3. Indica si una esfera tiene centro de simetría.
+4. Indica si un cono tiene centro de simetría.
+5. Indica si una pirámide cuadrangular regular tiene centro de simetría, y explica por qué.
+6. Clasifica una simetría axial (en el plano) como movimiento directo o inverso.
+7. Clasifica la composición de dos giros del mismo centro como movimiento directo o inverso.
+8. **Verdadero o falso, justificando:** «La composición de una traslación y un giro es siempre un movimiento inverso».
+9. **Encuentra el error.** Un alumno afirma: «Un cubo tiene centro de simetría, así que un tetraedro regular también, porque los dos son poliedros regulares». ¿Qué falla en su razonamiento?
+10. Explica con tus palabras la diferencia entre un eje de giro y un plano de simetría en el espacio.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $A'(2+1,\ -1+4,\ 3-2)=A'(3,3,1)$.
+
+2. $B=(0-(-3),\ 4-2,\ 2-5)=(3,2,-3)$.
+
+3. Sí: todo punto de la esfera tiene su opuesto respecto al centro también en la esfera.
+
+4. No: el vértice del cono no tiene ningún punto correspondiente al otro lado del centro.
+
+5. No, por la misma razón que el cono: el vértice de la pirámide rompe la simetría central, ya que no hay ningún punto de la pirámide "al otro lado" del centro que le corresponda.
+
+6. Inverso: invierte el sentido de los ángulos.
+
+7. Directo: directo∘directo = directo (y, de hecho, la composición de dos giros del mismo centro es otro giro).
+
+8. **Falso.** Tanto la traslación como el giro son movimientos directos, y directo∘directo = directo.
+
+9. Falla en generalizar una propiedad de un poliedro a otro solo porque ambos son "regulares"; cada poliedro debe comprobarse por separado. De hecho, el tetraedro regular **no** tiene centro de simetría: a su vértice no le corresponde ningún punto simétrico dentro del propio tetraedro.
+
+10. Un eje de giro es una recta: los puntos de esa recta quedan invariantes al girar el objeto un cierto ángulo alrededor de ella. Un plano de simetría es un plano: actúa como un espejo, reflejando una mitad del objeto exactamente sobre la otra, y todos los puntos del propio plano quedan invariantes.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Trasladar un punto en el espacio | | | |
+| Identificar centros, ejes y planos de simetría | | | |
+| Clasificar la composición de movimientos como directa o inversa | | | |
+:::
+
+## Para ampliar
+
+- **Geometría dinámica en 3D — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre transformaciones geométricas. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra 3D Calculadora** — Para construir y comprobar traslaciones, giros y simetrías en el espacio de forma interactiva. <https://www.geogebra.org/3d>

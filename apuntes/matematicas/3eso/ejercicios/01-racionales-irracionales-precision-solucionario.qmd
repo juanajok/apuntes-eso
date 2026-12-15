@@ -1,0 +1,116 @@
+---
+title: "Solucionario — Números racionales e irracionales: notación científica y precisión"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/01-racionales-irracionales-precision-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. De los racionales a los irracionales
+
+1. $7$: racional (entero). $-\frac{2}{9}$: racional (ya es fracción).
+   $\sqrt{49}=7$: racional. $\sqrt{11}\approx3{,}3166\ldots$: irracional (11
+   no es cuadrado perfecto).
+
+2. $0{,}75$: racional (decimal exacto). $0{,}1\widehat{8}$: racional
+   (periódico). $\pi$: irracional. $\sqrt{3}\approx1{,}7320\ldots$:
+   irracional.
+
+3. $49=7^2$ es un cuadrado perfecto, así que $\sqrt{49}=7$, un número
+   entero y por tanto racional. En cambio, $50$ no es el cuadrado de
+   ningún entero (entre $7^2=49$ y $8^2=64$), así que $\sqrt{50}$ tiene una
+   expresión decimal infinita no periódica: es irracional.
+
+4. La constante de Champernowne encadena todos los números naturales
+   seguidos tras la coma. No admite fracción generatriz porque su
+   secuencia de cifras no repite nunca un mismo bloque periódico: cada
+   número natural que se añade rompe cualquier posible periodicidad, así
+   que no puede escribirse como cociente de dos enteros.
+
+## Soluciones — 2. Intervalos numéricos
+
+5. $[-4,2]$.
+
+6. $-5 < x \le 3$.
+
+7. Un círculo **vacío** en $-2$ (excluido) y un punto **relleno** en $4$
+   (incluido), con el trazo continuo entre ambos.
+
+8. En $(-3,5)$ el extremo $-3$ está excluido (paréntesis), así que $-3$
+   **no** pertenece a ese intervalo. En $[-3,5)$ el extremo $-3$ está
+   incluido (corchete), así que $-3$ **sí** pertenece a este segundo
+   intervalo. La diferencia está en el tipo de símbolo que marca ese
+   extremo, no en el número en sí.
+
+## Soluciones — 3. La fracción generatriz
+
+9. $x=0{,}888\ldots$; $10x=8{,}888\ldots$; $9x=8$; $x=\dfrac{8}{9}$.
+
+10. $0{,}64=\dfrac{64}{100}=\dfrac{16}{25}$.
+
+11. $x=0{,}181818\ldots$; $100x=18{,}181818\ldots$; $99x=18$;
+    $x=\dfrac{18}{99}=\dfrac{2}{11}$.
+
+12. $x=0{,}5111\ldots$; $10x=5{,}111\ldots$; $100x=51{,}111\ldots$;
+    $90x=46$; $x=\dfrac{46}{90}=\dfrac{23}{45}$.
+
+13. $23:45=0{,}5111\ldots$, que coincide con $0{,}5\widehat{1}$. El método
+    funciona siempre porque, al multiplicar por la potencia de 10
+    adecuada, las dos ecuaciones resultantes comparten exactamente la
+    misma cola infinita de cifras periódicas; al restarlas, esa cola
+    infinita se cancela por completo y queda una ecuación con un número
+    finito de cifras, que ya se puede despejar como una fracción normal.
+
+## Soluciones — 4. Cifras significativas
+
+14. **3** cifras significativas ($4$, $8$ y $0$: el cero está entre dos
+    cifras distintas de cero... en realidad aquí el $0$ es el último
+    dígito, pero al ser un número entero sin coma decimal explícita, se
+    cuentan sus tres dígitos: $4$, $8$, $0$).
+
+15. **2** cifras significativas ($9$ y $3$; los ceros a la izquierda no
+    cuentan).
+
+16. **3** cifras significativas (el $7$ y los dos ceros, porque en
+    notación científica todas las cifras escritas se consideran
+    significativas).
+
+17. $5{,}000 \times 10^4$.
+
+## Soluciones — 5. Errores de redondeo: absoluto y relativo
+
+18. $|60-59{,}7|=0{,}3$.
+
+19. $\dfrac{0{,}3}{60}=0{,}005=0{,}5\ \%$.
+
+20. Error absoluto: $|4{,}20-4{,}15|=0{,}05$ m. Error relativo:
+    $\dfrac{0{,}05}{4{,}20}\approx0{,}0119=1{,}19\ \%$.
+
+21. En la regla de 20 cm, el error relativo es $\dfrac{1}{20}=0{,}05=5\ \%$.
+    En la valla de 2000 cm, es $\dfrac{1}{2000}=0{,}0005=0{,}05\ \%$. El
+    mismo error absoluto de 1 cm pesa cien veces más, en términos
+    relativos, en la regla que en la valla.
+
+## Reto final
+
+22. $0{,}\widehat{45}$ es racional, porque todo decimal periódico tiene
+    fracción generatriz. Con $x=0{,}454545\ldots$: $100x=45{,}454545\ldots$;
+    $99x=45$; $x=\dfrac{45}{99}=\dfrac{5}{11}$.
+
+23. El valor real es $\dfrac{5}{9}\approx0{,}5556$. Error absoluto:
+    $|0{,}5556-0{,}56|\approx0{,}0044$. Error relativo:
+    $\dfrac{0{,}0044}{0{,}5556}\approx0{,}008=0{,}8\ \%$.
+
+24. El conjunto se escribe $[100,1000)$. Si el extremo 100 se escribiera
+    como $1{,}00\times10^2$, tendría **3** cifras significativas (el $1$ y
+    los dos ceros tras la coma).
+
+25. No tiene sentido: las cifras significativas miden cuánta precisión
+    aporta una **medida o aproximación** de un valor, pero $\sqrt{2}$ es un
+    número exacto e irracional, con infinitas cifras decimales no
+    periódicas. Solo tendría sentido hablar de cifras significativas de
+    una **aproximación** de $\sqrt{2}$ (por ejemplo, $1{,}414$), nunca del
+    número irracional en sí, que no es una medida con margen de error.

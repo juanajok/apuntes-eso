@@ -1,0 +1,118 @@
+---
+title: "Solucionario — Funciones: dominio, crecimiento, TVM y continuidad"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/08-funciones-dominio-crecimiento-tvm-continuidad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Dominio y continuidad
+
+1. El denominador se anula en $x=-9$: Dom$(f)=\mathbb{R}-\{-9\}$.
+
+2. El radicando no puede ser negativo: $x-5\ge0 \Rightarrow x\ge5$;
+   Dom$(f)=[5,+\infty)$.
+
+3. No, ninguna: al ser una función polinómica, no hay denominadores ni
+   raíces que puedan restringirla, así que Dom$(f)=\mathbb{R}$.
+
+4. Por la izquierda de $x=1$, $f$ tiende a $2\cdot1=2$; por la derecha,
+   a $2\cdot1+3=5$. Como los dos valores son finitos pero distintos, es
+   una discontinuidad de **salto finito**.
+
+5. El radicando no puede ser negativo: $3x-15\ge0 \Rightarrow x\ge5$;
+   Dom$(f)=[5,+\infty)$.
+
+6. Al acercarse a $x=-3$, el denominador se aproxima a $0$ y el
+   numerador es constante, así que $f(x)$ se dispara hacia $+\infty$ por
+   un lado y hacia $-\infty$ por el otro: es una discontinuidad de
+   **salto infinito**.
+
+7. El denominador se anula en $x=6$: Dom$(f)=\mathbb{R}-\{6\}$. Como uno
+   de los lados tiende a $-\infty$ y el otro a $+\infty$, se trata de una
+   discontinuidad de **salto infinito** en $x=6$.
+
+## Soluciones — 2. Crecimiento, decrecimiento y constancia
+
+1. Los valores bajan en cada paso ($12\to9\to6\to3$): la función es
+   **decreciente**.
+
+2. Los valores no cambian: la función es **constante**.
+
+3. De $x=1$ a $x=2$, $f(x)$ no cambia ($2,2$): **constante**. De $x=2$ a
+   $x=4$, sube ($2\to5\to7$): **creciente**. De $x=4$ a $x=5$, no cambia
+   ($7,7$): **constante**.
+
+4. El vértice de una parábola convexa (coeficiente principal positivo)
+   es su punto más bajo: a la izquierda del vértice la función va
+   bajando hacia ese mínimo (**decreciente**), y a la derecha va
+   subiendo desde él (**creciente**). Como el vértice está en $x=3$, la
+   función decrece en $(-\infty,3)$ y crece en $(3,+\infty)$.
+
+5. Los valores suben en cada paso ($5\to8\to11\to14$): la función es
+   **creciente**.
+
+6. De $x=1$ a $x=2$, $f(x)$ baja ($6\to3$): **decreciente**. De $x=2$ a
+   $x=3$, no cambia ($3,3$): **constante**. De $x=3$ a $x=5$, baja de
+   nuevo ($3\to1\to-2$): **decreciente**.
+
+7. En ambas tablas hay un tramo donde la función se mantiene constante
+   en medio de otros tramos donde cambia. Se diferencian en que la
+   tabla del ejercicio 3 combina un tramo constante con un tramo
+   **creciente**, mientras que la del ejercicio 6 combina un tramo
+   constante con dos tramos **decrecientes** (antes y después de él).
+
+## Soluciones — 3. Tasa de variación media
+
+1. $\text{TVM}=\dfrac{(3\cdot5-1)-(3\cdot2-1)}{5-2}=\dfrac{14-5}{3}=3$.
+
+2. $\text{TVM}=\dfrac{23-15}{4}=2$ °C/hora: en promedio, la temperatura
+   **subió** $2$ grados por hora.
+
+3. Entre $x=0$ y $x=2$: $\text{TVM}=\dfrac{2^2-0^2}{2}=\dfrac{4}{2}=2$.
+   Entre $x=2$ y $x=4$: $\text{TVM}=\dfrac{4^2-2^2}{2}=\dfrac{12}{2}=6$.
+   No es la misma: la función crece más deprisa en el segundo tramo.
+
+4. Entre los extremos $x=1$ y $x=5$: $\text{TVM}=\dfrac{-2-6}{4}=-2$.
+   Entre $x=1$ y $x=3$: $\text{TVM}=\dfrac{3-6}{2}=-\dfrac{3}{2}$. Los dos
+   valores son negativos, pero de distinta magnitud.
+
+5. $\text{TVM}=\dfrac{(-2\cdot4+7)-(-2\cdot1+7)}{4-1}=\dfrac{-1-5}{3}=-2$.
+
+6. $\text{TVM}=\dfrac{900-1\,200}{6}=-50$ litros/hora: el depósito
+   **perdió**, en promedio, $50$ litros cada hora.
+
+7. La TVM entre dos puntos solo tiene en cuenta el valor inicial y el
+   final del intervalo completo, sin importar lo que ocurra en los
+   tramos intermedios: dos subidas y bajadas dentro del intervalo pueden
+   compensarse (o no) al calcular la variación total, por lo que su
+   promedio global no tiene por qué coincidir con el de cada tramo por
+   separado, como se ha visto en el ejercicio 4.
+
+## Reto final
+
+1. El denominador se anula en $x=10$: Dom$(f)=\mathbb{R}-\{10\}$; los
+   valores $5$ y $8$ están dentro de él. $f(5)=\dfrac{20}{5-10}=-4$;
+   $f(8)=\dfrac{20}{8-10}=-10$. $\text{TVM}=\dfrac{-10-(-4)}{8-5}=
+   \dfrac{-6}{3}=-2$.
+
+2. Tiene que ser **necesariamente positiva**: si la función es creciente
+   en el intervalo, al ser $x_2>x_1$ se cumple también $f(x_2)>f(x_1)$,
+   así que el numerador $f(x_2)-f(x_1)$ y el denominador $x_2-x_1$ de la
+   TVM son ambos positivos, y su cociente también lo es.
+
+3. Su dominio es $[4,+\infty)$. Dentro de él, $f$ es **creciente**: al
+   aumentar el radicando de una raíz cuadrada, el valor de la raíz
+   también aumenta (nunca disminuye), así que $f(x)=\sqrt{x-4}$ crece a
+   medida que $x$ crece.
+
+4. Como la rama $f(x)=x^2$ no tiene restricciones y la rama $f(x)=x+6$
+   tampoco, el dominio es $\mathbb{R}$. Acercándose a $x=2$ por la
+   izquierda (con la rama $x^2$), $f$ tiende a $2^2=4$; el valor que
+   toma en $x=2$ por la derecha (con la rama $x+6$) es $2+6=8$. Al ser
+   dos valores finitos distintos, es una discontinuidad de **salto
+   finito**. Para la TVM: $f(0)=0^2=0$ (rama $x<2$) y $f(3)=3+6=9$
+   (rama $x\ge2$), así que $\text{TVM}=\dfrac{9-0}{3-0}=3$.

@@ -1,0 +1,133 @@
+"""Crea fichas QMD y publica documentos individuales con Quarto."""
+import argparse
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+import unicodedata
+
+import yaml
+
+from validar import RAIZ, DIR_APUNTES, parte_front_matter, valida
+
+MATERIAS = {
+    "fisica-quimica": "Física y Química",
+    "biologia-geologia": "Biología y Geología",
+    "matematicas": "Matemáticas",
+}
+GRUPOS = [f"{m}/{d.name}" for m in MATERIAS
+          for d in sorted((DIR_APUNTES / m).glob("[1-4]eso*")) if d.is_dir()]
+CENTROS = RAIZ / "colegios"
+
+
+def crear(grupo, numero, titulo):
+    materia, nivel = grupo.split("/")
+    curso = f"{nivel[0]}º ESO"
+    nombre = MATERIAS[materia]
+    if nivel in ("4esoA", "4esoB"):
+        rama = "aplicadas" if nivel.endswith("A") else "académicas"
+        nombre += f" orientadas a las enseñanzas {rama} (4º ESO, opción {nivel[-1]})"
+    carpeta = DIR_APUNTES / grupo
+    ascii_titulo = unicodedata.normalize("NFKD", titulo).encode("ascii", "ignore").decode()
+    slug = re.sub("[^a-z0-9]+", "-", ascii_titulo.lower()).strip("-")
+    if not slug or not 1 <= numero <= 99:
+        raise ValueError("Indica un título descriptivo y un número entre 1 y 99.")
+    if any(carpeta.glob(f"{numero:02}-*.qmd")):
+        raise ValueError(f"El tema {numero} ya existe en {grupo}.")
+    ficha = f"curriculo/{materia}-{nivel[:4]}.md"
+    if not (RAIZ / ficha).is_file():
+        raise ValueError(f"Falta {ficha}")
+    fm, cuerpo = parte_front_matter((RAIZ / "_plantilla_apunte.qmd").read_text(encoding="utf-8"))
+    datos = dict(title=titulo, asignatura=nombre, curso=curso, tema=numero,
+                 curriculo=f"Decreto 65/2022, anexo II. {nombre}, {curso}. Ver {ficha}")
+    # Mantener el YAML en bloques que lee el validador didáctico.
+    if materia != "matematicas":
+        datos["sentido_matematico"] = "[Bloque científico del currículo]"
+    for clave, valor in datos.items():
+        linea = f"{clave}: {json.dumps(valor, ensure_ascii=False)}"
+        fm = re.sub(f"^{clave}: .*", lambda _: linea, fm, flags=re.M)
+    fm = fm.replace("sentido_matematico:", "sentido_cientifico:") if materia != "matematicas" else fm
+    ruta = carpeta / f"{numero:02}-{slug}.qmd"
+    with ruta.open("x", encoding="utf-8") as salida:
+        salida.write(f"---{fm}\n---" + cuerpo.replace("{{curso}}", curso))
+    print(ruta.relative_to(RAIZ))
+
+
+def opciones_centro(centro, tmp):
+    opciones = {"docx": {}, "typst": {"papersize": "a4"}}
+    if centro != "neutro":
+        carpeta = CENTROS / centro
+        identidad = yaml.safe_load((carpeta / "identidad.yml").read_text(encoding="utf-8"))["colegio"]
+        shutil.copyfile(carpeta / identidad["reference_docx"], tmp / "reference.docx")
+        shutil.copyfile(carpeta / identidad["logo"], tmp / "logo.png")
+        opciones["docx"]["reference-doc"] = "reference.docx"
+        opciones["typst"].update(subtitle=identidad["nombre"], logo={
+            "path": "logo.png", "width": "1.2cm", "location": "top+left", "inset": "0.6cm"})
+    return opciones
+
+
+def generar(ruta, centro, formato):
+    ruta = ruta.resolve()
+    if not ruta.is_relative_to(DIR_APUNTES) or ruta.suffix != ".qmd":
+        raise ValueError("Selecciona un .qmd dentro de apuntes/.")
+    informe = valida(ruta)
+    for aviso in informe.avisos:
+        print("Aviso:", aviso)
+    if not informe.ok:
+        raise ValueError("\n".join(informe.errores))
+
+    # Un directorio aislado evita que Quarto fusione los capítulos del libro.
+    destino = RAIZ / "salida" / centro / ruta.relative_to(DIR_APUNTES).parent
+    formatos = ("docx", "pdf") if formato == "ambos" else (formato,)
+    with tempfile.TemporaryDirectory() as directorio:
+        tmp = Path(directorio)
+        opciones = opciones_centro(centro, tmp)
+        fm, cuerpo = parte_front_matter(ruta.read_text(encoding="utf-8"))
+        meta = yaml.safe_load(fm)
+        meta.update(lang="es", format=opciones)
+        documento = "---\n" + yaml.safe_dump(meta, allow_unicode=True) + "---" + cuerpo
+        (tmp / ruta.name).write_text(documento, encoding="utf-8")
+        figuras = ruta.parent / "figuras"
+        if figuras.exists():
+            shutil.copytree(figuras, tmp / "figuras")
+        for ext in formatos:
+            motor = "typst" if ext == "pdf" else "docx"
+            subprocess.run(["quarto", "render", ruta.name, "--to", motor,
+                            "--no-execute", "--quiet"], cwd=tmp, check=True)
+            archivo = tmp / f"{ruta.stem}.{ext}"
+            if not archivo.stat().st_size:
+                raise ValueError(f"Documento vacío: {archivo.name}")
+        destino.mkdir(parents=True, exist_ok=True)
+        for ext in formatos:
+            archivo = tmp / f"{ruta.stem}.{ext}"
+            shutil.copyfile(archivo, destino / archivo.name)
+            print((destino / archivo.name).relative_to(RAIZ))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    acciones = parser.add_subparsers(dest="accion", required=True)
+    nuevo = acciones.add_parser("crear", help="crear un borrador de tema")
+    nuevo.add_argument("grupo", choices=GRUPOS)
+    nuevo.add_argument("numero", type=int)
+    nuevo.add_argument("titulo")
+    publicar = acciones.add_parser("generar", help="validar y exportar un QMD")
+    publicar.add_argument("ruta", type=Path)
+    centros = sorted(p.parent.name for p in CENTROS.glob("*/identidad.yml")
+                     if not p.parent.name.startswith("_"))
+    publicar.add_argument("--centro", choices=["neutro", *centros], default="neutro")
+    publicar.add_argument("--formato", choices=["docx", "pdf", "ambos"], default="ambos")
+    args = parser.parse_args()
+    try:
+        if args.accion == "crear":
+            crear(args.grupo, args.numero, args.titulo.strip())
+        else:
+            generar(args.ruta, args.centro, args.formato)
+    except (ValueError, OSError, subprocess.CalledProcessError, yaml.YAMLError) as exc:
+        parser.exit(1, f"Error: {exc}\n")
+
+
+if __name__ == "__main__":
+    main()

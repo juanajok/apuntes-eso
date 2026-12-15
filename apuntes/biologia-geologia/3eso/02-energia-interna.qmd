@@ -1,0 +1,486 @@
+---
+title: "La energía interna: volcanes y terremotos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 2
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Manifestaciones de la energía interna de la Tierra. Actividad sísmica y
+  volcánica. Origen y tipos de magmas. Transformaciones geológicas debidas a la
+  energía interna del planeta Tierra.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 2: leer un mapa de placas y deducir de él dónde habrá volcanes y terremotos, en lugar de memorizar una lista de sitios."
+  - codigo: "6.3"
+    texto: "Relacionar los procesos geológicos externos e internos con la energía que los activa y diferenciar unos de otros."
+    donde: "Apartado 1: de dónde sale el calor interno y por qué mueve las placas. Es la mitad interna del criterio; la externa se trabaja en el tema 3."
+  - codigo: "6.4"
+    texto: "Reflexionar sobre los riesgos naturales mediante el análisis de los elementos de un paisaje."
+    donde: "Apartado 5: la fórmula del riesgo y por qué el mismo terremoto mata a miles en un sitio y a nadie en otro."
+objetivos:
+  - "Explicar de dónde procede la energía interna de la Tierra"
+  - "Describir los tres tipos de borde de placa y lo que ocurre en cada uno"
+  - "Relacionar la viscosidad del magma con el tipo de erupción volcánica"
+  - "Distinguir magnitud de intensidad en un terremoto"
+  - "Analizar el riesgo de una zona a partir de peligrosidad, exposición y vulnerabilidad"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque de geología en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_geodiversidad y biologia_geologia/geopaisajes"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de indagación sobre procesos geológicos. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Explicar de dónde procede la energía interna de la Tierra"
+    actividades: "Apartado 1 (El motor: la energía interna), ejercicios de esa sección"
+    criterio: "6.3"
+  - objetivo: "Describir los tres tipos de borde de placa y lo que ocurre en cada uno"
+    actividades: "Apartado 2 (La tectónica de placas), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Relacionar la viscosidad del magma con el tipo de erupción volcánica"
+    actividades: "Apartado 3 (Los volcanes), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir magnitud de intensidad en un terremoto"
+    actividades: "Apartado 4 (Los terremotos), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Analizar el riesgo de una zona a partir de peligrosidad, exposición y vulnerabilidad"
+    actividades: "Apartado 5 (El riesgo no es solo el fenómeno), ejercicios de esa sección"
+    criterio: "6.4"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La isla que creció\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · Geología |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Las capas de la geosfera y los tipos de roca (1º ESO); densidad; leer un mapa |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** de dónde procede la energía interna de la Tierra.
+2. **Describir** los tres tipos de borde de placa.
+3. **Relacionar** la viscosidad del magma con el tipo de erupción.
+4. **Distinguir** magnitud de intensidad en un terremoto.
+5. **Analizar** el riesgo de una zona con sus tres factores.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: nombra las capas de la geosfera de fuera adentro.
+2. De 1º ESO: ¿cuál es la única capa líquida?
+3. De 1º ESO: ¿qué corteza es más densa, la continental o la oceánica?
+4. ¿Qué es más viscoso: el agua o la miel?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Corteza, manto, núcleo externo y núcleo interno.
+2. El **núcleo externo**.
+3. La **oceánica**. Ese dato decide qué placa se hunde debajo de cuál.
+4. La **miel**. La viscosidad es la resistencia a fluir, y va a decidir si un
+   volcán explota o no.
+:::
+
+## La isla que creció
+
+El 19 de septiembre de 2021, en La Palma, se abrió una grieta en la ladera de
+Cumbre Vieja. Durante 85 días salió lava sin parar.
+
+El resultado: unas 1 200 hectáreas cubiertas, más de 1 600 edificios destruidos,
+miles de personas evacuadas. Y a la vez, la isla **ganó terreno al mar**: la lava
+que llegó a la costa formó una plataforma nueva de varias decenas de hectáreas.
+
+No hubo víctimas mortales directas. En otras erupciones del mundo, de tamaño
+parecido, ha habido miles.
+
+**¿Por qué unas erupciones destruyen y otras matan? ¿Y por qué ocurren donde
+ocurren?**
+
+## 1. El motor: la energía interna
+
+Del tema de la geosfera de 1º recuerdas que hacia el centro de la Tierra la
+temperatura sube hasta unos 5 000 ºC. Ese calor tiene dos orígenes:
+
+- **Calor residual** de la formación del planeta, hace unos 4 600 millones de
+  años.
+- **Desintegración radiactiva** de ciertos elementos del interior, que sigue
+  produciendo calor hoy. Esta es la fuente principal.
+
+Ese calor no se queda quieto: sube. Y al subir mueve el material del manto en
+**corrientes de convección**, exactamente como el agua de un cazo al fuego: lo
+caliente sube, se enfría arriba, se hace más denso y baja.
+
+El manto es sólido, pero a lo largo de millones de años se deforma y fluye. Esas
+corrientes, lentísimas, son el motor de todo lo que verás en este tema.
+
+::: {.callout-note title="Vocabulario"}
+- **Energía interna**: el calor procedente del interior del planeta.
+- **Convección**: movimiento de un fluido por diferencias de densidad debidas al calor.
+- **Litosfera**: capa rígida exterior, formada por la corteza y la parte alta del manto.
+- **Astenosfera**: zona del manto, bajo la litosfera, que se deforma con más facilidad.
+:::
+
+### 1.1 Interna frente a externa
+
+Toda la geología se reparte entre dos fuentes de energía, y conviene fijar la
+diferencia desde el principio:
+
+| | Energía **interna** | Energía **externa** |
+|---|---|---|
+| **De dónde viene** | Del calor del interior de la Tierra | Del **Sol** (y de la gravedad) |
+| **Qué hace** | Construye relieve: levanta montañas | Destruye relieve: lo desgasta |
+| **Procesos** | Volcanes, terremotos, pliegues, fallas | Erosión, transporte, sedimentación |
+| **Dónde se estudia** | Este tema | Tema 3 |
+
+Las dos actúan a la vez y en sentidos opuestos. Una montaña existe porque la
+interna la levanta más deprisa de lo que la externa la desgasta.
+
+### Ejercicios
+
+1. ● ¿Cuál es la fuente principal del calor interno de la Tierra?
+2. ● ¿Qué energía mueve la erosión: la interna o la externa?
+3. ●● Explica qué son las corrientes de convección del manto.
+4. ●●● Si la energía externa desgasta el relieve continuamente, ¿por qué siguen existiendo montañas?
+
+## 2. La tectónica de placas
+
+La litosfera no es una cáscara continua: está rota en una veintena de **placas**
+que se mueven sobre la astenosfera, arrastradas por las corrientes de convección.
+Se mueven muy despacio, unos pocos centímetros al año, aproximadamente lo que
+crecen tus uñas.
+
+Y casi todo lo interesante pasa **en los bordes**.
+
+| Tipo de borde | Qué hacen las placas | Qué ocurre | Ejemplo |
+|---|---|---|---|
+| **Divergente** | Se separan | Sale magma y se crea corteza nueva: **dorsal** | Dorsal atlántica; Islandia |
+| **Convergente** | Chocan | Una se hunde bajo la otra (**subducción**) o se levantan montañas | Andes; Himalaya |
+| **Transformante** | Se deslizan de lado | Grandes **fallas** y muchos terremotos | Falla de San Andrés |
+
+![Lo ocre de abajo es el manto: el mismo motor en los tres casos. Lo que cambia es hacia dónde se mueven las placas.](figuras/bordes-placa.svg){#fig-bordes fig-alt="Tres cortes esquemáticos sobre el manto. En el borde divergente dos placas oceánicas se separan y por el hueco asciende magma que forma corteza nueva: una dorsal. En el convergente, una placa oceánica choca contra una continental y se hunde bajo ella por ser más densa, mientras la continental se arruga formando montañas. En el transformante, dos placas se deslizan lateralmente a lo largo de una falla, con muchos terremotos y poco volcanismo."}
+
+### 2.1 Por qué se hunde una y no la otra
+
+En un choque entre corteza oceánica y continental, **se hunde siempre la
+oceánica**. Y la razón la sabes desde 1º: es **más densa**.
+
+Cuando chocan dos continentales, ninguna se hunde con facilidad, así que el
+terreno se arruga hacia arriba. El Himalaya es eso: India empujando contra Asia.
+
+### 2.2 El mapa lo explica todo
+
+Si superpones un mapa de volcanes, uno de terremotos y uno de bordes de placa,
+los tres coinciden. El llamado **Cinturón de Fuego del Pacífico** —donde ocurre
+la mayoría de los terremotos y erupciones del planeta— es sencillamente el
+contorno de una placa.
+
+Esa coincidencia fue una de las pruebas que impusieron la teoría, junto con el
+encaje de las costas de África y Sudamérica, los fósiles iguales a un lado y otro
+del Atlántico y el hecho de que el fondo oceánico sea más joven cerca de las
+dorsales.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que «los continentes flotan sobre el magma».
+
+Dos cosas mal. Primero, lo que se mueve no son los continentes sino **placas**
+enteras de litosfera, que incluyen fondo oceánico. Segundo, **debajo no hay
+magma**: la astenosfera es sólida, solo que capaz de deformarse muy lentamente.
+
+El magma existe en bolsas concretas, no como un océano subterráneo.
+:::
+
+### Ejercicios
+
+1. ● ¿Cómo se llaman los bordes en los que las placas se separan?
+2. ● ¿A qué velocidad se mueven las placas, aproximadamente?
+3. ●● ¿Por qué en una subducción se hunde la corteza oceánica y no la continental?
+4. ●● Explica por qué el Himalaya sigue creciendo.
+5. ●●● Nombra dos pruebas que apoyan la tectónica de placas y explica qué demuestra cada una.
+
+## 3. Los volcanes
+
+Un **volcán** es una abertura por la que sale material del interior. Sus partes:
+
+| Parte | Qué es |
+|---|---|
+| **Cámara magmática** | La bolsa de magma en profundidad |
+| **Chimenea** | El conducto por el que asciende |
+| **Cráter** | La abertura de salida |
+| **Cono** | La montaña que forman los materiales acumulados |
+
+Y lo que expulsa no es solo lava:
+
+- **Lava**: magma ya en superficie, sin gases.
+- **Piroclastos**: fragmentos sólidos, desde ceniza fina hasta bombas.
+- **Gases**: sobre todo vapor de agua y dióxido de carbono; también gases tóxicos.
+
+### 3.1 La viscosidad lo decide todo
+
+Aquí está la respuesta a la primera pregunta del inicio. El comportamiento de un
+volcán depende de **lo espeso que sea su magma**:
+
+| | Magma **fluido** (basáltico) | Magma **viscoso** (ácido) |
+|---|---|---|
+| **Sílice** | Poca | Mucha |
+| **Temperatura** | Alta (unos 1 200 ºC) | Menor (unos 800 ºC) |
+| **Los gases** | Escapan con facilidad | Quedan atrapados |
+| **Erupción** | **Efusiva**: la lava fluye | **Explosiva**: revienta |
+| **Forma del volcán** | Ancho y tendido | Empinado |
+| **Ejemplo** | Hawái, Canarias | Vesubio, Santa Elena |
+
+La clave son los **gases**. Si el magma es fluido, los gases salen burbujeando
+tranquilamente y la lava se derrama. Si es viscoso, los gases no pueden escapar,
+la presión sube y el volcán acaba explotando, como una botella de refresco
+agitada.
+
+Por eso La Palma destruyó casas pero dio tiempo a evacuar: la lava canaria es
+fluida y avanza despacio, y se ve venir. Una erupción explosiva no da ese margen.
+
+### Ejemplo resuelto
+
+*Un volcán expulsa lava muy fluida que forma coladas de kilómetros y un cono
+ancho y poco inclinado. ¿Qué tipo de magma tiene y qué peligro representa?*
+
+La fluidez indica un magma **basáltico**, pobre en sílice y muy caliente.
+
+Sus erupciones serán **efusivas**: los gases escapan sin acumular presión. El
+peligro principal no es la explosión, sino el **avance de la lava**, que destruye
+lo que encuentra pero se mueve despacio y permite evacuar.
+
+### Ejercicios
+
+1. ● Nombra las cuatro partes de un volcán.
+2. ● ¿Qué son los piroclastos?
+3. ●● ¿Por qué un magma viscoso produce erupciones explosivas?
+4. ●● ¿Qué tipo de volcán es más peligroso para la vida de las personas? Razónalo.
+5. ●●● Los volcanes de Canarias y los de Indonesia son muy distintos. Relaciónalo con su posición respecto a los bordes de placa.
+
+### Ejemplo a medias
+
+*En una zona hay una cordillera con volcanes activos y terremotos frecuentes, y
+justo al lado una fosa oceánica profunda. ¿Qué tipo de borde de placa es?*
+
+- ¿Se están separando o acercando las placas? `________________`
+- ¿Qué le pasa a la placa oceánica al chocar con la continental, siendo más
+  densa? `________________`
+- ¿Qué produce ese material al fundirse a profundidad? `________________`
+
+Conclusión: es un borde `________________`, y la fosa marca justo el punto
+donde una placa `________________`.
+
+## 4. Los terremotos
+
+Un **terremoto** es la liberación brusca de la energía acumulada al deformarse
+las rocas. Se acumula tensión durante años y se libera en segundos.
+
+| Concepto | Qué es |
+|---|---|
+| **Hipocentro** (o foco) | El punto del interior donde se libera la energía |
+| **Epicentro** | El punto de la superficie justo encima del hipocentro |
+| **Ondas sísmicas** | Las vibraciones que se propagan desde el hipocentro |
+| **Réplicas** | Sacudidas menores posteriores, mientras el terreno se reajusta |
+
+### 4.1 Magnitud e intensidad no son lo mismo
+
+Es la confusión clásica del tema:
+
+| | **Magnitud** | **Intensidad** |
+|---|---|---|
+| **Qué mide** | La energía liberada | Los efectos observados |
+| **Escala** | Richter (y otras) | Mercalli, de I a XII |
+| **Cuántos valores tiene un terremoto** | **Uno solo** | **Muchos**: uno por cada lugar |
+| **Cómo se obtiene** | Con instrumentos | Observando daños |
+
+Un mismo terremoto tiene **una magnitud** pero **muchas intensidades**: alta cerca
+del epicentro y baja lejos. Y depende también del terreno y de cómo estén
+construidos los edificios.
+
+### 4.2 La escala de magnitud no es lineal
+
+Un detalle que conviene entender: subir un punto de magnitud no significa «un
+poco más fuerte».
+
+- La **amplitud** de la onda se multiplica por **10**.
+- La **energía** liberada se multiplica por unas **32 veces**.
+
+Así que un terremoto de magnitud 7 no es «algo peor» que uno de 6: libera
+alrededor de treinta veces más energía. Y uno de 8, unas mil veces más que uno
+de 6.
+
+::: {.callout-tip title="Recuerda"}
+Por eso los terremotos de magnitud 3 son constantes y no los nota casi nadie,
+mientras que los de magnitud 8 ocurren muy de tarde en tarde. La escala parece
+comprimida porque cada escalón vale muchísimo.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre hipocentro y epicentro?
+2. ● ¿Cuántas magnitudes tiene un terremoto? ¿Y cuántas intensidades?
+3. ●● ¿Cuántas veces más energía libera un terremoto de magnitud 7 que uno de 6?
+4. ●● Dos pueblos a la misma distancia del epicentro sufren daños muy distintos. Da dos explicaciones posibles.
+5. ●●● ¿Por qué la intensidad se sigue midiendo, si ya tenemos aparatos para la magnitud?
+
+## 5. El riesgo no es solo el fenómeno
+
+Ya puedes contestar a la segunda pregunta del principio: por qué un terremoto
+mata a miles en un sitio y a nadie en otro.
+
+El **riesgo** depende de tres cosas, no de una:
+
+$$\text{riesgo} = \text{peligrosidad} \times \text{exposición} \times
+\text{vulnerabilidad}$$
+
+| Factor | Qué es | ¿Se puede reducir? |
+|---|---|---|
+| **Peligrosidad** | La probabilidad de que ocurra el fenómeno | **No**: es natural |
+| **Exposición** | Cuánta gente y cuántos bienes hay en la zona | Sí: ordenando dónde se construye |
+| **Vulnerabilidad** | Lo mal preparados que están para resistirlo | Sí: normas de construcción, planes, avisos |
+
+Fíjate en la consecuencia: **no se pueden evitar los terremotos, pero sí las
+víctimas**. Un seísmo de magnitud 7 en una ciudad con edificios sismorresistentes
+y población entrenada causa daños materiales; el mismo seísmo en una ciudad sin
+normativa causa una catástrofe.
+
+### 5.1 Qué se hace
+
+- **Predicción**: los terremotos **no se pueden predecir** con fecha y hora, y
+  quien diga lo contrario está vendiendo algo. Las erupciones volcánicas sí
+  suelen dar avisos —enjambres sísmicos, deformación del terreno, cambio en los
+  gases— con días o semanas de margen. Eso es lo que permitió evacuar La Palma.
+- **Prevención**: mapas de peligrosidad, normativa sismorresistente, no construir
+  en las zonas de mayor riesgo.
+- **Preparación**: planes de evacuación, simulacros, sistemas de alerta temprana.
+
+### 5.2 En España
+
+La península es sísmicamente moderada, pero no inactiva: el sur y el sureste
+—Granada, Murcia, Almería— y los Pirineos registran terremotos con regularidad.
+El volcanismo activo está en **Canarias**.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: mira dónde está Canarias y dónde está el sur peninsular respecto
+a los bordes de placa. ¿Por qué hay volcanes activos en un sitio y terremotos en
+el otro?
+:::
+
+### Ejercicios
+
+1. ● Nombra los tres factores del riesgo.
+2. ● ¿Cuál de los tres no se puede reducir?
+3. ●● ¿Se pueden predecir los terremotos? ¿Y las erupciones? Explica la diferencia.
+4. ●● Explica por qué el mismo terremoto causa efectos tan distintos en dos países.
+5. ●●● Analiza el riesgo sísmico de tu localidad: busca si está en zona de peligrosidad y qué normativa se aplica. Cita la fuente.
+
+## Resumen visual
+
+**Las dos energías**
+
+| Interna | Externa |
+|---|---|
+| Del calor del planeta | Del Sol |
+| **Construye** relieve | **Destruye** relieve |
+| Volcanes, terremotos, pliegues, fallas | Erosión, transporte, sedimentación |
+
+**Los tres bordes de placa**
+
+| Divergente | Convergente | Transformante |
+|---|---|---|
+| Se separan → dorsal, corteza nueva | Chocan → subducción o montañas | Se deslizan → fallas y terremotos |
+
+**El volcán lo decide la viscosidad**
+
+| Magma fluido | Magma viscoso |
+|---|---|
+| Poca sílice, muy caliente | Mucha sílice, menos caliente |
+| Los gases escapan | Los gases quedan atrapados |
+| **Efusiva**: la lava fluye | **Explosiva**: revienta |
+
+**Terremotos**
+
+| Magnitud | Intensidad |
+|---|---|
+| Energía liberada · una sola por seísmo | Efectos observados · una por lugar |
+
+Cada punto de magnitud son unas **32 veces** más energía.
+
+**El riesgo**
+
+$$\text{peligrosidad} \times \text{exposición} \times \text{vulnerabilidad}$$
+
+La primera no se toca; las otras dos, sí.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El calor interno, sobre todo de origen radiactivo, mueve las placas por convección.
+2. Casi todos los volcanes y terremotos están en los bordes de placa: el mapa lo explica.
+3. Un magma viscoso atrapa los gases y explota; uno fluido los deja salir y se derrama.
+4. La magnitud mide la energía y es única; la intensidad mide los daños y cambia con el lugar.
+5. Los desastres no dependen solo del fenómeno: la exposición y la vulnerabilidad sí se pueden reducir.
+:::
+
+## Autoevaluación
+
+1. Explica de dónde procede la energía interna de la Tierra y qué hace con ella el manto.
+2. Compara energía interna y externa en cuanto a origen y efecto sobre el relieve.
+3. Nombra los tres tipos de borde de placa y di qué ocurre en cada uno.
+4. **Verdadero o falso, justificando:** «Los continentes flotan sobre un océano de magma».
+5. ¿Por qué en una subducción se hunde siempre la placa oceánica?
+6. Explica cómo influye la viscosidad del magma en el tipo de erupción.
+7. **Encuentra el error.** Un alumno escribe: «El terremoto tuvo una intensidad de 6,2 en la escala de Richter». Señala los dos fallos.
+8. ¿Cuánta más energía libera un seísmo de magnitud 8 que uno de 6?
+9. Escribe la relación del riesgo y explica cada factor.
+10. Explica por qué se pudo evacuar La Palma en 2021 y en cambio no se avisa de los terremotos.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Procede del calor residual de la formación del planeta y, sobre todo, de la **desintegración radiactiva** de elementos del interior. Ese calor genera **corrientes de convección** en el manto, que se deforma lentamente aunque sea sólido.
+
+2. La **interna** procede del calor del planeta y **construye** relieve: volcanes, terremotos, pliegues y fallas. La **externa** procede del Sol y lo **destruye**: erosión, transporte y sedimentación.
+
+3. **Divergente**: las placas se separan, sale magma y se crea corteza nueva en las dorsales. **Convergente**: chocan, y una subduce bajo la otra o se levantan cordilleras. **Transformante**: se deslizan lateralmente, generando fallas y terremotos frecuentes.
+
+4. **Falso**, por dos motivos. Lo que se mueve son **placas litosféricas** completas, que incluyen fondo oceánico, no solo los continentes. Y debajo no hay magma: la astenosfera es **sólida**, aunque se deforme muy despacio.
+
+5. Porque la corteza oceánica es **más densa** que la continental, y lo más denso se hunde bajo lo menos denso.
+
+6. Un magma **fluido** deja escapar los gases con facilidad, así que no se acumula presión y la lava se derrama: erupción efusiva. Un magma **viscoso** atrapa los gases, la presión sube y acaba reventando: erupción explosiva.
+
+7. Dos fallos. La escala de **Richter** mide la **magnitud**, no la intensidad. Y la magnitud es un valor **único** para todo el terremoto, mientras que la intensidad se mide en la escala de **Mercalli**, con números romanos, y cambia según el lugar.
+
+8. Dos puntos de magnitud son $32 \times 32 \approx 1\,000$ veces más energía.
+
+9. Riesgo = peligrosidad × exposición × vulnerabilidad. La **peligrosidad** es la probabilidad de que el fenómeno ocurra y no se puede reducir. La **exposición** es cuánta gente y cuántos bienes hay en la zona, y se reduce ordenando dónde se construye. La **vulnerabilidad** es lo mal preparados que estén, y se reduce con normativa de construcción y planes de emergencia.
+
+10. Porque las erupciones suelen dar señales previas —enjambres de pequeños terremotos, deformación del terreno, cambios en los gases— durante días o semanas, y esas señales se vigilan. Los terremotos, en cambio, liberan de golpe una tensión acumulada durante años, y no existe ninguna señal fiable que permita dar fecha y hora.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar el origen del calor interno | | | |
+| Describir los bordes de placa | | | |
+| Relacionar viscosidad y erupción | | | |
+| Distinguir magnitud e intensidad | | | |
+| Analizar el riesgo de una zona | | | |
+:::
+
+## Para ampliar
+
+- **Instituto Geográfico Nacional — Red Sísmica** — Publica en tiempo real todos los terremotos registrados en España y su magnitud. Se puede consultar qué ha temblado hoy y dónde. <https://www.ign.es/web/ign/portal/sis-area-sismicidad>
+- **Instituto Volcanológico de Canarias (INVOLCAN)** — Seguimiento científico del volcanismo canario, con el material generado durante la erupción de La Palma de 2021. <https://www.involcan.org/>

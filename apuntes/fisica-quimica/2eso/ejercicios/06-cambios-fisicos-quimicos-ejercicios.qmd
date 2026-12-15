@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — Cambios físicos y cambios químicos"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/06-cambios-fisicos-quimicos.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/06-cambios-fisicos-quimicos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`06-cambios-fisicos-quimicos-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Dos maneras de cambiar
+
+1. ● Clasifica en físico o químico: se congela el agua de una cubitera; se quema una hoja de papel; se estira un elástico.
+2. ● ¿Qué otra palabra se usa para referirse a un cambio químico?
+3. ●● Al triturar una tiza hasta convertirla en polvo fino, ¿es un cambio físico o químico? Justifica tu respuesta diciendo si se podría recuperar la tiza original.
+4. ●● Fermentar el zumo de uva para convertirlo en vino, ¿se puede deshacer fácilmente? ¿Qué tipo de cambio es entonces?
+5. ●●● Un alumno afirma que cascar un huevo crudo en un bol, sin cocinarlo, es un cambio químico "porque ya no se parece nada al huevo entero". Explica en qué se equivoca, fijándote en si la clara y la yema siguen siendo las mismas sustancias.
+
+## 2. Cómo se nota que ha habido una reacción
+
+6. ● Nombra dos señales que indican que ha ocurrido una reacción química.
+7. ●● Al mezclar dos disoluciones transparentes aparece un poso blanco en el fondo del vaso. ¿Qué señal de reacción es esa?
+8. ●● Se abre una botella de agua con gas y salen burbujas. ¿Es esto necesariamente una señal de reacción química? Explica tu respuesta.
+9. ●●● Se mezclan dos líquidos y el recipiente que los contiene se queda notablemente frío al tacto, sin que se vea ni gas ni cambio de color. ¿Es esto una reacción química? Relaciónalo con las señales explicadas en el apartado.
+
+## 3. Cómo se escribe una reacción
+
+10. ● En $\text{Zn} + \text{S} \longrightarrow \text{ZnS}$, ¿cuáles son los reactivos y cuál es el producto?
+11. ● ¿Qué significa que en una reacción química los átomos "se reorganizan" en vez de crearse o destruirse?
+12. ●● Escribe con símbolos la frase: "el cinc reacciona con el oxígeno y da óxido de cinc" (usa $\text{Zn}$, $\text{O}_2$ y $\text{ZnO}$).
+13. ●●● En una reacción entran 8 átomos de oxígeno repartidos entre los reactivos. ¿Cuántos átomos de oxígeno habrá en total entre los productos? Explica por qué.
+
+## 4. La masa se conserva
+
+14. ● Se hacen reaccionar 24 g de magnesio con 16 g de oxígeno y reaccionan por completo. ¿Qué masa de óxido de magnesio se obtiene?
+15. ●● De la reacción anterior se obtienen efectivamente 40 g de óxido de magnesio. Comprueba con esos números que la masa se ha conservado.
+16. ●● Al descomponer 100 g de una sal se obtienen 40 g de un sólido y un gas que se escapa. ¿Qué masa de gas se ha desprendido?
+17. ●● Una plancha de acero pesa 500 g. Tras pasar un año a la intemperie pesa 512 g. ¿Se ha incumplido la ley de conservación de la masa? Explica qué ha ocurrido.
+18. ●●● Diseña un experimento para comprobar que la masa se conserva al mezclar dos disoluciones que producen un gas, usando un recipiente cerrado. Indica qué medirías antes y después y con qué instrumento.
+
+## 5. La química, el entorno y nosotros
+
+19. ● ¿Qué gas de efecto invernadero se produce en toda combustión de un combustible que contiene carbono?
+20. ● Nombra un problema ambiental relacionado con reacciones químicas, distinto de la corrosión.
+21. ●● Explica por qué pintar una barandilla de hierro evita que se estropee, relacionándolo con una reacción química.
+22. ●● ¿Por qué se dice que la química "también resuelve" problemas ambientales y no solo los causa? Pon un ejemplo de los explicados en el apartado.
+23. ●●● Elige un problema ambiental ligado a una combustión y propón una medida individual y otra colectiva para reducirlo.
+
+## Reto final
+
+24. ●● Se queman 18 g de un combustible que contiene carbono e hidrógeno con oxígeno del aire, y se obtienen 22 g de dióxido de carbono y 27 g de agua. Calcula la masa de oxígeno que ha reaccionado.
+25. ●●● Clasifica cada proceso en físico o químico y, si es químico, indica reactivos y productos: se derrite un helado; se oxida una bicicleta al dejarla bajo la lluvia; se rompe un plato al caer.
+26. ●● Un alumno confunde "cambio físico" con "reversible" y dice que fermentar la leche para hacer yogur debe ser un cambio físico "porque no hace falta fuego". Corrígele usando el criterio correcto para distinguir un cambio físico de uno químico.

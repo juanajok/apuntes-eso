@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Mutaciones, cáncer y biodiversidad"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/04-mutaciones-cancer-biodiversidad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una mutación y de dónde viene
+
+1. Una mutación es un cambio permanente que se produce en la secuencia de bases del ADN de una célula.
+
+2. Se ha perdido un fragmento de cromosoma que arrastra varios genes seguidos, no una o pocas bases sueltas dentro de un único gen. Al afectar a la estructura de un cromosoma entero, se trata de una **mutación cromosómica**.
+
+3. De menor a mayor alcance: **génica** (afecta a una o pocas bases dentro de un gen) → **cromosómica** (afecta a la estructura de un cromosoma completo) → **genómica** (afecta al número total de cromosomas de la célula).
+
+4. Puede ocurrir porque el código genético es redundante: varios tripletes distintos codifican el mismo aminoácido. Si el cambio de una base convierte un triplete en otro que sigue traduciéndose como el mismo aminoácido, la secuencia de la proteína no varía, aunque la secuencia de ADN sí lo haya hecho.
+
+5. Como el cambio afecta a una sola base dentro de un gen, es una **mutación génica**. En este caso el nuevo triplete codifica un aminoácido distinto al original (no es una mutación silenciosa), así que **sí puede tener consecuencias**: la enzima resultante podría tener una forma distinta y funcionar peor, mejor o de forma distinta en el proceso de fotosíntesis, según qué aminoácido concreto se haya sustituido.
+
+6. Recibir una copia de más de un cromosoma completo (en vez de las dos habituales) afecta al número total de cromosomas de la célula, así que es una **mutación genómica**. El error se produjo probablemente durante el **reparto de cromosomas en la meiosis** (anafase I o anafase II), cuando los cromosomas o las cromátidas no se separaron correctamente entre las células hijas, dejando a un gameto con una copia de más.
+
+## Soluciones — 2. Causas de las mutaciones
+
+7. Una mutación **espontánea** ocurre al azar, sin ninguna causa externa identificable, por el simple margen de error al copiar el ADN. Una mutación **inducida** la provoca un agente externo concreto, llamado agente mutagénico.
+
+8. Tres agentes mutagénicos válidos: la radiación ultravioleta, la radiación ionizante (como los rayos X) y ciertas sustancias químicas (por ejemplo, algunas presentes en el humo del tabaco).
+
+9. Porque cada división celular obliga a copiar más de tres mil millones de pares de bases, y con esa cantidad de copias algún error va a producirse siempre, aunque la persona no esté expuesta a ningún agente mutagénico. El origen espontáneo no depende de ningún factor externo, solo del margen de error inevitable de la maquinaria de copia del ADN.
+
+10. Es un caso de mutación **inducida**, porque el aumento de mutaciones aparece asociado a la exposición a un agente mutagénico (los rayos X). Este resultado no prueba que todas las mutaciones del cultivo tratado sean inducidas: seguirá existiendo, además, la tasa de mutaciones espontáneas de fondo que ocurre en cualquier cultivo, con o sin radiación.
+
+11. Se podría comparar, entre ambas poblaciones y controlando otras variables como la edad o el tamaño de los peces, la frecuencia de mutaciones detectadas en su ADN o la incidencia de tumores u otras anomalías genéticas. Si la población expuesta a la sustancia presenta una frecuencia claramente mayor que la de control, ese dato respalda la sospecha de que la sustancia actúa como agente mutagénico.
+
+12. El titular es engañoso porque las mutaciones espontáneas de la piel se siguen produciendo aunque se use protección solar, ya que no dependen de ningún agente externo. Una crema solar puede reducir el riesgo asociado a la radiación ultravioleta (mutaciones inducidas), pero no puede «eliminar por completo» un riesgo que también tiene un origen espontáneo e inevitable.
+
+## Soluciones — 3. Mutación y cáncer: el ciclo celular descontrolado
+
+13. Los **proto-oncogenes**, que en condiciones normales dan la señal de dividirse cuando corresponde, y los **genes supresores de tumores**, que en condiciones normales actúan de freno, deteniendo el ciclo si detectan algún error.
+
+14. No es correcto. El cáncer se desarrolla típicamente tras la **acumulación de varias mutaciones**, a lo largo de los años, en distintos genes de control del ciclo celular; una sola mutación aislada rara vez basta.
+
+15. El hígado divide sus células muchas veces a lo largo de la vida para regenerarse, lo que implica copiar su ADN una gran cantidad de veces; cada copia es una nueva oportunidad de que se produzca un error espontáneo. El músculo cardíaco, al dividirse muy poco en la edad adulta, copia su ADN muchas menos veces y acumula, por tanto, muchas menos oportunidades de mutación.
+
+16. No basta con ninguna de las dos por separado. El cáncer requiere típicamente la acumulación de **varias** mutaciones distintas en el mismo linaje celular; una sola señal de división activada, o un solo freno apagado, suele ser insuficiente mientras el resto de los mecanismos de control sigan funcionando con normalidad.
+
+17. Porque a estas personas les basta con que se produzca **una sola** mutación adicional (la que afecta a su segunda copia, sana, del gen) para quedarse sin ninguna protección de ese control. Una persona que nace con las dos copias sanas necesita que se produzcan **dos** mutaciones independientes en el mismo gen, algo estadísticamente mucho menos probable y que, por tanto, tiende a tardar más años en ocurrir.
+
+18. El grupo que trabaja en la construcción, al aire libre, estará expuesto a mucha más radiación ultravioleta que el grupo de oficina. Como la radiación ultravioleta es un agente mutagénico, este grupo acumulará, en general, más mutaciones en la piel a lo largo del tiempo, lo que explica el mayor riesgo de cáncer de piel observado en profesiones con alta exposición solar.
+
+## Soluciones — 4. Mutación, variabilidad y biodiversidad
+
+19. Porque la recombinación que ocurre en la meiosis solo mezcla variantes genéticas que ya existían previamente en la población; no genera ninguna combinación de bases realmente nueva. Las mutaciones son el único mecanismo que introduce información genética que antes no existía en absoluto.
+
+20. Los tres posibles efectos son: **perjudicial** (reduce la capacidad de sobrevivir o reproducirse), **neutro** (no afecta ni para bien ni para mal) y **beneficioso** (mejora esa capacidad en un ambiente concreto).
+
+21. Antes del cambio de clima, los caracoles de concha lisa estaban en desventaja frente a los rayados, que se camuflaban mejor sobre la hierba seca, así que la mutación se mantenía rara. Al aparecer un musgo liso y verde, la situación se invierte: ahora son los caracoles rayados los que destacan y los de concha lisa los que se camuflan mejor. Con el paso de las generaciones, los caracoles de concha lisa sobrevivirán y se reproducirán más, y su proporción en la población aumentará.
+
+22. Respuesta abierta; por ejemplo: en una población de escarabajos que vive sobre corteza de árbol de color oscuro, una mutación que da un color de caparazón más claro puede ser casi indiferente al principio. Si un incendio quema la zona y el terreno queda cubierto de cenizas grisáceas, ese caparazón más claro pasará a camuflar mejor a los escarabajos que lo tengan, y su proporción aumentará con las generaciones siguientes.
+
+23. La mutación de resistencia ya existía, de forma rara y espontánea, en algunos pulgones antes de que se empezara a usar el insecticida. Al aplicar el producto, los pulgones sin esa mutación mueren, mientras que los resistentes sobreviven y se reproducen mucho más que antes. Con cada generación, la proporción de pulgones resistentes aumenta, no porque el insecticida haya creado la mutación, sino porque ha ejercido una **selección** muy fuerte a favor de los individuos que ya la tenían.
+
+24. Una especie con poca variabilidad genética dispone de muy pocas variantes distintas entre las que un cambio ambiental brusco pueda «elegir». Si ninguno de sus pocos individuos porta, por azar, una variante que resulte ventajosa en las nuevas condiciones, toda la población puede desaparecer. Una especie con mucha variabilidad tiene más probabilidades de que, entre toda su variedad genética, existan individuos capaces de sobrevivir y reproducirse en el nuevo ambiente.
+
+## Soluciones — 5. Investigar el cáncer: una labor colectiva
+
+25. Descubrieron, en **1976**, que los proto-oncogenes ya estaban presentes de forma normal en las células sanas de los animales, y no solo en los virus que originalmente se creía que los causaban.
+
+26. Tres perfiles válidos: genetistas, médicos oncólogos y bioinformáticos o estadísticos que analizan los datos de las investigaciones.
+
+27. Porque el cáncer no es una sola enfermedad: distintos tipos de cáncer (e incluso distintos casos de un mismo órgano) pueden deberse a mutaciones acumuladas en genes distintos. Al tratarse, en el fondo, de muchas enfermedades diferentes con causas moleculares distintas, difícilmente puede existir un tratamiento único que sirva para todas ellas.
+
+28. Dos argumentos posibles: (1) la investigación real avanza mediante equipos grandes e interdisciplinares que publican y contrastan sus resultados, no mediante hallazgos aislados y ocultos por intereses comerciales; (2) como el cáncer no es una sola enfermedad sino muchas mutaciones distintas en genes distintos, resulta muy poco plausible que exista «una cura definitiva» única capaz de tratarlas todas a la vez.
+
+29. Un bioinformático podría analizar, con herramientas computacionales, enormes cantidades de datos genéticos procedentes de muestras tumorales de muchos pacientes, buscando patrones de mutaciones recurrentes, identificando genes implicados que antes no se conocían y aportando el análisis estadístico necesario para comprobar que los resultados encontrados no se deben al azar.
+
+30. Respuesta abierta y personal; debe mencionar, con palabras propias, que la investigación real sobre el cáncer avanza mediante trabajo colectivo, revisado por otros especialistas y publicado abiertamente, a lo largo de años, y no mediante descubrimientos únicos y ocultos como los que suelen describir este tipo de bulos.
+
+## Reto final
+
+31. Respuesta abierta; preguntas orientativas: ¿cuántas mutaciones distintas hubo que introducir en los genes de esos ratones para lograr el efecto, o bastó con una sola? ¿Ha conseguido algún otro laboratorio repetir el mismo resultado de forma independiente? ¿Existen diferencias suficientes entre el sistema de control del ciclo celular de un ratón de laboratorio y el de un ser humano como para que el hallazgo no sea trasladable sin más a personas?
+
+32. No hay contradicción porque se trata del mismo fenómeno visto desde dos ángulos distintos. Cuando una mutación se acumula en genes de control del ciclo celular de una única célula del cuerpo, puede producir una división descontrolada: eso es el cáncer. Cuando esa misma clase de cambio al azar aparece en las células reproductoras y se transmite a la descendencia, introduce una variación genética nueva sobre la que puede actuar la selección natural: esa es la base de la biodiversidad. El resultado (perjudicial o fuente de variación útil) depende de en qué célula ocurre y de qué gen concreto afecta, no de que las mutaciones sean «buenas» o «malas» en sí mismas.

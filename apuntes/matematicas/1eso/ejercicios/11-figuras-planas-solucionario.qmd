@@ -1,0 +1,108 @@
+---
+title: "Solucionario — Figuras planas"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/11-figuras-planas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ángulos
+
+1. 30° agudo, 90° recto, 150° obtuso, 180° llano.
+
+2. Complementario de 40°: $90 - 40 = 50°$. Suplementario de 100°:
+   $180 - 100 = 80°$.
+
+3. Llamando $x$ al ángulo buscado, lo que le falta para llegar a 90° es
+   $90 - x$. La condición dice $x = 3(90 - x)$, de donde
+   $x = 270 - 3x \Rightarrow 4x = 270 \Rightarrow x = 67{,}5°$. Lo que le
+   falta para el recto son $90 - 67{,}5 = 22{,}5°$.
+
+4. El ángulo opuesto por el vértice al de 50° mide también **50°**. Los
+   otros dos, que son suplementarios del de 50°, miden cada uno
+   $180 - 50 = 130°$.
+
+## Soluciones — 2. Triángulos
+
+5. Con los tres lados necesariamente iguales (porque los tres ángulos son
+   iguales), es **equilátero**; y con los tres ángulos de 60°, menores de
+   90°, es **acutángulo**.
+
+6. $180 - 55 - 65 = 60°$.
+
+7. **No.** Dos ángulos obtusos miden cada uno más de 90°, así que entre los
+   dos ya suman más de 180°, y eso deja al tercer ángulo sin ningún valor
+   posible: la suma total tiene que ser exactamente 180°.
+
+8. Con 5, 6 y 11: $5 + 6 = 11$, que **no supera** a 11, así que no forman
+   triángulo (el segmento queda aplastado). Con 8, 9 y 10: $8 + 9 = 17 >
+   10$, así que **sí** forman triángulo.
+
+9. Los dos ángulos iguales suman $180 - 70 = 110°$ entre los dos, así que
+   cada uno mide $110 : 2 = 55°$.
+
+## Soluciones — 3. Cuadriláteros
+
+10. Respuesta abierta: por ejemplo, una baldosa cuadrada, un marco de
+    fotos rectangular o el rombo de un cartel decorativo.
+
+11. $360 - 75 - 100 - 120 = 65°$.
+
+12. **Sí**, todo rectángulo es un paralelogramo, porque sus lados son
+    paralelos dos a dos. Pero **no**, no todo paralelogramo es un
+    rectángulo: el rombo y el romboide son paralelogramos sin ángulos
+    rectos.
+
+13. En el trapecio isósceles, los dos lados no paralelos miden **lo
+    mismo** y los ángulos de cada base son iguales entre sí. En el
+    trapecio escaleno, esos dos lados no paralelos tienen longitudes
+    distintas, y tampoco coinciden los ángulos de una misma base.
+
+## Soluciones — 4. Polígonos regulares
+
+14. Un heptágono regular tiene **7 ejes de simetría**, uno por cada lado
+    (o vértice).
+
+15. Con $n = 9$: $D = \dfrac{9 \cdot 6}{2} = 27$ diagonales.
+
+16. Con $n = 10$: cada ángulo interior mide $\dfrac{8 \cdot 180}{10} =
+    144°$.
+
+17. Con $n = 12$: el ángulo central mide $\dfrac{360}{12} = 30°$.
+
+18. Planteando $\dfrac{(n-2) \cdot 180}{n} = 160$: $180n - 360 = 160n
+    \Rightarrow 20n = 360 \Rightarrow n = 18$. Sí existe: es un polígono
+    de 18 lados.
+
+## Soluciones — 5. Circunferencia y círculo
+
+19. El diámetro es una cuerda que pasa por el centro de la circunferencia,
+    mientras que una cuerda cualquiera puede unir dos puntos sin pasar por
+    el centro. Por eso el diámetro es siempre la cuerda más larga posible.
+
+20. $9 \cdot 2 = 18$ cm.
+
+21. $26 : 2 = 13$ cm.
+
+22. **No.** El radio va del centro a la circunferencia, y el diámetro es
+    exactamente el doble de esa distancia porque la atraviesa entera
+    pasando por el centro; el radio nunca puede superar a su propio doble.
+
+## Reto final
+
+23. Sumando los ángulos de los dos triángulos: $(40 + 70 + 70) + (50 + 60
+    + 70) = 180 + 180 = 360°$. Coincide con lo que se espera de cualquier
+    cuadrilátero, ya que la diagonal siempre lo separa en dos triángulos
+    de 180° cada uno.
+
+24. Como el ángulo central es $\dfrac{360}{n}$, se cumple
+    $\dfrac{360}{n} = 40 \Rightarrow n = 9$: el polígono tiene **9 lados**
+    (un eneágono). Un ángulo de 40° es **agudo**, por ser menor que 90°.
+
+25. Llamando $x$ al primer ángulo, el segundo es $2x$ y el tercero es
+    $x+20$: $x + 2x + (x+20) = 180 \Rightarrow 4x + 20 = 180 \Rightarrow
+    4x = 160 \Rightarrow x = 40$. Los tres ángulos miden **40°, 80° y
+    60°**.

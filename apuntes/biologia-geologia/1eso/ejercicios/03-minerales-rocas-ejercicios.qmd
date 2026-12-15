@@ -1,0 +1,78 @@
+---
+title: "Cuaderno de ejercicios — Minerales y rocas"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/03-minerales-rocas.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/03-minerales-rocas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.2"
+    texto: "Realizar un trabajo experimental sencillo y de forma guiada y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas a su edad con corrección."
+  - codigo: "6.2"
+    texto: "Reconocer las propiedades y características de los minerales y de las rocas, utilizando criterios razonados que permitan diferenciarlos y clasificarlos, y destacar su importancia económica y la gestión sostenible de los mismos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`03-minerales-rocas-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Mineral y roca no son lo mismo
+
+1. ● ¿Qué significa que un mineral tenga "composición química definida"?
+2. ● Clasifica en mineral o roca: mármol, halita, basalto, cuarzo.
+3. ●● ¿Es la miel un mineral? Comprueba, una por una, las cinco condiciones que debe cumplir un mineral.
+4. ●●● Una perla de ostra es un material duro producido por un ser vivo. ¿Cumple la condición de ser inorgánica? ¿Qué consecuencia tiene esto a la hora de llamarla o no "mineral"?
+5. ●● Un compañero dice haber encontrado "un mineral precioso" en el monte, pero al mirarlo con la lupa se ven granos de distintos colores y brillos pegados entre sí. ¿Es realmente un mineral? Explica por qué.
+
+## 2. Las propiedades de los minerales
+
+6. ● Según la escala de Mohs, ¿qué mineral puede rayar a todos los demás y no ser rayado por ninguno?
+7. ● ¿Qué objeto cotidiano usarías para comprobar si un mineral tiene una dureza menor que 2,5?
+8. ●● Explica con tus palabras por qué la raya es una propiedad más fiable que el color para identificar un mineral.
+9. ●● Un mineral no se raya con una moneda de cobre, pero sí se raya con una navaja de acero. ¿Entre qué dos valores de dureza se encuentra?
+10. ●●● Dos muestras minerales tienen el mismo color y el mismo brillo, pero una se rompe en láminas planas al golpearla suavemente y la otra no. ¿Qué propiedad distinta tienen?
+11. ●● Ordena de menor a mayor dureza estos cuatro minerales de la escala de Mohs: cuarzo, talco, ortosa, fluorita.
+
+## 3. Cinco pruebas y un orden
+
+12. ● ¿Sobre qué material se hace la prueba de la raya?
+13. ● ¿Qué significa que una muestra "burbujee" al echarle una gota de ácido?
+14. ●● ¿Por qué la prueba de dureza se hace siempre probando de menor a mayor dureza y nunca al revés?
+15. ●●● Un alumno, nada más recibir una muestra desconocida, le echa directamente una gota de ácido antes de mirarla con la lupa o de comprobar su dureza. Aunque el resultado de la prueba del ácido sea correcto, explica qué ha hecho mal en su forma de trabajar.
+
+## 4. Los tres tipos de rocas
+
+16. ● ¿Qué tipo de roca se forma por acumulación y compactación de sedimentos?
+17. ● ¿Qué mineral está presente tanto en la caliza como en el mármol?
+18. ●● Encuentras una roca con capas bien visibles pero sin ningún fósil dentro. ¿Puedes descartar que sea sedimentaria solo por esa ausencia de fósiles? Razónalo.
+19. ●● Dos rocas magmáticas proceden exactamente del mismo magma, pero una tiene cristales visibles a simple vista y la otra no. Explica a qué se debe la diferencia.
+20. ●●● Una roca de grano fino, sin capas ni fósiles, se rompe con facilidad en láminas delgadas, y sus minerales están claramente orientados en la misma dirección. ¿De qué tipo es? ¿Cuál pudo ser la roca original de la que procede?
+
+## 5. El ciclo de las rocas
+
+21. ● ¿Qué le ocurre al magma cuando se enfría, ya sea en el interior de la Tierra o al llegar a la superficie?
+22. ●● Ordena el camino que sigue una roca desde que es sedimentaria hasta que vuelve a convertirse en magma.
+23. ●● El ciclo de las rocas tiene "atajos". Explica uno de ellos con tus propias palabras.
+24. ●●● Un canto de granito arrastrado por un río se va rompiendo en fragmentos del tamaño de la arena, y esos fragmentos acaban depositándose y compactándose en el fondo de un lago. ¿Qué tipo de roca se ha formado al final? Describe el proceso completo desde el granito original.
+
+## 6. Una clave dicotómica
+
+25. ● Usa la clave del apartado 6 del apunte: un mineral se raya con la uña y no es untuoso al tacto. ¿Cuál es?
+26. ●● Usa la clave: un mineral no se raya con la uña, no burbujea con ácido y no raya el vidrio. ¿Cuál es?
+27. ●● ¿Por qué una pregunta de una clave dicotómica no puede tener tres respuestas posibles en vez de dos?
+28. ●●● Diseña tú una clave dicotómica de dos pasos, usando solo la dureza, para distinguir estos tres minerales: yeso (dureza 2), calcita (dureza 3) y ortosa (dureza 6). Puedes usar como herramientas de comprobación la uña (2,5), la moneda de cobre (3,5) y el vidrio (5,5).
+
+## 7. Para qué sirven y qué cuesta sacarlas
+
+29. ● ¿Qué roca o mineral se usa como materia prima para fabricar ladrillos y tejas?
+30. ● Nombra un uso del cuarzo distinto de la fabricación de vidrio.
+31. ●● ¿Por qué se dice que un yacimiento de arcilla es un recurso no renovable, aunque parezca que hay mucha cantidad en el planeta?
+32. ●●● Un ayuntamiento debe decidir entre abrir una nueva cantera de piedra caliza o fomentar el reciclaje de escombros de construcción para conseguir árido similar. Argumenta, con lo que sabes de gestión sostenible, qué opción tiene menos impacto ambiental y por qué.

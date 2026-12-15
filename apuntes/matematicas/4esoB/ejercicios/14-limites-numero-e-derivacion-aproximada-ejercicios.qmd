@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Límites, el número e y derivación aproximada"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 14
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/14-limites-numero-e-derivacion-aproximada.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/14-limites-numero-e-derivacion-aproximada-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+  - codigo: "5.2"
+    texto: "Analizar y poner en práctica conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+secuencias, límites y funciones de este cuaderno son distintos de los
+que aparecen resueltos en el apunte, así que tendrás que aplicar tú
+mismo el razonamiento. Las soluciones desarrolladas están en un fichero
+aparte: `14-limites-numero-e-derivacion-aproximada-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Patrones y término general
+
+1. ● Encuentra el término general de $9, 13, 17, 21, \ldots$
+2. ● Encuentra el término general de $6, 11, 16, 21, \ldots$
+3. ●● Halla el término general de $30, 26, 22, 18, \ldots$ (el patrón decrece).
+4. ●●● Con el término general del ejercicio 2, obtén directamente el término que ocupa la posición $50$, sin escribir los 50 términos.
+5. ● El término general de una secuencia es $a_n=6n-4$. Escribe sus cuatro primeros términos.
+6. ●● Explica por qué, en un patrón que crece siempre la misma cantidad $c$, ese valor $c$ es siempre el número que acompaña a $n$ en el término general.
+
+## 2. Límite de una función en un punto
+
+1. ● Calcula $\lim_{x\to6}(5x-2)$.
+2. ● Calcula $\lim_{x\to-1}(x^2+3x-1)$.
+3. ●● Calcula $\lim_{x\to7}\dfrac{x^2-49}{x-7}$ (factoriza antes de sustituir).
+4. ●●● Calcula $\lim_{x\to-2}\dfrac{x^2-4}{x+2}$. Antes de factorizar, indica qué ocurre si intentas sustituir $x=-2$ tal cual en esa expresión.
+5. ● Calcula $\lim_{x\to-3}(x^2-2x)$.
+6. ●● Calcula $\lim_{x\to8}\dfrac{x^2-64}{x-8}$.
+
+## 3. El número e
+
+1. ● Obtén $\left(1+\dfrac{1}{3}\right)^3$. ¿A qué distancia queda del número $e$?
+2. ●● Con la calculadora, halla el resultado de elevar $1+\dfrac{1}{20}$ a la $20$. Decide si se ha acercado más a $e$ que el resultado que daría hacerlo con $n=10$.
+3. ●●● Si depositas $500$ € al $100\%$ anual capitalizado de forma continua, al cabo de un año tendrías aproximadamente $500e$ euros. Calcula ese valor con dos decimales.
+4. ●●● Por mucho que crezca $n$, ninguno de esos resultados llega jamás a superar a $e$: la aproximación mejora, pero el número obtenido se queda siempre por debajo. Comprueba esta idea contrastando los dos resultados de los ejercicios 1 y 2 frente al valor real de $e$.
+
+## 4. Derivación aproximada
+
+1. ● Con $f(x)=x^2$, halla la tasa de variación media que hay entre $x=5$ y $x=5+h$ tomando $h=0{,}1$.
+2. ● Repite el cálculo anterior con $h=0{,}01$, y compara los dos resultados.
+3. ●● A la vista de esos dos resultados, ¿a qué número parece acercarse la pendiente instantánea de $f(x)=x^2$ justo en el punto $x=5$?
+4. ●●● Estudia cómo cambia $f(x)=x^3$ cerca de $x=2$: obtén su tasa de variación media entre ese punto y $x=2+h$, primero con $h=0{,}1$ y después con $h=0{,}01$, para estimar su derivada ahí.
+5. ●●● Sin calcular ninguna tasa de variación media, predice si la pendiente instantánea de la parábola $f(x)=x^2$ resulta mayor o menor en $x=5$ que en $x=3$ (donde ya sabes que vale $6$), y justifica tu respuesta pensando en cómo cambia esa pendiente a medida que $x$ crece.
+
+## Reto final
+
+1. ●●● Retoma el término general del apartado 1 (ejercicio 2: $a_n=5n+1$). Comprueba que la diferencia $a_{n+1}-a_n$ vale siempre $5$, y relaciona ese resultado con el papel que juega $h$ en la derivación aproximada del apartado 4, donde también se compara el cambio entre dos valores próximos.
+2. ●●● Retoma el límite del apartado 2 (ejercicio 3: $\lim_{x\to7}\dfrac{x^2-49}{x-7}=14$). Comprueba que ese mismo número, $14$, es también el resultado al que llegarías siguiendo el procedimiento del apartado 4: calcular, para $f(x)=x^2$, el cociente entre $f(7+h)-f(7)$ y $h$, con valores de $h$ cada vez más pequeños.
+3. ●●● Retoma el número $e$ del apartado 3 (ejercicio 1). Explica por qué el proceso por el que $\left(1+\dfrac{1}{n}\right)^n$ se acerca cada vez más a $e$ a medida que $n$ crece es, en el fondo, la misma idea que el proceso por el que la TVM del apartado 4 se acerca cada vez más a la derivada exacta a medida que $h$ se hace más pequeño.
+4. ●●● Sintetiza los cuatro apartados: explica qué tienen en común el término general de una secuencia (apartado 1), el límite de una función (apartado 2), el número $e$ (apartado 3) y la derivada aproximada (apartado 4): en los cuatro casos se generaliza o se aproxima un valor a partir de un proceso que se acerca cada vez más a un resultado, sin necesidad de calcular término a término.

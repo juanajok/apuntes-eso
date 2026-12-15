@@ -1,0 +1,133 @@
+---
+title: "Solucionario — Estadística: tablas, gráficos y dispersión"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/11-estadistica-dispersion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Tablas de frecuencias completas
+
+1. $n=8$. $x_i=1$: $f_i=2$, $h_i=0{,}25$. $x_i=2$: $f_i=1$, $h_i=0{,}125$.
+   $x_i=3$: $f_i=3$, $h_i=0{,}375$. $x_i=4$: $f_i=2$, $h_i=0{,}25$.
+
+2. $F_i$ acumuladas: $x_i=1 \to F_i=2$; $x_i=2 \to F_i=3$; $x_i=3 \to
+   F_i=6$; $x_i=4 \to F_i=8$.
+
+3. Tienen 14 años o menos $12+13+13+13+14+14=6$ de los 9 amigos:
+   $\dfrac{6}{9} \approx 0{,}667$, es decir, dos tercios del grupo.
+
+4. La frecuencia acumulada $F_i$ cuenta **cuántos datos** hay hasta ese
+   valor incluido, en números absolutos. La frecuencia relativa acumulada
+   $H_i$ expresa esa misma cuenta como **proporción** sobre el total
+   ($H_i=F_i/n$), así que siempre va de 0 a 1.
+
+## Soluciones — 2. Gráficos: barras, sectores y polígono de frecuencias
+
+5. $0{,}2 \cdot 360° = 72°$.
+
+6. $0{,}6 \cdot 360° = 216°$.
+
+7. $0{,}45 \cdot 360° = 162°$.
+
+8. Conviene un **polígono de frecuencias** (o un diagrama de líneas), porque
+   lo que interesa es ver cómo evoluciona una magnitud a lo largo del
+   tiempo (jornada a jornada), y esa evolución se lee mejor uniendo puntos
+   consecutivos que con barras sueltas o un reparto en sectores, que están
+   pensados para comparar categorías o partes de un total, no una secuencia
+   temporal.
+
+## Soluciones — 3. Medidas de centralización: media, mediana y moda
+
+9. Media: $\dfrac{2+3+3+5+7+7+7+9}{8}=\dfrac{43}{8}=5{,}375$. Mediana
+   (datos centrales 4.º y 5.º: 5 y 7): $\dfrac{5+7}{2}=6$. Moda: $7$ (se
+   repite tres veces).
+
+10. Ordenados: 1, 4, 6, 9, 12. El valor central es el 3.º: mediana $=6$.
+
+11. Media: $\dfrac{2+3+4+5+60}{5}=\dfrac{74}{5}=14{,}8$. Mediana (ordenados:
+    2,3,4,5,60; valor central): $4$. La mediana describe mejor la
+    situación típica, porque el 60 dispara la media muy por encima de
+    donde están la mayoría de los datos.
+
+12. Media: $\dfrac{2+3+4+5+6\,000}{5}=\dfrac{6\,014}{5}=1\,202{,}8$.
+    Mediana: sigue siendo $4$, porque el valor central de la lista
+    ordenada no cambia. La mediana apenas se altera, porque solo depende
+    de la posición de los datos, no de lo grande que sea el valor
+    extremo; la media, en cambio, se dispara porque suma ese valor entre
+    el total de datos.
+
+## Soluciones — 4. Medidas de dispersión: rango y desviación típica
+
+13. $25-4=21$.
+
+14. Media: $\dfrac{2+4+6+8}{4}=\dfrac{20}{4}=5$. Desviaciones al cuadrado:
+    $(2-5)^2=9$, $(4-5)^2=1$, $(6-5)^2=1$, $(8-5)^2=9$.
+    $\sigma=\sqrt{\dfrac{9+1+1+9}{4}}=\sqrt{5} \approx 2{,}24$.
+
+15. Media: $\dfrac{7+7+7+7}{4}=7$. Todas las desviaciones son 0, así que
+    $\sigma=0$. Que salga 0 indica que los cuatro datos son exactamente
+    iguales entre sí: no hay ninguna variación en el conjunto.
+
+16. El grupo **M**, con $\sigma=0{,}8$, está menos disperso: cuanto menor
+    es la desviación típica, más agrupados están los datos alrededor de
+    la media.
+
+## Soluciones — 5. Comparar dos conjuntos de datos
+
+17. El grupo **G**, con rango 3, es más homogéneo que el grupo H, con
+    rango 10: un rango menor indica que los datos están más juntos entre
+    sí.
+
+18. Grupo I: media $\dfrac{6+7+8+9+10}{5}=\dfrac{40}{5}=8$, rango
+    $10-6=4$. Grupo J: media $\dfrac{1+4+8+12+15}{5}=\dfrac{40}{5}=8$,
+    rango $15-1=14$. Ambos grupos comparten la misma media, pero el
+    grupo J tiene un rango mucho mayor: sus datos están mucho más
+    repartidos que los del grupo I.
+
+19. Desviación típica de I: desviaciones respecto a 8 son
+    $-2,-1,0,1,2$; $\sigma_I=\sqrt{\dfrac{4+1+0+1+4}{5}}=\sqrt{2} \approx
+    1{,}41$. Desviación típica de J: desviaciones respecto a 8 son
+    $-7,-4,0,4,7$; $\sigma_J=\sqrt{\dfrac{49+16+0+16+49}{5}}=\sqrt{26}
+    \approx 5{,}10$. La desviación típica de J es mucho mayor, lo que
+    confirma que ese grupo está más disperso, tal como ya sugería su
+    rango más amplio.
+
+20. La media, por sí sola, no dice nada sobre la regularidad de los
+    resultados: dos corredores pueden tener el mismo tiempo medio y aun
+    así uno correr siempre a un ritmo muy parecido y el otro alternar
+    carreras muy rápidas con otras muy lentas. La desviación típica añade
+    justo esa información: cuánto varían, en promedio, los tiempos de
+    cada corredor respecto a su propia media.
+
+## Reto final
+
+21. Frecuencias: $x_i=4$, $f_i=2$; $x_i=5$, $f_i=1$; $x_i=6$, $f_i=3$;
+    $x_i=7$, $f_i=1$; $x_i=9$, $f_i=1$ (con $n=8$). Media:
+    $\dfrac{4+4+5+6+6+6+7+9}{8}=\dfrac{47}{8}=5{,}875$. Mediana (datos
+    centrales 4.º y 5.º, ambos 6): $6$. Moda: $6$, que se repite tres
+    veces.
+
+22. Media: $\dfrac{3+5+5+7+10}{5}=\dfrac{30}{5}=6$. Mediana (valor
+    central): $5$. Rango: $10-3=7$. Desviaciones respecto a la media:
+    $-3,-1,-1,1,4$; $\sigma=\sqrt{\dfrac{9+1+1+1+16}{5}}=\sqrt{5{,}6}
+    \approx 2{,}37$.
+
+23. Aula X: $0{,}25\cdot360°=90°$ y $0{,}75\cdot360°=270°$. Aula Y:
+    $0{,}5\cdot360°=180°$ en cada una de sus dos categorías. El aula Y
+    reparte sus aficiones de forma más equilibrada, porque las dos
+    categorías ocupan el mismo ángulo; en el aula X una categoría triplica
+    a la otra.
+
+24. Frecuencias relativas: $x_i=2$, $h_i=2/7\approx0{,}286$; $x_i=3$,
+    $h_i=1/7\approx0{,}143$; $x_i=4$, $h_i=3/7\approx0{,}429$; $x_i=5$,
+    $h_i=1/7\approx0{,}143$. Rango: $5-2=3$. Media:
+    $\dfrac{2+2+3+4+4+4+5}{7}=\dfrac{24}{7}\approx3{,}43$. Desviación
+    típica: $\sigma\approx1{,}05$.
+
+25. $0{,}1\cdot360°=36°$, $0{,}3\cdot360°=108°$, $0{,}6\cdot360°=216°$.
+    Suma: $36°+108°+216°=360°$, como debe ocurrir siempre que las
+    frecuencias relativas cubran el total de los datos.

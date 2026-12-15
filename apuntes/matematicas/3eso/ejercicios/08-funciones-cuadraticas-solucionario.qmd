@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Funciones cuadráticas"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/08-funciones-cuadraticas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Vértice y cortes con los ejes
+
+1. $x_v=\dfrac{6}{2}=3$, $y_v=9-18+5=-4$. Vértice: $(3,-4)$.
+
+2. $x^2+3x-10=0 \Rightarrow x=\dfrac{-3\pm\sqrt{9+40}}{2}=\dfrac{-3\pm7}{2}
+   \Rightarrow x=2$ o $x=-5$. Puntos: $(2,0)$ y $(-5,0)$.
+
+3. $x_v=\dfrac{2}{2}=1$, $y_v=1-2-15=-16$. Vértice: $(1,-16)$. Eje de
+   simetría: $x=1$. Corte con Y: $(0,-15)$. Cortes con X:
+   $x^2-2x-15=0 \Rightarrow (x-5)(x+3)=0 \Rightarrow (5,0)$ y $(-3,0)$.
+
+4. $x_v=-\dfrac{-12}{2\cdot3}=\dfrac{12}{6}=2$, $y_v=3\cdot4-24+7=-5$.
+   Vértice: $(2,-5)$.
+
+## Soluciones — 2. Concavidad y número de cortes con el eje X
+
+1. $a=-1<0$: la parábola es **cóncava**, y su vértice es un **máximo**.
+
+2. $\Delta=10^2-4\cdot1\cdot25=100-100=0$: **un solo corte** con el eje X
+   (de hecho, $x^2+10x+25=(x+5)^2$).
+
+3. $\Delta=(-2)^2-4\cdot3\cdot1=4-12=-8<0$: **ningún corte** con el eje X.
+
+4. $\Delta=6^2-4\cdot(-1)\cdot(-9)=36-36=0$: la parábola toca el eje X en
+   un **único punto**, porque el discriminante vale exactamente 0.
+
+## Soluciones — 3. Crecimiento y decrecimiento
+
+1. Con vértice $(3,-4)$ y $a=1>0$ (convexa): decrece en $(-\infty,3)$ y
+   crece en $(3,+\infty)$.
+
+2. Con vértice $(0,7)$ y $a=-1<0$ (cóncava): crece en $(-\infty,0)$ y
+   decrece en $(0,+\infty)$.
+
+3. Con vértice $(2,-5)$ y $a=3>0$ (convexa): decrece en $(-\infty,2)$.
+
+4. Con vértice $(-2,5)$ y siendo convexa: decrece en $(-\infty,-2)$ y
+   crece en $(-2,+\infty)$.
+
+## Soluciones — 4. Traslaciones de la parábola $y=x^2$
+
+1. $y=x^2-6$.
+
+2. $y=(x+3)^2$.
+
+3. $y=(x-2)^2-5$. Desarrollando: $x^2-4x+4-5=x^2-4x-1$. Comprobando:
+   $x_v=\dfrac{4}{2}=2$, $y_v=4-8-1=-5$. Coincide con el vértice de
+   partida. ✓
+
+4. $x_v=\dfrac{10}{2}=5$, $y_v=25-50+21=-4$. Vértice: $(5,-4)$. Ecuación
+   equivalente: $y=(x-5)^2-4$.
+
+## Reto final
+
+1. $x_v=-\dfrac{2}{2}=-1$, $y_v=1-2-24=-25$. Vértice: $(-1,-25)$.
+   Discriminante: $\Delta=2^2-4\cdot1\cdot(-24)=4+96=100>0$: **dos cortes**
+   con el eje X.
+
+2. $\Delta=4^2-4\cdot(-1)\cdot(-3)=16-12=4>0$: dos cortes con el eje X,
+   aunque eso no hace falta para esta pregunta. Como $a=-1<0$, la
+   parábola es cóncava, con vértice $x_v=-\dfrac{4}{-2}=2$: crece en
+   $(-\infty,2)$ y decrece en $(2,+\infty)$.
+
+3. $x_v=\dfrac{4}{2}=2$, $y_v=4-8-5=-9$. Vértice: $(2,-9)$. Forma
+   trasladada: $y=(x-2)^2-9$. Como $a=1>0$ (convexa): decrece en
+   $(-\infty,2)$ y crece en $(2,+\infty)$.
+
+4. $x_v=-\dfrac{6}{2}=-3$, $y_v=9-18+2=-7$. Vértice: $(-3,-7)$. Ecuación
+   equivalente: $y=(x+3)^2-7$.
+
+5. Con vértice $(-3,4)$: $y=(x+3)^2+4$. Desarrollando:
+   $x^2+6x+9+4=x^2+6x+13$. Su discriminante es
+   $\Delta=6^2-4\cdot1\cdot13=36-52=-16<0$: la parábola **no corta** al
+   eje X, lo cual concuerda con que su vértice, un mínimo con
+   $y_v=4>0$, queda por encima de ese eje en toda su extensión.

@@ -1,0 +1,391 @@
+---
+title: "La organización del cuerpo humano"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 4
+sesiones_estimadas: 5
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Cuerpo humano"
+saberes_basicos: >
+  Organización del cuerpo humano: células, tejidos y órganos. Relación entre los
+  principales sistemas y aparatos del organismo implicados en las funciones de
+  nutrición, relación y reproducción mediante la aplicación de conocimientos de
+  fisiología y anatomía.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 2: leer una imagen de tejido y deducir su función a partir de la forma de sus células, en lugar de memorizar una lista."
+  - codigo: "1.2"
+    texto: "Facilitar la comprensión y análisis de información sobre procesos biológicos y geológicos o trabajos científicos transmitiéndola de forma clara y utilizando la terminología y los formatos adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    donde: "Apartado 4: describir un proceso corporal nombrando correctamente el nivel de organización del que se habla, que es la fuente de la mitad de los malentendidos del curso."
+objetivos:
+  - "Ordenar los niveles de organización desde el átomo hasta el organismo"
+  - "Distinguir célula, tejido, órgano, aparato y sistema"
+  - "Relacionar la forma de un tejido con la función que cumple"
+  - "Asignar cada aparato a la función vital en la que participa"
+  - "Explicar por qué los aparatos no funcionan por separado"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque del cuerpo humano en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/proyecto_ciborg"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque con que se presenta el cuerpo humano como sistema en 3º ESO. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Ordenar los niveles de organización desde el átomo hasta el organismo"
+    actividades: "Apartado 1 (Los niveles de organización), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir célula, tejido, órgano, aparato y sistema"
+    actividades: "Apartado 1 (Los niveles de organización), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Relacionar la forma de un tejido con la función que cumple"
+    actividades: "Apartado 2 (Los cuatro tejidos), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Asignar cada aparato a la función vital en la que participa"
+    actividades: "Apartado 4 (Los aparatos y las tres funciones), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Explicar por qué los aparatos no funcionan por separado"
+    actividades: "Apartado 4 (Los aparatos y las tres funciones), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Treinta billones de células y una sola instrucción\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Cuerpo humano |
+| **Sesiones** | 5 |
+| **Se da por sabido** | La célula y sus partes (1º ESO); las tres funciones vitales (1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Ordenar** los niveles de organización del cuerpo.
+2. **Distinguir** célula, tejido, órgano, aparato y sistema.
+3. **Relacionar** la forma de un tejido con su función.
+4. **Asignar** cada aparato a su función vital.
+5. **Explicar** por qué los aparatos no funcionan por separado.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿cuáles son las tres partes que tiene toda célula?
+2. De 1º ESO: ¿cuáles son las tres funciones vitales?
+3. De 1º ESO: ¿qué tipo de célula tenemos los seres humanos?
+4. ¿Qué tienen en común una neurona y una célula muscular?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Membrana plasmática, citoplasma y material genético.
+2. **Nutrición**, **relación** y **reproducción**.
+3. **Eucariota animal**: con núcleo, sin pared celular y sin cloroplastos.
+4. Las dos son células humanas, con el mismo ADN. Que sean tan distintas siendo
+   idénticas por dentro es lo que explica el apartado 2.
+:::
+
+## Treinta billones de células y una sola instrucción
+
+En tu cuerpo hay del orden de decenas de billones de células. Y aquí está lo
+raro: **todas tienen exactamente el mismo ADN**.
+
+Una neurona de tu cerebro y una célula de la piel de tu talón llevan las mismas
+instrucciones, palabra por palabra. Vinieron todas de una única célula inicial.
+
+Y sin embargo no se parecen en nada: una mide un metro de largo y transmite
+señales eléctricas; la otra es plana, se renueva cada pocas semanas y su trabajo
+es aguantar el roce.
+
+**Si el manual de instrucciones es idéntico, ¿por qué salen cosas tan distintas?**
+
+## 1. Los niveles de organización
+
+El cuerpo está organizado en niveles encajados, cada uno formado por los del
+nivel anterior:
+
+$$\text{átomo} \rightarrow \text{molécula} \rightarrow \textbf{célula}
+\rightarrow \text{tejido} \rightarrow \text{órgano} \rightarrow
+\text{aparato o sistema} \rightarrow \text{organismo}$$
+
+| Nivel | Qué es | Ejemplo |
+|---|---|---|
+| **Célula** | La unidad viva más pequeña | Una célula muscular |
+| **Tejido** | Conjunto de células parecidas con la misma función | Tejido muscular |
+| **Órgano** | Varios tejidos que trabajan juntos | El corazón |
+| **Sistema** | Órganos del **mismo tipo de tejido** | Sistema nervioso, sistema óseo |
+| **Aparato** | Órganos de **tejidos distintos** que colaboran en una función | Aparato digestivo |
+| **Organismo** | El conjunto | Tú |
+
+::: {.callout-note title="Vocabulario"}
+- **Tejido**: conjunto de células semejantes que realizan la misma función.
+- **Órgano**: estructura formada por varios tejidos con una función concreta.
+- **Sistema**: conjunto de órganos formados por el mismo tipo de tejido.
+- **Aparato**: conjunto de órganos de tejidos distintos que colaboran en una misma función.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar «aparato» y «sistema» como si fueran lo mismo.
+
+La diferencia está en si los órganos son del mismo tipo de tejido o no:
+
+- **Sistema nervioso**: todos sus órganos son tejido nervioso. Es un *sistema*.
+- **Aparato digestivo**: el estómago, el hígado y el páncreas están hechos de
+  tejidos muy distintos y colaboran en la digestión. Es un *aparato*.
+
+En la práctica muchos libros los mezclan, y el propio uso médico no siempre
+distingue. Pero conviene saber por qué se llaman así.
+:::
+
+### Ejercicios
+
+1. ● Ordena de menor a mayor: órgano, célula, tejido, organismo.
+2. ● ¿Qué nivel está formado por células parecidas con la misma función?
+3. ●● Explica la diferencia entre aparato y sistema con un ejemplo de cada uno.
+4. ●●● El corazón está formado por tejido muscular, tejido nervioso y tejido conjuntivo. ¿Es un órgano, un aparato o un sistema? Razónalo.
+
+## 2. Los cuatro tejidos
+
+Toda la variedad del cuerpo se reduce a cuatro tipos de tejido, y en cada uno
+**la forma explica la función**.
+
+| Tejido | Cómo son sus células | Qué hace | Dónde está |
+|---|---|---|---|
+| **Epitelial** | Muy juntas, sin huecos, en capas | Recubre y protege; también secreta | Piel, mucosas, glándulas |
+| **Conjuntivo** | Separadas, con mucha sustancia entre ellas | Une, sostiene, rellena, transporta | Huesos, cartílago, grasa, **sangre** |
+| **Muscular** | Alargadas y contráctiles | Se contrae y produce movimiento | Músculos, corazón, paredes del intestino |
+| **Nervioso** | Con prolongaciones muy largas | Recibe, transmite y procesa señales | Cerebro, médula, nervios |
+
+### 2.1 La forma sigue a la función
+
+Fíjate en la lógica de cada uno:
+
+- El **epitelial** tiene las células pegadísimas, sin espacio entre ellas, porque
+  su trabajo es **impedir el paso**. Si hubiera huecos, no serviría de barrera.
+- El **conjuntivo** las tiene separadas y con mucho material intermedio, porque lo
+  que aguanta la carga no son las células sino ese material: las fibras del
+  tendón, la matriz mineral del hueso.
+- El **muscular** las tiene alargadas porque acortarse en una dirección es
+  exactamente lo que hace.
+- El **nervioso** las tiene con prolongaciones larguísimas porque su función es
+  **llevar información lejos**.
+
+### 2.2 La sangre es un tejido
+
+Suele sorprender, y encaja perfectamente: la sangre es tejido **conjuntivo**.
+Tiene células —glóbulos rojos, blancos y plaquetas— muy separadas entre sí,
+inmersas en una gran cantidad de sustancia intermedia, que es el plasma.
+
+Es la definición exacta de tejido conjuntivo, solo que aquí la sustancia
+intermedia es líquida.
+
+### Ejemplo resuelto
+
+*Observas al microscopio un tejido con células muy alargadas, dispuestas en
+paralelo y llenas de filamentos en su interior. ¿De qué tejido se trata y dónde
+podría estar?*
+
+La forma lo delata:
+
+- **Células alargadas y paralelas**: están orientadas para tirar todas en la
+  misma dirección.
+- **Llenas de filamentos**: son las estructuras que se deslizan unas sobre otras
+  al contraerse.
+
+Es tejido **muscular**. Podría estar en un músculo del brazo, en la pared del
+corazón o en la del intestino.
+
+### Ejercicios
+
+1. ● Nombra los cuatro tipos de tejido.
+2. ● ¿Qué tejido recubre y protege las superficies?
+3. ●● ¿Por qué las células del tejido epitelial están tan juntas?
+4. ●● Explica por qué la sangre se clasifica como tejido conjuntivo.
+5. ●●● Un tendón tiene que aguantar tirones enormes y tiene pocas células. ¿Dónde está la resistencia entonces?
+
+## 3. Por qué salen células distintas del mismo ADN
+
+Ya puedes contestar a la pregunta del principio.
+
+Todas tus células tienen el mismo ADN, pero **no usan las mismas partes**. Cada
+tipo celular activa unos genes y mantiene apagados los demás.
+
+Una neurona y una célula de la piel tienen las mismas instrucciones, pero la
+neurona lee las páginas del manual que hablan de transmitir señales y la célula
+de la piel lee las que hablan de fabricar queratina. Ninguna usa el manual entero.
+
+A ese proceso se le llama **diferenciación celular**, y ocurre durante el
+desarrollo: a partir de una célula inicial se van especializando poco a poco.
+
+::: {.callout-tip title="Recuerda"}
+La comparación que mejor funciona: el ADN es como la biblioteca completa de un
+edificio, y cada célula es un despacho que solo consulta los libros que le
+interesan. Todos tienen acceso a lo mismo; nadie lee lo mismo.
+:::
+
+### Ejercicios
+
+1. ● ¿Tienen todas tus células el mismo ADN?
+2. ●● ¿Cómo puede una neurona ser tan distinta de una célula de la piel si comparten instrucciones?
+3. ●● ¿Qué es la diferenciación celular?
+4. ●●● Las células madre pueden convertirse en muchos tipos distintos. Relaciónalo con lo que acabas de leer.
+
+### Ejemplo a medias
+
+*Ordena de menor a mayor y pon un ejemplo del cuerpo humano en cada nivel.*
+
+$$\text{célula} \to \text{______} \to \text{______} \to \text{aparato} \to \text{organismo}$$
+
+| Nivel | Ejemplo |
+|---|---|
+| Célula | Una neurona |
+| Tejido | `________________` |
+| Órgano | `________________` |
+| Aparato | `________________` |
+
+Y la pregunta que distingue los dos niveles centrales: ¿qué diferencia hay entre
+un **tejido** y un **órgano**?
+
+## 4. Los aparatos y las tres funciones
+
+Todo el bloque de este curso encaja en el esquema de las tres funciones vitales
+que ya conoces de 1º:
+
+| Función | Qué hace | Aparatos y sistemas implicados | Dónde se estudia |
+|---|---|---|---|
+| **Nutrición** | Obtener materia y energía y eliminar residuos | Digestivo, respiratorio, circulatorio, excretor | Temas 5 y 6 |
+| **Relación** | Captar información y responder | Nervioso, endocrino, órganos de los sentidos, locomotor | Tema 7 |
+| **Reproducción** | Originar descendencia | Reproductor | Tema 8 |
+
+### 4.1 Ningún aparato trabaja solo
+
+Es la idea que sostiene los cuatro temas siguientes, y conviene fijarla ahora.
+
+Sigue el recorrido de un trozo de pan hasta convertirse en el movimiento de tu
+mano:
+
+1. El **digestivo** lo descompone y absorbe la glucosa.
+2. El **circulatorio** la reparte por todo el cuerpo.
+3. El **respiratorio** aporta el oxígeno necesario para aprovecharla.
+4. Las **células** obtienen energía combinando glucosa y oxígeno.
+5. El **excretor** y el **respiratorio** retiran los residuos.
+6. El **nervioso** ordena a los músculos moverse.
+7. El **locomotor** ejecuta el movimiento.
+
+Siete sistemas para levantar un dedo. Por eso la función de nutrición **no es
+comer**: es todo el proceso que va desde la comida hasta que una célula obtiene
+energía, y en él participan cuatro aparatos.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que «nutrición» y «alimentación» son lo mismo.
+
+- **Alimentación**: tomar alimentos. Es voluntaria, consciente y educable.
+- **Nutrición**: el conjunto de procesos por los que el cuerpo aprovecha esos
+  alimentos. Es involuntaria y no se puede decidir.
+
+Puedes elegir qué cenas; no puedes elegir cómo lo absorbe tu intestino.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: en ese recorrido del pan intervienen los cuatro tipos de tejido.
+Localiza al menos uno para cada tipo.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué aparatos participan en la función de nutrición?
+2. ● ¿Qué diferencia hay entre alimentación y nutrición?
+3. ●● Explica por qué el aparato circulatorio es imprescindible para la nutrición aunque no digiera nada.
+4. ●● ¿A qué función pertenece el sistema nervioso?
+5. ●●● Describe qué aparatos intervienen desde que bebes un vaso de agua hasta que orinas.
+
+## Resumen visual
+
+**Los niveles**
+
+$$\text{célula} \rightarrow \text{tejido} \rightarrow \text{órgano}
+\rightarrow \text{aparato / sistema} \rightarrow \text{organismo}$$
+
+**Los cuatro tejidos, y por qué son así**
+
+| Tejido | Sus células | Su función |
+|---|---|---|
+| Epitelial | Muy juntas, sin huecos | **Recubrir**: por eso no dejan espacios |
+| Conjuntivo | Separadas, mucha sustancia entre ellas | **Sostener y unir**: la carga la aguanta esa sustancia |
+| Muscular | Alargadas y contráctiles | **Mover**: por eso son largas |
+| Nervioso | Con prolongaciones muy largas | **Comunicar lejos** |
+
+**Las tres funciones y sus aparatos**
+
+| Nutrición | Relación | Reproducción |
+|---|---|---|
+| Digestivo, respiratorio, circulatorio, excretor | Nervioso, endocrino, sentidos, locomotor | Reproductor |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El cuerpo se organiza en niveles encajados: célula, tejido, órgano, aparato y organismo.
+2. Un sistema tiene órganos del mismo tejido; un aparato, de tejidos distintos.
+3. Solo hay cuatro tejidos, y en los cuatro la forma de las células explica su función.
+4. Todas tus células tienen el mismo ADN: lo que cambia es qué parte usan.
+5. La nutrición no es comer: son cuatro aparatos trabajando juntos.
+:::
+
+## Autoevaluación
+
+1. Ordena los niveles de organización desde la célula hasta el organismo.
+2. Explica la diferencia entre aparato y sistema con un ejemplo de cada uno.
+3. Nombra los cuatro tipos de tejido e indica la función de cada uno.
+4. **Verdadero o falso, justificando:** «La sangre no es un tejido porque es líquida».
+5. Explica por qué las células del tejido epitelial están tan apretadas.
+6. **Encuentra el error.** Un alumno escribe: «Las neuronas tienen un ADN distinto al de las células de la piel, por eso son diferentes». ¿Dónde falla?
+7. ¿Qué es la diferenciación celular?
+8. Nombra los cuatro aparatos que participan en la función de nutrición y di qué hace cada uno.
+9. Explica la diferencia entre alimentación y nutrición.
+10. Describe el recorrido completo desde que comes hasta que un músculo se mueve, nombrando los aparatos implicados.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Célula → tejido → órgano → aparato o sistema → organismo.
+
+2. Un **sistema** está formado por órganos del **mismo tipo de tejido**, como el sistema nervioso. Un **aparato** está formado por órganos de **tejidos distintos** que colaboran en una misma función, como el aparato digestivo, donde el estómago, el hígado y el páncreas son muy diferentes entre sí.
+
+3. **Epitelial**: recubre y protege, y también secreta. **Conjuntivo**: une, sostiene, rellena y transporta. **Muscular**: se contrae y produce movimiento. **Nervioso**: recibe, transmite y procesa señales.
+
+4. **Falso.** La sangre es tejido **conjuntivo**: tiene células —glóbulos rojos, blancos y plaquetas— muy separadas entre sí e inmersas en abundante sustancia intermedia. Que esa sustancia sea líquida, el plasma, no cambia la definición.
+
+5. Porque su función es **actuar de barrera** e impedir el paso de sustancias y microorganismos. Si hubiera huecos entre las células, no cumpliría esa función.
+
+6. Todas las células de una persona tienen **el mismo ADN**. La diferencia no está en las instrucciones sino en **qué parte de ellas usa cada célula**: la neurona activa unos genes y la célula de la piel otros. A eso se le llama diferenciación celular.
+
+7. Es el proceso por el que las células se van especializando durante el desarrollo, activando unos genes y silenciando otros, hasta convertirse en un tipo celular concreto.
+
+8. **Digestivo**: descompone los alimentos y absorbe los nutrientes. **Respiratorio**: aporta oxígeno y elimina CO₂. **Circulatorio**: reparte nutrientes y oxígeno y recoge residuos. **Excretor**: elimina los residuos por la orina.
+
+9. La **alimentación** es tomar alimentos: es voluntaria y se puede educar. La **nutrición** es el conjunto de procesos por los que el cuerpo aprovecha esos alimentos: es involuntaria y no se decide.
+
+10. El **digestivo** descompone el alimento y absorbe los nutrientes; el **circulatorio** los reparte; el **respiratorio** aporta el oxígeno para aprovecharlos; las células obtienen energía; el **excretor** y el respiratorio retiran los residuos; el **nervioso** ordena el movimiento; y el **locomotor** lo ejecuta.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Ordenar los niveles de organización | | | |
+| Distinguir aparato de sistema | | | |
+| Relacionar forma y función en los tejidos | | | |
+| Explicar la diferenciación celular | | | |
+| Asignar cada aparato a su función | | | |
+:::
+
+## Para ampliar
+
+- **Atlas de Histología Vegetal y Animal — Universidad de Vigo** — Atlas público con imágenes reales de todos los tejidos al microscopio y explicaciones. Es la mejor manera de ver de verdad lo del apartado 2. <https://mmegias.webs.uvigo.es/inicio.html>
+- **Proyecto EDIA: "Proyecto Cíborg"** — CeDeC, INTEF. Secuencia de trabajo sobre el cuerpo humano como sistema integrado, para 3º ESO. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>

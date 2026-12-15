@@ -1,0 +1,426 @@
+---
+title: "Masa, volumen y densidad"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 3
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Propiedades generales y características de la materia. Masa y volumen.
+  La densidad como propiedad característica. Medida del volumen de sólidos
+  regulares e irregulares. Relación entre densidad y flotación.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Las dos latas del cubo y el barco de acero se explican con el término «densidad» en lugar de con «pesar más», que es la formulación cotidiana imprecisa."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Ejercicio ●●● del apartado 3: diseñar paso a paso el procedimiento para medir la densidad de una goma de borrar, eligiendo los instrumentos."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "La tabla de densidades del apartado 2 se usa en los dos sentidos: calcular un valor y buscarlo para identificar la sustancia."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+    donde: "Apartado 3: la balanza y la probeta como instrumentos, y el procedimiento de desplazamiento de agua paso a paso."
+objetivos:
+  - "Distinguir las propiedades generales de la materia de las características"
+  - "Calcular la densidad de un cuerpo a partir de su masa y su volumen"
+  - "Medir el volumen de un sólido irregular por desplazamiento de agua"
+  - "Identificar una sustancia comparando su densidad con una tabla de referencia"
+  - "Predecir si un cuerpo flotará o se hundirá en un líquido"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/LaMateria2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_1eso_la_materia-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se secuencian masa, volumen y densidad y de qué tipo de actividades se proponen. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir las propiedades generales de la materia de las características"
+    actividades: "Apartado 1 (Propiedades generales y propiedades características), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular la densidad de un cuerpo a partir de su masa y su volumen"
+    actividades: "Apartado 2 (La densidad), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Medir el volumen de un sólido irregular por desplazamiento de agua"
+    actividades: "Apartado 3 (Cómo medir el volumen), ejercicios de esa sección"
+    criterio: "2.2, 3.2"
+  - objetivo: "Identificar una sustancia comparando su densidad con una tabla de referencia"
+    actividades: "Apartado 2 (La densidad), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Predecir si un cuerpo flotará o se hundirá en un líquido"
+    actividades: "Apartado 4 (Densidad y flotación), ejercicios de esa sección"
+    criterio: "2.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos latas en un cubo de agua\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La materia |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Multiplicar y dividir con decimales; unidades de masa (g, kg) y de volumen (cm³, L) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** las propiedades generales de la materia de las características.
+2. **Calcular** la densidad de un cuerpo a partir de su masa y su volumen.
+3. **Medir** el volumen de un sólido irregular por desplazamiento de agua.
+4. **Identificar** una sustancia comparando su densidad con una tabla.
+5. **Predecir** si un cuerpo flotará o se hundirá en un líquido.
+
+## ¿Qué necesitas recordar?
+
+Antes de empezar, comprueba que dominas esto.
+
+1. Calcula $54 : 20$.
+2. ¿Cuántos gramos son 2 kg? ¿Y cuántos mililitros son 2 L?
+3. Calcula el volumen de un cubo de 3 cm de arista.
+4. ¿Qué mide una balanza? ¿Y una probeta?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $54 : 20 = 2{,}7$.
+2. 2 kg = 2 000 g. 2 L = 2 000 mL.
+3. $3 \cdot 3 \cdot 3 = 27$ cm³.
+4. La balanza mide la **masa**. La probeta mide el **volumen** de líquidos.
+
+Si has fallado la 1, repasa la división con decimales: en este tema vas a
+dividir constantemente.
+:::
+
+## Dos latas en un cubo de agua
+
+Coges dos latas de refresco del mismo tamaño, una normal y otra *light*, y las
+echas en un cubo lleno de agua.
+
+La normal se va al fondo. La *light* se queda flotando.
+
+**¿Por qué, si son igual de grandes y parecen iguales?**
+
+Podrías pensar que la que se hunde "pesa más", y algo de eso hay. Pero entonces
+un barco de acero de veinte mil toneladas tendría que hundirse al instante, y no
+lo hace. Al final de este tema sabrás por qué, y la respuesta no es el peso: es
+una magnitud que relaciona lo que pesa una cosa con lo que ocupa.
+
+## 1. Propiedades generales y propiedades características
+
+Toda la materia —una piedra, el aire, tú— tiene dos cosas en común: **masa** y
+**volumen**.
+
+- La **masa** mide cuánta materia hay en un cuerpo. Se obtiene con una balanza,
+  en gramos (g) o kilogramos (kg).
+- El **volumen** es el espacio que ocupa. Se mide en centímetros cúbicos (cm³)
+  o litros (L).
+
+El problema es que masa y volumen no te dicen **de qué** está hecho algo. Un
+kilo es un kilo, lo tengas de plumas o de hierro. Por eso se llaman
+**propiedades generales**: las tiene todo, y no distinguen nada.
+
+Lo que sí distingue unas sustancias de otras son las **propiedades
+características**, y la más útil de todas en este curso es la densidad.
+
+::: {.callout-note title="Vocabulario"}
+- **Propiedad general**: la tiene toda la materia y no sirve para identificarla (masa, volumen).
+- **Propiedad característica**: tiene un valor propio para cada sustancia y sí sirve para identificarla (densidad, punto de fusión).
+:::
+
+### Ejemplo resuelto
+
+*Tienes 1 kg de plumas y 1 kg de plomo. ¿En qué se parecen y en qué se
+diferencian?*
+
+Se parecen en la masa: los dos son 1 kg, exactamente la misma. Ahí no hay
+truco.
+
+Se diferencian en el volumen: el kilo de plumas llena una bolsa enorme y el de
+plomo cabe en tu mano. Como la masa es la misma pero el volumen no, hay algo
+distinto entre las dos sustancias. Ese "algo" es lo que vamos a medir.
+
+### Ejercicios
+
+1. ● Escribe tres propiedades generales de un trozo de madera.
+2. ● ¿Sirve la masa para saber si un metal es oro? Explica por qué.
+3. ●● Clasifica en generales o características: masa, color, volumen, punto de fusión.
+4. ●●● Dos cubos del mismo tamaño pesan distinto. ¿Pueden ser de la misma sustancia? Razónalo.
+
+## 2. La densidad
+
+Si divides la masa de un cuerpo entre su volumen obtienes su **densidad**:
+
+$$d = \frac{m}{V}$$
+
+La densidad te dice cuánta masa hay en cada centímetro cúbico de sustancia. Es
+decir: cómo de "apretada" está la materia.
+
+Sus unidades salen de la propia fórmula: si la masa va en gramos y el volumen
+en cm³, la densidad sale en **g/cm³**. En el Sistema Internacional la unidad es
+el kg/m³, y la equivalencia es:
+
+$$1\ \text{g/cm}^3 = 1\,000\ \text{kg/m}^3$$
+
+Cada sustancia tiene su densidad, y no cambia por coger más cantidad: un
+gramo de aluminio y una tonelada de aluminio tienen la misma densidad, 2,70
+g/cm³. Por eso sirve para identificar.
+
+| Sustancia | Densidad (g/cm³) |
+|---|---|
+| Corcho | 0,24 |
+| Madera de pino | 0,50 |
+| Hielo | 0,92 |
+| Aceite de oliva | 0,92 |
+| **Agua** | **1,00** |
+| Aluminio | 2,70 |
+| Hierro | 7,90 |
+| Cobre | 8,90 |
+| Plomo | 11,30 |
+| Mercurio | 13,60 |
+| Oro | 19,30 |
+
+![Los seis cubos ocupan **exactamente lo mismo**: 1 cm³. Lo único que cambia es la masa, y esa masa es la densidad.](figuras/densidad-cubos.svg){#fig-cubos fig-alt="Seis cubos dibujados del mismo tamaño, uno por sustancia, con la masa de ese centímetro cúbico: corcho 0,24 gramos; agua 1,00; aluminio 2,70; hierro 7,90; plomo 11,30; oro 19,30. Debajo, una barra por sustancia cuya altura es proporcional a esa masa."}
+
+Esa es la idea entera del tema, y la @fig-cubos la enseña de un vistazo: si
+coges siempre el mismo volumen, la masa que obtienes delata la sustancia.
+
+### Ejemplo resuelto
+
+*Un llavero tiene una masa de 54 g y un volumen de 20 cm³. ¿De qué metal es?*
+
+Lo primero es decidir qué nos preguntan. Nos dan masa y volumen, y quieren
+saber la sustancia: eso se resuelve calculando la densidad y buscándola en la
+tabla.
+
+$$d = \frac{m}{V} = \frac{54\ \text{g}}{20\ \text{cm}^3} = 2{,}70\ \text{g/cm}^3$$
+
+Vamos a la tabla: 2,70 g/cm³ es el **aluminio**.
+
+Fíjate en que la unidad no es un adorno. Sale de dividir gramos entre
+centímetros cúbicos, y si la escribes mal ya no puedes comparar con la tabla.
+
+### Ejemplo a medias
+
+*Una pieza de 89 g ocupa 10 cm³. ¿Qué sustancia es?*
+
+Aplica la fórmula:
+
+$$d = \frac{89\ \text{g}}{10\ \text{cm}^3} = \underline{\phantom{8{,}90}}\ \text{g/cm}^3$$
+
+Ahora busca ese valor en la tabla y escribe el nombre del metal.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que "el plomo pesa más que el corcho" sin más. Un camión cargado de
+corcho pesa muchísimo más que un perdigón de plomo.
+
+Lo correcto es comparar **la misma cantidad**: 1 cm³ de plomo (11,30 g) tiene
+más masa que 1 cm³ de corcho (0,24 g). Eso es exactamente lo que hace la
+densidad, y por eso es una propiedad característica y la masa no.
+:::
+
+### Ejercicios
+
+1. ● Un cuerpo tiene 240 g de masa y ocupa 300 cm³. Calcula su densidad.
+2. ● ¿Qué masa tienen 5 cm³ de oro? (Usa la tabla.)
+3. ●● ¿Qué volumen ocupan 81 g de aluminio? Despeja el volumen de la fórmula.
+4. ●● Al meter una llave en una probeta, el agua sube de 40 mL a 55 mL. La llave tiene 118,5 g. ¿De qué metal es?
+5. ●●● Expresa la densidad del aluminio en kg/m³.
+
+## 3. Cómo medir el volumen
+
+Para calcular una densidad necesitas la masa —eso es fácil, con una balanza— y
+el volumen. Y el volumen tiene truco según la forma del cuerpo.
+
+**Si el cuerpo es regular** (un cubo, un prisma, una esfera), mides sus
+dimensiones con una regla y aplicas la fórmula geométrica que corresponda.
+
+**Si el cuerpo es irregular** (una piedra, un tornillo, una llave), no hay
+fórmula posible. Se usa el **desplazamiento de agua**:
+
+1. Echa agua en una probeta y anota el volumen inicial.
+2. Sumerge el objeto **por completo**.
+3. Anota el nuevo volumen.
+4. Resta: la diferencia es el volumen del objeto.
+
+![El volumen del objeto no se mide: se **resta**. Es la diferencia entre los dos niveles.](figuras/desplazamiento-agua.svg){#fig-desplazamiento fig-alt="Dos probetas graduadas de cero a cien mililitros. En la primera hay agua hasta la marca de cincuenta. En la segunda se ha sumergido por completo una piedra y el nivel ha subido hasta setenta. A la derecha, la resta: setenta menos cincuenta son veinte mililitros, que equivalen a veinte centímetros cúbicos."}
+
+Funciona porque el objeto empuja hacia arriba tanta agua como espacio ocupa. Lo
+que sube el nivel es, exactamente, su volumen.
+
+::: {.callout-tip title="Recuerda"}
+1 mL = 1 cm³. Por eso puedes leer mililitros en la probeta y usarlos
+directamente como centímetros cúbicos en la fórmula.
+:::
+
+### Ejemplo resuelto
+
+*Metemos una tuerca en una probeta con 50 mL de agua y el nivel sube hasta 70
+mL. La tuerca tiene una masa de 226 g. ¿De qué es?*
+
+Primero el volumen, restando:
+
+$$V = 70\ \text{mL} - 50\ \text{mL} = 20\ \text{mL} = 20\ \text{cm}^3$$
+
+Y ahora la densidad:
+
+$$d = \frac{226\ \text{g}}{20\ \text{cm}^3} = 11{,}30\ \text{g/cm}^3$$
+
+En la tabla, 11,30 g/cm³ es el **plomo**.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Vuelve un momento al apartado 1: ¿por qué no podríamos haber identificado la
+tuerca sabiendo solo que tiene 226 g de masa?
+:::
+
+### Ejercicios
+
+1. ● ¿Cuánto vale en cm³ un volumen de 35 mL?
+2. ●● Una piedra sube el agua de una probeta de 60 mL a 92 mL. ¿Cuál es su volumen?
+3. ●● Un alumno sumerge un tornillo pero deja la cabeza fuera del agua. ¿Qué le pasará al volumen que calcule: le saldrá mayor o menor que el real?
+4. ●●● Diseña, paso a paso, cómo medirías la densidad de una goma de borrar. Di qué instrumentos usarías.
+
+## 4. Densidad y flotación
+
+Ya puedes volver a las dos latas.
+
+La regla es corta: **un cuerpo flota en un líquido si su densidad es menor que
+la del líquido**. Si es mayor, se hunde.
+
+Como el agua tiene una densidad de 1,00 g/cm³, basta con comparar con ese
+número:
+
+- El corcho (0,24) y el hielo (0,92) **flotan**.
+- El aluminio (2,70) y el plomo (11,30) **se hunden**.
+
+![Cuanto menor es la densidad, más asoma el bloque. El corcho (0,24) sale casi entero; el hielo (0,92) apenas asoma, porque está a punto de igualar al agua.](figuras/flotacion.svg){#fig-flotacion fig-alt="Un recipiente con agua, de densidad 1,00 gramos por centímetro cúbico, y cuatro bloques del mismo tamaño. El corcho, de densidad 0,24, flota asomando casi entero. El hielo, de 0,92, flota pero apenas asoma. El aluminio, de 2,70, y el plomo, de 11,30, están los dos en el fondo."}
+
+Fíjate en el hielo de la @fig-flotacion: flota, pero por muy poco. Con 0,92
+frente a 1,00 se queda casi todo sumergido, y de ahí viene lo del iceberg del
+que solo se ve la punta.
+
+La lata *light* flota porque lleva edulcorante en lugar de azúcar: unos gramos
+menos en el mismo volumen de lata. Eso baja su densidad justo por debajo de la
+del agua. La normal, con su azúcar, se queda por encima y se va al fondo.
+
+¿Y el barco de acero? El acero se hunde, sí, pero un barco no es un bloque
+macizo de acero: es sobre todo **aire** dentro de una carcasa de acero. Al
+contar todo junto, la densidad media del barco es menor que la del agua.
+
+### Ejemplo resuelto
+
+*¿Flotará en agua un trozo de madera de pino?*
+
+Comparamos su densidad con la del agua:
+
+$$0{,}50\ \text{g/cm}^3 < 1{,}00\ \text{g/cm}^3$$
+
+La del pino es menor, así que **flota**. Y da igual el tamaño del trozo: la
+densidad no cambia al cortar la madera, así que una viga entera flota igual que
+una astilla.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: si una sustancia tiene una densidad de 0,92 g/cm³, ¿puedes
+decir cuál es solo con ese dato? Mira bien la tabla antes de responder.
+:::
+
+### Ejercicios
+
+1. ● ¿Flota el hielo en el agua? Justifícalo con los números.
+2. ●● El mercurio tiene una densidad de 13,60 g/cm³. ¿Flotaría un tornillo de hierro sobre mercurio?
+3. ●●● El aceite de oliva y el hielo tienen la misma densidad en la tabla (0,92). ¿Sirve entonces la densidad para distinguirlos? ¿Qué otra propiedad usarías?
+
+## Resumen visual
+
+| | Propiedades **generales** | Propiedades **características** |
+|---|---|---|
+| **Cuáles son** | Masa, volumen | Densidad, punto de fusión |
+| **Las tiene…** | Toda la materia | Cada sustancia, con su valor |
+| **¿Identifican?** | No | Sí |
+
+$$d = \frac{m}{V} \qquad\Longrightarrow\qquad
+\begin{cases} d < d_{\text{líquido}} & \text{flota} \\[2pt]
+d > d_{\text{líquido}} & \text{se hunde} \end{cases}$$
+
+Las tres figuras del tema, por orden: qué es la densidad (@fig-cubos), cómo se
+mide el volumen que hace falta para calcularla (@fig-desplazamiento) y para qué
+sirve saberla (@fig-flotacion).
+
+**Cómo medir el volumen**
+
+| Cuerpo | Método |
+|---|---|
+| Regular | Fórmula geométrica |
+| Irregular | Desplazamiento de agua: $V = V_{final} - V_{inicial}$ |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Toda la materia tiene masa y volumen, pero eso no la identifica.
+2. La densidad sí la identifica: $d = m/V$, en g/cm³.
+3. El volumen de un cuerpo irregular se mide por desplazamiento de agua.
+4. 1 mL = 1 cm³, y 1 g/cm³ = 1 000 kg/m³.
+5. Flota lo que tiene menos densidad que el líquido; el agua vale 1,00 g/cm³.
+:::
+
+## Autoevaluación
+
+1. ¿Qué diferencia hay entre una propiedad general y una característica?
+2. Escribe la fórmula de la densidad y di en qué unidades sale si usas gramos y cm³.
+3. Un cubo de hierro tiene 2 cm de arista. Calcula su volumen y su masa.
+4. **Verdadero o falso, justificando:** "Dos objetos de la misma sustancia tienen siempre la misma masa".
+5. Un objeto tiene 45 g y ocupa 50 cm³. Calcula su densidad y di si flota en agua.
+6. **Encuentra el error.** Un alumno escribe: *"Una piedra sube el agua de 30 mL a 45 mL, luego su volumen es 45 cm³"*. ¿Dónde se ha equivocado?
+7. ¿Qué masa tienen 250 cm³ de aceite de oliva?
+8. Pasa 0,92 g/cm³ a kg/m³.
+9. **Empareja** cada densidad con su sustancia: 0,24 · 2,70 · 19,30 → oro, corcho, aluminio.
+10. Explica con tus palabras por qué flota un barco de acero.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La **general** la tiene toda la materia y no distingue sustancias (masa, volumen). La **característica** tiene un valor propio de cada sustancia y sí permite identificarla (densidad).
+
+2. $d = m/V$. Si la masa va en gramos y el volumen en cm³, la densidad sale en **g/cm³**.
+
+3. Volumen: $2 \cdot 2 \cdot 2 = 8$ cm³.
+   Masa: despejamos de $d = m/V$, luego $m = d \cdot V = 7{,}90 \cdot 8 = 63{,}2$ g.
+
+4. **Falso.** Pueden tener masas muy distintas: una cuchara y una viga pueden ser las dos de hierro. Lo que sí comparten es la **densidad**, no la masa.
+
+5. $d = 45 : 50 = 0{,}90$ g/cm³. Como $0{,}90 < 1{,}00$, **flota** en agua.
+
+6. Ha confundido el volumen final con el volumen del objeto. Hay que **restar**: $45 - 30 = 15$ cm³. El agua ya ocupaba 30 mL antes de meter la piedra.
+
+7. $m = d \cdot V = 0{,}92 \cdot 250 = 230$ g.
+
+8. $0{,}92 \cdot 1\,000 = 920$ kg/m³.
+
+9. Corcho → 0,24 · Aluminio → 2,70 · Oro → 19,30.
+
+10. Porque un barco no es acero macizo: la mayor parte de su interior es aire. Contando el conjunto —acero más aire—, su densidad media queda por debajo de la del agua, y por eso flota.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir propiedades generales y características | | | |
+| Calcular una densidad | | | |
+| Medir volumen por desplazamiento | | | |
+| Identificar una sustancia con la tabla | | | |
+| Predecir si algo flota | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Densidad"** — PhET Interactive Simulations, Universidad de Colorado. Laboratorio virtual para medir la densidad de bloques de distintos materiales y comprobar si flotan. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/density>
+- **Simulación "Flotabilidad"** — PhET, Universidad de Colorado. Para experimentar con la relación entre densidad y flotación. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/buoyancy>

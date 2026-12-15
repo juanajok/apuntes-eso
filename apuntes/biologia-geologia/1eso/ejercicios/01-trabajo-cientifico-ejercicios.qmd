@@ -1,0 +1,94 @@
+---
+title: "Cuaderno de ejercicios — El trabajo científico"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/01-trabajo-cientifico.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/01-trabajo-cientifico-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "2.2"
+    texto: "Localizar y seleccionar información y citar correctamente las fuentes consultadas."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella con independencia de su etnia, sexo o cultura, reconociendo el papel de las mujeres científicas y entendiendo la investigación como una labor interdisciplinar en constante evolución."
+  - codigo: "3.1"
+    texto: "Plantear preguntas e hipótesis sobre fenómenos biológicos o geológicos que puedan ser respondidas o contrastadas utilizando métodos científicos."
+  - codigo: "3.2"
+    texto: "Realizar un trabajo experimental sencillo y de forma guiada y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas a su edad con corrección."
+  - codigo: "3.3"
+    texto: "Interpretar los resultados obtenidos en los trabajos experimentales y proyectos de investigación."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`01-trabajo-cientifico-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Qué hace distinta a la ciencia
+
+1. ● Ordena estas etapas del método científico: toma de datos, comunicación, observación, análisis.
+2. ● ¿En qué etapa se organizan los datos en tablas y gráficas?
+3. ●● Explica por qué las etapas del método científico se representan como un bucle y no como una lista que se sigue una sola vez.
+4. ●● Distingue, con un ejemplo propio, qué es una variable y qué es un dato.
+5. ●●● Un equipo de investigación descubre a mitad de su trabajo que los resultados contradicen su hipótesis inicial. ¿Debe abandonar la investigación? Razónalo con las etapas del método científico.
+
+## 2. Preguntas que se pueden investigar
+
+6. ● ¿Cuál de estas dos preguntas es investigable: «¿cuánto tarda un cubito de hielo en derretirse a temperatura ambiente?» o «¿cuál es la estación del año más bonita?»
+7. ● Explica por qué la otra pregunta del ejercicio anterior no es investigable.
+8. ●● Convierte en hipótesis esta observación: «las plantas del balcón de mi vecina florecen antes en primavera que las de mi terraza, que da al norte».
+9. ●● Escribe una pregunta investigable sobre el comportamiento de las palomas de una plaza.
+10. ●●● ¿Puede la ciencia decidir por sí sola si conviene prohibir los coches en el centro de una ciudad? Explica qué parte de la cuestión le corresponde a la ciencia y cuál no.
+
+## 3. Un experimento se diseña, no se improvisa
+
+11. ● En un experimento para comprobar si el agua salada hace flotar más un huevo que el agua dulce, ¿cuál es la variable que se cambia a propósito?
+12. ●● ¿Por qué hay que usar exactamente la misma cantidad de agua en los dos recipientes del experimento del huevo?
+13. ●● Quieres averiguar si la temperatura del agua acelera la germinación de garbanzos puestos en remojo. Di qué cambiarías, qué mantendrías constante y qué medirías.
+14. ●●● Un alumno compara el moho que aparece en dos trozos de pan, uno guardado en una bolsa cerrada y otro al aire libre, pero además usa panes de marcas distintas y con distinta cantidad de días de horneado. ¿Qué falla en su diseño?
+15. ●● ¿Por qué conviene repetir el experimento del huevo con diez huevos en cada grupo y no con uno solo?
+
+## 4. Los datos: medir, anotar, dibujar
+
+Un grupo mide, cada 5 minutos, la temperatura de una misma cantidad de café servido en dos tazas: una con tapa y otra sin tapa.
+
+| Minuto | Con tapa (ºC) | Sin tapa (ºC) |
+|---|---|---|
+| 0 | 90 | 90 |
+| 5 | 80 | 70 |
+| 10 | 72 | 55 |
+| 15 | 66 | 45 |
+| 20 | 61 | 38 |
+
+16. ● Según la tabla, ¿qué temperatura tenía el café sin tapa en el minuto 10?
+17. ●● ¿Cuánto bajó la temperatura del café con tapa entre el minuto 0 y el minuto 20?
+18. ●● ¿Qué magnitud pondrías en el eje X de la gráfica de este experimento? ¿Y en el eje Y?
+19. ●● Calcula cuánto se enfrió el café sin tapa entre el minuto 5 y el minuto 15.
+20. ●●● Propón otra variable, además de la temperatura, que ayudaría a decidir si el café conserva mejor el sabor con tapa que sin ella.
+
+## 5. De dónde sacas la información
+
+21. ● Nombra las tres preguntas que deberías hacerte antes de fiarte de un artículo que encuentras buscando información sobre volcanes.
+22. ●● ¿Por qué una página sin fecha de publicación resulta sospechosa para un trabajo de ciencias?
+23. ●● Escribe cómo citarías un vídeo divulgativo del que has sacado un dato para un trabajo de clase.
+24. ●●● Buscas información sobre el deshielo de los glaciares y encuentras dos artículos con cifras claramente distintas. ¿Qué harías antes de usar cualquiera de los dos en tu trabajo?
+25. ●● Un compañero copia dos párrafos de una enciclopedia digital, cambia algunas palabras y no dice de dónde los ha sacado. ¿Qué debería haber hecho en su lugar?
+
+## 6. Quién hace la ciencia
+
+26. ● ¿Suelen los científicos actuales trabajar solos o en equipos con especialidades distintas?
+27. ●● Pon un ejemplo de un problema que necesite conocimientos de biología y de física a la vez.
+28. ●● Explica con tus palabras por qué durante mucho tiempo hubo pocas mujeres científicas reconocidas, aunque muchas hicieran descubrimientos importantes.
+29. ●●● Busca el nombre de una persona que trabaje actualmente en un centro de investigación español, indica su campo y cita de dónde has sacado la información.
+30. ●● Explica qué significa la frase «la ciencia tampoco está terminada» y relaciónala con algo que hayas visto en este tema.
+
+## Reto final
+
+31. ●● Diseña un experimento completo (variable independiente, variable dependiente, al menos dos constantes y grupo de control) para averiguar si el tipo de música ayuda a un perro a dormir mejor.
+32. ●●● Imagina que ya has recogido los datos de ese experimento en una tabla, los has llevado a una gráfica y el resultado contradice tu hipótesis inicial. Explica qué harías a continuación según las etapas del método científico, y qué tendrías en cuenta si decides citar una fuente para interpretar tus resultados.

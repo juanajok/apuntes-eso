@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">El teorema de Tales aplicado a un triángulo</title>
+  <desc id="desc">Dos rectas secantes parten de un mismo punto A, formando un triángulo con los puntos B y C. Una recta paralela al lado BC corta a la primera recta secante en el punto D y a la segunda en el punto E. Sobre la recta que va de A a B quedan dos segmentos: AD, que mide 3, y DB, que mide 2, sumando un total AB de 5. Sobre la recta que va de A a C quedan otros dos segmentos en la misma proporción: AE, que mide 6, y EC, que mide 4, sumando un total AC de 10. El cociente entre AD y AB es tres quintos, exactamente igual que el cociente entre AE y AC, también tres quintos: esa es la relación de proporcionalidad del teorema de Tales.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="350" y="26" class="tt" text-anchor="middle">Rectas secantes cortadas por paralelas</text>
+  <line x1="350" y1="50" x2="150" y2="320" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="350" y1="50" x2="550" y2="320" stroke="#c0563a" stroke-width="2.4"/>
+  <line x1="230" y1="208" x2="470" y2="208" stroke="#c99a2e" stroke-width="2.4" stroke-dasharray="7 4"/>
+  <path d="M 225 200 l 10 8 m -6 -12 l 10 8" stroke="#7b8794" stroke-width="1.4" fill="none"/>
+  <path d="M 140 300 l 10 8 m -6 -12 l 10 8" stroke="#7b8794" stroke-width="1.4" fill="none"/>
+  <line x1="150" y1="320" x2="550" y2="320" stroke="#52606d" stroke-width="2.4"/>
+  <path d="M 465 312 l 10 8 m -6 -12 l 10 8" stroke="#7b8794" stroke-width="1.4" fill="none"/>
+  <path d="M 555 312 l 10 8 m -6 -12 l 10 8" stroke="#7b8794" stroke-width="1.4" fill="none"/>
+  <circle cx="350" cy="50" r="4.5" fill="#1f2933"/>
+  <text x="350" y="38" class="et" text-anchor="middle">A</text>
+  <circle cx="230" cy="208" r="4.5" fill="#1f2933"/>
+  <text x="200" y="210" class="et" text-anchor="end">D</text>
+  <circle cx="470" cy="208" r="4.5" fill="#1f2933"/>
+  <text x="500" y="210" class="et" text-anchor="start">E</text>
+  <circle cx="150" cy="320" r="4.5" fill="#1f2933"/>
+  <text x="128" y="336" class="et" text-anchor="middle">B</text>
+  <circle cx="550" cy="320" r="4.5" fill="#1f2933"/>
+  <text x="572" y="336" class="et" text-anchor="middle">C</text>
+  <text x="270" y="140" class="pq" text-anchor="middle" fill="#3d7ea6">AD = 3</text>
+  <text x="230" y="272" class="pq" text-anchor="middle" fill="#3d7ea6">DB = 2</text>
+  <text x="430" y="140" class="pq" text-anchor="middle" fill="#c0563a">AE = 6</text>
+  <text x="480" y="272" class="pq" text-anchor="middle" fill="#c0563a">EC = 4</text>
+  <text x="350" y="368" class="et" text-anchor="middle">AD/AB = AE/AC  ⟹  3/5 = 6/10</text>
+</svg>

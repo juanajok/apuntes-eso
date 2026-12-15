@@ -1,0 +1,476 @@
+---
+title: "Calor y temperatura"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 10
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La energía"
+saberes_basicos: >
+  Temperatura y escalas de temperatura: Celsius y Kelvin. El calor como
+  transferencia de energía entre cuerpos a diferente temperatura. Equilibrio
+  térmico. Efectos del calor sobre la materia: variación de temperatura,
+  cambios de estado y dilataciones. Propagación del calor: conducción,
+  convección y radiación. Conductores y aislantes.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Apartado 2: «esto está frío» y «cierra que se escapa el calor» se traducen a temperatura y a transferencia de energía, que es lo que de verdad ocurre."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 1: conversión entre las escalas Celsius y Kelvin, y lectura de la tabla de temperaturas de referencia."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+    donde: "Apartado 1: el termómetro, cómo se usa y por qué hay que esperar a que se estabilice antes de leerlo."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+    donde: "Apartado 5: los aislantes y el aislamiento de las viviendas como medida de ahorro energético."
+objetivos:
+  - "Explicar la temperatura a partir del movimiento de las partículas"
+  - "Convertir una temperatura entre las escalas Celsius y Kelvin"
+  - "Distinguir calor de temperatura y predecir el sentido en que fluye el calor"
+  - "Describir los tres efectos del calor sobre la materia y reconocerlos en situaciones cotidianas"
+  - "Diferenciar conducción, convección y radiación e identificar conductores y aislantes"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_2/T9_2ESO_Calor_Temperatura_v2016.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del tipo de situaciones cotidianas empleadas. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_2eso_Energia_Medio_ambiente-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introduce el calor como transferencia de energía. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Explicar la temperatura a partir del movimiento de las partículas"
+    actividades: "Apartado 1 (La temperatura), ejercicios de esa sección"
+    criterio: "3.1, 3.2"
+  - objetivo: "Convertir una temperatura entre las escalas Celsius y Kelvin"
+    actividades: "Apartado 1 (La temperatura), ejercicios de esa sección"
+    criterio: "3.1, 3.2"
+  - objetivo: "Distinguir calor de temperatura y predecir el sentido en que fluye el calor"
+    actividades: "Apartado 2 (El calor), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Describir los tres efectos del calor sobre la materia y reconocerlos en situaciones cotidianas"
+    actividades: "Apartado 3 (Qué hace el calor sobre la materia), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Diferenciar conducción, convección y radiación e identificar conductores y aislantes"
+    actividades: "Apartado 4 (Cómo viaja el calor), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El suelo de baldosa y la alfombra\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La energía |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Sumar y restar enteros; teoría cinética y cambios de estado (tema 2); densidad (tema 3); energía y su degradación (tema 9) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** la temperatura a partir del movimiento de las partículas.
+2. **Convertir** una temperatura entre las escalas Celsius y Kelvin.
+3. **Distinguir** calor de temperatura y predecir hacia dónde fluye el calor.
+4. **Describir** los tres efectos del calor sobre la materia.
+5. **Diferenciar** conducción, convección y radiación, y reconocer conductores y aislantes.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $25 + 273$ y $373 - 273$.
+2. Del tema 2: ¿qué les pasa a las partículas de un sólido cuando lo calientas?
+3. Del tema 2: ¿a qué temperatura funde el hielo? ¿Y a cuál hierve el agua?
+4. Del tema 9: ¿en qué unidad se mide la energía?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $25 + 273 = 298$ y $373 - 273 = 100$.
+2. **Vibran más deprisa**, y si vibran lo suficiente acaban soltándose: eso es la fusión.
+3. Funde a 0 ºC y hierve a 100 ºC, a la presión normal.
+4. En **julios (J)**.
+
+La 2 es la clave del tema entero: la temperatura mide exactamente eso.
+:::
+
+## El suelo de baldosa y la alfombra
+
+Sales de la cama descalzo. Pisas la alfombra y no notas nada especial. Das dos
+pasos y pisas la baldosa, y está helada.
+
+Sin embargo llevan toda la noche en la misma habitación, y si les pones un
+termómetro marcan **exactamente la misma temperatura**.
+
+**Si están igual de frías, ¿por qué una lo parece mucho más?**
+
+La respuesta no está en la baldosa: está en lo que le pasa a tu pie. Y para
+entenderlo hace falta separar dos ideas que en la conversación normal van
+pegadas: la temperatura y el calor.
+
+## 1. La temperatura
+
+Del tema 2 ya sabes que las partículas de la materia no paran quietas. La
+**temperatura** mide precisamente eso: **cómo de deprisa se mueven** esas
+partículas por término medio.
+
+- Cuanto más rápido se agitan, mayor temperatura.
+- Cuanto más despacio, menor.
+
+Se mide con un **termómetro**, y hay que darle tiempo: la lectura solo vale
+cuando el termómetro ha alcanzado la misma temperatura que aquello que mides. Si
+lo sacas antes, marca un valor intermedio que no es el de nada.
+
+### 1.1 Las escalas
+
+| Escala | Unidad | El agua funde a… | El agua hierve a… |
+|---|---|---|---|
+| **Celsius** | grado Celsius (ºC) | 0 | 100 |
+| **Kelvin** | kelvin (K) | 273 | 373 |
+
+La escala **Celsius** es la de uso diario y tomó como referencia el agua.
+
+La escala **Kelvin** es la del Sistema Internacional, y su cero está en otro
+sitio: en el **cero absoluto**, la temperatura más baja que puede existir, donde
+las partículas tendrían la mínima agitación posible. Ese punto está a −273 ºC.
+
+Como los dos grados son igual de grandes, pasar de una a otra es sumar o restar:
+
+$$T\ (\text{K}) = t\ (\text{ºC}) + 273
+\qquad\qquad
+t\ (\text{ºC}) = T\ (\text{K}) - 273$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Escribir "grados kelvin" o poner el símbolo de grado: `25 ºK`.
+
+En la escala Kelvin **no hay grados**. Se dice "298 kelvin" y se escribe `298 K`,
+sin el circulito. El símbolo va en mayúscula porque viene del apellido Kelvin.
+
+Y otra consecuencia del cero absoluto: **no existen temperaturas Kelvin
+negativas**. Si te sale una, has hecho mal la cuenta.
+:::
+
+### Ejemplo resuelto
+
+*Pasa 25 ºC a kelvin, y 200 K a grados Celsius.*
+
+$$25 + 273 = 298\ \text{K}$$
+$$200 - 273 = -73\ \text{ºC}$$
+
+Fíjate en el segundo: sale negativo en Celsius, y eso está bien. Lo que no
+podría salir negativo es un resultado en kelvin.
+
+| Situación | ºC | K |
+|---|---|---|
+| Cero absoluto | −273 | 0 |
+| Nitrógeno líquido | −196 | 77 |
+| Congelación del agua | 0 | 273 |
+| Una habitación | 20 | 293 |
+| Cuerpo humano | 37 | 310 |
+| Ebullición del agua | 100 | 373 |
+
+### Ejercicios
+
+1. ● ¿Qué mide la temperatura, en términos de partículas?
+2. ● Pasa a kelvin: 0 ºC, 50 ºC, −20 ºC.
+3. ●● Pasa a grados Celsius: 300 K, 250 K.
+4. ●● ¿Por qué no puede existir una temperatura de −10 K?
+5. ●●● Un termómetro de laboratorio marca 291 K. ¿Hace frío o calor en el aula? Justifícalo pasándolo a Celsius.
+
+## 2. El calor
+
+El **calor** es **energía que pasa de un cuerpo a otro porque están a distinta
+temperatura**. Siempre viaja en el mismo sentido: **del más caliente al más
+frío**, nunca al revés por sí solo.
+
+Como es energía, se mide en **julios (J)**.
+
+Y aquí está la idea más importante del tema: **el calor no es algo que los
+cuerpos tengan, sino algo que los cuerpos se pasan**. Un vaso no "tiene calor";
+tiene energía térmica, y cede calor si está más caliente que lo que le rodea.
+
+### 2.1 El equilibrio térmico
+
+Cuando pones en contacto dos cuerpos a distinta temperatura, el caliente cede
+energía y el frío la recibe. El caliente se enfría, el frío se calienta, y el
+proceso sigue hasta que **los dos están a la misma temperatura**.
+
+A esa situación se le llama **equilibrio térmico**, y es lo que ocurre siempre
+que esperas lo suficiente: el café se templa, el refresco se calienta, el hielo
+se derrite.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir calor con temperatura. Son cosas distintas y no se miden en lo mismo.
+
+- La **temperatura** dice cómo de agitadas están las partículas. Se mide en ºC o K.
+- El **calor** es la energía que se transfiere. Se mide en julios.
+
+Un ejemplo que lo aclara: una taza de café a 90 ºC tiene **más temperatura** que
+una bañera llena a 30 ºC, pero la bañera tiene **muchísima más energía térmica**,
+porque tiene muchísimas más partículas. Si tuvieras que calentar la casa con una
+de las dos, elegirías la bañera.
+:::
+
+### 2.2 Vuelta a la baldosa
+
+Ya puedes contestar a lo del principio. Alfombra y baldosa están a la misma
+temperatura, unos 20 ºC, y tu pie a 37 ºC. En los dos casos el calor va de tu
+pie al suelo, porque tu pie está más caliente.
+
+La diferencia es **la velocidad** a la que se va:
+
+- La baldosa conduce el calor **muy deprisa**. Te roba energía a toda velocidad y
+  tú notas esa pérdida como frío.
+- La alfombra conduce **muy despacio**. La zona que tocas se calienta enseguida
+  hasta parecerse a tu pie, y a partir de ahí ya casi no pierdes nada.
+
+Lo que llamamos "frío" no es una propiedad del suelo: es la rapidez con que te
+quita el calor.
+
+### Ejercicios
+
+1. ● ¿En qué unidad se mide el calor?
+2. ● ¿Hacia dónde fluye siempre el calor?
+3. ●● Metes una lata caliente en agua fría. Describe qué le pasa a cada una hasta llegar al equilibrio térmico.
+4. ●● ¿Qué tiene más energía térmica: un vaso de agua a 80 ºC o una piscina a 25 ºC? Justifícalo.
+5. ●●● Explica por qué es incorrecto decir "cierra la puerta que entra el frío". ¿Cómo lo dirías bien?
+
+## 3. Qué hace el calor sobre la materia
+
+Cuando un cuerpo recibe calor puede pasarle una de estas tres cosas:
+
+### 3.1 Sube su temperatura
+
+Es lo más habitual. La energía que entra hace que sus partículas se agiten más y
+el termómetro sube.
+
+### 3.2 Cambia de estado
+
+Esto ya lo viste en el tema 2, y ahora entiendes bien por qué la temperatura se
+queda plana durante el cambio: **toda la energía que entra se emplea en separar
+las partículas**, no en acelerarlas. Y la temperatura mide lo segundo.
+
+Por eso un vaso con hielo y agua se mantiene a 0 ºC mientras quede hielo, aunque
+no dejes de calentarlo.
+
+### 3.3 Se dilata
+
+Casi todos los cuerpos **aumentan de volumen al calentarse** y lo reducen al
+enfriarse. Se llama **dilatación**, y la explicación con partículas es directa:
+al agitarse más, cada partícula necesita más sitio y el conjunto ocupa más
+espacio.
+
+La dilatación se nota poco, pero tiene consecuencias muy visibles:
+
+| Dónde | Qué se hace |
+|---|---|
+| Vías de tren | Se dejan juntas entre raíles para que puedan alargarse en verano |
+| Puentes | Llevan juntas de dilatación en los extremos |
+| Termómetro de mercurio | Funciona **gracias** a la dilatación del líquido |
+| Tapa de un bote atascada | Se calienta con agua caliente: el metal se dilata más que el vidrio y afloja |
+| Cables de la luz | Se cuelgan flojos, porque en invierno se acortan |
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 3: si un cuerpo se dilata al calentarse, su volumen aumenta pero su masa
+no cambia. ¿Qué le ocurre entonces a su densidad? Contéstalo mirando la fórmula
+$d = m/V$.
+:::
+
+### 3.4 El agua hace trampa
+
+Casi todas las sustancias se contraen al enfriarse. El agua lo hace también,
+pero **solo hasta los 4 ºC**. Por debajo de esa temperatura, y sobre todo al
+congelarse, **se expande**.
+
+Por eso el hielo tiene menos densidad que el agua líquida —0,92 frente a 1,00,
+como viste en el tema 3— y por eso flota. Y por eso una botella llena de agua
+metida en el congelador revienta.
+
+Que el hielo flote no es un detalle menor: hace que los lagos se congelen por
+arriba y queden líquidos por debajo, lo que permite que sobreviva la vida
+acuática en invierno.
+
+### Ejemplo resuelto
+
+*¿Por qué se dejan huecos entre los raíles de una vía de tren?*
+
+En verano el acero se calienta y se dilata: cada raíl se alarga unos milímetros.
+
+Si estuvieran pegados unos a otros, no tendrían adónde crecer y la vía se
+deformaría, curvándose hacia los lados. Con el hueco, cada raíl se alarga hacia
+él y no empuja a su vecino.
+
+En invierno pasa al revés: se contraen y el hueco se abre más.
+
+### Ejercicios
+
+1. ● Nombra los tres efectos que puede tener el calor sobre un cuerpo.
+2. ● ¿Qué le pasa al volumen de un metal al calentarlo?
+3. ●● Explica con partículas por qué los cuerpos se dilatan.
+4. ●● ¿Por qué revienta una botella de agua llena en el congelador, si el agua no ha aumentado de masa?
+5. ●●● Un termómetro de mercurio y otro de alcohol miden lo mismo, pero el de alcohol sirve para temperaturas más bajas. Relaciónalo con lo que aprendiste en el tema 2.
+
+### Ejemplo a medias
+
+*Se juntan un vaso de agua a 80 °C y otro igual a 20 °C. Describe qué ocurre y
+hacia dónde va el calor.*
+
+El calor siempre pasa del cuerpo de `______` temperatura al de `______`
+temperatura, nunca al revés.
+
+- El agua caliente `______` energía y su temperatura `______`.
+- El agua fría `______` energía y su temperatura `______`.
+
+El proceso termina cuando las dos alcanzan la misma temperatura, situación que
+se llama `______________ ______________`. Como los vasos son iguales, esa
+temperatura final estará cerca de $\underline{\phantom{50}}$ °C.
+
+Y una pregunta de control: ¿se ha «perdido» calor por el camino, o solo ha
+cambiado de sitio?
+
+## 4. Cómo viaja el calor
+
+El calor llega de un sitio a otro de tres maneras distintas:
+
+| Forma | Cómo | Hace falta materia | Ejemplo |
+|---|---|---|---|
+| **Conducción** | De partícula a partícula, sin que se desplacen | Sí, sobre todo sólidos | La cuchara que se calienta dentro de la sopa |
+| **Convección** | El propio fluido caliente se desplaza | Sí, líquidos y gases | El aire caliente que sube del radiador |
+| **Radiación** | Mediante ondas, sin ningún material | **No** | El calor del Sol; una estufa de cuarzo |
+
+La radiación es la única que funciona en el vacío. Por eso nos llega el calor
+del Sol a través de 150 millones de kilómetros de nada.
+
+Y la convección explica algo que quizá te haya extrañado: **los radiadores se
+ponen abajo y los aparatos de aire acondicionado arriba**. El aire caliente es
+menos denso, sube y arrastra al frío; el frío es más denso y baja. Colocándolos
+así se forma una corriente que recorre toda la habitación sola.
+
+::: {.callout-tip title="Recuerda"}
+Otra vez la densidad del tema 3, ahora explicando la convección: al calentarse,
+un gas se dilata, su volumen aumenta, su masa no, y por tanto su densidad baja.
+Y lo menos denso flota sobre lo más denso. Es la misma regla del corcho en el
+agua.
+:::
+
+### 4.1 Conductores y aislantes
+
+- **Conductores**: dejan pasar el calor con facilidad. Casi todos los metales:
+  cobre, aluminio, hierro.
+- **Aislantes**: lo dejan pasar con dificultad. Madera, corcho, plástico, lana,
+  vidrio y, sobre todo, **el aire quieto**.
+
+Buena parte de los aislantes buenos lo son porque **atrapan aire**: la lana, el
+poliestireno expandido, el plumón de un anorak. El aire quieto conduce fatal, y
+en cuanto lo inmovilizas tienes un aislante excelente.
+
+De ahí que se pongan **ventanas de doble cristal**: lo que aísla no es el vidrio,
+que conduce bastante, sino la cámara de aire encerrada entre las dos hojas.
+
+Aislar bien una vivienda es una de las medidas de ahorro energético con más
+efecto: reduce lo que hay que calentar en invierno y lo que hay que enfriar en
+verano, sin renunciar a nada.
+
+### Ejercicios
+
+1. ● ¿Qué forma de propagación no necesita materia?
+2. ● Clasifica en conductor o aislante: cobre, corcho, aluminio, lana.
+3. ●● ¿Por qué el mango de una sartén es de plástico o madera?
+4. ●● Explica por qué el radiador se coloca en la parte baja de la pared.
+5. ●●● ¿Por qué abriga más un anorak de plumas que uno fino, si las plumas no dan calor?
+
+## Resumen visual
+
+**Las dos ideas que no hay que mezclar**
+
+| | Temperatura | Calor |
+|---|---|---|
+| **Qué es** | Agitación media de las partículas | Energía que se transfiere |
+| **Unidad** | ºC o K | J |
+| **Lo tiene un cuerpo** | Sí | No: se transfiere |
+| **Se mide con** | Termómetro | — |
+
+$$T\ (\text{K}) = t\ (\text{ºC}) + 273$$
+
+El calor va **siempre** del cuerpo caliente al frío, hasta el **equilibrio
+térmico**.
+
+**Tres efectos del calor**
+
+Sube la temperatura · Cambia el estado (y ahí la T se queda plana) · Dilata
+
+**Tres formas de propagarse**
+
+| Conducción | Convección | Radiación |
+|---|---|---|
+| De partícula a partícula | El fluido se mueve | Ondas, sin materia |
+| Sólidos | Líquidos y gases | También en el vacío |
+| La cuchara en la sopa | El aire del radiador | El Sol |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La temperatura mide la agitación de las partículas; el calor es la energía que pasa de un cuerpo a otro.
+2. Kelvin = Celsius + 273, y en kelvin nunca sale un número negativo.
+3. El calor va del caliente al frío hasta que los dos igualan su temperatura: equilibrio térmico.
+4. El calor sube la temperatura, cambia el estado o dilata; el agua es la excepción rara, porque al congelarse se expande.
+5. Se propaga por conducción, convección o radiación, y solo la radiación funciona en el vacío.
+:::
+
+## Autoevaluación
+
+1. Explica qué mide la temperatura en términos del movimiento de las partículas.
+2. Pasa a kelvin: 37 ºC y −40 ºC.
+3. Pasa a grados Celsius: 400 K.
+4. **Verdadero o falso, justificando:** *"Un cuerpo a 90 ºC siempre tiene más energía térmica que otro a 30 ºC"*.
+5. Pones una cuchara de metal fría en un café caliente. Describe el intercambio de calor y cómo acaba.
+6. **Encuentra el error.** Un alumno escribe: *"La temperatura de ebullición del agua es 373 ºK"*. Señala los dos fallos.
+7. Nombra los tres efectos del calor sobre la materia y pon un ejemplo de cada uno.
+8. ¿Por qué flota el hielo en el agua? Relaciónalo con la dilatación y con la densidad.
+9. Clasifica cada situación según cómo viaja el calor: el mango de una cuchara que se calienta; el humo que sube de una hoguera; el calor que notas frente a una chimenea sin tocarla.
+10. Explica por qué una ventana de doble cristal aísla mejor que una de cristal simple del mismo grosor total.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Mide **cómo de deprisa se mueven las partículas** de un cuerpo, por término medio. A más agitación, más temperatura.
+
+2. $37 + 273 = 310$ K. $-40 + 273 = 233$ K.
+
+3. $400 - 273 = 127$ ºC.
+
+4. **Falso.** Tiene más **temperatura**, que no es lo mismo. La energía térmica depende también de cuánta materia haya: una bañera a 30 ºC tiene mucha más energía térmica que una cucharada de agua a 90 ºC, porque tiene muchísimas más partículas.
+
+5. El café está más caliente, así que **cede** calor a la cuchara. La cuchara se calienta y el café se enfría un poco. El proceso sigue hasta que los dos alcanzan la **misma temperatura**: el equilibrio térmico.
+
+6. Dos fallos: en la escala Kelvin **no se ponen grados**, así que sobra el símbolo `º`; y si se quiere dar el valor en Celsius, son 100 ºC, no 373. Lo correcto es "373 K" o "100 ºC".
+
+7. **Subir la temperatura**: el agua del cazo que se calienta. **Cambiar de estado**: el hielo que se funde. **Dilatar**: el raíl que se alarga en verano.
+
+8. Porque el agua, al congelarse, **se expande** en lugar de contraerse. La misma masa pasa a ocupar más volumen, y como $d = m/V$, si el volumen sube y la masa no, la densidad baja: 0,92 g/cm³ frente a 1,00. Y lo menos denso flota.
+
+9. Mango de la cuchara → **conducción**. Humo que sube → **convección**. Calor frente a la chimenea sin tocarla → **radiación**.
+
+10. Porque lo que aísla no es el vidrio, que conduce bastante bien, sino la **cámara de aire** encerrada entre las dos hojas. El aire quieto es un aislante excelente, y en el cristal simple no hay ninguna cámara.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar la temperatura con partículas | | | |
+| Convertir Celsius y Kelvin | | | |
+| Distinguir calor de temperatura | | | |
+| Reconocer los efectos del calor | | | |
+| Diferenciar conducción, convección y radiación | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Energía: formas y cambios"** — PhET Interactive Simulations, Universidad de Colorado. Permite calentar agua, hierro y ladrillo y ver a la vez la energía que entra y el termómetro. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/energy-forms-and-changes>
+- **Simulación "Estados de la materia"** — PhET, Universidad de Colorado. Muestra las partículas mientras se calienta o se enfría la sustancia, que es justo lo que este tema pide imaginar. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/states-of-matter>

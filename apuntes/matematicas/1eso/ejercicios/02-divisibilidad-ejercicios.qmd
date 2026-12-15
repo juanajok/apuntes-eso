@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Divisibilidad"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/02-divisibilidad.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/02-divisibilidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`02-divisibilidad-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Múltiplos y divisores
+
+1. ● Escribe los siete primeros múltiplos de 7.
+2. ● ¿Es 54 múltiplo de 9? Compruébalo haciendo la división correspondiente.
+3. ●● Encuentra y enumera todos los divisores de 28.
+4. ●● ¿Verdadero o falso? Todo divisor de un número es menor o igual que él. Justifica tu respuesta con un ejemplo.
+5. ●●● Un número tiene exactamente tres divisores. Propón dos ejemplos y explica qué característica comparten.
+
+## 2. Criterios de divisibilidad
+
+6. ● De los números 150, 243, 368 y 715, ¿cuáles son divisibles por 2?
+7. ● ¿Cuáles de esos mismos números son divisibles por 5?
+8. ●● Determina si 2 592 cumple el criterio del 3, el del 4 y el del 9, indicando en cada caso cómo lo compruebas.
+9. ●● ¿Qué cifra puede ir en el hueco de $47\underline{\phantom{0}}$ para que el número resultante sea múltiplo de 3? Indica si existe una única solución.
+10. ●●● Explica por qué todo número divisible por 4 lo es también por 2, pero no al revés. Apóyate en un ejemplo.
+
+## 3. Números primos y factorización
+
+11. ● ¿Cuáles de estos números son primos: 23, 27, 33, 41?
+12. ● Factoriza 42.
+13. ●● Factoriza 90 y exprésalo con potencias.
+14. ●● Factoriza 150 y expresa el resultado con potencias.
+15. ●● De un número se sabe que su descomposición en factores primos es $2^3 \cdot 3$. ¿De qué número se trata?
+16. ●●● ¿Puede el número 1 considerarse primo? Razona tu respuesta apoyándote en la definición de número primo.
+
+## 4. Máximo común divisor y mínimo común múltiplo
+
+17. ● Calcula m.c.d.(8, 20).
+18. ● Calcula m.c.m.(4, 10).
+19. ●● Obtén, para 14 y 21, tanto su máximo común divisor como su mínimo común múltiplo.
+20. ●● Para la pareja de números 36 y 48, halla primero su máximo común divisor y después su mínimo común múltiplo.
+21. ●● Tienes dos rollos de tela, uno de 18 m y otro de 30 m. Quieres cortarlos en piezas iguales, lo más largas posible y sin que sobre nada de tela. ¿Cuánto medirá cada pieza? ¿Es m.c.d. o m.c.m.?
+22. ●●● Dos faros de un puerto se encienden juntos a medianoche. Uno destella cada 18 segundos y el otro cada 24. ¿Cada cuánto tiempo vuelven a destellar exactamente a la vez?
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 3: comprueba si 315 es divisible por 9 usando el criterio correspondiente, y a continuación factorízalo por completo en números primos.
+24. ●●● Une lo aprendido en los apartados 1 y 4: dos números tienen m.c.d. 6 y m.c.m. 72. Sabiendo que uno de ellos es 18, averigua cuál es el otro.
+25. ●●● Une lo aprendido en los apartados 3 y 4: factoriza por separado 60 y 84, y a partir de esas factorizaciones obtén su máximo común divisor y su mínimo común múltiplo.

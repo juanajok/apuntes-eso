@@ -1,0 +1,82 @@
+---
+title: "Solucionario — La reproducción humana y la adolescencia"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/08-reproduccion-adolescencia-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Los gametos y para qué sirve la mitad
+
+1. Se llama **cigoto**.
+
+2. El óvulo tiene **23 cromosomas**. La célula que se forma tras la fecundación, el cigoto, tiene **46**.
+
+3. Cada progenitor aporta la mitad de los cromosomas de la especie precisamente para que, al sumarse las dos mitades, se recupere el número completo. Si cada gameto llevara el número completo (46), el cigoto resultante tendría 92, y en la siguiente generación, al repetirse el proceso, la cifra volvería a duplicarse. En pocas generaciones el número de cromosomas alcanzaría valores absurdos, así que aportar solo la mitad es lo que permite que el número se mantenga estable generación tras generación.
+
+4. El óvulo es una célula muy grande, de hecho una de las más grandes del cuerpo, y no se desplaza por sí misma; se produce uno por ciclo, aproximadamente, y todos están presentes desde antes del nacimiento, madurando uno a uno con el tiempo. El espermatozoide, en cambio, es una célula diminuta que se desplaza gracias a un flagelo, se produce en cantidades enormes de forma continua y su producción comienza en la pubertad y se mantiene durante décadas.
+
+5. Al formarse los gametos, de cada una de las 23 parejas de cromosomas de un progenitor solo pasa uno a cada gameto, y cuál de los dos pasa es cuestión de azar; lo mismo ocurre en el otro progenitor. Esa combinación distinta en cada gameto que se forma explica que dos hermanos, aun compartiendo padre y madre, reciban combinaciones diferentes de información y por eso puedan tener, por ejemplo, distinta textura de pelo sin dejar de ser hermanos.
+
+## Soluciones — 2. Los aparatos reproductores
+
+6. Los **testículos**.
+
+7. La capa interna del útero es el **endometrio**. Su función es prepararse y engrosarse a lo largo del ciclo para poder alojar un embrión si se produce la fecundación.
+
+8. Porque la producción de espermatozoides requiere una temperatura ligeramente inferior a la del interior del cuerpo, y al situarse fuera de la cavidad abdominal los testículos se mantienen a esa temperatura más baja, favorable para su función.
+
+9. El alumno confunde el lugar del encuentro entre gametos con el lugar de desarrollo: quien se fecunda de verdad es la **trompa uterina**, no el útero. Al útero llega, varios días más tarde, un embrión que ya se ha ido dividiendo durante el trayecto, y es allí donde ese embrión se fija en el endometrio para seguir desarrollándose.
+
+10. Que la uretra sea un conducto compartido en el hombre significa que una misma vía sirve tanto para expulsar la orina como para el paso de los espermatozoides, lo que simplifica la estructura del aparato, pero también implica que una infección o alteración de esa vía puede afectar a ambas funciones a la vez. En la mujer, en cambio, cada aparato tiene su propio conducto de salida, así que un problema urinario y uno reproductor no tienen por qué coincidir en la misma vía.
+
+## Soluciones — 3. Las hormonas sexuales
+
+11. Los **ovarios**.
+
+12. La **hipófisis**.
+
+13. Es incorrecta porque todas las personas producen tanto estrógenos como testosterona, con independencia de su sexo; lo que varía entre un hombre y una mujer son las proporciones en que se producen cada una, no la presencia o ausencia de una de ellas. En pequeña cantidad, el testículo también fabrica estrógenos y el ovario también fabrica testosterona, y las dos hormonas resultan necesarias en cualquier cuerpo; los estrógenos, por ejemplo, contribuyen a mantener unos huesos sanos con independencia del sexo de la persona.
+
+14. La progesterona mantiene el endometrio preparado y engrosado durante la segunda parte del ciclo, de modo que esté en condiciones de alojar un embrión si se produce la fecundación en esos días.
+
+15. Tiene sentido porque el proceso de producir gametos y el de regular todo lo relacionado con la reproducción —la maduración de esos gametos, los cambios corporales asociados y la preparación del cuerpo para un posible embarazo— están estrechamente ligados entre sí; que un mismo órgano se encargue de ambas tareas permite coordinarlas de forma más directa que si estuvieran repartidas entre estructuras independientes.
+
+## Soluciones — 4. El ciclo ovárico y menstrual
+
+16. El punto de partida del recuento es el **primer día de la menstruación**.
+
+17. Durante la menstruación, el endometrio, que se había engrosado en el ciclo anterior, se desprende y se produce el sangrado característico de esos días.
+
+18. Si la fase lútea dura unos 14 días y el ciclo completo dura 30, la ovulación se situaría alrededor del día 16 (30 menos 14). La menstruación, al comenzar un nuevo ciclo, ocuparía aproximadamente los primeros días, del 1 al 5.
+
+19. Si se produce la fecundación, el embrión resultante se implanta en el endometrio, y el organismo mantiene las condiciones hormonales necesarias para conservar esa capa en vez de desprenderla; por eso el ciclo se detiene y no hay menstruación mientras dura el embarazo.
+
+20. Suponer que un ciclo dura siempre exactamente 28 días puede llevar a calcular un día de ovulación que en la realidad no se corresponde con lo que ocurre en esa persona en concreto, porque la duración del ciclo varía de una persona a otra y también de un mes a otro en la misma persona. Factores como el estrés, una enfermedad o un cambio brusco de peso pueden alterar esa duración, y los ciclos son especialmente irregulares en los primeros años después de la primera menstruación.
+
+## Soluciones — 5. De la fecundación al parto
+
+21. En la **placenta**.
+
+22. Alrededor de la semana **40** de gestación.
+
+23. Al penetrar el primer espermatozoide en el óvulo, se produce una modificación en la cubierta externa de este que impide la entrada de cualquier otro espermatozoide; de ese modo, aunque lleguen muchos hasta el óvulo, el bloqueo que se activa tras la primera entrada garantiza que solo uno consiga fecundarlo.
+
+24. Porque es precisamente durante esas primeras ocho semanas cuando se están formando los distintos órganos del futuro bebé; cualquier factor que interfiera en ese proceso en un momento tan temprano puede tener consecuencias mucho mayores que si actuara después, cuando los órganos ya están formados y solo les queda crecer y madurar.
+
+25. La placenta es la estructura que permite el intercambio de oxígeno y nutrientes entre la madre y el feto sin que se mezclen ambas sangres, pero no actúa como una barrera que filtre todo lo que llega hasta ella: sustancias como el alcohol, la nicotina u otras drogas también la atraviesan y llegan al feto. Por eso su consumo durante el embarazo puede afectar directamente al desarrollo del bebé, y es importante evitarlas.
+
+## Soluciones — 6. La adolescencia
+
+26. El folleto se equivoca al tratar ambas palabras como sinónimos. La **pubertad** designa, en concreto, los cambios corporales que llevan al cuerpo a poder reproducirse. La **adolescencia** es una etapa mucho más amplia y de mayor duración, dentro de la cual ocurre la pubertad, pero que abarca además la transformación psicológica y social de la persona.
+
+27. Cambios por acción de la testosterona: ensanchamiento de los hombros y cambio de voz. Cambios por acción de los estrógenos: ensanchamiento de las caderas y desarrollo mamario.
+
+28. El calendario de la pubertad varía mucho porque cada organismo recibe la orden hormonal de la hipófisis en un momento distinto, sin que eso indique nada anormal; dos compañeros de la misma edad pueden llevar tres o cuatro cursos de diferencia en su desarrollo físico sin que ninguno de los dos tenga ningún problema de salud. Que alguien note que va «más adelantado» o «más retrasado» que sus compañeros no anticipa cómo será su desarrollo de adulto, así que no debería ser motivo de preocupación.
+
+29. Durante la adolescencia, la señal biológica que indica al cuerpo que debe dormir se retrasa de forma natural respecto a etapas anteriores, de modo que el sueño llega más tarde aunque la persona se acueste a la misma hora que antes. Como el horario escolar no se ajusta a ese retraso natural, resulta habitual dormir menos de lo necesario a esta edad.
+
+30. Durante la adolescencia el cerebro está reorganizando sus conexiones, y las zonas encargadas de procesar la emoción y la recompensa maduran antes que las zonas encargadas de regular esas emociones, que son de las últimas en completarse. Ese desfase entre un sistema que ya funciona a pleno rendimiento y otro que todavía se está formando explica que las emociones se vivan con más intensidad en esta etapa; se trata, por tanto, de un proceso propio del desarrollo del cerebro, y no de un rasgo de carácter que haya que corregir.

@@ -1,0 +1,86 @@
+---
+title: "Solucionario — La hidrosfera"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/05-hidrosfera-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La esfera de agua
+
+1. La hidrosfera es el conjunto de toda el agua de la Tierra, esté donde esté y en el estado en que se encuentre. Por ejemplo: el agua de los océanos, el hielo de los glaciares y el agua subterránea de un acuífero. (También sería válido citar ríos, lagos, vapor atmosférico o el agua de los seres vivos.)
+
+2. Aproximadamente el **71 %** de la superficie terrestre está cubierto de agua.
+
+3. Porque casi tres cuartas partes de la superficie del planeta están cubiertas de océanos y mares, y el agua refleja y transmite la luz de un modo que hace que, vista desde lejos, predomine el color azul sobre el de los continentes.
+
+4. Porque la hidrosfera incluye toda el agua de la Tierra en cualquier estado y lugar, y eso incluye explícitamente el agua que hay dentro de los seres vivos. Esa agua no deja de formar parte del ciclo general del planeta por estar temporalmente dentro de un organismo: entra y sale continuamente (al beber, respirar, sudar o eliminar), y en algún momento vuelve a incorporarse al resto de la hidrosfera.
+
+## Soluciones — 2. Dónde está el agua
+
+5. El agua dulce representa aproximadamente el **3 %** del agua total del planeta.
+
+6. La mayor parte del agua dulce se encuentra en los **glaciares y el hielo polar**, y casi todo el resto en las **aguas subterráneas**.
+
+7. Si 100 000 litros representaran el total, el 97 % sería agua salada: $100\,000 \cdot 0{,}97 = 97\,000$ litros. El 3 % restante sería agua dulce: $100\,000 \cdot 0{,}03 = 3\,000$ litros.
+
+8. Porque de ese 3 % de agua dulce, la mayor parte está congelada en glaciares o enterrada bajo tierra, y no es de uso inmediato. Lo que queda en ríos, lagos y otros lugares accesibles es menos del 1 % de ese 3 %, es decir, una cantidad diminuta comparada con el total de agua del planeta, aunque sea la que más se usa en la vida diaria.
+
+9. El acuífero puede llegar a **agotarse**: si se saca agua más rápido de lo que la lluvia lo recarga, el nivel del agua subterránea baja progresivamente y, a la larga, puede dejar de haber agua suficiente para seguir extrayéndola al mismo ritmo, aunque el agua en sí «nunca desaparezca» del planeta en su conjunto.
+
+## Soluciones — 3. El ciclo del agua
+
+10. Los seis procesos son: **evaporación, transpiración, condensación, precipitación, infiltración y escorrentía**.
+
+11. La energía que mueve todo el ciclo del agua es la del **Sol**.
+
+12. El agua de la laguna se **evapora** por el calor y pasa a la atmósfera en forma de vapor. La sal, en cambio, no se evapora: se queda en el fondo, y con el tiempo va quedando más concentrada en el agua que resta, hasta formar una costra de sal si la laguna llega a secarse del todo.
+
+13. Corresponde al proceso de **evaporación**: el agua pulverizada por el aspersor pasa a vapor por el calor antes de llegar a alcanzar la tierra o las plantas, igual que se evapora el agua de un charco o de un mar en un día caluroso.
+
+14. Al eliminar el bosque, desaparece buena parte de la **transpiración** que las plantas aportaban al ciclo del agua, ya que un bosque transpira mucha más agua hacia la atmósfera que una superficie asfaltada o edificada. Con menos agua devuelta al aire desde esa zona, es esperable que se formen menos nubes locales y que el régimen de lluvias de la comarca se vea alterado, normalmente reduciéndose.
+
+## Soluciones — 4. Por qué el agua es especial
+
+15. Por ejemplo: que **disuelve muchas sustancias**, lo que permite transportar nutrientes, y que **el hielo flota**, lo que evita que los medios acuáticos se congelen por completo. (También serían válidas: que cuesta mucho cambiar su temperatura, o que sube por tubos finos.)
+
+16. Lo permite la propiedad de que **el hielo flota** en el agua líquida: al congelarse por arriba, esa capa de hielo actúa como una manta que aísla el agua de debajo, que se mantiene líquida y permite que los peces sigan viviendo bajo ella.
+
+17. Porque el agua del mar tarda mucho en cambiar de temperatura, tanto para calentarse como para enfriarse. Esa gran masa de agua actúa como un regulador térmico sobre las zonas costeras cercanas, suavizando tanto el calor del verano como el frío del invierno, cosa que no ocurre en el interior, más alejado de esa influencia.
+
+18. Sin riego, la planta no puede reponer el agua que va perdiendo, así que sus **vacuolas**, que normalmente están llenas de agua y empujan contra la pared celular manteniendo la célula rígida, se vacían progresivamente. Al perder esa presión interna, las células dejan de sostener la estructura de las hojas, que se vuelven blandas y acaban marchitándose y cayendo.
+
+## Soluciones — 5. El agua contaminada
+
+19. Por ejemplo: contaminación de **origen urbano** (aguas residuales domésticas), de **origen industrial** (productos químicos de fábricas) y de **origen agrícola y ganadero** (fertilizantes y purines). (También sería válido citar vertidos de petróleo o plásticos.)
+
+20. El proceso es la **eutrofización**: el exceso de nutrientes hace que las algas se multipliquen y formen una capa que impide el paso de la luz; las plantas del fondo mueren y las bacterias, al descomponer toda esa materia muerta, consumen el oxígeno disuelto en el agua hasta agotarlo.
+
+21. Corresponde a **contaminación de origen industrial**, ya que el vertido procede de una fábrica y contiene productos químicos (los colorantes) propios de un proceso de producción, no de un uso doméstico ni agrícola.
+
+22. Aunque el fertilizante no sea tóxico en sí mismo, aporta nitratos y fosfatos al agua. Con ese exceso de nutrientes se dispara el crecimiento de las algas, que forman una capa superficial que bloquea la luz; las plantas del fondo mueren, las bacterias descomponen esa materia orgánica y consumen el oxígeno disuelto, y sin oxígeno suficiente acaban muriendo los peces. Es el mismo proceso de eutrofización explicado en el apartado 5.
+
+23. Porque el agua más caliente retiene **menos oxígeno disuelto** que el agua fría, aunque esté libre de sustancias tóxicas. Esa disminución del oxígeno disponible altera igualmente el ecosistema del río, perjudicando a los seres vivos que dependen de él; por eso la contaminación térmica se considera un tipo de contaminación del agua tan real como la química.
+
+## Soluciones — 6. De dónde viene y adónde va el agua del grifo
+
+24. El agua se potabiliza en una **ETAP** (estación de tratamiento de agua potable) y se depura en una **EDAR** (estación depuradora de aguas residuales).
+
+25. **Falso.** La EDAR devuelve al río un agua en condiciones aceptables para el ecosistema, pero no apta para el consumo humano. Potabilizar es un proceso distinto que ocurre **antes**, en la ETAP, cuando el agua todavía no se ha usado.
+
+26. El orden correcto es: **río → ETAP → grifo de casa → EDAR → río**. Primero se capta el agua del río y se potabiliza en la ETAP; después se usa en las viviendas; y finalmente se depura en la EDAR antes de devolverla al río.
+
+27. Es errónea porque las depuradoras no eliminan absolutamente todo lo que se vierte por el desagüe: sustancias como los restos de pintura, los medicamentos o determinados productos químicos pueden atravesar el proceso de depuración sin descomponerse del todo y acabar afectando al río. Por eso importa lo que se vierte antes de que llegue a la depuradora, no solo confiar en que ella lo solucione todo.
+
+28. Consume más agua el **riego agrícola**. El apartado señala que la agricultura es, con diferencia, el mayor consumidor de agua, por encima del uso doméstico de las viviendas.
+
+## Soluciones — Reto final
+
+29. **ETAP** → potabilizar el agua antes de consumirla. **EDAR** → depurar el agua después de usarla.
+
+30. Poner contadores individuales hace que cada vivienda pague en función de lo que realmente gasta, lo que suele reducir el consumo, porque incentiva a cerrar el grifo, ducharse en lugar de bañarse o no dejar el agua correr sin necesidad. Tiene sentido porque, aunque el agua nunca desaparece del planeta (vuelve a la atmósfera y a los ríos gracias al ciclo del agua), el agua dulce accesible y en condiciones de uso es un recurso limitado, y reducir el consumo ayuda a que no falte donde y cuando se necesita.
+
+31. Por ejemplo: un pantano que abastece a una ciudad se queda con un nivel muy bajo tras varios años de sequía. El agua que faltaba no ha desaparecido del planeta —sigue existiendo en forma de vapor en la atmósfera, en el mar o en otras zonas donde sí ha llovido—, pero para esa ciudad concreta, en ese momento concreto, el agua dulce disponible es escasa igualmente. El ciclo del agua garantiza que el agua circula sin destruirse, no que siempre esté disponible en el lugar donde hace falta.

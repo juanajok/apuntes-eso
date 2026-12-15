@@ -1,0 +1,302 @@
+---
+title: "Polinomios: Ruffini, teorema del resto y factorización"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 4
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Profundización en el cálculo con polinomios. División de polinomios.
+  Regla de Ruffini. Teorema del Resto. Factorización de polinomios y
+  aplicación de la misma a la simplificación de fracciones algebraicas y
+  operaciones sencillas como la suma. Cálculo de potencias de exponente
+  mayor que dos de un binomio. Fracciones algebraicas: simplificación y
+  operaciones.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+    donde: "Apartado 1: factorizar un polinomio de grado 4 exige decidir en qué orden combinar factor común, identidades notables y Ruffini."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+    donde: "Apartado 2: el triángulo de Tartaglia se investiga fila a fila, comprobando el patrón antes de aplicarlo a la potencia cuarta de un binomio."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 3: representar una fracción algebraica con el numerador y el denominador factorizados es el paso clave para simplificarla u operarla."
+objetivos:
+  - "Factorizar completamente un polinomio de grado 3 o 4 combinando factor común, identidades notables y la regla de Ruffini"
+  - "Calcular la potencia de un binomio de grado 3 o 4 usando el triángulo de Tartaglia"
+  - "Simplificar fracciones algebraicas y sumarlas o restarlas hallando el denominador común factorizado"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/03_Polinomios_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la división de polinomios, la regla de Ruffini, la factorización y los productos notables (apartados 3 y 4) en 4º ESO B. Se comprobó que la división de polinomios, Ruffini, el teorema del resto y la factorización básica ya se cubrieron en 3º de ESO (tema 6), y que $(a+b)^2$ y $(a-b)^2$ ya se cubrieron en 2º y 3º de ESO, por lo que este apunte va más allá: factorización de polinomios de grado 4 con varios pasos de Ruffini, y potencias de binomio de grado 3 (presente en la fuente) y de grado 4 (no desarrollado en la fuente, que solo llega al cubo; el grado 4 es elaboración propia usando el patrón del triángulo de Tartaglia). Las fracciones algebraicas (simplificación y suma/resta con denominador factorizado) sí están en la fuente (apartado 3.3) y se retoman con ejemplos propios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Factorizar completamente un polinomio de grado 3 o 4 combinando factor común, identidades notables y la regla de Ruffini"
+    actividades: "Apartado 1 (Factorización completa), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular la potencia de un binomio de grado 3 o 4 usando el triángulo de Tartaglia"
+    actividades: "Apartado 2 (Potencias de un binomio), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Simplificar fracciones algebraicas y sumarlas o restarlas hallando el denominador común factorizado"
+    actividades: "Apartado 3 (Fracciones algebraicas), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+dua:
+  representacion: "El apartado 2 construye el triángulo de Tartaglia fila a fila, en vez de dar la fórmula general de golpe, para que el patrón se descubra antes de aplicarlo."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El polinomio de grado 4 del apartado 1 se reutiliza conceptualmente en los ejercicios, reduciendo la carga de tener que asimilar un polinomio distinto en cada actividad."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 7 |
+| **Se da por sabido** | División de polinomios, Ruffini, teorema del resto, factorización básica (tema 6, 3º ESO); $(a+b)^2$ y $(a-b)^2$ (2º y 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Factorizar** completamente un polinomio de grado 3 o 4.
+2. **Calcular** potencias de un binomio de grado 3 y 4.
+3. **Simplificar y operar** con fracciones algebraicas.
+
+## ¿Qué necesitas recordar?
+
+1. Factoriza $x^2-5x+6$ (tema 6, 3º ESO).
+2. Calcula $(x+3)^2$ usando la igualdad notable.
+3. Calcula el resto de dividir $P(x)=x^3-2x+1$ entre $x-1$, evaluando $P(1)$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x^2-5x+6=(x-2)(x-3)$.
+2. $(x+3)^2=x^2+6x+9$.
+3. $P(1)=1-2+1=0$: el resto es $0$, así que $x=1$ es raíz.
+
+Este tema combina esas tres ideas: factorizar con Ruffini, elevar un
+binomio a una potencia mayor que dos, y operar con fracciones cuyo
+numerador y denominador son polinomios.
+:::
+
+## Ir más allá del grado dos
+
+Ya sabes factorizar polinomios de grado 2 y elevar un binomio al
+cuadrado. Este tema va un paso más allá: factorizar polinomios de grado
+3 y 4 (que a veces necesitan varios pasos de Ruffini), elevar un binomio
+al cubo o a la cuarta potencia, y simplificar y operar con fracciones
+cuyo numerador y denominador son polinomios.
+
+## 1. Factorización completa
+
+::: {.callout-note title="Vocabulario"}
+Factorizar **completamente** un polinomio significa descomponerlo en
+factores que ya no se pueden dividir más: factor común, identidades
+notables, y factores obtenidos con la regla de Ruffini.
+:::
+
+### Ejemplo resuelto
+
+*Factoriza completamente $x^4+x^3-7x^2-x+6$.*
+
+Pruebo $x=1$: $1+1-7-1+6=0$. Es raíz. Ruffini con $a=1$:
+
+$$
+\begin{array}{c|ccccc}
+ & 1 & 1 & -7 & -1 & 6 \\
+1 & & 1 & 2 & -5 & -6 \\
+\hline
+ & 1 & 2 & -5 & -6 & 0
+\end{array}
+$$
+
+Cociente: $x^3+2x^2-5x-6$. Pruebo $x=-1$: $-1+2+5-6=0$. Es raíz. Ruffini
+con $a=-1$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & 2 & -5 & -6 \\
+-1 & & -1 & -1 & 6 \\
+\hline
+ & 1 & 1 & -6 & 0
+\end{array}
+$$
+
+Cociente: $x^2+x-6=(x+3)(x-2)$. Factorización completa:
+
+$$x^4+x^3-7x^2-x+6 = (x-1)(x+1)(x+3)(x-2)$$
+
+::: {.callout-tip title="Recuerda"}
+Un polinomio de grado $n$ tiene, como mucho, $n$ raíces. Si encuentras
+$n$ factores de grado 1, ya has terminado: no hace falta seguir
+probando más valores.
+:::
+
+### Ejercicios
+
+1. ● Comprueba que $x=2$ es raíz de $x^3-3x^2-4x+12$, evaluando el polinomio en $x=2$.
+2. ● Factoriza $x^3-3x^2-4x+12$ (usa Ruffini con $x=2$ y factoriza el resto).
+3. ●● Factoriza completamente $x^4-5x^2+4$ (saca provecho de que es una ecuación bicuadrada: llama $z=x^2$).
+4. ●●● Factoriza completamente $x^4-2x^3-13x^2+14x+24$ (prueba con $x=-1$ primero).
+
+### Ejemplo a medias
+
+*Factoriza $x^3+2x^2-x-2$.*
+
+Pruebo $x=1$: $1+2-1-2=0$. Es raíz. Ruffini con $a=1$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & 2 & -1 & -2 \\
+1 & & 1 & 3 & 2 \\
+\hline
+ & 1 & 3 & \underline{\phantom{2}} & 0
+\end{array}
+$$
+
+Cociente: $x^2+3x+2=(x+1)(x+\underline{\phantom{2}})$. Factorización
+completa: $x^3+2x^2-x-2=(x-1)(x+1)(x+\underline{\phantom{2}})$.
+
+## 2. Potencias de un binomio
+
+::: {.callout-note title="Vocabulario"}
+El **triángulo de Tartaglia** (o de Pascal) da los coeficientes del
+desarrollo de $(a+b)^n$. Cada fila empieza y termina en 1, y cada número
+interior es la suma de los dos que tiene encima:
+
+$$
+\begin{array}{ccccccccc}
+n=0: & & & & 1 & & & & \\
+n=1: & & & 1 & & 1 & & & \\
+n=2: & & 1 & & 2 & & 1 & & \\
+n=3: & 1 & & 3 & & 3 & & 1 & \\
+n=4: 1 & & 4 & & 6 & & 4 & & 1
+\end{array}
+$$
+:::
+
+### Ejemplo resuelto
+
+*Calcula $(x+2)^3$ y $(x-1)^4$.*
+
+La fila $n=3$ es $1,3,3,1$, y el grado de cada monomio baja de 3 a 0
+mientras el de $b$ sube de 0 a 3:
+
+$$(x+2)^3 = x^3+3x^2(2)+3x(2)^2+2^3 = x^3+6x^2+12x+8$$
+
+La fila $n=4$ es $1,4,6,4,1$. Como es $(x-1)^4$, los signos alternan:
+
+$$(x-1)^4 = x^4-4x^3(1)+6x^2(1)^2-4x(1)^3+1^4 = x^4-4x^3+6x^2-4x+1$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar los términos intermedios y escribir $(x+2)^3=x^3+2^3$. Hay que
+usar **todos** los coeficientes de la fila del triángulo de Tartaglia,
+no solo los extremos.
+:::
+
+### Ejercicios
+
+1. ● Calcula $(x+1)^3$.
+2. ● Calcula $(x-2)^3$.
+3. ●● Calcula $(x+3)^4$ (usa la fila $1,4,6,4,1$).
+4. ●●● Explica cómo se obtiene cada fila del triángulo de Tartaglia a partir de la anterior, y escribe la fila correspondiente a $(a+b)^5$.
+
+## 3. Fracciones algebraicas
+
+::: {.callout-note title="Vocabulario"}
+Para simplificar una **fracción algebraica**, se factorizan numerador y
+denominador y se cancelan los factores comunes. Para sumar o restar, se
+busca el denominador común **ya factorizado**.
+:::
+
+### Ejemplo resuelto
+
+*Simplifica $\dfrac{x^2-9}{x^2+5x+6}$. Después, calcula $\dfrac{1}{x+2}+\dfrac{1}{x-2}$.*
+
+Factorizo: $x^2-9=(x-3)(x+3)$ y $x^2+5x+6=(x+2)(x+3)$.
+
+$$\frac{x^2-9}{x^2+5x+6} = \frac{(x-3)(x+3)}{(x+2)(x+3)} = \frac{x-3}{x+2} \quad(x\neq-3)$$
+
+Para la suma, el denominador común es $(x+2)(x-2)$:
+
+$$\frac{1}{x+2}+\frac{1}{x-2} = \frac{(x-2)+(x+2)}{(x+2)(x-2)} = \frac{2x}{x^2-4}$$
+
+### Ejercicios
+
+1. ● Simplifica $\dfrac{x^2-4}{x^2-x-6}$.
+2. ● Simplifica $\dfrac{x^2-25}{x+5}$.
+3. ●● Suma $\dfrac{2}{x-1}+\dfrac{3}{x+1}$.
+4. ●●● Resta $\dfrac{x}{x^2-1}-\dfrac{1}{x-1}$ (factoriza primero el primer denominador).
+
+## Resumen visual
+
+**Factorización completa**: factor común → identidad notable → Ruffini repetido, hasta llegar a factores de grado 1 o 2 sin más raíces reales.
+
+**Potencias de binomio**: fila $n$ del triángulo de Tartaglia → coeficientes; el grado de $a$ baja mientras el de $b$ sube; signos alternos si es una resta.
+
+**Fracciones algebraicas**: factorizar numerador y denominador → simplificar factores comunes → para sumar/restar, denominador común factorizado.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Factorizar completamente un polinomio combina factor común, identidades notables y Ruffini repetido.
+2. Un polinomio de grado $n$ tiene, como mucho, $n$ raíces reales distintas.
+3. El triángulo de Tartaglia da los coeficientes de $(a+b)^n$; con una resta, los signos alternan.
+4. Para simplificar una fracción algebraica, se factorizan numerador y denominador y se cancelan factores comunes.
+5. Para sumar o restar fracciones algebraicas, el denominador común se construye a partir de los factores, no multiplicando sin factorizar.
+:::
+
+## Autoevaluación
+
+1. Comprueba que $x=-2$ es raíz de $x^3+x^2-4x-4$, evaluando el polinomio en $x=-2$.
+2. Factoriza completamente $x^3+x^2-4x-4$.
+3. Factoriza completamente la ecuación bicuadrada $x^4-13x^2+36$ (llama $z=x^2$).
+4. Calcula $(x+4)^3$.
+5. Calcula $(x-3)^4$.
+6. Simplifica $\dfrac{x^2-16}{x^2+2x-8}$.
+7. Resta $\dfrac{3}{x+3}-\dfrac{2}{x-3}$.
+8. **Verdadero o falso, justificando:** «$(x+2)^3=x^3+2^3$».
+9. **Encuentra el error.** Un alumno simplifica $\dfrac{x^2-4}{x-2}$ tachando directamente el $x^2$ con el $x$ y el $4$ con el $2$, sin factorizar, y obtiene $x-2$. ¿Qué falla en su procedimiento (aunque, por casualidad, el resultado final sea el correcto)?
+10. Explica con tus palabras por qué hay que factorizar el numerador y el denominador de una fracción algebraica antes de intentar simplificarla.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $(-2)^3+(-2)^2-4(-2)-4=-8+4+8-4=0$. ✓ Es raíz.
+
+2. Ruffini con $a=-2$: cociente $x^2-x-2=(x-2)(x+1)$. Factorización completa: $(x+2)(x-2)(x+1)$.
+
+3. $z^2-13z+36=0 \Rightarrow z=9$ o $z=4$. Como $z=x^2$: $x=\pm3$, $x=\pm2$. Factorización: $(x-3)(x+3)(x-2)(x+2)$.
+
+4. $(x+4)^3=x^3+3x^2(4)+3x(4)^2+4^3=x^3+12x^2+48x+64$.
+
+5. $(x-3)^4=x^4-4x^3(3)+6x^2(3)^2-4x(3)^3+3^4=x^4-12x^3+54x^2-108x+81$.
+
+6. $x^2-16=(x-4)(x+4)$; $x^2+2x-8=(x+4)(x-2)$. Simplificado: $\dfrac{x-4}{x-2}$.
+
+7. Denominador común $(x+3)(x-3)$: $\dfrac{3(x-3)-2(x+3)}{(x+3)(x-3)}=\dfrac{3x-9-2x-6}{x^2-9}=\dfrac{x-15}{x^2-9}$.
+
+8. **Falso.** Faltan los términos intermedios: $(x+2)^3=x^3+6x^2+12x+8$.
+
+9. Le falta factorizar antes de simplificar: $x^2-4=(x-2)(x+2)$, y solo entonces se puede cancelar el factor $(x-2)$ común con el denominador, obteniendo $x+2$ (no $x-2$). "Tachar" términos sueltos sin factorizar no es una operación válida, aunque en algún caso aislado el resultado final coincida por casualidad (de hecho, aquí ni siquiera coincide: el resultado correcto es $x+2$, no $x-2$).
+
+10. Porque solo se pueden cancelar **factores** comunes completos, no términos sueltos. Factorizar transforma la suma/resta en un producto, y solo en esa forma es válido simplificar dividiendo numerador y denominador por el mismo factor.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Factorizar completamente un polinomio | | | |
+| Calcular potencias de un binomio | | | |
+| Simplificar y operar con fracciones algebraicas | | | |
+:::
+
+## Para ampliar
+
+- **Polinomios y triángulo de Tartaglia — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra CAS Calculadora** — Para factorizar polinomios y comprobar potencias de binomios simbólicamente. <https://www.geogebra.org/cas>

@@ -1,0 +1,81 @@
+---
+title: "Cuaderno de ejercicios — Herencia del sexo, codominancia y alelismo múltiple"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/06-herencia-sexo-codominancia-alelismo.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/06-herencia-sexo-codominancia-alelismo-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.4"
+    texto: "Elaborar hipótesis de manera científica y ser capaz de contrastarlas a través de la experimentación, observación o argumentación."
+  - codigo: "3.4"
+    texto: "Interpretar y analizar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas y obteniendo conclusiones razonadas y fundamentadas o valorar la imposibilidad de hacerlo."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+casos de herencia ligada al sexo, codominancia y grupos sanguíneos usan
+especies, familias y cifras distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el procedimiento. Las soluciones
+desarrolladas, con el cuadro de Punnett cuando corresponde, están en un
+fichero aparte: `06-herencia-sexo-codominancia-alelismo-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Cómo se hereda el sexo
+
+1. ● ¿Cuántos cromosomas sexuales y cuántos autosomas tiene una célula humana normal?
+2. ● En la especie humana, ¿qué gameto determina el sexo del hijo: el óvulo o el espermatozoide?
+3. ●● Una pareja tiene tres hijos varones seguidos. Explica por qué eso no aumenta la probabilidad de que el cuarto hijo sea niña.
+4. ●● Describe el cuadro de Punnett de la determinación del sexo humano e indica qué proporción de niños y niñas se espera en una población grande.
+5. ●●● En las mariposas, a diferencia de la especie humana, es la hembra quien tiene dos cromosomas sexuales distintos (ZW) y el macho quien tiene los dos iguales (ZZ). Explica quién determina el sexo de la descendencia en esta especie y por qué es justo lo contrario de lo que ocurre en humanos.
+6. ●●● Investiga o razona cómo se determina el sexo en las gallinas, donde el sistema también es ZW, y compáralo con el sistema XY humano que acabas de repasar.
+
+## 2. Genes que viajan en el cromosoma X
+
+7. ● ¿Por qué un macho no puede ser «portador sin manifestar» de un carácter recesivo ligado al cromosoma X?
+8. ● En una especie ficticia de escarabajo llamado «escarabajo joya», el color intenso de los élitros (dominante, ligado al X, alelo X^E^) domina sobre el color pálido (recesivo, X^e^). Escribe los cinco genotipos posibles para este carácter, indicando el sexo y el fenotipo de cada uno.
+9. ●● Una hembra de escarabajo joya de élitros intensos, cuyo padre tenía los élitros pálidos, tiene descendencia con un macho de élitros pálidos. Deduce el genotipo de la madre y calcula la descendencia esperada.
+10. ●● En una especie ficticia de pez, la ausencia de aleta dorsal es un carácter recesivo ligado al X. Un macho sin aleta dorsal tiene hijas con una hembra homocigota de aleta normal. ¿Alguna de las hijas carecerá de aleta dorsal? ¿Y serán portadoras?
+11. ●●● En una familia de escarabajos joya, un macho tiene los élitros pálidos, pero ninguno de sus padres los tenía. Explica cómo es esto posible y qué tuvo que ocurrir en la generación de los abuelos maternos.
+12. ●●● Un criador de estos escarabajos afirma que, como el carácter de élitros pálidos es recesivo, «debería ser igual de frecuente en machos que en hembras». Rebate esa afirmación con lo aprendido sobre la herencia ligada al cromosoma X.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: recuerda cómo se construye el cuadro de Punnett de la determinación del sexo. La misma mecánica, con una fila o columna más, es la que vas a usar en el resto de este apartado.
+:::
+
+## 3. Cuando ningún alelo manda del todo
+
+13. ● ¿Qué diferencia hay entre dominancia incompleta y codominancia?
+14. ● En una flor ficticia llamada «estelaria», el alelo rojo (R) y el alelo blanco (B) muestran dominancia incompleta. ¿Qué color tendrá una flor de genotipo RB?
+15. ●● Se cruza una estelaria de flor roja (RR) con una de flor rosa (RB). Calcula la proporción esperada de la descendencia.
+16. ●● Propón un ejemplo propio (animal o planta, real o inventado) de dominancia incompleta o de codominancia, distinto de los que aparecen en este apartado y en el resto de este cuaderno, y explica por qué encaja en uno u otro grupo.
+17. ●●● Un ganadero cruza dos cabras de una raza con codominancia para el color del pelaje (negro, blanco y «jaspeado», mezcla de pelos negros y blancos en manchas diferenciadas) y ambas son jaspeadas. Predice la proporción de cabritos de cada color y explica en qué cambiaría el resultado si el carácter fuera de dominancia incompleta en vez de codominancia.
+18. ●●● En la misma raza de cabras, un ganadero cruza una cabra negra homocigota con una blanca homocigota y obtiene una F1 totalmente jaspeada. Cruza después la F1 entre sí. Calcula la proporción fenotípica esperada en la F2 y compárala con la que obtendría si, en cambio, el carácter fuera de dominancia incompleta y el heterocigoto diera un color gris uniforme.
+
+## 4. Más de dos alelos: los grupos sanguíneos
+
+19. ● Argumenta por qué el grupo sanguíneo 0 corresponde a un único genotipo posible, mientras que los grupos A y B admiten cada uno dos genotipos distintos.
+20. ● Explica con tus palabras qué significa que un gen presente «alelismo múltiple», usando como ejemplo el sistema AB0.
+21. ●● Una mujer de grupo A (genotipo desconocido) y un hombre de grupo 0 van a tener un hijo. ¿Qué grupos sanguíneos son posibles en la descendencia? ¿Cuáles son imposibles?
+22. ●● En una clínica, un bebé de grupo 0 tiene una madre de grupo AB. Analiza si esto es genéticamente compatible o si hay que sospechar algún error, razonando con los alelos que puede aportar cada progenitor.
+23. ●●● En un litigio de paternidad, el niño es de grupo AB, la madre es de grupo B y hay dos candidatos a padre: uno de grupo 0 y otro de grupo A. ¿Cuál de los dos puede ser el padre biológico según la genética? Razónalo.
+24. ●●● Una maternidad confunde por error las pulseras de dos recién nacidos de la misma sala. El bebé X tiene padres de grupos AB y 0; el bebé Y tiene padres de grupos A y A. Si uno de los dos bebés es de grupo B, ¿a qué familia pertenece con seguridad? Razona tu respuesta con los genotipos posibles de cada pareja.
+
+## 5. Leer un árbol genealógico
+
+25. ● En un árbol genealógico, ¿qué indican las líneas verticales que bajan desde una pareja hacia sus descendientes?
+26. ● Si dos personas capaces de percibir el sabor amargo de la PTC (carácter dominante, T) tienen un hijo incapaz de percibirlo (recesivo, t), ¿qué se puede afirmar con seguridad sobre el genotipo de ambos padres?
+27. ●● En una familia, la incapacidad de percibir el amargor de la PTC es un carácter recesivo autosómico. Un hombre catador y una mujer catadora tienen una hija no catadora. Esa hija, ya adulta, tiene un hijo con un hombre no catador, y ese hijo también resulta no catador. Deduce el genotipo de todas las personas mencionadas.
+28. ●● En el árbol genealógico anterior, si en cambio el hijo de la hija hubiera resultado catador, ¿qué te diría eso sobre los datos de partida? Razónalo.
+29. ●●● En un árbol genealógico de tres generaciones, un hombre catador y una mujer catadora (generación I) tienen una hija no catadora (generación II), lo que confirma que ambos progenitores eran heterocigotos Tt. Esa hija (genotipo tt) tiene, en la generación III, dos hijos catadores con un hombre catador. Explica qué se puede deducir, y qué no se puede deducir con total certeza, sobre el genotipo del padre de esos dos nietos.
+30. ●●● Describe un árbol genealógico de tres generaciones para un carácter recesivo autosómico distinto de la PTC (puedes inventarlo), en el que se ilustre el caso de dos progenitores portadores no afectados con un hijo afectado, y al menos un nieto también afectado a través de una hija portadora. Explica cómo se deduce el genotipo de cada persona mencionada.
+
+## Reto final
+
+31. ●●● Une lo aprendido en los apartados 2 y 4: en una especie de ave, el color del plumaje sigue un sistema de alelismo múltiple con tres alelos (P^1^, P^2^ y p) situados en un cromosoma sexual (no autosómico). Explica qué diferencia añadiría, respecto al sistema AB0 humano, el hecho de que el gen esté en un cromosoma sexual en vez de en un autosoma, pensando en cómo afectaría de forma distinta a machos y hembras.
+32. ●●● Un veterinario recibe tres gatos de una misma camada: uno de pelaje jaspeado (codominancia entre negro y blanco), uno negro y uno blanco. Sabiendo que este carácter es autosómico y no ligado al sexo, deduce el genotipo más probable de los dos progenitores y dibuja el cuadro de Punnett que lo confirme.

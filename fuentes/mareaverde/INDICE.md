@@ -1,0 +1,419 @@
+# Apuntes Marea Verde — índice del espejo local
+
+Material de [Apuntes Marea Verde](https://www.apuntesmareaverde.org.es/), con licencia **CC BY-NC-SA 3.0**.
+
+397 ficheros, 0.49 GB.
+
+| Asignatura | Ficheros | Tamaño |
+|---|---:|---:|
+| Biologia y Geologia (`cn`) | 73 | 98 MB |
+| Fisica y Quimica (`fyq`) | 5 | 2 MB |
+| Matematicas (`mat`) | 319 | 405 MB |
+
+## Detalle por asignatura
+
+### Biologia y Geologia (`cn`)
+
+- `cn/AccesoBG.htm`
+- `cn/AccesoBG_Cabecera_01.htm`
+- `cn/Acceso_wiki_01.htm`
+- `cn/Contenidos_Min_01.htm`
+- `cn/Index_Cabecera_01.htm`
+- `cn/Index_Portada_01.htm`
+- `cn/Nosotros.htm`
+- `cn/Sobre_imag_01.htm`
+- `cn/Temario_01.htm`
+- `cn/Temario_02_nombres.htm`
+- `cn/Temas_1/1_Tema_01_Universo.pdf`
+- `cn/Temas_1/1_Tema_01_Universo_Imagenes_1.png`
+- `cn/Temas_1/1_Tema_01_Universo_Imagenes_2.png`
+- `cn/Temas_1/1_Tema_01_Universo_TXT.pdf`
+- `cn/Temas_1/1_Tema_02_La_materia.pdf`
+- `cn/Temas_1/1_Tema_02_La_materia_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_02_La_materia_TXT.pdf`
+- `cn/Temas_1/1_Tema_03_La_atmosfera.pdf`
+- `cn/Temas_1/1_Tema_03_La_atmosfera_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_03_La_atmosfera_TXT.pdf`
+- `cn/Temas_1/1_Tema_04_La_hidrosfera.pdf`
+- `cn/Temas_1/1_Tema_04_La_hidrosfera_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_04_La_hidrosfera_TXT.pdf`
+- `cn/Temas_1/1_Tema_05_La_geosfera.pdf`
+- `cn/Temas_1/1_Tema_05_La_geosfera_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_05_La_geosfera_TXT.pdf`
+- `cn/Temas_1/1_Tema_06_Los_SSVV_diversidad.pdf`
+- `cn/Temas_1/1_Tema_06_Los_SSVV_diversidadTXT.pdf`
+- `cn/Temas_1/1_Tema_06_Los_SSVV_diversidad_Imagenes_1.jpg`
+- `cn/Temas_1/1_Tema_06_Los_SSVV_diversidad_Imagenes_2.jpg`
+- `cn/Temas_1/1_Tema_06_Los_SSVV_diversidad_Imagenes_3.jpg`
+- `cn/Temas_1/1_Tema_06_Los_SSVV_diversidad_TXT.pdf`
+- `cn/Temas_1/1_Tema_07_Clasificacion_SSVV.pdf`
+- `cn/Temas_1/1_Tema_07_Clasificacion_SSVV_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_07_Clasificacion_SSVV_TXT.pdf`
+- `cn/Temas_1/1_Tema_08_Reino_plantas.pdf`
+- `cn/Temas_1/1_Tema_08_Reino_plantas_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_08_Reino_plantas_TXT.pdf`
+- `cn/Temas_1/1_Tema_09_Invertebrados.pdf`
+- `cn/Temas_1/1_Tema_09_Invertebrados_Imagenes.pdf`
+- `cn/Temas_1/1_Tema_09_Invertebrados_TXT.pdf`
+- `cn/Temas_1/1_Tema_10_Vertebrados.pdf`
+- `cn/Temas_1/1_Tema_10_Vertebrados_Imagenes_1.jpg`
+- `cn/Temas_1/1_Tema_10_Vertebrados_Imagenes_2.jpg`
+- `cn/Temas_1/1_Tema_10_Vertebrados_Imagenes_3.jpg`
+- `cn/Temas_1/1_Tema_10_Vertebrados_TXT.pdf`
+- `cn/Temas_2/Imges_T1.rar`
+- `cn/Temas_2/Imges_T2.rar`
+- `cn/Temas_2/Imges_T3.rar`
+- `cn/Temas_2/Imges_T4.rar`
+- `cn/Temas_2/T10_2ESO_Sonido_Luz_Imagenes_v2015.pdf`
+- `cn/Temas_2/T10_2ESO_Sonido_Luz_sin_v2015.pdf`
+- `cn/Temas_2/T10_2ESO_Sonido_Luz_v2015.pdf`
+- `cn/Temas_2/T1_2ESO_Func_Vitales.pdf`
+- `cn/Temas_2/T1_2ESO_Func_Vitales_sin.pdf`
+- `cn/Temas_2/T2_2ESO_Ecologia.pdf`
+- `cn/Temas_2/T2_2ESO_Ecologia_sin.pdf`
+- `cn/Temas_2/T3_2ESO_Biomas.pdf`
+- `cn/Temas_2/T3_2ESO_Biomas_sin.pdf`
+- `cn/Temas_2/T4_2ESO_E_Interna.pdf`
+- `cn/Temas_2/T4_2ESO_E_Interna_sin.pdf`
+- `cn/Temas_2/T5_2ESO_ANEXO_FORMULACION_vToreno_1.0.odt`
+- `cn/Temas_2/T5_2ESO_ANEXO_FORMULACION_vToreno_1.0.pdf`
+- `cn/Temas_2/T5_2ESO_Sistemas materiales_vToreno_2.0.odt`
+- `cn/Temas_2/T5_2ESO_Sistemas materiales_vToreno_2.0.pdf`
+- `cn/Temas_2/T6_2ESO_El_movimiento_v1.pdf`
+- `cn/Temas_2/T7_2ESO_Fuerzas_y_aplicaciones_v1.pdf`
+- `cn/Temas_2/T8_2ESO_Energia_v1.pdf`
+- `cn/Temas_2/T9_2ESO_Calor_Temperatura_Imagenes_v2016.pdf`
+- `cn/Temas_2/T9_2ESO_Calor_Temperatura_sin_v2016.pdf`
+- `cn/Temas_2/T9_2ESO_Calor_Temperatura_v2016.pdf`
+- `cn/Temas_2/fwdterma5.zip`
+- `cn/index.html`
+
+### Fisica y Quimica (`fyq`)
+
+- `fyq/2eso/AC_laboratorio.pdf`
+- `fyq/2eso/AC_laboratorio_v2.pdf`
+- `fyq/2eso/laboratorio.pdf`
+- `fyq/2eso/laboratorio_v2.pdf`
+- `fyq/index.html`
+
+### Matematicas (`mat`)
+
+- `mat/ESOLL.htm`
+- `mat/FormacionProfesional.htm`
+- `mat/LOMLOE/1 ESO Soluciones.pdf`
+- `mat/LOMLOE/1ESO/1 01 Resolucion problemas.pdf`
+- `mat/LOMLOE/1ESO/1 02 DIVISIBILIDAD.pdf`
+- `mat/LOMLOE/1ESO/1 03 Potencias.pdf`
+- `mat/LOMLOE/1ESO/1 04 Numeros enteros.pdf`
+- `mat/LOMLOE/1ESO/1 05 Fracciones.pdf`
+- `mat/LOMLOE/1ESO/1 06 Decimales.pdf`
+- `mat/LOMLOE/1ESO/1 07 Unidades medida.pdf`
+- `mat/LOMLOE/1ESO/1 08 FigurasPlanas.pdf`
+- `mat/LOMLOE/1ESO/1 09 Longitudes.pdf`
+- `mat/LOMLOE/1ESO/1 10 Proporciones.pdf`
+- `mat/LOMLOE/1ESO/1 11 algebra.pdf`
+- `mat/LOMLOE/1ESO/1 12 graficas.pdf`
+- `mat/LOMLOE/1ESO/1 13 Estadistica.pdf`
+- `mat/LOMLOE/1ESO/1 Primero ESO Soluciones.pdf`
+- `mat/LOMLOE/1ESO/1ESO.pdf`
+- `mat/LOMLOE/1ESO/CASIO 1ESO.pdf`
+- `mat/LOMLOE/1ESO/Ejercicios_Primero_ESO.pdf`
+- `mat/LOMLOE/1ESO/Material_Aula_12.pdf`
+- `mat/LOMLOE/1ESO/Murcia_1eso.pdf`
+- `mat/LOMLOE/1ESO/REVISTA12.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 1.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 10.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 11.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 12.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 13.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 2.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 3.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 4.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 5.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 6.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 7.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 8.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO capítulo 9.pdf`
+- `mat/LOMLOE/1ESO/Respuestas 1ESO.pdf`
+- `mat/LOMLOE/1ESOLL.htm`
+- `mat/LOMLOE/2 ESO Soluciones.pdf`
+- `mat/LOMLOE/2ESO/2 Segundo ESO Soluciones.pdf`
+- `mat/LOMLOE/2ESO/2ESO.pdf`
+- `mat/LOMLOE/2ESO/2_01_Problemas.pdf`
+- `mat/LOMLOE/2ESO/2_02_Numeros.pdf`
+- `mat/LOMLOE/2ESO/2_03_Potencias.pdf`
+- `mat/LOMLOE/2ESO/2_04_Divisibilidad.pdf`
+- `mat/LOMLOE/2ESO/2_05_Medida.pdf`
+- `mat/LOMLOE/2ESO/2_06_Longitudes.pdf`
+- `mat/LOMLOE/2ESO/2_07_Cuerpos.pdf`
+- `mat/LOMLOE/2ESO/2_08_Movimientos.pdf`
+- `mat/LOMLOE/2ESO/2_09_Proporciones.pdf`
+- `mat/LOMLOE/2ESO/2_10_algebra.pdf`
+- `mat/LOMLOE/2ESO/2_11_graficas.pdf`
+- `mat/LOMLOE/2ESO/2_12_Estadistica.pdf`
+- `mat/LOMLOE/2ESO/CASIO 2ESO.pdf`
+- `mat/LOMLOE/2ESO/EjerciciosSegundoESO.pdf`
+- `mat/LOMLOE/2ESO/Material Aula 1 2.pdf`
+- `mat/LOMLOE/2ESO/Murcia.pdf`
+- `mat/LOMLOE/2ESO/RESPUESTAS 2ESO.pdf`
+- `mat/LOMLOE/2ESO/REVISTA12.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 1 Problemas.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 10.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 11.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 12.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 2 Números.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 3 Potencias.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 4 Divisibilidad.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 5.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 6.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 7 Cuerpos.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 8 Movimientos.pdf`
+- `mat/LOMLOE/2ESO/Respuestas 2ESO capítulo 9.pdf`
+- `mat/LOMLOE/2ESOLL.htm`
+- `mat/LOMLOE/3 ESO Soluciones.pdf`
+- `mat/LOMLOE/3ESO/01 Racionales 3.pdf`
+- `mat/LOMLOE/3ESO/02 potencias 3.pdf`
+- `mat/LOMLOE/3ESO/03 Sucesiones 3.pdf`
+- `mat/LOMLOE/3ESO/04 Polinomios 3.pdf`
+- `mat/LOMLOE/3ESO/05 Ec 2 grado 3.pdf`
+- `mat/LOMLOE/3ESO/06 proporciones 3.pdf`
+- `mat/LOMLOE/3ESO/07 Educacion financiera 3.pdf`
+- `mat/LOMLOE/3ESO/08 Geometria en el plano 3.pdf`
+- `mat/LOMLOE/3ESO/08 Movimientos pagina web 3ESO.htm`
+- `mat/LOMLOE/3ESO/09 Movimientos 3.pdf`
+- `mat/LOMLOE/3ESO/10 geometria del espacio 3.pdf`
+- `mat/LOMLOE/3ESO/11 Funciones 3.pdf`
+- `mat/LOMLOE/3ESO/12 estadistica 3.pdf`
+- `mat/LOMLOE/3ESO/CASIO 3 ESO.pdf`
+- `mat/LOMLOE/3ESO/Chapter 1_Rational Numbers v01.pdf`
+- `mat/LOMLOE/3ESO/Ejercicios_3ESO.pdf`
+- `mat/LOMLOE/3ESO/Interes_compuesto.xlsx`
+- `mat/LOMLOE/3ESO/Materiales Aula 3.pdf`
+- `mat/LOMLOE/3ESO/Mosaico.pdf`
+- `mat/LOMLOE/3ESO/Mosaicosyfrisos.pdf`
+- `mat/LOMLOE/3ESO/Movimientosenelplano.pdf`
+- `mat/LOMLOE/3ESO/RESPUESTAS 3ESO 00 Portada.pdf`
+- `mat/LOMLOE/3ESO/RESPUESTAS 3ESO.pdf`
+- `mat/LOMLOE/3ESO/REVISTA3.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 1.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 10.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 11.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 12.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 2.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 3.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 4.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 5.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 7.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 8.pdf`
+- `mat/LOMLOE/3ESO/Respuestas 3ESO capítulo 9.pdf`
+- `mat/LOMLOE/3ESO/Sistemas y ecuaciones.xlsx`
+- `mat/LOMLOE/3ESO/Soluciones 3 ESO.pdf`
+- `mat/LOMLOE/3ESO/Tercero.pdf`
+- `mat/LOMLOE/3ESO/rejas.pdf`
+- `mat/LOMLOE/3ESOLL.htm`
+- `mat/LOMLOE/4A/01_Reales4A.pdf`
+- `mat/LOMLOE/4A/02_proporciones4A.pdf`
+- `mat/LOMLOE/4A/03_Polinomios4A.pdf`
+- `mat/LOMLOE/4A/04_Ec2grado4A.pdf`
+- `mat/LOMLOE/4A/05_geometria4A.pdf`
+- `mat/LOMLOE/4A/06_Funciones4A.pdf`
+- `mat/LOMLOE/4A/07_Derivadas4A.pdf`
+- `mat/LOMLOE/4A/08_Combinatoria4A.pdf`
+- `mat/LOMLOE/4A/09_Probabilidad4A.pdf`
+- `mat/LOMLOE/4A/CuartoA.pdf`
+- `mat/LOMLOE/4A/Ejer4A.pdf`
+- `mat/LOMLOE/4A/Interes_compuesto.xlsx`
+- `mat/LOMLOE/4A/Materiales Aula 4.pdf`
+- `mat/LOMLOE/4A/RESPUESTAS 4A.pdf`
+- `mat/LOMLOE/4A/REVISTA4.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A 0 Portada.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 01 Números reales.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 02 Proporcionalidad.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 03 Polinomios.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 04 Ecuaciones.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 05 Geometría.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 06 Funciones.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 07 Derivadas.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 08 Combinatoria.pdf`
+- `mat/LOMLOE/4A/Respuestas 4A capítulo 09 Estadística.pdf`
+- `mat/LOMLOE/4A/Sistemas y ecuaciones.xlsx`
+- `mat/LOMLOE/4A/Soluciones 4A ESO.pdf`
+- `mat/LOMLOE/4AESOLL.htm`
+- `mat/LOMLOE/4B/01_Reales_4B.pdf`
+- `mat/LOMLOE/4B/02_POTENCIAS_4B.pdf`
+- `mat/LOMLOE/4B/03_Polinomios_4B.pdf`
+- `mat/LOMLOE/4B/04_Ecuaciones_4B.pdf`
+- `mat/LOMLOE/4B/05_Inecuaciones_4B.pdf`
+- `mat/LOMLOE/4B/06_proporciones_4B.pdf`
+- `mat/LOMLOE/4B/07_Semejanza_4B.pdf`
+- `mat/LOMLOE/4B/08_Trigonometria.pdf`
+- `mat/LOMLOE/4B/09_geometria.pdf`
+- `mat/LOMLOE/4B/10_Funciones_4B.pdf`
+- `mat/LOMLOE/4B/11_funciones_lineales_cuadraticas.pdf`
+- `mat/LOMLOE/4B/12_Exponencial_4B.pdf`
+- `mat/LOMLOE/4B/13_Derivadas_4B.pdf`
+- `mat/LOMLOE/4B/14_Estadistica_4B.pdf`
+- `mat/LOMLOE/4B/15_Combinatoria_4B.pdf`
+- `mat/LOMLOE/4B/16_Probabilidad_4B.pdf`
+- `mat/LOMLOE/4B/4 ESO Calculadora.pdf`
+- `mat/LOMLOE/4B/CuartoB.pdf`
+- `mat/LOMLOE/4B/Ejerc4B.pdf`
+- `mat/LOMLOE/4B/Interes_compuesto.xlsx`
+- `mat/LOMLOE/4B/Materiales Aula 4.pdf`
+- `mat/LOMLOE/4B/RESPUESTAS 4B.pdf`
+- `mat/LOMLOE/4B/REVISTA4.pdf`
+- `mat/LOMLOE/4B/Respuestas 4B 0 Portada.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 1 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 10 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 11 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 12 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 13 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 14 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 15 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 16 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 2 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 3 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 4 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 5 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 6 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 7 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 8 4B.pdf`
+- `mat/LOMLOE/4B/Respuestas Tema 9 4B.pdf`
+- `mat/LOMLOE/4B/Sistemas y ecuaciones.xlsx`
+- `mat/LOMLOE/4B/Soluciones 4B ESO.pdf`
+- `mat/LOMLOE/4BESOLL.htm`
+- `mat/LOMLOE/ERRATA.htm`
+- `mat/LOMLOE/ESOLL.htm`
+- `mat/LOMLOE/LOMLOE.html`
+- `mat/LOMLOE/OtrosNiveles.htm`
+- `mat/LOMLOE/PersonasAdultas.htm`
+- `mat/OtrosNiveles.htm`
+- `mat/PersonasAdultas.htm`
+- `mat/Selectividad.htm`
+- `mat/ej_interactivos.html`
+- `mat/ej_interactivos/algebra/algebra_m1.html`
+- `mat/ej_interactivos/algebra/algebra_m2.html`
+- `mat/ej_interactivos/algebra/algebra_m3.html`
+- `mat/ej_interactivos/algebra/algebra_m4.html`
+- `mat/ej_interactivos/algebra/algebra_m5.html`
+- `mat/ej_interactivos/algebra/algebra_m6.html`
+- `mat/ej_interactivos/algebra/algebra_m6_h.html`
+- `mat/ej_interactivos/algebra/algebra_m6_hv2.html`
+- `mat/ej_interactivos/algebra/algebra_m7.html`
+- `mat/ej_interactivos/algebra/algebra_m8.html`
+- `mat/ej_interactivos/algebra/algebra_molde.html`
+- `mat/ej_interactivos/algebra/algebra_molde_v2.html`
+- `mat/ej_interactivos/algebra/algebra_molde_v3.html`
+- `mat/ej_interactivos/algebra/algebra_n1-6.html`
+- `mat/ej_interactivos/algebra/algebra_n1-6_v2.html`
+- `mat/ej_interactivos/algebra/algebra_n1.html`
+- `mat/ej_interactivos/algebra/algebra_n2.html`
+- `mat/ej_interactivos/algebra/algebra_n3.html`
+- `mat/ej_interactivos/algebra/algebra_n4.html`
+- `mat/ej_interactivos/algebra/algebra_n5.html`
+- `mat/ej_interactivos/algebra/algebra_n6.html`
+- `mat/ej_interactivos/aproximar/aprox1.html`
+- `mat/ej_interactivos/calculo/calculadora1.html`
+- `mat/ej_interactivos/calculo/calculadora1_ko.html`
+- `mat/ej_interactivos/calculo/calculadora2.html`
+- `mat/ej_interactivos/calculo/calculo_mental_.html`
+- `mat/ej_interactivos/calculo/calculo_mental_1.html`
+- `mat/ej_interactivos/calculo/calculo_mental_2.html`
+- `mat/ej_interactivos/calculo/calculo_mental_3.html`
+- `mat/ej_interactivos/calculo/calculo_mental_4.html`
+- `mat/ej_interactivos/calculo/calculo_mental_5.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/multiplicaciones.zip`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla2.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla3.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla4.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla5.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla6.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla7.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla8.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/tabla9.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/unacifrapordos.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/unacifrapordos_signo.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/unacifraporuna.html`
+- `mat/ej_interactivos/calculo/multiplicaciones/unacifraporuna_signo.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas1.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas2.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas3.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas4.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas5.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas5_mt.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas6.html`
+- `mat/ej_interactivos/calculo/sumasyrestas/sumasyrestas_progresivo.html`
+- `mat/ej_interactivos/divisibilidad/comprobar_descomposicion.html`
+- `mat/ej_interactivos/divisibilidad/descomposicion1.html`
+- `mat/ej_interactivos/divisibilidad/descomposicion2.html`
+- `mat/ej_interactivos/divisibilidad/descomposicion2_.html`
+- `mat/ej_interactivos/divisibilidad/descomposicion3.html`
+- `mat/ej_interactivos/divisibilidad/descomposicion3ko.html`
+- `mat/ej_interactivos/divisibilidad/descomposicionKo.html`
+- `mat/ej_interactivos/divisibilidad/descomposicion_. html`
+- `mat/ej_interactivos/divisibilidad/div_1.html`
+- `mat/ej_interactivos/divisibilidad/div_2.html`
+- `mat/ej_interactivos/divisibilidad/div_sucesivas1.html`
+- `mat/ej_interactivos/divisibilidad/div_sucesivas2.html`
+- `mat/ej_interactivos/divisibilidad/mcd1.html`
+- `mat/ej_interactivos/divisibilidad/mcd2.html`
+- `mat/ej_interactivos/divisibilidad/mcm.html`
+- `mat/ej_interactivos/divisibilidad/mcm1.html`
+- `mat/ej_interactivos/divisibilidad/mcm2.html`
+- `mat/ej_interactivos/ej_interactivos.html`
+- `mat/ej_interactivos/fracciones/dividir1.html`
+- `mat/ej_interactivos/fracciones/escribir_fracciones1.html`
+- `mat/ej_interactivos/fracciones/escribir_fracciones2.html`
+- `mat/ej_interactivos/fracciones/escribir_fracciones3.html`
+- `mat/ej_interactivos/fracciones/fracciones.html`
+- `mat/ej_interactivos/fracciones/fracciones2.html`
+- `mat/ej_interactivos/fracciones/interpetar_fracciones1.html`
+- `mat/ej_interactivos/fracciones/interpetar_fracciones2.html`
+- `mat/ej_interactivos/fracciones/interpetar_fracciones3.html`
+- `mat/ej_interactivos/fracciones/interpetar_fracciones4.html`
+- `mat/ej_interactivos/fracciones/multiplicar1.html`
+- `mat/ej_interactivos/fracciones/nombrar_fracciones1.html`
+- `mat/ej_interactivos/fracciones/restar1.html`
+- `mat/ej_interactivos/fracciones/restar2.html`
+- `mat/ej_interactivos/fracciones/restar3.html`
+- `mat/ej_interactivos/fracciones/simplificar_0.html`
+- `mat/ej_interactivos/fracciones/simplificar_fracciones_1.html`
+- `mat/ej_interactivos/fracciones/simplificar_fracciones_2.html`
+- `mat/ej_interactivos/fracciones/simplificar_fracciones_3.html`
+- `mat/ej_interactivos/fracciones/sumar1.html`
+- `mat/ej_interactivos/fracciones/sumar2.html`
+- `mat/ej_interactivos/fracciones/sumar3.html`
+- `mat/ej_interactivos/numeros/numerales.html`
+- `mat/ej_interactivos/numeros/ordinales.html`
+- `mat/ej_interactivos/potencias/potencias1.html`
+- `mat/ej_interactivos/potencias/potencias2.html`
+- `mat/ej_interactivos/potencias/potencias3.html`
+- `mat/ej_interactivos/potencias/potencias4.html`
+- `mat/ej_interactivos/potencias/potencias5.html`
+- `mat/ej_interactivos/potencias/potencias_.html`
+- `mat/ej_interactivos/proporcionalidad/index.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes1.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes2.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes3.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes4.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes5.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes6.html`
+- `mat/ej_interactivos/proporcionalidad/porcentajes7.html`
+- `mat/ej_interactivos/proporcionalidad/proporciones1.html`
+- `mat/ej_interactivos/proporcionalidad/proporciones2.html`
+- `mat/ej_interactivos/proporcionalidad/proporciones3.html`
+- `mat/ej_interactivos/proporcionalidad/proporciones4.html`
+- `mat/ej_interactivos/proporcionalidad/proporciones_.html`
+- `mat/ej_interactivos/representacion_grafica/tablas/tabla1.html`
+- `mat/ej_interactivos/representacion_grafica/tablas/tabla2.html`
+- `mat/ej_interactivos/representacion_grafica/tablas/tabla3.html`
+- `mat/ej_interactivos/s_metrico/smetrico1.html`
+- `mat/ej_interactivos/s_metrico/smetrico2.html`
+- `mat/ej_interactivos/s_metrico/smetrico3.html`
+- `mat/ej_interactivos/s_metrico/smetrico3_.html`
+- `mat/ej_interactivos/s_metrico/smetrico4.html`
+- `mat/ej_interactivos/s_metrico/smetrico4_.html`
+- `mat/ej_interactivos/s_metrico/smetrico5.html`
+- `mat/errata.htm`
+- `mat/geogebra.pdf`
+- `mat/index.html`

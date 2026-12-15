@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Movimientos en el plano"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/10-movimientos-en-el-plano.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/10-movimientos-en-el-plano-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "6.1"
+    texto: "Identificar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados sencillos."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`10-movimientos-en-el-plano-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Traslaciones
+
+1. ● Traslada el punto P(2,6) según el vector (5,-3).
+2. ● Traslada el punto Q(-3,7) según el vector (4,0).
+3. ●● Traslada el triángulo de vértices A(1,1), B(4,1) y C(1,5) según el vector (-2,3), y señala dónde queda cada vértice tras el desplazamiento.
+4. ●● Un punto R se traslada según el vector (-3,6) y llega a R'(2,-1). Reconstruye las coordenadas originales de R.
+
+## 2. Giros
+
+5. ● Gira el punto S(6,-2) 180° respecto al origen.
+6. ● Gira el punto T(-4,3) 90° en sentido antihorario respecto al origen.
+7. ●● Gira el punto U(5,-1) 90° en sentido horario respecto al origen (recuerda que equivale al giro de 270° antihorario).
+8. ●● Comprueba, con el punto V(-2,6), que dos giros seguidos de 90° antihorario producen el mismo resultado que un único giro de 180°.
+
+## 3. Simetría axial
+
+9. ● Refleja el punto W(7,-4) respecto al eje X.
+10. ● Refleja el punto X(-5,3) respecto al eje Y.
+11. ●● Refleja el punto Y(6,2) respecto a la recta $x=3$.
+12. ●● Un heptágono regular, ¿cuántos ejes de simetría tiene?
+
+## 4. Simetría central
+
+13. ● Halla el simétrico del punto Z(-3,8) respecto al origen.
+14. ● Halla el simétrico del punto M(7,1) respecto al punto O(3,4).
+15. ●● Halla el simétrico del punto N(-6,2) respecto al punto O(-1,5).
+16. ●● Aplica al punto K(8,-5) un giro de 180° respecto al origen y, por separado, halla también su simétrico central respecto al origen. ¿Coinciden ambos resultados?
+
+## 5. Ejes de simetría de figuras y cuerpos
+
+17. ● Un rectángulo que no es cuadrado, ¿cuántos ejes de simetría tiene?
+18. ● Un decágono regular, ¿cuántos ejes de simetría tiene?
+19. ●● Un eneágono regular tiene 9 lados. ¿Qué relación general esperarías entre el número de lados y el número de ejes en cualquier polígono regular?
+20. ●● Una elipse, ¿cuántos ejes de simetría tiene? Razona en qué se parece y en qué se diferencia de un círculo.
+21. ●●● Entre un cubo y un ortoedro que no sea cubo, ¿cuál tiene más planos de simetría? Piensa en los distintos tipos de planos que puede tener cada figura.
+
+## Reto final
+
+22. ●●● Une lo aprendido en los apartados 1 y 2: traslada el punto A(3,-1) según el vector (2,5) y, a partir del punto ya trasladado, aplica un giro de 90° en sentido antihorario respecto al origen. Da las coordenadas finales.
+23. ●●● Une lo aprendido en los apartados 3 y 4: refleja el punto B(4,3) respecto al eje Y y comprueba si el resultado coincide con el simétrico de B respecto al origen. Explica por qué coinciden o no.
+24. ●●● Une lo aprendido en los apartados 2 y 4: al punto C(5,-3) aplícale un giro de 180° respecto al origen y, aparte, calcula su simétrico central respecto al mismo origen. Comprueba si ambos resultados coinciden.
+25. ●●● Une lo aprendido en los apartados 1 y 3: traslada el punto D(-2,4) según el vector (6,-1) y, sobre el punto trasladado, aplica una reflexión respecto al eje X. Da las coordenadas del resultado final.

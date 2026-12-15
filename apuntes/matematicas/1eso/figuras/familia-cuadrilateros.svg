@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">La clasificación de los cuadriláteros, con el cuadrado como caso doble</title>
+  <desc id="desc">Un esquema en forma de árbol. Arriba, la casilla de los cuadriláteros, es decir, los polígonos de cuatro lados. De ella salen tres ramas según cuántos pares de lados paralelos tengan: los trapezoides, que no tienen ninguno; los trapecios, que tienen un par; y los paralelogramos, que tienen dos pares. De la casilla de los paralelogramos bajan a su vez dos ramas: el rectángulo, definido por tener los cuatro ángulos rectos, y el rombo, definido por tener los cuatro lados iguales. Y de esas dos casillas, de las dos a la vez, baja una sola: la del cuadrado. El cuadrado no es una figura independiente, sino la que cumple las dos condiciones al mismo tiempo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejefam" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#7b8794"/>
+  </marker>
+  <text x="360" y="32" class="tt" text-anchor="middle">Cuadriláteros</text>
+  <rect x="280" y="48" width="160" height="40" rx="6" class="caja"/>
+  <text x="360" y="74" class="et" text-anchor="middle">Cuatro lados</text>
+  <rect x="60" y="130" width="180" height="56" rx="6" class="caja"/>
+  <text x="150" y="154" class="et" text-anchor="middle">Trapezoides</text>
+  <text x="150" y="172" class="pq" text-anchor="middle">ningún lado paralelo</text>
+  <line x1="360" y1="92" x2="150" y2="126" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <rect x="270" y="130" width="180" height="56" rx="6" class="caja"/>
+  <text x="360" y="154" class="et" text-anchor="middle">Trapecios</text>
+  <text x="360" y="172" class="pq" text-anchor="middle">un par paralelo</text>
+  <line x1="360" y1="92" x2="360" y2="126" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <rect x="480" y="130" width="180" height="56" rx="6" class="caja"/>
+  <text x="570" y="154" class="et" text-anchor="middle">Paralelogramos</text>
+  <text x="570" y="172" class="pq" text-anchor="middle">dos pares paralelos</text>
+  <line x1="360" y1="92" x2="570" y2="126" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <rect x="400" y="224" width="130" height="44" rx="6" class="caja"/>
+  <text x="465" y="248" class="et" text-anchor="middle">Rectángulo</text>
+  <text x="465" y="266" class="pq" text-anchor="middle">4 ángulos rectos</text>
+  <rect x="560" y="224" width="130" height="44" rx="6" class="caja"/>
+  <text x="625" y="248" class="et" text-anchor="middle">Rombo</text>
+  <text x="625" y="266" class="pq" text-anchor="middle">4 lados iguales</text>
+  <line x1="560" y1="190" x2="465" y2="220" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <line x1="580" y1="190" x2="625" y2="220" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <rect x="465" y="288" width="160" height="40" rx="6" class="caja"/>
+  <text x="545" y="314" class="et" text-anchor="middle">Cuadrado</text>
+  <line x1="465" y1="276" x2="520" y2="284" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <line x1="625" y1="276" x2="570" y2="284" stroke="#7b8794" stroke-width="1.4" marker-end="url(#ejefam)"/>
+  <text x="50" y="250" class="pq" text-anchor="start">El cuadrado cuelga</text>
+  <text x="50" y="267" class="pq" text-anchor="start">de los dos: es</text>
+  <text x="50" y="284" class="pq" text-anchor="start">rectángulo Y rombo</text>
+  <text x="50" y="301" class="pq" text-anchor="start">a la vez, no una</text>
+  <text x="50" y="318" class="pq" text-anchor="start">figura aparte.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 466"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las cinco capas de la atmósfera</title>
+  <desc id="desc">Cinco bandas horizontales apiladas sobre la superficie terrestre. Abajo la troposfera, de 0 a 12 kilómetros, donde ocurren las nubes, la lluvia y el viento y donde está el 75 por ciento de la masa de la atmósfera. Encima la estratosfera, de 12 a 50 kilómetros, que contiene la capa de ozono y por la que vuelan los aviones. Después la mesosfera, de 50 a 80 kilómetros, donde se queman los meteoritos. Luego la termosfera, de 80 a 500 kilómetros, donde se ven las auroras y orbitan los satélites. Y arriba la exosfera, que se pierde en el espacio. Las alturas de las bandas no están dibujadas a escala.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="26" class="tt" text-anchor="middle">Las capas de la atmósfera</text>
+  <rect x="70" y="44" width="470" height="60" fill="#eef3f7" stroke="#52606d" stroke-width="1.1"/>
+  <text x="84" y="72.0" class="et" text-anchor="start">Exosfera</text>
+  <text x="84" y="90.0" class="pq" text-anchor="start">se pierde en el espacio</text>
+  <text x="552" y="78.0" class="pq" text-anchor="start">más de 500 km</text>
+  <rect x="70" y="104" width="470" height="66" fill="#d6e4ef" stroke="#52606d" stroke-width="1.1"/>
+  <text x="84" y="135.0" class="et" text-anchor="start">Termosfera</text>
+  <text x="84" y="153.0" class="pq" text-anchor="start">auroras · satélites</text>
+  <text x="552" y="141.0" class="pq" text-anchor="start">80 – 500 km</text>
+  <rect x="70" y="170" width="470" height="66" fill="#bcd4e6" stroke="#52606d" stroke-width="1.1"/>
+  <text x="84" y="201.0" class="et" text-anchor="start">Mesosfera</text>
+  <text x="84" y="219.0" class="pq" text-anchor="start">se queman los meteoritos</text>
+  <text x="552" y="207.0" class="pq" text-anchor="start">50 – 80 km</text>
+  <rect x="70" y="236" width="470" height="74" fill="#9dc0dc" stroke="#52606d" stroke-width="1.1"/>
+  <text x="84" y="271.0" class="et" text-anchor="start">Estratosfera</text>
+  <text x="84" y="289.0" class="pq" text-anchor="start">CAPA DE OZONO · aviones</text>
+  <text x="552" y="277.0" class="pq" text-anchor="start">12 – 50 km</text>
+  <rect x="70" y="310" width="470" height="80" fill="#7aa9cf" stroke="#52606d" stroke-width="1.1"/>
+  <text x="84" y="348.0" class="et" text-anchor="start">Troposfera</text>
+  <text x="84" y="366.0" class="pq" text-anchor="start">nubes, lluvia, viento</text>
+  <text x="552" y="354.0" class="pq" text-anchor="start">0 – 12 km</text>
+  <rect x="70" y="390" width="470" height="14" fill="#6b8f3a"/>
+  <text x="305" y="422" class="pq" text-anchor="middle">superficie terrestre</text>
+  <path d="M 60 310 v 80" stroke="#c0563a" stroke-width="3"/>
+  <text x="526" y="358" class="pq" text-anchor="end" fill="#c0563a">aquí está el 75 %</text>
+  <text x="526" y="374" class="pq" text-anchor="end" fill="#c0563a">de la masa de la atmósfera</text>
+  <text x="70" y="446" class="pq" text-anchor="start">Ojo: las bandas NO están a escala. Si lo estuvieran, la troposfera sería una raya.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Función exponencial y su inversa logarítmica, reflejadas en la recta y = x</title>
+  <desc id="desc">Un plano cartesiano muestra tres curvas. En azul, la función exponencial y igual a dos elevado a x, que pasa por (0, 1) y (1, 2) y crece cada vez más deprisa hacia la derecha, acercándose al eje X por la izquierda sin tocarlo nunca. En color teja, la función logarítmica y igual a logaritmo en base dos de x, que pasa por (1, 0) y (2, 1) y crece cada vez más despacio hacia la derecha, acercándose al eje Y por abajo sin tocarlo nunca. Una línea de puntos gris representa la recta y igual a x. Las dos curvas son reflejo exacto una de otra respecto a esa recta: el punto (1, 2) de la exponencial y el punto (2, 1) de la logarítmica, unidos por una línea de puntos dorada, son simétricos respecto a la recta y = x, igual que ocurre con cualquier otro par de puntos de ambas gráficas.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejeflecha7" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="320" y="26" class="tt" text-anchor="middle">Exponencial y logarítmica: funciones inversas</text>
+  <!-- ejes -->
+  <line x1="110" y1="280" x2="530" y2="280" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeflecha7)"/>
+  <line x1="260" y1="430" x2="260" y2="30" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeflecha7)"/>
+  <text x="537" y="285" class="et" text-anchor="start">X</text>
+  <text x="260" y="22" class="et" text-anchor="middle">Y</text>
+  <text x="251" y="292" class="num" text-anchor="end">O</text>
+  <!-- recta y = x -->
+  <line x1="134" y1="406" x2="470" y2="70" stroke="#7b8794" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="440" y="88" class="pq" text-anchor="start" fill="#7b8794">y = x</text>
+  <!-- exponencial y = 2^x -->
+  <path d="M 134 274.75 L 176 269.5 L 218 259 L 239 250.3 L 260 238 L 281 220.6 L 302 196 L 323 161.2 L 344 112 L 357.4 70"
+        fill="none" stroke="#3d7ea6" stroke-width="2.6"/>
+  <text x="330" y="62" class="pq" text-anchor="start" fill="#3d7ea6">y = 2ˣ</text>
+  <!-- logaritmica y = log2 x -->
+  <path d="M 265.25 406 L 270.5 364 L 281 322 L 289.7 301 L 302 280 L 319.4 259 L 344 238 L 378.8 217 L 428 196 L 470 182.6"
+        fill="none" stroke="#c0563a" stroke-width="2.6"/>
+  <text x="478" y="180" class="pq" text-anchor="start" fill="#c0563a">y = log₂x</text>
+  <!-- puntos simetricos -->
+  <line x1="302" y1="196" x2="344" y2="238" stroke="#c99a2e" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="302" cy="196" r="5" fill="#1f2933"/>
+  <text x="292" y="186" class="num" text-anchor="end">(1, 2)</text>
+  <circle cx="344" cy="238" r="5" fill="#1f2933"/>
+  <text x="354" y="252" class="num" text-anchor="start">(2, 1)</text>
+  <text x="320" y="450" class="pq" text-anchor="middle">Cada punto (a, b) de la exponencial tiene su reflejo (b, a) en la logarítmica.</text>
+</svg>

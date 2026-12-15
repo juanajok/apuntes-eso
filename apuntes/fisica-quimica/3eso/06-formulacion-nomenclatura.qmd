@@ -1,0 +1,542 @@
+---
+title: "Formulación y nomenclatura"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 6
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Nomenclatura: participación de un lenguaje científico común y universal
+  formulando y nombrando sustancias simples, iones monoatómicos y compuestos
+  binarios mediante las reglas de nomenclatura de la IUPAC.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Todo el tema. Es el único del curso dedicado íntegramente a este criterio, y el decreto lo nombra de forma explícita: «las reglas de nomenclatura»."
+  - codigo: "4.1"
+    texto: "Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante."
+    donde: "Apartado 7: la formulación se automatiza corrigiéndose entre iguales y con tarjetas de repaso propias, no escuchando explicaciones. El apartado propone cómo organizarlo."
+objetivos:
+  - "Determinar la valencia de un elemento a partir de su posición en la tabla"
+  - "Escribir la fórmula de un compuesto binario a partir de sus elementos"
+  - "Nombrar óxidos, hidruros y sales binarias por nomenclatura sistemática y de Stock"
+  - "Formular y nombrar sustancias simples e iones monoatómicos"
+  - "Organizar un plan de repaso espaciado para automatizar la formulación"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Compuestos.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance de la formulación exigible en 3º ESO y del nivel de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_nomenclatura_formulacion_inorganica-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se presentan los tipos de compuesto binario y de los generadores de ejercicios disponibles. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Determinar la valencia de un elemento a partir de su posición en la tabla"
+    actividades: "Apartado 1 (La valencia), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Escribir la fórmula de un compuesto binario a partir de sus elementos"
+    actividades: "Apartado 3 (Cómo se escribe una fórmula binaria), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Nombrar óxidos, hidruros y sales binarias por nomenclatura sistemática y de Stock"
+    actividades: "Apartado 5 (Óxidos e hidruros), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Formular y nombrar sustancias simples e iones monoatómicos"
+    actividades: "Apartado 2 (Sustancias simples e iones), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Organizar un plan de repaso espaciado para automatizar la formulación"
+    actividades: "Apartado 7 (Cómo se automatiza esto), ejercicios de esa sección"
+    criterio: "4.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un idioma que hablan diez millones de personas\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Grupos de la tabla periódica e iones (temas 4 y 5) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Determinar** la valencia de un elemento por su posición.
+2. **Escribir** la fórmula de un compuesto binario.
+3. **Nombrar** óxidos, hidruros y sales binarias.
+4. **Formular** sustancias simples e iones.
+5. **Organizar** tu propio plan de repaso.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5: ¿qué ion forma el sodio? ¿Y el cloro?
+2. Del tema 5: ¿cuál es la fórmula del compuesto entre magnesio y cloro?
+3. Del tema 4: ¿en qué grupo está el oxígeno?
+4. ¿Cuántas palabras nuevas crees que hay que memorizar para formular?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Na⁺ y Cl⁻.
+2. MgCl₂.
+3. En el 16, con seis electrones de valencia.
+4. **Muy pocas.** Este tema tiene fama de ser una lista interminable, y no lo es:
+   son unas veinte valencias, siete prefijos y tres reglas. Lo que exige no es
+   memoria, es **práctica repartida en el tiempo**, y de eso va el apartado 7.
+:::
+
+## Un idioma que hablan diez millones de personas
+
+Si un químico japonés escribe **Fe₂O₃** y otro brasileño lee esa fórmula, los dos
+entienden exactamente lo mismo aunque no compartan una sola palabra de su lengua.
+
+Eso no ocurrió por casualidad. Hasta el siglo XVIII las sustancias tenían nombres
+que no decían nada de su composición: *aceite de vitriolo*, *manteca de antimonio*,
+*flores de cinc*. Cada libro usaba los suyos, y para saber de qué hablaba un
+texto había que conocer al autor.
+
+En 1787 Lavoisier y otros tres químicos franceses propusieron un sistema en el que
+**el nombre indicara la composición**. La idea era tan buena que sobrevivió a la
+revolución de la química que vino después, y hoy la mantiene la **IUPAC**.
+
+Por eso el criterio 3.2 del decreto pone la nomenclatura junto a las unidades de
+medida en la misma frase: las dos sirven para lo mismo, que es que **cualquiera te
+entienda sin tener que preguntarte**.
+
+## 1. La valencia
+
+La **valencia** de un elemento es el número de enlaces que forma, o —lo que en
+este curso es equivalente— el número de electrones que gana, pierde o comparte.
+
+En los compuestos binarios se usa el **número de oxidación**, que es la valencia
+con signo: positivo para el elemento que cede y negativo para el que recoge.
+
+### 1.1 Las que hay que saberse
+
+| Elementos | Valencia |
+|---|---|
+| H | 1 |
+| O | −2 (siempre, salvo excepciones raras) |
+| Grupo 1: Li, Na, K | +1 |
+| Grupo 2: Be, Mg, Ca, Sr, Ba | +2 |
+| Al | +3 |
+| F, Cl, Br, I (frente a metal o H) | −1 |
+| S (frente a metal o H) | −2 |
+| N (frente a metal o H) | −3 |
+| C | ±4 |
+
+Y unos pocos metales con **dos valencias**, que son los que obligan a especificar
+cuál se usa:
+
+| Metal | Valencias |
+|---|---|
+| Fe, Co, Ni | +2, +3 |
+| Cu, Hg | +1, +2 |
+| Pb, Sn, Pt | +2, +4 |
+
+Fíjate en que las siete primeras filas de la tabla anterior **no hay que
+memorizarlas**: salen del grupo. Los del grupo 1 tienen un electrón de más y dan
++1; los del 17, un hueco, y dan −1. Es el tema 4.
+
+### 1.2 La regla que gobierna todo
+
+> En un compuesto neutro, **la suma de los números de oxidación es cero**.
+
+De ahí sale cualquier fórmula, y de ahí sale también la comprobación de si está
+bien.
+
+### Ejercicios
+
+1. ● Di la valencia de: K, Ca, F, S frente a un metal.
+2. ● ¿Qué valencias puede tener el hierro? ¿Y el cobre?
+3. ●● Comprueba que en Al₂O₃ los números de oxidación suman cero.
+4. ●●● ¿Por qué el oxígeno actúa con −2 y no con +6, si está en el grupo 16?
+
+## 2. Sustancias simples e iones
+
+### 2.1 Sustancias simples
+
+Un elemento sin combinar se nombra con su nombre y se formula con su símbolo:
+Fe, Cu, Na.
+
+Pero siete elementos **no aparecen sueltos**: forman moléculas de dos átomos.
+Conviene aprendérselos porque salen en casi todas las reacciones del tema 7:
+
+$$\text{H}_2 \quad \text{N}_2 \quad \text{O}_2 \quad
+\text{F}_2 \quad \text{Cl}_2 \quad \text{Br}_2 \quad \text{I}_2$$
+
+### 2.2 Iones monoatómicos
+
+- **Cationes**: se nombran «ion» o «catión» más el nombre del elemento, indicando
+  la carga entre paréntesis si el elemento tiene varias.
+
+$$\text{Na}^+ \ \text{ion sodio}
+\qquad
+\text{Fe}^{2+} \ \text{ion hierro(II)}
+\qquad
+\text{Fe}^{3+} \ \text{ion hierro(III)}$$
+
+- **Aniones**: se nombran con la terminación **-uro**, salvo el óxido.
+
+$$\text{Cl}^- \ \text{ion cloruro}
+\qquad
+\text{S}^{2-} \ \text{ion sulfuro}
+\qquad
+\text{O}^{2-} \ \text{ion óxido}$$
+
+Esa terminación **-uro** es la que reaparecerá en todas las sales binarias del
+apartado 6. No es una excepción del vocabulario: es el sistema funcionando.
+
+### Ejercicios
+
+1. ● Formula: ion potasio, ion bromuro, ion calcio.
+2. ● Nombra: Li⁺, F⁻, Mg²⁺.
+3. ●● Nombra: Cu⁺ y Cu²⁺. ¿Por qué hace falta el paréntesis y en el ion sodio no?
+4. ●●● ¿Por qué el yodo se formula I₂ y el hierro Fe?
+
+## 3. Cómo se escribe una fórmula binaria
+
+Tres pasos, siempre los mismos:
+
+1. **Orden**: primero el elemento **menos** electronegativo (el metal, o el que
+   esté más a la izquierda en la tabla); después el otro. El oxígeno casi siempre
+   va segundo; el hidrógeno, delante de los no metales y detrás de los metales.
+2. **Subíndices**: se intercambian las valencias sin el signo.
+3. **Simplificar** si los dos subíndices tienen divisor común.
+
+### Ejemplo resuelto
+
+*Formula el compuesto de calcio y oxígeno.*
+
+Valencias: Ca es $+2$ y O es $-2$.
+
+$$\text{Ca}_2\text{O}_2 \ \longrightarrow \ \text{CaO}$$
+
+Se simplifica dividiendo entre 2. **Comprobación**: $(+2) + (-2) = 0$. ✓
+
+### Ejemplo resuelto
+
+*Formula el compuesto de aluminio y oxígeno.*
+
+Valencias: Al es $+3$ y O es $-2$.
+
+$$\text{Al}_2\text{O}_3$$
+
+Aquí **no se simplifica**, porque 2 y 3 no tienen divisor común.
+**Comprobación**: $2(+3) + 3(-2) = 0$. ✓
+
+### Ejemplo a medias
+
+*Formula el compuesto de hierro con valencia 3 y oxígeno, y nómbralo de las dos
+formas.*
+
+Valencias: Fe es $+\underline{\phantom{3}}$ y O es $-\underline{\phantom{2}}$.
+
+Intercambio y compruebo si se simplifica:
+
+$$\text{Fe}_{\underline{\phantom{2}}}\text{O}_{\underline{\phantom{3}}}$$
+
+Comprobación: $2(+3) + 3(-2) = \underline{\phantom{0}}$.
+
+Nombres: por sistemática, `______ de ______`; por Stock,
+`óxido de hierro(___)`.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Escribir los elementos en el orden equivocado.
+
+$$\text{CaO} \quad \text{(correcto)} \qquad\qquad \text{OCa} \quad \text{(incorrecto)}$$
+
+El orden no es decorativo: forma parte del código. Y hay un caso que confunde
+especialmente, el del hidrógeno:
+
+$$\text{NaH} \ \text{(hidruro de sodio)}
+\qquad\qquad
+\text{HCl} \ \text{(cloruro de hidrógeno)}$$
+
+En el primero el hidrógeno va **detrás** porque el sodio es un metal y es menos
+electronegativo. En el segundo va **delante** porque el cloro lo es más. La regla
+única es la misma: el menos electronegativo, primero.
+:::
+
+### Ejercicios
+
+1. ● Formula: sodio y cloro; potasio y oxígeno.
+2. ●● Formula: magnesio y nitrógeno; aluminio y azufre.
+3. ●● Formula el compuesto de hierro con valencia 3 y oxígeno.
+4. ●●● Formula el compuesto de carbono (valencia 4) y oxígeno, y explica por qué no se simplifica a CO.
+
+## 4. Las dos nomenclaturas de hoy
+
+La IUPAC admite dos formas de nombrar un compuesto binario, y las dos son
+correctas:
+
+| | Cómo funciona | Ejemplo con Fe₂O₃ |
+|---|---|---|
+| **Sistemática** | Prefijos que cuentan átomos | trióxido de dihierro |
+| **De Stock** | Valencia del metal en números romanos | óxido de hierro(III) |
+
+Los prefijos son:
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|
+| mono- | di- | tri- | tetra- | penta- | hexa- | hepta- |
+
+El prefijo **mono-** se omite casi siempre en el segundo elemento, salvo cuando
+hace falta distinguir: por eso CO es *monóxido* de carbono y no simplemente
+«óxido de carbono», que se confundiría con el CO₂.
+
+::: {.callout-tip title="Recuerda"}
+La nomenclatura de **Stock solo necesita el número romano cuando el metal tiene
+más de una valencia**.
+
+$$\text{Na}_2\text{O} \ \text{óxido de sodio}
+\qquad \text{(el sodio solo tiene +1: sobra el (I))}$$
+$$\text{FeO} \ \text{óxido de hierro(II)}
+\qquad \text{(el hierro tiene dos: hace falta)}$$
+
+Escribir «óxido de sodio(I)» no es un error grave, pero es como decir «el mes de
+enero del calendario»: información que no aporta nada.
+:::
+
+Verás en libros antiguos la **nomenclatura tradicional**, con terminaciones
+*-oso* e *-ico* para la valencia menor y la mayor (*óxido ferroso*, *óxido
+férrico*). La IUPAC ya no la recomienda para estos compuestos, pero conviene
+reconocerla porque sigue apareciendo en etiquetas y en textos de divulgación.
+
+### Ejercicios
+
+1. ● Nombra por sistemática: SO₂, N₂O₅.
+2. ● Nombra por Stock: CaO, CuO.
+3. ●● Nombra de las dos formas: Fe₂O₃, PbO₂.
+4. ●●● ¿Por qué CO necesita el prefijo mono- y CaO no?
+
+## 5. Óxidos e hidruros
+
+### 5.1 Óxidos: elemento + oxígeno
+
+| Fórmula | Sistemática | Stock |
+|---|---|---|
+| Na₂O | óxido de disodio | óxido de sodio |
+| CaO | óxido de calcio | óxido de calcio |
+| FeO | óxido de hierro | óxido de hierro(II) |
+| Fe₂O₃ | trióxido de dihierro | óxido de hierro(III) |
+| CO | monóxido de carbono | — |
+| CO₂ | dióxido de carbono | — |
+| SO₃ | trióxido de azufre | — |
+
+Con los **no metales** se usa la sistemática, porque hablar de «valencia» de un no
+metal frente al oxígeno es más resbaladizo. Por eso nadie dice «óxido de
+carbono(IV)»: se dice dióxido de carbono.
+
+### 5.2 Hidruros metálicos: metal + hidrógeno
+
+El hidrógeno va **detrás** y actúa con −1.
+
+| Fórmula | Nombre |
+|---|---|
+| NaH | hidruro de sodio |
+| CaH₂ | hidruro de calcio |
+| FeH₃ | hidruro de hierro(III) |
+
+### 5.3 Con no metales: el hidrógeno va delante
+
+Aquí el hidrógeno actúa con +1 y va primero. Y estos compuestos tienen **dos
+nombres**, según dónde estén:
+
+| Fórmula | Puro (gas) | Disuelto en agua |
+|---|---|---|
+| HCl | cloruro de hidrógeno | ácido clorhídrico |
+| HBr | bromuro de hidrógeno | ácido bromhídrico |
+| H₂S | sulfuro de hidrógeno | ácido sulfhídrico |
+
+No son dos nombres para lo mismo por capricho: **el gas puro no es un ácido**. Solo
+al disolverse en agua se separa en iones y se comporta como tal. El nombre
+distingue dos situaciones distintas de la misma sustancia.
+
+Y hay tres que conservan nombre propio aceptado por la IUPAC porque su uso es
+universal:
+
+$$\text{H}_2\text{O} \ \text{agua}
+\qquad
+\text{NH}_3 \ \text{amoniaco}
+\qquad
+\text{CH}_4 \ \text{metano}$$
+
+### Ejercicios
+
+1. ● Nombra: K₂O, MgO, LiH.
+2. ● Formula: óxido de bario, hidruro de potasio.
+3. ●● Nombra de las dos formas: SnO₂, Cu₂O.
+4. ●● Formula: trióxido de diníquel, ácido fluorhídrico.
+5. ●●● ¿Por qué HCl tiene dos nombres y NaCl solo uno?
+
+## 6. Sales binarias
+
+Son **metal + no metal**, sin oxígeno. El no metal va segundo y termina en
+**-uro**.
+
+| Fórmula | Sistemática | Stock |
+|---|---|---|
+| NaCl | cloruro de sodio | cloruro de sodio |
+| CaF₂ | difluoruro de calcio | fluoruro de calcio |
+| FeCl₃ | tricloruro de hierro | cloruro de hierro(III) |
+| Al₂S₃ | trisulfuro de dialuminio | sulfuro de aluminio |
+| KI | yoduro de potasio | yoduro de potasio |
+
+Y aquí se cierra el círculo del apartado 2: el **-uro** de «cloruro de sodio» es
+exactamente el mismo que el del **ion cloruro**. El nombre del compuesto es
+literalmente el de sus dos iones.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 5: escribe los iones que forman el CaF₂ y comprueba que sus cargas suman
+cero. Después explica por qué la fórmula lleva un 2 en el flúor y no en el calcio.
+:::
+
+### Ejercicios
+
+1. ● Nombra: NaBr, MgCl₂.
+2. ● Formula: yoduro de litio, sulfuro de sodio.
+3. ●● Nombra de las dos formas: CuCl₂, PbS.
+4. ●● Formula: cloruro de hierro(II), sulfuro de aluminio.
+5. ●●● Formula el compuesto entre estaño con valencia 4 y bromo, y nómbralo de las dos formas.
+
+## 7. Cómo se automatiza esto
+
+Formular no se aprende entendiéndolo una vez: se aprende **repitiéndolo repartido
+en el tiempo**. Es como aprender vocabulario de un idioma, y funciona igual.
+
+### 7.1 Un plan que funciona
+
+- **Diez minutos al día** valen más que dos horas el domingo. La memoria consolida
+  con el descanso entre sesiones, no dentro de una sesión larga.
+- **Tarjetas propias**: fórmula por delante, nombre por detrás. Hacerlas ya es
+  estudiar; el trabajo de decidir qué va en cada cara es la mitad del aprendizaje.
+- **Recuperar antes que releer**: tapa la respuesta e intenta decirla. Releer da
+  sensación de saber sin que sepas; fallar y corregir sí deja huella.
+- **Separa las que fallas**. Al tercer día tendrás un montón pequeño de
+  problemáticas y otro grande de resueltas. Practica sobre todo el pequeño.
+
+### 7.2 Corregirse entre dos
+
+Esto es lo que pide el criterio 4.1, y es lo que más acelera el tema:
+
+1. Cada uno escribe **diez fórmulas** y se las pasa al compañero para que las
+   nombre.
+2. Se corrigen mutuamente, y **quien corrige explica el fallo**, no solo lo marca.
+3. Se anota qué tipo de error fue: ¿orden de los elementos? ¿valencia mal? ¿falta
+   el número romano?
+
+El paso 3 es el que convierte el ejercicio en aprendizaje. **Los errores de
+formulación no son aleatorios**: cada persona repite dos o tres tipos, y en cuanto
+sabes cuáles son los tuyos el problema deja de ser una lista infinita y pasa a ser
+una lista de tres cosas.
+
+### Ejercicios
+
+1. ●● Prepara veinte tarjetas y clasifícalas tras tres sesiones en «las sé» y «las fallo».
+2. ●● Intercambia diez fórmulas con un compañero y anotad los tipos de error.
+3. ●●● Escribe la lista de **tus** tres errores más repetidos y una regla propia para evitar cada uno.
+
+## Resumen visual
+
+**La regla única**
+
+$$\sum \text{números de oxidación} = 0$$
+
+**El orden**
+
+Primero el **menos electronegativo**. El H va detrás de los metales y delante de
+los no metales.
+
+**Los tres pasos**
+
+$$\text{valencias} \ \to \ \text{intercambiar} \ \to \ \text{simplificar}$$
+
+**Las dos nomenclaturas**
+
+| Sistemática | Prefijos | trióxido de dihierro |
+|---|---|---|
+| Stock | Romanos, solo si hace falta | óxido de hierro(III) |
+
+**Los tipos de compuesto binario**
+
+| Óxidos | Elemento + O | CaO, CO₂ |
+|---|---|---|
+| Hidruros metálicos | Metal + H | NaH |
+| Hidrácidos | H + no metal | HCl |
+| Sales binarias | Metal + no metal, **-uro** | NaCl |
+
+**Y las siete moléculas diatómicas**
+
+$$\text{H}_2 \ \text{N}_2 \ \text{O}_2 \ \text{F}_2 \ \text{Cl}_2 \
+\text{Br}_2 \ \text{I}_2$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La nomenclatura es un idioma diseñado para que el nombre diga la composición.
+2. Todo sale de una regla: los números de oxidación de un compuesto suman cero.
+3. El orden de los elementos es parte del código, no una convención estética.
+4. El número romano de Stock solo se pone si el metal tiene más de una valencia.
+5. Esto no se entiende, se automatiza: diez minutos diarios baten a dos horas seguidas.
+:::
+
+## Autoevaluación
+
+1. Di la valencia de: Ca, Al, Cl frente a un metal, O.
+2. ¿Por qué el sodio no necesita número romano en la nomenclatura de Stock y el hierro sí?
+3. Formula: óxido de magnesio, hidruro de calcio, cloruro de potasio.
+4. Nombra por Stock: Fe₂O₃, CuBr, PbO₂.
+5. Nombra por sistemática: N₂O₃, SO₂, CaF₂.
+6. **Encuentra el error.** Un alumno formula el óxido de aluminio como AlO₃. ¿Dónde falla? Comprueba con la suma de números de oxidación.
+7. **Verdadero o falso, justificando:** «HCl y ácido clorhídrico son sustancias distintas».
+8. Formula el compuesto de hierro(II) con azufre y nómbralo.
+9. ¿Cuáles son los siete elementos que forman moléculas diatómicas?
+10. Explica por qué NaH y HCl colocan el hidrógeno en sitios distintos.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Ca: +2. Al: +3. Cl frente a metal: −1. O: −2.
+
+2. Porque el sodio solo tiene una valencia posible (+1), así que el número romano no añadiría información. El hierro tiene dos (+2 y +3) y sin el romano no se sabría de cuál se habla.
+
+3. MgO, CaH₂, KCl.
+
+4. Óxido de hierro(III), bromuro de cobre(I), óxido de plomo(IV).
+
+5. Trióxido de dinitrógeno, dióxido de azufre, difluoruro de calcio.
+
+6. Ha puesto un solo aluminio con tres oxígenos, y las cargas no cuadran: $(+3) + 3(-2) = -3 \neq 0$. Hacen falta **dos** aluminios: **Al₂O₃**, donde $2(+3) + 3(-2) = 0$. ✓
+
+7. **Verdadero, con matiz.** La sustancia es la misma, pero HCl puro es un gas que no se comporta como ácido; solo al disolverse en agua se separa en iones y actúa como el ácido clorhídrico. Los dos nombres distinguen dos situaciones reales, no son sinónimos.
+
+8. Fe²⁺ y S²⁻ se compensan uno a uno: **FeS**, sulfuro de hierro(II) o monosulfuro de hierro.
+
+9. H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂.
+
+10. Porque la regla es siempre la misma: primero el menos electronegativo. El sodio es un metal y es menos electronegativo que el hidrógeno, así que va delante (NaH). El cloro es más electronegativo que el hidrógeno, así que el hidrógeno va delante (HCl).
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Saber las valencias | | | |
+| Escribir una fórmula binaria | | | |
+| Nomenclatura sistemática | | | |
+| Nomenclatura de Stock | | | |
+| Óxidos e hidruros | | | |
+| Sales binarias | | | |
+:::
+
+## Para ampliar
+
+- **Nomenclatura y formulación inorgánica — Proyecto Descartes (RED Descartes)** — Generador de ejercicios con corrección inmediata y sin límite de repeticiones. Es la herramienta que hace falta para el plan del apartado 7. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Recomendaciones de la IUPAC de 2005 (traducción al español)** — Real Sociedad Española de Química. La fuente original de las reglas, por si quieres comprobar un caso dudoso. <https://www.rseq.org/>

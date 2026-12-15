@@ -1,0 +1,529 @@
+---
+title: "Mutaciones, cáncer y biodiversidad"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 4
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Genética y evolución"
+saberes_basicos: >
+  Relación entre las mutaciones, la replicación del ADN, el cáncer, la
+  evolución y la biodiversidad.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartados 1, 2, 3 y 4: interpretar esquemas de tipos de mutación, la relación entre mutación y fallo del ciclo celular, y datos sobre variabilidad genética y biodiversidad."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución."
+    donde: "Apartado 5: la investigación sobre el cáncer como trabajo colectivo e interdisciplinar, con el ejemplo del descubrimiento de los oncogenes."
+objetivos:
+  - "Clasificar los tipos de mutación según su alcance en el material genético"
+  - "Relacionar las causas de las mutaciones con su carácter espontáneo o inducido"
+  - "Explicar cómo una mutación en el control del ciclo celular puede originar cáncer"
+  - "Argumentar el papel de las mutaciones como fuente de variabilidad genética y biodiversidad"
+  - "Valorar la investigación científica sobre el cáncer como una labor colectiva e interdisciplinar"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia__4quincena7 (concepto y tipos de mutación, apartado «Las mutaciones»)"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque (concepto de mutación, tipos según su alcance, origen espontáneo o inducido) para calibrar la profundidad esperada en 4º ESO. No se ha reproducido ningún texto; ejemplos, tablas y redacción son de elaboración propia. El enlace con el ciclo celular, el cáncer y la biodiversidad, que pide expresamente el criterio 1.1 del decreto de 4º, no aparece desarrollado como tal en esta fuente y es elaboración propia a partir del currículo."
+trazabilidad:
+  - objetivo: "Clasificar los tipos de mutación según su alcance en el material genético"
+    actividades: "Apartado 1 (Qué es una mutación y de dónde viene), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Relacionar las causas de las mutaciones con su carácter espontáneo o inducido"
+    actividades: "Apartado 2 (Causas de las mutaciones), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar cómo una mutación en el control del ciclo celular puede originar cáncer"
+    actividades: "Apartado 3 (Mutación y cáncer: el ciclo celular descontrolado), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Argumentar el papel de las mutaciones como fuente de variabilidad genética y biodiversidad"
+    actividades: "Apartado 4 (Mutación, variabilidad y biodiversidad), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Valorar la investigación científica sobre el cáncer como una labor colectiva e interdisciplinar"
+    actividades: "Apartado 5 (Investigar el cáncer: una labor colectiva), ejercicios de esa sección"
+    criterio: "2.3"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas (tipos de mutación, causas espontáneas frente a inducidas) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado; el apartado 5 admite explicar en formato oral o escrito la labor colectiva de un equipo de investigación, para expresar lo aprendido por más de una vía."
+  implicacion: "El gancho inicial (\"La misma copiadora, mil millones de veces al día\") parte de la idea de que copiar tanto ADN sin ningún error es imposible, para anclar el tema en algo tan cotidiano como el error de una fotocopia repetida muchas veces."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · Genética y evolución |
+| **Sesiones** | 8 |
+| **Se da por sabido** | El ciclo celular y la mitosis (tema 2); la estructura del ADN, el concepto de gen y el dogma central (tema 3) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** los tipos de mutación según su alcance en el material genético.
+2. **Relacionar** las causas de las mutaciones con su carácter espontáneo o inducido.
+3. **Explicar** cómo una mutación en el control del ciclo celular puede originar cáncer.
+4. **Argumentar** el papel de las mutaciones en la variabilidad genética y la biodiversidad.
+5. **Valorar** la investigación sobre el cáncer como labor colectiva e interdisciplinar.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 3: ¿qué es un gen y qué fabrica?
+2. Del tema 3: ¿por qué el código genético es redundante, y qué consecuencia puede tener eso frente a un error de copia?
+3. Del tema 2: ¿en qué fase del ciclo celular se duplica el ADN?
+4. Del tema 2: ¿qué comprueba la célula durante la fase G2, justo antes de dividirse?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Un fragmento de ADN con la información para fabricar una proteína concreta.
+2. Que varios tripletes distintos codifican el mismo aminoácido; un error de copia que cambie un triplete por otro que da el mismo aminoácido no altera la proteína final.
+3. En la fase **S** de la interfase.
+4. Comprueba que la duplicación del ADN se hizo correctamente, antes de dejar pasar a la célula a la división.
+
+Todo esto vuelve a aparecer en este tema: la duplicación del ADN es exactamente donde surgen la mayoría de las mutaciones, y el control de G2 es exactamente lo que falla cuando aparece un cáncer.
+:::
+
+## La misma copiadora, mil millones de veces al día
+
+Cada vez que una de tus células se divide, tiene que copiar sus **más de
+3000 millones** de pares de bases de ADN, letra a letra, sin ayuda de nadie
+que revise el resultado más que la propia célula.
+
+Imagina fotocopiar un libro de tres mil millones de caracteres, una y otra
+vez, miles de millones de veces al día en todo tu cuerpo. Por muy buena que
+sea la maquinaria de copia —y lo es: comete menos de un error por cada mil
+millones de letras copiadas—, con esos números **algún error va a colarse
+siempre**.
+
+Ese error, casi inevitable, tiene un nombre: **mutación**. Y de él depende
+tanto que exista el cáncer como que existan especies nuevas.
+
+## 1. Qué es una mutación y de dónde viene
+
+Una **mutación** es un cambio permanente en la secuencia de bases del ADN.
+Puede afectar a una sola base o a fragmentos enteros de un cromosoma, y esa
+diferencia de alcance es lo primero que hay que distinguir.
+
+| Tipo de mutación | Qué cambia | Ejemplo |
+|---|---|---|
+| **Génica** | Una o pocas bases dentro de un gen | Una A se convierte en G en un punto concreto de un gen |
+| **Cromosómica** | La estructura de un cromosoma entero (se pierde, se duplica o se invierte un fragmento) | Un trozo de cromosoma se pierde durante la división celular |
+| **Genómica** | El número total de cromosomas de la célula | Una célula recibe un cromosoma de más o de menos tras una meiosis mal repartida |
+
+Las mutaciones génicas son las más frecuentes y las más directamente
+relacionadas con lo que viste en el tema 3: al cambiar una base, puede
+cambiar el triplete correspondiente y, con él, el aminoácido que se coloca
+en la proteína. Pero no siempre: recuerda que el código genético es
+redundante.
+
+::: {.callout-note title="Vocabulario"}
+- **Mutación**: cambio permanente en la secuencia de bases del ADN.
+- **Mutación génica**: afecta a una o pocas bases dentro de un gen.
+- **Mutación cromosómica**: afecta a la estructura de un cromosoma completo.
+- **Mutación genómica**: afecta al número de cromosomas de la célula.
+:::
+
+### Ejemplo resuelto
+
+*Un análisis genético detecta que, en un gen concreto, una sola base ha
+cambiado de C a T. Como consecuencia, el triplete que contenía esa base pasa
+de codificar el aminoácido glicina a codificar el mismo aminoácido, glicina.
+¿Qué tipo de mutación es, y tendrá o no consecuencias en la proteína?*
+
+- **Tipo de mutación**: afecta a una sola base dentro de un gen, así que es
+  una **mutación génica**.
+- **Consecuencia en la proteína**: ninguna. Aunque el triplete ha cambiado,
+  sigue codificando el mismo aminoácido (glicina), gracias a la
+  redundancia del código genético vista en el tema 3. La proteína final
+  será idéntica a la original.
+
+Este tipo de mutación, que no cambia el resultado, se llama **mutación
+silenciosa**: existe, pero no tiene efecto visible.
+
+### Ejemplo a medias
+
+*Otro análisis detecta que, en otro gen, se ha perdido un fragmento
+completo de un cromosoma durante una división celular, arrastrando varios
+genes seguidos.*
+
+- ¿Cuántas bases o genes están afectados, uno o varios? `______`
+- Tipo de mutación: `________________`
+- ¿Es más probable que tenga consecuencias graves esta mutación o la del
+  ejemplo resuelto, que afectaba a una sola base? `________________`
+  Razónalo pensando en cuántos genes están implicados en cada caso.
+
+### Ejercicios
+
+1. ● Define «mutación» en una frase.
+2. ● Nombra los tres tipos de mutación según su alcance.
+3. ●● Explica qué es una mutación silenciosa y por qué puede ocurrir.
+4. ●●● Una célula recibe, tras una meiosis mal repartida, un cromosoma de más de los que le corresponden. Clasifica el tipo de mutación y explica, con lo que sabes del tema 2 sobre el reparto de cromosomas en la meiosis, en qué fase pudo producirse el error.
+
+## 2. Causas de las mutaciones
+
+No todas las mutaciones tienen el mismo origen. Distinguir entre las que
+ocurren solas y las que se provocan es clave para entender de qué nos
+podemos proteger y de qué no.
+
+| Origen | Qué significa | Ejemplos |
+|---|---|---|
+| **Espontáneas** | Ocurren al azar, sin ninguna causa externa identificable, simplemente por el margen de error de la copia del ADN | Un error de emparejamiento de bases durante la duplicación del ADN en la fase S |
+| **Inducidas** | Las provoca un agente externo, llamado **agente mutagénico** | Radiación ultravioleta, radiación ionizante, ciertas sustancias químicas (algunas del humo del tabaco), algunos virus |
+
+Un dato importante: **la mayoría de las mutaciones son espontáneas**, no
+inducidas. Con tres mil millones de bases que copiar cada vez que una célula
+se divide, algún error es matemáticamente inevitable, aunque nadie fume,
+tome el sol en exceso ni se exponga a ningún químico.
+
+Eso no significa que los agentes mutagénicos no importen: lo que hacen es
+**aumentar la frecuencia** con la que aparecen mutaciones, por encima de la
+tasa espontánea. Por eso reducir la exposición a ellos reduce el riesgo,
+aunque nunca lo elimina del todo.
+
+### Ejemplo resuelto
+
+*Dos personas con hábitos de vida muy distintos —una fumadora de muchos
+años y otra que nunca ha fumado ni se ha expuesto a radiación excesiva—
+pueden desarrollar el mismo tipo de cáncer. ¿Contradice esto que el tabaco
+sea un agente mutagénico?*
+
+No lo contradice. El tabaco **aumenta la probabilidad** de que aparezcan
+mutaciones dañinas, no la garantiza al 100 % ni es la única causa posible.
+La persona no fumadora puede haber desarrollado el cáncer por mutaciones
+espontáneas, por azar, sin ningún agente externo identificable. Que ambas
+puedan enfermar no significa que el riesgo sea el mismo: estadísticamente,
+la persona fumadora tiene una probabilidad mucho mayor, aunque ningún caso
+individual sea una prueba ni en un sentido ni en otro.
+
+### Ejemplo a medias
+
+*Una persona trabaja al aire libre muchas horas al día, sin protección
+solar, durante décadas.*
+
+- El agente mutagénico implicado es: `________________`
+- ¿Es una mutación espontánea o inducida la que este agente favorece?
+  `________________`
+- ¿Elimina el uso de protección solar el riesgo por completo, o solo lo
+  reduce? `________________` Razónalo con la idea de que las mutaciones
+  espontáneas siguen ocurriendo igualmente.
+
+### Ejercicios
+
+1. ● Diferencia mutación espontánea de mutación inducida.
+2. ● Nombra tres agentes mutagénicos.
+3. ●● Explica por qué la mayoría de las mutaciones son espontáneas y no inducidas.
+4. ●●● Un titular dice: «Este producto NO causa ninguna mutación, así que es 100 % seguro». Con lo aprendido en el tema 1 sobre fuentes fiables y en este apartado sobre mutaciones espontáneas, explica por qué esa afirmación es, como mínimo, incompleta.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1, apartado 4: ¿qué cuatro criterios usarías para evaluar la
+fiabilidad de una web que afirma que un alimento concreto «produce
+mutaciones cancerígenas»?
+:::
+
+## 3. Mutación y cáncer: el ciclo celular descontrolado
+
+En el tema 2 viste que el ciclo celular tiene controles que comprueban, en
+distintos puntos, que todo va bien antes de seguir adelante: que el ADN se
+ha duplicado correctamente, que no hay daños sin reparar. Esos controles los
+llevan a cabo proteínas concretas, fabricadas a partir de genes concretos.
+
+El **cáncer** aparece cuando una serie de mutaciones se acumula,
+precisamente, en los genes que fabrican esas proteínas de control.
+
+| Tipo de gen implicado | Función normal | Qué pasa si mutan |
+|---|---|---|
+| **Genes que activan la división** (proto-oncogenes) | Dan la señal de «adelante, divídete» cuando toca | Una mutación puede dejarlos permanentemente «encendidos»: la célula recibe la señal de dividirse aunque no debería |
+| **Genes que frenan la división** (supresores de tumores) | Actúan de freno, comprobando errores y deteniendo el ciclo si algo falla | Una mutación puede «apagarlos»: el freno deja de funcionar y no detiene células con ADN dañado |
+
+Ninguna mutación aislada suele bastar. El cáncer se desarrolla típicamente
+tras **varias** mutaciones acumuladas, a lo largo de años, en el mismo linaje
+de células: primero un freno que falla, después un acelerador que se queda
+pegado, después otro control que también cede. Cuantas más divisiones
+celulares (y por tanto más copias del ADN) haya tenido una célula a lo
+largo de la vida de una persona, mayor es la probabilidad de que se hayan
+acumulado suficientes mutaciones.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que el cáncer es «una mutación» que aparece de golpe.
+
+**El cáncer no suele deberse a una sola mutación, sino a la acumulación de
+varias, en genes que controlan distintos puntos del ciclo celular.** Por
+eso es mucho más frecuente en tejidos que se dividen mucho a lo largo de la
+vida (piel, pulmón, colon) que en tejidos con células que casi no se
+dividen (como las neuronas maduras), y por eso el riesgo aumenta con la
+edad: más divisiones acumuladas, más oportunidades de error.
+:::
+
+### Ejemplo resuelto
+
+*Una célula acumula, con los años, una mutación que apaga un gen supresor
+de tumores (deja de frenar el ciclo celular ante errores) y, más tarde, otra
+mutación que activa permanentemente un proto-oncogén (la señal de
+«divídete» queda encendida). ¿Qué consecuencia tiene la combinación de las
+dos?*
+
+Por separado, cada mutación ya es un problema: sin freno, la célula no
+detiene su ciclo aunque tenga errores; con el acelerador encendido, recibe
+constantemente la orden de dividirse. **Juntas**, el resultado es
+especialmente grave: una célula que se divide sin parar y sin ningún
+control que compruebe si el ADN que está copiando (y transmitiendo a sus
+hijas) es correcto. Esa combinación —división descontrolada más ausencia de
+control de calidad— es la base biológica de un tumor.
+
+### Ejemplo a medias
+
+*Compara este proceso con el ciclo celular normal que viste en el tema 2.*
+
+- En un ciclo celular normal, ¿qué fase comprueba que el ADN duplicado es
+  correcto antes de dividir la célula? `________________`
+- Si el gen que fabrica la proteína encargada de esa comprobación sufre una
+  mutación que lo «apaga», ¿seguirá deteniéndose el ciclo ante un ADN mal
+  copiado? `______`
+- Une las dos ideas: una célula cancerosa típica tiene mutado el sistema de
+  `________________` del ciclo celular, no solo la señal para dividirse.
+
+### Ejercicios
+
+1. ● ¿Qué dos tipos de genes suelen estar implicados en el desarrollo de un cáncer?
+2. ● ¿Basta con una sola mutación para que aparezca un cáncer? Justifica.
+3. ●● Explica por qué el riesgo de cáncer aumenta con la edad, relacionándolo con el número de divisiones celulares acumuladas.
+4. ●●● Explica por qué los tejidos que se dividen mucho (piel, revestimiento del intestino) tienen, en general, más riesgo de desarrollar cáncer que un tejido con células que casi nunca se dividen. Apóyate en lo que sabes de la fase S del ciclo celular (tema 2) y del origen de las mutaciones espontáneas (apartado 2).
+
+## 4. Mutación, variabilidad y biodiversidad
+
+Hasta aquí, las mutaciones han aparecido como un problema. Pero son también
+el origen de algo imprescindible: la **variabilidad genética** sobre la que
+actúa la evolución.
+
+Sin mutaciones, todos los individuos de una especie tendrían exactamente el
+mismo ADN (salvo por la recombinación de la meiosis, que ya viste en el tema
+2, y que solo mezcla variantes que ya existen, no crea variantes nuevas).
+Las mutaciones son la **única** fuente que introduce información
+genuinamente nueva en una población.
+
+| Efecto de una mutación | Frecuencia aproximada | Consecuencia |
+|---|---|---|
+| **Perjudicial** | La más común entre las que tienen algún efecto | Reduce la capacidad de sobrevivir o reproducirse; tiende a desaparecer de la población con el tiempo |
+| **Neutra** | Muy frecuente (incluye las silenciosas del apartado 1) | No afecta a la supervivencia ni a la reproducción; puede mantenerse en la población sin más |
+| **Beneficiosa** | La menos frecuente | Mejora la capacidad de sobrevivir o reproducirse en un ambiente concreto; tiende a hacerse más frecuente con las generaciones |
+
+Una mutación beneficiosa en un individuo aumenta ligeramente su probabilidad
+de sobrevivir y dejar descendencia. Si esa mutación se hereda, con el paso
+de muchas generaciones puede extenderse por la población. Ese mecanismo —
+mutación que genera variación, más selección que la favorece o la elimina—
+es la base de que exista tanta **biodiversidad**: especies distintas, cada
+una con soluciones genéticas distintas a los retos de su ambiente.
+
+### Ejemplo resuelto
+
+*En una población de polillas de un mismo bosque, la mayoría tiene alas de
+color claro, que las camufla sobre la corteza clara de los árboles. Una
+mutación espontánea hace que, de vez en cuando, nazca una polilla con alas
+oscuras. Si el hollín de una fábrica cercana oscurece la corteza de los
+árboles, ¿qué le pasará, con el tiempo, a la proporción de polillas oscuras
+en esa población?*
+
+Antes del cambio ambiental, las polillas oscuras estaban en desventaja: se
+veían más sobre la corteza clara y eran más fáciles de capturar por sus
+depredadores, así que la mutación se mantenía rara. Al oscurecerse la
+corteza, la situación se invierte: ahora son las **claras** las que
+destacan y las **oscuras** las que se camuflan mejor. Con el paso de las
+generaciones, las polillas oscuras sobrevivirán y se reproducirán más que
+las claras, y su proporción en la población **aumentará**.
+
+La mutación ya existía antes del cambio ambiental: lo que cambió fue si esa
+variación resultaba beneficiosa o perjudicial en el nuevo entorno.
+
+### Ejemplo a medias
+
+*En una población de bacterias, una mutación espontánea hace que algunas
+sean resistentes a un antibiótico concreto. La mayoría de las bacterias no
+lo son.*
+
+- Antes de que se use el antibiótico, ¿tienen ventaja las bacterias
+  resistentes sobre las demás? `______`
+- Si se empieza a usar el antibiótico de forma continuada, ¿qué bacterias
+  sobrevivirán y se reproducirán más? `________________`
+- Con el paso de las generaciones, ¿aumentará o disminuirá la proporción de
+  bacterias resistentes en la población? `______`
+- ¿Creó el antibiótico la mutación de resistencia, o solo cambió si esa
+  mutación resultaba ventajosa? `________________`
+
+### Ejercicios
+
+1. ● ¿Por qué se dice que las mutaciones son la fuente de variabilidad genética?
+2. ● Nombra los tres posibles efectos de una mutación sobre la capacidad de sobrevivir o reproducirse.
+3. ●● Explica, con el ejemplo de las polillas o uno propio, cómo un cambio ambiental puede convertir una mutación antes perjudicial en beneficiosa.
+4. ●●● La resistencia a los antibióticos es un problema sanitario real y creciente. Explica, con lo aprendido en este apartado, por qué usar antibióticos sin necesidad (por ejemplo, para una infección vírica, contra la que no sirven) puede favorecer la aparición de bacterias resistentes con el tiempo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: una mutación silenciosa no cambia la proteína final. ¿Puede
+una mutación silenciosa, aun así, ser la «materia prima» de la evolución
+del apartado 4? Piensa en si toda variación en el ADN tiene por qué
+notarse en el carácter observable.
+:::
+
+## 5. Investigar el cáncer: una labor colectiva
+
+Entender que el cáncer es, en el fondo, un problema de mutaciones en el
+control del ciclo celular no fue el trabajo de una sola persona ni de un
+solo descubrimiento.
+
+En 1976, los investigadores Michael Bishop y Harold Varmus, trabajando en
+un equipo con biólogos moleculares, viricólogos y genetistas, descubrieron
+que los proto-oncogenes (los genes normales que, mutados, pueden favorecer
+el cáncer) ya estaban presentes en las células sanas de los animales, no
+solo en los virus que originalmente se creía que los causaban. Por ese
+trabajo recibieron el Premio Nobel de Fisiología o Medicina en 1989.
+
+Ese descubrimiento cambió por completo la investigación posterior:
+
+- Abrió camino a **decenas de equipos** en distintos países, con formación
+  distinta (bioquímica, genética, medicina, informática para analizar datos),
+  que fueron identificando otros genes implicados.
+- Permitió el desarrollo de tratamientos dirigidos específicamente a las
+  proteínas alteradas por esas mutaciones concretas, en vez de tratamientos
+  generales para «el cáncer» como si fuera una sola enfermedad.
+- Sigue en marcha hoy: cada año se identifican nuevas mutaciones implicadas
+  en distintos tipos de tumores, y el conocimiento se sigue corrigiendo y
+  ampliando.
+
+::: {.callout-tip title="Recuerda"}
+La investigación científica sobre el cáncer no la hace «un genio
+trabajando solo»: la hacen equipos grandes, interdisciplinares, que
+construyen sobre el trabajo de otros equipos anteriores, a veces durante
+décadas, y que revisan sus propias conclusiones cuando aparecen nuevos
+datos. Esa es la misma idea de la ciencia como proceso colectivo que viste
+en el tema 1.
+:::
+
+### Ejemplo resuelto
+
+*Un titular de prensa dice: «Un científico descubre en solitario la cura
+definitiva del cáncer». ¿Qué tiene de sospechoso ese titular, a la luz de
+cómo ha avanzado realmente la investigación sobre el cáncer?*
+
+Es sospechoso por dos motivos, apoyados en lo visto en este apartado: el
+cáncer no es una sola enfermedad, sino muchas mutaciones distintas en genes
+distintos, por lo que difícilmente existe una «cura definitiva» única. Y la
+investigación real avanza mediante equipos grandes e interdisciplinares que
+construyen sobre trabajo previo, no mediante hallazgos aislados de una sola
+persona de un día para otro. Un titular así simplifica —y probablemente
+distorsiona— cómo funciona de verdad la ciencia.
+
+### Ejemplo a medias
+
+*Lee esta descripción: «El equipo que identificó una nueva mutación
+implicada en el cáncer de colon estaba formado por genetistas, médicos
+oncólogos, bioinformáticos que analizaron miles de muestras de ADN, y
+estadísticos que comprobaron que el resultado no era casualidad».*
+
+- ¿Cuántas disciplinas distintas participan en este equipo? `______`
+  Nómbralas.
+- ¿Encaja esto con la idea de investigación como «labor colectiva e
+  interdisciplinar» del criterio del currículo? `______`
+- Si dentro de cinco años otro equipo encuentra datos que matizan esta
+  conclusión, ¿significa que el primer estudio «estaba mal» o que la
+  ciencia sigue avanzando? `________________`
+
+### Ejercicios
+
+1. ● ¿Qué descubrieron Bishop y Varmus, y en qué campo de la genética del cáncer se enmarca?
+2. ● Nombra tres disciplinas distintas que pueden participar en un equipo de investigación sobre el cáncer.
+3. ●● Explica por qué el cáncer no se investiga ni se trata igual que si fuera «una sola enfermedad».
+4. ●●● Busca información sobre algún equipo de investigación español que trabaje en oncología (por ejemplo, un centro de investigación del cáncer) y describe, en pocas frases, qué perfiles profesionales distintos podrías encontrar trabajando juntos en ese centro.
+
+## Resumen visual
+
+**Tipos de mutación**
+
+| Génica | Cromosómica | Genómica |
+|---|---|---|
+| Una o pocas bases | Estructura de un cromosoma | Número de cromosomas |
+
+**Origen**
+
+Espontáneas (azar, mayoría) · inducidas (agentes mutagénicos: radiación,
+químicos, virus)
+
+**Mutación y cáncer**
+
+Mutaciones acumuladas en genes de control del ciclo celular → división sin
+freno + sin control de calidad → tumor.
+
+**Mutación y biodiversidad**
+
+$$\text{mutación (variación nueva)} + \text{selección (favorece o
+elimina)} \rightarrow \text{evolución} \rightarrow \text{biodiversidad}$$
+
+**La investigación, colectiva**
+
+Bishop y Varmus (1989, Nobel) → décadas de equipos interdisciplinares →
+conocimiento en constante revisión.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una mutación es un cambio permanente en el ADN, y puede ser génica, cromosómica o genómica según su alcance.
+2. La mayoría de las mutaciones son espontáneas; los agentes mutagénicos aumentan su frecuencia, no las causan en exclusiva.
+3. El cáncer surge cuando se acumulan mutaciones en los genes que activan o frenan el ciclo celular, no por una mutación aislada.
+4. Las mutaciones son la única fuente de variación genética nueva, materia prima de la evolución y de la biodiversidad.
+5. Entender el cáncer ha sido, y sigue siendo, obra de equipos de investigación colectivos e interdisciplinares, no de hallazgos aislados.
+:::
+
+## Autoevaluación
+
+1. Define «mutación» y nombra sus tres tipos según el alcance.
+2. Diferencia una mutación espontánea de una inducida, con un ejemplo de cada una.
+3. **Verdadero o falso, justificando:** «Todas las mutaciones son perjudiciales para el organismo».
+4. Explica qué son los proto-oncogenes y los genes supresores de tumores, y qué pasa cuando cada uno de ellos muta.
+5. ¿Por qué el cáncer suele necesitar la acumulación de varias mutaciones y no basta con una sola?
+6. Explica con tus palabras por qué las mutaciones son necesarias para que exista la biodiversidad.
+7. **Encuentra el error.** Un compañero afirma: «Como las mutaciones son al azar y la mayoría no son beneficiosas, no tienen ningún papel importante en la evolución». Corrígelo.
+8. ¿Quiénes fueron Bishop y Varmus y qué relación tiene su descubrimiento con la investigación colectiva del cáncer?
+9. Un tejido con células que se dividen muy pocas veces a lo largo de la vida tiene, en general, menos riesgo de cáncer que uno que se divide constantemente. Explica por qué, relacionándolo con el origen de las mutaciones espontáneas.
+10. Explica la diferencia entre una mutación neutra y una mutación silenciosa. (Pista: repasa los apartados 1 y 4.)
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Una mutación es un cambio permanente en la secuencia de bases del ADN. Sus tres tipos según el alcance son: **génica** (una o pocas bases de un gen), **cromosómica** (la estructura de un cromosoma entero) y **genómica** (el número de cromosomas de la célula).
+
+2. Una mutación **espontánea** ocurre al azar, sin causa externa identificable, por ejemplo un error al copiar el ADN en la fase S. Una mutación **inducida** la provoca un agente externo (agente mutagénico), por ejemplo la radiación ultravioleta del sol sobre la piel.
+
+3. **Falso.** Una mutación puede ser perjudicial, neutra (sin efecto sobre la supervivencia o la reproducción, incluidas las silenciosas) o, más raramente, beneficiosa. Solo una parte de las mutaciones tienen efecto negativo.
+
+4. Los **proto-oncogenes** son genes que dan la señal de dividirse cuando corresponde; si mutan pueden quedar permanentemente «encendidos», provocando división continua. Los **genes supresores de tumores** actúan de freno, deteniendo el ciclo si detectan errores; si mutan, dejan de frenar células con el ADN dañado.
+
+5. Porque un solo fallo de control no suele bastar para que una célula escape a todos los mecanismos de vigilancia del ciclo celular. Hace falta que fallen varios controles distintos (por ejemplo, un freno y un acelerador) para que la división quede descontrolada y sin comprobación de calidad.
+
+6. Porque son la única fuente de variación genética genuinamente nueva en una población (la meiosis solo mezcla variantes que ya existen). Sin mutaciones no habría diferencias nuevas sobre las que la selección natural pudiera actuar, y sin esa selección de variantes no surgirían especies nuevas ni tanta diversidad de soluciones biológicas.
+
+7. El error es pensar que, como la mayoría de las mutaciones individuales no son beneficiosas, las mutaciones en conjunto no importan para la evolución. Basta con que una pequeña proporción resulte beneficiosa en un ambiente concreto para que, con el tiempo, esa variación se extienda por la población: la evolución no necesita que la mayoría de las mutaciones sean buenas, solo que existan suficientes variantes sobre las que la selección pueda actuar.
+
+8. Michael Bishop y Harold Varmus descubrieron en 1976 que los proto-oncogenes ya estaban presentes en las células sanas de los animales, no solo en virus, lo que abrió la investigación moderna sobre las bases genéticas del cáncer; recibieron el Nobel en 1989. Su trabajo, realizado en equipo, dio pie a décadas de investigación posterior por parte de muchos otros equipos interdisciplinares.
+
+9. Porque el origen más frecuente de las mutaciones es el error espontáneo al copiar el ADN durante la fase S del ciclo celular. Un tejido que se divide poco copia su ADN muy pocas veces a lo largo de la vida, así que acumula muchas menos oportunidades de error que un tejido que se divide constantemente.
+
+10. Una mutación **neutra** es cualquier cambio en el ADN que no afecta a la supervivencia ni a la reproducción, se note o no en la proteína. Una mutación **silenciosa** es un caso concreto de mutación neutra: cambia una base pero, gracias a la redundancia del código genético, el triplete sigue codificando el mismo aminoácido, así que la proteína final no cambia en absoluto.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar tipos de mutación | | | |
+| Relacionar causas espontáneas e inducidas | | | |
+| Explicar la relación entre mutación y cáncer | | | |
+| Argumentar el papel de la mutación en la biodiversidad | | | |
+| Valorar la investigación colectiva sobre el cáncer | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto ED@D — Biología y Geología 4º ESO, «Las mutaciones»** — Ministerio de Educación. Actividades sobre el concepto de mutación y sus tipos. Licencia CC BY-NC-SA 3.0 España. <https://www.educacionfpydeportes.gob.es/edad/>
+- **Instituto Nacional del Cáncer (NCI, versión en español)** — Información divulgativa y rigurosa, revisada por especialistas, sobre cómo se originan los tumores y cómo avanza su investigación. <https://www.cancer.gov/espanol>
+- **Centro Nacional de Investigaciones Oncológicas (CNIO)** — Divulgación sobre proyectos reales de investigación interdisciplinar del cáncer en España, útil para el apartado 5. <https://www.cnio.es/>

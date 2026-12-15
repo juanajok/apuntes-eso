@@ -1,0 +1,342 @@
+project:
+  type: book
+  output-dir: _publicado
+
+book:
+  title: "Apuntes de Ciencias — ESO"
+  subtitle: "Comunidad de Madrid · LOMLOE"
+  author: "Juanjo"
+  date: today
+  date-format: "D [de] MMMM [de] YYYY"
+  language: es
+  search: true
+  sidebar:
+    style: docked
+  chapters:
+    - index.qmd
+    # Física y Química 3º ESO al completo, en el orden de los bloques del
+    # Decreto 65/2022: A destrezas (01), B materia (02-06), B y C cambio
+    # (07-08), D interacción (09-10) y E energía (11-12).
+    - part: "Física y Química · 3º ESO"
+      chapters:
+        - apuntes/fisica-quimica/3eso/01-trabajo-cientifico-magnitudes.qmd
+        - apuntes/fisica-quimica/3eso/02-gases-modelo-cinetico.qmd
+        - apuntes/fisica-quimica/3eso/03-mezclas-disoluciones-concentracion.qmd
+        - apuntes/fisica-quimica/3eso/04-atomo-isotopos-tabla-periodica.qmd
+        - apuntes/fisica-quimica/3eso/05-iones-enlace-masa-molecular.qmd
+        - apuntes/fisica-quimica/3eso/06-formulacion-nomenclatura.qmd
+        - apuntes/fisica-quimica/3eso/07-reacciones-quimicas-mol.qmd
+        - apuntes/fisica-quimica/3eso/08-velocidad-reaccion-quimica-sociedad.qmd
+        - apuntes/fisica-quimica/3eso/09-movimiento.qmd
+        - apuntes/fisica-quimica/3eso/10-fuerzas-leyes-newton.qmd
+        - apuntes/fisica-quimica/3eso/11-energia-uso-racional.qmd
+        - apuntes/fisica-quimica/3eso/12-electricidad-magnetismo.qmd
+    # Matemáticas 1º ESO, bloque A (Sentido numérico) del Decreto 65/2022.
+    # El tema 01 va delante porque las estrategias de resolución de problemas
+    # se usan en todos los demás.
+    - part: "Matemáticas · 1º ESO"
+      chapters:
+        - apuntes/matematicas/1eso/01-resolver-problemas-naturales.qmd
+        - apuntes/matematicas/1eso/02-divisibilidad.qmd
+        - apuntes/matematicas/1eso/03-potencias-raices.qmd
+        - apuntes/matematicas/1eso/04-numeros-enteros.qmd
+        - apuntes/matematicas/1eso/05-fracciones.qmd
+        - apuntes/matematicas/1eso/06-numeros-decimales.qmd
+        - apuntes/matematicas/1eso/07-proporcionalidad-porcentajes.qmd
+        - apuntes/matematicas/1eso/08-lenguaje-algebraico.qmd
+        - apuntes/matematicas/1eso/09-ecuaciones-primer-grado.qmd
+        - apuntes/matematicas/1eso/10-magnitudes-unidades.qmd
+        - apuntes/matematicas/1eso/11-figuras-planas.qmd
+        - apuntes/matematicas/1eso/12-perimetros-areas-circulo.qmd
+        - apuntes/matematicas/1eso/13-coordenadas-graficas-funciones.qmd
+        - apuntes/matematicas/1eso/14-estadistica-probabilidad.qmd
+    # Física y Química 2º ESO al completo, en el orden de los bloques del
+    # Decreto 65/2022: A destrezas (01), B materia (02-05), C cambio (06),
+    # D interacción (07-08) y E energía (09-11).
+    - part: "Física y Química · 2º ESO"
+      chapters:
+        - apuntes/fisica-quimica/2eso/01-medida-trabajo-cientifico.qmd
+        - apuntes/fisica-quimica/2eso/02-estados-materia.qmd
+        - apuntes/fisica-quimica/2eso/03-densidad.qmd
+        - apuntes/fisica-quimica/2eso/04-mezclas-disoluciones.qmd
+        - apuntes/fisica-quimica/2eso/05-atomo-elementos.qmd
+        - apuntes/fisica-quimica/2eso/06-cambios-fisicos-quimicos.qmd
+        - apuntes/fisica-quimica/2eso/07-movimiento.qmd
+        - apuntes/fisica-quimica/2eso/08-fuerzas.qmd
+        - apuntes/fisica-quimica/2eso/09-energia.qmd
+        - apuntes/fisica-quimica/2eso/10-calor-temperatura.qmd
+        - apuntes/fisica-quimica/2eso/11-electricidad.qmd
+    # Cuadernos de ejercicios de Física y Química 2º ESO: uno por tema, cada
+    # uno seguido de su solucionario en fichero aparte (ver APUNTES.md,
+    # "Cuadernos de ejercicios y solucionarios"). Piloto de este formato.
+    - part: "Física y Química · 2º ESO — Cuadernos de ejercicios"
+      chapters:
+        - apuntes/fisica-quimica/2eso/ejercicios/01-medida-trabajo-cientifico-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/01-medida-trabajo-cientifico-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/02-estados-materia-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/02-estados-materia-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/03-densidad-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/03-densidad-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/04-mezclas-disoluciones-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/04-mezclas-disoluciones-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/05-atomo-elementos-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/05-atomo-elementos-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/06-cambios-fisicos-quimicos-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/06-cambios-fisicos-quimicos-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/07-movimiento-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/07-movimiento-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/08-fuerzas-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/08-fuerzas-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/09-energia-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/09-energia-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/10-calor-temperatura-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/10-calor-temperatura-solucionario.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/11-electricidad-ejercicios.qmd
+        - apuntes/fisica-quimica/2eso/ejercicios/11-electricidad-solucionario.qmd
+    # Biología y Geología 1º ESO al completo, en el orden de los bloques del
+    # Decreto 65/2022: A proyecto científico (01), B geología (02-03),
+    # E ecología —atmósfera e hidrosfera— (04-05), C la célula (06),
+    # D seres vivos (07-09) y el resto de E más F (10-12).
+    - part: "Biología y Geología · 1º ESO"
+      chapters:
+        - apuntes/biologia-geologia/1eso/01-trabajo-cientifico.qmd
+        - apuntes/biologia-geologia/1eso/02-geosfera.qmd
+        - apuntes/biologia-geologia/1eso/03-minerales-rocas.qmd
+        - apuntes/biologia-geologia/1eso/04-atmosfera.qmd
+        - apuntes/biologia-geologia/1eso/05-hidrosfera.qmd
+        - apuntes/biologia-geologia/1eso/06-celula.qmd
+        - apuntes/biologia-geologia/1eso/07-clasificacion-seres-vivos.qmd
+        - apuntes/biologia-geologia/1eso/08-plantas.qmd
+        - apuntes/biologia-geologia/1eso/09-animales.qmd
+        - apuntes/biologia-geologia/1eso/10-ecosistemas-suelo.qmd
+        - apuntes/biologia-geologia/1eso/11-cambio-climatico-sostenibilidad.qmd
+        - apuntes/biologia-geologia/1eso/12-salud-habitos.qmd
+    - part: "Biología y Geología · 1º ESO — Cuadernos de ejercicios"
+      chapters:
+        - apuntes/biologia-geologia/1eso/ejercicios/01-trabajo-cientifico-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/01-trabajo-cientifico-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/02-geosfera-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/02-geosfera-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/03-minerales-rocas-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/03-minerales-rocas-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/04-atmosfera-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/04-atmosfera-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/05-hidrosfera-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/05-hidrosfera-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/06-celula-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/06-celula-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/07-clasificacion-seres-vivos-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/07-clasificacion-seres-vivos-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/08-plantas-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/08-plantas-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/09-animales-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/09-animales-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/10-ecosistemas-suelo-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/10-ecosistemas-suelo-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/11-cambio-climatico-sostenibilidad-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/11-cambio-climatico-sostenibilidad-solucionario.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/12-salud-habitos-ejercicios.qmd
+        - apuntes/biologia-geologia/1eso/ejercicios/12-salud-habitos-solucionario.qmd
+    # Biología y Geología 3º ESO: A proyecto científico (01), B geología
+    # (02-03), C cuerpo humano (04-08), D salud y enfermedad (09-10) y
+    # E hábitos saludables (11-12).
+    - part: "Biología y Geología · 3º ESO"
+      chapters:
+        - apuntes/biologia-geologia/3eso/01-trabajo-cientifico-informacion.qmd
+        - apuntes/biologia-geologia/3eso/02-energia-interna.qmd
+        - apuntes/biologia-geologia/3eso/03-procesos-externos.qmd
+        - apuntes/biologia-geologia/3eso/04-organizacion-cuerpo-humano.qmd
+        - apuntes/biologia-geologia/3eso/05-nutricion-digestivo.qmd
+        - apuntes/biologia-geologia/3eso/06-nutricion-respiracion-circulacion.qmd
+        - apuntes/biologia-geologia/3eso/07-funcion-relacion.qmd
+        - apuntes/biologia-geologia/3eso/08-reproduccion-adolescencia.qmd
+        - apuntes/biologia-geologia/3eso/09-salud-enfermedad.qmd
+        - apuntes/biologia-geologia/3eso/10-inmunidad-vacunas.qmd
+        - apuntes/biologia-geologia/3eso/11-sexualidad-prevencion.qmd
+        - apuntes/biologia-geologia/3eso/12-habitos-salud-mental.qmd
+    - part: "Biología y Geología · 3º ESO — Cuadernos de ejercicios"
+      chapters:
+        - apuntes/biologia-geologia/3eso/ejercicios/01-trabajo-cientifico-informacion-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/01-trabajo-cientifico-informacion-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/02-energia-interna-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/02-energia-interna-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/03-procesos-externos-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/03-procesos-externos-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/04-organizacion-cuerpo-humano-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/04-organizacion-cuerpo-humano-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/05-nutricion-digestivo-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/05-nutricion-digestivo-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/06-nutricion-respiracion-circulacion-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/06-nutricion-respiracion-circulacion-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/07-funcion-relacion-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/07-funcion-relacion-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/08-reproduccion-adolescencia-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/08-reproduccion-adolescencia-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/09-salud-enfermedad-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/09-salud-enfermedad-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/10-inmunidad-vacunas-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/10-inmunidad-vacunas-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/11-sexualidad-prevencion-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/11-sexualidad-prevencion-solucionario.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/12-habitos-salud-mental-ejercicios.qmd
+        - apuntes/biologia-geologia/3eso/ejercicios/12-habitos-salud-mental-solucionario.qmd
+    # Física y Química 4º ESO (materia optativa), en el orden de los bloques
+    # del Decreto 65/2022: A destrezas (01), B materia —gases, átomo,
+    # estructura electrónica, enlace, mol, nomenclatura inorgánica y
+    # orgánica— (02-08), C cambio (09-10) y D interacción y E energía (11-13).
+    - part: "Física y Química · 4º ESO"
+      chapters:
+        - apuntes/fisica-quimica/4eso/01-trabajo-cientifico-4eso.qmd
+        - apuntes/fisica-quimica/4eso/02-gases-disoluciones.qmd
+        - apuntes/fisica-quimica/4eso/03-modelos-atomicos.qmd
+        - apuntes/fisica-quimica/4eso/04-estructura-electronica-tabla-periodica.qmd
+        - apuntes/fisica-quimica/4eso/05-enlace-quimico.qmd
+        - apuntes/fisica-quimica/4eso/06-mol-calculos-quimicos.qmd
+        - apuntes/fisica-quimica/4eso/07-formulacion-nomenclatura-inorganica.qmd
+        - apuntes/fisica-quimica/4eso/08-introduccion-quimica-organica.qmd
+        - apuntes/fisica-quimica/4eso/09-ecuaciones-quimicas-estequiometria.qmd
+        - apuntes/fisica-quimica/4eso/10-tipos-reacciones-velocidad-reaccion.qmd
+        - apuntes/fisica-quimica/4eso/11-cinematica-movimiento-rectilineo-circular.qmd
+        - apuntes/fisica-quimica/4eso/12-fuerzas-gravitacion-presion-fluidos.qmd
+        - apuntes/fisica-quimica/4eso/13-energia-trabajo-calor-ondas.qmd
+    # Biología y Geología 4º ESO (materia optativa): A proyecto científico
+    # (01), B la célula (02), C genética y evolución (03-07), D geología
+    # —estructura, riesgos y cortes geológicos— (08-10) y E la Tierra en el
+    # universo (11-12).
+    - part: "Biología y Geología · 4º ESO"
+      chapters:
+        - apuntes/biologia-geologia/4eso/01-trabajo-cientifico-4eso.qmd
+        - apuntes/biologia-geologia/4eso/02-celula-ciclo-mitosis-meiosis.qmd
+        - apuntes/biologia-geologia/4eso/03-adn-arn-expresion-genica.qmd
+        - apuntes/biologia-geologia/4eso/04-mutaciones-cancer-biodiversidad.qmd
+        - apuntes/biologia-geologia/4eso/05-genetica-mendeliana-problemas-herencia.qmd
+        - apuntes/biologia-geologia/4eso/06-herencia-sexo-codominancia-alelismo.qmd
+        - apuntes/biologia-geologia/4eso/07-evolucion-hominizacion.qmd
+        - apuntes/biologia-geologia/4eso/08-estructura-dinamica-geosfera.qmd
+        - apuntes/biologia-geologia/4eso/09-procesos-geologicos-riesgos-naturales.qmd
+        - apuntes/biologia-geologia/4eso/10-cortes-geologicos-tiempo-geologico.qmd
+        - apuntes/biologia-geologia/4eso/11-origen-universo-sistema-solar.qmd
+        - apuntes/biologia-geologia/4eso/12-origen-vida-astrobiologia.qmd
+    # Matemáticas 2º ESO al completo: números y álgebra (01-06), funciones
+    # lineales (07), geometría —semejanza, Tales, Pitágoras, cuerpos y
+    # movimientos— (08-10) y estadística y probabilidad (11-12).
+    - part: "Matemáticas · 2º ESO"
+      chapters:
+        - apuntes/matematicas/2eso/01-notacion-cientifica.qmd
+        - apuntes/matematicas/2eso/02-potencias-raices-jerarquia.qmd
+        - apuntes/matematicas/2eso/03-proporcionalidad-porcentajes-financiera.qmd
+        - apuntes/matematicas/2eso/04-polinomios.qmd
+        - apuntes/matematicas/2eso/05-ecuaciones-segundo-grado.qmd
+        - apuntes/matematicas/2eso/06-sistemas-ecuaciones-lineales.qmd
+        - apuntes/matematicas/2eso/07-funciones-lineales.qmd
+        - apuntes/matematicas/2eso/08-semejanza-tales-pitagoras.qmd
+        - apuntes/matematicas/2eso/09-cuerpos-geometricos.qmd
+        - apuntes/matematicas/2eso/10-movimientos-en-el-plano.qmd
+        - apuntes/matematicas/2eso/11-estadistica-dispersion.qmd
+        - apuntes/matematicas/2eso/12-probabilidad.qmd
+    # Matemáticas 3º ESO al completo: números y álgebra —incluye interés y
+    # sucesiones— (01-07), funciones cuadráticas (08), geometría —trigonometría,
+    # poliedros y movimientos— (09-11) y estadística y probabilidad (12-13).
+    - part: "Matemáticas · 3º ESO"
+      chapters:
+        - apuntes/matematicas/3eso/01-racionales-irracionales-precision.qmd
+        - apuntes/matematicas/3eso/02-potencias-radicales-logaritmos.qmd
+        - apuntes/matematicas/3eso/03-proporcionalidad-compuesta-porcentajes-encadenados.qmd
+        - apuntes/matematicas/3eso/04-interes-simple-compuesto.qmd
+        - apuntes/matematicas/3eso/05-sucesiones-progresiones.qmd
+        - apuntes/matematicas/3eso/06-division-ruffini-factorizacion.qmd
+        - apuntes/matematicas/3eso/07-ecuaciones-sistemas.qmd
+        - apuntes/matematicas/3eso/08-funciones-cuadraticas.qmd
+        - apuntes/matematicas/3eso/09-trigonometria-seno-coseno-tangente.qmd
+        - apuntes/matematicas/3eso/10-poliedros-esfera-euler.qmd
+        - apuntes/matematicas/3eso/11-movimientos-modelizacion-geometrica.qmd
+        - apuntes/matematicas/3eso/12-estadistica-continua-dispersion-diagramas-caja.qmd
+        - apuntes/matematicas/3eso/13-probabilidad-combinatoria.qmd
+    # Matemáticas 4º ESO, opción A (enseñanzas aplicadas), al completo:
+    # números y álgebra (01-07), funciones (08-09), geometría —trigonometría
+    # y geometría dinámica— (10-11) y estadística y probabilidad (12-13).
+    - part: "Matemáticas · 4º ESO (opción A)"
+      chapters:
+        - apuntes/matematicas/4esoA/01-numeros-reales-conjuntos-intervalos-estimacion.qmd
+        - apuntes/matematicas/4esoA/02-potencias-radicales-logaritmos.qmd
+        - apuntes/matematicas/4esoA/03-proporcionalidad-educacion-financiera.qmd
+        - apuntes/matematicas/4esoA/04-polinomios-ruffini-fracciones-algebraicas.qmd
+        - apuntes/matematicas/4esoA/05-ecuaciones-grado-superior-dos.qmd
+        - apuntes/matematicas/4esoA/06-inecuaciones-primer-grado-una-dos-variables.qmd
+        - apuntes/matematicas/4esoA/07-ecuaciones-fracciones-algebraicas-exponenciales.qmd
+        - apuntes/matematicas/4esoA/08-funciones-dominio-crecimiento-tvm-continuidad.qmd
+        - apuntes/matematicas/4esoA/09-funciones-trozos-derivacion-aproximada.qmd
+        - apuntes/matematicas/4esoA/10-trigonometria-pendiente-angulos-repaso-razones.qmd
+        - apuntes/matematicas/4esoA/11-geometria-dinamica-formas-movimientos-modelizacion.qmd
+        - apuntes/matematicas/4esoA/12-estadistica-bidimensional-regresion-lineal.qmd
+        - apuntes/matematicas/4esoA/13-probabilidad-conjuntos-combinatoria.qmd
+    # Matemáticas 4º ESO, opción B (enseñanzas académicas), al completo: es
+    # una serie independiente de la opción A, no compartida por el mismo
+    # alumnado. Números y álgebra (01-07), geometría —trigonometría completa,
+    # teoremas del seno/coseno, geometría analítica y semejanza— (08-11),
+    # funciones —incluidos límites y derivación aproximada— (12-14) y
+    # estadística y probabilidad (15-16).
+    - part: "Matemáticas · 4º ESO (opción B)"
+      chapters:
+        - apuntes/matematicas/4esoB/01-numeros-reales-conjuntos-intervalos-estimacion.qmd
+        - apuntes/matematicas/4esoB/02-potencias-radicales-logaritmos.qmd
+        - apuntes/matematicas/4esoB/03-proporcionalidad-consolidacion.qmd
+        - apuntes/matematicas/4esoB/04-polinomios-ruffini-teorema-resto-factorizacion.qmd
+        - apuntes/matematicas/4esoB/05-ecuaciones-sistemas-no-lineales.qmd
+        - apuntes/matematicas/4esoB/06-inecuaciones-sistemas-inecuaciones.qmd
+        - apuntes/matematicas/4esoB/07-ecuaciones-radicales-exponenciales-logaritmicas.qmd
+        - apuntes/matematicas/4esoB/08-trigonometria-angulos-razones-completas-inversas.qmd
+        - apuntes/matematicas/4esoB/09-teoremas-seno-coseno.qmd
+        - apuntes/matematicas/4esoB/10-geometria-analitica-vectores-ecuaciones-recta.qmd
+        - apuntes/matematicas/4esoB/11-semejanza-triangulos-altura-cateto-aplicaciones.qmd
+        - apuntes/matematicas/4esoB/12-funciones-dominio-simetria-tvm-trozos.qmd
+        - apuntes/matematicas/4esoB/13-funciones-exponenciales-logaritmicas-trigonometricas.qmd
+        - apuntes/matematicas/4esoB/14-limites-numero-e-derivacion-aproximada.qmd
+        - apuntes/matematicas/4esoB/15-estadistica-bidimensional-regresion-lineal.qmd
+        - apuntes/matematicas/4esoB/16-probabilidad-condicionada-numeros-combinatorios.qmd
+
+lang: es
+
+format:
+  html:
+    theme: cosmo
+    css: estilo/apuntes.css
+    toc: true
+    toc-title: "En este tema"
+    number-sections: true
+    html-math-method: katex
+    code-copy: true
+  pdf:
+    documentclass: scrreprt
+    papersize: a4
+    geometry:
+      - top=25mm
+      - bottom=25mm
+      - left=25mm
+      - right=25mm
+    number-sections: true
+    colorlinks: true
+    # xelatex + estas dos familias, no las que trae scrreprt por defecto
+    # (Latin Modern): los apuntes usan ● ●● ●●● para los niveles de
+    # ejercicio y cuadros con caracteres de dibujo de caja (─│┐┘...) en
+    # bloques de código, y Latin Modern Roman/Mono no tiene esos glifos.
+    # Sin esto, `quarto render --to pdf` compila pero deja huecos en blanco
+    # donde debería haber un ● o una línea de un diagrama. Comprobado
+    # generando el PDF de un tema real con y sin esta opción.
+    pdf-engine: xelatex
+    mainfont: "DejaVu Serif"
+    monofont: "DejaVu Sans Mono"
+  odt:
+    toc: true
+    number-sections: true
+    # ODT no soporta callouts propios de Quarto igual que HTML/PDF (los
+    # renderiza vía Pandoc como texto con encabezado en negrita en vez de un
+    # recuadro de color); es una degradación aceptada, no un error. Se piden
+    # aparte de html/pdf para quien necesita editar el apunte en LibreOffice
+    # u OpenOffice (p. ej. para adaptaciones curriculares).
+
+# Los callouts sostienen las convenciones de APUNTES.md:
+#   note    -> Vocabulario
+#   warning -> Error frecuente
+#   tip     -> Recuerda
+#   caution -> Recuperación espaciada

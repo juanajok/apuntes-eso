@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Diagrama de árbol para elegir 2 de 3 elementos, con orden y sin repetir</title>
+  <desc id="desc">Un diagrama de árbol que cuenta las formas de elegir dos elementos, con orden, de un conjunto de tres letras: A, B y C, sin poder repetir ninguna. Desde el punto de inicio salen tres ramas, una por cada letra posible en primer lugar: A, B y C. Desde cada una de esas tres ramas salen solo dos ramas más, correspondientes a las dos letras que quedan disponibles para el segundo lugar, porque la letra ya elegida en el primer nivel no puede repetirse. Así, desde A salen ramas hacia B y hacia C; desde B salen ramas hacia A y hacia C; y desde C salen ramas hacia A y hacia B. Cada uno de los seis caminos completos del árbol termina en una pareja ordenada distinta: (A,B), (A,C), (B,A), (B,C), (C,A) y (C,B). En total hay 3 por 2 igual a 6 caminos, que es el resultado de la variación de 3 elementos tomados de 2 en 2.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="350" y="22" class="tt" text-anchor="middle">Elegir 2 de 3 elementos {A, B, C}, con orden y sin repetir</text>
+  <text x="260" y="42" class="pq" text-anchor="middle">1.ª elección: 3 posibilidades</text>
+  <text x="480" y="42" class="pq" text-anchor="middle">2.ª elección: solo 2 (no se repite la 1.ª)</text>
+  <circle cx="60" cy="200" r="4.5" fill="#1f2933"/>
+  <text x="45" y="204" class="pq" text-anchor="end">Inicio</text>
+  <line x1="60" y1="200" x2="260" y2="80" stroke="#3d7ea6" stroke-width="2"/>
+  <line x1="60" y1="200" x2="260" y2="200" stroke="#c0563a" stroke-width="2"/>
+  <line x1="60" y1="200" x2="260" y2="320" stroke="#c99a2e" stroke-width="2"/>
+  <circle cx="260" cy="80" r="14" fill="#3d7ea6" fill-opacity="0.2" stroke="#3d7ea6" stroke-width="1.8"/>
+  <text x="260" y="85" class="et" text-anchor="middle" fill="#3d7ea6">A</text>
+  <circle cx="260" cy="200" r="14" fill="#c0563a" fill-opacity="0.2" stroke="#c0563a" stroke-width="1.8"/>
+  <text x="260" y="205" class="et" text-anchor="middle" fill="#c0563a">B</text>
+  <circle cx="260" cy="320" r="14" fill="#c99a2e" fill-opacity="0.2" stroke="#c99a2e" stroke-width="1.8"/>
+  <text x="260" y="325" class="et" text-anchor="middle" fill="#c99a2e">C</text>
+  <line x1="274" y1="80" x2="480" y2="50" stroke="#3d7ea6" stroke-width="1.8"/>
+  <line x1="274" y1="80" x2="480" y2="110" stroke="#3d7ea6" stroke-width="1.8"/>
+  <text x="480" y="46" class="et" text-anchor="middle" fill="#3d7ea6">B</text>
+  <text x="480" y="106" class="et" text-anchor="middle" fill="#3d7ea6">C</text>
+  <text x="565" y="46" class="pq" text-anchor="start">(A, B)</text>
+  <text x="565" y="106" class="pq" text-anchor="start">(A, C)</text>
+  <line x1="274" y1="200" x2="480" y2="170" stroke="#c0563a" stroke-width="1.8"/>
+  <line x1="274" y1="200" x2="480" y2="230" stroke="#c0563a" stroke-width="1.8"/>
+  <text x="480" y="166" class="et" text-anchor="middle" fill="#c0563a">A</text>
+  <text x="480" y="226" class="et" text-anchor="middle" fill="#c0563a">C</text>
+  <text x="565" y="166" class="pq" text-anchor="start">(B, A)</text>
+  <text x="565" y="226" class="pq" text-anchor="start">(B, C)</text>
+  <line x1="274" y1="320" x2="480" y2="290" stroke="#c99a2e" stroke-width="1.8"/>
+  <line x1="274" y1="320" x2="480" y2="350" stroke="#c99a2e" stroke-width="1.8"/>
+  <text x="480" y="286" class="et" text-anchor="middle" fill="#c99a2e">A</text>
+  <text x="480" y="346" class="et" text-anchor="middle" fill="#c99a2e">B</text>
+  <text x="565" y="286" class="pq" text-anchor="start">(C, A)</text>
+  <text x="565" y="346" class="pq" text-anchor="start">(C, B)</text>
+  <text x="350" y="384" class="et" text-anchor="middle">6 caminos en total: V₃,₂ = 3 × 2 = 6</text>
+</svg>

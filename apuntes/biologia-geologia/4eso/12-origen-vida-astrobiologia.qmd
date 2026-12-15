@@ -1,0 +1,430 @@
+---
+title: "El origen de la vida y la astrobiología"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 12
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La Tierra en el universo"
+saberes_basicos: >
+  Hipótesis sobre el origen de la vida en la Tierra. Discusión sobre las
+  principales investigaciones en el campo de la astrobiología. Valoración de
+  la habitabilidad de la Tierra y de su fragilidad y la importancia del
+  cuidado del medio ambiente.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartado 2 (De la química a la primera célula) y apartado 4 (La astrobiología: buscar vida en otros mundos): analizar el esquema de pasos hacia la primera célula y los criterios de búsqueda de biofirmas, formando una opinión propia fundamentada."
+  - codigo: "2.2"
+    texto: "Contrastar la veracidad de la información sobre temas biológicos y geológicos o trabajos científicos, utilizando fuentes fiables y adoptando una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc."
+    donde: "Apartado 3 (Ciencia y pseudociencia: distinguir una hipótesis de un bulo): identificar qué hace científica a una explicación sobre el origen de la vida frente a una creencia infundada."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución."
+    donde: "Apartado 5 (La ciencia como tarea colectiva): valorar por qué la investigación sobre el origen de la vida y la astrobiología exige la colaboración de muchas disciplinas y personas."
+objetivos:
+  - "Explicar las hipótesis históricas y la hipótesis actual sobre el origen de la vida en la Tierra"
+  - "Argumentar por qué una explicación científica se distingue de una pseudociencia o un bulo"
+  - "Describir qué es la astrobiología y qué estrategias usa para buscar vida en otros mundos"
+  - "Valorar la investigación científica como una labor colectiva e interdisciplinar"
+  - "Justificar la importancia de cuidar el medio ambiente a partir de la fragilidad de la Tierra como planeta habitable"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia (4quincena9: el origen de la vida, primeras teorías y teoría actual)"
+    autoria: "Proyecto ED@D, Ministerio de Educación (edición CIDEAD)"
+    uso: "consulta del alcance y la secuencia habituales al presentar las hipótesis históricas (creacionismo, generación espontánea, panspermia) y la hipótesis actual del origen de la vida. Contenido, casos y redacción de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Explicar las hipótesis históricas y la hipótesis actual sobre el origen de la vida en la Tierra"
+    actividades: "Apartado 1 (El problema del origen de la vida) y apartado 2 (De la química a la primera célula), ejercicios de esas secciones"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Argumentar por qué una explicación científica se distingue de una pseudociencia o un bulo"
+    actividades: "Apartado 3 (Ciencia y pseudociencia: distinguir una hipótesis de un bulo), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Describir qué es la astrobiología y qué estrategias usa para buscar vida en otros mundos"
+    actividades: "Apartado 4 (La astrobiología: buscar vida en otros mundos), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Valorar la investigación científica como una labor colectiva e interdisciplinar"
+    actividades: "Apartado 5 (La ciencia como tarea colectiva), ejercicios de esa sección"
+    criterio: "2.3"
+  - objetivo: "Justificar la importancia de cuidar el medio ambiente a partir de la fragilidad de la Tierra como planeta habitable"
+    actividades: "Apartado 6 (Un planeta frágil: cerrar el curso), ejercicios de esa sección"
+    criterio: "2.3" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, esquemas de pasos (de moléculas a célula, de hipótesis a teoría) presentados como listas ordenadas y tablas comparativas, y el resumen visual final; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado con concepto nuevo, incluida la redacción argumentada de valoraciones propias en los apartados 3 y 5."
+  implicacion: "El gancho inicial y el cierre del tema (apartado 6) conectan la pregunta por el origen de la vida con la responsabilidad de cuidar la única Tierra conocida donde esa vida existe, como cierre reflexivo del curso."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | E · La Tierra en el universo |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Qué hizo habitable a la Tierra (tema 11); estructura básica de la célula (tema 2); la evolución y el neodarwinismo (tema 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** las hipótesis históricas y la hipótesis actual sobre el origen de la vida.
+2. **Argumentar** por qué una explicación es científica y otra es un bulo.
+3. **Describir** qué es la astrobiología y cómo busca vida en otros mundos.
+4. **Valorar** la investigación científica como labor colectiva.
+5. **Justificar** la importancia de cuidar el medio ambiente por la fragilidad de la Tierra.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 11: ¿qué características hicieron habitable a la Tierra?
+2. Del tema 2: ¿cuál es la unidad básica de todos los seres vivos?
+3. Del tema 7: ¿qué es la selección natural, en una frase?
+4. De 3º ESO: ¿qué necesita una reacción química para producirse (algún tipo de energía de activación, por ejemplo)?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Distancia adecuada al Sol, tamaño suficiente para retener atmósfera, atmósfera protectora, campo magnético, actividad geológica interna y agua líquida, todo a la vez.
+2. La **célula**: todo ser vivo está formado por una o más células.
+3. El mecanismo por el que los individuos mejor adaptados a su ambiente tienen más probabilidades de sobrevivir y dejar descendencia, transmitiendo esas características.
+4. Necesita energía (por ejemplo, calor, radiación o descargas eléctricas) para romper y formar nuevos enlaces entre átomos.
+
+La respuesta 4 es más importante de lo que parece: vas a necesitarla en el
+apartado 2, cuando veas de dónde pudo salir la energía para formar las
+primeras moléculas de la vida.
+:::
+
+## La pregunta que ninguna otra ciencia puede responder sola
+
+Preguntar de dónde viene la vida no es solo una pregunta de Biología. Para
+responderla hace falta Geología (¿cómo era la Tierra hace 4 000 millones de
+años?), Química (¿qué reacciones son posibles con esos materiales?),
+Física (¿de dónde salió la energía?) y Astronomía (¿pudo llegar algo desde
+fuera?).
+
+Es, probablemente, la pregunta científica más difícil que vas a encontrar en
+toda la etapa: no hay una máquina del tiempo que permita comprobarla
+directamente, así que hay que reconstruirla con indicios, experimentos y
+mucha colaboración entre disciplinas.
+
+Este es también el último tema del curso. Y no es casualidad que termine
+donde empezó todo: preguntando por la vida, y por lo frágil que es tenerla.
+
+## 1. El problema del origen de la vida
+
+### 1.1 Explicaciones históricas, ya descartadas
+
+Antes de que existiera el método científico moderno, se dieron varias
+explicaciones al origen de la vida que hoy se consideran superadas:
+
+| Explicación histórica | En qué consistía | Por qué se descartó |
+|---|---|---|
+| **Creacionismo** | La vida fue creada de forma sobrenatural, sin más explicación | No es una hipótesis contrastable con observación o experimento |
+| **Generación espontánea** | Los seres vivos surgen directamente de la materia inerte (por ejemplo, moscas de la carne podrida) | Refutada experimentalmente por Louis Pasteur en el siglo XIX, con experimentos controlados que demostraron que la vida solo surge de vida previa |
+| **Panspermia** | La vida (o sus componentes básicos) llegó a la Tierra desde el espacio, en meteoritos o cometas | No está descartada del todo, pero solo traslada el problema a otro lugar: no explica cómo surgió la vida allí |
+
+### 1.2 Qué exige hoy una hipótesis científica sobre este tema
+
+Una explicación científica actual sobre el origen de la vida tiene que
+cumplir una condición que ninguna de las anteriores cumplía del todo: cada
+paso propuesto debe poder **comprobarse experimentalmente**, aunque sea en
+condiciones simuladas de laboratorio, no solo darse por supuesto.
+
+### Ejercicios
+
+1. ● Nombra las tres explicaciones históricas citadas sobre el origen de la vida.
+2. ● ¿Quién refutó experimentalmente la generación espontánea?
+3. ●● Explica por qué la panspermia, aunque siga citándose hoy, no resuelve realmente el problema del origen de la vida.
+4. ●●● ¿Por qué el creacionismo no se considera una hipótesis científica, aunque pueda ser una creencia respetable? Relaciona tu respuesta con la idea de «comprobable experimentalmente».
+
+## 2. De la química a la primera célula
+
+### 2.1 Los pasos que hay que explicar
+
+La hipótesis actual no intenta explicar «la vida» de golpe, sino una
+secuencia de pasos, cada uno más comprobable que el anterior:
+
+$$\text{moléculas sencillas} \rightarrow \text{biomoléculas} \rightarrow
+\text{organización celular}$$
+
+1. **Origen de moléculas orgánicas sencillas** a partir de gases de la
+   atmósfera primitiva (metano, amoniaco, hidrógeno, vapor de agua) y una
+   fuente de energía (descargas eléctricas, radiación ultravioleta, calor
+   volcánico).
+2. **Origen de biomoléculas complejas** (aminoácidos, azúcares, bases
+   nitrogenadas) a partir de esas moléculas sencillas.
+3. **Origen de la organización celular**: esas biomoléculas se agrupan
+   dentro de una membrana que las aísla del exterior, dando lugar a
+   estructuras capaces de mantenerse y, con el tiempo, de replicarse.
+
+### 2.2 Un experimento clave
+
+En 1953, los científicos **Stanley Miller y Harold Urey** diseñaron un
+experimento para poner a prueba el primer paso: recrearon en el laboratorio
+una atmósfera parecida a la que se suponía que tenía la Tierra primitiva, le
+aplicaron descargas eléctricas simulando rayos, y comprobaron que se
+formaban aminoácidos, componentes básicos de las proteínas, a partir de
+moléculas mucho más simples.
+
+Ese experimento no demostró cómo surgió la vida. Demostró algo más modesto y
+más importante: que el **primer paso** de la secuencia —moléculas sencillas
+a biomoléculas— es químicamente posible sin intervención de ningún ser vivo.
+
+### Ejemplo resuelto
+
+*Un alumno afirma: «El experimento de Miller y Urey demostró que la vida
+puede crearse en un laboratorio». ¿Es correcta esta afirmación?*
+
+Se compara la afirmación con lo que el experimento comprobó realmente:
+
+- El experimento partió de gases sencillos (metano, amoniaco, hidrógeno,
+  agua) y energía (descargas eléctricas).
+- El resultado fueron **aminoácidos**, que son biomoléculas, pero no son
+  seres vivos ni células.
+- No se formó ninguna estructura capaz de mantenerse ni replicarse por sí
+  misma.
+
+La afirmación **no es correcta**. El experimento demostró el primer paso de
+la secuencia —de moléculas sencillas a biomoléculas—, no la secuencia
+completa hasta una célula. Confundir «se formaron biomoléculas» con «se creó
+vida» es exagerar la conclusión más allá de lo que los datos permiten.
+
+### Ejercicios
+
+1. ● Ordena los tres pasos de la hipótesis actual sobre el origen de la vida.
+2. ● ¿Qué gases y qué fuente de energía usaron Miller y Urey en su experimento?
+3. ●● ¿Qué demostró exactamente el experimento de Miller y Urey, y qué no demostró?
+4. ●●● Explica por qué dividir el problema en tres pasos comprobables por separado es una estrategia científicamente más sólida que intentar explicar el origen de la vida de una sola vez.
+
+### Ejemplo a medias
+
+*Un experimento simula la atmósfera de la Tierra primitiva y una fuente de
+energía, y tras varios días obtiene azúcares sencillos y algunas bases
+nitrogenadas (componentes del ADN), pero ninguna estructura con membrana ni
+capacidad de replicarse.*
+
+Sitúa el resultado en la secuencia de pasos:
+
+- Los azúcares y las bases nitrogenadas son `________________`, no
+  moléculas sencillas ni células.
+- El experimento respalda entonces el paso `________________` de la
+  secuencia (origen de moléculas sencillas → origen de biomoléculas → origen
+  de la organización celular).
+- Para respaldar el tercer paso haría falta observar, además,
+  `\underline{\phantom{una estructura con membrana capaz de mantenerse y replicarse}}`.
+
+¿Por qué sería incorrecto afirmar, con estos resultados, que el experimento
+demuestra el origen completo de la vida?
+
+## 3. Ciencia y pseudociencia: distinguir una hipótesis de un bulo
+
+El origen de la vida es un tema que atrae mucha información sin base
+científica: desde teorías conspirativas hasta bulos que circulan por redes
+sociales presentados como si fueran ciencia.
+
+Una explicación científica y una pseudociencia se pueden distinguir por
+varios rasgos:
+
+| Rasgo | Explicación científica | Pseudociencia o bulo |
+|---|---|---|
+| **Contrastable** | Propone algo que se puede comprobar con experimentos u observaciones | No propone nada comprobable, o evita la comprobación |
+| **Revisión por otros expertos** | Se publica y se somete a la crítica de otros científicos | Se difunde sin pasar ningún control de calidad |
+| **Se corrige con nuevos datos** | Cambia si aparecen datos que la contradicen | Se mantiene igual pase lo que pase, o reinterpreta cualquier dato a su favor |
+| **Fuente** | Instituciones científicas, revistas revisadas por pares | Webs sin autoría clara, cadenas de mensajes, publicaciones sin revisión |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que una explicación es fiable solo porque suena técnica o usa
+palabras científicas.
+
+Un bulo bien redactado, con vocabulario técnico y aspecto serio, sigue
+siendo un bulo si no es contrastable, no ha sido revisado por otros
+expertos y no cambia ante nuevos datos. La forma no garantiza el fondo:
+hay que mirar los cuatro rasgos de la tabla, no solo el estilo del texto.
+:::
+
+### Ejercicios
+
+1. ● Nombra dos rasgos que distinguen una explicación científica de un bulo.
+2. ● ¿Por qué es importante que una hipótesis científica sea contrastable?
+3. ●● Explica con tus palabras qué significa que la ciencia «se corrige con nuevos datos», y por qué eso es una fortaleza y no una debilidad.
+4. ●●● Imagina que encuentras en internet un artículo que afirma haber demostrado «la explicación definitiva» del origen de la vida, sin citar ningún experimento ni ninguna revista científica. Redacta, en 3-4 líneas, una valoración crítica fundamentada de por qué desconfiarías de esa afirmación.
+
+## 4. La astrobiología: buscar vida en otros mundos
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 11 (apartado 5): ¿qué seis condiciones hicieron habitable a la
+Tierra? Van a ser exactamente lo que la astrobiología busca en otros
+planetas.
+:::
+
+La **astrobiología** es el campo de investigación que estudia el origen, la
+evolución y la distribución de la vida, tanto en la Tierra como fuera de
+ella. Es, por definición, una ciencia interdisciplinar: reúne biología,
+geología, química, física y astronomía.
+
+Como no se puede visitar físicamente la mayoría de los lugares que interesan,
+la astrobiología busca **biofirmas**: señales indirectas compatibles con la
+presencia de vida, como determinados gases en la atmósfera de un exoplaneta
+(por ejemplo, combinaciones de oxígeno y metano difíciles de explicar sin
+procesos biológicos) o compuestos orgánicos en muestras de suelo marciano.
+
+Dos líneas de trabajo habituales:
+
+- **Dentro del sistema solar**: misiones que analizan directamente suelo,
+  rocas o atmósfera de otros cuerpos (por ejemplo, los vehículos robóticos
+  que han explorado la superficie de Marte).
+- **Fuera del sistema solar**: telescopios que detectan exoplanetas y
+  analizan la luz que atraviesa su atmósfera para deducir su composición,
+  buscando planetas dentro de la zona de habitabilidad de su estrella.
+
+### Ejercicios
+
+1. ● Define astrobiología con tus propias palabras.
+2. ● ¿Qué es una biofirma?
+3. ●● ¿Por qué se dice que la astrobiología es una ciencia interdisciplinar? Cita al menos tres disciplinas que reúne.
+4. ●●● Un telescopio detecta en la atmósfera de un exoplaneta una combinación de gases difícil de explicar sin procesos biológicos, pero no puede confirmar su origen. Redacta una conclusión prudente y fundamentada sobre lo que se puede afirmar y lo que no, aplicando lo aprendido en el apartado 3 sobre el rigor científico.
+
+## 5. La ciencia como tarea colectiva
+
+Nada de lo visto en este tema es obra de una sola persona. El experimento de
+Miller y Urey necesitó a dos investigadores trabajando juntos; interpretar
+una biofirma en un exoplaneta requiere astrónomos, químicos y biólogos
+colaborando sobre los mismos datos; una misión espacial de búsqueda de vida
+implica a cientos de personas de distintos países, desde ingeniería hasta
+biología.
+
+Esta forma de trabajar tiene una consecuencia importante para cómo se
+entiende la ciencia:
+
+- El conocimiento científico **no es obra de genios aislados**, sino el
+  resultado acumulado de muchas personas, muchos experimentos y muchas
+  correcciones a lo largo del tiempo.
+- Las hipótesis de hoy sobre el origen de la vida **no son definitivas**:
+  se seguirán revisando según lleguen nuevos datos, tal y como ya ocurrió
+  con las explicaciones históricas del apartado 1.
+- Valorar la ciencia como labor colectiva significa reconocer el trabajo de
+  quienes la hacen posible, no solo el de quienes firman el artículo final.
+
+### Ejercicios
+
+1. ● Pon un ejemplo, de los citados en el tema, de investigación científica que requirió colaboración entre disciplinas.
+2. ●● Explica por qué el conocimiento científico actual sobre el origen de la vida no se puede considerar «definitivo».
+3. ●●● Elige una investigación científica reciente que conozcas (de cualquier campo) y explica, en un párrafo breve, por qué necesitó la colaboración de personas de distintas disciplinas o países.
+
+## 6. Un planeta frágil: cerrar el curso
+
+Has visto en este tema lo difícil que fue que la vida llegara a existir:
+moléculas concretas, en un planeta con condiciones muy específicas, durante
+miles de millones de años. Y has visto en el tema 11 que esas condiciones
+—distancia al Sol, atmósfera, campo magnético, agua líquida— no son
+sustituibles unas por otras: hacen falta todas a la vez.
+
+De todos los lugares que la astrobiología ha podido estudiar hasta ahora, la
+Tierra sigue siendo el único con vida confirmada. Eso no es un dato
+tranquilizador: es una razón para el cuidado. Un planeta habitable no es un
+estado permanente garantizado, es un equilibrio de condiciones que también
+se puede alterar, y algunas de esas alteraciones —el cambio climático, la
+pérdida de biodiversidad, la contaminación— dependen hoy de decisiones
+humanas.
+
+Terminar el curso preguntando por el origen del universo y de la vida no es
+un adorno: es la manera de entender, con toda la escala posible, por qué
+cuidar el único planeta habitable que conocemos no es una opción entre
+otras, sino la condición para que todo lo demás —incluida la propia
+pregunta por el origen de la vida— siga teniendo sentido.
+
+### Ejercicios
+
+1. ● Nombra dos alteraciones del equilibrio de la Tierra que dependen de decisiones humanas.
+2. ●● Explica, con tus propias palabras, por qué se dice que la habitabilidad de la Tierra es un «equilibrio» y no un estado garantizado para siempre.
+3. ●●● Redacta una reflexión personal breve (5-6 líneas) que conecte lo aprendido sobre lo excepcional y frágil que es un planeta habitable con alguna acción concreta, individual o colectiva, de cuidado del medio ambiente.
+
+## Resumen visual
+
+**De la química a la célula, en tres pasos**
+
+$$\text{moléculas sencillas} \rightarrow \text{biomoléculas} \rightarrow
+\text{organización celular}$$
+
+Miller y Urey (1953) respaldaron experimentalmente el primer paso.
+
+**Ciencia frente a pseudociencia**
+
+| | Ciencia | Pseudociencia / bulo |
+|---|---|---|
+| Comprobable | Sí | No, o evita comprobarse |
+| Revisada por expertos | Sí | No |
+| Se corrige con datos nuevos | Sí | No |
+
+**La astrobiología busca**
+
+Biofirmas dentro del sistema solar (misiones a otros cuerpos) y fuera de él
+(exoplanetas en zona de habitabilidad), con métodos de muchas disciplinas a
+la vez.
+
+**El cierre**
+
+Vida = condiciones muy específicas, muy difíciles de reunir, y hoy solo
+confirmadas en la Tierra. Cuidar ese equilibrio no es opcional.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Las explicaciones históricas del origen de la vida (creacionismo, generación espontánea) están descartadas; la panspermia solo traslada el problema.
+2. La hipótesis actual explica el origen de la vida en tres pasos comprobables: moléculas sencillas, biomoléculas y organización celular.
+3. Una explicación científica es contrastable, se revisa por expertos y se corrige con nuevos datos; un bulo no cumple estos requisitos aunque suene técnico.
+4. La astrobiología busca biofirmas de vida dentro y fuera del sistema solar, uniendo biología, geología, química, física y astronomía.
+5. La Tierra es, hasta hoy, el único planeta con vida confirmada: cuidar su equilibrio es la condición para que esa excepción continúe.
+:::
+
+## Autoevaluación
+
+1. Explica qué le ocurrió a la teoría de la generación espontánea y quién la refutó.
+2. Ordena los tres pasos de la hipótesis actual sobre el origen de la vida.
+3. Explica qué demostró el experimento de Miller y Urey y qué no demostró.
+4. Nombra tres rasgos que distinguen una explicación científica de un bulo.
+5. **Verdadero o falso, justificando:** «Un texto con mucho vocabulario técnico es siempre fiable científicamente».
+6. Define astrobiología y explica por qué es una ciencia interdisciplinar.
+7. ¿Qué es una biofirma? Pon un ejemplo.
+8. **Encuentra el error.** Un alumno afirma: «Los científicos ya saben con seguridad cómo empezó la vida en la Tierra». ¿Qué le falta a esa afirmación?
+9. Explica por qué se dice que la ciencia es una labor colectiva e interdisciplinar.
+10. Justifica, con lo aprendido en el tema, por qué la fragilidad de la Tierra como planeta habitable es una razón para cuidar el medio ambiente.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La generación espontánea proponía que los seres vivos surgían directamente de la materia inerte. Fue refutada experimentalmente por Louis Pasteur en el siglo XIX, mediante experimentos controlados que demostraron que la vida solo surge de vida previa.
+
+2. Origen de moléculas orgánicas sencillas → origen de biomoléculas complejas → origen de la organización celular.
+
+3. Demostró que, a partir de gases sencillos y una fuente de energía (descargas eléctricas), se pueden formar aminoácidos sin intervención de seres vivos: respalda el primer paso de la secuencia. No demostró la formación de una célula ni de vida completa.
+
+4. Tres cualesquiera: ser contrastable, estar sometida a revisión por otros expertos, corregirse ante nuevos datos, proceder de fuentes con autoría clara e instituciones reconocidas.
+
+5. **Falso.** El vocabulario técnico no garantiza que una afirmación sea científica: lo que la hace fiable es que sea contrastable, esté revisada por expertos y se corrija con nuevos datos. Un bulo bien redactado puede sonar técnico y seguir sin cumplir esos requisitos.
+
+6. La astrobiología es el campo de investigación que estudia el origen, la evolución y la distribución de la vida, en la Tierra y fuera de ella. Es interdisciplinar porque reúne biología, geología, química, física y astronomía para poder abordar el problema.
+
+7. Una biofirma es una señal indirecta compatible con la presencia de vida, como determinados gases en la atmósfera de un planeta o compuestos orgánicos en una muestra de suelo. Ejemplo: una combinación de oxígeno y metano en la atmósfera de un exoplaneta, difícil de explicar sin procesos biológicos.
+
+8. Le falta reconocer que las hipótesis actuales, aunque bien respaldadas, siguen siendo objeto de investigación y revisión: no hay observación directa del origen de la vida, solo pasos comprobados por separado en el laboratorio. Afirmar que se sabe «con seguridad» exagera lo que la ciencia puede garantizar hoy.
+
+9. Porque ninguno de los avances vistos en el tema —el experimento de Miller y Urey, la búsqueda de biofirmas, las misiones espaciales— es obra de una sola persona: requieren la colaboración de personas de distintas disciplinas y países, y el conocimiento se construye y se corrige de forma acumulativa a lo largo del tiempo.
+
+10. La Tierra es habitable gracias a una combinación muy específica de condiciones (distancia al Sol, atmósfera, campo magnético, actividad geológica, agua líquida) que no son sustituibles entre sí, y es hasta hoy el único lugar con vida confirmada. Alterar ese equilibrio mediante el cambio climático, la contaminación o la pérdida de biodiversidad pone en riesgo precisamente lo que hace posible la vida, por lo que cuidar el medio ambiente es la condición para mantener esa habitabilidad.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar las hipótesis sobre el origen de la vida | | | |
+| Argumentar ciencia frente a pseudociencia | | | |
+| Describir la astrobiología y sus estrategias | | | |
+| Valorar la ciencia como labor colectiva | | | |
+| Justificar el cuidado del medio ambiente | | | |
+:::
+
+## Para ampliar
+
+- **Centro de Astrobiología (CSIC-INTA)** — Único centro asociado en Europa al Instituto de Astrobiología de la NASA; divulgación en castellano sobre el origen de la vida y la búsqueda de vida en otros planetas. <https://cab.inta-csic.es/>
+- **NASA Astrobiology** — Recursos sobre las misiones y la investigación internacional en astrobiología, con explicación de las biofirmas y la búsqueda de exoplanetas habitables. <https://astrobiology.nasa.gov/>

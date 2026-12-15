@@ -1,0 +1,677 @@
+---
+title: "La evolución y la hominización"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 7
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Genética y evolución"
+saberes_basicos: >
+  Modelo simplificado de la estructura del ADN y del ARN y relación con su
+  función y síntesis. Estrategias de extracción de ADN de una célula
+  eucariota. Análisis de las etapas de la expresión génica, características
+  del código genético y resolución de problemas relacionados con estas.
+  Aproximación al concepto de gen. Dogma central de la biología molecular.
+  Transcripción y traducción del ADN. Relación entre las mutaciones, la
+  replicación del ADN, el cáncer, la evolución y la biodiversidad. Fenotipo y
+  genotipo: definición y diferencias. Estrategias de resolución de problemas
+  sencillos de herencia genética de caracteres con relación de dominancia y
+  recesividad con uno o dos genes. Estrategias de resolución de problemas
+  sencillos de herencia del sexo y de herencia genética de caracteres con
+  relación de codominancia, dominancia incompleta, alelismo múltiple y ligada
+  al sexo con uno o dos genes. Análisis del proceso evolutivo de una o más
+  características concretas de una especie determinada a la luz de la teoría
+  neodarwinista y de otras teorías con relevancia histórica (lamarckismo y
+  darwinismo). Comprensión del hecho evolutivo, estudio y valoración de los
+  mecanismos de evolución. La evolución humana y el proceso de hominización.
+  Leyes de Mendel.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+    donde: "Apartado 3 (interpretar tablas y esquemas de pruebas de la evolución: fósiles, anatomía comparada, biogeografía) y apartado 4 (leer una tabla cronológica de especies del género Homo y extraer conclusiones)."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución."
+    donde: "Apartado 5: analizar cómo el conocimiento sobre la evolución humana ha cambiado con nuevos hallazgos (Atapuerca) y por el trabajo de equipos de investigación de distintas disciplinas."
+objetivos:
+  - "Diferenciar las explicaciones de Lamarck, Darwin y la teoría sintética sobre el cambio de las especies"
+  - "Explicar la selección natural y la deriva genética como mecanismos de la evolución"
+  - "Interpretar pruebas de la evolución presentadas en distintos formatos"
+  - "Situar en orden cronológico las principales especies del género Homo y sus rasgos distintivos"
+  - "Argumentar por qué el conocimiento científico sobre la evolución humana es una obra colectiva y en revisión constante"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia, quincena 9 («El origen de la vida y de las especies»)"
+    autoria: "Proyecto ED@D, Ministerio de Educación y CIDEAD"
+    uso: "consulta del alcance y la secuencia habituales para presentar las teorías evolucionistas, los mecanismos de la evolución y el proceso de hominización en 4º de ESO. Los ejemplos, casos concretos y redacción de este apunte son de elaboración propia; no se ha reproducido ningún texto de la fuente."
+trazabilidad:
+  - objetivo: "Diferenciar las explicaciones de Lamarck, Darwin y la teoría sintética sobre el cambio de las especies"
+    actividades: "Apartado 1 (¿Por qué cambian las especies? Tres teorías, un siglo y medio), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar la selección natural y la deriva genética como mecanismos de la evolución"
+    actividades: "Apartado 2 (Los mecanismos: selección natural y deriva genética), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Interpretar pruebas de la evolución presentadas en distintos formatos"
+    actividades: "Apartado 3 (Las pruebas de la evolución: leer los datos), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Situar en orden cronológico las principales especies del género Homo y sus rasgos distintivos"
+    actividades: "Apartado 4 (La hominización: el árbol de nuestra propia especie), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Argumentar por qué el conocimiento científico sobre la evolución humana es una obra colectiva y en revisión constante"
+    actividades: "Apartado 5 (La ciencia en marcha: cómo se construye este conocimiento), ejercicios de esa sección"
+    criterio: "2.3"
+dua:
+  representacion: "La información combina texto, tablas comparativas de teorías y de especies, y un esquema cronológico de la hominización; el resumen visual final y «Lo esencial en 5 líneas» ofrecen una versión reducida para repaso."
+  accion_expresion: "Andamiaje decreciente en cada apartado (ejemplo resuelto -> ejemplo a medias con un dato o una conclusión por completar -> ejercicios ●/●●/●●●); los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (un escarabajo que cambia de color en dos generaciones) plantea un caso observable y sorprendente antes de la teoría, y se retoma explícitamente en el apartado 2 al explicar la selección natural."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · Genética y evolución |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Qué es una mutación y por qué genera variabilidad genética (tema 4); genotipo, fenotipo, alelo y proporciones mendelianas básicas (tema 5) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Diferenciar** las explicaciones de Lamarck, Darwin y la teoría sintética sobre el cambio de las especies.
+2. **Explicar** la selección natural y la deriva genética como mecanismos de la evolución.
+3. **Interpretar** pruebas de la evolución presentadas en distintos formatos.
+4. **Situar** en orden cronológico las principales especies del género *Homo* y sus rasgos distintivos.
+5. **Argumentar** por qué el conocimiento científico sobre la evolución humana es una obra colectiva y en revisión constante.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: ¿qué es una mutación y en qué tipo de células tiene que ocurrir para ser heredable?
+2. Del tema 4: ¿por qué las mutaciones son la fuente última de la variabilidad genética de una especie?
+3. Del tema 5: si dos individuos de una población tienen alelos distintos para un mismo gen, ¿cómo se llama cada versión?
+4. De 1º o 3º ESO: ¿qué es un fósil?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Un cambio en la información del ADN. Para que se transmita a la descendencia tiene que ocurrir en las **células sexuales** (óvulos o espermatozoides), no en cualquier célula del cuerpo.
+2. Porque son la única forma de que aparezcan **alelos nuevos** que no existían antes en la población; sin mutación no habría materia prima sobre la que pudiera actuar ningún mecanismo evolutivo.
+3. **Alelo**.
+4. Cualquier resto o huella de un ser vivo del pasado conservada en las rocas.
+:::
+
+## Dos generaciones, un color distinto
+
+En una isla con una fábrica de ladrillos, una especie de escarabajo vive
+sobre la corteza clara de los árboles. Su color habitual, gris claro, lo
+hace casi invisible para los pájaros que se lo comen.
+
+Con los años, el hollín de la fábrica ennegrece los troncos. En menos de
+veinte generaciones, la mayoría de los escarabajos de esa zona ya no son
+grises: son **oscuros**. En una zona alejada de la fábrica, donde los
+troncos siguen claros, casi todos los escarabajos siguen siendo grises.
+
+Nadie ha "enseñado" a ponerse oscuros a los escarabajos. Nadie ha
+modificado su ADN a propósito. Y sin embargo, la población ha cambiado de
+aspecto en muy poco tiempo. **¿Cómo es posible un cambio así sin que nadie
+lo dirija?**
+
+## 1. ¿Por qué cambian las especies? Tres teorías, un siglo y medio
+
+La pregunta del gancho no es nueva. Antes de que existiera una respuesta
+satisfactoria, varios científicos propusieron explicaciones distintas para
+el mismo hecho: que las especies cambian con el tiempo.
+
+### 1.1 Lamarck: el uso hace el órgano
+
+Jean-Baptiste de Lamarck propuso, a principios del siglo XIX, que los seres
+vivos cambian porque **usan más unos órganos que otros a lo largo de su
+vida**, y que ese cambio adquirido durante la vida **se transmite a la
+descendencia**. Es la llamada herencia de los caracteres adquiridos.
+
+Aplicado al gancho: según Lamarck, un escarabajo que viviera en un ambiente
+oscuro se iría oscureciendo poco a poco durante su vida (por ejemplo, por el
+esfuerzo de "camuflarse"), y esa piel más oscura pasaría a sus crías.
+
+### 1.2 Darwin: la selección actúa sobre lo que ya existe
+
+Charles Darwin, en 1859, propuso una explicación muy distinta. Según
+Darwin, dentro de una misma población **ya existe variación** entre
+individuos, sin que nadie la haya adquirido durante su vida. El ambiente no
+crea esa variación: simplemente **favorece la supervivencia y la
+reproducción** de los individuos mejor adaptados a él, un proceso al que
+llamó **selección natural**.
+
+Aplicado al gancho: en la población de escarabajos ya había, antes de la
+fábrica, algunos individuos algo más oscuros que la media, por variación
+natural. Cuando los troncos se oscurecieron, esos individuos oscuros
+resultaron menos visibles para los pájaros, sobrevivieron más y dejaron más
+descendencia. Con las generaciones, el oscuro se hizo mayoritario.
+
+### 1.3 El neodarwinismo: la genética explica el mecanismo
+
+Darwin no sabía nada de genes: la genética de Mendel se redescubrió después
+de su muerte. La **teoría sintética** o **neodarwinismo**, desarrollada ya
+en el siglo XX, une las dos piezas: la selección natural de Darwin actuando
+sobre la variación genética que producen las **mutaciones** y la
+**recombinación** en la reproducción sexual (temas 4 y 5). Es la teoría
+aceptada hoy por la comunidad científica.
+
+| | Lamarckismo | Darwinismo | Neodarwinismo |
+|---|---|---|---|
+| **Origen de la variación** | Se adquiere durante la vida por el uso | Ya existe en la población, se desconoce su origen | Mutaciones y recombinación genética |
+| **Qué transmite el individuo** | Lo adquirido en su propia vida | Lo que ya tenía de nacimiento | Los alelos de su genotipo |
+| **Motor del cambio** | El esfuerzo individual | La selección natural | Selección natural + genética de poblaciones |
+| **Vigencia actual** | Descartada como mecanismo general | Parcialmente correcta, incompleta sin genética | Aceptada |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que "Darwin inventó la evolución" o que "antes de Darwin nadie pensaba
+que las especies cambiaban".
+
+Lamarck ya defendía que las especies cambiaban décadas antes que Darwin: la
+diferencia entre ambos no es "creer o no creer" en la evolución, sino **qué
+mecanismo la explica**. Y el propio Darwin no conocía la genética: fue el
+neodarwinismo, ya en el siglo XX, el que unió selección natural y herencia
+en una sola teoría coherente.
+:::
+
+### Ejemplo resuelto
+
+*Una población de peces vive en un río con corriente cada vez más rápida.
+Con las generaciones, la mayoría de los peces de esa población tienen aletas
+más grandes que sus antepasados. Explica este cambio según Lamarck y según
+el neodarwinismo.*
+
+**Según Lamarck**: cada pez, al nadar contra una corriente cada vez más
+fuerte durante su vida, desarrollaría aletas más grandes por el uso, y esa
+característica adquirida pasaría directamente a sus crías.
+
+**Según el neodarwinismo**: en la población ya existía variación en el
+tamaño de las aletas, debida a distintos alelos presentes por mutaciones
+anteriores. Con una corriente más fuerte, los peces que ya tenían (de
+nacimiento) aletas algo más grandes nadaban mejor, sobrevivían más y
+dejaban más descendencia. Generación tras generación, los alelos de "aleta
+grande" se hicieron más frecuentes en la población.
+
+**La diferencia clave**: en la primera explicación, el ambiente **crea** el
+cambio en cada individuo durante su vida. En la segunda, el ambiente **elige
+entre variantes que ya existían**, sin que ningún pez cambie durante su
+propia vida.
+
+### Ejemplo a medias
+
+*Una población de conejos vive en una zona donde empiezan a abundar los
+depredadores. Con las generaciones, los conejos de esa zona corren, de
+media, más deprisa que sus antepasados. Completa la explicación según cada
+teoría.*
+
+**Según Lamarck**: cada conejo, al correr mucho durante su vida para
+escapar de los depredadores, desarrollaría patas más fuertes por el
+\underline{\phantom{uso}}, y esa mejora se transmitiría directamente a su
+descendencia.
+
+**Según el neodarwinismo**: en la población ya existía variación en la
+velocidad de carrera, debida a ___ anteriores. Los conejos que ya nacían
+más veloces escapaban más de los depredadores, sobrevivían más y dejaban
+___ descendencia. Con las generaciones, los alelos relacionados con la
+velocidad se hicieron más ___ en la población.
+
+Conclusión: la diferencia clave entre las dos explicaciones es que, según
+Lamarck, el conejo individual ___ durante su vida y transmite ese cambio;
+según el neodarwinismo, el ambiente solo ___ entre variantes que ya
+existían antes de nacer.
+
+### Ejercicios
+
+1. ● ¿Quién propuso la herencia de los caracteres adquiridos, Lamarck o Darwin?
+2. ● Según el neodarwinismo, ¿de dónde procede la variación genética sobre la que actúa la selección natural?
+3. ●● Explica con tus propias palabras por qué el neodarwinismo no es "la teoría de Darwin sin más", sino una ampliación con genética.
+4. ●● Un herrero que trabaja toda su vida desarrolla brazos muy musculosos. Según lo que sabes hoy de genética, ¿heredarán sus hijos esos brazos musculosos por el simple hecho de ser sus hijos? Razona la respuesta con el vocabulario del tema 4 (mutación, célula sexual).
+5. ●●● Busca información sobre las jirafas y su cuello largo (es un ejemplo clásico en los libros de texto) y redacta en dos párrafos cortos cómo lo explicaría Lamarck y cómo lo explicaría el neodarwinismo.
+
+## 2. Los mecanismos: selección natural y deriva genética
+
+Ya sabes que el neodarwinismo combina variación genética y selección
+natural. Pero la selección natural no es el único mecanismo capaz de
+cambiar la frecuencia de los alelos en una población: existe otro, más
+discreto pero igual de real, llamado **deriva genética**.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: recuerda que la variación genética de una población procede
+de las mutaciones. Los dos mecanismos de este apartado actúan **sobre** esa
+variación ya existente, no la crean.
+:::
+
+### 2.1 Selección natural: sobrevive quien encaja mejor
+
+La **selección natural** favorece la reproducción de los individuos cuyas
+características se adaptan mejor al ambiente en el que viven. No es "el más
+fuerte" el que sobrevive, sino el que deja **más descendencia** en ese
+ambiente concreto: un ratón muy veloz no tiene ninguna ventaja si vive en un
+sitio sin depredadores.
+
+El caso del gancho inicial (los escarabajos que cambian de color según el
+hollín de los troncos) es un ejemplo real y muy documentado de selección
+natural actuando en pocas décadas: el color oscuro pasó de ser una
+desventaja a ser una ventaja cuando cambió el ambiente, y la población
+reaccionó cambiando su color mayoritario.
+
+### 2.2 Deriva genética: cuando también decide el azar
+
+La **deriva genética** es el cambio en la frecuencia de los alelos de una
+población debido **al puro azar**, sin que ninguna característica dé
+ventaja ni desventaja. Es más notable en poblaciones **pequeñas**, donde un
+suceso casual (una tormenta, una migración de solo unos pocos individuos)
+puede cambiar mucho las proporciones de alelos de golpe.
+
+Un caso típico es el **efecto fundador**: si solo unos pocos individuos de
+una especie colonizan una isla nueva, la población que se forma allí
+arranca con los alelos que, por casualidad, llevaban esos pocos
+colonizadores, aunque no fueran representativos de la población de origen.
+
+| | Selección natural | Deriva genética |
+|---|---|---|
+| **Qué decide el cambio** | La ventaja o desventaja de un carácter en ese ambiente | El puro azar |
+| **Efecto más notable en** | Cualquier tamaño de población | Poblaciones pequeñas |
+| **Dirección del cambio** | Hacia lo que da más descendencia | Sin dirección, al azar |
+
+### Ejemplo resuelto
+
+*Una tormenta arrastra a una isla desierta a un pequeño grupo de 6 lagartos
+de una especie continental donde el 50 % tiene cola larga y el 50 % cola
+corta. Por puro azar, 5 de los 6 lagartos que llegan tienen cola larga.
+Generaciones después, casi todos los lagartos de la isla tienen cola larga,
+sin que la cola larga dé ninguna ventaja especial en ese lugar. ¿Qué
+mecanismo evolutivo explica este cambio?*
+
+**Paso 1. Descarta la selección natural.** El enunciado dice explícitamente
+que la cola larga no da ninguna ventaja en la isla: no hay ninguna presión
+del ambiente que favorezca ese carácter.
+
+**Paso 2. Fíjate en el tamaño de la población fundadora.** Solo 6
+individuos colonizan la isla, y por azar la mayoría tenía cola larga: eso
+ya desvía mucho la proporción respecto a la población de origen (50/50).
+
+**Paso 3. Identifica el mecanismo.** Es un caso de **deriva genética**, en
+concreto un **efecto fundador**: el azar de quién llegó a la isla, no la
+ventaja del carácter, es lo que explica la proporción final.
+
+### Ejemplo a medias
+
+*Un incendio forestal reduce una población de ratones de campo de varios
+miles de individuos a solo 8 supervivientes, elegidos por el azar del
+propio incendio y no por ningún rasgo en particular. Por casualidad, 7 de
+esos 8 ratones llevan el alelo de pelaje oscuro. Con las generaciones,
+casi toda la población reconstruida tiene pelaje oscuro. ¿Selección natural
+o deriva genética?*
+
+- El enunciado dice que los supervivientes se eligieron por azar, no por su
+  pelaje, así que se puede descartar la \underline{\phantom{seleccionnatural}}
+  como explicación principal.
+- El tamaño de la población que queda tras el incendio es muy
+  \underline{\phantom{pequeno}}, condición que favorece este segundo
+  mecanismo.
+- Mecanismo identificado: ___.
+- Si, en cambio, el pelaje oscuro hubiera ayudado a los ratones a esconderse
+  mejor de los depredadores tras el incendio (por ejemplo, sobre ceniza
+  oscura), el mecanismo correcto habría sido ___ en lugar de ___.
+
+### Ejercicios
+
+1. ● ¿Qué mecanismo evolutivo depende del puro azar y no de ninguna ventaja del carácter?
+2. ● ¿En qué tipo de poblaciones (grandes o pequeñas) es más notable la deriva genética?
+3. ●● Explica con tus palabras la diferencia entre selección natural y deriva genética usando el ejemplo de los escarabajos y el de los lagartos de este tema.
+4. ●● Una plaga elimina al azar al 95 % de una población de insectos, sin relación con ningún rasgo concreto. ¿Qué mecanismo evolutivo esperarías que fuera más importante en la población superviviente durante las siguientes generaciones? Razónalo.
+5. ●●● Investiga qué es el "efecto cuello de botella" (bottleneck) y explica en qué se parece y en qué se diferencia del efecto fundador que has visto en el ejemplo resuelto.
+
+## 3. Las pruebas de la evolución: leer los datos
+
+La evolución no se puede observar en directo en la mayoría de los casos
+(dura demasiadas generaciones), así que la ciencia se apoya en **pruebas
+indirectas** de tipos muy distintos. Saber leer cada tipo de prueba, en el
+formato en que se presenta, es tan importante como conocer la teoría.
+
+### 3.1 Cuatro tipos de pruebas, cuatro formatos distintos
+
+| Tipo de prueba | En qué consiste | Formato habitual en que se presenta |
+|---|---|---|
+| **Paleontológica** | Fósiles que muestran formas intermedias o cambios graduales en el tiempo | Series de fósiles ordenadas por edad, tablas de datación |
+| **Anatómica** | Estructuras con el mismo origen pero funciones distintas en especies distintas (**órganos homólogos**) | Dibujos comparativos, esquemas de huesos |
+| **Biogeográfica** | La distribución de las especies en el planeta encaja con su historia evolutiva y con la separación de continentes | Mapas de distribución |
+| **Biomolecular** | Cuanto más recientemente se separaron dos especies de un antepasado común, más se parece su ADN | Tablas o gráficos de porcentaje de similitud genética |
+
+Un ejemplo clásico de prueba anatómica: el hueso del brazo de una persona,
+el ala de un murciélago y la aleta de una ballena tienen huesos con la
+misma disposición básica (húmero, radio, cúbito), aunque su función externa
+sea muy distinta (agarrar, volar, nadar). Eso solo se explica bien si las
+tres especies comparten un antepasado común del que heredaron ese plan
+óseo, y luego cada línea lo fue modificando por selección natural para su
+propio uso.
+
+### Ejemplo resuelto
+
+*Un estudio compara el porcentaje de ADN idéntico entre el ser humano y
+otras cuatro especies:*
+
+| Especie | % de ADN compartido con el ser humano (aproximado) |
+|---|---|
+| Chimpancé | 98 % |
+| Gorila | 98 % |
+| Orangután | 97 % |
+| Ratón | 85 % |
+
+*¿Qué tipo de prueba de la evolución es esta tabla, y qué conclusión se
+puede extraer de ella sobre el parentesco evolutivo entre estas especies?*
+
+**Paso 1. Identifica el tipo de prueba.** Es una tabla de porcentajes de
+similitud genética: se trata de una **prueba biomolecular**.
+
+**Paso 2. Aplica el principio de lectura**: cuanto más reciente es el
+antepasado común entre dos especies, más se parece su ADN.
+
+**Paso 3. Conclusión.** El ser humano comparte un antepasado común más
+reciente con los grandes simios (chimpancé, gorila, orangután) que con el
+ratón, ya que el porcentaje de ADN compartido es claramente mayor con los
+primeros. Entre los grandes simios, el dato sugiere un parentesco muy
+cercano con chimpancé y gorila.
+
+### Ejemplo a medias
+
+*Un mapa muestra que ciertas especies de marsupiales (mamíferos con bolsa,
+como el canguro) solo existen de forma natural en Australia y en
+Sudamérica, dos continentes hoy muy alejados entre sí, pero que en el
+pasado geológico estuvieron unidos formando parte de un mismo
+supercontinente. ¿Qué tipo de prueba de la evolución ilustra este mapa?*
+
+- El dato clave del enunciado es la **distribución geográfica** de las
+  especies, así que se trata de una prueba \underline{\phantom{biogeografica}}.
+- El hecho de que ambos continentes estuvieran unidos en el pasado explica
+  por qué especies emparentadas aparecen hoy en lugares tan
+  \underline{\phantom{alejados}}: sus antepasados vivían en un único
+  territorio antes de que los continentes se separaran.
+- Conclusión: la distribución actual de los marsupiales en continentes
+  separados es coherente con que ___ y que la separación posterior de los
+  continentes fue lo que aisló a las poblaciones.
+
+### Ejercicios
+
+1. ● Nombra los cuatro tipos de pruebas de la evolución vistos en este apartado.
+2. ● ¿Qué es un órgano homólogo? Pon un ejemplo distinto al del ala de murciélago.
+3. ●● Un yacimiento muestra fósiles de una misma línea de caballos, desde hace 50 millones de años hasta hoy, con un aumento gradual de tamaño y una reducción en el número de dedos. ¿Qué tipo de prueba es esta, y qué muestra sobre el proceso evolutivo?
+4. ●● Explica por qué el parecido en el ADN entre especies es una prueba de evolución y no una simple curiosidad estadística.
+5. ●●● Busca (en un libro o en una fuente fiable) un ejemplo real de órgano vestigial (una estructura reducida y sin función clara, heredada de un antepasado que sí la usaba) y explica por qué apoya la idea de la evolución frente a la de que cada especie fue creada tal como es hoy.
+
+## 4. La hominización: el árbol de nuestra propia especie
+
+La **hominización** es el proceso evolutivo que llevó, a lo largo de varios
+millones de años, a la aparición de nuestra especie, *Homo sapiens*, dentro
+de la familia de los homínidos (que compartimos con chimpancés, gorilas y
+orangutanes).
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: recuerda que la evolución no tiene una meta fijada de
+antemano ("llegar" al ser humano no era el objetivo de la evolución). Es
+importante tener esto presente al leer un árbol evolutivo: no hay una única
+línea recta hacia nosotros, sino muchas ramas, la mayoría de ellas hoy
+extinguidas.
+:::
+
+### 4.1 Algunas especies clave, en orden aproximado
+
+Ninguna fecha de esta tabla es exacta al año: son rangos aproximados,
+basados en los fósiles conocidos hasta ahora, y **se revisan** cada vez que
+aparece un hallazgo nuevo (volverás sobre esta idea en el apartado 5).
+
+| Especie | Antigüedad aproximada | Algún rasgo característico |
+|---|---|---|
+| *Australopithecus afarensis* | Hace unos 3,5 millones de años | Bipedestación clara, cerebro todavía pequeño |
+| *Homo habilis* | Hace unos 2,3 millones de años | Primeras herramientas de piedra talladas conocidas |
+| *Homo erectus* | Hace unos 1,8 millones de años | Primera especie en salir de África, dominio del fuego |
+| *Homo neanderthalensis* | Hace unos 400 000 años | Convivió con *Homo sapiens* en Europa, enterraba a sus muertos |
+| *Homo sapiens* | Hace unos 300 000 años | Nuestra especie actual |
+
+![El árbol de la hominización: un tronco común que se ramifica, no una línea recta.](figuras/arbol-hominizacion.svg){#fig-arbol-hominizacion fig-alt="Un eje temporal vertical con un tronco común: Australopithecus afarensis, hace 3,5 millones de años, en la base; luego Homo habilis, hace 2,3 millones de años; luego Homo erectus, hace 1,8 millones de años. En Homo erectus el tronco se bifurca en dos ramas. Una rama lleva a Homo neanderthalensis, hace 400 000 años, marcada con una cruz porque esa rama se extinguió. La otra rama lleva a Homo sapiens, hace 300 000 años, y continúa con una flecha abierta hasta la actualidad, la única rama de las dos que sigue viva hoy."}
+
+### 4.2 Qué cambió, y en qué orden
+
+De la lista se pueden extraer varias tendencias generales del proceso de
+hominización, aunque no todas cambiaron al mismo ritmo:
+
+- **La bipedestación** (caminar erguido sobre dos piernas) es muy anterior
+  al gran aumento del tamaño del cerebro: los australopitecos ya caminaban
+  erguidos con un cerebro relativamente pequeño.
+- **El tamaño del cerebro** creció de forma notable con el género *Homo*.
+- **La fabricación de herramientas** se hace cada vez más compleja: de las
+  piedras talladas simples de *Homo habilis* a las herramientas más
+  elaboradas de especies posteriores.
+- **España tiene un papel destacado** en el estudio de este proceso: el
+  yacimiento de **Atapuerca** (Burgos) ha aportado restos fundamentales
+  para entender varias de estas especies, y en él se sigue investigando
+  hoy.
+
+### Ejemplo resuelto
+
+*Un yacimiento contiene fósiles con estas características: bipedestación
+clara, capacidad craneal pequeña (similar a la de un chimpancé actual) y
+ninguna herramienta de piedra asociada. ¿A qué especie de la tabla se
+parece más este fósil?*
+
+**Paso 1. Fíjate en el rasgo más informativo**: capacidad craneal pequeña y
+ausencia de herramientas.
+
+**Paso 2. Compáralo con la tabla.** *Homo habilis* ya fabricaba
+herramientas de piedra; *Homo erectus* y las especies posteriores tenían un
+cerebro bastante mayor. El único caso de la tabla con bipedestación pero
+cerebro pequeño y sin herramientas es *Australopithecus afarensis*.
+
+**Conclusión**: el fósil se parece más a *Australopithecus afarensis*,
+porque combina un rasgo ya "humano" (caminar erguido) con otros todavía muy
+próximos a los grandes simios (cerebro pequeño, sin tecnología de piedra).
+
+### Ejemplo a medias
+
+*Un yacimiento contiene fósiles con capacidad craneal notablemente mayor que
+la de los australopitecos, herramientas de piedra sencillas junto a los
+restos, y datación de unos 2 millones de años. ¿A qué especie de la tabla
+se parece más?*
+
+- El rasgo de las herramientas de piedra sencillas indica que ya no se trata
+  de un \underline{\phantom{Australopithecus}}, porque esa especie no las
+  fabricaba.
+- La datación de unos 2 millones de años y el tamaño craneal descrito
+  encajan mejor con \underline{\phantom{Homohabilis}}, que es precisamente
+  la especie asociada en la tabla a las primeras herramientas de piedra
+  talladas conocidas.
+- Especie más probable: ___.
+
+### Ejercicios
+
+1. ● ¿Qué especie del género *Homo* fue la primera en salir de África, según la tabla?
+2. ● ¿Qué yacimiento español ha aportado información clave sobre la evolución humana?
+3. ●● Ordena de más antigua a más reciente las cinco especies de la tabla, sin mirarla, y luego comprueba tu respuesta.
+4. ●● Explica por qué la bipedestación y el aumento del tamaño del cerebro no evolucionaron al mismo ritmo, apoyándote en los datos de *Australopithecus afarensis*.
+5. ●●● *Homo neanderthalensis* y *Homo sapiens* convivieron en Europa durante miles de años. Busca información (en una fuente fiable) sobre si existió cruce genético entre ambas y qué evidencia lo sugiere.
+
+## 5. La ciencia en marcha: cómo se construye este conocimiento
+
+El árbol de la hominización que acabas de ver **no es definitivo**, y eso
+no es un defecto de la ciencia: es justo cómo funciona.
+
+### 5.1 Un trabajo colectivo e interdisciplinar
+
+Reconstruir la evolución humana no lo hace una sola persona ni una sola
+disciplina. Intervienen, entre otros:
+
+- **Paleontólogos**, que excavan y describen los fósiles.
+- **Geólogos**, que datan las capas de sedimento en las que aparecen.
+- **Genetistas**, que hoy pueden extraer y comparar ADN antiguo de algunos
+  fósiles bien conservados.
+- **Especialistas en modelado 3D e informática**, que reconstruyen cráneos
+  a partir de fragmentos incompletos.
+
+Un solo yacimiento como Atapuerca lleva más de cuarenta años de excavación
+continuada, con equipos de decenas de personas cada campaña. Ningún
+hallazgo importante de este campo ha sido obra de una sola persona
+trabajando en solitario.
+
+### 5.2 El conocimiento se revisa con cada hallazgo
+
+Cuando aparece un fósil nuevo, o una técnica nueva permite analizar mejor
+uno ya conocido, el árbol evolutivo humano se ajusta: a veces se añade una
+especie, a veces se corrige una fecha, a veces se descubre que dos fósiles
+que se creían de especies distintas pertenecen a la misma.
+
+Esto no significa que "no se sepa nada seguro": significa que la ciencia
+trata sus conclusiones como **provisionales y mejorables**, no como verdades
+cerradas para siempre. Es, de hecho, lo que la distingue de una creencia
+dogmática: está dispuesta a cambiar de opinión ante una prueba nueva.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que, como los científicos a veces cambian las fechas o añaden
+especies al árbol de la hominización, "en el fondo no saben nada seguro" y
+todo vale igual.
+
+Que un modelo se revise con datos nuevos es señal de que el método
+**funciona**, no de que sea débil. Lo raro, y lo que sí debería generar
+sospecha, sería un campo de investigación activo que nunca cambiara ni un
+solo dato en décadas.
+:::
+
+### Ejemplo resuelto
+
+*En 2004 se anunció el descubrimiento de una especie humana muy pequeña
+(apodada "el hobbit") en la isla de Flores, en Indonesia, con una
+antigüedad de unos 60 000 años, mucho más reciente de lo esperado para una
+especie tan primitiva en varios rasgos. El hallazgo generó un intenso
+debate científico durante años sobre si se trataba de una especie nueva o
+de humanos con alguna patología. Explica qué muestra este caso sobre cómo
+funciona la investigación científica.*
+
+**Paso 1. Identifica el hecho central**: un hallazgo inesperado (una especie
+muy primitiva y a la vez muy reciente) generó controversia, no aceptación
+inmediata.
+
+**Paso 2. Relaciona con el funcionamiento de la ciencia.** El debate no es
+un fallo: es el proceso normal por el que la comunidad científica **contrasta**
+una hipótesis nueva con más datos, más análisis y la opinión de otros
+especialistas, antes de darla por consolidada.
+
+**Conclusión**: el caso ilustra que el conocimiento científico avanza por
+**discusión colectiva y revisión constante**, no por la palabra de una sola
+persona o un solo equipo, por prestigioso que sea.
+
+### Ejemplo a medias
+
+*Durante décadas, se dio por hecho que *Homo neanderthalensis* era una
+especie completamente aparte, sin ningún cruce con *Homo sapiens*. La
+secuenciación del genoma neandertal, publicada en 2010 gracias a nuevas
+técnicas de análisis de ADN antiguo, mostró que la mayoría de las personas
+de origen no africano de hoy llevan un pequeño porcentaje de ADN
+neandertal. Explica qué muestra este caso.*
+
+- El cambio de opinión sobre el cruce entre especies no se debió a una
+  corazonada, sino a una \underline{\phantom{tecnicanueva}} que no existía
+  antes (el análisis de ADN antiguo).
+- Esto confirma que el conocimiento científico se revisa cuando aparecen
+  ___ o ___ nuevas, no por capricho.
+- Antes de esta técnica, la idea de "especies completamente separadas" no
+  era una mentira: era la mejor explicación disponible con los ___ de aquel
+  momento.
+
+### Ejercicios
+
+1. ● Nombra al menos tres disciplinas distintas que colaboran en el estudio de la hominización.
+2. ● ¿Por qué el hecho de que se revise el árbol de la hominización con cada hallazgo no es una debilidad de la ciencia?
+3. ●● Explica con tus palabras la diferencia entre "no saber nada seguro" y "tratar el conocimiento como provisional y mejorable".
+4. ●● Busca (o recuerda de la actualidad) alguna noticia reciente sobre un hallazgo de fósiles humanos y explica qué aportó al conocimiento existente.
+5. ●●● Redacta un párrafo breve explicando por qué un yacimiento como Atapuerca, con más de cuarenta años de excavación, es un buen ejemplo de investigación como "labor colectiva e interdisciplinar en constante evolución" (la expresión que usa el currículo de esta asignatura).
+
+## Resumen visual
+
+**Tres teorías sobre el cambio de las especies**
+
+| Lamarckismo | Darwinismo | Neodarwinismo |
+|---|---|---|
+| Herencia de lo adquirido en vida | Selección natural sobre variación ya existente | Selección natural + genética de poblaciones |
+
+**Dos mecanismos de evolución**
+
+| Selección natural | Deriva genética |
+|---|---|
+| El ambiente favorece lo mejor adaptado | El azar cambia las frecuencias, sobre todo en poblaciones pequeñas |
+
+**Cuatro tipos de pruebas de la evolución**
+
+| Paleontológica | Anatómica | Biogeográfica | Biomolecular |
+|---|---|---|---|
+| Fósiles ordenados en el tiempo | Órganos homólogos | Distribución geográfica de las especies | Similitud del ADN entre especies |
+
+**La hominización, de más antigua a más reciente**
+
+*Australopithecus afarensis* → *Homo habilis* → *Homo erectus* → *Homo neanderthalensis* → *Homo sapiens*
+
+**Y por debajo de todo esto**: un trabajo científico colectivo, interdisciplinar, que se revisa con cada hallazgo nuevo.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Lamarck creía en la herencia de lo adquirido en vida; Darwin propuso la selección natural sobre variación ya existente; el neodarwinismo añadió la genética que explica de dónde sale esa variación.
+2. La selección natural favorece lo mejor adaptado; la deriva genética cambia las frecuencias de alelos por puro azar, sobre todo en poblaciones pequeñas.
+3. Las pruebas de la evolución son de cuatro tipos —paleontológicas, anatómicas, biogeográficas y biomoleculares— y cada una se presenta en un formato distinto que hay que saber leer.
+4. La hominización llevó, en varios millones de años y por distintas especies del género *Homo*, hasta *Homo sapiens*; España aporta datos clave desde el yacimiento de Atapuerca.
+5. El conocimiento sobre la evolución humana se revisa con cada hallazgo porque es obra de un trabajo científico colectivo, no de una única persona con la última palabra.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre la explicación de Lamarck y la de Darwin para el cambio de una especie.
+2. ¿Qué aportó el neodarwinismo que no tenía la teoría original de Darwin?
+3. Diferencia selección natural y deriva genética con un ejemplo de cada una.
+4. Nombra los cuatro tipos de pruebas de la evolución y pon un ejemplo de cada tipo.
+5. ¿Qué es un órgano homólogo? Explica por qué es una prueba de evolución.
+6. Ordena de más antigua a más reciente: *Homo erectus*, *Australopithecus afarensis*, *Homo sapiens*, *Homo habilis*, *Homo neanderthalensis*.
+7. **Verdadero o falso, justificando:** «La bipedestación apareció al mismo tiempo que el gran aumento del tamaño del cerebro en la evolución humana».
+8. ¿Qué yacimiento español es clave para el estudio de la hominización, y qué tipo de especialistas trabajan en él?
+9. **Encuentra el error.** Un alumno escribe: «Como los científicos han cambiado varias veces las fechas del árbol de la hominización, en realidad no saben nada seguro sobre nuestro origen». Señala el fallo en ese razonamiento.
+10. Explica, con el ejemplo de los escarabajos de este tema o con uno propio, cómo actúa la selección natural sobre una población.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Lamarck defendía que los caracteres se adquieren durante la vida de un individuo (por el uso) y se transmiten a la descendencia. Darwin propuso que la variación ya existe en la población de forma natural, y que el ambiente selecciona a los individuos mejor adaptados, sin que nadie "adquiera" nada durante su vida.
+
+2. El neodarwinismo añadió la genética: explicó que la variación sobre la que actúa la selección natural procede de las mutaciones y de la recombinación genética en la reproducción sexual, algo que Darwin no podía saber porque la genética de Mendel aún no se conocía en su época.
+
+3. La **selección natural** favorece la reproducción de quien está mejor adaptado a su ambiente (ejemplo: los escarabajos oscuros sobre troncos ennegrecidos). La **deriva genética** cambia las frecuencias de alelos por puro azar, sin ninguna ventaja de por medio, y es más notable en poblaciones pequeñas (ejemplo: los lagartos que colonizan una isla por azar con más individuos de cola larga).
+
+4. **Paleontológica** (series de fósiles ordenadas por edad), **anatómica** (órganos homólogos, como el esqueleto del brazo humano y el ala del murciélago), **biogeográfica** (distribución de especies relacionada con la historia de los continentes) y **biomolecular** (similitud del ADN entre especies).
+
+5. Un órgano homólogo es una estructura con el mismo origen evolutivo en dos o más especies, aunque cumpla funciones distintas en cada una. Es una prueba de evolución porque solo se explica bien si esas especies comparten un antepasado común del que heredaron ese plan estructural básico.
+
+6. De más antigua a más reciente: *Australopithecus afarensis*, *Homo habilis*, *Homo erectus*, *Homo neanderthalensis*, *Homo sapiens*.
+
+7. **Falso.** La bipedestación es muy anterior: los australopitecos ya caminaban erguidos con un cerebro relativamente pequeño. El gran aumento del tamaño del cerebro llegó después, ya con el género *Homo*.
+
+8. El yacimiento de **Atapuerca** (Burgos). En él trabajan, entre otros, paleontólogos, geólogos, genetistas y especialistas en reconstrucción de restos fósiles.
+
+9. El fallo es confundir "revisar el conocimiento con nuevos datos" con "no saber nada". Que el árbol se ajuste con cada hallazgo es señal de que el método científico funciona correctamente: contrasta sus hipótesis con la evidencia disponible y las corrige cuando aparecen datos nuevos, en vez de mantenerlas fijas sin más.
+
+10. En una población de escarabajos con variación natural de color, un cambio ambiental (el ennegrecimiento de los troncos por el hollín) convierte el color oscuro, antes poco ventajoso, en una ventaja frente a los depredadores. Los individuos oscuros sobreviven y se reproducen más que los claros, y con las generaciones el color oscuro se hace mayoritario en la población, sin que ningún individuo haya cambiado de color durante su propia vida.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Diferenciar Lamarck, Darwin y neodarwinismo | | | |
+| Explicar selección natural y deriva genética | | | |
+| Interpretar pruebas de la evolución | | | |
+| Situar cronológicamente las especies del género *Homo* | | | |
+| Argumentar el carácter colectivo del conocimiento científico | | | |
+:::
+
+## Para ampliar
+
+- **Fundación Atapuerca** — Información actualizada sobre las campañas de excavación, los yacimientos y los hallazgos del equipo de investigación de Atapuerca. <https://www.atapuerca.org/>
+- **Wikipedia — «Evolución humana»** — Panorama general del proceso de hominización con las principales especies y yacimientos. Licencia CC BY-SA. <https://es.wikipedia.org/wiki/Evoluci%C3%B3n_humana>
+- **Wikipedia — «Neodarwinismo»** — Amplía la relación entre la teoría de Darwin y la genética de poblaciones del siglo XX. Licencia CC BY-SA. <https://es.wikipedia.org/wiki/Neodarwinismo>

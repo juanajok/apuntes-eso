@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — Potencias, radicales y logaritmos"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/02-potencias-radicales-logaritmos.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/02-potencias-radicales-logaritmos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana comunicando mensajes con contenido matemático con precisión y rigor creciente."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`02-potencias-radicales-logaritmos-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Raíces de índice cualquiera
+
+1. ● Calcula $\sqrt[3]{27}$.
+2. ● Calcula $\sqrt[3]{-125}$.
+3. ●● Calcula $8^{\frac{2}{3}}$ usando el atajo $\left(\sqrt[3]{8}\right)^2$.
+4. ●● Explica por qué $\sqrt{-25}$ no existe, mientras que $\sqrt[3]{-1000}$ sí puede calcularse, y halla su valor.
+5. ●●● Reescribe $\sqrt[4]{x^5}$ en forma de potencia con exponente fraccionario.
+
+## 2. Simplificar radicales
+
+6. ● Simplifica $\sqrt[3]{24}$.
+7. ● Simplifica $\sqrt[4]{80}$.
+8. ●● Simplifica $\sqrt[3]{135}$ y compáralo con $\sqrt{135}$. ¿Por qué el resultado no coincide?
+9. ●● Simplifica $\sqrt[4]{432}$.
+
+## 3. Operaciones con radicales
+
+10. ● Calcula: $\sqrt[3]{7} \cdot \sqrt[3]{49}$.
+11. ● Calcula: $4\sqrt[3]{3} + 5\sqrt[3]{3}$.
+12. ●● Simplifica y suma: $\sqrt[3]{686} + \sqrt[3]{2}$.
+13. ●● Calcula: $\sqrt[5]{64} : \sqrt[5]{2}$.
+14. ●●● Simplifica y suma: $\sqrt[3]{1024} + \sqrt[3]{2}$.
+
+## 4. Definición de logaritmo
+
+15. ● Calcula $\log_{10} 100\,000$.
+16. ● Calcula $\log_3 9$.
+17. ●● Calcula $\log_2 64$.
+18. ●● Calcula $\log_5 \frac{1}{25}$.
+19. ●●● Explica por qué $\log_a 1 = 0$ para cualquier base $a$ válida, pensando en qué exponente hay que darle a $a$ para obtener 1.
+
+## 5. Propiedades de los logaritmos
+
+20. ● Si $\log 3 \approx 0{,}477$, ¿cuánto vale $\log 81$? (Recuerda que $81=3^4$.)
+21. ● Conociendo que $\log 2 \approx 0{,}301$, y sabiendo también que $\log 5 \approx 0{,}699$, obtén $\log 2{,}5$ restando ambos valores (ya que $2{,}5=5:2$).
+22. ●● A partir de $\log 2 \approx 0{,}301$, deduce el valor de $\log 16$.
+23. ●● Con $\log 2 \approx 0{,}301$ en una mano y $\log 3 \approx 0{,}477$ en la otra, obtén $\log 12$ (pista: $12 = 4 \cdot 3$).
+24. ●●● Usando las propiedades, simplifica $\log(a^3 \cdot b) - \log(a \cdot b)$, dejando el resultado en función únicamente de $a$.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 4: calcula $\sqrt[3]{1000}$ y, con ese número como base, halla $\log_{10}$ de su cuadrado.
+26. ●●● Une lo aprendido en los apartados 2 y 3: simplifica $\sqrt[3]{250}$ y $\sqrt[3]{2000}$ por separado y, si resultan ser radicales semejantes, súmalos.
+27. ●●● Une lo aprendido en los apartados 4 y 5: calcula $\log_2 8$ y $\log_2 4$ por separado y comprueba, sumándolos, que el resultado coincide con $\log_2 32$.

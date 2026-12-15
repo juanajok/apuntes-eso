@@ -1,0 +1,634 @@
+---
+title: "Herencia del sexo, codominancia y alelismo múltiple"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 6
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Genética y evolución"
+saberes_basicos: >
+  Modelo simplificado de la estructura del ADN y del ARN y relación con su
+  función y síntesis. Estrategias de extracción de ADN de una célula
+  eucariota. Análisis de las etapas de la expresión génica, características
+  del código genético y resolución de problemas relacionados con estas.
+  Aproximación al concepto de gen. Dogma central de la biología molecular.
+  Transcripción y traducción del ADN. Relación entre las mutaciones, la
+  replicación del ADN, el cáncer, la evolución y la biodiversidad. Fenotipo y
+  genotipo: definición y diferencias. Estrategias de resolución de problemas
+  sencillos de herencia genética de caracteres con relación de dominancia y
+  recesividad con uno o dos genes. Estrategias de resolución de problemas
+  sencillos de herencia del sexo y de herencia genética de caracteres con
+  relación de codominancia, dominancia incompleta, alelismo múltiple y ligada
+  al sexo con uno o dos genes. Análisis del proceso evolutivo de una o más
+  características concretas de una especie determinada a la luz de la teoría
+  neodarwinista y de otras teorías con relevancia histórica (lamarckismo y
+  darwinismo). Comprensión del hecho evolutivo, estudio y valoración de los
+  mecanismos de evolución. La evolución humana y el proceso de hominización.
+  Leyes de Mendel.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.4"
+    texto: "Elaborar hipótesis de manera científica y ser capaz de contrastarlas a través de la experimentación, observación o argumentación."
+    donde: "Apartado 5 (a partir de un árbol genealógico, planteas hipótesis sobre el genotipo de cada persona y las contrastas con la descendencia real que aparece en el árbol)."
+  - codigo: "3.4"
+    texto: "Interpretar y analizar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas y obteniendo conclusiones razonadas y fundamentadas o valorar la imposibilidad de hacerlo."
+    donde: "Apartado 4: calcular las proporciones esperadas de grupos sanguíneos en la descendencia de una pareja y usarlas para valorar o descartar una hipótesis de paternidad."
+objetivos:
+  - "Explicar cómo se determina el sexo en la especie humana mediante los cromosomas X e Y"
+  - "Resolver problemas de herencia ligada al sexo mediante un cuadro de Punnett"
+  - "Diferenciar codominancia y dominancia incompleta en ejemplos concretos"
+  - "Resolver problemas de herencia con alelismo múltiple, en particular los grupos sanguíneos AB0"
+  - "Interpretar un árbol genealógico sencillo para deducir el genotipo de sus miembros"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia, quincena 7 («Genética humana»)"
+    autoria: "Proyecto ED@D, Ministerio de Educación y CIDEAD (autora: Lourdes Luengo)"
+    uso: "consulta del alcance y la secuencia habituales para introducir la herencia ligada al sexo, los grupos sanguíneos AB0 y los árboles genealógicos en 4º de ESO. Los personajes, familias, especies y enunciados de este apunte son de elaboración propia; no se ha reproducido ningún texto de la fuente."
+trazabilidad:
+  - objetivo: "Explicar cómo se determina el sexo en la especie humana mediante los cromosomas X e Y"
+    actividades: "Apartado 1 (Cómo se hereda el sexo), ejercicios de esa sección"
+    criterio: "1.4" # inferido, no citado en `donde`
+  - objetivo: "Resolver problemas de herencia ligada al sexo mediante un cuadro de Punnett"
+    actividades: "Apartado 2 (Genes que viajan en el cromosoma X), ejercicios de esa sección"
+    criterio: "1.4" # inferido, no citado en `donde`
+  - objetivo: "Diferenciar codominancia y dominancia incompleta en ejemplos concretos"
+    actividades: "Apartado 3 (Cuando ningún alelo manda del todo), ejercicios de esa sección"
+    criterio: "1.4" # inferido, no citado en `donde`
+  - objetivo: "Resolver problemas de herencia con alelismo múltiple, en particular los grupos sanguíneos AB0"
+    actividades: "Apartado 4 (Más de dos alelos: los grupos sanguíneos), ejercicios de esa sección"
+    criterio: "3.4"
+  - objetivo: "Interpretar un árbol genealógico sencillo para deducir el genotipo de sus miembros"
+    actividades: "Apartado 5 (Leer un árbol genealógico), ejercicios de esa sección"
+    criterio: "1.4"
+dua:
+  representacion: "La información va por varios canales: texto, cuadros de Punnett, tablas de genotipo/fenotipo y un árbol genealógico dibujado; el resumen visual y «Lo esencial en 5 líneas» ofrecen una versión reducida del tema completo."
+  accion_expresion: "Andamiaje decreciente en cada apartado (ejemplo resuelto -> ejemplo a medias con huecos -> ejercicios ●/●●/●●●); los ● se resuelven solo con la sección leída y no exigen combinar apartados."
+  implicacion: "El gancho inicial (una prueba de paternidad discutida en un programa de televisión) conecta el tema con una situación mediática reconocible y se retoma en el apartado 4 al resolver el caso con los datos genéticos reales."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · Genética y evolución |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Genotipo, fenotipo, alelo, homocigoto, heterocigoto y el cuadro de Punnett para un cruce monohíbrido (tema 5) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** cómo se determina el sexo en la especie humana mediante los cromosomas X e Y.
+2. **Resolver** problemas de herencia ligada al sexo mediante un cuadro de Punnett.
+3. **Diferenciar** codominancia y dominancia incompleta en ejemplos concretos.
+4. **Resolver** problemas de herencia con alelismo múltiple, en particular los grupos sanguíneos AB0.
+5. **Interpretar** un árbol genealógico sencillo para deducir el genotipo de sus miembros.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5: ¿qué diferencia hay entre genotipo y fenotipo?
+2. Del tema 5: en un cruce Aa × Aa con dominancia completa, ¿qué proporción fenotípica se obtiene?
+3. Del tema 5: ¿cómo se llama la tabla que usas para calcular todas las combinaciones posibles de un cruce?
+4. De 3º ESO o del tema 2: ¿cuántos cromosomas tiene una célula humana normal, y en cuántas parejas se organizan?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. El **genotipo** es la combinación de alelos que se lleva; el **fenotipo** es el carácter que se observa por fuera.
+2. **3 dominante : 1 recesivo.**
+3. El **cuadro de Punnett**.
+4. **46 cromosomas**, organizados en **23 parejas**.
+:::
+
+## El programa de televisión y la duda de paternidad
+
+En un plató de televisión, dos personas discuten en directo sobre si un
+hombre puede o no ser el padre biológico de un niño. El análisis muestra que
+el niño tiene grupo sanguíneo AB. El hombre, grupo O.
+
+El presentador anuncia el resultado como si fuera un misterio que solo un
+laboratorio carísimo puede resolver. En realidad, con lo que vas a aprender
+en el apartado 4 de este tema, tú mismo podrás dar el veredicto sin
+necesidad de ningún laboratorio: **basta con saber cómo se heredan los
+grupos sanguíneos**.
+
+Pero antes hace falta ampliar lo que ya sabes de genética: hay caracteres
+que no se heredan como los del tema anterior. Unos van "enganchados" al sexo,
+otros no tienen un alelo claramente dominante, y otros tienen más de dos
+versiones posibles. Eso es lo que vas a ver aquí.
+
+## 1. Cómo se hereda el sexo
+
+En la especie humana, cada célula tiene 46 cromosomas organizados en 23
+parejas. De ellas, **22 parejas son iguales en ambos sexos** (los
+**autosomas**) y **una pareja determina el sexo** (los **cromosomas
+sexuales** o **heterosomas**): XX en las mujeres, XY en los hombres.
+
+| | Mujer | Hombre |
+|---|---|---|
+| **Cromosomas sexuales** | XX | XY |
+| **Gametos que produce** | Todos los óvulos llevan X | La mitad de espermatozoides lleva X, la mitad Y |
+
+Al formarse los gametos, los dos cromosomas sexuales se separan (ley de
+segregación, ya la conoces del tema 5). Por eso:
+
+- Todos los óvulos son iguales en este aspecto: llevan un cromosoma X.
+- La mitad de los espermatozoides lleva X y la otra mitad lleva Y.
+
+### 1.1 Quién decide el sexo del bebé
+
+Puedes verlo como un cruce más, con un cuadro de Punnett muy sencillo:
+
+| | **X** (madre) |
+|---|---|
+| **X** (padre) | XX → niña |
+| **Y** (padre) | XY → niño |
+
+Fíjate en dos consecuencias que se deducen directamente de la tabla:
+
+1. **El sexo del hijo lo determina el espermatozoide**, no el óvulo: la
+   madre siempre aporta X, así que la diferencia la marca el padre.
+2. **La probabilidad es del 50 % para cada sexo**, en cada embarazo, con
+   independencia de los hijos anteriores.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que si una pareja ya tiene tres hijas, "le toca" tener un hijo varón.
+
+Cada embarazo es un suceso independiente, exactamente igual que cada cría de
+periquito del tema anterior. La probabilidad de niño sigue siendo del 50 %
+en el cuarto embarazo, sin que "pese" lo ocurrido antes. Confundir esto se
+llama la falacia del jugador, y es el mismo error que pensar que a la
+ruleta "le toca" salir rojo después de varios negros seguidos.
+:::
+
+### Ejemplo resuelto
+
+*Una pareja espera su segundo hijo. El primero fue niño. ¿Qué probabilidad
+hay de que el segundo también lo sea?*
+
+**Paso 1. Identifica los gametos que intervienen**: la madre aporta siempre
+X; el padre aporta X o Y con la misma probabilidad.
+
+**Paso 2. El resultado del primer embarazo no cambia los gametos del
+segundo.** Cada óvulo fecundado es un suceso independiente.
+
+**Paso 3. Probabilidad para el segundo hijo**: la misma que para cualquier
+embarazo, **50 % niño, 50 % niña**, sin importar lo ocurrido antes.
+
+### Ejemplo a medias
+
+*En una especie de ave, el macho es XX y la hembra es XY (al revés que en
+los humanos: en muchas aves el sexo heterogamético es la hembra). ¿Quién
+determina el sexo de la cría, el padre o la madre?*
+
+- Todos los gametos del macho (XX) llevan el cromosoma \underline{\phantom{X}}.
+- Los gametos de la hembra (XY) pueden llevar \underline{\phantom{XoY}}.
+- Por tanto, el sexo de la cría queda determinado por el gameto que aporta
+  ___ (el padre / la madre).
+
+### Ejercicios
+
+1. ● ¿Cuántos cromosomas sexuales tiene una célula humana? ¿Cuántos autosomas?
+2. ● ¿Qué gameto determina el sexo del hijo en la especie humana: el óvulo o el espermatozoide?
+3. ●● Una pareja tiene cuatro hijas. Explica por qué eso no cambia la probabilidad de que el quinto hijo sea varón.
+4. ●● Dibuja el cuadro de Punnett de la determinación del sexo humano y explica qué proporción de niños y niñas se espera en una población grande.
+5. ●●● Investiga (o recuerda de otras asignaturas) qué ocurre con la determinación del sexo en las abejas, donde no hay cromosomas X e Y, y compáralo con el sistema XY humano.
+
+## 2. Genes que viajan en el cromosoma X
+
+El cromosoma X no solo lleva la información del sexo: lleva también otros
+muchos genes, algunos relacionados con caracteres que no tienen nada que ver
+con ser hombre o mujer. Cuando el gen de un carácter está en el cromosoma X,
+decimos que su herencia está **ligada al sexo**.
+
+El cromosoma Y es mucho más pequeño y lleva muy pocos genes. Esto tiene una
+consecuencia importante: **un hombre solo tiene una copia** de los genes
+ligados al X (porque su otro cromosoma sexual es el Y, que no lleva ese
+gen). Una mujer, en cambio, tiene dos copias, una en cada X.
+
+::: {.callout-note title="Vocabulario"}
+- **Herencia ligada al sexo**: la de un gen situado en el cromosoma X (o, más raramente, en el Y).
+- **Hemicigoto**: dicho de un hombre respecto a un gen del cromosoma X, porque solo lleva una copia, ni dos alelos ni uno solo "elegido": literalmente una única copia.
+:::
+
+### 2.1 Por qué afecta más a los hombres
+
+Como el hombre es hemicigoto para los genes del X, **le basta con un solo
+alelo recesivo para mostrar el carácter recesivo**, porque no tiene un
+segundo X que pueda "tapar" ese alelo con uno dominante. Una mujer, en
+cambio, necesita los dos alelos recesivos (uno en cada X) para mostrarlo; si
+solo tiene uno, es portadora sin manifestar el carácter.
+
+Un ejemplo bien documentado es la incapacidad de distinguir ciertos colores
+(daltonismo para el rojo y el verde), causada por un alelo recesivo del
+cromosoma X. Representaremos el alelo normal como **X^D^** y el alelo
+daltónico como **X^d^**.
+
+| Genotipo | Sexo | Fenotipo |
+|---|---|---|
+| X^D^X^D^ | Mujer | Visión normal |
+| X^D^X^d^ | Mujer | Visión normal, portadora |
+| X^d^X^d^ | Mujer | Daltónica |
+| X^D^Y | Hombre | Visión normal |
+| X^d^Y | Hombre | Daltónico |
+
+Fíjate en que no existe la casilla "X^d^Y portador sin manifestar": el
+hombre, con un solo cromosoma X, manifiesta siempre lo que lleve en él.
+
+### Ejemplo resuelto
+
+*Una mujer portadora de daltonismo (X^D^X^d^) tiene hijos con un hombre de
+visión normal (X^D^Y). ¿Qué genotipos y fenotipos se esperan en la
+descendencia?*
+
+**Paso 1. Gametos.** La madre X^D^X^d^ forma gametos X^D^ y X^d^ en igual
+proporción. El padre X^D^Y forma gametos X^D^ e Y en igual proporción.
+
+**Paso 2. Cuadro de Punnett.**
+
+| | **X^D^** (madre) | **X^d^** (madre) |
+|---|---|---|
+| **X^D^** (padre) | X^D^X^D^ (mujer normal) | X^D^X^d^ (mujer portadora) |
+| **Y** (padre) | X^D^Y (hombre normal) | X^d^Y (hombre daltónico) |
+
+**Paso 3. Interpretación.** Ninguna hija será daltónica (como mucho,
+portadora), pero **la mitad de los hijos varones sí lo serán**. Esta
+asimetría entre sexos es la marca característica de la herencia ligada al
+X.
+
+### Ejemplo a medias
+
+*Una mujer daltónica (X^d^X^d^) tiene hijos con un hombre de visión normal
+(X^D^Y). Completa el cuadro de Punnett y describe la descendencia.*
+
+| | **X^d^** (madre) | **X^d^** (madre) |
+|---|---|---|
+| **X^D^** (padre) | ___ | ___ |
+| **Y** (padre) | ___ | ___ |
+
+Todas las hijas serán \underline{\phantom{portadoras}} (fenotipo visión
+normal, pero genotipo heterocigoto). Todos los hijos varones serán
+\underline{\phantom{daltonicos}}, porque reciben el único cromosoma X de su
+madre, que lleva el alelo ___.
+
+### Ejercicios
+
+1. ● ¿Por qué un hombre no puede ser "portador sin manifestar" de un carácter recesivo ligado al X?
+2. ● Escribe los cinco genotipos posibles para el daltonismo, indicando sexo y fenotipo de cada uno.
+3. ●● Una mujer de visión normal cuyo padre era daltónico tiene hijos con un hombre de visión normal. Deduce el genotipo de la madre y calcula la descendencia esperada.
+4. ●● La hemofilia también es un carácter recesivo ligado al X. Un hombre hemofílico tiene hijas con una mujer de genotipo homocigoto normal. ¿Alguna de las hijas será hemofílica? ¿Y portadora?
+5. ●●● En una familia, un niño es daltónico pero ninguno de sus padres lo es. Explica cómo es esto posible y qué tuvo que ocurrir en la generación de los abuelos maternos.
+
+## 3. Cuando ningún alelo manda del todo
+
+Hasta ahora, en todos los cruces uno de los dos alelos era claramente
+dominante y "tapaba" al otro. No siempre ocurre así. Hay dos situaciones
+distintas en las que ambos alelos se dejan notar en el heterocigoto, y
+conviene no confundirlas.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 5, apartado 2: recuerda cómo se construye un cuadro de Punnett para
+un solo carácter. La mecánica no cambia en este apartado; lo que cambia es
+cómo se traduce el genotipo heterocigoto a fenotipo.
+:::
+
+### 3.1 Dominancia incompleta: el heterocigoto se mezcla
+
+En la **dominancia incompleta**, el heterocigoto muestra un fenotipo
+**intermedio** entre los dos homocigotos, como si los dos alelos se
+mezclaran. Es el caso, muy conocido en botánica, del color de la flor del
+dondiego de noche (*Mirabilis jalapa*): el alelo de flor roja y el de flor
+blanca no dominan el uno sobre el otro, y el heterocigoto da **flores
+rosas**.
+
+| Genotipo | Fenotipo |
+|---|---|
+| R R | Flor roja |
+| R B | Flor **rosa** (intermedia) |
+| B B | Flor blanca |
+
+Aquí ya no puedes usar mayúscula/minúscula para distinguir dominante y
+recesivo, porque ninguno de los dos lo es: se suelen escribir los dos
+alelos con mayúscula y un superíndice, como R y B en la tabla.
+
+### 3.2 Codominancia: el heterocigoto muestra los dos a la vez
+
+En la **codominancia**, el heterocigoto no mezcla los dos fenotipos: **los
+muestra los dos a la vez, sin difuminarse**. Un ejemplo son las gallinas de
+una raza con plumas blancas y plumas negras que, en el heterocigoto,
+presentan un plumaje moteado de blanco y negro (no gris, sino ambos colores
+mezclados en manchas diferenciadas).
+
+| | Dominancia incompleta | Codominancia |
+|---|---|---|
+| **Fenotipo del heterocigoto** | Intermedio, mezclado (p. ej. rosa) | Los dos fenotipos a la vez, sin mezclarse (p. ej. moteado) |
+| **Ejemplo** | Flor de dondiego de noche | Plumaje moteado en gallinas |
+| **Notación habitual** | R y B (sin mayúscula/minúscula) | I^A^ e I^B^ (verás este caso en el apartado 4) |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir dominancia incompleta con codominancia porque "en las dos aparece
+algo intermedio en el heterocigoto".
+
+La diferencia está en **cómo** aparece ese algo intermedio. En la
+dominancia incompleta hay una única característica que se difumina (un
+color entre el rojo y el blanco). En la codominancia hay **dos**
+características plenamente visibles a la vez, sin mezclarse (blanco Y negro
+en el mismo plumaje, no gris). Descríbelo siempre en términos de "¿se
+mezclan o conviven?" para no confundirlas.
+:::
+
+### Ejemplo resuelto
+
+*Se cruzan dos dondiegos de noche de flor rosa (heterocigotos RB). ¿Qué
+proporción de descendencia se espera de cada color?*
+
+**Paso 1. Genotipos**: RB × RB.
+
+**Paso 2. Gametos**: cada progenitor forma gametos R y B en igual
+proporción.
+
+**Paso 3. Cuadro de Punnett.**
+
+| | **R** | **B** |
+|---|---|---|
+| **R** | RR | RB |
+| **B** | RB | BB |
+
+**Paso 4. Fenotipos**: 1 RR (roja) : 2 RB (rosa) : 1 BB (blanca). A
+diferencia de la dominancia completa, aquí la proporción **genotípica y
+fenotípica es la misma**, 1:2:1, porque cada genotipo tiene su propio
+fenotipo distinguible.
+
+### Ejemplo a medias
+
+*Se cruza una gallina de plumaje blanco homocigota con un gallo de plumaje
+negro homocigoto, en una raza donde el heterocigoto es moteado
+(codominancia). Completa el cruce de la F1 y de la F2 (F1 × F1).*
+
+F1: BB (blanca) × NN (negra) → toda la descendencia es \underline{\phantom{BN}}
+(moteada).
+
+F2 (BN × BN):
+
+| | **B** | **N** |
+|---|---|---|
+| **B** | ___ | ___ |
+| **N** | ___ | ___ |
+
+Proporción fenotípica de la F2: ___ blancas : ___ moteadas : ___ negras.
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre dominancia incompleta y codominancia?
+2. ● En el dondiego de noche, ¿qué color de flor tiene el genotipo RB?
+3. ●● Se cruza un dondiego de flor roja (RR) con uno de flor rosa (RB). Calcula la proporción esperada de la descendencia.
+4. ●● Busca (o propón) otro ejemplo de dominancia incompleta o de codominancia distinto de los vistos en este apartado y explica por qué encaja en uno u otro grupo.
+5. ●●● Un ganadero cruza dos vacas de una raza con codominancia para el color del pelaje (rojo, blanco y "ruano", que es la mezcla moteada de pelos rojos y blancos) y ambas son ruanas. Predice la proporción de terneros de cada color y explica en qué se diferenciaría el resultado si el carácter fuera de dominancia incompleta en vez de codominancia.
+
+## 4. Más de dos alelos: los grupos sanguíneos
+
+Hasta ahora cada gen tenía solo dos alelos posibles. Pero un gen puede tener
+**más de dos versiones** en la población, aunque cada individuo solo lleve
+dos de ellas (una de cada progenitor). A esto se le llama **alelismo
+múltiple**, y el ejemplo mejor documentado en la especie humana es el
+sistema de grupos sanguíneos **AB0**.
+
+El gen tiene tres alelos: **I^A^**, **I^B^** e **i**. Entre ellos hay dos
+relaciones distintas a la vez:
+
+- **I^A^ e I^B^ son codominantes entre sí**: si un individuo lleva los dos, muestra los dos a la vez (grupo AB).
+- **I^A^ e I^B^ son dominantes sobre i**: el alelo i solo se manifiesta en homocigosis.
+
+| Genotipo | Grupo sanguíneo (fenotipo) |
+|---|---|
+| I^A^I^A^ o I^A^i | A |
+| I^B^I^B^ o I^B^i | B |
+| I^A^I^B^ | AB |
+| ii | 0 |
+
+### 4.1 Resolviendo el caso del programa de televisión
+
+Retoma el gancho inicial: el niño es de grupo **AB**, el hombre de grupo
+**0**. Para tener un hijo AB, ambos progenitores tienen que aportar entre
+los dos un alelo I^A^ y un alelo I^B^.
+
+El hombre de grupo 0 tiene genotipo **ii**: no lleva ni I^A^ ni I^B^ en
+ningún cromosoma. Por tanto, **no puede aportar ninguno de los dos alelos
+necesarios para un hijo AB**. Con estos datos, el hombre no puede ser el
+padre biológico del niño, y no hace falta ningún laboratorio adicional para
+llegar a esa conclusión.
+
+### Ejemplo resuelto
+
+*Una mujer de grupo A (genotipo desconocido) tiene un hijo de grupo 0 con un
+hombre de grupo B (genotipo desconocido). Deduce el genotipo de los tres.*
+
+**Paso 1. El hijo es de grupo 0**, así que su genotipo es seguro: **ii**.
+
+**Paso 2. Esos dos alelos i proceden de un alelo de cada progenitor.** La
+madre, de grupo A, tiene que llevar un alelo i además del I^A^: su genotipo
+es **I^A^i**. El padre, de grupo B, tiene que llevar un alelo i además del
+I^B^: su genotipo es **I^B^i**.
+
+**Paso 3. Comprobación con el cuadro de Punnett** (I^A^i × I^B^i):
+
+| | **I^A^** | **i** |
+|---|---|---|
+| **I^B^** | I^A^I^B^ (AB) | I^B^i (B) |
+| **i** | I^A^i (A) | ii (0) |
+
+Efectivamente, uno de los cuatro resultados posibles es ii (grupo 0), lo que
+confirma que la deducción es coherente.
+
+### Ejemplo a medias
+
+*Un niño de grupo A tiene una madre de grupo AB y un padre de grupo 0.
+Comprueba si esto es genéticamente posible y, si lo es, indica el genotipo
+de los tres.*
+
+- El padre de grupo 0 tiene genotipo \underline{\phantom{ii}}.
+- La madre de grupo AB tiene genotipo \underline{\phantom{IAIB}}, y puede
+  aportar el alelo I^A^ o el alelo ___.
+- El padre solo puede aportar el alelo ___.
+- Combinando los gametos posibles, el hijo puede ser de genotipo I^A^i
+  (grupo A) o ___ (grupo ___), pero **nunca** de grupo ___, porque el padre
+  no tiene ningún alelo I^B^ que aportar.
+- Conclusión: un niño de grupo A con estos padres es ___ (posible /
+  imposible).
+
+### Ejercicios
+
+1. ● Escribe los genotipos posibles para cada uno de los cuatro grupos sanguíneos del sistema AB0.
+2. ● ¿Qué relación tienen entre sí los alelos I^A^ e I^B^? ¿Y cada uno de ellos con el alelo i?
+3. ●● Una pareja en la que el hombre es de grupo AB y la mujer de grupo 0 va a tener un hijo. ¿Qué grupos sanguíneos son posibles en la descendencia? ¿Cuáles son imposibles?
+4. ●● En una prueba de paternidad, el niño es de grupo B y el supuesto padre es de grupo A. Analiza si esto excluye o no la paternidad, y en qué condiciones sería compatible.
+5. ●●● Un hospital mezcla por error los historiales de dos bebés de la misma sala. El bebé 1 tiene padres de grupos A y B; el bebé 2 tiene padres de grupos 0 y 0. Si uno de los bebés es de grupo AB, ¿a qué familia pertenece con seguridad? Razona tu respuesta con los genotipos posibles de cada pareja.
+
+## 5. Leer un árbol genealógico
+
+Un **árbol genealógico** (o pedigrí) representa varias generaciones de una
+familia y permite rastrear cómo se transmite un carácter hereditario sin
+necesidad de hacer ningún cruce nuevo: los datos ya están ahí, solo hay que
+interpretarlos con lo que sabes de los apartados anteriores.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3.1 de este tema: recuerda la estrategia de "empezar por lo
+recesivo" para deducir genotipos ocultos a partir de la descendencia. Es
+exactamente la misma estrategia que vas a aplicar aquí, ahora sobre varias
+generaciones a la vez.
+:::
+
+### 5.1 Convenciones de un árbol genealógico
+
+- Los **cuadrados** representan hombres; los **círculos**, mujeres.
+- Una figura **rellena de color** indica que la persona muestra el
+  carácter que se estudia (por ejemplo, es albina, o es daltónica).
+- Una **línea horizontal** entre dos figuras indica una pareja; las líneas
+  verticales bajan hacia sus hijos.
+- Los números de generación se suelen marcar con **números romanos** (I,
+  II, III) de arriba abajo.
+
+### 5.2 Estrategia de lectura
+
+1. Localiza en el árbol a las personas que **muestran** el carácter: su
+   genotipo, si es recesivo, es seguro.
+2. A partir de ellas, deduce hacia atrás y hacia los lados el genotipo de
+   sus padres, hermanos e hijos, aplicando lo que sabes de dominancia,
+   recesividad y, si el carácter está en el cromosoma X, de herencia ligada
+   al sexo.
+3. Comprueba que el genotipo que propones para cada persona es compatible
+   con **todos** sus familiares directos, no solo con uno.
+
+### Ejemplo resuelto
+
+*En una familia, el albinismo (falta de pigmento en la piel) es un carácter
+recesivo autosómico (no ligado al sexo). Un hombre y una mujer, ninguno de
+los dos albino, tienen una hija albina. Esa hija, ya adulta, tiene un hijo
+con un hombre no albino, y ese hijo tampoco es albino. Deduce el genotipo de
+todas las personas mencionadas.*
+
+**Paso 1. La hija albina** tiene fenotipo recesivo: su genotipo es seguro,
+**aa**.
+
+**Paso 2. Sus padres**, ninguno albino, tienen que ser heterocigotos: cada
+uno aporta un alelo a a la hija sin mostrar el carácter ellos mismos. Ambos
+son **Aa**.
+
+**Paso 3. La hija albina (aa) tiene un hijo no albino** con un hombre no
+albino. Como la madre es aa, aporta seguro un alelo a. Para que el hijo no
+sea albino, tiene que recibir un alelo A del padre. Como el hijo no es
+albino, su genotipo es **Aa**, y el padre tiene que llevar al menos un
+alelo A: puede ser AA o Aa, no se puede saber cuál con los datos dados.
+
+### Ejemplo a medias
+
+*En el mismo árbol genealógico, la hija albina (genotipo aa) tiene un
+segundo hijo, que esta vez sí es albino. ¿Qué te dice esto sobre el
+genotipo del padre (el hombre no albino de la generación anterior)?*
+
+- El segundo hijo es albino, así que su genotipo es
+  \underline{\phantom{aa}}.
+- Uno de esos dos alelos a viene de la madre (que es aa, así que siempre
+  aporta a). El otro alelo a tiene que venir del ___.
+- Como el padre no es albino pero aporta un alelo a, su genotipo tiene que
+  ser ___, no AA.
+- Esto confirma que el genotipo "AA o Aa" que quedó sin resolver en el
+  ejemplo resuelto anterior era, en realidad, ___.
+
+### Ejercicios
+
+1. ● En un árbol genealógico, ¿qué representa una figura rellena de color, por convenio?
+2. ● Si dos personas no albinas tienen un hijo albino, ¿qué se puede afirmar con seguridad del genotipo de los dos padres?
+3. ●● En una familia, el carácter estudiado es el daltonismo (recesivo, ligado al X). Un hombre daltónico tiene una hija con una mujer de visión normal cuyo padre no era daltónico. ¿Puede esa hija ser daltónica? Razónalo.
+4. ●● Dibuja en tu cuaderno un árbol genealógico sencillo (dos generaciones) para un carácter autosómico recesivo, de forma que se ilustre el caso de dos padres portadores con un hijo que muestra el carácter.
+5. ●●● Un árbol genealógico muestra tres generaciones de una familia con un carácter recesivo ligado al X. En la generación I, un hombre no afectado y una mujer no afectada tienen una hija portadora (esto se sabe porque en la generación II uno de sus hijos varones está afectado). Explica, paso a paso, cómo se ha podido deducir que la mujer de la generación I era portadora si ella misma no muestra el carácter.
+
+## Resumen visual
+
+**Herencia del sexo**
+
+| | Mujer XX | Hombre XY |
+|---|---|---|
+| Gametos | Todos X | Mitad X, mitad Y |
+| Quién decide el sexo | — | El espermatozoide |
+
+**Ligada al sexo**: el hombre solo tiene una copia de los genes del X, así que le basta un alelo recesivo para manifestarlos. La mujer necesita los dos.
+
+**Cuando el heterocigoto no oculta ningún alelo**
+
+| | Dominancia incompleta | Codominancia |
+|---|---|---|
+| Heterocigoto | Fenotipo intermedio, mezclado | Los dos fenotipos a la vez, sin mezcla |
+| Ejemplo | Flor rosa del dondiego de noche | Plumaje moteado |
+
+**Alelismo múltiple: grupos sanguíneos AB0**
+
+| Genotipo | I^A^I^A^ / I^A^i | I^B^I^B^ / I^B^i | I^A^I^B^ | ii |
+|---|---|---|---|---|
+| Grupo | A | B | AB | 0 |
+
+**Árbol genealógico**: empieza siempre por quien muestra el carácter recesivo, su genotipo es el único seguro de entrada.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El sexo humano lo determina el espermatozoide, con un 50 % de probabilidad de X o de Y en cada fecundación.
+2. Los genes ligados al X afectan más a los hombres, porque solo tienen una copia y no pueden ocultar un alelo recesivo.
+3. En la dominancia incompleta el heterocigoto mezcla los dos fenotipos; en la codominancia los muestra los dos a la vez, sin mezclarse.
+4. Los grupos sanguíneos AB0 combinan alelismo múltiple (tres alelos) y codominancia (I^A^ e I^B^ son codominantes entre sí, y ambos dominan sobre i).
+5. En un árbol genealógico se empieza siempre por la persona de fenotipo recesivo, porque su genotipo es el único que se conoce con seguridad sin más datos.
+:::
+
+## Autoevaluación
+
+1. Explica cómo se determina el sexo en la especie humana y qué probabilidad hay de tener un hijo o una hija.
+2. ¿Por qué los caracteres ligados al X afectan con más frecuencia a los hombres que a las mujeres?
+3. Una mujer portadora de daltonismo tiene hijos con un hombre de visión normal. Calcula los genotipos y fenotipos esperados en la descendencia.
+4. Diferencia con un ejemplo propio la dominancia incompleta de la codominancia.
+5. Escribe los cuatro genotipos-fenotipo del sistema AB0 y explica por qué el alelo i es recesivo frente a los otros dos.
+6. **Verdadero o falso, justificando:** «Dos padres de grupo A nunca pueden tener un hijo de grupo 0».
+7. En una prueba de paternidad, el niño es de grupo 0 y el supuesto padre es de grupo AB. ¿Es compatible esa paternidad? Razónalo.
+8. Explica con tus palabras la estrategia general para leer un árbol genealógico y deducir genotipos.
+9. **Encuentra el error.** Un alumno escribe: «El heterocigoto de un carácter con codominancia siempre tiene un aspecto intermedio entre los dos homocigotos, como pasa con la dominancia incompleta». Señala el fallo.
+10. Un hombre hemofílico (carácter recesivo ligado al X) tiene una hija con una mujer no portadora. ¿Puede esa hija ser hemofílica? ¿Y portadora? Razona la respuesta con un cuadro de Punnett.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El sexo lo determina el cromosoma sexual que aporta el padre (X o Y), ya que la madre siempre aporta X. La probabilidad es del **50 % niño, 50 % niña** en cada embarazo.
+
+2. Porque el hombre es **hemicigoto** para los genes del cromosoma X: solo tiene una copia (su otro cromosoma sexual es el Y, que no lleva ese gen). Le basta un solo alelo recesivo para manifestar el carácter. La mujer, con dos copias del X, necesita los dos alelos recesivos para manifestarlo; con uno solo es portadora sin manifestarlo.
+
+3. Genotipos: la madre X^D^X^d^ y el padre X^D^Y. La descendencia esperada: hijas X^D^X^D^ (normal) o X^D^X^d^ (portadora), ambas de fenotipo normal; hijos X^D^Y (normal) o X^d^Y (daltónico), en proporción 1:1 entre ellos. Ninguna hija será daltónica; la mitad de los hijos varones sí lo será.
+
+4. En la **dominancia incompleta**, el heterocigoto muestra un fenotipo intermedio, mezclado (ejemplo: flor rosa entre roja y blanca). En la **codominancia**, el heterocigoto muestra los dos fenotipos a la vez, sin mezclarse (ejemplo: plumaje moteado con manchas blancas y negras diferenciadas, no gris).
+
+5. I^A^I^A^ o I^A^i → grupo A. I^B^I^B^ o I^B^i → grupo B. I^A^I^B^ → grupo AB. ii → grupo 0. El alelo i es recesivo porque solo se manifiesta (dando grupo 0) cuando está en homocigosis; si está junto a un I^A^ o un I^B^, el fenotipo lo determina ese otro alelo.
+
+6. **Falso.** Si ambos padres son de grupo A pero heterocigotos (I^A^i), pueden tener un hijo ii, de grupo 0, con una probabilidad de 1/4.
+
+7. **No es compatible.** El supuesto padre, de grupo AB, tiene genotipo I^A^I^B^ y no lleva ningún alelo i. No puede aportar un alelo i, así que no puede tener un hijo de genotipo ii (grupo 0). Con estos datos, se excluye la paternidad.
+
+8. Se localiza primero a la persona con el fenotipo recesivo, cuyo genotipo es siempre seguro (doble recesivo, o hemicigoto recesivo si está ligado al X). A partir de ahí se deduce hacia atrás el genotipo de sus padres (que deben portar el alelo recesivo aunque no lo manifiesten) y hacia delante el de su descendencia, comprobando que las deducciones son coherentes con todos los familiares del árbol.
+
+9. El fallo es aplicar la definición de dominancia incompleta a la codominancia. En la codominancia el heterocigoto **no** es intermedio ni se mezcla: muestra los dos fenotipos plenamente y a la vez (por ejemplo, moteado, no un color a medio camino).
+
+10. El padre hemofílico tiene genotipo X^h^Y. La madre no portadora tiene genotipo X^H^X^H^. Cruzando ambos: todas las hijas reciben el X^h^ del padre y un X^H^ de la madre, así que son **X^H^X^h^**, es decir, **portadoras pero no hemofílicas**. Ninguna hija puede ser hemofílica con estos datos, porque la madre no aporta ningún alelo h.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar la determinación del sexo | | | |
+| Resolver problemas de herencia ligada al sexo | | | |
+| Diferenciar codominancia y dominancia incompleta | | | |
+| Resolver problemas de grupos sanguíneos AB0 | | | |
+| Interpretar un árbol genealógico | | | |
+:::
+
+## Para ampliar
+
+- **ED@D — «Genética humana», Biología y Geología 4º ESO** (Ministerio de Educación y CIDEAD) — La quincena original en la que se basa la secuencia de este tema, con más problemas de herencia ligada al sexo y de grupos sanguíneos. Licencia CC BY-NC-SA 3.0 España. <http://recursostic.educacion.es/secundaria/edad/>
+- **Wikipedia — «Sistema de grupos sanguíneos AB0»** — Explicación detallada del sistema AB0, su base molecular y su relevancia en las transfusiones. Licencia CC BY-SA. <https://es.wikipedia.org/wiki/Sistema_de_grupos_sangu%C3%ADneos_ABO>
+- **Wikipedia — «Herencia ligada al sexo»** — Amplía con más ejemplos de caracteres ligados al cromosoma X en distintas especies. Licencia CC BY-SA. <https://es.wikipedia.org/wiki/Herencia_ligada_al_sexo>

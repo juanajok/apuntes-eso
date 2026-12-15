@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Formulación y nomenclatura inorgánica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/07-formulacion-nomenclatura-inorganica.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/07-formulacion-nomenclatura-inorganica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y compuestos de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`07-formulacion-nomenclatura-inorganica-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Recordamos: valencia y compuestos binarios
+
+1. ● Formula el óxido de estroncio y el bromuro de litio.
+2. ● Nombra por Stock: SnO y SnO₂.
+3. ●● El azufre puede actuar con valencia +4 en un óxido binario: escribe la fórmula que resulta.
+4. ●●● Explica, sin mirar el tema, por qué en Al₂O₃ hay dos aluminios y tres oxígenos.
+
+## 2. Los hidróxidos
+
+5. ● Formula el hidróxido de litio y el hidróxido de bario.
+6. ● Nombra: Sr(OH)₂ y Zn(OH)₂.
+7. ●● Formula el hidróxido de plata, sabiendo que la plata actúa con valencia +1.
+8. ●● Nombra por Stock: Co(OH)₂ y Co(OH)₃.
+9. ●●● Un compañero afirma que todos los hidróxidos necesitan número romano en su nombre. Explica por qué esa afirmación es falsa, apoyándote en el hidróxido de zinc como contraejemplo y comparándolo con el hidróxido de cobalto.
+
+## 3. Los ácidos oxácidos
+
+10. ● Obtén el ácido a partir del Br₂O (bromo con valencia +1) y nómbralo.
+11. ● Obtén el ácido a partir del Br₂O₅ (bromo con valencia +5) y nómbralo.
+12. ●● Obtén el ácido a partir del SeO₃ (selenio con valencia +6) y nómbralo.
+13. ●● Obtén el ácido a partir del SeO₂ (selenio con valencia +4) y nómbralo.
+14. ●●● El ácido perbrómico, HBrO₄, corresponde al bromo actuando con su valencia más alta posible, +7. Deduce la fórmula del óxido de bromo del que procede y comprueba, sumando agua, que se llega efectivamente a HBrO₄.
+
+## 4. Las sales ternarias
+
+15. ● Nombra: BaSO₄, LiNO₃.
+16. ● Formula: sulfito de sodio, nitrato de calcio.
+17. ●● Deduce la fórmula del nitrito de hierro(III).
+18. ●● Nombra por Stock: Co(NO₃)₃, SnSO₄.
+19. ●● Deduce la fórmula del carbonato de plata.
+20. ●●● Deduce la fórmula del fosfato de aluminio, verificando mediante la suma de números de oxidación que el compuesto resulta neutro.
+
+## 5. De la fórmula al nombre y del nombre a la fórmula
+
+21. ● Clasifica: LiCl, H₂SeO₄, Co(OH)₃, SrO.
+22. ●● Clasifica y nombra: BaSO₄, HBr, LiOH, ZnO.
+23. ●● Formula: hidruro de litio, hidróxido de zinc y carbonato de potasio.
+24. ●●● Clasifica y nombra estos cuatro compuestos, y para cada uno señala qué detalle de la fórmula te ha permitido reconocer su familia: H₂SeO₃, KH, CoSO₄, HI.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 2 y 4: el cobalto es un metal con valencias +2 y +3. Escribe, por separado, la fórmula del hidróxido de cobalto(III) y la fórmula del sulfato de cobalto(III), comprobando en ambos casos que las cargas suman cero.
+26. ●●● Une lo aprendido en los apartados 3 y 5: el óxido de boro es B₂O₃, y el ácido oxácido que se obtiene a partir de él se llama ácido bórico. Deduce su fórmula sumando las moléculas de agua que hagan falta para que la ecuación quede ajustada átomo a átomo, y comprueba después el ajuste. Por último, clasifica ese ácido según la tabla del apartado 5, indicando qué detalle de su fórmula lo delata como perteneciente a esa familia.

@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Los cortes geológicos y el tiempo geológico"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/10-cortes-geologicos-tiempo-geologico-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Horizontalidad y superposición: lo de abajo es más antiguo
+
+1. La capa de abajo se formó primero. En una serie sin alterar, un sedimento no puede depositarse sobre otro que todavía no existe, así que el orden vertical coincide con el orden cronológico.
+
+2. El principio de horizontalidad original: la gravedad hace que cualquier sedimento se acumule formando capas planas y niveladas en el momento de depositarse, así que encontrar hoy capas plegadas solo se explica si algo actuó sobre ellas más adelante, una vez ya formadas.
+
+3. Orden de formación, de más antigua a más moderna: M (conglomerado) → N (arenisca) → O (marga).
+
+4. No puede aplicar la superposición directamente, porque ese principio solo permite leer el orden vertical como orden cronológico cuando las capas conservan (aproximadamente) su disposición horizontal original. Antes tendría que comprobar cómo era la disposición original de esas capas y reconstruir el giro o basculamiento que sufrieron para colocarse en vertical, es decir, aplicar primero el razonamiento del principio de horizontalidad antes de fiarse de su posición actual.
+
+## Soluciones — 2. El principio de intersección: quién corta a quién
+
+5. Las capas son más antiguas que la falla. Por el principio de intersección, cualquier estructura que rompa o cruce una roca ya existente tuvo que formarse forzosamente después que ella.
+
+6. Los diques (intrusiones de magma que se introducen entre otras rocas ya formadas).
+
+7. Orden de más antiguo a más moderno: capa 5 → dique → capa 8. La capa 5 tuvo que existir antes de que el dique la atravesara, y la capa 8 se depositó después, sellando el dique sin que este llegara a cortarla.
+
+8. La discordancia indica que, entre el depósito de las capas plegadas y erosionadas de abajo y el depósito de las capas horizontales de arriba, transcurrió un periodo de tiempo del que no queda registro directo: en ese hueco, el bloque inferior tuvo que dejar de recibir sedimento, deformarse (plegarse) y luego erosionarse hasta quedar una superficie sobre la que, más tarde, empezó a depositarse el bloque superior.
+
+## Soluciones — 3. Sucesión faunística y fósiles guía
+
+9. Debe tratarse de una especie de existencia corta a escala geológica y, al mismo tiempo, con una presencia repartida por una extensión geográfica muy grande.
+
+10. Establece que capas con comunidades fósiles diferentes pertenecen necesariamente a momentos distintos de la historia de la vida, y que la secuencia en la que aparecen esas comunidades se repite igual en cualquier lugar del planeta.
+
+11. No sería un buen fósil guía. Aunque cumple mal la primera condición, al haber vivido casi 200 millones de años (un intervalo demasiado largo para acotar bien una edad), el problema se agrava porque además solo se encuentra en una región concreta, lo que impide usarlo para comparar o correlacionar capas de zonas alejadas entre sí.
+
+12. Se puede deducir que ambas capas se formaron durante el mismo intervalo de tiempo, el periodo en que vivió esa especie de gasterópodo, con independencia de la distancia geográfica que las separe: el principio de sucesión faunística garantiza que ese orden y esa correspondencia temporal son los mismos en cualquier parte del planeta.
+
+## Soluciones — 4. Leer un corte geológico completo
+
+13. La falla es más antigua que la capa R. Como la falla no llega a cortar R, esa capa tuvo que depositarse después de que la falla ya existiera, sellándola.
+
+14. Como el dique solo atraviesa la capa 1, y no llega a afectar a las capas 2 y 3, se deduce que el dique se formó después del depósito de la capa 1 pero antes de que se depositaran las capas 2 y 3, que lo cubrieron sin que él llegara a cortarlas.
+
+15. Aplicando la superposición, el orden en que se fueron depositando las capas resulta ser S → T → U. Por intersección, la falla corta S y T pero no U, así que es más moderna que S y T, pero más antigua que U. El orden completo, de más antiguo a más moderno, es: S → T → falla → U. El fósil guía de T, característico de una época muy antigua del Paleozoico, sitúa esa capa (y por tanto S, que es aún más antigua) en ese periodo temprano de la historia de la vida compleja.
+
+## Soluciones — 5. El tiempo geológico: eones, eras y periodos
+
+16. Eón > era > periodo.
+
+17. El Fanerozoico.
+
+18. Porque la vida durante el Precámbrico fue sobre todo unicelular y dejó muy pocos restos que puedan fosilizar y conservarse con claridad, mientras que en el Fanerozoico la aparición de vida compleja y abundante ha dejado un registro fósil mucho más rico y fácil de estudiar, aunque este eón dure mucho menos tiempo.
+
+19. Situaría esa capa en el Mesozoico. Por el principio de sucesión faunística, si se sabe que esa especie de reptil marino vivió únicamente durante el Mesozoico, cualquier estrato en el que aparezca su fósil debe corresponder necesariamente a esa misma era.
+
+## Soluciones — 6. Datación relativa y datación absoluta
+
+20. La datación absoluta.
+
+21. En la desintegración radiactiva de isótopos inestables presentes en ciertos minerales: esos átomos se convierten en elementos distintos siguiendo un ritmo fijo y ya calculado por la física, lo que permite usarlo como un reloj natural.
+
+22. «Esta capa es anterior a aquella» es una afirmación de datación relativa: establece un orden entre dos acontecimientos sin decir cuántos años tiene ninguno de los dos. «Esta capa tiene 120 millones de años» es una afirmación de datación absoluta: da una edad concreta en años, obtenida normalmente por métodos radiométricos, independientemente de con qué otras capas se compare.
+
+23. Se puede afirmar con seguridad que la capa Y tiene menos de 180 millones de años, ya que se depositó después de la capa X. No se puede afirmar, sin más datos, cuál es exactamente su edad en años: solo se conoce su edad mínima relativa respecto a X, no un valor absoluto propio, que requeriría datar la propia capa Y por métodos radiométricos.
+
+## Reto final
+
+24. La superposición fija la secuencia de depósito de las cuatro capas en 1 → 2 → 3 → 4. El dique atraviesa 1 y 2, así que es más moderno que ambas, pero no hay información de si atraviesa 3, lo que indica que se formó antes de que esa capa se depositara y lo cubriera. La falla corta 1, 2 y 3, así que es más moderna que las tres, pero no afecta a 4, lo que indica que se formó antes del depósito de esa última capa. Orden completo, de más antiguo a más moderno: capa 1 → capa 2 → dique → capa 3 → falla → capa 4.
+
+25. Como se trata del mismo fósil guía en dos capas de países distintos, el principio de sucesión faunística permite afirmar que ambas capas se formaron durante el mismo intervalo de tiempo, sin que la distancia entre los países afecte a esa correspondencia. Al ser esa especie característica del Cenozoico, ambas capas se situarían en el eón Fanerozoico, dentro de la era Cenozoica, respetando la jerarquía eón > era > periodo.
+
+26. Se dispone únicamente de datación relativa: se sabe que la falla es más moderna que la capa con el fósil guía del Paleozoico, pero no se conoce la edad de ninguna de las dos en años. Para poder dar una fecha absoluta a la falla, habría que responder a una pregunta adicional del tipo: ¿existe alguna roca cercana, formada en un momento próximo a la falla (por ejemplo, un dique posterior o una capa que la selle), a la que se le pueda aplicar un método de datación radiométrica y así acotar su edad en años?

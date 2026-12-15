@@ -1,0 +1,120 @@
+---
+title: "Solucionario — Potencias, radicales y logaritmos"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/02-potencias-radicales-logaritmos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Racionalización
+
+1. $\dfrac{4}{\sqrt{7}}=\dfrac{4\sqrt{7}}{7}$.
+
+2. $\dfrac{9}{\sqrt{11}}=\dfrac{9\sqrt{11}}{11}$.
+
+3. $\dfrac{3}{\sqrt{5}+2}=\dfrac{3(\sqrt{5}-2)}{(\sqrt{5}+2)(\sqrt{5}-2)}
+   =\dfrac{3\sqrt{5}-6}{5-4}=3\sqrt{5}-6$.
+
+4. $\dfrac{6}{\sqrt{11}-\sqrt{7}}=\dfrac{6(\sqrt{11}+\sqrt{7})}
+   {(\sqrt{11}-\sqrt{7})(\sqrt{11}+\sqrt{7})}=\dfrac{6(\sqrt{11}+\sqrt{7})}
+   {11-7}=\dfrac{6(\sqrt{11}+\sqrt{7})}{4}=\dfrac{3(\sqrt{11}+\sqrt{7})}{2}$.
+
+5. $\dfrac{10}{\sqrt{15}}=\dfrac{10\sqrt{15}}{15}=\dfrac{2\sqrt{15}}{3}$.
+
+6. $\dfrac{5}{\sqrt{7}-3}=\dfrac{5(\sqrt{7}+3)}{(\sqrt{7}-3)(\sqrt{7}+3)}
+   =\dfrac{5(\sqrt{7}+3)}{7-9}=\dfrac{5(\sqrt{7}+3)}{-2}=
+   -\dfrac{5(\sqrt{7}+3)}{2}$.
+
+7. Si el denominador es $a-b$ (con $a$ o $b$ una raíz cuadrada),
+   multiplicar numerador y denominador por el conjugado $a+b$ hace que
+   el producto de ambos factores quede como el cuadrado de $a$ menos el
+   cuadrado de $b$. Al elevar al cuadrado, la raíz desaparece: si, por
+   ejemplo, $b=\sqrt{n}$, entonces su cuadrado es $n$, un número
+   racional. Por eso el nuevo denominador ya no contiene ninguna raíz,
+   sea cual sea el binomio de partida.
+
+## Soluciones — 2. Logaritmos y escalas reales
+
+1. $\text{pH}=-\log(10^{-4})=4$.
+
+2. $\text{pH}=-\log(10^{-9})=9$: al ser mayor que $7$ (el pH del agua
+   pura), la disolución es **básica**.
+
+3. La diferencia es $90-50=40$ dB, es decir, $4$ tramos de $10$ dB, cada
+   uno multiplicando por $10$: $10^4=10\,000$ veces más intenso.
+
+4. $10^{2{,}5}\approx316{,}2$ veces mayor.
+
+5. $\text{pH}=-\log(10^{-2})=2$.
+
+6. La diferencia de pH es $7-3=4$; como cada unidad de pH corresponde a
+   multiplicar por $10$ la concentración de $\text{H}^+$ (en sentido
+   inverso, ya que a menor pH mayor concentración), la disolución de pH
+   $3$ tiene una concentración $10^4=10\,000$ veces mayor que la de pH
+   $7$.
+
+7. En ambos casos se parte de una diferencia entre dos valores de una
+   escala logarítmica, y esa diferencia se convierte en un factor
+   multiplicativo elevando $10$ a esa diferencia. Tanto los decibelios
+   como el pH son escalas en las que sumar (o restar) una cantidad fija
+   en la escala equivale a multiplicar (o dividir) por un factor fijo la
+   magnitud real que miden.
+
+## Soluciones — 3. Cambio de base
+
+1. $\log_6 40=\dfrac{\log40}{\log6}\approx\dfrac{1{,}602}{0{,}778}\approx
+   2{,}059$.
+
+2. $\log_8 60=\dfrac{\log60}{\log8}\approx\dfrac{1{,}778}{0{,}903}\approx
+   1{,}969$.
+
+3. $8^{1{,}969}\approx60$. ✓ Coincide.
+
+4. $\log_9 200=\dfrac{\log200}{\log9}\approx\dfrac{2{,}301}{0{,}954}
+   \approx2{,}411$. Comprobación: $9^{2{,}411}\approx200$. ✓
+
+5. $\log_{11}25=\dfrac{\log25}{\log11}\approx\dfrac{1{,}398}{1{,}041}
+   \approx1{,}342$.
+
+6. $11^{1{,}342}\approx25$. ✓ Coincide.
+
+7. Calcular $\log_a b$ mediante el cambio de base consiste, en el fondo,
+   en dividir dos logaritmos calculados con la **misma** base auxiliar,
+   sea cual sea esa base. Si se usa $\ln$ en vez de $\log$, tanto el
+   numerador como el denominador cambian por el mismo factor de
+   conversión entre bases, y ese factor se cancela al dividir: por eso
+   el resultado final no depende de qué base
+   auxiliar se haya elegido para calcularlo.
+
+## Reto final
+
+1. $\sqrt{11}\approx3{,}317$ y $\sqrt{7}\approx2{,}646$. Expresión
+   original: $\dfrac{6}{3{,}317-2{,}646}=\dfrac{6}{0{,}671}\approx8{,}94$.
+   Expresión racionalizada: $\dfrac{3(3{,}317+2{,}646)}{2}=
+   \dfrac{3\cdot5{,}963}{2}\approx8{,}94$. Coinciden.
+
+2. Si pH $=4$ corresponde a $[\text{H}^+]=10^{-4}$, una disolución con
+   pH $=2$ tiene $[\text{H}^+]=10^{-2}$, es decir, una concentración
+   $10^{4-2}=10^2=100$ veces mayor. Esto es el mismo razonamiento del
+   ejercicio 6: una diferencia de $2$ unidades de pH equivale a un
+   factor $10^2=100$, tal como allí una diferencia de $4$ unidades
+   equivalía a un factor $10^4$.
+
+3. Con $\log$: $\log_6 40=\dfrac{\log40}{\log6}\approx2{,}059$. Con
+   $\ln$: $\log_6 40=\dfrac{\ln40}{\ln6}\approx\dfrac{3{,}689}{1{,}792}
+   \approx2{,}059$. Ambos caminos dan el mismo resultado, confirmando lo
+   argumentado en el ejercicio 7 de ese apartado: el cociente no depende
+   de la base auxiliar empleada.
+
+4. En los tres apartados se parte de una expresión matemáticamente
+   correcta pero difícil de manejar con las herramientas habituales: una
+   fracción con raíces en el denominador, un valor de una magnitud real
+   que varía en muchos órdenes de magnitud, o un logaritmo en una base
+   sin tecla propia en la calculadora. En los tres casos, una
+   transformación equivalente (multiplicar por el radical o el
+   conjugado, tomar el logaritmo de la magnitud, o aplicar la fórmula
+   del cambio de base) produce una expresión con el mismo valor pero
+   mucho más fácil de calcular, comparar o interpretar.

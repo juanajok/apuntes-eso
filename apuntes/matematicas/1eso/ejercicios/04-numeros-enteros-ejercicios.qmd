@@ -1,0 +1,87 @@
+---
+title: "Cuaderno de ejercicios — Los números enteros"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/04-numeros-enteros.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/04-numeros-enteros-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`04-numeros-enteros-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Para qué hacen falta
+
+1. ● Escribe como número entero: «cinco grados bajo cero» y «el tercer sótano».
+2. ● Escribe como número entero: «debo 60 €» y «he ganado 15 €».
+3. ●● Describe una situación cotidiana con dos sentidos opuestos que no aparezca en la tabla de este apartado.
+4. ●●● Si un edificio no tiene planta 0 y se pasa directamente de la planta $-1$ a la planta $+1$, ¿cuántas plantas reales de altura separan a esas dos plantas? Relaciónalo con el caso de los años antes y después de Cristo.
+
+## 2. La recta numérica
+
+5. ● Ordena de menor a mayor: $-6$, $3$, $-1$, $0$.
+6. ● Calcula: $|-20|$, $|15|$, $|-3|$.
+7. ●● ¿Qué números tienen valor absoluto 9?
+8. ●● Escribe el opuesto de: $-8$, $12$, $0$.
+9. ●●● ¿Puede un número coincidir exactamente con su propio opuesto? Justifícalo con la definición de opuesto.
+
+## 3. Sumar y restar
+
+10. ● Calcula: $(-9) + (-3)$ y $(-9) + 3$.
+11. ● Calcula: $6 - 11$ y $(-6) - 11$.
+12. ●● Calcula: $(-7) - (-10)$.
+13. ●● Calcula: $15 + (-6) - (+8) - (-2)$.
+14. ●●● Apóyate en la recta numérica para explicar por qué sumar un número negativo hace que el resultado sea menor que el número de partida.
+
+## 4. Multiplicar y dividir: la regla de los signos
+
+15. ● Calcula: $(-8) \cdot 5$, $(-8) \cdot (-5)$, $(-45) : (-9)$.
+16. ●● Calcula: $(-3) \cdot 4 \cdot (-2)$.
+17. ●● ¿Qué signo tiene el producto de tres números negativos? ¿Y el de seis números negativos?
+18. ●●● Apóyate en el patrón del apartado 4.1 para explicar por qué $(-5) \cdot (-2) = 10$.
+
+## 5. Potencias de enteros
+
+19. ● Calcula: $(-4)^2$, $(-4)^3$.
+20. ●● Calcula y compara: $(-6)^2$ y $-6^2$.
+21. ●● Sin calcular, indica el signo de $(-9)^8$ y de $(-9)^9$.
+22. ●●● Justifica por qué el resultado de elevar un número negativo a un exponente impar conserva siempre el signo negativo.
+
+## 6. Problemas con enteros
+
+23. ● Un termómetro marca $-8$ ºC y sube 13 grados. ¿Qué temperatura marca ahora?
+24. ●● Estoy en la planta $-4$ y subo 9 plantas. ¿En qué planta quedo?
+25. ●● Una cuenta bancaria tiene 200 € y se cargan cuatro recibos de 35 € cada uno. ¿Cuál es el saldo final?
+26. ●● Un pozo tiene el fondo a $-22$ m. Una polea sube un cubo 14 m. ¿A qué profundidad queda el cubo?
+27. ●●● Un faraón egipcio nació en el 1341 a. C. y murió en el 1323 a. C. ¿Cuántos años vivió? Presta atención al signo de cada fecha.
+
+## 7. Jerarquía con enteros
+
+28. ● Calcula: $8 + (-5) \cdot 3$.
+29. ●● Calcula: $(-6) \cdot 2 - (-9)$.
+30. ●● Calcula: $20 - [4 + (-7)]$.
+31. ●● Calcula: $(-4)^2 - 3 \cdot (-5)$.
+32. ●●● Calcula: $-3^2 + (-3)^3 - (-5)$.
+
+## Reto final
+
+33. ●●● Une lo aprendido en los apartados 3 y 4: calcula $(-6) + 4 \cdot (-3) - (-10)$, indicando en qué orden aplicas cada regla.
+34. ●●● Une lo aprendido en los apartados 5 y 7: calcula $(-3)^3 - 2 \cdot (-4)^2$ respetando la jerarquía de operaciones.
+35. ●●● Une lo aprendido en los apartados 1 y 6: un avión vuela a 9 000 m de altitud, desciende 2 500 m para esquivar una tormenta y después vuelve a subir 1 800 m. Expresa la situación con enteros y calcula la altitud final.

@@ -1,0 +1,134 @@
+---
+title: "Solucionario — Números reales: conjuntos, intervalos y estimación"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/01-numeros-reales-conjuntos-intervalos-estimacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Los conjuntos numéricos
+
+1. $-20$: **entero** ($\mathbb{Z}$). $\frac{9}{5}$: **racional**
+   ($\mathbb{Q}$). $\sqrt{36}=6$: **natural** ($\mathbb{N}$).
+
+2. $\sqrt{50}$: **irracional** (50 no es cuadrado perfecto). $0{,}75=
+   \frac{3}{4}$: **racional**. $-\frac{7}{2}$: **racional**.
+
+3. $-6$ **no** pertenece a $\mathbb{N}$ (los naturales no incluyen
+   negativos); **sí** pertenece a $\mathbb{Z}$ (es un entero negativo); y,
+   como todo entero es racional, también **sí** pertenece a $\mathbb{Q}$.
+
+4. $\sqrt{36}=6$ porque 36 es un cuadrado perfecto ($6^2=36$), así que la
+   raíz da un resultado exacto y entero. En cambio, ningún número entero
+   elevado al cuadrado da 40 (entre $6^2=36$ y $7^2=49$), así que
+   $\sqrt{40}$ no tiene una expresión decimal exacta ni periódica: es
+   irracional.
+
+5. $1{,}4\overline{5}=\dfrac{145-14}{90}=\dfrac{131}{90}$: al tener una
+   fracción generatriz, es un número **racional**.
+
+6. **Sí**, todo número natural es real: los naturales quedan encajados,
+   uno dentro de otro, primero en los enteros, después en los
+   racionales, y finalmente en los reales, así que cualquier natural
+   pertenece también a ese último conjunto. **No**, un número irracional
+   nunca es racional: ambos
+   conjuntos son disjuntos por definición, ya que $\mathbb{R}=
+   \mathbb{Q}\cup\mathbb{I}$ y un número solo puede estar en uno de los
+   dos.
+
+7. Por ejemplo, $\frac{2}{3}$ es racional pero no entero (no es un número
+   exacto de unidades); y $\sqrt{3}$ es real pero no racional, porque su
+   expresión decimal no es exacta ni periódica.
+
+## Soluciones — 2. Estimación y acotación del error
+
+1. Estimación central: $\dfrac{14+16}{2}=15$ m. Intervalo: $[14,16]$ m.
+
+2. Área mínima: $30\cdot12=360$; área máxima: $34\cdot16=544$; estimación
+   central: $32\cdot14=448$ m². Intervalo: $[360,544]$ m².
+
+3. Perímetro mínimo: $2\cdot(7+2)=18$; perímetro máximo: $2\cdot(9+4)=26$;
+   estimación central: $2\cdot(8+3)=22$ cm. Intervalo: $[18,26]$ cm.
+
+4. Caudal mínimo: $\dfrac{60}{6}=10$; caudal máximo: $\dfrac{60}{4}=15$;
+   estimación central: $\dfrac{60}{5}=12$ L/min. Intervalo: $[10,15]$
+   L/min.
+
+5. Altura mínima: $24\cdot3=72$; altura máxima: $28\cdot3{,}5=98$;
+   estimación central: $26\cdot3{,}25=84{,}5$ m. Intervalo: $[72,98]$ m.
+
+6. Si el margen de error inicial es de $\pm2$ unidades, el dato de
+   partida puede variar en un rango total de 4 unidades ($valor-2$ hasta
+   $valor+2$), y ese rango se traslada al resultado final. Si el margen
+   se reduce a $\pm0{,}2$ unidades, el rango total de partida se reduce a
+   solo 0,4 unidades, diez veces menos: cuanto menor es el margen de
+   error inicial, más estrecho (más preciso) es el intervalo final del
+   resultado. Por ejemplo, estimando un lado de un cuadrado en $10\pm2$
+   cm, el área queda entre $8^2=64$ y $12^2=144$ cm² (un rango de 80
+   cm²); estimando ese mismo lado en $10\pm0{,}2$ cm, el área queda entre
+   $9{,}8^2=96{,}04$ y $10{,}2^2=104{,}04$ cm² (un rango de solo 8 cm²).
+
+7. Volumen mínimo: $1{,}9^3=6{,}859$; volumen máximo: $2{,}1^3=9{,}261$;
+   estimación central: $2{,}0^3=8$ m³. Intervalo: $[6{,}859,\ 9{,}261]$
+   m³.
+
+## Soluciones — 3. El número áureo
+
+1. $\varphi=\dfrac{1+2{,}2360}{2}=\dfrac{3{,}2360}{2}=1{,}618$.
+
+2. $\dfrac{24{,}27}{15}=1{,}618$: coincide con $\varphi$, así que **sí**
+   corresponde, aproximadamente, a un rectángulo áureo.
+
+3. $20\cdot1{,}618=32{,}36$ cm.
+
+4. $\dfrac{40}{1{,}618}\approx24{,}72$ cm.
+
+5. $\dfrac{30}{19}\approx1{,}579$. Ese cociente **no** coincide con
+   $\varphi\approx1{,}618$ (se queda unas cuatro centésimas por debajo),
+   así que este rectángulo **no** es, ni siquiera aproximadamente, un
+   rectángulo áureo; en uno que sí lo fuera, el cociente largo/ancho
+   tendría que acercarse mucho más a 1,618.
+
+6. $\varphi^2\approx1{,}618^2=2{,}62\approx2{,}618$ (redondeando a dos
+   decimales tras el cálculo); $\varphi+1\approx1{,}618+1=2{,}618$. Los
+   dos resultados coinciden (con el redondeo habitual a tres cifras
+   antes de la última aproximación), lo que confirma la propiedad
+   $\varphi^2=\varphi+1$.
+
+7. Respuesta abierta (variará según la búsqueda de cada estudiante): por
+   ejemplo, se ha señalado la proporción áurea en la disposición de las
+   semillas de un girasol, en las proporciones del cuerpo humano
+   estudiadas por Leonardo da Vinci, o en el diseño de algunos logotipos
+   y tarjetas de crédito, cuyo marco rectangular se aproxima a la razón
+   $\varphi$.
+
+## Reto final
+
+1. Estimación central del lado 1: $\dfrac{10+12}{2}=11$ m. Estimación
+   central del lado 2: $\dfrac{4+6}{2}=5$ m. Área estimada:
+   $11\cdot5=55$ m². Como 55 no tiene parte decimal ni es una fracción,
+   es un número **natural** (y, por tanto, también entero, racional y
+   real).
+
+2. Estimación central del primer lado: $\dfrac{24+26}{2}=25$ cm.
+   Estimación central del segundo lado: $\dfrac{14{,}45+16{,}45}{2}=
+   15{,}45$ cm. Cociente: $\dfrac{25}{15{,}45}\approx1{,}618$: coincide
+   con $\varphi$, así que el rectángulo formado por esas estimaciones
+   centrales **sí** es, aproximadamente, un rectángulo áureo.
+
+3. $\varphi=\dfrac{1+\sqrt{5}}{2}\approx1{,}62$ (redondeado a dos cifras
+   decimales). Como $\sqrt{5}$ es irracional, y sumarle 1 y dividir entre
+   2 (operaciones con un número racional) no puede convertir un
+   irracional en racional, $\varphi$ es un número **irracional**: no
+   admite ninguna fracción exacta que lo represente.
+
+4. Estimación central del primer lado: $\dfrac{31{,}36+33{,}36}{2}=
+   32{,}36$ m. Estimación central del segundo lado:
+   $\dfrac{19+21}{2}=20$ m. Área estimada: $32{,}36\cdot20=647{,}2$ m²,
+   un número con expresión decimal exacta y, por tanto, **racional**.
+   Además, el cociente entre esas mismas estimaciones centrales,
+   $\dfrac{32{,}36}{20}=1{,}618$, coincide con $\varphi$: esas
+   dimensiones sí formarían, aproximadamente, un rectángulo áureo.

@@ -1,0 +1,385 @@
+---
+title: "Sistemas de dos ecuaciones lineales"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 6
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Relaciones lineales en situaciones de la vida cotidiana o matemáticamente
+  relevantes: expresión mediante álgebra simbólica. Sistemas de dos
+  ecuaciones lineales con dos incógnitas. Métodos de resolución: sustitución,
+  igualación y reducción. Estrategias de búsqueda de soluciones en sistemas
+  lineales en situaciones de la vida cotidiana.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+    donde: "Apartados 2, 3 y 4: sustitución, igualación y reducción son tres estrategias distintas para el mismo problema, y elegir la más cómoda según el sistema es parte de la herramienta."
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema, ordenando los pasos que se van a seguir y activando los conocimientos necesarios."
+    donde: "Apartado 5: los problemas de precios y de recuento, donde hay que decidir qué representa cada incógnita y qué dos igualdades da el enunciado antes de resolver nada."
+  - codigo: "2.1"
+    texto: "Analizar y comprobar la corrección matemática de las soluciones de un problema en el contexto del mismo."
+    donde: "Apartado 1 y todos los ejemplos resueltos: comprobar una solución de un sistema exige sustituir en las dos ecuaciones originales, no solo en una."
+objetivos:
+  - "Reconocer si un par de valores es solución de un sistema de dos ecuaciones lineales"
+  - "Resolver sistemas de dos ecuaciones lineales por el método de sustitución"
+  - "Resolver sistemas de dos ecuaciones lineales por el método de igualación"
+  - "Resolver sistemas de dos ecuaciones lineales por el método de reducción"
+  - "Plantear y resolver problemas cotidianos mediante sistemas de ecuaciones"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_10_algebra.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales de los sistemas de dos ecuaciones lineales en 2º de ESO (concepto y los tres métodos de resolución). Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Reconocer si un par de valores es solución de un sistema de dos ecuaciones lineales"
+    actividades: "Apartado 1 (Qué es un sistema y qué es su solución), ejercicios de esa sección"
+    criterio: "2.1"
+  - objetivo: "Resolver sistemas de dos ecuaciones lineales por el método de sustitución"
+    actividades: "Apartado 2 (Método de sustitución), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Resolver sistemas de dos ecuaciones lineales por el método de igualación"
+    actividades: "Apartado 3 (Método de igualación), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Resolver sistemas de dos ecuaciones lineales por el método de reducción"
+    actividades: "Apartado 4 (Método de reducción), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Plantear y resolver problemas cotidianos mediante sistemas de ecuaciones"
+    actividades: "Apartado 5 (Problemas con dos incógnitas), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas de los tres métodos y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho retoma el problema del rectángulo del tema 9 de 1º ESO, resuelto entonces con una incógnita, para mostrar que un sistema es la misma idea con dos letras en vez de una."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Ecuaciones de primer grado y transposición (tema 9, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Reconocer** si un par de valores es solución de un sistema.
+2. **Resolver** sistemas por el método de sustitución.
+3. **Resolver** sistemas por el método de igualación.
+4. **Resolver** sistemas por el método de reducción.
+5. **Plantear y resolver** problemas cotidianos mediante sistemas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 9 (1º ESO): resuelve $2x + 6 = 10$.
+2. Del tema 9: despeja $x$ en $x + y = 10$.
+3. Si $x = 3$, ¿cuánto vale $2x + 1$?
+4. ¿Qué significa que un valor sea "solución" de una ecuación?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2x = 4 \Rightarrow x = 2$.
+2. $x = 10 - y$.
+3. $2 \cdot 3 + 1 = 7$.
+4. Que al sustituirlo, la igualdad se cumple.
+
+Hoy la 4 cambia de escala: la solución no es un número, sino **un par de
+números**, uno para cada incógnita.
+:::
+
+## El mismo rectángulo, dos incógnitas
+
+En el tema 9 de 1º ESO resolviste esto: *«Un rectángulo tiene la base 5 cm
+mayor que la altura y su perímetro es 34 cm»*. Lo hiciste con una sola
+incógnita, escribiendo la base como $x+5$.
+
+Pero hay otra forma de plantearlo, usando dos letras, una para cada
+dimensión:
+
+$$\begin{cases} y = x+5 \\ 2x+2y=34 \end{cases}$$
+
+Esto es un **sistema de dos ecuaciones con dos incógnitas**. No es más
+difícil: es la misma información, repartida en dos igualdades en lugar de
+metida toda en una. Este tema enseña tres formas de resolverlo.
+
+## 1. Qué es un sistema y qué es su solución
+
+Un **sistema de dos ecuaciones lineales con dos incógnitas** es un conjunto
+de dos ecuaciones que deben cumplirse **a la vez**. Su **solución** es un
+par de valores $(x, y)$ que satisface las dos ecuaciones simultáneamente.
+
+$$\begin{cases} x+y=10 \\ x-y=2 \end{cases}$$
+
+El par $(6,4)$ es solución porque cumple las dos: $6+4=10$ y $6-4=2$. El par
+$(7,3)$ **no** lo es, aunque cumpla la primera ($7+3=10$), porque falla en la
+segunda ($7-3=4 \neq 2$).
+
+::: {.callout-note title="Vocabulario"}
+- **Sistema de ecuaciones**: conjunto de ecuaciones que deben cumplirse a la vez.
+- **Solución de un sistema**: par (o conjunto) de valores que cumple todas las ecuaciones simultáneamente.
+:::
+
+Como cada ecuación lineal con dos incógnitas es una recta, un sistema de dos
+ecuaciones se puede leer también de forma geométrica: según cómo sean esas
+dos rectas entre sí, el sistema tiene una solución, ninguna o infinitas.
+
+![Los tres tipos de sistemas, vistos como dos rectas: se cortan, son paralelas o son la misma recta.](figuras/sistemas-dos-rectas.svg){#fig-sistemas-rectas fig-alt="Tres paneles con dos rectas cada uno. A la izquierda, rectas secantes que se cruzan en un único punto: sistema compatible determinado, una solución. En el centro, rectas paralelas que nunca se cruzan: sistema incompatible, sin solución. A la derecha, rectas coincidentes, es decir la misma recta dibujada dos veces con un pequeño desvío para distinguirlas: sistema compatible indeterminado, infinitas soluciones."}
+
+### Ejercicios
+
+1. ● Comprueba si $(x,y)=(3,2)$ es solución de: $x+y=5$; $2x-y=4$.
+2. ● Comprueba si $(x,y)=(1,4)$ es solución de: $x+y=5$; $x-y=-3$.
+3. ●● Escribe un sistema de dos ecuaciones cuya solución sea $x=2$, $y=5$.
+4. ●● Explica con tus palabras la diferencia entre ser solución de **una** ecuación y ser solución de **un sistema**.
+
+## 2. Método de sustitución
+
+Se despeja una incógnita en una de las ecuaciones y se sustituye esa
+expresión en la otra, que queda con una sola incógnita.
+
+### Ejemplo resuelto
+
+*Resuelve por sustitución:* $x+y=10$; $x-y=2$.
+
+Despejo $x$ en la primera:
+
+$$x = 10-y$$
+
+Sustituyo en la segunda:
+
+$$(10-y)-y = 2 \;\Longrightarrow\; 10-2y=2 \;\Longrightarrow\; -2y=-8 \;\Longrightarrow\; y=4$$
+
+Y recupero $x$:
+
+$$x = 10-4 = 6$$
+
+**Comprobación en las dos ecuaciones originales**: $6+4=10$ ✓ y $6-4=2$ ✓.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sustituir en la **misma** ecuación de la que se despejó, en vez de en la
+otra. Eso siempre da una identidad ($10-y+y=10$) y no aporta nada nuevo: hay
+que sustituir en la ecuación que **no** se ha usado para despejar.
+:::
+
+### Ejercicios
+
+1. ● Resuelve por sustitución: $x+y=8$; $x-y=2$.
+2. ● Resuelve por sustitución: $2x+y=11$; $y=x-1$.
+3. ●● Resuelve por sustitución: $x+2y=9$; $x-y=3$.
+4. ●● Resuelve por sustitución: $3x-y=5$; $x+y=7$.
+
+## 3. Método de igualación
+
+Se despeja **la misma incógnita** en las dos ecuaciones y se igualan las dos
+expresiones obtenidas.
+
+### Ejemplo resuelto
+
+*Resuelve por igualación:* $x+y=10$; $x-y=2$.
+
+Despejo $x$ en las dos ecuaciones:
+
+$$x = 10-y \qquad\qquad x = 2+y$$
+
+Como las dos valen $x$, las igualo:
+
+$$10-y = 2+y \;\Longrightarrow\; 10-2=2y \;\Longrightarrow\; 8=2y \;\Longrightarrow\; y=4$$
+
+$$x = 10-4=6$$
+
+**Comprobación**: $6+4=10$ ✓ y $6-4=2$ ✓. Mismo resultado que con sustitución,
+por otro camino.
+
+### Ejercicios
+
+1. ● Resuelve por igualación: $x+y=12$; $x-y=4$.
+2. ● Resuelve por igualación: $2x+y=13$; $y=x+1$.
+3. ●● Resuelve por igualación: $x-2y=1$; $x+y=7$.
+4. ●● Resuelve por igualación: $3x+2y=16$; $x+y=6$.
+
+## 4. Método de reducción
+
+Se multiplica una o las dos ecuaciones por números adecuados para que una
+incógnita tenga **coeficientes opuestos**, y se suman las dos ecuaciones:
+esa incógnita se cancela.
+
+### Ejemplo resuelto
+
+*Resuelve por reducción:* $2x+3y=16$; $x+y=7$.
+
+En la segunda ecuación, la $x$ tiene coeficiente 1 y en la primera 2. Multiplico
+la segunda por $-2$ para que se cancele con la primera al sumar:
+
+$$-2 \cdot (x+y) = -2 \cdot 7 \;\Longrightarrow\; -2x-2y=-14$$
+
+Sumo esta ecuación con la primera:
+
+$$\begin{array}{r}
+2x+3y=16 \\
+-2x-2y=-14 \\
+\hline
+y = 2
+\end{array}$$
+
+Y sustituyo en cualquiera de las originales: $x+2=7 \Rightarrow x=5$.
+
+**Comprobación**: $2\cdot5+3\cdot2=10+6=16$ ✓ y $5+2=7$ ✓.
+
+::: {.callout-tip title="Recuerda"}
+El objetivo al multiplicar es que los coeficientes de la incógnita que
+quieres eliminar queden **iguales y de signo contrario** (o iguales, si vas
+a restar en lugar de sumar). No hay que eliminar siempre la misma letra:
+elige la que se cancele con menos cuentas.
+:::
+
+### Ejercicios
+
+1. ● Resuelve por reducción: $x+y=9$; $x-y=3$.
+2. ● Resuelve por reducción: $2x+y=10$; $x-y=2$.
+3. ●● Resuelve por reducción: $3x+2y=12$; $x+2y=8$.
+4. ●● Resuelve por reducción: $2x+3y=13$; $3x-y=3$.
+
+### Ejemplo a medias
+
+*Resuelve por reducción:* $x+y=15$; $x-y=5$.
+
+Sumo las dos ecuaciones directamente, porque la $y$ ya tiene coeficientes
+opuestos:
+
+$$2x = \underline{\phantom{20}} \;\Longrightarrow\; x=\underline{\phantom{10}}$$
+
+$$\underline{\phantom{10}}+y=15 \;\Longrightarrow\; y=\underline{\phantom{5}}$$
+
+## 5. Problemas con dos incógnitas
+
+El método es igual que en el tema 9 de 1º ESO, pero ahora hay **dos**
+incógnitas, y el enunciado debe darte **dos** igualdades independientes.
+
+### Ejemplo resuelto
+
+*3 bolígrafos y 2 cuadernos cuestan 12 €. 2 bolígrafos y 3 cuadernos cuestan
+13 €. ¿Cuánto vale cada uno?*
+
+**Incógnitas**: precio del bolígrafo, $x$; precio del cuaderno, $y$.
+
+**Las dos igualdades**:
+
+$$\begin{cases} 3x+2y=12 \\ 2x+3y=13 \end{cases}$$
+
+**Resuelvo por reducción**: multiplico la primera por 3 y la segunda por 2
+para igualar los coeficientes de $y$:
+
+$$9x+6y=36 \qquad\qquad 4x+6y=26$$
+
+Resto la segunda de la primera:
+
+$$5x = 10 \;\Longrightarrow\; x=2$$
+
+Sustituyo: $3\cdot2+2y=12 \Rightarrow 2y=6 \Rightarrow y=3$.
+
+**Comprobación en el enunciado**: $2\cdot3+3\cdot2 = 6+6=13$ ✓ (segunda compra).
+El bolígrafo cuesta **2 €** y el cuaderno **3 €**.
+
+### Ejercicios
+
+1. ● La suma de dos números es 20 y su diferencia es 6. Halla los números.
+2. ●● En un corral hay gallinas y conejos: en total hay 10 cabezas y 26 patas. ¿Cuántos hay de cada uno? (Las gallinas tienen 2 patas y los conejos 4.)
+3. ●● Dos entradas de cine y una de teatro cuestan 25 €. Una entrada de cine y dos de teatro cuestan 20 €. Halla el precio de cada entrada.
+4. ●●● Plantea como sistema (con dos incógnitas) el problema del gancho: un rectángulo con perímetro 34 cm y base 5 cm mayor que la altura. Resuélvelo y comprueba que el resultado coincide con el que obtendrías con una sola incógnita.
+
+### Ejemplo a medias
+
+*La suma de dos números es 15 y su diferencia es 5. Halla los números.*
+
+$$\begin{cases} x+y=15 \\ x-y=5 \end{cases}$$
+
+Sumando las dos ecuaciones: $2x = \underline{\phantom{20}} \Rightarrow x = \underline{\phantom{10}}$.
+
+Sustituyendo: $\underline{\phantom{10}}+y=15 \Rightarrow y=\underline{\phantom{5}}$.
+
+## Resumen visual
+
+**Qué es**
+
+Dos ecuaciones que se cumplen **a la vez**; la solución es un par $(x,y)$.
+
+**Los tres métodos**
+
+| Método | Idea |
+|---|---|
+| **Sustitución** | Despejar una incógnita en una ecuación y meterla en la otra |
+| **Igualación** | Despejar la misma incógnita en las dos e igualar |
+| **Reducción** | Igualar coeficientes (con signo opuesto) de una incógnita y sumar |
+
+**Comprobación**
+
+Sustituir $(x,y)$ en las **dos** ecuaciones originales, no solo en una.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La solución de un sistema es un par de valores que cumple las dos ecuaciones a la vez.
+2. Sustitución: despejar una incógnita y llevarla a la otra ecuación.
+3. Igualación: despejar la misma incógnita en las dos ecuaciones e igualar.
+4. Reducción: ajustar coeficientes opuestos y sumar para que una incógnita se cancele.
+5. En un problema con dos incógnitas, el enunciado tiene que dar dos igualdades independientes.
+:::
+
+## Autoevaluación
+
+1. Comprueba si $(x,y)=(4,1)$ es solución de: $x+y=5$; $2x-y=7$.
+2. Resuelve por sustitución: $x+y=14$; $x-y=2$.
+3. Resuelve por igualación: $2x+y=9$; $y=x$.
+4. Resuelve por reducción: $x+y=11$; $x-y=1$.
+5. Resuelve por el método que prefieras: $3x+y=10$; $x+y=4$.
+6. **Verdadero o falso, justificando:** «Si un par cumple una de las dos ecuaciones de un sistema, ya es solución del sistema».
+7. **Encuentra el error.** Un alumno, en $x+y=10$; $x-y=2$, despeja $x=10-y$ y sustituye en la misma ecuación de la que ha despejado. ¿Qué falla?
+8. La suma de dos números es 18 y su diferencia es 4. Halla los números.
+9. Dos zumos y un bocadillo cuestan 7 €. Un zumo y dos bocadillos cuestan 8 €. Halla el precio de cada uno.
+10. En una granja hay patos y ovejas: 12 cabezas y 34 patas en total. ¿Cuántos hay de cada uno?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $4+1=5$ ✓ y $2\cdot4-1=7$ ✓. **Sí** es solución.
+
+2. $x=14-y$; sustituyendo: $14-y-y=2 \Rightarrow 12=2y \Rightarrow y=6$, $x=8$.
+
+3. Igualando: $2x+x=9 \Rightarrow 3x=9 \Rightarrow x=3$, $y=3$.
+
+4. Sumando: $2x=12 \Rightarrow x=6$; $y=11-6=5$.
+
+5. Restando la segunda de la primera: $2x=6 \Rightarrow x=3$; $y=4-3=1$. Comprobación: $3\cdot3+1=10$ ✓.
+
+6. **Falso.** Tiene que cumplir **las dos** ecuaciones a la vez, no basta con una.
+
+7. Al sustituir en la misma ecuación de la que despejó, obtiene una identidad ($10-y+y=10$) que no ayuda a encontrar $y$. Debe sustituir en la **otra** ecuación del sistema.
+
+8. $x+y=18$; $x-y=4$. Sumando: $2x=22 \Rightarrow x=11$, $y=7$.
+
+9. $2x+y=7$; $x+2y=8$. Reduciendo (multiplicando la primera por 2 y restando): $4x+2y-(x+2y)=14-8 \Rightarrow 3x=6 \Rightarrow x=2$; $y=7-4=3$. Zumo: 2 €. Bocadillo: 3 €.
+
+10. $x+y=12$ (cabezas); $2x+4y=34$ (patas, patos con 2 y ovejas con 4). Sustituyendo $x=12-y$: $2(12-y)+4y=34 \Rightarrow 24+2y=34 \Rightarrow y=5$, $x=7$. **7 patos y 5 ovejas**.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Reconocer solución de un sistema | | | |
+| Resolver por sustitución | | | |
+| Resolver por igualación | | | |
+| Resolver por reducción | | | |
+| Plantear problemas con dos incógnitas | | | |
+:::
+
+## Para ampliar
+
+- **Sistemas de ecuaciones lineales — Proyecto Descartes (RED Descartes)** — Escenas interactivas de los tres métodos con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Simulación "Rectas: pendiente-intersección"** — PhET Interactive Simulations, Universidad de Colorado. Útil para visualizar más adelante, en el tema 7, por qué un sistema con dos rectas tiene un único punto en común. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/graphing-slope-intercept>

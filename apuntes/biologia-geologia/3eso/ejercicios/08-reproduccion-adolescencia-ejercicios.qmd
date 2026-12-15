@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — La reproducción humana y la adolescencia"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/08-reproduccion-adolescencia.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/08-reproduccion-adolescencia-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`08-reproduccion-adolescencia-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado. Este cuaderno trata contenidos de anatomía y fisiología;
+la parte de sexualidad, prevención y responsabilidad corresponde al tema 11.
+:::
+
+## 1. Los gametos y para qué sirve la mitad
+
+1. ● ¿Cómo se llama la célula que resulta de la unión de un espermatozoide y un óvulo?
+2. ● Indica cuántos cromosomas tiene un óvulo y cuántos tiene la célula que se forma tras la fecundación.
+3. ●● Explica por qué, si un gameto tuviera el número completo de cromosomas de la especie en lugar de la mitad, el número de cromosomas no podría mantenerse constante de una generación a la siguiente.
+4. ●● Compara el óvulo y el espermatozoide en cuanto a su tamaño, su movilidad y el momento de la vida en que se producen.
+5. ●●● Dos hermanos comparten los mismos progenitores, pero uno tiene el pelo liso y el otro rizado. Explica, a partir de cómo se forman los gametos, por qué esa diferencia es compatible con tener el mismo padre y la misma madre.
+
+## 2. Los aparatos reproductores
+
+6. ● Nombra el órgano del aparato reproductor masculino donde se producen los espermatozoides y la testosterona.
+7. ● ¿Cuál es la capa interna del útero, y qué función cumple durante el ciclo?
+8. ●● Explica por qué los testículos se localizan fuera de la cavidad abdominal y no dentro de ella.
+9. ●● Un alumno afirma que la fecundación ocurre dentro del útero. Corrígele indicando el lugar correcto y explica qué diferencia hay entre ese lugar y el útero.
+10. ●●● Explica una consecuencia de que, en el aparato reproductor masculino, la uretra sea compartida con el aparato urinario, y compárala con la situación en el aparato reproductor femenino.
+
+## 3. Las hormonas sexuales
+
+11. ● ¿Qué glándula produce los estrógenos y la progesterona?
+12. ● ¿Qué glándula del sistema endocrino da la orden de que comience la pubertad?
+13. ●● Un texto divulgativo afirma que los estrógenos son «la hormona femenina» y que no existen en el cuerpo de un hombre. Explica por qué esa afirmación es incorrecta.
+14. ●● Indica qué función cumple la progesterona en relación con el endometrio.
+15. ●●● Explica por qué tiene sentido, desde el punto de vista biológico, que las mismas gónadas —testículos u ovarios— fabriquen a la vez los gametos y las hormonas sexuales.
+
+## 4. El ciclo ovárico y menstrual
+
+16. ● ¿A partir de qué día se empieza a contar un nuevo ciclo ovárico?
+17. ● Indica qué le ocurre al endometrio durante la menstruación.
+18. ●● Una persona tiene un ciclo de unos 30 días. Sitúa de forma aproximada en qué días se producirían la menstruación y la ovulación, sabiendo que la fase lútea, posterior a la ovulación, dura unos 14 días independientemente de la duración total del ciclo.
+19. ●● Explica por qué, si se produce la fecundación, no hay menstruación ese mes.
+20. ●●● Explica por qué calcular el día exacto de la ovulación suponiendo que un ciclo dura siempre 28 días puede llevar a un cálculo erróneo, y cita dos factores que pueden alterar la duración real de un ciclo.
+
+## 5. De la fecundación al parto
+
+21. ● ¿En qué estructura se produce el intercambio de sustancias entre la madre y el feto durante el embarazo?
+22. ● ¿Alrededor de qué semana de gestación se produce el parto?
+23. ●● Explica por qué, aunque muchos espermatozoides lleguen hasta el óvulo, solo uno consigue fecundarlo.
+24. ●● Explica por qué las primeras ocho semanas del desarrollo embrionario se consideran la etapa más delicada de todo el embarazo.
+25. ●●● Explica, apoyándote en la función de la placenta, por qué es importante que una mujer embarazada evite el consumo de alcohol y tabaco.
+
+## 6. La adolescencia
+
+26. ● Un folleto médico usa «pubertad» y «adolescencia» como si fueran exactamente lo mismo. Indica en qué se equivoca y qué abarca cada término.
+27. ● Cita dos cambios físicos propios de la acción de la testosterona y dos propios de la acción de los estrógenos.
+28. ●● Explica por qué el calendario de la pubertad varía tanto de una persona a otra y por qué esa diferencia no debería ser motivo de preocupación.
+29. ●● Explica, con una base fisiológica, por qué durante la adolescencia resulta más difícil conciliar el sueño temprano, aunque el horario escolar no cambie.
+30. ●●● Explica por qué los cambios emocionales de la adolescencia —como vivir las emociones con más intensidad— tienen relación con la maduración del cerebro, y por qué no deben interpretarse como un defecto de carácter.

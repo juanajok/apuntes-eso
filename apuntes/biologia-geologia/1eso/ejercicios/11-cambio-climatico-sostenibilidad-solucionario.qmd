@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Cambio climático y sostenibilidad"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/11-cambio-climatico-sostenibilidad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué está pasando y cómo se sabe
+
+1. Respuesta abierta. Por ejemplo: «hoy hace sol en mi pueblo» es tiempo, porque describe lo que ocurre un día concreto; «en mi pueblo los inviernos son fríos y con niebla» es clima, porque describe el comportamiento medio de muchos años. Cualquier ejemplo que respete esa diferencia de escala es válido.
+
+2. El principal responsable es el **dióxido de carbono (CO₂)**.
+
+3. Porque una nevada abundante en un invierno concreto es un dato del **tiempo**, no del **clima**. El cambio climático se refiere a la tendencia media a lo largo de décadas, y esa tendencia puede ser de calentamiento aunque en años o inviernos concretos ocurran episodios fríos o nevadas intensas por el camino.
+
+4. El orden correcto es: (b) se queman combustibles fósiles → (e) se emite CO₂ en la combustión → (c) el CO₂ se acumula en la atmósfera → (d) se retiene más calor → (a) sube la temperatura media.
+
+5. Dos cualesquiera: la **velocidad** del cambio actual, mucho mayor que la de cualquier cambio climático natural conocido; la **coincidencia** de su inicio con la industrialización; la **huella química** del carbono acumulado, propia de los combustibles fósiles; y que los **modelos climáticos** solo reproducen la curva observada si se incluyen las emisiones humanas.
+
+6. Son problemas distintos. El **agujero de ozono** lo causan los CFC, afecta al filtro que detiene la radiación ultravioleta, y va camino de recuperarse porque se prohibieron esas sustancias. El **cambio climático** lo causa principalmente el CO₂, afecta a la temperatura media del planeta, y sigue empeorando en la actualidad. Que uno de los dos problemas esté en vías de solución no significa nada sobre el otro: son mecanismos y gases distintos.
+
+## Soluciones — 2. Los otros gases
+
+7. Dos cualesquiera: el **metano**, que procede sobre todo de la ganadería, los arrozales, los vertederos y las fugas de gas; el **óxido nitroso**, que procede de los fertilizantes agrícolas; o los **gases fluorados**, que proceden de sistemas de refrigeración y aire acondicionado.
+
+8. Porque el metano, aunque haya mucha menos cantidad que CO₂, retiene bastante más calor por cada molécula. Reducir sus fuentes actúa sobre un gas muy potente, así que el efecto sobre el calentamiento se nota antes que si se actuara solo sobre un gas menos potente.
+
+9. Porque, aunque la cantidad emitida sea pequeña, el efecto que produce cada molécula de gas fluorado al retener calor es enorme en comparación con la misma cantidad de CO₂. Una cantidad muy pequeña de un gas muy potente puede tener un impacto grande sobre el calentamiento global.
+
+10. Afecta principalmente al **metano**, ya que las fugas de gas natural liberan directamente ese gas a la atmósfera. Puede notarse relativamente pronto porque el metano retiene mucho calor por molécula, así que reducir sus emisiones tiene un efecto proporcionalmente mayor y más rápido que actuar sobre gases menos potentes.
+
+## Soluciones — 3. Qué les pasa a los ecosistemas
+
+11. Tres cualesquiera: deshielo de polos y glaciares, subida del nivel del mar, aumento de fenómenos meteorológicos extremos, desajuste de los ciclos biológicos, desplazamiento de especies hacia zonas más frías o más altas, y acidificación del océano.
+
+12. Porque al derretirse el hielo que estaba acumulado en tierra —glaciares continentales y capas de hielo polares—, esa agua pasa a los océanos y aumenta su volumen total, haciendo que el nivel del mar suba y cubra terrenos costeros que antes estaban por encima del agua.
+
+13. Con el paso del tiempo, la salamandra tendría que ir desplazándose hacia zonas cada vez más altas de la cordillera para encontrar las temperaturas frías que necesita. El problema es que, al ir subiendo, el territorio disponible se hace cada vez más pequeño, hasta que llega a la cima: a partir de ahí ya no hay ningún «más arriba» al que retirarse, y la población queda arrinconada en un espacio muy reducido.
+
+14. El CO₂ que se disuelve en el agua del mar la vuelve más ácida. Esa acidez dificulta que los corales —y otros organismos que fabrican estructuras de carbonato cálcico— puedan formar y mantener su esqueleto duro, por lo que el coral se debilita, se blanquea y puede llegar a morir.
+
+15. A la mariposa le puede pasar que, al emerger en la fecha de siempre, la planta de la que depende ya haya florecido y no le ofrezca las condiciones que necesitaba para poner sus huevos o para que las orugas se alimenten. El desajuste entre ambos calendarios biológicos puede hacer que la mariposa tenga cada vez menos éxito reproductivo, aunque ni la planta ni la mariposa hayan desaparecido por separado.
+
+16. Significa que las especies de alta montaña, al huir del calor desplazándose hacia cotas más altas, solo pueden subir hasta la cima. Una vez alcanzada, no existe ningún territorio más alto y más frío al que trasladarse, así que quedan atrapadas en un espacio cada vez más pequeño, sin posibilidad de seguir escapando del calentamiento.
+
+## Soluciones — 4. La biodiversidad y una sola salud
+
+17. La biodiversidad es la variedad de seres vivos que hay en un lugar: cuántas especies distintas existen, cuánta variedad hay dentro de cada especie y cuántos ecosistemas diferentes conviven en esa zona.
+
+18. Resume la idea de que la salud de las personas, la de los animales y la del medio ambiente **son la misma cosa** y no se pueden tratar por separado: no puede haber gente sana en un planeta enfermo.
+
+19. Porque cada especie ha tardado millones de años en aparecer mediante la evolución, y una vez que se extingue no hay manera de recuperarla ni de fabricar otra igual. Otros recursos, como un bosque talado o un embalse vaciado, se pueden regenerar o volver a llenar con el tiempo; una especie extinguida, no.
+
+20. Se relaciona con la razón de que de la biodiversidad proceden muchos de los alimentos, materiales y medicamentos que usamos: si esa especie de caracol se extinguiera antes de estudiarla, se perdería para siempre la posibilidad de obtener ese compuesto medicinal, junto con cualquier otro beneficio que pudiera aportar en el futuro.
+
+21. El uso preventivo y masivo de antibióticos en la granja favorece que aparezcan **bacterias resistentes** a esos antibióticos entre las aves. Esas bacterias resistentes pueden pasar a las personas que trabajan en la granja, que consumen esos productos o que conviven con el entorno de la explotación, y una vez en las personas, los antibióticos habituales dejan de ser eficaces contra esas infecciones. Es un ejemplo claro de que la salud animal y la salud humana no se pueden separar.
+
+## Soluciones — 5. Qué se puede hacer
+
+22. En orden: **rechazar, reducir, reutilizar, reparar y reciclar**.
+
+23. Hay que sostener a la vez la pata **ambiental**, la **social** y la **económica**. Una medida que descuide cualquiera de las tres no se considera desarrollo sostenible.
+
+24. Llevarla a reparar corresponde a la erre de **reparar** (escalón 4); comprar una nueva, aunque suponga descartar la vieja, no encaja en ninguna erre previa a esa decisión y, en la práctica, salta directamente a generar un residuo nuevo sin haber agotado antes las opciones de reparación.
+
+25. Actúa en un escalón más alto mejorar el **aislamiento térmico** de los edificios, porque corresponde a la erre de **reducir** (escalón 2): disminuye la energía necesaria para calefacción y refrigeración durante décadas. Instalar más contenedores de reciclaje actúa en el escalón 5, el último, porque solo mejora la gestión de un residuo que ya se ha generado.
+
+26. Respuesta abierta. Individuales, por ejemplo: ducharse en menos tiempo para ahorrar agua caliente, o comprar ropa de segunda mano en vez de nueva. Colectivas, por ejemplo: que un ayuntamiento amplíe los carriles bici de una ciudad, o que un país subvencione la instalación de placas solares en los hogares. Cualquier medida real y coherente con cada escala es válida.
+
+27. Es una idea incompleta. Es cierto que una sola persona no puede, por sí sola, sustituir el sistema energético de un país; el grueso de las emisiones depende de decisiones colectivas sobre cómo se produce la energía. Pero esas decisiones colectivas solo se aprueban y se cumplen cuando suficiente gente las apoya y las respeta en su día a día, así que las acciones individuales sí importan, no porque resuelvan el problema por sí solas, sino porque sostienen y hacen posibles las decisiones de mayor escala.
+
+## Soluciones — Reto final
+
+28. Los árboles del cinturón verde retiran **CO₂** de la atmósfera durante la fotosíntesis y lo fijan en su madera, contribuyendo a frenar el aumento de ese gas de efecto invernadero. Al mismo tiempo, ese cinturón de vegetación ofrece hábitat, alimento y refugio a insectos, aves y otros animales que de otro modo no tendrían espacio dentro de la ciudad, aumentando así la variedad de especies —la biodiversidad urbana— que puede vivir en ese entorno.
+
+29. Por ejemplo: el aumento del **metano** procedente de la ganadería y de los vertederos contribuye a retener más calor en la atmósfera. Una de sus consecuencias sobre los ecosistemas es el desajuste de los ciclos biológicos, ya que el calentamiento adelanta la floración de muchas plantas mientras que otras especies que dependen de ellas siguen guiándose por señales que no han cambiado, como la duración del día. Una medida colectiva que ayudaría a reducir esas emisiones sería mejorar la gestión de los vertederos para capturar el metano que producen en vez de dejarlo escapar a la atmósfera.

@@ -1,0 +1,360 @@
+---
+title: "Polinomios: división, Ruffini y factorización"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 6
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Operaciones con polinomios: manipulación de expresiones algebraicas para
+  representar y resolver un problema. División de polinomios y regla de
+  Ruffini. Extracción de factores comunes y aplicación de igualdades
+  notables para la factorización de polinomios.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartados 1 y 2: el algoritmo general de la división de polinomios y la regla de Ruffini son las herramientas de cálculo del tema."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 3: el teorema del resto se comprueba evaluando el polinomio (con calculadora si los números son grandes) y contrastando el resultado con el resto obtenido por Ruffini."
+  - codigo: "1.3"
+    texto: "Obtener y analizar las soluciones matemáticas de un problema con cuestiones encadenadas activando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 4: factorizar completamente un polinomio es un problema de cuestiones encadenadas (factor común, igualdad notable, raíces enteras con Ruffini) que hay que resolver en la secuencia adecuada."
+objetivos:
+  - "Dividir dos polinomios aplicando el algoritmo de la división, identificando dividendo, divisor, cociente y resto"
+  - "Aplicar la regla de Ruffini para dividir un polinomio entre (x-a)"
+  - "Calcular el valor numérico de un polinomio y relacionarlo con el resto de una división mediante el teorema del resto"
+  - "Factorizar completamente un polinomio combinando factor común, igualdades notables y la búsqueda de raíces enteras con Ruffini"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/04 Polinomios 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia de división de polinomios, regla de Ruffini e igualdades notables en 3º de ESO; se comprobó que ese capítulo repasa monomios, suma y producto de polinomios ya vistos en 2º ESO, por lo que este apunte centra su contenido nuevo en la división de polinomios, la regla de Ruffini, el teorema del resto y la factorización completa. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Dividir dos polinomios aplicando el algoritmo de la división, identificando dividendo, divisor, cociente y resto"
+    actividades: "Apartado 1 (División de polinomios), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Aplicar la regla de Ruffini para dividir un polinomio entre (x-a)"
+    actividades: "Apartado 2 (Regla de Ruffini), ejemplo resuelto y ejercicios"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular el valor numérico de un polinomio y relacionarlo con el resto de una división mediante el teorema del resto"
+    actividades: "Apartado 3 (Teorema del resto), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+  - objetivo: "Factorizar completamente un polinomio combinando factor común, igualdades notables y la búsqueda de raíces enteras con Ruffini"
+    actividades: "Apartado 4 (Factorización completa), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+dua:
+  representacion: "La información va por más de un canal: texto, esquemas paso a paso de Ruffini y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El mismo polinomio $x^3+2x^2-x-2$ reaparece en los apartados 1 y 4, para que el alumnado reconozca que dividir sin resto y factorizar son, en realidad, la misma idea vista desde dos ángulos distintos."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Monomios, suma, resta y producto de polinomios, factor común e igualdades notables (tema 4, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Dividir** dos polinomios, identificando cociente y resto.
+2. **Aplicar** la regla de Ruffini para dividir entre $(x-a)$.
+3. **Relacionar** el valor numérico de un polinomio con el resto de una división.
+4. **Factorizar** completamente un polinomio.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4 (2º ESO): saca factor común en $3x^2+6x$.
+2. Del tema 4 (2º ESO): desarrolla $(x-3)^2$ usando una igualdad notable.
+3. Factoriza $x^2-5x+6$ buscando dos números que sumen $-5$ y multipliquen $6$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $3x^2+6x = 3x(x+2)$.
+2. $(x-3)^2 = x^2-6x+9$.
+3. $x^2-5x+6 = (x-2)(x-3)$, porque $-2+(-3)=-5$ y $(-2)\cdot(-3)=6$.
+
+Si las tres te han salido, ya tienes el material de partida: este tema
+añade una herramienta nueva, la regla de Ruffini, para factorizar
+polinomios de grado mayor que 2.
+:::
+
+## Dividir sin que sobre nada
+
+Recuerda que $36:4=9$ exactamente, sin resto: decimos que 4 es un
+**divisor** de 36 (y 9 también). En cambio, $37:4$ deja resto 1, así que 4
+no es divisor de 37.
+
+Con los polinomios pasa lo mismo: si divides un polinomio $P(x)$ entre
+$(x-a)$ y el resto sale 0, entonces $(x-a)$ es un factor de $P(x)$. La regla
+de Ruffini es la forma rápida de comprobarlo, y **factorizar** un polinomio
+completamente es encontrar todos sus factores, igual que un número se
+descompone en factores primos.
+
+## 1. División de polinomios
+
+Dividir $P(x)$ (dividendo) entre $d(x)$ (divisor) es encontrar un cociente
+$c(x)$ y un resto $r(x)$, con el grado de $r(x)$ menor que el de $d(x)$, que
+cumplan:
+
+$$P(x) = d(x) \cdot c(x) + r(x)$$
+
+El procedimiento se parece a la división de números: se divide el término
+de mayor grado del dividendo entre el de mayor grado del divisor, se
+multiplica ese resultado por todo el divisor, se resta, y se repite con lo
+que queda hasta que el grado del resto sea menor que el del divisor.
+
+### Ejemplo resuelto
+
+*Divide $P(x)=x^3+2x^2-x-2$ entre $d(x)=x^2-1$.*
+
+$$x^3/x^2 = x \qquad x\cdot(x^2-1) = x^3-x$$
+
+Resto parcial: $(x^3+2x^2-x-2)-(x^3-x) = 2x^2-2$
+
+$$2x^2/x^2 = 2 \qquad 2\cdot(x^2-1) = 2x^2-2$$
+
+Resto parcial: $(2x^2-2)-(2x^2-2) = 0$
+
+Cociente: $c(x)=x+2$. Resto: $r(x)=0$.
+
+Compruebo: $(x+2)(x^2-1) = x^3-x+2x^2-2 = x^3+2x^2-x-2$. ✓
+
+::: {.callout-note title="Vocabulario"}
+- **Dividendo**: el polinomio que se divide, $P(x)$.
+- **Divisor**: el polinomio entre el que se divide, $d(x)$.
+- **Cociente** y **resto**: el resultado de la división, con $\text{grado}(r) < \text{grado}(d)$.
+:::
+
+### Ejercicios
+
+1. ● Divide $x^3-8$ entre $x^2+2x+4$.
+2. ● Divide $2x^3+3x^2-1$ entre $x^2+1$.
+3. ●● Divide $x^4-1$ entre $x^2-1$.
+4. ●●● Comprueba, multiplicando el cociente por el divisor y sumando el resto, que la división del ejercicio 2 es correcta.
+
+## 2. Regla de Ruffini
+
+Cuando el divisor es de la forma $(x-a)$, hay un atajo: la **regla de
+Ruffini**. Se colocan los coeficientes del dividendo en fila (completando
+con 0 los grados que falten) y se sigue este esquema: se baja el primer
+coeficiente, se multiplica por $a$, se suma con el siguiente coeficiente, y
+así sucesivamente. El último número es el resto; los anteriores son los
+coeficientes del cociente, de un grado menos que el dividendo.
+
+### Ejemplo resuelto
+
+*Divide $P(x)=x^3-2x^2-5x+6$ entre $(x-3)$ mediante Ruffini.*
+
+$$
+\begin{array}{c|cccc}
+ & 1 & -2 & -5 & 6 \\
+3 & & 3 & 3 & -6 \\
+\hline
+ & 1 & 1 & -2 & 0
+\end{array}
+$$
+
+Cociente: $x^2+x-2$. Resto: $0$.
+
+Compruebo: $(x-3)(x^2+x-2) = x^3+x^2-2x-3x^2-3x+6 = x^3-2x^2-5x+6$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar poner un 0 en el hueco de un grado que no aparece en el polinomio.
+Para dividir $x^3-1$ entre $x-1$, los coeficientes son $1,\ 0,\ 0,\ -1$ (el
+término en $x^2$ y en $x$ valen 0), no solo $1,\ -1$.
+:::
+
+### Ejercicios
+
+1. ● Aplica Ruffini para dividir $x^3+x^2-4x-4$ entre $x-2$.
+2. ● Aplica Ruffini para dividir $2x^3-3x^2+4x-1$ entre $x-1$.
+3. ●● Aplica Ruffini para dividir $x^3-1$ entre $x+2$ (recuerda: $x+2=x-(-2)$, así que $a=-2$).
+4. ●●● Encuentra el valor de $k$ para que $x^3+kx-6$ sea divisible exactamente entre $x-2$ (resto 0).
+
+### Ejemplo a medias
+
+*Aplica Ruffini para dividir $x^3+4x^2+x-6$ entre $x-1$.*
+
+$$
+\begin{array}{c|cccc}
+ & 1 & 4 & 1 & -6 \\
+1 & & \underline{\phantom{1}} & \underline{\phantom{5}} & \underline{\phantom{6}} \\
+\hline
+ & 1 & \underline{\phantom{5}} & \underline{\phantom{6}} & \underline{\phantom{0}}
+\end{array}
+$$
+
+Cociente: $\underline{\phantom{x^2+5x+6}}$. Resto: $\underline{\phantom{0}}$.
+
+## 3. Teorema del resto
+
+El **teorema del resto** dice que el resto de dividir $P(x)$ entre $(x-a)$
+es igual al valor numérico $P(a)$: no hace falta dividir para saber el
+resto, basta con sustituir. Si $P(a)=0$, entonces $a$ es una **raíz** del
+polinomio y $(x-a)$ es uno de sus factores.
+
+### Ejemplo resuelto
+
+*Calcula el resto de dividir $P(x)=x^3-4x^2+x+6$ entre $x-2$ evaluando
+$P(2)$, y comprueba el resultado con Ruffini.*
+
+$$P(2) = 2^3-4\cdot2^2+2+6 = 8-16+2+6 = 0$$
+
+El resto es 0, así que $x=2$ es raíz de $P(x)$ y $(x-2)$ es un factor.
+
+::: {.callout-tip title="Recuerda"}
+El teorema del resto ahorra trabajo: si solo necesitas saber si un número
+es raíz, evalúa el polinomio; guarda Ruffini para cuando además necesites
+el cociente completo.
+:::
+
+### Ejercicios
+
+1. ● Calcula el resto de dividir $P(x)=x^3+2x^2-3x+1$ entre $x-1$ evaluando $P(1)$.
+2. ● Calcula el resto de dividir $P(x)=x^2-5x+6$ entre $x-2$ evaluando $P(2)$. ¿Es $x=2$ raíz de $P(x)$?
+3. ●● Sin hacer la división completa, decide si $x=-1$ es raíz de $P(x)=x^3+3x^2+3x+1$.
+4. ●●● Usa el teorema del resto para calcular $k$ de forma que $x=1$ sea raíz de $P(x)=2x^3-x^2+kx-4$.
+
+## 4. Factorización completa
+
+Para factorizar un polinomio completamente, se prueba en este orden:
+
+1. **Factor común**, si todos los términos lo tienen.
+2. **Igualdad notable**, si el polinomio tiene la forma de alguna (tema 4, 2º ESO).
+3. **Raíces enteras** con Ruffini: si el polinomio tiene coeficientes
+   enteros y el coeficiente de mayor grado es 1, cualquier raíz entera debe
+   ser un divisor del término independiente. Se prueban esos divisores y,
+   cada vez que se encuentra una raíz, se repite el proceso con el
+   cociente, que tiene un grado menos.
+
+### Ejemplo resuelto
+
+*Factoriza completamente $P(x)=x^3-2x^2-5x+6$.*
+
+No tiene factor común ni es una igualdad notable. Los divisores de 6 son
+$\pm1,\pm2,\pm3,\pm6$. Pruebo $x=1$:
+
+$$P(1) = 1-2-5+6 = 0$$
+
+$x=1$ es raíz. Divido por Ruffini entre $(x-1)$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & -2 & -5 & 6 \\
+1 & & 1 & -1 & -6 \\
+\hline
+ & 1 & -1 & -6 & 0
+\end{array}
+$$
+
+Cociente: $x^2-x-6$, que factorizo buscando dos números que sumen $-1$ y
+multipliquen $-6$: son $-3$ y $2$.
+
+$$x^2-x-6 = (x-3)(x+2)$$
+
+Factorización completa:
+
+$$P(x) = (x-1)(x-3)(x+2)$$
+
+Compruebo desarrollando: $(x-1)(x-3)=x^2-4x+3$; $(x^2-4x+3)(x+2) =
+x^3-2x^2-5x+6$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Parar en cuanto se encuentra una raíz, sin factorizar también el cociente
+que queda. $x^2-x-6$ todavía se puede factorizar en $(x-3)(x+2)$: la
+factorización no está completa hasta que todos los factores tienen grado 1
+(o son irreducibles).
+:::
+
+### Ejercicios
+
+1. ● Factoriza $P(x)=x^3-x$ (pista: primero saca factor común).
+2. ● Factoriza $P(x)=x^2-6x+9$ (pista: ¿es una igualdad notable?).
+3. ●● Factoriza completamente $P(x)=x^3-4x^2+x+6$ probando primero si $x=-1$ es raíz.
+4. ●●● Factoriza completamente $P(x)=x^3+2x^2-x-2$, el mismo polinomio del ejemplo resuelto del apartado 1. Compara el resultado con la división que hiciste allí: ¿qué relación hay entre el cociente de esa división y la factorización completa?
+
+## Resumen visual
+
+**División de polinomios**
+
+$$P(x) = d(x)\cdot c(x) + r(x) \qquad \text{grado}(r) < \text{grado}(d)$$
+
+**Ruffini** (solo para dividir entre $x-a$): bajar, multiplicar por $a$,
+sumar, repetir. El último número es el resto.
+
+**Teorema del resto**: el resto de dividir entre $(x-a)$ es $P(a)$.
+Si $P(a)=0$, $a$ es raíz y $(x-a)$ es un factor.
+
+**Factorizar completamente**: factor común → igualdad notable → raíces
+enteras (divisores del término independiente) con Ruffini, repitiendo con
+el cociente.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Dividir polinomios significa encontrar $c(x)$ y $r(x)$ tales que $P(x)=d(x)\cdot c(x)+r(x)$.
+2. Ruffini es el atajo para dividir entre $(x-a)$: bajar, multiplicar, sumar.
+3. El teorema del resto dice que el resto de dividir entre $(x-a)$ es $P(a)$.
+4. Si $P(a)=0$, entonces $a$ es raíz y $(x-a)$ es un factor del polinomio.
+5. Factorizar completamente es repetir factor común, igualdad notable y Ruffini hasta que no quede nada más que descomponer.
+:::
+
+## Autoevaluación
+
+1. Divide $x^3+27$ entre $x^2-3x+9$.
+2. Aplica Ruffini para dividir $x^3-3x^2+3x-1$ entre $x-1$.
+3. Aplica Ruffini para dividir $2x^3+x^2-2$ entre $x+1$.
+4. Calcula el resto de dividir $P(x)=x^3+x^2-2$ entre $x-1$ evaluando $P(1)$.
+5. ¿Es $x=-2$ raíz de $P(x)=x^3+2x^2-x-2$?
+6. Factoriza $P(x)=2x^2-8$ (pista: saca factor común y luego busca una igualdad notable).
+7. Factoriza completamente $P(x)=x^3-x^2-4x+4$ probando si $x=1$ es raíz.
+8. **Verdadero o falso, justificando:** «Si el resto de dividir $P(x)$ entre $(x-a)$ es distinto de 0, entonces $a$ no es raíz de $P(x)$».
+9. **Encuentra el error.** Un alumno divide $x^3-1$ entre $x-1$ por Ruffini usando los coeficientes $1,-1$ (solo dos números). ¿Dónde falla?
+10. Explica con tus palabras qué relación hay entre «dividir un polinomio sin que sobre resto» y «factorizarlo».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Cociente $x+3$, resto $0$: $(x+3)(x^2-3x+9)=x^3+27$.
+
+2. Coeficientes $1,-3,3,-1$, $a=1$: cociente $x^2-2x+1$, resto $0$.
+
+3. Coeficientes $2,1,0,-2$, $a=-1$: cociente $2x^2-x+1$, resto $-3$.
+
+4. $P(1)=1+1-2=0$.
+
+5. $P(-2)=-8+8+2-2=0$. **Sí** es raíz.
+
+6. $2x^2-8=2(x^2-4)=2(x-2)(x+2)$.
+
+7. $P(1)=1-1-4+4=0$, raíz. Ruffini entre $(x-1)$: cociente $x^2-4$, resto $0$. $x^2-4=(x-2)(x+2)$. Factorización completa: $(x-1)(x-2)(x+2)$.
+
+8. **Verdadero.** Por el teorema del resto, el resto es $P(a)$; si $P(a)\neq0$, $a$ no anula el polinomio y por tanto no es raíz.
+
+9. Le faltan dos coeficientes: el polinomio $x^3-1$ tiene grado 3, así que necesita 4 coeficientes, completando con 0 los grados que no aparecen: $1,\ 0,\ 0,\ -1$.
+
+10. Son la misma idea vista desde dos ángulos: si al dividir $P(x)$ entre $(x-a)$ el resto es 0, entonces $(x-a)$ es uno de los factores de $P(x)$. Factorizar completamente es encontrar, uno a uno, todos los factores por los que $P(x)$ se puede dividir sin que sobre resto.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Dividir dos polinomios | | | |
+| Aplicar la regla de Ruffini | | | |
+| Usar el teorema del resto | | | |
+| Factorizar completamente un polinomio | | | |
+:::
+
+## Para ampliar
+
+- **Ruffini paso a paso — Proyecto Descartes (RED Descartes)** — Escena interactiva que muestra la división de Ruffini con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Clásica** — Para comprobar factorizaciones y raíces representando el polinomio y viendo dónde corta al eje X. <https://www.geogebra.org/classic>

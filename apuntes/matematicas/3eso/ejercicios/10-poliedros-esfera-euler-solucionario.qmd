@@ -1,0 +1,105 @@
+---
+title: "Solucionario — Poliedros, la esfera y el teorema de Euler"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/10-poliedros-esfera-euler-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Poliedros regulares
+
+1. Las caras del tetraedro son **triángulos** (equiláteros), y tiene 4 en
+   total.
+
+2. El **icosaedro** es el único con $A=30$ y $V=12$ (el dodecaedro también
+   tiene 30 aristas, pero sus vértices son 20, no 12).
+
+3. Ambos comparten el número **12**: en el cubo son sus aristas, y en el
+   octaedro son sus aristas también (el cubo tiene $A=12$ y el octaedro
+   tiene $A=12$); de hecho cubo y octaedro son poliedros duales entre sí,
+   lo que explica que compartan ese número.
+
+4. Para poder doblar varias caras hasta formar un vértice puntiagudo,
+   hacen falta al menos tres de ellas, y la suma de sus ángulos tiene que
+   quedarse por debajo de los 360° (si llegara a esa cifra, las caras
+   quedarían completamente planas, sin ningún relieve). Con caras
+   heptagonales, tres ángulos de 128,6° suman $3\cdot128{,}6=385{,}8°$,
+   que ya rebasa los 360°: no queda margen para levantar ningún vértice,
+   así que tampoco puede existir un poliedro regular con caras
+   heptagonales, y el problema es todavía mayor que con el hexágono,
+   porque el ángulo del heptágono es más grande.
+
+## Soluciones — 2. El teorema de Euler
+
+1. $C=2+6=8$. Comprobando: $12-18+8=2$. ✓
+
+2. $A=V+C-2=11+10-2=19$.
+
+3. $C=2-V+A=2-14+21=9$.
+
+4. $3\cdot8=24$ y $2\cdot12=24$: coinciden, tal como predice la relación.
+
+## Soluciones — 3. Poliedros convexos y no convexos
+
+1. Un poliedro es convexo cuando, tomando dos puntos cualesquiera de su
+   interior o de su superficie, el segmento que los une queda siempre
+   contenido dentro del poliedro; ninguna parte del poliedro se curva
+   hacia adentro sobre sí misma.
+
+2. El octaedro **sí** es convexo (es uno de los cinco sólidos platónicos).
+   Una estrella de puntas entrantes **no** es convexa: se pueden encontrar
+   dos puntos, uno en cada punta, cuyo segmento de unión sale del sólido
+   por el hueco entre ambas puntas.
+
+3. **No**. La muesca hundida hacia dentro rompe la condición de convexidad:
+   un segmento que una un punto dentro de la muesca con un punto del lado
+   opuesto del prisma pasaría por fuera del sólido, justo por encima del
+   hueco.
+
+4. $V-A+C=12-24+12=0$, que no coincide con 2. Este poliedro tiene un
+   agujero que lo atraviesa de parte a parte (como un marco), por lo que
+   no es convexo, y el teorema de Euler en su forma $V-A+C=2$ no se le
+   puede aplicar.
+
+## Soluciones — 4. La esfera y el globo terráqueo
+
+1. Un meridiano es un **círculo máximo**, porque el plano que lo contiene
+   pasa siempre por el centro de la Tierra (y por los dos polos).
+
+2. **Sí, el ecuador**: es el único paralelo cuyo plano pasa exactamente
+   por el centro de la esfera, así que su radio coincide con el de la
+   Tierra en vez de ser menor.
+
+3. $r=6\,378\cdot0{,}64\approx4\,081{,}9$ km.
+
+4. **Sí**, siguen sobre el mismo círculo: la longitud no influye en qué
+   paralelo ocupa un punto, solo la latitud, así que dos ciudades con la
+   misma latitud están sobre la misma circunferencia (máxima si esa
+   latitud es 0°, es decir, el ecuador; menor en cualquier otro caso),
+   por muy distinta que sea su longitud.
+
+## Reto final
+
+1. Con $V=8$ y $A=12$, el poliedro es el **cubo** (según la tabla del
+   apartado 1). Comprobando Euler con $C=6$: $8-12+6=2$. ✓
+
+2. $A=V+C-2=5+6-2=9$. Si el poliedro tuviera un agujero que lo atravesara,
+   dejaría de ser convexo, y entonces ya no habría ninguna garantía de que
+   $V-A+C$ siguiera dando 2: esa igualdad está demostrada únicamente para
+   la familia de los poliedros convexos, y un agujero que atraviese el
+   sólido saca de esa familia al poliedro por completo.
+
+3. $C=2+8=10$. El prisma octogonal no tiene ninguna cara que se curve
+   hacia adentro, así que es convexo. Comprobando Euler: $16-24+10=2$. ✓
+   Radio del paralelo 70°N: $r=6\,378\cdot0{,}34\approx2\,168{,}5$ km.
+
+4. Con $V=12$ y $C=20$, el poliedro es el **icosaedro** (según la tabla
+   del apartado 1). Radio del paralelo 20°N: $r=6\,378\cdot0{,}94\approx
+   5\,995{,}3$ km.
+
+5. $C=2-V+A=2-6+9=5$. Radio del paralelo con $\cos\varphi=0{,}17$:
+   $r=6\,378\cdot0{,}17\approx1\,084{,}3$ km (esa latitud corresponde,
+   aproximadamente, a 80°).

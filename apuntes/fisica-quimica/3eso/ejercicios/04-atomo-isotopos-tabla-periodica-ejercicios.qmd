@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — El átomo, los isótopos y la tabla periódica"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/04-atomo-isotopos-tabla-periodica.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/04-atomo-isotopos-tabla-periodica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "6.1"
+    texto: "Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por la humanidad, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+elementos, isótopos y números atómicos de este cuaderno son distintos de
+los que aparecen resueltos en el apunte, así que tendrás que aplicar tú
+mismo el razonamiento. Las soluciones desarrolladas están en un fichero
+aparte: `04-atomo-isotopos-tabla-periodica-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Los modelos atómicos
+
+1. ● Ordena cronológicamente: Thomson, Rutherford, Dalton, Bohr.
+2. ● ¿Qué modelo atómico propuso que los electrones giran alrededor de un núcleo minúsculo y denso?
+3. ●● Explica por qué el modelo de Thomson no podía explicar que algunas partículas alfa rebotaran hacia atrás al chocar con la lámina de oro.
+4. ●●● El modelo de Bohr se propuso para resolver un problema teórico del modelo de Rutherford, no para explicar un experimento nuevo. Explica cuál era ese problema y por qué eso también cuenta como una forma válida de avanzar en ciencia.
+
+## 2. Las partículas del átomo
+
+5. ● Determina las partículas de $^{19}_{9}\text{F}$.
+6. ● Un átomo tiene 12 protones y 12 neutrones. Escribe su Z y su A.
+7. ●● Un átomo neutro tiene 18 electrones y 22 neutrones. ¿Cuál es su A?
+8. ●●● Un compañero calcula los neutrones de un átomo con $Z = 15$ y $A = 31$ y obtiene $Z - A = -16$. Explica qué ha hecho mal y da el resultado correcto.
+
+## 3. Los isótopos
+
+9. ● Indica qué tienen en común y en qué se distinguen $^{63}\text{Cu}$ y $^{65}\text{Cu}$.
+10. ● ¿Cuántos neutrones tiene $^{18}_{8}\text{O}$?
+11. ●● Un elemento tiene dos isótopos, uno de masa 24 (79 %) y otro de masa 26 (21 %). Calcula su masa atómica.
+12. ●●● Un yacimiento arqueológico contiene un resto de madera con muy poco carbono-14 respecto al que tendría un árbol recién cortado. Explica, con lo aprendido sobre la datación con isótopos, qué se puede deducir sobre la antigüedad de ese resto.
+
+## 4. La corteza: electrones por capas
+
+13. ● Escribe la configuración por capas de: Be (Z = 4), F (Z = 9), Mg (Z = 12).
+14. ● ¿Cuántos electrones de valencia tiene el fósforo (Z = 15)?
+15. ●● Escribe la configuración del potasio (Z = 19). Necesitarás una cuarta capa.
+16. ●●● ¿Qué tienen en común las configuraciones del flúor (Z = 9) y del cloro (Z = 17)?
+
+## 5. La tabla periódica
+
+17. ● ¿En qué periodo y grupo está el nitrógeno (Z = 7)?
+18. ● ¿En qué periodo y grupo está el silicio (Z = 14)?
+19. ●● Un elemento tiene la configuración 2, 8, 4. Di su Z, su periodo y su grupo.
+20. ●●● Mendeléyev dejó un hueco en su tabla para un elemento que todavía no se había descubierto, y predijo con bastante precisión su densidad y su forma de reaccionar. Explica qué demuestra este hecho sobre la diferencia entre una tabla que solo clasifica y una teoría científica sólida.
+
+## 6. Familias y propiedades
+
+21. ● Di a qué familia pertenecen: calcio (Z = 20), cloro (Z = 17), neón (Z = 10).
+22. ●● Explica, con el concepto de capa completa, por qué el argón no reacciona casi con nada.
+23. ●● ¿Ganará o perderá electrones el aluminio (Z = 13)? ¿Cuántos?
+24. ●●● El hidrógeno (Z = 1) tiene un solo electrón de valencia, igual que los alcalinos del grupo 1, pero se comporta de forma bastante distinta a ellos en muchas reacciones. Investiga o razona una posible explicación de por qué su comportamiento no siempre encaja con el resto del grupo 1.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 2 y 3: un elemento tiene tres isótopos naturales, con masas 20, 21 y 22 y abundancias del 90 %, 5 % y 5 % respectivamente. Calcula su masa atómica media y explica por qué, a pesar de tener átomos de masas distintas, todos esos isótopos reaccionan químicamente de la misma manera.
+26. ●●● Une lo aprendido en los apartados 4 y 5: un elemento tiene la configuración electrónica 2, 8, 3. Deduce su número atómico, su periodo y su grupo, indica si es metal o no metal según su posición aproximada en la tabla, y predice si tenderá a ganar o a perder electrones para alcanzar la configuración del gas noble más próximo.

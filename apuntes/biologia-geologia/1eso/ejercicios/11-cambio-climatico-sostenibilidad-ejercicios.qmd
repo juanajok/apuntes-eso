@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Cambio climático y sostenibilidad"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/11-cambio-climatico-sostenibilidad.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/11-cambio-climatico-sostenibilidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+  - codigo: "5.2"
+    texto: "Entender y adoptar hábitos sostenibles analizando las actividades propias y ajenas, a partir de los propios razonamientos y de la información adquirida."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`11-cambio-climatico-sostenibilidad-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+:::
+
+## 1. Qué está pasando y cómo se sabe
+
+1. ● Explica, con un ejemplo propio distinto de los del apunte, la diferencia entre tiempo y clima.
+2. ● ¿Qué gas de efecto invernadero es el principal responsable del cambio climático actual?
+3. ●● Un vecino dice que, como este invierno ha nevado mucho en la sierra, el cambio climático es mentira. Explica por qué ese argumento no es válido.
+4. ●● Ordena estos cinco pasos del mecanismo del cambio climático actual: (a) sube la temperatura media; (b) se queman combustibles fósiles; (c) el CO₂ se acumula en la atmósfera; (d) se retiene más calor; (e) se emite CO₂ en la combustión.
+5. ●● Nombra dos de las pruebas que permiten descartar que el calentamiento actual se deba solo a causas naturales.
+6. ●●● Un compañero de clase confunde el cambio climático con el agujero de la capa de ozono y dice que «ya está solucionado, igual que el ozono». Explica en qué se diferencian ambos problemas y por qué esa afirmación es incorrecta.
+
+## 2. Los otros gases
+
+7. ● Nombra dos gases de efecto invernadero además del CO₂ e indica de dónde procede cada uno.
+8. ●● ¿Por qué las medidas para reducir las emisiones de metano de los vertederos y la ganadería pueden notarse relativamente pronto?
+9. ●● Los gases fluorados se emiten en cantidades mucho menores que el CO₂. Explica por qué, aun así, se consideran un problema serio.
+10. ●●● Un país decide reducir las fugas de gas en sus instalaciones de extracción y transporte. Explica a qué gas de efecto invernadero afecta principalmente esa medida y por qué puede notarse relativamente pronto.
+
+## 3. Qué les pasa a los ecosistemas
+
+11. ● Nombra tres consecuencias del cambio climático sobre los ecosistemas.
+12. ● ¿Por qué la subida del nivel del mar hace desaparecer marismas y zonas costeras habitadas?
+13. ●● En una cordillera, una especie de salamandra que solo vive en las cotas más altas ve cómo la temperatura media sube cada año un poco más. Explica qué le ocurre a su población con el paso del tiempo y por qué no puede seguir subiendo de forma indefinida.
+14. ●● Un tipo de coral empieza a blanquearse y a morir en zonas donde el agua del mar se ha vuelto más ácida. Relaciona este hecho con lo que sabes sobre el CO₂ disuelto en el agua.
+15. ●●● Una especie de mariposa pone sus huevos siempre sobre una misma planta. Esa planta florece antes cada año por el calentamiento, pero la mariposa sigue emergiendo en la fecha de siempre porque se guía por la duración del día. Explica qué le puede ocurrir a esa mariposa.
+16. ●●● Explica con tus palabras qué significa la frase «en una montaña se acaba el arriba» aplicada a las especies de alta montaña.
+
+## 4. La biodiversidad y una sola salud
+
+17. ● Define biodiversidad con tus propias palabras.
+18. ● ¿Qué idea resume el enfoque de «una sola salud»?
+19. ●● Explica por qué perder una especie es un problema irreversible, a diferencia de otros recursos que se pueden reponer.
+20. ●● Un laboratorio descubre un compuesto con propiedades medicinales en el veneno de una especie de caracol marino que está en peligro de extinción. Relaciona este caso con una de las razones por las que importa conservar la biodiversidad.
+21. ●●● En una granja avícola muy masificada se administran antibióticos de forma preventiva a todas las aves, aunque no estén enfermas. Aplicando el enfoque de una sola salud, explica cómo esa práctica podría acabar afectando también a las personas.
+
+## 5. Qué se puede hacer
+
+22. ● Enumera las cinco erres en el orden correcto.
+23. ● ¿Qué tres aspectos hay que sostener a la vez para que una medida sea de desarrollo sostenible?
+24. ●● Una familia se plantea qué hacer con una batidora que hace un ruido raro pero sigue funcionando. Indica en qué erre encajaría cada una de estas dos opciones: llevarla a reparar o comprar una nueva.
+25. ●● Un ayuntamiento debe elegir entre instalar más contenedores de reciclaje en el centro o mejorar el aislamiento térmico de los edificios públicos. ¿Cuál de las dos medidas actúa en un escalón más alto de las erres? Razónalo.
+26. ●● Nombra dos medidas que dependan de una decisión individual y dos que dependan de una decisión colectiva, distintas de las citadas en el apunte.
+27. ●●● Alguien afirma que, como una sola persona no puede resolver el cambio climático, no vale la pena esforzarse individualmente. Rebate esa idea explicando la relación entre las decisiones individuales y las colectivas.
+
+## Reto final
+
+28. ●● Un ayuntamiento decide plantar un cinturón de árboles alrededor de una ciudad. Explica cómo esa medida ayuda a la vez a retirar CO₂ de la atmósfera y a frenar la pérdida de biodiversidad urbana.
+29. ●●● Redacta un informe breve (cinco o seis líneas) que relacione el aumento de un gas de efecto invernadero distinto del CO₂ con una consecuencia concreta sobre los ecosistemas, y proponga una medida, individual o colectiva, que ayudaría a reducirlo.

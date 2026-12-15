@@ -1,0 +1,201 @@
+---
+title: "Solucionario — Los teoremas del seno y del coseno"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/09-teoremas-seno-coseno-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Teorema del seno
+
+1. $\hat{C}=180^{\circ}-55^{\circ}-65^{\circ}=60^{\circ}$. La razón
+   constante del teorema del seno, calculada con el dato de partida
+   $a=12$, vale $\dfrac{12}{\sin55^{\circ}}\approx14{,}65$; multiplicando
+   esa constante por $\sin65^{\circ}$ y por $\sin60^{\circ}$ se obtienen
+   los otros dos lados: $b\approx14{,}65\cdot0{,}9063\approx13{,}28$ cm,
+   $c\approx14{,}65\cdot0{,}8660\approx12{,}69$ cm.
+
+2. $\hat{A}=180^{\circ}-42^{\circ}-88^{\circ}=50^{\circ}$. La razón
+   constante, obtenida a partir de $b=15$, vale
+   $\dfrac{15}{\sin42^{\circ}}\approx22{,}42$; multiplicándola por
+   $\sin50^{\circ}$ y por $\sin88^{\circ}$ resultan los otros dos lados:
+   $a\approx22{,}42\cdot0{,}7660\approx17{,}17$ cm,
+   $c\approx22{,}42\cdot0{,}9994\approx22{,}40$ cm.
+
+3. $\sin\hat{B}=\dfrac{b\sin\hat{A}}{a}=\dfrac{11\cdot\sin25^{\circ}}{7}
+   \approx\dfrac{11\cdot0{,}4226}{7}\approx0{,}6640 \Rightarrow
+   \hat{B}=\arcsin(0{,}6640)\approx41{,}6^{\circ}$.
+
+4. Si el lado $b$ fuera mayor que el lado $a$, la constante común obliga a
+   que $\sin\hat{B}$ sea también mayor que $\sin\hat{A}$ (dividir por el
+   mismo número y mantener la igualdad exige que el numerador mayor vaya
+   con el seno mayor); y dentro de los ángulos posibles de un triángulo,
+   un seno mayor corresponde a un ángulo mayor. Por tanto, al lado más
+   largo le corresponde necesariamente el seno más grande, y con él, el
+   ángulo más grande; en consecuencia, un lado corto nunca puede tener
+   enfrente un ángulo que supere al de un lado largo.
+
+5. $\hat{B}=180^{\circ}-38^{\circ}-97^{\circ}=45^{\circ}$. La razón
+   constante, a partir de $c=20$, vale
+   $\dfrac{20}{\sin97^{\circ}}\approx20{,}15$; multiplicándola por
+   $\sin38^{\circ}$ y por $\sin45^{\circ}$ resultan los otros dos lados:
+   $a\approx20{,}15\cdot0{,}6157\approx12{,}41$ cm,
+   $b\approx20{,}15\cdot0{,}7071\approx14{,}25$ cm.
+
+6. $\sin\hat{B}=\dfrac{b\sin\hat{C}}{c}=\dfrac{10\cdot\sin62^{\circ}}{14}
+   \approx\dfrac{10\cdot0{,}8829}{14}\approx0{,}6307 \Rightarrow
+   \hat{B}=\arcsin(0{,}6307)\approx39{,}1^{\circ}$.
+
+7. La función arcoseno de la calculadora devuelve siempre un ángulo entre
+   $-90^{\circ}$ y $90^{\circ}$, pero el mismo valor de seno se repite
+   también en el segundo cuadrante, entre $90^{\circ}$ y $180^{\circ}$
+   (el ángulo suplementario del que da la calculadora); ambos son, en
+   principio, candidatos válidos para el ángulo buscado. Más allá de los
+   dos lados y de ese ángulo opuesto conocido, disponer de algún dato
+   extra del triángulo (por ejemplo, si el ángulo desconocido es agudo u
+   obtuso, o el valor aproximado de un tercer lado) permite descartar
+   uno de los dos candidatos y quedarse con el que corresponde
+   realmente a la figura.
+
+## Soluciones — 2. Teorema del coseno
+
+1. Despejando el coseno del ángulo buscado en la fórmula del teorema del
+   coseno y sustituyendo los tres lados:
+   $$\dfrac{121+36-81}{2\cdot11\cdot6}=\dfrac{76}{132}\approx0{,}5758$$
+   Ese es el valor de $\cos\hat{A}$, así que
+   $\hat{A}=\arccos(0{,}5758)\approx54{,}8^{\circ}$.
+
+2. Aplicando el teorema del coseno con los dos lados dados y el ángulo
+   que forman:
+   $$14^2+9^2-2\cdot14\cdot9\cdot\cos52^{\circ}
+   =196+81-252\cdot0{,}6157\approx277-155{,}2\approx121{,}8$$
+   Esa cantidad es $a^2$, así que $a\approx11{,}04$ cm.
+
+3. $a^2=12^2+8^2-2\cdot12\cdot8\cdot\cos40^{\circ}=144+64-192\cdot0{,}766
+   \approx208-147{,}1\approx60{,}9 \Rightarrow a\approx7{,}81$ cm.
+
+4. Para $\hat{A}$, sustituyendo los tres lados en la fórmula del teorema
+   del coseno despejada para ese ángulo:
+   $$\dfrac{169+49-100}{2\cdot13\cdot7}=\dfrac{118}{182}\approx0{,}6484
+   \Rightarrow \hat{A}\approx49{,}6^{\circ}$$
+   Repitiendo el mismo procedimiento, ahora despejado para $\hat{B}$:
+   $$\dfrac{100+49-169}{2\cdot10\cdot7}=\dfrac{-20}{140}\approx-0{,}1429
+   \Rightarrow \hat{B}\approx98{,}2^{\circ}$$
+   $\hat{C}=180^{\circ}-49{,}6^{\circ}-98{,}2^{\circ}=32{,}2^{\circ}$. La
+   suma de los tres, $49{,}6^{\circ}+98{,}2^{\circ}+32{,}2^{\circ}$, da
+   $180^{\circ}$.
+
+5. Sustituyendo los tres lados en la fórmula del teorema del coseno
+   despejada para $\hat{A}$:
+   $$\dfrac{64+36-121}{2\cdot8\cdot6}=\dfrac{-21}{96}\approx-0{,}2188$$
+   Con ese valor negativo de $\cos\hat{A}$,
+   $\hat{A}=\arccos(-0{,}2188)\approx102{,}6^{\circ}$: al ser mayor que
+   $90^{\circ}$, es un ángulo obtuso.
+
+6. Si $\hat{A}$ es obtuso, $\cos\hat{A}$ es un número negativo, así que
+   el término $-2bc\cos\hat{A}$ de la fórmula, al multiplicar dos veces
+   por un signo menos, se convierte en un sumando **positivo**. Como ese
+   término se suma a $b^2+c^2$ para obtener $a^2$, y ese sumando extra es
+   mayor que cero, el resultado final, $a^2$, queda por encima de
+   $b^2+c^2$: exactamente lo que había que demostrar.
+
+7. Al despejar un ángulo con el teorema del seno hace falta usar la
+   función arcoseno, que no distingue entre un ángulo agudo y su
+   suplementario obtuso, ambos con el mismo seno; ese teorema puede
+   dejar la duda de cuál de los dos es el correcto. El teorema del
+   coseno, en cambio, permite despejar directamente el coseno del
+   ángulo, y la función arcocoseno sí devuelve un único valor sin
+   ambigüedad para cada resultado posible (entre $-1$ y $1$), porque a
+   cada coseno le corresponde un solo ángulo entre $0^{\circ}$ y
+   $180^{\circ}$; por eso conviene seguir usándolo para el segundo
+   ángulo en vez de cambiar de teorema.
+
+## Soluciones — 3. Elegir el teorema adecuado
+
+1. Conozco dos ángulos y el lado entre ellos, así que aplico el teorema
+   del seno. $\hat{C}=180^{\circ}-58^{\circ}-77^{\circ}=45^{\circ}$. El
+   lado $AC$ es el opuesto a $\hat{B}$, y $AB$ es el opuesto a $\hat{C}$,
+   así que su proporción da:
+   $$\dfrac{70\cdot0{,}9744}{0{,}7071}\approx96{,}5\text{ m}=AC$$
+
+2. Conozco los dos lados y el ángulo comprendido entre ellos, así que
+   aplico el teorema del coseno.
+   $d^2=200^2+160^2-2\cdot200\cdot160\cdot\cos55^{\circ}
+   \approx40\,000+25\,600-64\,000\cdot0{,}5736\approx65\,600-36\,710
+   \approx28\,890 \Rightarrow d\approx170{,}0$ m.
+
+3. $\hat{C}=180^{\circ}-48^{\circ}-63^{\circ}=69^{\circ}$. La razón
+   constante, a partir de $a=14$, vale
+   $\dfrac{14}{\sin48^{\circ}}\approx18{,}84$; multiplicándola por
+   $\sin63^{\circ}$ y por $\sin69^{\circ}$ resultan los otros dos lados:
+   $b\approx18{,}84\cdot0{,}8910\approx16{,}79$ cm,
+   $c\approx18{,}84\cdot0{,}9336\approx17{,}59$ cm. Perímetro:
+   $14+16{,}79+17{,}59\approx48{,}37$ cm.
+
+4. La diferencia clave está en si, entre los datos conocidos, hay algún
+   lado emparejado con su ángulo opuesto: cuando esa pareja completa
+   existe —ya sea porque se dan dos ángulos junto con cualquiera de sus
+   lados, ya sea porque uno de los dos lados conocidos trae consigo el
+   ángulo que tiene enfrente—, se puede plantear directamente la
+   proporción del teorema del seno. Si, en
+   cambio, se conocen los tres lados sin ningún ángulo, o dos lados
+   junto con el ángulo que encierran entre sí (sin que ninguno de los
+   dos lados tenga su ángulo opuesto entre los datos), hace falta el
+   teorema del coseno. Por ejemplo, con $\hat{A}=30^{\circ}$,
+   $\hat{B}=80^{\circ}$ y $a=5$ cm se usaría el teorema del seno; con
+   $a=6$ cm, $b=9$ cm y un ángulo comprendido de $70^{\circ}$ entre
+   ambos, el del coseno.
+
+5. Conozco dos ángulos y el lado entre ellos, así que aplico el teorema
+   del seno. $\hat{C}=180^{\circ}-62^{\circ}-68^{\circ}=50^{\circ}$. El
+   lado $BC$ es el opuesto a $\hat{A}$, y $AB$ es el opuesto a $\hat{C}$,
+   con lo que su proporción da:
+   $$\dfrac{90\cdot0{,}8829}{0{,}7660}\approx103{,}7\text{ m}=BC$$
+
+6. Conozco dos lados y el ángulo que forman, así que aplico el teorema
+   del coseno.
+   $d^2=45^2+60^2-2\cdot45\cdot60\cdot\cos72^{\circ}
+   \approx2\,025+3\,600-5\,400\cdot0{,}309\approx5\,625-1\,669
+   \approx3\,956 \Rightarrow d\approx62{,}9$ m.
+
+7. Conociendo únicamente los tres lados, sin ningún ángulo de partida,
+   no hay ninguna pareja lado-ángulo opuesto disponible para plantear el
+   teorema del seno; hace falta el teorema del coseno, despejando el
+   coseno del ángulo mayor (el opuesto al lado de $28$ m) a partir de
+   los tres lados conocidos.
+
+## Reto final
+
+1. Con los tres lados $a=12$, $b\approx13{,}28$ y $c\approx12{,}69$,
+   despejando el coseno del ángulo $\hat{C}$ en la fórmula del teorema
+   del coseno y sustituyendo:
+   $$\dfrac{144+176{,}4-161{,}0}{2\cdot12\cdot13{,}28}
+   \approx\dfrac{159{,}4}{318{,}7}\approx0{,}5$$
+   de donde $\hat{C}\approx60^{\circ}$, exactamente el mismo valor que ya
+   se había obtenido con el teorema del seno.
+
+2. El coseno obtenido fue $-0{,}2188$, un número negativo; como el
+   coseno solo es negativo para ángulos del segundo cuadrante (entre
+   $90^{\circ}$ y $180^{\circ}$), ese signo por sí solo ya anticipaba
+   que $\hat{A}$ iba a resultar obtuso, sin necesidad de terminar el
+   cálculo del arcocoseno.
+
+3. Con solo los tres lados y ningún ángulo de partida, no existiría
+   ninguna pareja lado-ángulo opuesto entre los datos conocidos, así que
+   el teorema del seno no se podría plantear directamente; habría que
+   recurrir al teorema del coseno para obtener primero un ángulo a
+   partir de los tres lados, y a partir de ahí completar el resto del
+   triángulo.
+
+4. En los tres apartados, la elección depende de si entre los datos
+   conocidos hay algún lado que forme pareja completa con su ángulo
+   opuesto: cuando la hay (apartado 1), la proporción del teorema del
+   seno queda planteada de inmediato; cuando no la hay —porque solo se
+   conocen lados, o dos lados con el ángulo que encierran (apartado
+   2)—, hace falta el teorema del coseno para generar primero esa pareja
+   que falta. El apartado 3 consiste, precisamente, en identificar en
+   cada problema real si esa pareja lado-ángulo opuesto está disponible
+   antes de decidir qué herramienta aplicar.

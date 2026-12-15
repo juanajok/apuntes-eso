@@ -1,0 +1,364 @@
+---
+title: "Semejanza, Tales y Pitágoras"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 8
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Reconocimiento de las relaciones geométricas tales como la semejanza y la
+  relación pitagórica en figuras planas. Criterios de semejanza. Teorema de
+  Tales. Razón de semejanza. Escalas. Relación entre las longitudes, áreas y
+  volúmenes de figuras semejantes. Teorema de Pitágoras; aplicación a la
+  clasificación de triángulos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartados 3 y 5: que el área se multiplique por $k^2$ y el volumen por $k^3$, y los criterios para clasificar un triángulo por sus lados, se descubren probando casos numéricos antes de enunciarse como regla general."
+  - codigo: "5.1"
+    texto: "Continuar y consolidar el establecimiento de conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartados 1 y 2: la razón de semejanza conecta con las escalas del tema 7 de 1º ESO, y el teorema de Tales es esa misma proporcionalidad aplicada a segmentos de un triángulo."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 4: distinguir con precisión hipotenusa y catetos antes de aplicar la fórmula, no después de equivocarse."
+objetivos:
+  - "Reconocer figuras semejantes y calcular su razón de semejanza"
+  - "Aplicar el teorema de Tales para hallar longitudes desconocidas"
+  - "Calcular cómo varían longitudes, áreas y volúmenes al cambiar la razón de semejanza"
+  - "Aplicar el teorema de Pitágoras para calcular un lado desconocido de un triángulo rectángulo"
+  - "Clasificar un triángulo en acutángulo, rectángulo u obtusángulo a partir de sus lados"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_06_Longitudes.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales de Pitágoras, semejanza y Tales en 2º de ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Reconocer figuras semejantes y calcular su razón de semejanza"
+    actividades: "Apartado 1 (Figuras semejantes y razón de semejanza), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Aplicar el teorema de Tales para hallar longitudes desconocidas"
+    actividades: "Apartado 2 (El teorema de Tales), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Calcular cómo varían longitudes, áreas y volúmenes al cambiar la razón de semejanza"
+    actividades: "Apartado 3 (Longitudes, áreas y volúmenes de figuras semejantes), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Aplicar el teorema de Pitágoras para calcular un lado desconocido de un triángulo rectángulo"
+    actividades: "Apartado 4 (El teorema de Pitágoras), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Clasificar un triángulo en acutángulo, rectángulo u obtusángulo a partir de sus lados"
+    actividades: "Apartado 5 (Clasificar triángulos con Pitágoras), ejercicios de esa sección"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho parte del método clásico de medir alturas con sombras, una aplicación tangible del teorema de Tales antes de presentarlo de forma abstracta."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | C · Geometría en el plano y el espacio |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Proporcionalidad y escalas (tema 7, 1º ESO); clasificación de triángulos (tema 11, 1º ESO); raíces cuadradas (tema 2, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Reconocer** figuras semejantes y calcular su razón de semejanza.
+2. **Aplicar** el teorema de Tales para hallar longitudes desconocidas.
+3. **Calcular** cómo varían longitudes, áreas y volúmenes al cambiar la razón de semejanza.
+4. **Aplicar** el teorema de Pitágoras para hallar un lado desconocido.
+5. **Clasificar** un triángulo en acutángulo, rectángulo u obtusángulo a partir de sus lados.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7 (1º ESO): en un mapa a escala 1:1000, ¿a cuántos metros reales equivale 1 cm?
+2. Del tema 11: ¿cómo se llaman los lados de un triángulo rectángulo que forman el ángulo recto?
+3. Del tema 2 de este curso: calcula $\sqrt{100}$.
+4. Calcula $6^2$ y $8^2$, y súmalos.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. 10 metros ($1000$ cm).
+2. Se llaman **catetos**.
+3. $\sqrt{100}=10$.
+4. $36+64=100$.
+
+Esa última cuenta, aunque no lo sepas todavía, **es** el teorema de Pitágoras
+del apartado 4: $6^2+8^2=10^2$.
+:::
+
+## Medir una altura sin subir a ella
+
+Cuenta la leyenda que Tales de Mileto calculó la altura de la Gran Pirámide
+de Egipto sin trepar por ella: clavó un bastón vertical en el suelo, y en el
+momento en que la sombra del bastón medía lo mismo que su altura, midió
+también la sombra de la pirámide. En ese instante, la sombra de la pirámide
+tenía que medir lo mismo que su altura.
+
+¿Por qué funciona? Porque el bastón y su sombra, y la pirámide y su sombra,
+forman dos triángulos con la misma forma —los mismos ángulos—, aunque de
+tamaño distinto. Esa relación entre figuras que tienen la misma forma es la
+protagonista de este tema.
+
+## 1. Figuras semejantes y razón de semejanza
+
+Dos figuras son **semejantes** si tienen la **misma forma**: sus ángulos
+correspondientes son iguales y sus lados correspondientes son
+**proporcionales**. Esa constante de proporcionalidad es la **razón de
+semejanza**, $k$.
+
+$$k = \frac{\text{lado de la figura grande}}{\text{lado correspondiente de la figura pequeña}}$$
+
+### Ejemplo resuelto
+
+*Un triángulo tiene lados 3, 4 y 5 cm. Otro tiene lados 6, 8 y 10 cm. ¿Son
+semejantes?*
+
+Comparo los tres cocientes de lados correspondientes:
+
+$$\frac{6}{3}=2 \qquad \frac{8}{4}=2 \qquad \frac{10}{5}=2$$
+
+Los tres dan el mismo valor, así que **sí son semejantes**, con razón de
+semejanza $k=2$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Comprobar la proporción con **solo un par** de lados. Dos figuras pueden
+coincidir en un cociente y no en otro: hay que comprobar **todos** los pares
+de lados correspondientes antes de afirmar que son semejantes.
+:::
+
+### Ejercicios
+
+1. ● Dos triángulos tienen lados 2, 3, 4 y 4, 6, 8. ¿Son semejantes? ¿Cuál es la razón de semejanza?
+2. ● Un triángulo tiene lados 5, 6, 7 y otro 10, 12, 15. Comprueba los tres cocientes. ¿Son semejantes?
+3. ●● Un rectángulo mide 4 × 6 cm y otro 6 × 9 cm. ¿Son semejantes? Halla la razón.
+4. ●● Un mapa está a escala 1:200 000. Si dos ciudades distan 8 cm en el mapa, ¿a cuántos km reales equivale (recuerda el tema 7 de 1º ESO)?
+
+## 2. El teorema de Tales
+
+Si dos rectas son cortadas por varias rectas paralelas, los segmentos que
+determinan sobre una son proporcionales a los que determinan sobre la otra.
+Aplicado a un triángulo: si una recta paralela a un lado corta a los otros
+dos, forma un triángulo semejante al original.
+
+![Dos rectas secantes que parten de A, cortadas por la paralela DE y por el lado BC, con los segmentos AD, DB, AE y EC del ejemplo resuelto.](figuras/teorema-de-tales.svg){#fig-tales fig-alt="Dos rectas secantes parten de un mismo punto A, formando un triángulo con los puntos B y C. Una recta paralela al lado BC corta a la primera recta en el punto D y a la segunda en el punto E. Sobre AB quedan los segmentos AD, que mide 3, y DB, que mide 2. Sobre AC quedan AE, que mide 6, y EC, que mide 4. El cociente AD entre AB, que es tres quintos, coincide exactamente con el cociente AE entre AC, también tres quintos: esa es la relación de proporcionalidad del teorema de Tales."}
+
+### Ejemplo resuelto
+
+*En un triángulo $ABC$, un segmento $DE$ paralelo a $BC$ corta a $AB$ en $D$
+(con $AD=3$, $DB=2$) y a $AC$ en $E$. Si $AC=10$, halla $AE$.*
+
+Como $AB = AD+DB = 5$, la proporción de Tales dice:
+
+$$\frac{AD}{AB} = \frac{AE}{AC} \;\Longrightarrow\; \frac{3}{5} = \frac{AE}{10}
+\;\Longrightarrow\; AE = \frac{3 \cdot 10}{5} = 6$$
+
+**Comprobación**: $EC = AC-AE = 4$, y $\dfrac{DB}{AD}=\dfrac{2}{3}$ debe
+coincidir con $\dfrac{EC}{AE}=\dfrac{4}{6}=\dfrac{2}{3}$. Coincide. ✓
+
+::: {.callout-tip title="Recuerda"}
+El método de la sombra del gancho es exactamente esto: el bastón y su
+sombra, y el objeto y su sombra, son los dos pares de segmentos
+proporcionales de un teorema de Tales.
+:::
+
+### Ejercicios
+
+1. ● En un triángulo, $AD=4$, $DB=2$ (con $DE$ paralelo a $BC$), y $AC=9$. Halla $AE$.
+2. ● $AD=2$, $DB=3$, $AC=15$. Halla $AE$.
+3. ●● Un poste de 2 m de altura proyecta una sombra de 3 m. En el mismo instante, otro poste proyecta una sombra de 4,5 m. Halla su altura.
+4. ●●● Explica, con tus palabras, qué dos triángulos son semejantes en el ejercicio 3 y por qué el método de las sombras da el resultado correcto.
+
+## 3. Longitudes, áreas y volúmenes de figuras semejantes
+
+Si la razón de semejanza entre dos figuras es $k$:
+
+| Magnitud | Cómo cambia |
+|---|---|
+| Longitudes (lados, perímetro) | Se multiplican por $k$ |
+| Áreas | Se multiplican por $k^2$ |
+| Volúmenes | Se multiplican por $k^3$ |
+
+### Ejemplo resuelto
+
+*Un cuadrado de lado 3 cm tiene área 9 cm². Se amplía con razón de semejanza
+$k=2$. Halla el lado y el área de la ampliación, y comprueba la regla.*
+
+**Lado**: $3 \cdot 2 = 6$ cm.
+
+**Área directa**: $6^2 = 36$ cm².
+
+**Comprobación con la regla**: $9 \cdot 2^2 = 9 \cdot 4 = 36$ cm². Coincide. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que si el lado se duplica, el área también se duplica. El área se
+multiplica por $k^2$: al **duplicar** el lado ($k=2$), el área se
+**cuadruplica** ($2^2=4$), no se duplica.
+:::
+
+### Ejercicios
+
+1. ● Un cuadrado de lado 4 cm se amplía con razón $k=3$. Halla el lado y el área de la ampliación, y comprueba que el área se multiplicó por $k^2$.
+2. ● Una figura tiene área 20 cm². Se reduce con razón $k=0{,}5$. Halla el área de la reducción.
+3. ●● Un cubo de arista 2 cm tiene volumen 8 cm³. Se amplía con razón $k=3$. Halla la arista y el volumen de la ampliación, y comprueba el factor $k^3$.
+4. ●●● Dos maquetas de un mismo edificio están en razón de semejanza 1:50. La maqueta pequeña tiene una base de 40 cm². Halla la base real del edificio, en m².
+
+## 4. El teorema de Pitágoras
+
+En todo triángulo rectángulo se cumple esta relación entre sus tres lados: si
+elevas al cuadrado la **hipotenusa** (el lado opuesto al ángulo recto, el
+mayor de los tres), obtienes lo mismo que sumando los cuadrados de los dos
+**catetos** (los lados que forman ese ángulo recto):
+
+$$c^2 = a^2 + b^2$$
+
+### Ejemplo resuelto
+
+*Un triángulo rectángulo tiene catetos de 6 y 8 cm. Halla la hipotenusa.*
+
+$$c = \sqrt{6^2+8^2} = \sqrt{36+64} = \sqrt{100} = 10 \ \text{cm}$$
+
+Y si lo que falta es un cateto, se despeja igual, restando en vez de sumar:
+
+$$a = \sqrt{c^2-b^2}$$
+
+*Si la hipotenusa mide 13 y un cateto mide 5, halla el otro cateto.*
+
+$$a = \sqrt{13^2-5^2} = \sqrt{169-25} = \sqrt{144} = 12$$
+
+::: {.callout-note title="Vocabulario"}
+- **Hipotenusa**: el lado opuesto al ángulo recto; siempre el más largo.
+- **Cateto**: cada uno de los dos lados que forman el ángulo recto.
+:::
+
+### Ejercicios
+
+1. ● Halla la hipotenusa de un triángulo rectángulo con catetos 9 y 12.
+2. ● Halla la hipotenusa de un triángulo rectángulo con catetos 8 y 15.
+3. ●● Halla el cateto que falta si la hipotenusa mide 25 y un cateto mide 7.
+4. ●● Una escalera de 5 m se apoya en una pared, con el pie a 3 m de la base. ¿A qué altura llega?
+5. ●●● Un rectángulo mide 6 cm de base y 8 cm de altura. Calcula la longitud de su diagonal.
+
+### Ejemplo a medias
+
+*Un triángulo rectángulo tiene catetos 5 y 12 cm. Halla la hipotenusa.*
+
+$$c = \sqrt{5^2+\underline{\phantom{12}}^2} = \sqrt{25+\underline{\phantom{144}}}
+= \sqrt{\underline{\phantom{169}}} = \underline{\phantom{13}}$$
+
+## 5. Clasificar triángulos con Pitágoras
+
+Con los lados ordenados de menor a mayor ($a \le b \le c$), el cuadrado del
+lado mayor decide el tipo de triángulo:
+
+| Comparación | Tipo de triángulo |
+|---|---|
+| $c^2 = a^2+b^2$ | **Rectángulo** |
+| $c^2 < a^2+b^2$ | **Acutángulo** |
+| $c^2 > a^2+b^2$ | **Obtusángulo** |
+
+### Ejemplo resuelto
+
+*Clasifica el triángulo de lados 5, 6 y 7 cm.*
+
+El lado mayor es $c=7$: $c^2=49$. Los otros dos: $a^2+b^2 = 25+36=61$.
+
+Como $49 < 61$, es un triángulo **acutángulo**.
+
+### Ejercicios
+
+1. ● Clasifica el triángulo de lados 9, 12 y 15.
+2. ● Clasifica el triángulo de lados 4, 4 y 5.
+3. ●● Clasifica el triángulo de lados 3, 4 y 6.
+4. ●● Clasifica el triángulo de lados 7, 24 y 25.
+5. ●●● Explica, usando el teorema de Pitágoras «al revés», cómo comprobarías con solo una cinta métrica si la esquina de una habitación es realmente un ángulo recto.
+
+## Resumen visual
+
+**Semejanza**
+
+$$k = \frac{\text{lado grande}}{\text{lado pequeño (correspondiente)}}$$
+
+Tales: una paralela a un lado de un triángulo crea un triángulo semejante.
+
+**Longitudes, áreas y volúmenes**
+
+$$\text{longitud} \times k \qquad \text{área} \times k^2 \qquad \text{volumen} \times k^3$$
+
+**Pitágoras**
+
+$$c^2 = a^2+b^2 \qquad (c = \text{hipotenusa})$$
+
+| $c^2 = a^2+b^2$ | Rectángulo |
+|---|---|
+| $c^2 < a^2+b^2$ | Acutángulo |
+| $c^2 > a^2+b^2$ | Obtusángulo |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Dos figuras semejantes tienen los mismos ángulos y lados proporcionales; esa constante es $k$.
+2. El teorema de Tales dice que una paralela a un lado de un triángulo crea un triángulo semejante al original.
+3. Al cambiar la razón de semejanza $k$, las longitudes se multiplican por $k$, las áreas por $k^2$ y los volúmenes por $k^3$.
+4. El teorema de Pitágoras relaciona hipotenusa y catetos: $c^2=a^2+b^2$.
+5. Comparando $c^2$ con $a^2+b^2$ se clasifica cualquier triángulo sin transportador.
+:::
+
+## Autoevaluación
+
+1. Dos triángulos tienen lados 6, 9, 12 y 2, 3, 4. ¿Son semejantes? ¿Cuál es la razón?
+2. En un triángulo, $DE$ es paralelo a $BC$, con $AD=6$, $DB=4$ y $AC=20$. Halla $AE$.
+3. Un triángulo de área 15 cm² se amplía con razón $k=4$. Halla el área de la ampliación.
+4. Halla la hipotenusa de un triángulo rectángulo con catetos 5 y 12.
+5. Halla el cateto que falta si la hipotenusa mide 17 y un cateto mide 8.
+6. Clasifica el triángulo de lados 8, 15 y 17.
+7. Clasifica el triángulo de lados 5, 5 y 9.
+8. **Verdadero o falso, justificando:** «Si el lado de un cuadrado se triplica, su área se triplica».
+9. **Encuentra el error.** Un alumno, para ver si dos triángulos de lados (3,4,5) y (6,8,9) son semejantes, solo comprueba $\frac{6}{3}=2$ y $\frac{8}{4}=2$, y concluye que sí lo son. ¿Qué le falta comprobar? ¿Son semejantes?
+10. Un rectángulo mide 5 cm de base y 12 cm de altura. Calcula la longitud de su diagonal.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\frac{6}{2}=3$, $\frac{9}{3}=3$, $\frac{12}{4}=3$. **Sí**, razón $k=3$.
+
+2. $AB=6+4=10$. $\dfrac{6}{10}=\dfrac{AE}{20} \Rightarrow AE = \dfrac{6\cdot20}{10}=12$.
+
+3. $15 \cdot 4^2 = 15 \cdot 16 = 240$ cm².
+
+4. $\sqrt{5^2+12^2}=\sqrt{25+144}=\sqrt{169}=13$.
+
+5. $\sqrt{17^2-8^2}=\sqrt{289-64}=\sqrt{225}=15$.
+
+6. $c=17$: $17^2=289$; $8^2+15^2=64+225=289$. Coincide: **rectángulo**.
+
+7. $c=9$: $9^2=81$; $5^2+5^2=50$. Como $81>50$: **obtusángulo**.
+
+8. **Falso.** El área se multiplica por $k^2$: si el lado se triplica ($k=3$), el área se multiplica por $9$, no por 3.
+
+9. Le falta comprobar el tercer cociente: $\dfrac{9}{5}=1{,}8$, que no coincide con los otros dos ($2$). **No son semejantes**: para serlo, los **tres** cocientes deben coincidir.
+
+10. $\sqrt{5^2+12^2}=\sqrt{25+144}=\sqrt{169}=13$ cm.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular la razón de semejanza | | | |
+| Aplicar el teorema de Tales | | | |
+| Calcular áreas y volúmenes semejantes | | | |
+| Aplicar el teorema de Pitágoras | | | |
+| Clasificar triángulos por sus lados | | | |
+:::
+
+## Para ampliar
+
+- **GeoGebra Calculadora Gráfica** — Para construir un triángulo rectángulo y comprobar visualmente que las áreas de los cuadrados sobre los catetos suman el área del cuadrado sobre la hipotenusa. <https://www.geogebra.org/geometry>
+- **Semejanza y teorema de Tales — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

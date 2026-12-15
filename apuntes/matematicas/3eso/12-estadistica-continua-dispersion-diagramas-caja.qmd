@@ -1,0 +1,312 @@
+---
+title: "Estadística: variables continuas, dispersión y diagramas de caja"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 12
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Fases de un estudio estadístico con variables continuas: agrupación de
+  datos en intervalos y cálculo de la marca de clase. Cálculo de medidas de
+  centralización y dispersión con datos agrupados. Cuartiles y diagrama de
+  caja. Interpretación y comparación de conjuntos de datos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar los enunciados de problemas matemáticos con variedad de datos y preguntas encadenadas, organizando y estableciendo las relaciones entre los datos dados y aquellos que se deben obtener, categorizando y comprendiendo las diferentes preguntas formuladas y estableciendo una secuencia adecuada para la resolución completa del problema."
+    donde: "Apartados 1 y 2: agrupar datos continuos en intervalos y calcular la media y la desviación típica a partir de esa tabla es una secuencia de pasos encadenados, no un único cálculo."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana comunicando mensajes con contenido matemático con precisión y rigor creciente."
+    donde: "Apartado 3: los términos cuartil y rango intercuartílico aparecen cada vez más en informes y noticias, y usarlos con precisión es parte de este apartado."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+    donde: "Apartado 4: comparar dos diagramas de caja con la misma mediana pero distinta dispersión exige interpretar qué dice cada uno del grupo que representa, no solo leer los números."
+objetivos:
+  - "Agrupar datos de una variable continua en intervalos y calcular la marca de clase"
+  - "Calcular la media y la desviación típica de datos agrupados en intervalos"
+  - "Calcular los cuartiles de un conjunto de datos y construir un diagrama de caja"
+  - "Interpretar y comparar diagramas de caja detectando valores atípicos"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/12 estadistica 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de variables continuas, datos agrupados y diagramas de caja en 3º de ESO; se comprobó que la toma de datos, las tablas de frecuencias, los gráficos habituales (barras, sectores) y las medidas de centralización y dispersión con datos discretos ya se cubrieron en 2º de ESO (tema 11), por lo que este apunte se centra en el contenido genuinamente nuevo: la agrupación en intervalos con datos continuos, el cálculo de media y desviación típica agrupadas, los cuartiles y el diagrama de caja. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Agrupar datos de una variable continua en intervalos y calcular la marca de clase"
+    actividades: "Apartado 1 (Variables continuas e intervalos), ejemplo resuelto y ejercicios"
+    criterio: "1.1"
+  - objetivo: "Calcular la media y la desviación típica de datos agrupados en intervalos"
+    actividades: "Apartado 2 (Media y desviación típica de datos agrupados), ejemplo resuelto y ejercicios"
+    criterio: "1.1"
+  - objetivo: "Calcular los cuartiles de un conjunto de datos y construir un diagrama de caja"
+    actividades: "Apartado 3 (Cuartiles y diagrama de caja), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+  - objetivo: "Interpretar y comparar diagramas de caja detectando valores atípicos"
+    actividades: "Apartado 4 (Interpretar y comparar diagramas de caja), ejemplo resuelto y ejercicios"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de intervalos y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El mismo conjunto de datos de alturas se reutiliza en los apartados 1 y 2 para agrupar y luego calcular, evitando introducir un ejemplo nuevo en cada apartado."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | E · Estadística y probabilidad |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Tablas de frecuencias, media, mediana, moda, rango y desviación típica con datos sin agrupar (tema 11, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Agrupar** datos continuos en intervalos.
+2. **Calcular** la media y la desviación típica de datos agrupados.
+3. **Calcular** los cuartiles y construir un diagrama de caja.
+4. **Interpretar** y comparar diagramas de caja.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 11 (2º ESO): calcula la media de 4, 6, 8, 10, 12.
+2. Del tema 11 (2º ESO): calcula la mediana de 3, 5, 7, 9, 11.
+3. ¿Qué mide la desviación típica: el centro de los datos o su dispersión?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $(4+6+8+10+12):5 = 40:5 = 8$.
+2. La mediana es el valor central: **7**.
+3. La **dispersión**: cuánto se alejan los datos de la media.
+
+Este tema aplica esas mismas ideas —media, mediana, dispersión— a datos
+continuos agrupados en intervalos, y añade una herramienta nueva: el
+diagrama de caja.
+:::
+
+## Cuando hay demasiados valores distintos
+
+Si preguntas la edad a 20 compañeros, es fácil hacer una tabla con cada
+edad y su frecuencia. Pero si mides la altura exacta de 20 plantas, casi
+todas darán un número distinto: 14,3 cm, 14,7 cm, 15,1 cm... Agrupar valor
+a valor ya no sirve. La solución es agrupar los datos en **intervalos**, y
+es el punto de partida de este tema.
+
+## 1. Variables continuas e intervalos
+
+Una variable es **continua** cuando puede tomar cualquier valor dentro de
+un rango (una altura, un tiempo, un peso), a diferencia de una variable
+discreta, que solo toma valores aislados (un número de hermanos, una nota
+entera). Para trabajar con datos continuos, se agrupan en **intervalos** de
+la misma amplitud, y cada intervalo se representa por su **marca de
+clase**, el punto medio del intervalo.
+
+### Ejemplo resuelto
+
+*Las alturas (en cm) de 20 plantas se han agrupado en esta tabla. Calcula
+la marca de clase de cada intervalo.*
+
+| Intervalo | Marca de clase | Frecuencia ($f_i$) |
+|---|---|---|
+| $[140,150)$ | $(140+150):2=145$ | 3 |
+| $[150,160)$ | $(150+160):2=155$ | 6 |
+| $[160,170)$ | $(160+170):2=165$ | 7 |
+| $[170,180)$ | $(170+180):2=175$ | 4 |
+
+![Las barras van pegadas unas a otras, sin huecos, porque la variable que representan es continua.](figuras/histograma-variable-continua.svg){#fig-histograma fig-alt="Un histograma con la altura en centímetros en el eje horizontal, dividido en cuatro intervalos de la misma amplitud (10 cm): de 140 a 150, de 150 a 160, de 160 a 170 y de 170 a 180. El eje vertical mide la frecuencia, de 0 a 8. Sobre cada intervalo se levanta una barra cuya altura es su frecuencia, y las barras están pegadas unas a otras, sin ningún hueco. Las alturas de las barras son 3, 6, 7 y 4 plantas."}
+
+::: {.callout-note title="Vocabulario"}
+- **Intervalo**: rango de valores que se agrupan juntos, por ejemplo $[140,150)$ (incluye 140, no incluye 150).
+- **Marca de clase**: el punto medio de un intervalo, el valor que lo representa en los cálculos.
+:::
+
+### Ejercicios
+
+1. ● Calcula la marca de clase del intervalo $[20,30)$.
+2. ● Calcula la marca de clase del intervalo $[5,15)$.
+3. ●● Un intervalo tiene marca de clase 45 y amplitud 10. ¿Cuáles son sus extremos?
+4. ●●● Explica por qué agrupar datos continuos en intervalos hace perder algo de información respecto a tener todos los valores exactos, aunque facilite el cálculo.
+
+## 2. Media y desviación típica de datos agrupados
+
+Con datos agrupados, la media y la desviación típica se calculan usando la
+marca de clase $x_i$ de cada intervalo en lugar del dato exacto:
+
+$$\bar{x} = \frac{\sum x_i \cdot f_i}{N} \qquad\qquad \sigma = \sqrt{\frac{\sum f_i\cdot(x_i-\bar{x})^2}{N}}$$
+
+### Ejemplo resuelto
+
+*Calcula la media y la desviación típica de las alturas del apartado 1.*
+
+$$\sum x_i\cdot f_i = 145\cdot3+155\cdot6+165\cdot7+175\cdot4 = 435+930+1\,155+700 = 3\,220$$
+
+$$\bar{x} = \frac{3\,220}{20} = 161 \ \text{cm}$$
+
+Para la desviación típica, calculo $(x_i-\bar{x})^2\cdot f_i$ en cada intervalo:
+
+$$(145-161)^2\cdot3=768 \quad (155-161)^2\cdot6=216 \quad (165-161)^2\cdot7=112 \quad (175-161)^2\cdot4=784$$
+
+$$\sigma = \sqrt{\frac{768+216+112+784}{20}} = \sqrt{\frac{1\,880}{20}} = \sqrt{94} \approx 9{,}70 \ \text{cm}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar el extremo de un intervalo en vez de su marca de clase. Con el
+intervalo $[140,150)$, el valor que entra en el cálculo es 145 (el punto
+medio), no 140 ni 150.
+:::
+
+### Ejercicios
+
+1. ● Calcula la media de esta tabla: $[0,10)$ con $f=4$ (marca 5); $[10,20)$ con $f=6$ (marca 15).
+2. ● Con los datos del ejercicio 1, calcula la varianza y la desviación típica.
+3. ●● Calcula la media de esta tabla: $[0,10)$ con $f=2$ (marca 5); $[10,20)$ con $f=5$ (marca 15); $[20,30)$ con $f=3$ (marca 25).
+4. ●●● Con los datos del ejercicio 3, calcula la desviación típica.
+
+### Ejemplo a medias
+
+*Calcula la media de esta tabla: $[0,10)$ con $f=3$ (marca 5); $[10,20)$ con $f=7$ (marca 15).*
+
+$$\sum x_i\cdot f_i = 5\cdot3+15\cdot\underline{\phantom{7}} = 15+\underline{\phantom{105}} = \underline{\phantom{120}}$$
+
+$$\bar{x} = \frac{\underline{\phantom{120}}}{10} = \underline{\phantom{12}}$$
+
+## 3. Cuartiles y diagrama de caja
+
+Los **cuartiles** dividen los datos ordenados en cuatro partes iguales:
+$Q_1$ deja el 25% de los datos por debajo, $Q_2$ (la mediana) el 50%, y
+$Q_3$ el 75%. El **rango intercuartílico** ($RIC=Q_3-Q_1$) mide la
+dispersión del 50% central de los datos.
+
+El **diagrama de caja** representa: una caja desde $Q_1$ hasta $Q_3$, con
+una línea en la mediana, y unos "bigotes" que se extienden hasta el dato
+más alejado que no supere $Q_1-1{,}5\cdot RIC$ ni $Q_3+1{,}5\cdot RIC$. Los
+datos más allá de esos límites se marcan aparte como **valores atípicos**.
+
+### Ejemplo resuelto
+
+*Calcula los cuartiles y el rango intercuartílico de: 2, 3, 5, 6, 7, 8, 9,
+10, 12, 13, 20 (ya ordenados, 11 datos). ¿Hay algún valor atípico?*
+
+Mediana ($Q_2$, valor central de 11 datos): $8$.
+
+Mitad inferior (2, 3, 5, 6, 7): $Q_1=5$. Mitad superior (9, 10, 12, 13,
+20): $Q_3=12$.
+
+$$RIC = 12-5 = 7$$
+
+Límites: $Q_1-1{,}5\cdot RIC = 5-10{,}5=-5{,}5$; $Q_3+1{,}5\cdot RIC =
+12+10{,}5=22{,}5$. Como todos los datos están entre $-5{,}5$ y $22{,}5$,
+**no hay valores atípicos**.
+
+### Ejercicios
+
+1. ● Ordena y calcula la mediana de: 4, 8, 2, 9, 5, 7, 3.
+2. ● Con los datos del ejercicio 1, calcula $Q_1$ y $Q_3$.
+3. ●● Calcula el rango intercuartílico de: 10, 12, 13, 15, 16, 18, 19, 21, 22.
+4. ●●● Con los datos 1, 2, 3, 4, 5, 6, 7, 8, 50, calcula $Q_1$, $Q_3$ y el $RIC$, y decide si 50 es un valor atípico.
+
+## 4. Interpretar y comparar diagramas de caja
+
+Dos conjuntos de datos pueden tener la misma mediana y, sin embargo, muy
+distinta dispersión: eso es justo lo que revela comparar sus rangos
+intercuartílicos.
+
+### Ejemplo resuelto
+
+*Dos clases hacen el mismo examen. Clase A: $Q_1=5$, mediana $=6$,
+$Q_3=7$. Clase B: $Q_1=3$, mediana $=6$, $Q_3=9$. Compara su dispersión.*
+
+$$RIC_A = 7-5=2 \qquad\qquad RIC_B = 9-3=6$$
+
+Aunque ambas clases comparten la misma mediana (6), la clase B tiene un
+$RIC$ tres veces mayor: sus notas están mucho más repartidas, con
+alumnado tanto muy por debajo como muy por encima de la mediana, mientras
+que en la clase A las notas están más agrupadas en torno al 6.
+
+::: {.callout-tip title="Recuerda"}
+Dos grupos con la misma mediana no son necesariamente igual de
+homogéneos: hay que mirar también la anchura de la caja ($RIC$) para saber
+si los datos están agrupados o dispersos.
+:::
+
+### Ejercicios
+
+1. ● Dos grupos tienen la misma mediana pero distinto $RIC$. ¿Cuál tiene los datos más dispersos?
+2. ● En un diagrama de caja, ¿qué representa la línea central de la caja?
+3. ●● Un diagrama de caja tiene un punto marcado fuera de los bigotes. ¿Qué significa ese punto?
+4. ●●● Compara: Examen 1 ($Q_1=4$, mediana $=6$, $Q_3=8$) y Examen 2 ($Q_1=5$, mediana $=6$, $Q_3=7$). ¿En cuál el alumnado obtuvo resultados más homogéneos? Justifica con el $RIC$.
+
+## Resumen visual
+
+**Datos agrupados**: cada intervalo se representa por su marca de clase $x_i$.
+
+$$\bar{x} = \frac{\sum x_i f_i}{N} \qquad\qquad \sigma = \sqrt{\frac{\sum f_i(x_i-\bar{x})^2}{N}}$$
+
+**Cuartiles y diagrama de caja**
+
+$$RIC = Q_3-Q_1 \qquad \text{bigotes hasta } Q_1-1{,}5\cdot RIC \text{ y } Q_3+1{,}5\cdot RIC$$
+
+Fuera de esos límites: **valor atípico**.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una variable continua se agrupa en intervalos, representados por su marca de clase.
+2. La media y la desviación típica agrupadas se calculan igual que antes, pero usando la marca de clase.
+3. Los cuartiles dividen los datos ordenados en cuatro partes iguales; el $RIC=Q_3-Q_1$ mide la dispersión central.
+4. El diagrama de caja muestra la mediana, la caja entre $Q_1$ y $Q_3$, los bigotes y los valores atípicos.
+5. Dos conjuntos con la misma mediana pueden tener muy distinta dispersión: hay que comparar también el $RIC$.
+:::
+
+## Autoevaluación
+
+1. Calcula la marca de clase del intervalo $[30,40)$.
+2. Calcula la media de: $[0,10)$ con $f=5$ (marca 5); $[10,20)$ con $f=5$ (marca 15).
+3. Con los datos del ejercicio 2, calcula la desviación típica.
+4. Ordena y calcula la mediana de: 6, 2, 9, 4, 7.
+5. Con los datos del ejercicio 4, calcula $Q_1$ y $Q_3$.
+6. Calcula el $RIC$ de: 5, 8, 10, 12, 14, 16, 20.
+7. Dos grupos tienen mediana 7. Grupo X: $RIC=1$. Grupo Y: $RIC=5$. ¿Cuál es más homogéneo?
+8. **Verdadero o falso, justificando:** «Si dos conjuntos de datos tienen la misma mediana, tienen la misma dispersión».
+9. **Encuentra el error.** Un alumno, para calcular la media de datos agrupados, usa el extremo superior de cada intervalo en vez de la marca de clase. ¿Por qué es un error?
+10. Explica con tus palabras qué representa un valor marcado fuera de los bigotes en un diagrama de caja.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $(30+40):2=35$.
+
+2. $\bar{x}=\frac{5\cdot5+15\cdot5}{10}=\frac{25+75}{10}=10$.
+
+3. $(5-10)^2\cdot5=125$; $(15-10)^2\cdot5=125$; $\sigma=\sqrt{\frac{250}{10}}=\sqrt{25}=5$.
+
+4. Ordenados: 2, 4, 6, 7, 9. Mediana: **6**.
+
+5. Mitad inferior (2, 4): $Q_1=3$. Mitad superior (7, 9): $Q_3=8$.
+
+6. Ordenados ya. Mediana: 12. Mitad inferior (5, 8, 10): $Q_1=8$. Mitad superior (14, 16, 20): $Q_3=16$. $RIC=16-8=8$.
+
+7. El **grupo X** ($RIC=1$), con datos más agrupados en torno a la mediana.
+
+8. **Falso.** La mediana solo indica el centro; la dispersión depende del $RIC$ (o de la desviación típica), que puede ser muy distinto aunque la mediana coincida.
+
+9. Porque el extremo de un intervalo no representa a todos los datos que contiene: la marca de clase (el punto medio) es la mejor estimación de dónde se sitúan realmente los valores de ese intervalo.
+
+10. Representa un **valor atípico**: un dato que se aleja mucho del resto, más allá de $1{,}5$ veces el rango intercuartílico desde $Q_1$ o desde $Q_3$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Agrupar datos continuos en intervalos | | | |
+| Calcular media y desviación típica agrupadas | | | |
+| Calcular cuartiles y diagrama de caja | | | |
+| Interpretar y comparar diagramas de caja | | | |
+:::
+
+## Para ampliar
+
+- **Diagramas de caja — Proyecto Descartes (RED Descartes)** — Escenas interactivas para construir y comparar diagramas de caja. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora de Probabilidad y Estadística** — Para calcular cuartiles y representar diagramas de caja a partir de listas de datos. <https://www.geogebra.org/classic>

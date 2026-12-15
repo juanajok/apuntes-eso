@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — Los estados de la materia"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/02-estados-materia.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/02-estados-materia-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`02-estados-materia-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Tres estados, tres comportamientos
+
+1. ● ¿Qué estado tiene forma fija y volumen fijo a la vez?
+2. ● Pon dos ejemplos de líquidos que haya en tu cocina.
+3. ●● Explica por qué puedes verter miel de un bote a otro, pero no puedes hacer lo mismo con un terrón de azúcar sin romperlo.
+4. ●● Clasifica en sólido, líquido o gas: el vinagre, una tiza, el butano de un mechero.
+5. ●●● Un buzo aprieta bajo el agua una bolsa de plástico llena de aire y esta se reduce mucho de tamaño; si la bolsa estuviera llena de agua, no se reduciría apenas. ¿Qué propiedad de cada estado explica la diferencia?
+
+## 2. Por qué se comportan así: la teoría cinética
+
+6. ● ¿En qué estado están las partículas más juntas y más ordenadas?
+7. ● Describe con palabras cómo estarían las partículas de un charco de agua mientras se va congelando poco a poco.
+8. ●● El perfume que se pone una persona se nota por toda una habitación al poco rato. Explícalo con la teoría cinética.
+9. ●● Una barra de plastilina apenas se puede comprimir apretándola con la mano, aunque entre sus partículas haya algo de hueco. Explica por qué, comparándola con un gas.
+10. ●●● Si enfrías un gas lo suficiente, sus partículas se mueven cada vez más despacio y se acercan entre sí. ¿Qué esperarías que le ocurriera a su volumen? Razónalo con la teoría cinética.
+
+## 3. Los cambios de estado
+
+11. ● ¿Cómo se llama el paso de gas a líquido?
+12. ● ¿Qué cambio de estado ocurre cuando se forma vaho por dentro del cristal de un coche en invierno?
+13. ●● Nombra el cambio y di si hay que calentar o enfriar: mantequilla que se derrite en la sartén; vapor de una olla que moja el techo de la cocina; agua que se convierte en hielo en el congelador.
+14. ●● Una bola de naftalina para la ropa va reduciéndose de tamaño con el tiempo sin dejar ningún charco ni líquido. ¿Qué cambio de estado experimenta?
+15. ●●● En una cámara frigorífica muy fría, el vapor de agua del aire forma escarcha directamente sobre las paredes metálicas, sin pasar por gotas de agua líquida. ¿Cómo se llama ese cambio y por qué se salta un estado?
+
+## 4. Cada sustancia cambia a su temperatura
+
+16. ● ¿En qué estado está el aluminio a 25 ºC?
+17. ●● ¿Y el nitrógeno a −205 ºC? Justifícalo con los dos valores de la tabla.
+18. ●● Ordena de mayor a menor las temperaturas de ebullición de la tabla del apunte.
+19. ● ¿En qué estado está el agua a −10 ºC?
+20. ●●● Quieres conservar una muestra en estado líquido a −190 ºC. ¿Cuál de las sustancias de la tabla te serviría? ¿Por qué las demás no?
+
+## 5. La gráfica de calentamiento
+
+21. ● ¿Qué representa el eje horizontal de una gráfica de calentamiento?
+22. ●● ¿Qué les ocurre a las partículas durante un tramo horizontal de la gráfica, aunque el termómetro no suba?
+23. ●● Al calentar mercurio, ¿a qué temperatura aparecería su primer tramo horizontal, el de la fusión?
+24. ● Si en una gráfica de calentamiento un tramo es horizontal a 0 ºC, ¿qué sustancia es probable que se esté fundiendo?
+25. ●●● Describe cómo sería la gráfica de calentamiento del etanol desde −150 ºC hasta 100 ºC. ¿Cuántos tramos horizontales tendría y a qué temperaturas?
+
+## Reto final
+
+26. ●● Un alumno calienta hielo picado que está a −5 ºC hasta convertirlo en vapor. Ordena, sin dibujar la gráfica, las fases por las que pasará: sólido, tramo de fusión, líquido, tramo de ebullición, gas.
+27. ●● Explica con la teoría cinética por qué el nitrógeno, que según la tabla hierve a −196 ºC, es un gas a temperatura ambiente.
+28. ●●● Un trozo de hielo seco (dióxido de carbono sólido) puesto en un plato a temperatura ambiente desaparece poco a poco sin dejar ningún charco. Explica qué cambio de estado sufre y en qué se diferencia de lo que le pasaría a un cubito de hielo de agua en las mismas condiciones.

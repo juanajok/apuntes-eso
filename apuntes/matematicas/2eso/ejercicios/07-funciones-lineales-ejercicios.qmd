@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Funciones lineales"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/07-funciones-lineales.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/07-funciones-lineales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "5.1"
+    texto: "Continuar y consolidar el establecimiento de conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`07-funciones-lineales-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. La ecuación de una recta: $y = mx + n$
+
+1. ● En la recta $y=6x+2$, ¿cuáles son su pendiente y su ordenada en el origen?
+2. ● Identifica, en $y=-3x+9$, el coeficiente que hace de pendiente y el que hace de ordenada en el origen.
+3. ●● La recta $y=x+7$ tiene pendiente y ordenada en el origen: nómbralas.
+4. ●● ¿Qué valor toma la pendiente en una recta horizontal? Justifícalo pensando en cómo cambia $y$ cuando $x$ varía.
+5. ●●● Escribe la ecuación de una recta con pendiente 4 que pase por el origen de coordenadas.
+
+## 2. La pendiente: qué mide y cómo se calcula
+
+6. ● Los puntos $(0,3)$ y $(4,11)$ pertenecen a una misma recta: obtén su pendiente.
+7. ● Entre los puntos $(2,9)$ y $(5,3)$ hay una recta. ¿Cuál es su pendiente?
+8. ●● Los puntos $(3,6)$ y $(7,6)$ definen una recta. Obtén su pendiente y clasifica el tipo de función que representa.
+9. ●● Sin hacer ninguna cuenta, decide si la recta que une $(2,5)$ con $(6,1)$ tiene pendiente positiva, negativa o nula.
+10. ●●● Determina la pendiente de la recta que une $(-2,3)$ con $(1,-6)$.
+
+## 3. Representar una recta a partir de su ecuación
+
+11. ● De la recta $y=2x+3$, di cuánto valen $m$ y $n$, y propón dos puntos que pertenezcan a ella.
+12. ● Propón dos puntos cualesquiera de la recta $y=-4x+6$.
+13. ●● Elige dos puntos de la recta $y=5x-2$ y verifica, aplicando la fórmula del apartado 2, que el valor obtenido coincide con el coeficiente de $x$.
+14. ●● Construye una tabla de valores, tomando $x=0,1,2$, para la recta $y=-2x+5$.
+15. ●●● Sin dibujar nada, razona en qué cuadrante caería el punto de la recta $y=x-3$ cuya abscisa es 10.
+
+## 4. Obtener la ecuación de una recta
+
+16. ● Una recta pasa por $(0,6)$ y por $(3,15)$. Reconstruye su ecuación.
+17. ● Reconstruye la ecuación de la recta que contiene a $(2,3)$ y a $(3,5)$.
+18. ●● Los puntos $(1,8)$ y $(4,20)$ están en la misma recta. Obtén su ecuación completa.
+19. ●● Encuentra la ecuación de la recta determinada por los puntos $(-2,7)$ y $(2,-1)$.
+20. ●●● Una recta pasa por $(0,3)$ y por $(5,y)$, y su pendiente vale 2. Deduce el valor de $y$ que falta.
+
+## 5. Puntos de corte con los ejes
+
+21. ● ¿En qué puntos corta a los ejes la recta $y=4x-12$?
+22. ● Determina dónde corta a cada eje la recta $y=-3x+15$.
+23. ●● La recta $y=6x+18$ cruza ambos ejes en algún punto: localízalos.
+24. ●●● Se sabe que una recta corta al eje X en $(5,0)$ y al eje Y en $(0,-10)$. Reconstruye su ecuación.
+25. ●●● Razona por qué una recta con ordenada en el origen igual a 0 pasa siempre por el punto donde se cruzan los dos ejes.
+
+## Reto final
+
+26. ●●● Une lo aprendido en los apartados 2 y 4: a partir de los puntos $(1,4)$ y $(3,10)$, obtén primero la pendiente de la recta que los une y después su ecuación completa.
+27. ●●● Une lo aprendido en los apartados 1 y 5: nombra directamente la ordenada en el origen de $y=7x-14$ para saber dónde corta al eje Y, y después averigua dónde corta al eje X.
+28. ●●● Une lo aprendido en los apartados 4 y 5: a partir de los puntos $(2,1)$ y $(4,7)$, reconstruye la ecuación de la recta que definen y usa esa ecuación para localizar dónde cruza el eje X.

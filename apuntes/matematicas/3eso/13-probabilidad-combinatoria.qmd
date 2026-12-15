@@ -1,0 +1,315 @@
+---
+title: "Probabilidad y combinatoria"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 13
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Estrategias de recuento: aplicación de técnicas combinatorias sencillas
+  para el cálculo de probabilidades. Diagramas de árbol para experimentos
+  compuestos. Principio de conteo, variaciones, permutaciones y
+  combinaciones sin repetición.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartados 1 y 3: el diagrama de árbol y las fórmulas de variaciones y permutaciones son herramientas de cálculo distintas, y elegir la adecuada según el problema es parte de la tarea."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+    donde: "Apartado 2: el principio de conteo se descubre contando a mano en casos pequeños antes de generalizarlo como una multiplicación."
+  - codigo: "6.1"
+    texto: "Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación: inferir, medir, comunicar, clasificar y predecir."
+    donde: "Apartado 4: usar combinaciones para calcular la probabilidad de un sorteo o una elección real, sin importar el orden, conecta la combinatoria con situaciones cotidianas."
+objetivos:
+  - "Construir un diagrama de árbol para un experimento compuesto y calcular probabilidades multiplicando a lo largo de las ramas"
+  - "Aplicar el principio de conteo para contar el número de resultados posibles de una secuencia de experiencias"
+  - "Calcular variaciones y permutaciones sin repetición de un conjunto de elementos"
+  - "Calcular combinaciones sin repetición y aplicarlas al cálculo de probabilidades mediante la regla de Laplace"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/12 estadistica 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la probabilidad en 3º de ESO. Los conceptos básicos (espacio muestral, sucesos, regla de Laplace) y la frecuencia relativa ya se cubrieron en 2º de ESO (tema 12); esta fuente sí incluye los diagramas de árbol para experimentos compuestos con reposición, retomados aquí en el apartado 1, pero no incluye en ningún apartado la combinatoria (principio de conteo, variaciones, permutaciones o combinaciones), por lo que los apartados 2 a 4 son contenido añadido de elaboración propia para cubrir el saber básico A.1 del decreto, ausente de esta fuente."
+trazabilidad:
+  - objetivo: "Construir un diagrama de árbol para un experimento compuesto y calcular probabilidades multiplicando a lo largo de las ramas"
+    actividades: "Apartado 1 (Diagramas de árbol), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Aplicar el principio de conteo para contar el número de resultados posibles de una secuencia de experiencias"
+    actividades: "Apartado 2 (El principio de conteo), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Calcular variaciones y permutaciones sin repetición de un conjunto de elementos"
+    actividades: "Apartado 3 (Variaciones y permutaciones), ejemplo resuelto y ejercicios"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular combinaciones sin repetición y aplicarlas al cálculo de probabilidades mediante la regla de Laplace"
+    actividades: "Apartado 4 (Combinaciones y probabilidad), ejemplo resuelto y ejercicios"
+    criterio: "6.1"
+dua:
+  representacion: "La información va por más de un canal: texto, diagramas de árbol y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 4 retoma la misma bolsa de bolas numeradas para dos preguntas distintas (pares, y una par y una impar), reduciendo la carga de tener que asimilar un contexto nuevo en cada pregunta."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | E · Estadística y probabilidad |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Espacio muestral, sucesos y regla de Laplace (tema 12, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Construir** un diagrama de árbol y calcular probabilidades con él.
+2. **Aplicar** el principio de conteo.
+3. **Calcular** variaciones y permutaciones.
+4. **Calcular** combinaciones y aplicarlas a la probabilidad.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 12 (2º ESO): en una bolsa con 3 bolas rojas y 2 azules, calcula $P(\text{roja})$ con la regla de Laplace.
+2. Del tema 12 (2º ESO): ¿qué nombre recibe el conjunto de todos los resultados posibles de un experimento aleatorio?
+3. Calcula $5! = 5\cdot4\cdot3\cdot2\cdot1$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $P(\text{roja})=\frac{3}{5}$.
+2. El **espacio muestral**.
+3. $5!=120$.
+
+Este tema no repite la regla de Laplace del curso pasado: añade formas más
+rápidas de contar los casos posibles y favorables cuando son demasiados
+para enumerarlos uno a uno.
+:::
+
+## Demasiados casos para contarlos a mano
+
+Calcular la probabilidad de que salga cara al lanzar una moneda es fácil:
+hay 2 casos, 1 favorable. Pero, ¿y calcular de cuántas formas distintas
+pueden llegar a la meta los primeros tres corredores de una carrera de 20?
+Contar uno a uno sería eterno. Este tema aprende a contar sin tener que
+enumerar, y a organizar experimentos con varias fases mediante un dibujo:
+el diagrama de árbol.
+
+## 1. Diagramas de árbol
+
+Un **diagrama de árbol** representa cada fase de un experimento compuesto
+mediante ramas, con la probabilidad de cada rama escrita sobre ella. La
+probabilidad de un camino completo (una fase seguida de otra) es el
+**producto** de las probabilidades de sus ramas.
+
+### Ejemplo resuelto
+
+*Una bolsa tiene 3 bolas rojas y 2 azules. Se saca una bola, se devuelve a
+la bolsa, y se saca otra. Calcula la probabilidad de que las dos bolas
+extraídas no sean del mismo color.*
+
+$$P(\text{roja})=\frac{3}{5} \qquad\qquad P(\text{azul})=\frac{2}{5}$$
+
+Como se devuelve la bola, las probabilidades son las mismas en la segunda
+extracción. Los caminos con una bola de cada color son "roja luego azul" y
+"azul luego roja":
+
+$$P(\text{roja, azul}) = \frac{3}{5}\cdot\frac{2}{5} = \frac{6}{25} \qquad\qquad
+P(\text{azul, roja}) = \frac{2}{5}\cdot\frac{3}{5} = \frac{6}{25}$$
+
+$$P(\text{distinto color}) = \frac{6}{25}+\frac{6}{25} = \frac{12}{25}$$
+
+::: {.callout-tip title="Recuerda"}
+Dentro de cada camino del árbol, las probabilidades se **multiplican**;
+entre caminos distintos que responden a la misma pregunta, se **suman**.
+:::
+
+### Ejercicios
+
+1. ● Una bolsa tiene 4 bolas verdes y 1 amarilla. Se saca una bola, se devuelve, y se saca otra. Calcula $P(\text{verde, verde})$.
+2. ● Con los mismos datos, calcula $P(\text{amarilla, amarilla})$.
+3. ●● Con los mismos datos, calcula la probabilidad de que las dos bolas extraídas sean de colores distintos.
+4. ●●● Se lanza una moneda dos veces seguidas. Dibuja el diagrama de árbol y calcula la probabilidad de obtener al menos una cara.
+
+## 2. El principio de conteo
+
+Si una primera experiencia se puede realizar de $m$ formas distintas, y
+para cada una de ellas una segunda experiencia se puede realizar de $n$
+formas, el número total de resultados combinados es $m\cdot n$. Esta regla
+se extiende a tres o más experiencias multiplicando todas sus formas.
+
+### Ejemplo resuelto
+
+*Una heladería ofrece 4 sabores y 3 tipos de cucurucho. ¿Cuántos helados
+distintos (un sabor y un cucurucho) se pueden pedir? Si además hay 2
+toppings a elegir, ¿cuántas combinaciones totales hay?*
+
+$$4 \cdot 3 = 12 \ \text{helados distintos (sabor y cucurucho)}$$
+
+$$4 \cdot 3 \cdot 2 = 24 \ \text{combinaciones totales (sabor, cucurucho y topping)}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar en vez de multiplicar. Con 4 sabores y 3 cucuruchos no hay $4+3=7$
+combinaciones, sino $4\cdot3=12$: por cada sabor hay 3 cucuruchos
+posibles, no uno.
+:::
+
+### Ejercicios
+
+1. ● Un menú tiene 3 primeros platos y 2 segundos. ¿Cuántos menús distintos (un primero y un segundo) se pueden formar?
+2. ● Una matrícula de bicicleta tiene 2 letras (de un alfabeto de 26) seguidas de 3 cifras (0 a 9), pudiendo repetirse letras y cifras. ¿Cuántas matrículas distintas hay?
+3. ●● Se lanza un dado y después una moneda. ¿Cuántos resultados combinados hay en total?
+4. ●●● Tienes 3 camisetas, 2 pantalones y 2 pares de zapatos. ¿Cuántos conjuntos distintos puedes formar combinando una prenda de cada tipo?
+
+## 3. Variaciones y permutaciones
+
+Cuando se eligen $k$ elementos de un total de $n$, **importa el orden** y
+no se repiten, se llaman **variaciones**:
+
+$$V_{n,k} = n\cdot(n-1)\cdot(n-2)\cdots(n-k+1)$$
+
+Cuando se ordenan **todos** los $n$ elementos ($k=n$), se llaman
+**permutaciones**: $P_n = n!$
+
+![En el segundo nivel del árbol ya no caben todas las letras: la elegida en el primer nivel deja de estar disponible.](figuras/arbol-combinatoria.svg){#fig-arbol-variaciones fig-alt="Un diagrama de árbol que cuenta las formas de elegir dos elementos, con orden, de un conjunto de tres letras A, B y C, sin repetir. Desde el inicio salen tres ramas, una por cada letra posible en primer lugar. Desde cada una de esas ramas salen solo dos ramas más, las dos letras que quedan disponibles para el segundo lugar, porque la letra ya elegida no puede repetirse: desde A salen ramas hacia B y C; desde B, hacia A y C; desde C, hacia A y B. Los seis caminos completos terminan en las parejas ordenadas (A,B), (A,C), (B,A), (B,C), (C,A) y (C,B), es decir, V₃,₂ = 3 × 2 = 6."}
+
+### Ejemplo resuelto
+
+*¿De cuántas formas se pueden ordenar 4 libros distintos en una
+estantería? ¿De cuántas formas se puede formar un podio (oro, plata,
+bronce) entre 6 corredores?*
+
+$$P_4 = 4! = 4\cdot3\cdot2\cdot1 = 24$$
+
+$$V_{6,3} = 6\cdot5\cdot4 = 120$$
+
+::: {.callout-note title="Vocabulario"}
+- **Variación**: elegir y ordenar $k$ elementos de $n$, sin repetir.
+- **Permutación**: ordenar los $n$ elementos completos.
+:::
+
+### Ejercicios
+
+1. ● Calcula de cuántas formas se pueden ordenar 5 amigos en una fila.
+2. ● Calcula $V_{5,2}$ (de cuántas formas se puede elegir un primer y un segundo premio entre 5 participantes).
+3. ●● En una carrera de 8 corredores, ¿de cuántas formas distintas se puede formar el podio (1º, 2º y 3º)?
+4. ●●● ¿De cuántas formas se pueden colocar, sin repetir ninguna, las tres letras de la palabra "SOL"?
+
+### Ejemplo a medias
+
+*Calcula $V_{7,2}$ (elegir y ordenar 2 elementos de un total de 7).*
+
+$$V_{7,2} = 7\cdot\underline{\phantom{6}} = \underline{\phantom{42}}$$
+
+## 4. Combinaciones y probabilidad
+
+Cuando se eligen $k$ elementos de un total de $n$ y **no importa el
+orden**, se llaman **combinaciones**:
+
+$$C_{n,k} = \binom{n}{k} = \frac{n!}{k!\cdot(n-k)!}$$
+
+Las combinaciones permiten calcular, con la regla de Laplace, la
+probabilidad de sucesos en los que se eligen varios elementos a la vez.
+
+### Ejemplo resuelto
+
+*Una bolsa tiene 6 bolas numeradas del 1 al 6: 3 son pares (2, 4, 6) y 3
+son impares (1, 3, 5). Se sacan 2 bolas a la vez, sin reemplazo. Calcula la
+probabilidad de que las dos sean pares.*
+
+Casos posibles (elegir 2 de las 6, sin importar el orden):
+
+$$C_{6,2} = \frac{6!}{2!\cdot4!} = \frac{6\cdot5}{2\cdot1} = 15$$
+
+Casos favorables (elegir 2 de las 3 pares):
+
+$$C_{3,2} = \frac{3!}{2!\cdot1!} = 3$$
+
+$$P(\text{las dos pares}) = \frac{3}{15} = \frac{1}{5}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar variaciones ($V_{n,k}$) en vez de combinaciones ($C_{n,k}$) cuando el
+orden no importa. Elegir "las bolas 2 y 4" es el mismo suceso que elegir
+"las bolas 4 y 2": contarlo dos veces duplicaría los casos favorables y
+posibles, aunque el cociente final coincidiría; lo importante es ser
+consistente y usar el mismo criterio en el numerador y el denominador.
+:::
+
+### Ejercicios
+
+1. ● Calcula $C_{6,2}$ (de cuántas formas se pueden elegir 2 elementos de un conjunto de 6, sin importar el orden).
+2. ● En un grupo de 6 amigos, ¿de cuántas formas se pueden elegir 2 para ir de recados, sin importar el orden?
+3. ●● Con la bolsa del ejemplo resuelto (3 pares, 3 impares), calcula la probabilidad de que, al sacar 2 bolas a la vez, salgan las dos impares.
+4. ●●● Con la misma bolsa, calcula la probabilidad de que, al sacar 2 bolas a la vez, salga exactamente una par y una impar.
+
+## Resumen visual
+
+**Diagrama de árbol**: multiplicar dentro de un camino, sumar entre caminos distintos.
+
+**Principio de conteo**: $m\cdot n$ formas al combinar dos experiencias de $m$ y $n$ formas.
+
+**Variaciones** (importa el orden): $V_{n,k}=n(n-1)\cdots(n-k+1)$. **Permutaciones**: $P_n=n!$
+
+**Combinaciones** (no importa el orden): $C_{n,k}=\dfrac{n!}{k!(n-k)!}$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En un diagrama de árbol, las probabilidades se multiplican dentro de un camino y se suman entre caminos distintos.
+2. El principio de conteo multiplica el número de formas de cada fase de una secuencia de experiencias.
+3. Las variaciones cuentan ordenaciones parciales cuando el orden importa; las permutaciones, cuando se ordenan todos los elementos.
+4. Las combinaciones cuentan selecciones cuando el orden no importa.
+5. Combinado con la regla de Laplace, contar con variaciones, permutaciones o combinaciones permite calcular probabilidades sin enumerar todos los casos.
+:::
+
+## Autoevaluación
+
+1. Una bolsa tiene 2 bolas rojas y 3 azules. Se saca una, se devuelve, y se saca otra. Calcula $P(\text{roja, roja})$.
+2. Con los datos del ejercicio 1, calcula la probabilidad de que las dos bolas extraídas sean de distinto color.
+3. Un restaurante tiene 2 entrantes y 4 postres. ¿Cuántos menús (entrante y postre) se pueden formar?
+4. Calcula de cuántas formas se pueden ordenar 6 amigos en una fila.
+5. Calcula $V_{6,2}$.
+6. Calcula $C_{6,2}$.
+7. En una bolsa con 6 bolas numeradas (3 pares y 3 impares), se sacan 2 a la vez. Calcula la probabilidad de que las dos sean impares.
+8. **Verdadero o falso, justificando:** «Al elegir 2 personas de un grupo de 5 para dos cargos distintos (presidente y secretario), el orden no importa».
+9. **Encuentra el error.** Un alumno calcula el número de menús de un restaurante con 3 entrantes y 2 postres sumando $3+2=5$. ¿Dónde falla?
+10. Explica con tus palabras la diferencia entre una variación y una combinación.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $P(\text{roja})=\frac{2}{5}$; $P(\text{roja, roja})=\frac{2}{5}\cdot\frac{2}{5}=\frac{4}{25}$.
+
+2. $P(\text{roja, azul})=\frac{2}{5}\cdot\frac{3}{5}=\frac{6}{25}$; $P(\text{azul, roja})=\frac{3}{5}\cdot\frac{2}{5}=\frac{6}{25}$; total $=\frac{12}{25}$.
+
+3. $2\cdot4=8$ menús.
+
+4. $6!=720$.
+
+5. $V_{6,2}=6\cdot5=30$.
+
+6. $C_{6,2}=\frac{6\cdot5}{2\cdot1}=15$.
+
+7. $C_{3,2}=3$ favorables de $C_{6,2}=15$ posibles: $P=\frac{3}{15}=\frac{1}{5}$.
+
+8. **Falso.** Presidente y secretario son cargos distintos, así que el orden sí importa: es una variación, no una combinación.
+
+9. Ha sumado en vez de multiplicar. Por cada uno de los 3 entrantes hay 2 postres posibles, así que el total es $3\cdot2=6$ menús, no 5.
+
+10. En una variación importa el orden en que se eligen los elementos (elegir A y luego B es distinto de elegir B y luego A); en una combinación no importa el orden, y ambas elecciones cuentan como el mismo caso.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Construir un diagrama de árbol | | | |
+| Aplicar el principio de conteo | | | |
+| Calcular variaciones y permutaciones | | | |
+| Calcular combinaciones y aplicarlas a la probabilidad | | | |
+:::
+
+## Para ampliar
+
+- **Combinatoria y probabilidad — Proyecto Descartes (RED Descartes)** — Escenas interactivas con diagramas de árbol y contadores de combinatoria. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora de Probabilidad** — Para comprobar variaciones, permutaciones y combinaciones con números grandes. <https://www.geogebra.org/classic>

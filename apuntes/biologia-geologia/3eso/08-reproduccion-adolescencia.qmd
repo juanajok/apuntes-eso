@@ -1,0 +1,502 @@
+---
+title: "La reproducción humana y la adolescencia"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 8
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Cuerpo humano"
+saberes_basicos: >
+  Anatomía y fisiología básicas del aparato reproductor. Cambios físicos,
+  psíquicos y emocionales en la adolescencia. Relación entre los principales
+  sistemas y aparatos del organismo implicados en la función de reproducción.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 4: leer el esquema del ciclo ovárico como una gráfica de dos hormonas en el tiempo, y deducir de él en qué fase ocurre cada cosa."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartado 5: los cambios de la adolescencia se explican por lo que hacen las hormonas y por cómo madura el cerebro, y de ahí salen los hábitos que ayudan."
+objetivos:
+  - "Nombrar los órganos de los aparatos reproductores y su función"
+  - "Describir el ciclo ovárico y situar en él la ovulación"
+  - "Explicar el proceso desde la fecundación hasta el parto"
+  - "Relacionar los cambios de la pubertad con las hormonas responsables"
+  - "Distinguir los cambios físicos de los psíquicos y emocionales de la adolescencia"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque de reproducción en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/sinfonia_hormonal"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque hormonal y del tipo de actividades propuestas. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Nombrar los órganos de los aparatos reproductores y su función"
+    actividades: "Apartado 2 (Los aparatos reproductores), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Describir el ciclo ovárico y situar en él la ovulación"
+    actividades: "Apartado 4 (El ciclo ovárico y menstrual), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar el proceso desde la fecundación hasta el parto"
+    actividades: "Apartado 5 (De la fecundación al parto), ejercicios de esa sección"
+    criterio: "5.3"
+  - objetivo: "Relacionar los cambios de la pubertad con las hormonas responsables"
+    actividades: "Apartado 3 (Las hormonas sexuales), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir los cambios físicos de los psíquicos y emocionales de la adolescencia"
+    actividades: "Apartado 6 (La adolescencia), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Por qué no eres idéntico a nadie\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Cuerpo humano |
+| **Sesiones** | 6 |
+| **Se da por sabido** | El sistema endocrino y las hormonas (tema 7); la célula (1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+::: {.callout-note title="Sobre este tema"}
+Este tema trata de anatomía, fisiología y de los cambios de la adolescencia. Es
+contenido de biología, y las preguntas que surjan son preguntas legítimas.
+
+Lo relativo a sexualidad, prevención y responsabilidad se trata en el **tema 11**.
+
+Si algo de lo que aparece aquí te preocupa por ti o por alguien, puedes hablarlo
+con tu familia, con el departamento de orientación o con tu médico o médica.
+:::
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Nombrar** los órganos reproductores y su función.
+2. **Describir** el ciclo ovárico y situar la ovulación.
+3. **Explicar** el proceso desde la fecundación hasta el parto.
+4. **Relacionar** los cambios de la pubertad con sus hormonas.
+5. **Distinguir** los cambios físicos de los psíquicos y emocionales.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7: ¿por dónde viajan las hormonas y quién las fabrica?
+2. Del tema 7: ¿qué glándula dirige a las demás?
+3. De 1º ESO: ¿qué es la reproducción sexual y en qué se diferencia de la asexual?
+4. ¿Cuántos cromosomas tiene una célula humana normal?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Viajan por la **sangre** y las fabrican las glándulas endocrinas.
+2. La **hipófisis**.
+3. En la sexual intervienen dos progenitores y la descendencia es variada; en la
+   asexual, uno solo, y los descendientes son idénticos.
+4. **46**, en 23 parejas. Los gametos tienen la mitad, y en el apartado 1 verás
+   por qué tiene que ser así.
+:::
+
+## Por qué no eres idéntico a nadie
+
+Tienes 46 cromosomas: 23 los aportó un progenitor y 23 el otro.
+
+Si esos 23 se repartieran siempre igual, todos los hermanos de una familia serían
+idénticos. Y no lo son —salvo los gemelos univitelinos, que vienen de la misma
+célula—.
+
+La razón es que **cada gameto que se forma lleva una combinación distinta**. De
+las 23 parejas, en cada gameto va uno de cada pareja, y cuál va es cuestión de
+azar. Solo con eso salen más de ocho millones de combinaciones posibles, y aún
+hay más mecanismos que aumentan la variedad.
+
+**Ese azar es la razón de que la reproducción sexual exista**, y de que dos
+hermanos se parezcan sin ser iguales.
+
+## 1. Los gametos y para qué sirve la mitad
+
+La reproducción humana es **sexual**: intervienen dos progenitores y cada uno
+aporta un **gameto**.
+
+| | Gameto masculino | Gameto femenino |
+|---|---|---|
+| **Nombre** | Espermatozoide | Óvulo |
+| **Tamaño** | Muy pequeño | Mucho mayor; es una de las células más grandes del cuerpo |
+| **Movilidad** | Se desplaza con un flagelo | No se desplaza por sí mismo |
+| **Cuántos** | Millones, de forma continua | Uno cada ciclo, aproximadamente |
+| **Cuándo se producen** | Desde la pubertad y durante décadas | Ya están todos desde antes de nacer; maduran uno a uno |
+
+Los dos tienen **23 cromosomas**, la mitad que el resto de células. Y esa mitad no
+es un capricho: si cada gameto tuviera 46, al unirse saldrían 92, y en la
+generación siguiente 184. En pocas generaciones el número sería absurdo.
+
+Al aportar 23 cada uno, la célula resultante —el **cigoto**— tiene otra vez 46. El
+número se mantiene generación tras generación.
+
+::: {.callout-note title="Vocabulario"}
+- **Gameto**: célula reproductora, con la mitad de cromosomas.
+- **Cigoto**: célula que resulta de la unión de los dos gametos.
+- **Fecundación**: unión del espermatozoide y el óvulo.
+- **Gónadas**: órganos que producen los gametos y las hormonas sexuales.
+:::
+
+### Ejercicios
+
+1. ● ¿Cómo se llaman los gametos masculino y femenino?
+2. ● ¿Cuántos cromosomas tiene un gameto? ¿Y un cigoto?
+3. ●● Explica por qué los gametos deben tener la mitad de cromosomas.
+4. ●●● ¿Por qué dos hermanos no son idénticos si tienen los mismos progenitores?
+
+## 2. Los aparatos reproductores
+
+### 2.1 Aparato reproductor masculino
+
+| Órgano | Función |
+|---|---|
+| **Testículos** | Gónadas: producen espermatozoides y **testosterona** |
+| **Epidídimo** | Los espermatozoides terminan de madurar y se almacenan |
+| **Conducto deferente** | Los transporta |
+| **Vesículas seminales y próstata** | Producen el líquido que los nutre y transporta |
+| **Uretra** | Conducto de salida, compartido con el aparato excretor |
+| **Pene** | Órgano copulador |
+
+Los testículos están **fuera** de la cavidad abdominal, y eso tiene explicación
+fisiológica: la producción de espermatozoides necesita una temperatura algo menor
+que la del interior del cuerpo.
+
+### 2.2 Aparato reproductor femenino
+
+| Órgano | Función |
+|---|---|
+| **Ovarios** | Gónadas: maduran los óvulos y producen **estrógenos y progesterona** |
+| **Trompas uterinas** | Recogen el óvulo; **aquí ocurre la fecundación** |
+| **Útero** | Órgano musculoso donde se desarrolla el embrión; su capa interna es el **endometrio** |
+| **Vagina** | Conducto que comunica el útero con el exterior |
+| **Vulva** | Conjunto de los genitales externos |
+
+Dos detalles que se preguntan mucho:
+
+- La **fecundación no ocurre en el útero**, sino en la trompa. Lo que llega al
+  útero ya es un embrión de varios días.
+- En la mujer las vías urinaria y reproductora están **separadas**; en el hombre
+  comparten la uretra.
+
+### Ejercicios
+
+1. ● ¿Qué órganos son las gónadas en cada caso?
+2. ● ¿Dónde ocurre la fecundación?
+3. ●● ¿Por qué los testículos están fuera de la cavidad abdominal?
+4. ●● ¿Qué es el endometrio y para qué sirve?
+5. ●●● ¿Qué ventaja e inconveniente tiene que la uretra sea compartida?
+
+## 3. Las hormonas sexuales
+
+Las gónadas no solo producen gametos: también fabrican las hormonas que dirigen
+todo el proceso.
+
+| Hormona | La produce | Qué provoca |
+|---|---|---|
+| **Testosterona** | Testículos | Producción de espermatozoides y caracteres sexuales secundarios masculinos |
+| **Estrógenos** | Ovarios | Maduración del óvulo y caracteres sexuales secundarios femeninos |
+| **Progesterona** | Ovarios | Prepara y mantiene el endometrio |
+
+Y por encima de todas está la **hipófisis**, que como viste en el tema 7 dirige a
+las demás glándulas: es ella quien da la orden de que empiece todo el proceso en
+la pubertad.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que la testosterona es «la hormona masculina» y los estrógenos «la
+femenina», como si cada persona tuviera solo una.
+
+**Todas las personas producen las dos**, en proporciones distintas. Los ovarios
+producen algo de testosterona y los testículos algo de estrógenos, y ambos son
+necesarios en los dos casos: los estrógenos, por ejemplo, intervienen en la salud
+ósea de todo el mundo.
+
+Lo que cambia son las cantidades, no la presencia.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué hormona produce el testículo? ¿Y el ovario?
+2. ● ¿Qué glándula dirige a las gónadas?
+3. ●● ¿Es cierto que solo los hombres producen testosterona? Justifícalo.
+4. ●●● ¿Por qué tiene sentido que la misma glándula produzca los gametos y las hormonas?
+
+## 4. El ciclo ovárico y menstrual
+
+Es un ciclo de unos **28 días de media**, aunque varía bastante de una persona a
+otra y de un mes a otro. Se cuenta desde el primer día de la menstruación.
+
+| Días (aprox.) | Fase | Qué ocurre |
+|---|---|---|
+| 1 - 5 | **Menstruación** | Se desprende el endometrio; hay sangrado |
+| 5 - 13 | **Fase folicular** | Madura un óvulo; los estrógenos hacen crecer el endometrio |
+| **~14** | **Ovulación** | El óvulo sale del ovario y entra en la trompa |
+| 15 - 28 | **Fase lútea** | La progesterona mantiene el endometrio preparado |
+
+A partir de ahí hay dos finales posibles:
+
+- **Si hay fecundación**: el embrión se implanta en el endometrio y el ciclo se
+  detiene. No hay menstruación.
+- **Si no la hay**: bajan las hormonas, el endometrio ya no se mantiene y se
+  desprende. Empieza otro ciclo.
+
+Es decir: **la menstruación es el final de un ciclo en el que no ha habido
+embarazo**, no una limpieza ni un desecho.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar por hecho que la ovulación siempre ocurre el día 14 y que todos los ciclos
+duran 28 días.
+
+**Son medias, no relojes.** La duración varía entre personas y en la misma
+persona de un mes a otro, y factores como el estrés, la enfermedad o los cambios
+de peso la alteran. Los primeros años tras la primera menstruación son
+especialmente irregulares.
+
+Esa variabilidad tiene consecuencias prácticas importantes que verás en el tema 11.
+:::
+
+### Ejercicios
+
+1. ● ¿Desde qué día se cuenta el ciclo?
+2. ● ¿En qué día ocurre aproximadamente la ovulación en un ciclo de 28 días?
+3. ●● Explica qué le pasa al endometrio a lo largo del ciclo.
+4. ●● ¿Por qué no hay menstruación durante el embarazo?
+5. ●●● ¿Por qué es un error hablar del ciclo como si fuera un reloj exacto?
+
+### Ejemplo a medias
+
+*Una persona tiene un ciclo regular de 28 días y su última menstruación empezó el
+día 1. Sitúa los momentos del ciclo.*
+
+- Días 1 a 5 aproximadamente: `________________`
+- Hacia el día `______`: ovulación
+- Del día 15 al 28: fase en la que el endometrio se mantiene preparado por si hay
+  `________________`
+
+Si no hay fecundación, hacia el día 28 el endometrio se desprende y empieza otro
+ciclo.
+
+Ojo con lo que este ejercicio **no** demuestra: ¿sirve este cálculo para saber
+con seguridad qué días no se puede quedar embarazada? Explica por qué no.
+
+## 5. De la fecundación al parto
+
+1. **Fecundación.** Un espermatozoide atraviesa la cubierta del óvulo y se
+   fusionan sus núcleos. Ocurre en la **trompa**. Solo entra uno: al hacerlo, la
+   cubierta se modifica y bloquea a los demás.
+2. **Segmentación.** El cigoto empieza a dividirse mientras avanza hacia el útero.
+3. **Implantación.** Unos días después, el embrión se fija en el **endometrio**.
+   Aquí empieza el embarazo propiamente dicho.
+4. **Desarrollo embrionario** (primeras 8 semanas). Se forman los órganos. Es la
+   etapa más delicada: lo que afecte al desarrollo en estas semanas tiene más
+   consecuencias.
+5. **Desarrollo fetal** (de la semana 9 al final). Los órganos crecen y maduran.
+6. **Parto**, alrededor de las **40 semanas**.
+
+Durante todo el embarazo, la **placenta** conecta al feto con la madre: le lleva
+oxígeno y nutrientes y retira sus residuos. La sangre de los dos **no se mezcla**;
+el intercambio ocurre a través de ella.
+
+Y aquí conviene una advertencia con base fisiológica: por la placenta también
+pasan alcohol, nicotina, drogas y muchos medicamentos. No hay una barrera que los
+filtre.
+
+### Ejemplo resuelto
+
+*¿Por qué se dice que un embarazo dura nueve meses si se cuenta en 40 semanas?*
+
+Cuarenta semanas son unos 280 días, y 280 días son algo más de nueve meses.
+
+Pero hay un detalle: esas 40 semanas se cuentan desde el **primer día de la
+última menstruación**, no desde la fecundación, que ocurre unas dos semanas
+después. Se hace así porque el primer día de la regla es un dato que se conoce y
+el de la fecundación normalmente no.
+
+Así que el desarrollo real dura unas 38 semanas, aunque el embarazo se «cuente»
+en 40.
+
+### Ejercicios
+
+1. ● ¿Dónde ocurre la fecundación y dónde la implantación?
+2. ● ¿Cuánto dura aproximadamente un embarazo?
+3. ●● ¿Qué es la placenta y qué hace?
+4. ●● ¿Por qué es especialmente importante el cuidado en las primeras semanas?
+5. ●●● Solo un espermatozoide fecunda el óvulo aunque lleguen millones. Explica cómo se impide la entrada de los demás y por qué es necesario.
+
+## 6. La adolescencia
+
+La **pubertad** es el conjunto de cambios físicos que llevan a la madurez
+reproductiva. La **adolescencia** es más amplia: incluye además los cambios
+psíquicos y sociales, y dura bastante más.
+
+### 6.1 Cambios físicos
+
+Los desencadena la **hipófisis**, que ordena a las gónadas producir hormonas
+sexuales.
+
+| Cambios comunes | Cambios por acción de la testosterona | Cambios por acción de los estrógenos |
+|---|---|---|
+| Estirón, aumento de peso y de masa muscular | Ensanchamiento de hombros, vello facial y corporal, cambio de voz | Ensanchamiento de caderas, desarrollo mamario |
+| Aparición de vello púbico y axilar | Primera eyaculación | Primera menstruación (**menarquia**) |
+| Aumento de la actividad de las glándulas de la piel | | |
+
+El calendario **varía muchísimo** entre unas personas y otras: puede haber tres o
+cuatro años de diferencia entre dos personas de la misma edad, y las dos estar
+perfectamente bien.
+
+Que alguien vaya «adelantado» o «retrasado» respecto a su clase no significa nada
+sobre cómo será de adulto. Es de lo que más preocupa a estas edades y de lo que
+menos importa.
+
+### 6.2 Cambios psíquicos y emocionales
+
+No son un efecto secundario: son parte del proceso.
+
+- **El cerebro se está reorganizando.** Las conexiones se reajustan a gran escala,
+  y las zonas del control de impulsos y la planificación son de las últimas en
+  madurar, ya pasados los veinte.
+- **Las emociones se viven con más intensidad.** El sistema que procesa emoción y
+  recompensa madura antes que el que la regula, y ese desfase explica buena parte
+  de lo que se atribuye al carácter.
+- **Cambia el ritmo del sueño.** En la adolescencia la señal de sueño se retrasa
+  de forma natural, y sin embargo el horario escolar no se mueve. De ahí que
+  dormir poco sea tan frecuente a esta edad.
+- **Importa mucho más el grupo.** Es una etapa de construir identidad propia, y
+  la opinión de los iguales pesa más que en cualquier otro momento de la vida.
+
+::: {.callout-tip title="Recuerda"}
+Nada de lo anterior es un defecto que haya que corregir. Es una etapa del
+desarrollo con una función: separarse poco a poco de la familia, construir una
+identidad propia y aprender a decidir.
+
+Saber lo que está pasando ayuda a llevarlo mejor, y ayuda también a no confundir
+un mal día con un problema.
+:::
+
+### 6.3 Cuándo pedir ayuda
+
+Los altibajos emocionales son normales en esta etapa. Otra cosa es cuando algo se
+mantiene y afecta a la vida diaria: tristeza persistente durante semanas, dejar
+de hacer lo que antes gustaba, aislarse, dormir o comer de forma muy alterada, o
+sentir angustia la mayor parte del tiempo.
+
+Eso no se pasa solo con voluntad, igual que no se pasa una neumonía con
+voluntad. Hablarlo con la familia, con el departamento de orientación o con el
+médico o médica es lo sensato, y cuanto antes mejor.
+
+Y si es un amigo quien preocupa, contárselo a un adulto no es traicionarlo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 7: viste que el sistema endocrino es lento y su efecto duradero, frente
+al nervioso, que es rápido y breve. Explica por qué la pubertad, que dura años,
+está dirigida por hormonas y no por impulsos nerviosos.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre pubertad y adolescencia?
+2. ● ¿Qué glándula desencadena la pubertad?
+3. ●● ¿Por qué hay tanta diferencia de calendario entre unas personas y otras?
+4. ●● Explica por qué a esta edad cuesta más dormir pronto, con fundamento fisiológico.
+5. ●●● ¿Por qué se dice que la intensidad emocional de la adolescencia tiene una explicación en cómo madura el cerebro?
+
+## Resumen visual
+
+**Los gametos**
+
+| Espermatozoide | Óvulo |
+|---|---|
+| Pequeño, móvil, millones y continuos | Grande, inmóvil, uno por ciclo |
+
+Los dos con **23 cromosomas**; el cigoto, con **46**.
+
+**Los aparatos**
+
+| Masculino | Femenino |
+|---|---|
+| Testículos (gónadas), epidídimo, conducto deferente, próstata, uretra, pene | Ovarios (gónadas), trompas, útero, vagina, vulva |
+
+**El ciclo, en un vistazo**
+
+| Días | Fase |
+|---|---|
+| 1-5 | Menstruación |
+| 5-13 | Maduración del óvulo; crece el endometrio |
+| ~14 | **Ovulación** |
+| 15-28 | Se mantiene el endometrio |
+
+Y son **medias**, no un reloj.
+
+**Del cigoto al parto**
+
+Fecundación (trompa) → segmentación → implantación (endometrio) → embrión (8
+semanas) → feto → parto (~40 semanas)
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Los gametos llevan la mitad de cromosomas para que el número se mantenga generación tras generación.
+2. La fecundación ocurre en la trompa, no en el útero.
+3. La menstruación es el final de un ciclo sin embarazo, no una limpieza.
+4. El ciclo son medias con mucha variabilidad, no un calendario fijo.
+5. Los cambios emocionales de la adolescencia tienen base biológica: el cerebro se está reorganizando.
+:::
+
+## Autoevaluación
+
+1. Explica por qué los gametos tienen la mitad de cromosomas.
+2. Nombra los órganos del aparato reproductor masculino y su función.
+3. Nombra los órganos del aparato reproductor femenino y su función.
+4. **Verdadero o falso, justificando:** «Solo los hombres producen testosterona».
+5. Describe las cuatro fases del ciclo indicando qué le pasa al endometrio en cada una.
+6. **Encuentra el error.** Un alumno escribe: «La fecundación ocurre en el útero». Corrígelo.
+7. Explica qué es la placenta y por qué importa lo que consume la madre.
+8. ¿Por qué el embarazo se cuenta en 40 semanas si el desarrollo dura unas 38?
+9. Explica la diferencia entre pubertad y adolescencia.
+10. Da dos razones fisiológicas de por qué a esta edad se duerme menos de lo necesario.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Porque al unirse los dos gametos el número debe volver a ser el de la especie. Si cada uno aportara 46, el cigoto tendría 92 y en cada generación se duplicaría. Con 23 cada uno, el cigoto tiene 46 y el número se mantiene.
+
+2. **Testículos**: producen espermatozoides y testosterona. **Epidídimo**: maduración y almacenamiento. **Conducto deferente**: transporte. **Vesículas seminales y próstata**: producen el líquido nutritivo. **Uretra**: conducto de salida. **Pene**: órgano copulador.
+
+3. **Ovarios**: maduran los óvulos y producen estrógenos y progesterona. **Trompas uterinas**: recogen el óvulo y en ellas ocurre la fecundación. **Útero**: aloja el desarrollo del embrión; su capa interna es el endometrio. **Vagina**: comunica el útero con el exterior. **Vulva**: genitales externos.
+
+4. **Falso.** Todas las personas producen testosterona y estrógenos; lo que cambia son las proporciones. Los ovarios producen algo de testosterona y los testículos algo de estrógenos, y ambas hormonas son necesarias, por ejemplo para la salud de los huesos.
+
+5. **Menstruación** (días 1-5): el endometrio se desprende. **Fase folicular** (5-13): madura un óvulo y los estrógenos hacen crecer el endometrio. **Ovulación** (~14): el óvulo sale del ovario. **Fase lútea** (15-28): la progesterona mantiene el endometrio preparado por si hay implantación.
+
+6. La fecundación ocurre en la **trompa uterina**. Lo que llega al útero es ya un embrión de varios días, que allí se implanta en el endometrio.
+
+7. Es el órgano que conecta al feto con la madre durante el embarazo: le aporta oxígeno y nutrientes y retira sus residuos, sin que las dos sangres se mezclen. Importa lo que consume la madre porque a través de ella pasan también alcohol, nicotina, drogas y muchos medicamentos: no hay ninguna barrera que los filtre.
+
+8. Porque las 40 semanas se cuentan desde el **primer día de la última menstruación**, que es un dato conocido, y no desde la fecundación, que ocurre unas dos semanas más tarde y normalmente no se sabe con exactitud.
+
+9. La **pubertad** es el conjunto de cambios físicos que conducen a la madurez reproductiva. La **adolescencia** es un periodo más amplio y más largo, que incluye además los cambios psíquicos y sociales.
+
+10. Dos cualesquiera: en la adolescencia la señal natural de sueño **se retrasa**, de modo que cuesta dormirse pronto aunque el horario escolar no cambie; y el cerebro está en plena reorganización, con las zonas de regulación aún inmaduras, lo que favorece acostarse tarde. A eso se añade el uso de pantallas, cuya luz retrasa todavía más esa señal.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Nombrar los órganos y su función | | | |
+| Describir el ciclo y la ovulación | | | |
+| Explicar de la fecundación al parto | | | |
+| Relacionar cambios y hormonas | | | |
+| Distinguir cambios físicos y emocionales | | | |
+:::
+
+## Para ampliar
+
+- **Ministerio de Sanidad — Salud sexual y reproductiva** — Información oficial y contrastada, sin sesgo comercial. <https://www.sanidad.gob.es/areas/promocionPrevencion/saludSexualReproductiva/home.htm>
+- **Proyecto EDIA: "Sinfonía hormonal"** — CeDeC, INTEF. Secuencia sobre el sistema endocrino y su papel en la maduración. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>

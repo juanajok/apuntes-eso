@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Comparación de las gráficas de un MRU y un MRUA</title>
+  <desc id="desc">Dos pares de gráficas. A la izquierda, velocidad frente a tiempo: una recta horizontal azul para el movimiento rectilíneo uniforme, porque la velocidad no cambia, y una recta roja inclinada hacia arriba para el movimiento uniformemente acelerado, porque la velocidad crece a ritmo constante. A la derecha, espacio frente a tiempo: una recta azul para el MRU, porque se avanza la misma distancia cada segundo, y una curva roja cada vez más inclinada para el MRUA, porque cada segundo se recorre más distancia que el anterior.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="mru4" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="190" y="28" class="tt" text-anchor="middle">Velocidad – tiempo</text>
+  <line x1="90" y1="198" x2="90" y2="36" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mru4)"/>
+  <line x1="82" y1="190" x2="304" y2="190" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mru4)"/>
+  <text x="84" y="28" class="et" text-anchor="end">v (m/s)</text>
+  <text x="302" y="180" class="et" text-anchor="end">t (s)</text>
+  <line x1="90" y1="120" x2="290" y2="120" stroke="#4a7fb5" stroke-width="3"/>
+  <text x="295" y="112" class="et" text-anchor="start">MRU</text>
+  <line x1="90" y1="190" x2="270" y2="60" stroke="#c0563a" stroke-width="3"/>
+  <text x="274" y="52" class="et" text-anchor="start">MRUA</text>
+  <text x="60" y="232" class="pq" text-anchor="start">MRU: recta horizontal, la velocidad no cambia.</text>
+  <text x="60" y="250" class="pq" text-anchor="start">MRUA: recta inclinada, la velocidad crece a ritmo constante.</text>
+  <text x="570" y="28" class="tt" text-anchor="middle">Espacio – tiempo</text>
+  <line x1="470" y1="198" x2="470" y2="36" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mru4)"/>
+  <line x1="462" y1="190" x2="684" y2="190" stroke="#1f2933" stroke-width="1.6" marker-end="url(#mru4)"/>
+  <text x="464" y="28" class="et" text-anchor="end">e (m)</text>
+  <text x="682" y="180" class="et" text-anchor="end">t (s)</text>
+  <line x1="470" y1="190" x2="670" y2="50" stroke="#4a7fb5" stroke-width="3"/>
+  <text x="620" y="35" class="et" text-anchor="middle">MRU</text>
+  <path d="M 470 190 Q 590 170, 650 50" fill="none" stroke="#c0563a" stroke-width="3"/>
+  <text x="530" y="182" class="et" text-anchor="middle">MRUA</text>
+  <text x="440" y="232" class="pq" text-anchor="start">MRU: recta, avanza igual cada segundo.</text>
+  <text x="440" y="250" class="pq" text-anchor="start">MRUA: curva, avanza cada vez más.</text>
+  <text x="60" y="320" class="pq" text-anchor="start">Comparación directa: en el MRU las dos gráficas son rectas (una</text>
+  <text x="60" y="338" class="pq" text-anchor="start">horizontal, otra inclinada); en el MRUA ninguna de las dos lo es.</text>
+</svg>

@@ -1,0 +1,38 @@
+# Material intermedio de extracción: se regenera, no se versiona
+extraccion/crudo/
+
+# Material fuente descargado: se regenera con su script. Los MANIFIESTO.csv
+# sí se versionan, porque son la trazabilidad de qué se usó y con qué licencia.
+fuentes/*/archivos/
+
+# Salida de Quarto
+_publicado/
+.quarto/
+*.pdf
+!fuentes/**/*.pdf
+
+# Restos de una compilación LaTeX interrumpida o fallida (quarto render
+# --to pdf los deja en la raíz si el motor LaTeX falla a mitad de proceso,
+# p. ej. por un paquete .sty que falta).
+/*.tex
+/*.log
+/*.aux
+/*.out
+/*.toc
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+/.quarto/
+**/*.quarto_ipynb
+apuntes/.obsidian/
+
+/salida/
+/.venv/
+*.bak
+~$*

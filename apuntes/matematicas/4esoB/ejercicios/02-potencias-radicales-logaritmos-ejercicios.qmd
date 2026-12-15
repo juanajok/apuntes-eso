@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Potencias, radicales y logaritmos"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/02-potencias-radicales-logaritmos.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/02-potencias-radicales-logaritmos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+expresiones, escalas y logaritmos de este cuaderno son distintos de los
+que aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo
+el razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`02-potencias-radicales-logaritmos-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Racionalización
+
+1. ● Racionaliza $\dfrac{4}{\sqrt{7}}$.
+2. ● Racionaliza $\dfrac{9}{\sqrt{11}}$.
+3. ●● Racionaliza $\dfrac{3}{\sqrt{5}+2}$.
+4. ●●● Racionaliza $\dfrac{6}{\sqrt{11}-\sqrt{7}}$ (usa el conjugado $\sqrt{11}+\sqrt{7}$).
+5. ● Racionaliza $\dfrac{10}{\sqrt{15}}$.
+6. ●● Racionaliza $\dfrac{5}{\sqrt{7}-3}$.
+7. ●●● Sin resolver ningún caso numérico, argumenta por qué multiplicar por el conjugado siempre elimina la raíz cuando el denominador es un binomio con una sola raíz cuadrada, apoyándote en la igualdad $(a-b)(a+b)=a^2-b^2$.
+
+## 2. Logaritmos y escalas reales
+
+1. ● Obtén el pH de una disolución cuya concentración de $\text{H}^+$ es $10^{-4}$ mol/L.
+2. ● Obtén el pH de una disolución cuya concentración de $\text{H}^+$ es $10^{-9}$ mol/L, e indica si es ácida o básica.
+3. ●● Sabiendo que cada $10$ dB de diferencia multiplican por $10$ la intensidad de un sonido, averigua cuántas veces más intenso resulta un sonido de $90$ dB frente a otro de $50$ dB.
+4. ●●● Entre dos terremotos hay una diferencia de $2{,}5$ grados en la escala Richter. Averigua qué múltiplo de la amplitud menor representa el terremoto más fuerte ($10^{2{,}5}\approx316{,}2$).
+5. ● Obtén el pH de una disolución cuya concentración de $\text{H}^+$ es $10^{-2}$ mol/L.
+6. ●● Una disolución tiene pH $3$ y otra pH $7$. Determina cuántas veces mayor es la concentración de $\text{H}^+$ en la más ácida.
+7. ●●● Compara los ejercicios 3 y 6 de este apartado: uno mide intensidad de sonido y el otro acidez, pero ambos cálculos comparten la misma estructura matemática. Explica cuál es esa estructura común.
+
+## 3. Cambio de base
+
+1. ● Obtén $\log_6 40$ a partir de la fórmula del cambio de base.
+2. ● Obtén $\log_8 60$ a partir de la fórmula del cambio de base.
+3. ●● Verifica el resultado anterior elevando $8$ al valor que obtuviste, y confirma que el resultado se aproxima a $60$.
+4. ●●● Obtén $\log_9 200$ a partir de la fórmula del cambio de base, y confirma con la calculadora que $9$ elevado a ese valor se aproxima a $200$.
+5. ● Obtén $\log_{11} 25$ a partir de la fórmula del cambio de base.
+6. ●● Verifica el resultado anterior elevando $11$ al valor que obtuviste.
+7. ●●● Sin calcular ningún caso concreto, razona por qué sustituir $\log$ (base 10) por $\ln$ (base $e$) en la fórmula del cambio de base no altera el valor final de $\log_a b$.
+
+## Reto final
+
+1. ●●● Retoma el resultado racionalizado del ejercicio 4 del apartado 1. Usa aproximaciones decimales de $\sqrt{11}$ y $\sqrt{7}$ para comprobar numéricamente que la expresión original y la racionalizada coinciden.
+2. ●●● Con la disolución del ejercicio 1 del apartado 2 (pH $=4$), calcula a qué concentración de $\text{H}^+$ correspondería una disolución con pH $=2$, y relaciona el factor de cambio obtenido con el razonamiento del ejercicio 6 de ese apartado.
+3. ●●● Calcula $\log_6 40$ (ejercicio 1 del apartado 3) usando primero $\log$ y después $\ln$, y comprueba que ambos caminos llevan al mismo resultado, tal y como argumentaste en el ejercicio 7 de ese apartado.
+4. ●●● Sintetiza los tres apartados: explica qué tienen en común racionalizar un denominador (apartado 1), interpretar una escala logarítmica (apartado 2) y cambiar la base de un logaritmo (apartado 3), pensando en que los tres procedimientos transforman una expresión correcta pero incómoda en otra equivalente y más manejable.

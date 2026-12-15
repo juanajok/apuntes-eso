@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">La cadena de modelos atómicos, de Thomson a Bohr-Sommerfeld</title>
+  <desc id="desc">Cuatro modelos atómicos en fila, unidos por flechas que indican el orden histórico. El de Thomson, de 1904, es una esfera positiva con electrones incrustados como pasas en un pudin. El de Rutherford, de 1911, tiene un núcleo diminuto rodeado de un electrón que puede estar en cualquier órbita. El de Bohr, de 1913, restringe el electrón a unas pocas órbitas circulares fijas y numeradas. El de Bohr-Sommerfeld, de 1916, añade también órbitas elípticas a las circulares. La secuencia deja ver que cada modelo resuelve un problema del anterior sin descartarlo del todo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="hist4" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Una cadena de modelos, cada uno más ajustado que el anterior</text>
+  <circle cx="110" cy="140" r="46" fill="#c99a2e" fill-opacity="0.28" stroke="#52606d" stroke-width="1.6"/>
+  <circle cx="130.9" cy="163.5" r="4" fill="#3d7ea6"/>
+  <circle cx="111.2" cy="126.4" r="4" fill="#3d7ea6"/>
+  <circle cx="90.5" cy="140.6" r="4" fill="#3d7ea6"/>
+  <circle cx="92.8" cy="115.8" r="4" fill="#3d7ea6"/>
+  <circle cx="115.7" cy="143.8" r="4" fill="#3d7ea6"/>
+  <circle cx="119.7" cy="123.7" r="4" fill="#3d7ea6"/>
+  <circle cx="110.5" cy="134.0" r="4" fill="#3d7ea6"/>
+  <circle cx="84.0" cy="149.3" r="4" fill="#3d7ea6"/>
+  <circle cx="114.6" cy="174.1" r="4" fill="#3d7ea6"/>
+  <text x="110" y="202" class="et" text-anchor="middle">Thomson (1904)</text>
+  <text x="110" y="218" class="pq" text-anchor="middle">pudin de pasas</text>
+  <circle cx="280" cy="140" r="46" fill="none" stroke="#7b8794" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="280" cy="140" r="6" fill="#c0563a"/>
+  <circle cx="326" cy="140" r="5" fill="#3d7ea6"/>
+  <text x="280" y="202" class="et" text-anchor="middle">Rutherford (1911)</text>
+  <text x="280" y="218" class="pq" text-anchor="middle">núcleo, órbita libre</text>
+  <circle cx="450" cy="140" r="5" fill="#c0563a"/>
+  <circle cx="450" cy="140" r="22" fill="none" stroke="#7b8794" stroke-width="1.2"/>
+  <circle cx="450" cy="140" r="40" fill="none" stroke="#7b8794" stroke-width="1.2"/>
+  <circle cx="490" cy="140" r="5" fill="#3d7ea6"/>
+  <text x="450" y="202" class="et" text-anchor="middle">Bohr (1913)</text>
+  <text x="450" y="218" class="pq" text-anchor="middle">pocas órbitas fijas</text>
+  <circle cx="620" cy="140" r="5" fill="#c0563a"/>
+  <circle cx="620" cy="140" r="22" fill="none" stroke="#7b8794" stroke-width="1.2"/>
+  <ellipse cx="620" cy="140" rx="40" ry="22" fill="none" stroke="#7b8794" stroke-width="1.2" transform="rotate(30 620 140)"/>
+  <circle cx="642" cy="140" r="5" fill="#3d7ea6"/>
+  <text x="620" y="202" class="et" text-anchor="middle">Bohr-Sommerfeld (1916)</text>
+  <text x="620" y="218" class="pq" text-anchor="middle">+ órbitas elípticas</text>
+  <line x1="160" y1="140" x2="230" y2="140" stroke="#1f2933" stroke-width="1.8" marker-end="url(#hist4)"/>
+  <line x1="330" y1="140" x2="400" y2="140" stroke="#1f2933" stroke-width="1.8" marker-end="url(#hist4)"/>
+  <line x1="500" y1="140" x2="570" y2="140" stroke="#1f2933" stroke-width="1.8" marker-end="url(#hist4)"/>
+  <text x="20" y="260" class="pq" text-anchor="start">Cada modelo explicaba todo lo conocido hasta entonces y cayó al</text>
+  <text x="20" y="278" class="pq" text-anchor="start">aparecer un dato nuevo que no encajaba: así avanza la ciencia.</text>
+</svg>

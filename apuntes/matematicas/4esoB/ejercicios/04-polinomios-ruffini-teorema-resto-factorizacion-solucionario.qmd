@@ -1,0 +1,137 @@
+---
+title: "Solucionario — Polinomios: Ruffini, teorema del resto y factorización"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/04-polinomios-ruffini-teorema-resto-factorizacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Factorización completa
+
+1. $5^3-5\cdot5^2-16\cdot5+80=125-125-80+80=0$. ✓ Es raíz.
+
+2. Ruffini con $a=5$:
+
+   $$
+   \begin{array}{c|cccc}
+    & 1 & -5 & -16 & 80 \\
+   5 & & 5 & 0 & -80 \\
+   \hline
+    & 1 & 0 & -16 & 0
+   \end{array}
+   $$
+
+   Cociente: $x^2-16=(x-4)(x+4)$. Factorización completa:
+   $x^3-5x^2-16x+80=(x-5)(x-4)(x+4)$.
+
+3. Con $z=x^2$: $z^2-25z+144=0 \Rightarrow z=9$ o $z=16$. Como $z=x^2$:
+   $x=\pm3$, $x=\pm4$. Factorización completa:
+   $x^4-25x^2+144=(x-3)(x+3)(x-4)(x+4)$.
+
+4. Pruebo $x=1$: $1+2-21-22+40=0$. Es raíz. Ruffini con $a=1$: cociente
+   $x^3+3x^2-18x-40$. Pruebo $x=-2$ en ese cociente:
+   $-8+12+36-40=0$. Es raíz. Ruffini con $a=-2$: cociente $x^2+x-20=
+   (x+5)(x-4)$. Factorización completa:
+   $x^4+2x^3-21x^2-22x+40=(x-1)(x+2)(x+5)(x-4)$.
+
+5. $(-5)^3+5(-5)^2-4(-5)-20=-125+125+20-20=0$. ✓ Es raíz.
+
+6. Ruffini con $a=-5$:
+
+   $$
+   \begin{array}{c|cccc}
+    & 1 & 5 & -4 & -20 \\
+   -5 & & -5 & 0 & 20 \\
+   \hline
+    & 1 & 0 & -4 & 0
+   \end{array}
+   $$
+
+   Cociente: $x^2-4=(x-2)(x+2)$. Factorización completa:
+   $x^3+5x^2-4x-20=(x+5)(x-2)(x+2)$.
+
+7. Cada aplicación de la regla de Ruffini con una raíz encontrada reduce
+   en uno el grado del polinomio (extrae un factor de grado 1). Un
+   polinomio de grado 4 puede, en el peor de los casos, tener cuatro
+   raíces reales distintas; para extraer las tres primeras como
+   factores de grado 1 mediante Ruffini hacen falta tres aplicaciones,
+   y el cociente que queda tras la tercera ya es de grado 1, así que no
+   hace falta una cuarta aplicación.
+
+## Soluciones — 2. Potencias de un binomio
+
+1. $(x+5)^3=x^3+3x^2(5)+3x(5)^2+5^3=x^3+15x^2+75x+125$.
+
+2. Desarrollo con los coeficientes $1,3,3,1$ y signos alternos, sustituyendo $6$: $x^3-18x^2+108x-216$.
+
+3. $(x+2)^4=x^4+4x^3(2)+6x^2(2)^2+4x(2)^3+2^4=x^4+8x^3+24x^2+32x+16$.
+
+4. $(x-5)^4=x^4-4x^3(5)+6x^2(5)^2-4x(5)^3+5^4=x^4-20x^3+150x^2-500x+625$.
+   Sustituyendo $x=1$: $1-20+150-500+625=256$. Y, directamente,
+   $(1-5)^4=(-4)^4=256$. ✓ Coincide.
+
+5. $(x+6)^3=x^3+3x^2(6)+3x(6)^2+6^3=x^3+18x^2+108x+216$.
+
+6. Cada número interior de una fila se obtiene sumando los dos que tiene
+   encima en la fila anterior, y cada fila empieza y termina en $1$. A
+   partir de $1,5,10,10,5,1$: $1,\ 1{+}5{=}6,\ 5{+}10{=}15,\
+   10{+}10{=}20,\ 10{+}5{=}15,\ 5{+}1{=}6,\ 1$, es decir,
+   $1,6,15,20,15,6,1$.
+
+7. Sustituyendo $a=b=1$ en $(a+b)^n$ se obtiene $(1+1)^n=2^n$ en el lado
+   izquierdo; en el lado derecho, cada término del desarrollo se reduce
+   a su coeficiente (porque $1$ elevado a cualquier potencia sigue
+   siendo $1$), así que la suma de los coeficientes de la fila $n$ es,
+   precisamente, $2^n$.
+
+## Soluciones — 3. Fracciones algebraicas
+
+1. $x^2-36=(x-6)(x+6)$; $x^2+x-30=(x+6)(x-5)$. Simplificado:
+   $\dfrac{x-6}{x-5}$.
+
+2. $x^2-49=(x-7)(x+7)$. Simplificado: $\dfrac{(x-7)(x+7)}{x+7}=x-7$.
+
+3. Denominador común $(x-2)(x+2)$:
+   $\dfrac{3(x+2)+4(x-2)}{(x-2)(x+2)}=\dfrac{3x+6+4x-8}{x^2-4}=
+   \dfrac{7x-2}{x^2-4}$.
+
+4. $x^2-4=(x-2)(x+2)$. Denominador común $(x-2)(x+2)$:
+   $\dfrac{x-(x+2)}{(x-2)(x+2)}=\dfrac{-2}{x^2-4}$.
+
+5. $x^2-64=(x-8)(x+8)$. Simplificado: $\dfrac{(x-8)(x+8)}{x-8}=x+8$.
+
+6. Denominador común $(x+4)(x-4)$:
+   $\dfrac{5(x-4)-3(x+4)}{(x+4)(x-4)}=\dfrac{5x-20-3x-12}{x^2-16}=
+   \dfrac{2x-32}{x^2-16}$.
+
+7. En ambos ejercicios, el numerador es una diferencia de cuadrados,
+   $x^2-a^2=(x-a)(x+a)$, y el denominador es exactamente uno de esos dos
+   factores, $x-a$. Al dividir, ese factor se cancela y queda solo el
+   otro, $x+a$. Este patrón se cumple siempre que el denominador
+   coincida con uno de los dos factores de la diferencia de cuadrados
+   del numerador, sin necesidad de desarrollar nada para anticiparlo.
+
+## Reto final
+
+1. Con la factorización $x^3-5x^2-16x+80=(x-5)(x-4)(x+4)$, la ecuación
+   se cumple cuando cualquiera de los tres factores vale $0$: las
+   soluciones son $x=5$, $x=4$ y $x=-4$.
+
+2. Con la fila $1,6,15,20,15,6,1$: $(x+1)^6=x^6+6x^5(1)+15x^4(1)^2+
+   20x^3(1)^3+15x^2(1)^4+6x(1)^5+1^6=x^6+6x^5+15x^4+20x^3+15x^2+6x+1$.
+
+3. Con $x^4-25x^2+144=(x-3)(x+3)(x-4)(x+4)$ y $x^2-16=(x-4)(x+4)$:
+   $$\dfrac{(x-3)(x+3)(x-4)(x+4)}{(x-4)(x+4)}=(x-3)(x+3)=x^2-9$$
+
+4. Factorizar completamente un polinomio deja a la vista sus raíces
+   (útil para resolver ecuaciones de grado mayor que dos, como en el
+   ejercicio 1 de este reto) y también deja a la vista los factores que
+   podrían cancelarse en una fracción algebraica (ejercicio 3). Elevar
+   un binomio a una potencia, en cambio, parte de una expresión ya
+   factorizada, como $(x+1)^6$, y produce el polinomio expandido
+   correspondiente: son procesos complementarios, uno descompone y el
+   otro construye, pero ambos requieren dominar la misma aritmética de
+   productos y sumas de monomios.

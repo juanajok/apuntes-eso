@@ -1,0 +1,508 @@
+---
+title: "Ecuaciones de primer grado"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 9
+sesiones_estimadas: 14
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Relaciones lineales en situaciones de la vida cotidiana o matemáticamente
+  relevantes: expresión mediante álgebra simbólica. Identificación y aplicación
+  de la equivalencia de expresiones algebraicas a la resolución de ecuaciones
+  lineales con una incógnita y de problemas basados en relaciones lineales.
+  Estrategias de búsqueda de soluciones en ecuaciones lineales en situaciones de
+  la vida cotidiana.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema sencillo usando las estrategias adecuadas."
+    donde: "Apartado 5: los problemas de edades, precios y geometría, donde lo difícil no es resolver la ecuación sino escribirla."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+    donde: "Apartado 4, que es obligatorio en todos los ejercicios del tema: sustituir la solución en la ecuación original detecta cualquier error de transposición sin depender de que el profesor lo corrija."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 2: la balanza como modelo de la igualdad, y los esquemas de los problemas del apartado 5 antes de plantear la ecuación."
+objetivos:
+  - "Distinguir ecuación, incógnita y solución"
+  - "Aplicar las transformaciones que conservan la solución"
+  - "Resolver ecuaciones de primer grado con paréntesis y denominadores"
+  - "Comprobar sistemáticamente la solución obtenida"
+  - "Plantear y resolver problemas mediante ecuaciones"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 08 Algebra.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "REA de matemáticas de 1º ESO sobre ecuaciones"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de la balanza como modelo previo a la transposición. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Distinguir ecuación, incógnita y solución"
+    actividades: "Apartado 1 (Ecuación, incógnita y solución), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Aplicar las transformaciones que conservan la solución"
+    actividades: "Apartado 2 (La balanza: qué se puede hacer sin romper la igualdad), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Resolver ecuaciones de primer grado con paréntesis y denominadores"
+    actividades: "Apartado 3 (Resolver paso a paso), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Comprobar sistemáticamente la solución obtenida"
+    actividades: "Apartado 4 (Comprobar no es opcional), ejercicios de esa sección"
+    criterio: "2.1"
+  - objetivo: "Plantear y resolver problemas mediante ecuaciones"
+    actividades: "Apartado 5 (Problemas con ecuaciones), ejercicios de esa sección"
+    criterio: "1.3, 7.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El truco del número pensado\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 14 |
+| **Se da por sabido** | Lenguaje algebraico y términos semejantes (tema 8); enteros (tema 4); fracciones (tema 5) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** ecuación, incógnita y solución.
+2. **Aplicar** las transformaciones que no cambian la solución.
+3. **Resolver** ecuaciones con paréntesis y con denominadores.
+4. **Comprobar** siempre la solución obtenida.
+5. **Plantear** problemas mediante ecuaciones.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 8: reduce $5x - 2x + 3$.
+2. Del tema 8: quita paréntesis en $3(x - 2)$.
+3. Del tema 8: halla el valor numérico de $2x + 1$ para $x = 4$.
+4. ¿Qué número sumado a 5 da 12?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $3x + 3$.
+2. $3x - 6$. El 3 multiplica a los dos términos, no solo al primero.
+3. $2 \cdot 4 + 1 = 9$.
+4. El **7**. Lo has resuelto de cabeza, sin método. Este tema construye el
+   método para cuando de cabeza ya no salga.
+:::
+
+## El truco del número pensado
+
+Piensa un número. No me lo digas.
+
+- Multiplícalo por 2.
+- Súmale 10.
+- Divide el resultado entre 2.
+- Réstale el número que pensaste al principio.
+
+**Te ha dado 5.**
+
+No hay magia, y con lo del tema 8 puedes desmontarlo. Llama $x$ a tu número y
+sigue los pasos:
+
+$$x \ \longrightarrow \ 2x \ \longrightarrow \ 2x + 10 \ \longrightarrow \
+\frac{2x+10}{2} = x + 5 \ \longrightarrow \ x + 5 - x = 5$$
+
+La $x$ se cancela sola, así que da 5 pienses lo que pienses.
+
+Ese es el álgebra **hacia adelante**: sabes el número y calculas el resultado.
+Este tema va hacia **atrás**: conoces el resultado y quieres averiguar el número.
+Y eso es una ecuación.
+
+## 1. Ecuación, incógnita y solución
+
+Una **ecuación** es una igualdad con alguna letra desconocida que solo se cumple
+para ciertos valores.
+
+$$\underbrace{3x - 4}_{\text{primer miembro}} \ = \ \underbrace{11}_{\text{segundo miembro}}$$
+
+- La letra es la **incógnita**.
+- El valor que hace cierta la igualdad es la **solución**.
+- Cada lado del signo igual es un **miembro**.
+
+*Es de primer grado* porque la incógnita está elevada a 1: no aparecen $x^2$ ni
+$x^3$.
+
+### 1.1 La diferencia con una identidad
+
+$$2(x+3) = 2x+6$$
+
+Esto no es una ecuación que haya que resolver: se cumple **para cualquier
+valor** de $x$. Es una **identidad**, y es lo que hacías al reducir en el tema 8.
+
+::: {.callout-note title="Vocabulario"}
+- **Ecuación**: igualdad que solo se cumple para ciertos valores de la incógnita.
+- **Incógnita**: la letra cuyo valor se busca.
+- **Solución**: el valor que hace cierta la igualdad.
+- **Ecuaciones equivalentes**: las que tienen la misma solución.
+:::
+
+### Ejercicios
+
+1. ● Indica cuál es la incógnita y los dos miembros en $5x + 2 = 17$.
+2. ● Comprueba si $x = 3$ es solución de $4x - 5 = 7$.
+3. ●● Comprueba si $x = -2$ es solución de $3x + 1 = x - 3$.
+4. ●●● De estas tres, una es identidad y dos son ecuaciones: $x+x=2x$; $x+2=9$; $5x=20$. Di cuál es cuál.
+
+## 2. La balanza: qué se puede hacer sin romper la igualdad
+
+Una ecuación es una **balanza equilibrada**. Todo lo que hagas tienes que hacerlo
+**en los dos platos**, o se desequilibra.
+
+```
+        3x - 4      =        11
+      ┌────────┐         ┌────────┐
+      │  ▓▓▓▓  │         │  ▓▓▓▓  │
+      └───┬────┘         └────┬───┘
+          └────────△──────────┘
+```
+
+Hay dos transformaciones permitidas, y con ellas se resuelve todo:
+
+| Transformación | Ejemplo |
+|---|---|
+| **Sumar o restar** lo mismo en los dos miembros | $3x - 4 = 11 \ \Rightarrow\ 3x - 4 + 4 = 11 + 4$ |
+| **Multiplicar o dividir** los dos miembros por el mismo número (nunca cero) | $3x = 15 \ \Rightarrow\ \dfrac{3x}{3} = \dfrac{15}{3}$ |
+
+Ninguna de las dos cambia la solución: producen **ecuaciones equivalentes**.
+
+### 2.1 De la balanza a la transposición
+
+Con la práctica, en vez de escribir la operación en los dos lados se dice que un
+término «pasa al otro miembro» cambiando de papel:
+
+| Está | Pasa |
+|---|---|
+| Sumando | Restando |
+| Restando | Sumando |
+| Multiplicando (a **todo** el miembro) | Dividiendo |
+| Dividiendo (a **todo** el miembro) | Multiplicando |
+
+**No es una regla nueva**: es el atajo de escribir lo mismo. Si alguna vez dudas
+de si un término puede pasar, vuelve a la balanza y hazlo en los dos lados. Nunca
+falla.
+
+### Ejercicios
+
+1. ● Resuelve: $x + 7 = 15$.
+2. ● Resuelve: $x - 4 = 9$.
+3. ●● Resuelve: $5x = 35$.
+4. ●● Resuelve: $\dfrac{x}{3} = 6$.
+5. ●●● En $2x + 6 = 10$, ¿puede el 2 pasar dividiendo directamente al otro lado? Prueba y comprueba el resultado. Explica qué ha fallado.
+
+## 3. Resolver paso a paso
+
+El método completo, en orden:
+
+1. **Quitar denominadores** (multiplicar todo por el m.c.m.).
+2. **Quitar paréntesis**.
+3. **Transponer**: incógnitas a un miembro, números al otro.
+4. **Reducir** términos semejantes en cada lado.
+5. **Despejar** la incógnita.
+6. **Comprobar**.
+
+No todas las ecuaciones necesitan los seis pasos, pero el orden importa: los
+paréntesis se quitan antes de transponer.
+
+### Ejemplo resuelto: con incógnita en los dos miembros
+
+*Resuelve $5x - 2 = 3x + 8$.*
+
+Llevo las equis a la izquierda y los números a la derecha:
+
+$$5x - 3x = 8 + 2$$
+$$2x = 10$$
+$$x = \frac{10}{2} = 5$$
+
+**Comprobación** en la ecuación original:
+
+$$5 \cdot 5 - 2 = 23 \qquad\qquad 3 \cdot 5 + 8 = 23$$
+
+Los dos miembros dan 23. Correcto.
+
+### Ejemplo resuelto: con paréntesis
+
+*Resuelve $2(x+1) = 3x - 4$.*
+
+Quito el paréntesis primero:
+
+$$2x + 2 = 3x - 4$$
+$$2 + 4 = 3x - 2x$$
+$$6 = x$$
+
+**Comprobación:** $2 \cdot 7 = 14$ y $3 \cdot 6 - 4 = 14$. Correcto.
+
+Que la $x$ acabe a la derecha no es ningún problema: $6 = x$ y $x = 6$ dicen lo
+mismo.
+
+### Ejemplo resuelto: con denominadores
+
+*Resuelve $\dfrac{x}{3} + \dfrac{x}{2} = 5$.*
+
+El m.c.m. de 3 y 2 es 6. Multiplico **todo** por 6:
+
+$$6 \cdot \frac{x}{3} + 6 \cdot \frac{x}{2} = 6 \cdot 5$$
+$$2x + 3x = 30$$
+$$5x = 30 \qquad\Longrightarrow\qquad x = 6$$
+
+**Comprobación:** $\frac{6}{3} + \frac{6}{2} = 2 + 3 = 5$. Correcto.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Multiplicar o dividir **solo un término** en vez de todo el miembro.
+
+En $2x + 4 = 10$, dividir entre 2 tiene que afectar a los tres:
+
+$$\frac{2x}{2} + \frac{4}{2} = \frac{10}{2} \qquad\Longrightarrow\qquad x + 2 = 5$$
+
+Lo que **no** vale es escribir $x + 4 = 5$, dividiendo el $2x$ y el 10 pero
+dejando el 4 quieto. En la balanza se ve: si quitas la mitad de un plato tienes
+que quitar la mitad de **todo** el otro.
+
+Por eso el orden del método pone primero quitar paréntesis y transponer, y deja
+el dividir para el final, cuando en el miembro solo queda un término.
+:::
+
+### Ejercicios
+
+1. ● Resuelve: $3x + 2 = 17$.
+2. ● Resuelve: $4x - 1 = 2x + 7$.
+3. ●● Resuelve: $3(x-2) = 9$.
+4. ●● Resuelve: $\dfrac{x}{2} + 3 = 7$.
+5. ●●● Resuelve: $2(x+3) - 4 = 3(x-1)$.
+
+### Ejemplo a medias
+
+*Resuelve $\dfrac{x}{2} + \dfrac{x}{3} = 5$.*
+
+Primero quito denominadores multiplicando **todo** por el m.c.m. de 2 y 3, que
+es $\underline{\phantom{6}}$:
+
+$$\underline{\phantom{3}}x + \underline{\phantom{2}}x = \underline{\phantom{30}}$$
+
+Reduzco los términos semejantes y despejo:
+
+$$\underline{\phantom{5}}x = 30
+\qquad\Longrightarrow\qquad
+x = \underline{\phantom{6}}$$
+
+Y ahora lo que no puedes saltarte: **sustituye en la ecuación original** y
+comprueba que los dos miembros dan 5.
+
+## 4. Comprobar no es opcional
+
+Sustituir la solución en la **ecuación original** y ver que los dos miembros dan
+lo mismo tiene una propiedad que ningún otro paso tiene: **te dice tú solo si
+está bien**, sin esperar a que lo corrijan.
+
+Y detecta el error típico del tema, que es equivocarse de signo al transponer.
+
+### Ejemplo resuelto
+
+*Un alumno resuelve $3x - 4 = 11$ y obtiene $x = \frac{7}{3}$. ¿Es correcto?*
+
+Compruebo:
+
+$$3 \cdot \frac{7}{3} - 4 = 7 - 4 = 3 \neq 11$$
+
+**No lo es.** Ha pasado el $-4$ restando en vez de sumando. Lo correcto:
+
+$$3x = 11 + 4 = 15 \qquad\Longrightarrow\qquad x = 5$$
+
+Y ahora sí: $3 \cdot 5 - 4 = 11$. ✓
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 8: comprobabas una reducción dando un valor a la letra. La comprobación
+de una ecuación es la misma idea, pero con un único valor: el que dices que es la
+solución. Explica en qué se parecen las dos comprobaciones.
+:::
+
+### 4.1 Dos casos raros
+
+A veces la incógnita desaparece:
+
+$$4x + 1 = 4x + 5 \quad\Longrightarrow\quad 1 = 5$$
+
+Es falso siempre, así que la ecuación **no tiene solución**.
+
+$$2(x+3) = 2x + 6 \quad\Longrightarrow\quad 6 = 6$$
+
+Es cierto siempre, así que **cualquier número** es solución: era una identidad
+disfrazada.
+
+### Ejercicios
+
+1. ● Comprueba si $x = 4$ es solución de $2x + 1 = 9$.
+2. ●● Comprueba si $x = -1$ es solución de $3x + 5 = x + 3$.
+3. ●● Resuelve y comprueba: $6x - 5 = 4x + 3$.
+4. ●●● Resuelve e interpreta: $3x + 2 = 3x - 7$.
+
+## 5. Problemas con ecuaciones
+
+Lo difícil no es resolver la ecuación: es **escribirla**. El método:
+
+1. **Lee** y decide qué te preguntan. Eso será la $x$.
+2. **Expresa** los demás datos en función de $x$.
+3. **Encuentra la igualdad** que dice el enunciado y escríbela.
+4. **Resuelve**.
+5. **Comprueba en el enunciado**, no solo en la ecuación.
+
+El paso 5 es distinto del apartado 4 y también hace falta: una solución puede
+cumplir la ecuación y no tener sentido en el problema.
+
+### Ejemplo resuelto
+
+*Mi padre tiene 32 años más que yo. Entre los dos sumamos 58 años. ¿Qué edad
+tenemos?*
+
+**Incógnita**: mi edad, $x$.
+
+**Los demás datos**: la edad de mi padre es $x + 32$.
+
+**La igualdad**: entre los dos suman 58.
+
+$$x + (x+32) = 58$$
+$$2x + 32 = 58$$
+$$2x = 26 \qquad\Longrightarrow\qquad x = 13$$
+
+Tengo **13 años** y mi padre **45**.
+
+**Comprobación en el enunciado**: 45 son 32 más que 13 ✓, y $13 + 45 = 58$ ✓. Y
+además las dos edades son razonables, que es lo que no comprueba la ecuación.
+
+### Ejemplo resuelto
+
+*Un rectángulo tiene la base 5 cm mayor que la altura y su perímetro es 34 cm.
+Halla sus dimensiones.*
+
+**Incógnita**: la altura, $x$. Entonces la base es $x+5$.
+
+**La igualdad**: el perímetro es la suma de los cuatro lados.
+
+$$2x + 2(x+5) = 34$$
+$$2x + 2x + 10 = 34$$
+$$4x = 24 \qquad\Longrightarrow\qquad x = 6$$
+
+Altura **6 cm** y base **11 cm**.
+
+**Comprobación**: $2 \cdot 6 + 2 \cdot 11 = 12 + 22 = 34$ ✓. Y 11 es 5 más que 6 ✓.
+
+::: {.callout-tip title="Recuerda"}
+Elige como $x$ **la cantidad más pequeña** de las que relaciona el enunciado.
+Así los demás datos salen sumando, que da menos errores que restando.
+
+En el problema de las edades, si eliges la del padre te queda $x + (x-32) = 58$:
+igual de válido y algo más fácil de equivocar.
+:::
+
+### Ejercicios
+
+1. ● Piensa un número, multiplícalo por 3 y súmale 4. Sale 25. ¿Qué número era?
+2. ●● Un bolígrafo y un cuaderno cuestan 7 € en total. El cuaderno cuesta 3 € más que el bolígrafo. ¿Cuánto vale cada uno?
+3. ●● Tengo el triple de dinero que mi hermana. Entre las dos tenemos 48 €. ¿Cuánto tiene cada una?
+4. ●● En un triángulo isósceles, cada lado igual mide 4 cm más que la base y el perímetro es 32 cm. Halla los tres lados.
+5. ●●● Un número más su mitad es 21. ¿Cuál es el número?
+
+## Resumen visual
+
+**Qué es**
+
+$$3x - 4 = 11$$
+
+Igualdad con incógnita. La **solución** es el valor que la hace cierta.
+
+**Qué se puede hacer**
+
+Lo mismo en los dos miembros: sumar, restar, multiplicar o dividir (nunca por
+cero). La transposición es el atajo de eso.
+
+| Sumando ↔ restando | Multiplicando ↔ dividiendo |
+|---|---|
+
+**El método**
+
+$$\text{denominadores} \to \text{paréntesis} \to \text{transponer} \to
+\text{reducir} \to \text{despejar} \to \text{comprobar}$$
+
+**Comprobar**
+
+Sustituir en la ecuación **original**. Y en un problema, además, en el enunciado.
+
+**Casos raros**
+
+| Queda $1 = 5$ | Sin solución |
+|---|---|
+| Queda $6 = 6$ | Infinitas soluciones |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una ecuación es una balanza: lo que hagas en un plato, hazlo en el otro.
+2. La transposición no es magia, es el atajo de operar en los dos miembros.
+3. Al dividir, divide **todo** el miembro, no un término suelto.
+4. Comprobar la solución es lo que te permite corregirte a ti mismo.
+5. En un problema, lo difícil es plantear la ecuación; resolverla es mecánico.
+:::
+
+## Autoevaluación
+
+1. En $7x - 3 = 25$, indica incógnita, primer miembro y segundo miembro.
+2. Comprueba si $x = 5$ es solución de $2x - 3 = 8$.
+3. Resuelve: $x + 9 = 4$.
+4. Resuelve: $6x = 42$.
+5. Resuelve y comprueba: $5x - 3 = 3x + 9$.
+6. Resuelve: $4(x - 3) = 8$.
+7. Resuelve: $\dfrac{x}{4} + 2 = 5$.
+8. **Encuentra el error.** Un alumno resuelve $2x + 6 = 14$ así: «divido entre 2 y queda $x + 6 = 7$, luego $x = 1$». ¿Dónde falla? Comprueba su resultado y da el correcto.
+9. La suma de tres números consecutivos es 48. ¿Cuáles son?
+10. Resuelve e interpreta el resultado: $5x + 2 = 5x + 2$.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Incógnita: $x$. Primer miembro: $7x-3$. Segundo miembro: $25$.
+
+2. $2 \cdot 5 - 3 = 7 \neq 8$. **No** es solución. (La solución es $x = 5{,}5$.)
+
+3. $x = 4 - 9 = -5$. Comprobación: $-5+9 = 4$ ✓.
+
+4. $x = 42 : 6 = 7$.
+
+5. $5x - 3x = 9 + 3 \Rightarrow 2x = 12 \Rightarrow x = 6$. Comprobación: $5 \cdot 6 - 3 = 27$ y $3 \cdot 6 + 9 = 27$ ✓.
+
+6. $4x - 12 = 8 \Rightarrow 4x = 20 \Rightarrow x = 5$. Comprobación: $4 \cdot 2 = 8$ ✓.
+
+7. $\frac{x}{4} = 3 \Rightarrow x = 12$. Comprobación: $\frac{12}{4} + 2 = 5$ ✓.
+
+8. Ha dividido entre 2 el $2x$ y el 14, pero ha dejado el 6 sin dividir. Su resultado no cumple la ecuación: $2 \cdot 1 + 6 = 8 \neq 14$. Correcto: $2x = 14-6 = 8$, luego $x = 4$. Comprobación: $2 \cdot 4 + 6 = 14$ ✓.
+
+9. Si el primero es $x$, los otros son $x+1$ y $x+2$: $3x + 3 = 48 \Rightarrow x = 15$. Son **15, 16 y 17**. Comprobación: $15+16+17 = 48$ ✓.
+
+10. Los dos miembros son idénticos, así que se cumple siempre: **infinitas soluciones**. Cualquier número vale. No es una ecuación que resolver, sino una identidad.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Reconocer ecuación y solución | | | |
+| Transponer sin errores de signo | | | |
+| Resolver con paréntesis | | | |
+| Resolver con denominadores | | | |
+| Comprobar la solución | | | |
+| Plantear problemas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Explorador de igualdades: dos variables"** — PhET Interactive Simulations, Universidad de Colorado. Es literalmente la balanza del apartado 2: se manipulan los dos platos y se ve cuándo se rompe el equilibrio. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/equality-explorer-two-variables>
+- **Ecuaciones de primer grado — Proyecto Descartes (RED Descartes)** — Escenas interactivas con ecuaciones generadas al azar y corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

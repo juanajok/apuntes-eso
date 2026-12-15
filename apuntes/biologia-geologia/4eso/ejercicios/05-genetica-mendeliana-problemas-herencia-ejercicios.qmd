@@ -1,0 +1,82 @@
+---
+title: "Cuaderno de ejercicios — Genética mendeliana: problemas de herencia"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/05-genetica-mendeliana-problemas-herencia.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/05-genetica-mendeliana-problemas-herencia-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.4"
+    texto: "Elaborar hipótesis de manera científica y ser capaz de contrastarlas a través de la experimentación, observación o argumentación."
+  - codigo: "3.4"
+    texto: "Interpretar y analizar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas y obteniendo conclusiones razonadas y fundamentadas o valorar la imposibilidad de hacerlo."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Todos
+los cruces de este cuaderno usan especies, caracteres y cifras distintos de
+los que aparecen resueltos en el apunte: no encontrarás las respuestas
+copiando el apunte, tendrás que aplicar el mismo procedimiento a un caso
+nuevo. Las soluciones desarrolladas, con el cuadro de Punnett cuando
+corresponde, están en un fichero aparte:
+`05-genetica-mendeliana-problemas-herencia-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. El vocabulario de la herencia
+
+1. ● Un hámster de pelaje canela (dominante, C) tiene un hermano de pelaje crema (recesivo, c), y ambos padres son de pelaje canela. ¿Qué fenotipo tendrá siempre un hámster de genotipo cc?
+2. ● Para cada uno de los genotipos CC, Cc y cc del ejercicio anterior, indica si su fenotipo permite deducir con total seguridad el genotipo completo del animal, sí o no, y razónalo.
+3. ●● Un jerbo puede tener pelaje espolvoreado (dominante, E) o pelaje uniforme (recesivo, e). ¿Qué aspecto tendrá un jerbo heterocigoto? Razónalo.
+4. ●● Explica, con un ejemplo propio distinto al del hámster y al del jerbo, por qué dos progenitores de fenotipo dominante pueden tener descendencia de fenotipo recesivo, y por qué nunca puede ocurrir al revés.
+5. ●●● En una colonia de ranas, el verde intenso (V) domina sobre el verde pálido (v). Encuentras una rana verde intensa y no sabes si es VV o Vv con solo mirarla. Propón un cruce que te permita averiguarlo a partir de la descendencia obtenida.
+6. ●●● Un criador de canarios asegura que dos canarios de plumaje amarillo (dominante, A) «nunca pueden» tener una cría de plumaje blanco (recesivo, a). Evalúa si esa afirmación es correcta y, si no lo es, explica en qué condición sí sería posible ese resultado.
+
+## 2. Las leyes de Mendel y el cruce de un solo carácter
+
+7. ● En un cruce Ee × Ee, ¿cuántos tipos distintos de gametos puede formar cada progenitor?
+8. ● Si cruzas dos razas puras (homocigotas) que difieren en un carácter con dominancia completa, ¿qué proporción fenotípica se obtiene en toda la F1, según la primera ley de Mendel?
+9. ●● Se cruza una oveja de lana rizada (dominante, Z) homocigota con una de lana lisa (recesiva, z). Dibuja el cuadro de Punnett de la F1 e indica qué proporción de corderos de lana lisa aparece.
+10. ●● Esa F1 del ejercicio anterior se cruza entre sí (F1 × F1). Calcula la proporción fenotípica de la F2.
+11. ●●● En una plaga de moscas de la fruta, el color de ojos rojo (dominante, R) domina sobre el blanco (recesivo, r). Se cruzan dos moscas heterocigotas Rr. De 200 moscas de la descendencia, ¿cuántas se esperan de ojos rojos y cuántas de ojos blancos?
+12. ●●● Un vendedor de acuario asegura que un pez guppy de aleta larga (dominante) es «seguro» homocigoto porque sus dos padres tenían aleta larga. Evalúa esa afirmación y propón un cruce prueba que permita comprobarla.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: recuerda que el único genotipo que «delata» con seguridad su fenotipo es el homocigoto recesivo. Tenlo en cuenta para el apartado siguiente.
+:::
+
+## 3. El problema al revés: el cruce prueba
+
+13. ● Si en una camada de conejos aparece una cría de fenotipo recesivo, ¿qué puedes afirmar con total seguridad sobre su genotipo?
+14. ● ¿Puede una pareja de perros, ambos homocigotos recesivos para un carácter, tener algún cachorro de fenotipo dominante? Razona tu respuesta.
+15. ●● Un ganadero cruza dos cerdos de capa negra (dominante, N) y obtiene una camada de 9 cerditos: 7 negros y 2 rosados (recesivo). Deduce el genotipo de los dos padres.
+16. ●● Un floricultor tiene dos plantas de tulipán de flor amarilla (dominante) y, al cruzarlas, las 50 semillas que germinan dan todas flor amarilla, ninguna blanca. ¿Puede asegurar con esto que ambas plantas son homocigotas? ¿Qué otra explicación es posible?
+17. ●●● Diseña un cruce (indicando genotipos y resultado esperado) que permita distinguir, con una sola camada, si un gato de pelo negro es homocigoto o heterocigoto, sin esperar a que tenga descendencia con otro gato negro.
+18. ●●● Un apicultor cruza dos abejas reina de cuerpo dorado (dominante) y obtiene una descendencia de 40 abejas: 29 doradas y 11 oscuras (recesivo). Deduce el genotipo de las dos reinas y valora si la proporción observada se ajusta razonablemente a la esperada.
+
+## 4. Dos caracteres a la vez: el cruce dihíbrido
+
+19. ● ¿Cuántos tipos distintos de gametos forma un individuo doble heterocigoto para dos genes situados en cromosomas distintos?
+20. ● Escribe de memoria la proporción fenotípica típica de un cruce dihíbrido entre dos dobles heterocigotos.
+21. ●● En el maíz, el grano liso (dominante, L) domina sobre el rugoso (l), y el grano amarillo (dominante, A) domina sobre el morado (a). Se cruza una planta LlAa con otra LlAa. De las 16 combinaciones del cuadro de Punnett, ¿cuántas son dobles homocigotas? Escríbelas.
+22. ●● En esa misma cruza de maíz, ¿qué fracción de la descendencia se espera de grano rugoso y morado a la vez?
+23. ●●● En perros, pelo largo (dominante, P) y cola recta (dominante, C) son dos caracteres independientes. Un criador cruza dos perros PpCc y solo le interesan los cachorros de pelo corto (recesivo), sea cual sea el estado de la cola. ¿Qué fracción de la camada cumplirá esa condición? Explica cómo llegas a esa fracción sin dibujar las 16 casillas.
+24. ●●● En una planta de calabaza, el fruto de superficie lisa (dominante, S) y el color verde (dominante, V) son dos genes independientes. Se cruza una planta SsVv con otra ssvv. Calcula la proporción fenotípica esperada de la descendencia sin construir el cuadro completo de 16 casillas.
+
+## 5. ¿Encajan los datos con la teoría?
+
+25. ● Si esperas una proporción 3:1 sobre 120 descendientes, ¿cuántos se esperan de cada tipo?
+26. ● Si esperas una proporción 9:3:3:1 sobre 480 descendientes, ¿cuántos se esperan de cada uno de los cuatro grupos?
+27. ●● Un avicultor cruza dos gallinas heterocigotas para el color del plumaje (dominancia completa) y obtiene, sobre 48 pollitos, 24 de un color y 24 del otro. Compara este resultado con la hipótesis de un solo gen con dominancia completa y explica si la respalda o no.
+28. ●● En un vivero, 54 plantas de una especie tienen hoja lisa (dominante) y 18 tienen hoja rugosa (recesiva). Comprueba si esta proporción encaja con la hipótesis de un solo gen con dominancia completa.
+29. ●●● Un genetista cruza dos plantas dobles heterocigotas y obtiene, sobre 320 semillas, estos resultados: 172 de tipo A, 62 de tipo B, 58 de tipo C y 28 de tipo D. Comprueba si esta distribución se aproxima a la proporción 9:3:3:1 esperada en un cruce dihíbrido, calculando los valores esperados y comparándolos.
+30. ●●● Un laboratorio de mejora vegetal anuncia en una nota de prensa: «Hemos demostrado que el color de esta flor depende de dos genes», basándose en una única cosecha de solo 12 plantas cuya proporción no coincide exactamente con 9:3:3:1. Valora, con lo aprendido en este apartado, si una muestra de 12 plantas basta para sacar esa conclusión con seguridad.
+
+## Reto final
+
+31. ●●● En una especie de conejo, el color de ojos rojo (dominante, J) domina sobre el color rosado (recesivo, j), y la longitud de las orejas larga (dominante, O) domina sobre la corta (recesiva, o). Un criador cruza dos conejos JjOo y obtiene 160 gazapos. Calcula cuántos gazapos se esperan de ojos rosados y orejas largas a la vez.
+32. ●●● Retoma el cruce del ejercicio anterior. De los 160 gazapos, el criador cuenta realmente 12 de ojos rosados y orejas largas. Compara este dato con el valor esperado que has calculado y valora si la diferencia es razonable o si conviene sospechar de algún error en la hipótesis de partida.

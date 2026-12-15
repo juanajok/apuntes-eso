@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Inecuaciones de primer grado con una y dos variables"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/06-inecuaciones-primer-grado-una-dos-variables.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/06-inecuaciones-primer-grado-una-dos-variables-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+inecuaciones y situaciones de este cuaderno son distintas de las que
+aparecen resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`06-inecuaciones-primer-grado-una-dos-variables-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Inecuaciones de primer grado con una incógnita
+
+1. ● Resuelve $4x-7>x+8$.
+2. ● Aísla la $x$ en $-3x+5\le 20$, teniendo en cuenta que el coeficiente que la acompaña es negativo.
+3. ●● Resuelve $3(x-4)+7<2(x+5)$.
+4. ●●● Resuelve $\dfrac{x+4}{2} - \dfrac{x-1}{3} \ge 2$.
+5. ● Resuelve $5x+3<2x-6$.
+6. ●● Resuelve $4(x+2)-3 \ge 5(x-1)$.
+7. ●●● Resuelve $\dfrac{3x-2}{4} + 1 < \dfrac{x+6}{2}$.
+
+## 2. Solución como intervalo y en la recta real
+
+1. ● Aísla la $x$ en $5x-2\le 3x+8$ y escribe su solución en notación de intervalo.
+2. ● Propón una inecuación de primer grado cuyo conjunto solución sea, precisamente, el intervalo $(-3,+\infty)$.
+3. ●● Resuelve $3(x-2) > 2x - 1$; señala si el extremo de la solución queda incluido o no, y hacia qué lado se extiende la representación en la recta real.
+4. ●●● Determina para qué valores de $x$ tiene sentido la expresión $\sqrt{3x-12}$, y da el resultado en forma de intervalo.
+5. ● Resuelve $-4x+8 < 0$ y expresa la solución como intervalo.
+6. ●● Resuelve $2(x+3) \le 4x - 2$; indica si el extremo de la solución se incluye, y en qué sentido se prolongaría sobre la recta real.
+7. ●●● ¿Para qué valores de $x$ está definida $\sqrt{10-2x}$? Exprésalo como intervalo.
+
+## 3. Inecuaciones con dos variables: semiplanos
+
+1. ● La recta $2x+y=8$ corta a los ejes en dos puntos; localízalos y razona si esa recta debería dibujarse continua o a trazos para representar $2x+y>8$.
+2. ● Sustituye el origen en la inecuación $x+2y<-3$ para saber si la cumple, y a partir de ahí indica en qué semiplano respecto a la recta $x+2y=-3$ se encuentra la solución.
+3. ●● Representa gráficamente la solución de $3x-y\le 6$, localizando primero dónde corta esa recta a cada eje y eligiendo después un punto que no esté sobre ella para decidir qué semiplano sombrear.
+4. ●●● Una furgoneta de reparto puede transportar como mucho $x$ cajas pequeñas e $y$ cajas grandes, con la condición $x+4y\le 40$. Comprueba si es posible transportar $20$ cajas pequeñas y $6$ cajas grandes a la vez, sustituyendo esos valores en la inecuación.
+5. ● Encuentra los puntos donde la recta $x-3y=6$ cruza los ejes de coordenadas, y decide si el trazo de esa recta sería continuo o discontinuo al representar $x-3y\ge 6$.
+6. ●● La recta $y=3x$ pasa por el origen, así que no sirve como punto de prueba; usa en su lugar $(1,0)$ para representar la solución de $y>3x$.
+7. ●●● Un mercadillo vende bisutería a $x$ euros la unidad y bufandas a $y$ euros la unidad, con la restricción de precios $2x+y\ge 15$. Comprueba si los precios $x=6$ e $y=2$ cumplen esa restricción.
+
+## Reto final
+
+1. ●●● Aísla la $x$ en $\dfrac{2x+1}{3} \ge x - 3$ y da el resultado en notación de intervalo.
+2. ●●● Propón una inecuación de primer grado con una incógnita tal que, al representarla en la recta real, quede un círculo vacío en el $7$ con una flecha hacia la derecha.
+3. ●●● Comprueba si el punto $(2,-1)$ cumple a la vez las dos inecuaciones $x+y\le 5$ y $x-y\ge 1$; si las cumple ambas, ese punto pertenece a la región solución del sistema formado por las dos.
+4. ●●● Un puesto de mercado gana 2 € por cada bufanda y 3 € por cada gorro que vende; para cubrir gastos necesita ganar al menos 24 € al día, lo que da la inecuación $2x+3y\ge 24$ (con $x$ bufandas e $y$ gorros). Comprueba si vender $6$ bufandas y $3$ gorros basta para cubrir gastos, y decide además si el punto $(0,0)$ pertenece al semiplano solución.

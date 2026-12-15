@@ -1,0 +1,80 @@
+---
+title: "Solucionario — La nutrición II: respiración, circulación y excreción"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/06-nutricion-respiracion-circulacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El aparato respiratorio
+
+1. Laringe → tráquea → bronquiolos → alvéolos.
+
+2. La **laringe**.
+
+3. Al dividir todo el volumen disponible en unos 300 millones de saquitos diminutos en vez de un único saco grande, la superficie total de contacto entre el aire y los capilares se multiplica enormemente; muchas bolsas pequeñas ofrecen mucha más superficie conjunta que una sola bolsa grande del mismo volumen.
+
+4. Al respirar por la boca en vez de por la nariz, el aire no pasa por las fosas nasales, así que llega a los pulmones **sin filtrar, más frío y más seco** de lo que llegaría si entrara por la nariz.
+
+5. «Respirar hondo» describe solo el movimiento de aire hacia dentro y hacia fuera de los pulmones, es decir, la **ventilación pulmonar**, que ocurre en los pulmones. La **respiración celular**, en cambio, es el proceso por el que cada célula del cuerpo obtiene energía combinando glucosa y oxígeno, ocurre en las mitocondrias de cada célula y no se detiene nunca, aunque en ese momento no estés respirando profundamente de forma consciente.
+
+6. Porque el aire que espira una persona todavía conserva alrededor de un 16 % de oxígeno, frente al 21 % del aire que se inspira; esa cantidad sigue siendo suficiente para que, al insuflarlo en los pulmones de la víctima, le llegue oxígeno aprovechable a la sangre.
+
+## Soluciones — 2. El aparato circulatorio
+
+7. Las **plaquetas**.
+
+8. En la **aurícula izquierda**, que recibe la sangre que llega por las venas pulmonares ya oxigenada.
+
+9. Las válvulas impiden que la sangre retroceda entre una cavidad y otra, garantizando que circule en un único sentido. Si el corazón careciera de válvulas desde el nacimiento, parte de la sangre retrocedería en cada latido en vez de avanzar, el corazón tendría que esforzarse mucho más para mover la misma cantidad de sangre hacia delante, y con el tiempo el bombeo resultaría mucho menos eficaz.
+
+10. La hemoglobina de los glóbulos rojos es la molécula que transporta el oxígeno, y necesita hierro para formarse correctamente. Si el hierro escasea, se produce menos hemoglobina disponible, de modo que la sangre transporta menos oxígeno a los tejidos; la persona notará entonces que se agota con mucha más facilidad de lo habitual y que le cuesta recuperar el aliento incluso con esfuerzos moderados, porque sus células no reciben la cantidad de oxígeno que necesitarían para producir energía con normalidad.
+
+11. Al no tener núcleo, el glóbulo rojo dispone de más espacio interno libre para almacenar hemoglobina, la molécula que transporta el oxígeno; es una adaptación que sacrifica una estructura que ya no necesita (el núcleo) a cambio de aumentar su capacidad de transporte de oxígeno.
+
+12. Las arterias reciben la sangre directamente impulsada por el corazón, a mucha presión, así que necesitan paredes gruesas y elásticas para resistir ese empuje sin romperse. Las venas, en cambio, transportan la sangre de vuelta ya con mucha menos presión, por lo que no necesitan paredes tan resistentes; en su lugar cuentan con válvulas que ayudan a que la sangre no retroceda.
+
+## Soluciones — 3. La doble circulación
+
+13. **Falso.** Es justo al revés: la circulación **menor o pulmonar** conecta el corazón con los pulmones para oxigenar la sangre, y la circulación **mayor o general** conecta el corazón con todo el cuerpo para repartir el oxígeno y los nutrientes.
+
+14. La **vena cava** lleva sangre **sin oxigenar**, de vuelta al corazón desde el cuerpo. La **arteria aorta** lleva sangre **oxigenada**, hacia el cuerpo.
+
+15. En este caso concreto, pintar la arteria pulmonar de azul sí encajaría con el **tipo de sangre** que transporta, porque es la única arteria que lleva sangre sin oxígeno. Pero rompe el convenio habitual de pintar de rojo todas las arterias y de azul todas las venas, precisamente porque ese convenio se basa en el contenido de oxígeno y no en si el vaso es arteria o vena por definición.
+
+16. La sangre, tenga o no oxígeno, nunca es azul: es de un rojo más oscuro, granate, cuando lleva poco oxígeno, y de un rojo más vivo cuando lleva mucho. El aspecto azulado de las venas a través de la piel se debe a cómo se dispersa la luz al atravesar los tejidos que las cubren, no al color real de la sangre que circula por dentro.
+
+17. La molécula de CO₂ sale de la célula del brazo y pasa a un capilar sanguíneo cercano; viaja por las venas del brazo hasta llegar a la **vena cava**, que la lleva a la **aurícula derecha** y de ahí al **ventrículo derecho**; desde el ventrículo derecho sale por la **arteria pulmonar** hacia los pulmones, donde atraviesa la pared de un capilar y pasa al interior de un alvéolo, desde donde se expulsa al exterior con la espiración.
+
+18. La sangre que sale del ventrículo izquierdo por la aorta ya ha pasado antes por la circulación menor, donde se oxigenó en los pulmones; por eso llega al pie cargada de oxígeno. Una vez en los capilares del pie, las células toman ese oxígeno y liberan CO₂, así que la sangre que emprende el regreso por las venas hacia el corazón ya ha perdido ese oxígeno y lo hace por el lado derecho del corazón, camino de nuevo de los pulmones.
+
+## Soluciones — 4. El aparato excretor
+
+19. Se llaman **nefronas**.
+
+20. Ese conducto es el **uréter**; después, la orina sale al exterior a través de la **uretra**.
+
+21. La formación de la orina ocurre en dos etapas sucesivas dentro de cada nefrona, no en un único paso. En la primera, llamada **filtración**, un ovillo de capilares deja escapar hacia el túbulo casi todos los componentes líquidos de la sangre —agua, sales, azúcar, aminoácidos y urea, entre otros—, reteniendo únicamente las células y las moléculas más grandes como las proteínas; ese líquido inicial todavía no es orina, sino el punto de partida. En la segunda etapa, la **reabsorción**, mientras ese líquido recorre el resto del túbulo, buena parte de lo que interesa conservar vuelve a introducirse en la sangre: prácticamente todo el líquido filtrado, el azúcar por completo y una parte de las sales, ajustada según lo que el cuerpo necesite en ese momento. Lo que no se recupera en esta segunda fase constituye la orina definitiva.
+
+22. Filtrar mucho más de lo que se necesita y después recuperar selectivamente lo que interesa permite ajustar con muchísima precisión, momento a momento, cuánta agua y cuántas sales conserva el cuerpo; sería mucho más difícil lograr ese ajuste fino filtrando solo la cantidad exacta que se va a necesitar.
+
+23. En una persona sana, prácticamente toda la glucosa que se filtra en el riñón se recupera después en la fase de **reabsorción**, así que no debería quedar nada en la orina. Si en un paciente diabético mal controlado hay demasiada glucosa en la sangre, la cantidad que llega a filtrarse supera lo que el riñón es capaz de reabsorber, y el exceso que no puede recuperarse acaba quedándose en la orina.
+
+24. Por ejemplo: cuando el hígado transforma una sustancia tóxica que circulaba en la sangre y el riñón la elimina finalmente por la orina, se trata de **excreción**, porque es un residuo que las células habían producido y que viajaba dentro de la sangre. En cambio, cuando alguien come maíz y parte de la piel de ese maíz sale intacta en las heces porque nunca llegó a absorberse, se trata de **egestión**, porque ese resto nunca entró realmente en el cuerpo.
+
+## Soluciones — 5. Los cuatro aparatos, un solo trabajo
+
+25. El aparato **respiratorio**, que expulsa el CO₂ hacia el exterior en la espiración después de que el circulatorio lo haya traído desde las células.
+
+26. El aparato **digestivo**, que absorbe el nutriente en el intestino delgado y lo pasa a la sangre, y el aparato **circulatorio**, que lo transporta después hasta los capilares de la célula muscular.
+
+27. Están trabajando de forma coordinada el **digestivo** (aporta la glucosa del bocadillo que ya se está digiriendo y absorbiendo), el **respiratorio** (aumenta su ritmo para aportar más oxígeno al esfuerzo) y el **circulatorio** (bombea con más fuerza y rapidez para repartir ese oxígeno y esa glucosa hasta los músculos de las piernas que están trabajando).
+
+28. Ambas estructuras resuelven el mismo problema: conseguir la mayor superficie de contacto posible en muy poco espacio, mediante pliegues repetidos. Los alvéolos multiplican esa superficie para que el oxígeno y el dióxido de carbono puedan pasar de un lado a otro de su pared lo más rápido posible; las vellosidades la multiplican para que quepan muchas más moléculas de nutrientes atravesando la pared intestinal hacia la sangre por unidad de longitud del tubo.
+
+29. Aunque el fallo empiece en el riñón, la sangre con exceso de urea y otras sustancias de desecho circula por todo el cuerpo gracias al aparato circulatorio, así que esas sustancias tóxicas llegan también a órganos y células que no tienen nada que ver con la formación de la orina; por eso una insuficiencia renal grave puede provocar cansancio generalizado y daño en otros órganos, no solo problemas urinarios.
+
+30. La glucosa entra por la **boca**, donde comienza la digestión; a lo largo del tubo digestivo se completa su digestión y, sobre todo en el intestino delgado, es **absorbida** hacia la sangre a través de las vellosidades; el aparato **circulatorio** la transporta después por los vasos sanguíneos hasta los capilares del talón; allí, la célula del talón la utiliza junto con el oxígeno que le ha aportado el aparato **respiratorio** a través de la sangre, y mediante la respiración celular obtiene la energía que necesita.

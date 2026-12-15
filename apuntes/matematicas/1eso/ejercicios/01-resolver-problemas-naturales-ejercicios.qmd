@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — Resolver problemas y números naturales"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/01-resolver-problemas-naturales.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/01-resolver-problemas-naturales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar enunciados de problemas matemáticos sencillos organizando los datos dados, estableciendo las relaciones básicas y directas entre ellos y analizando las preguntas formuladas."
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema sencillo usando las estrategias adecuadas."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-resolver-problemas-naturales-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Las cuatro fases
+
+1. ● Enumera, en el orden correcto, las cuatro fases por las que pasa la resolución de un problema.
+2. ● Explica con tus palabras por qué conviene no saltarse la fase de comprender.
+3. ●● Separa datos, pregunta y relación: «Una biblioteca tiene 24 estanterías con 32 libros cada una. Se han prestado 150 libros. ¿Cuántos libros quedan en las estanterías?»
+4. ●●● Desarrolla por escrito la solución completa del problema anterior, pasando una por una por las cuatro fases.
+
+## 2. Seis estrategias
+
+5. ● Indica qué estrategia usarías para: «pensé un número, le sumé 8, multipliqué el resultado por 2 y obtuve 30».
+6. ●● Resuelve ese problema y comprueba el resultado.
+7. ●● A lo largo de un paseo recto de 60 m se plantan árboles cada 10 m, colocando uno en cada extremo. Apóyate en un dibujo de un tramo más corto para averiguar cuántos árboles hacen falta.
+8. ●● Explica la diferencia entre probar valores al azar y aplicar un ensayo y error organizado.
+9. ●●● Un problema habla de 720 espectadores repartidos en filas de un teatro. Explica cómo abordarías ese problema simplificándolo primero.
+
+## 3. La jerarquía de las operaciones
+
+10. ● Calcula: $6 + 3 \cdot 4$ y $(6 + 3) \cdot 4$.
+11. ● Calcula: $18 - 2 \cdot 5 + 3$.
+12. ●● Calcula: $24 : 6 \cdot 2$ y $24 : (6 \cdot 2)$.
+13. ●● Calcula: $40 - [10 + 3 \cdot (6 - 2)]$.
+14. ●●● Coloca paréntesis en $5 + 3 \cdot 3 - 4$ para que el resultado sea 20.
+
+## 4. Calcular con cabeza
+
+15. ● Calcula mentalmente: $38 + 47$.
+16. ● Calcula mentalmente: $15 \cdot 8$.
+17. ●● Calcula mentalmente usando la distributiva: $8 \cdot 103$.
+18. ●● Calcula mentalmente agrupando en parejas redondas: $17 + 8 + 3 + 12$.
+19. ●●● Indica qué propiedad aplicas en cada paso al calcular $5 \cdot 18 \cdot 2$.
+
+## 5. Comprobar: la fase que nadie hace
+
+20. ● Sin hacer la cuenta exacta, estima el resultado de $297 \cdot 31$.
+21. ●● Un compañero dice que $53 \cdot 41 = 353$. Sin operar, indica por qué esa respuesta no puede ser correcta.
+22. ●● Explica en qué consiste comprobar deshaciendo la operación al revés, y por qué aporta más que repetir la misma cuenta.
+23. ●●● Un alumno resuelve «¿cuántos minutos hay en 2 horas y cuarto?» y responde 135. Comprueba si es correcto, usando dos formas distintas de verificarlo.
+
+## 6. Cuando te atascas
+
+24. ● Menciona dos cosas que puedes hacer cuando te quedas bloqueado en un problema.
+25. ●● Explica por qué localizar con precisión dónde falló un cálculo enseña más que quedarte solo con el resultado correcto.
+26. ●●● Piensa en un ejercicio de otra asignatura que te haya costado esta semana, identifica el paso concreto donde te bloqueaste y descríbelo en una frase.
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 1 y 3: en un almacén hay 6 estanterías con 45 cajas cada una, y se han retirado 38 cajas. Aplica las cuatro fases para averiguar cuántas cajas quedan, mostrando el cálculo con la jerarquía de operaciones correcta.
+28. ●●● Une lo aprendido en los apartados 4 y 5: calcula mentalmente $997 + 358$ explicando el atajo utilizado, y después estima el resultado de $411 \cdot 29$ para comprobar que un cálculo exacto de esa multiplicación tendría sentido.
+29. ●●● Une lo aprendido en los apartados 2 y 6: pienso un número, le resto 7 y multiplico el resultado por 3, obteniendo 24. Si te atascas, aplica primero una estrategia del apartado 2 para plantear el camino inverso, y si aun así no lo ves, alguna técnica del apartado 6 para desbloquearte. ¿Qué número pensé? Comprueba la respuesta.

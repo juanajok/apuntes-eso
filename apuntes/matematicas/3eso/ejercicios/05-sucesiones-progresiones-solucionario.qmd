@@ -1,0 +1,111 @@
+---
+title: "Solucionario — Sucesiones y progresiones"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/05-sucesiones-progresiones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Sucesiones
+
+1. $a_1=5\cdot1-2=3$, $a_2=5\cdot2-2=8$, $a_3=5\cdot3-2=13$, $a_{10}=5\cdot10-2=48$.
+
+2. Sumando 6 cada vez a partir de $a_1=8$: $a_2=8+6=14$, $a_3=14+6=20$,
+   $a_4=20+6=26$.
+
+3. Multiplicando por 5 cada vez a partir de $a_1=4$: $a_2=4\cdot5=20$,
+   $a_3=20\cdot5=100$, $a_4=100\cdot5=500$.
+
+4. De un término al siguiente se suma siempre 7 ($13-6=7$, $20-13=7$,
+   $27-20=7$), así que $a_n=7n+c$. Como $a_1=6$, tiene que ser $7\cdot1+c=6$,
+   de donde $c=-1$: $a_n=7n-1$.
+
+5. De una fila a la siguiente se añaden siempre 6 macetas más ($9-3=6$,
+   $15-9=6$, $21-15=6$), así que $a_n=6n+c$. Como $a_1=3$, resulta $c=-3$:
+   $a_n=6n-3$. La fila 25 llevará $a_{25}=6\cdot25-3=147$ macetas.
+
+## Soluciones — 2. Progresiones aritméticas
+
+1. La diferencia es $d=11-5=6$, así que $a_n=6n+(5-6)=6n-1$.
+
+2. $a_{12}=9+(12-1)\cdot4=9+44=53$.
+
+3. $a_{15}=6+(15-1)\cdot3=6+42=48$; $S_{15}=\dfrac{15\cdot(6+48)}{2}=
+   \dfrac{810}{2}=405$.
+
+4. $d=\dfrac{52-8}{12-1}=\dfrac{44}{11}=4$; $S_{12}=\dfrac{12\cdot(8+52)}{2}=
+   \dfrac{720}{2}=360$.
+
+5. $a_{20}=18+(20-1)\cdot5=18+95=113$ butacas en la fila 20;
+   $S_{20}=\dfrac{20\cdot(18+113)}{2}=\dfrac{2\,620}{2}=1\,310$ butacas en
+   total.
+
+## Soluciones — 3. Progresiones geométricas
+
+1. Cada término es el doble del anterior ($r=2$), así que $a_n=4\cdot
+   2^{\,n-1}$.
+
+2. $a_5=6\cdot3^{4}=6\cdot81=486$.
+
+3. $a_5=200\cdot0{,}5^{4}=200\cdot0{,}0625=12{,}5$.
+
+4. El primer día, 5 personas, hace de $a_1=5$; cada día siguiente se
+   multiplica por 4 el número de personas del día anterior, así que ese 4
+   hace de razón, $r=4$. Como cada término se obtiene multiplicando el
+   anterior por un número fijo, la evolución es una progresión geométrica.
+
+5. Aritmética: $a_6=4+(6-1)\cdot10=4+50=54$. Geométrica: $a_6=4\cdot3^{5}=
+   4\cdot243=972$. La geométrica ha crecido muchísimo más: multiplicar
+   repetidamente dispara el valor, mientras que sumar una cantidad fija lo
+   hace crecer solo de forma constante.
+
+## Soluciones — 4. Suma de una progresión geométrica
+
+1. $S_5=\dfrac{6\cdot(2^5-1)}{2-1}=\dfrac{6\cdot31}{1}=186$.
+
+2. Con $a_1=2$ y $r=3$: $S_5=\dfrac{2\cdot(3^5-1)}{3-1}=\dfrac{2\cdot242}{2}=
+   242$ personas.
+
+3. $S_6=\dfrac{50\cdot(0{,}5^6-1)}{0{,}5-1}=\dfrac{50\cdot(-0{,}984375)}{-0{,}5}
+   =98{,}4375$.
+
+4. $C_f=1\,500\cdot1{,}05^4\approx1\,500\cdot1{,}21550625=1\,823{,}26$ €. La
+   razón de la progresión geométrica es $r=1{,}05$: cada año el capital del
+   año anterior se multiplica por ese valor.
+
+5. Con $a_1=1$ y $r=3$, cinco generaciones (de la 0 a la 4):
+   $S_5=\dfrac{1\cdot(3^5-1)}{3-1}=\dfrac{242}{2}=121$ personas en total.
+
+## Reto final
+
+1. Como cada término se obtiene sumando 9 al anterior, es una progresión
+   aritmética con $d=9$; su término general es $a_n=5+(n-1)\cdot9=9n-4$.
+   $a_{10}=9\cdot10-4=86$; $S_{10}=\dfrac{10\cdot(5+86)}{2}=\dfrac{910}{2}
+   =455$.
+
+2. Aritmética: $a_6=4+(6-1)\cdot10=54$. Geométrica: $a_6=4\cdot3^{5}=972$.
+   Aunque ambas parten del mismo valor, una avanza sumando siempre lo mismo
+   y la otra multiplicando siempre por lo mismo; multiplicar de forma
+   repetida acelera el crecimiento mucho más deprisa que sumar una
+   cantidad constante, y esa diferencia se nota cada vez más a medida que
+   $n$ crece.
+
+3. $a_6=7\cdot2^{5}=7\cdot32=224$; $S_6=\dfrac{7\cdot(2^6-1)}{2-1}=
+   \dfrac{7\cdot63}{1}=441$.
+
+4. Multiplicando por 4 cada vez, se trata de una progresión geométrica con
+   $r=4$: $a_2=12$, $a_3=48$, $a_4=192$, $a_5=768$. La suma de esos cinco
+   términos es $S_5=\dfrac{3\cdot(4^5-1)}{4-1}=\dfrac{3\cdot1\,023}{3}=
+   1\,023$.
+
+5. Primer club (aritmética, $a_1=8$, $d=6$): $a_{10}=8+(10-1)\cdot6=8+54=
+   62$ €. Segundo club (geométrica, $a_1=8$, $r=1{,}05$): $a_{10}=8\cdot
+   1{,}05^{9}\approx12{,}41$ €. En el año 10 la primera cuota es bastante
+   más alta. Para que la segunda terminase superando a la primera haría
+   falta esperar muchísimos años más: al multiplicar siempre por el mismo
+   número mayor que 1, tarde o temprano ese crecimiento acaba imponiéndose
+   sobre uno que solo suma una cantidad fija cada vez, aunque al principio
+   avance mucho más despacio.

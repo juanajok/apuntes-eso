@@ -1,0 +1,75 @@
+---
+title: "Cuaderno de ejercicios — Sexualidad, prevención y responsabilidad"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/11-sexualidad-prevencion.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/11-sexualidad-prevencion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones sobre Biología y Geología localizando, seleccionando y organizando información de distintas fuentes y citándolas correctamente."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`11-sexualidad-prevencion-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado. Este tema trata contenidos que pueden resultar sensibles;
+los ejercicios están planteados con el mismo respeto y la misma seriedad que
+el apunte.
+:::
+
+## 1. Sexo y sexualidad no son lo mismo
+
+1. ● Explica con tus propias palabras la diferencia entre sexo y sexualidad.
+2. ● ¿Qué es la orientación sexual?
+3. ●● Justifica por qué la sexualidad no se puede reducir a una sola etapa de la existencia, sino que se manifiesta de manera distinta en cada momento vital, desde la infancia hasta la vejez.
+4. ●● Un compañero de clase comenta que la orientación sexual de otra persona «es una elección rara que habría que corregir». Explica, con lo que dice el currículo sobre la diversidad, qué falla en esa idea.
+5. ●●● Diferencia, con un ejemplo de cada una, una opinión legítima y un acto de discriminación relacionado con la identidad de una persona.
+
+## 2. El consentimiento
+
+6. ● Enumera las cinco propiedades que debe tener el consentimiento.
+7. ● ¿Puede considerarse consentimiento el hecho de que alguien no diga que no en ningún momento? Justifica la respuesta.
+8. ●● Distingue, aportando un ejemplo propio que no aparezca en el apunte, entre acceder a algo por miedo o presión y dar un consentimiento real.
+9. ●● Un chico le dice a su pareja: «Como la otra vez no protestaste, hoy tampoco hace falta que te pregunte». Indica qué propiedad del consentimiento está ignorando esa frase y por qué.
+10. ●●● Analiza esta situación: tras varios meses de relación, una persona le dice a la otra que «si de verdad la quisiera, se daría cuenta sola de lo que necesita, sin tener que explicárselo cada vez». Identifica qué señal de alarma aparece en esa frase y explica por qué no es una muestra de buen trato.
+
+## 3. Asertividad: decir lo que se piensa sin agredir
+
+11. ● Define qué es la asertividad.
+12. ● Clasifica estas tres respuestas ante un plan que no apetece como pasiva, agresiva o asertiva: «Bueno, vale, como quieras» / «Prefiero no ir, y no voy a cambiar de idea» / «Eres un plasta, deja de insistir».
+13. ●● Explica en qué consiste la técnica del «disco rayado» y pon un ejemplo de una frase que la aplique.
+14. ●● ¿Por qué hablar en primera persona («prefiero no hacer esto») suele funcionar mejor que acusar directamente a la otra persona («tú siempre me presionas»)?
+15. ●●● Escribe una respuesta asertiva ante esta frase: «Si no vienes al plan es porque ya no confías en el grupo».
+
+## 4. Las infecciones de transmisión sexual
+
+16. ● Nombra tres ITS causadas por un virus y dos causadas por una bacteria.
+17. ● ¿Qué método de prevención es eficaz frente a las ITS y frente al embarazo al mismo tiempo?
+18. ●● Explica por qué el hecho de que muchas ITS no den síntomas las hace más peligrosas de cara a su transmisión.
+19. ●● ¿Por qué la sífilis puede curarse con un tratamiento y el herpes genital, en cambio, no?
+20. ●●● Un chico que ha tenido varias parejas nuevas sostiene que ya no hace falta usar preservativo con la actual, porque «hace un año me hice un análisis y no tenía ninguna infección». Explica por qué esa prueba de hace un año no dice nada sobre su situación actual.
+
+## 5. Los métodos anticonceptivos
+
+21. ● Indica de qué tipo de método anticonceptivo es el DIU de cobre y explica brevemente cómo actúa.
+22. ● ¿Cuál es el único tipo de método anticonceptivo que protege también frente a las ITS?
+23. ●● Explica en qué consiste la doble protección y por qué se recomienda combinar un método hormonal con el preservativo.
+24. ●● ¿Por qué el método del calendario resulta especialmente poco fiable durante la adolescencia?
+25. ●●● Una pareja utiliza la marcha atrás como único método y comenta que «nunca ha habido ningún problema». Explica, con argumentos biológicos, por qué esa ausencia de problemas hasta ahora no demuestra que el método sea seguro.
+
+## 6. Dónde preguntar
+
+26. ● Nombra dos lugares donde una persona menor de edad puede resolver una duda sobre sexualidad con un profesional, de forma confidencial.
+27. ● ¿Es fiable, en general, la información sobre sexualidad que circula entre amistades? Justifica la respuesta.
+28. ●● Explica por qué la pornografía no es una buena fuente para aprender cómo son las relaciones sexuales reales.
+29. ●● Aplica los criterios de valoración de fuentes (quién firma, con qué fin, qué evidencia aporta) para decidir si una cuenta de redes sociales que vende «suplementos para mejorar la fertilidad» es una fuente fiable sobre salud sexual.
+30. ●●● Un amigo te cuenta que tiene dudas sobre una posible infección, pero le da vergüenza acudir al centro de salud porque teme que sus padres se enteren. Explica qué le dirías, apoyándote en las características de la atención en un centro de salud o centro joven.

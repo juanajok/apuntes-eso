@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — La atmósfera"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/04-atmosfera.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/04-atmosfera-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+  - codigo: "5.2"
+    texto: "Entender y adoptar hábitos sostenibles analizando las actividades propias y ajenas, a partir de los propios razonamientos y de la información adquirida."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`04-atmosfera-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. De qué está hecho el aire
+
+1. ● Cita los dos gases mayoritarios del aire y su porcentaje aproximado.
+2. ● Verdadero o falso, justificando: «El gas más abundante en el aire es el oxígeno».
+3. ●● Una bombona para bucear se rellena con aire comprimido, no con oxígeno puro. Explica, con lo que sabes de la composición del aire, por qué no interesa respirar oxígeno puro durante un buceo largo.
+4. ●● En una encuesta hecha a 200 personas de un barrio, el 78 % dice que prefiere desplazarse andando y el 21 % en coche. Calcula cuántas personas hay en cada grupo y, después, señala qué otro dato del apartado tiene exactamente esos mismos porcentajes.
+5. ●●● El nitrógeno y el oxígeno se mantienen casi constantes en el aire de cualquier lugar del planeta, mientras que el vapor de agua cambia mucho de un día a otro y de una ciudad a otra. Propón una explicación razonada de por qué el vapor de agua se comporta de forma tan distinta a los demás componentes.
+
+## 2. Las capas de la atmósfera
+
+6. ● ¿En qué capa de la atmósfera vuelan habitualmente los aviones comerciales de pasajeros?
+7. ● Ordena de la superficie hacia arriba las cinco capas de la atmósfera.
+8. ●● Un excursionista sale de un refugio de montaña donde el termómetro marca 26 ºC y asciende a una cumbre situada 5 km más arriba. ¿Qué temperatura aproximada encontrará si la temperatura baja al ritmo habitual en la troposfera?
+9. ●● Un satélite meteorológico orbita a 300 km de altitud. Indica en qué capa se encuentra y describe un fenómeno típico que podría observarse a esa altura.
+10. ●●● Un globo sonda meteorológico revienta a 55 km de altura. Indica en qué capa ha ocurrido y explica, apoyándote en la tabla de capas, cómo has llegado a esa conclusión.
+
+## 3. Para qué sirve la atmósfera
+
+11. ● Cita dos funciones de la atmósfera que hacen posible la vida en la superficie terrestre.
+12. ● ¿Qué tipo de radiación absorbe principalmente la capa de ozono de la estratosfera?
+13. ●● En 1987 numerosos países firmaron un tratado internacional para prohibir el uso de determinados gases en aerosoles y neveras. Relaciona esa decisión con el estado actual de la capa de ozono.
+14. ●● Una persona pasa varias horas tomando el sol en la playa sin protección solar. Explica qué papel desempeña la atmósfera para que la radiación que recibe no sea aún más dañina.
+15. ●●● Un compañero de clase afirma: «Si se soluciona el agujero de la capa de ozono, se soluciona también el cambio climático». Indica si la afirmación es correcta y razona tu respuesta.
+
+## 4. El efecto invernadero
+
+16. ● ¿Qué gas es el principal responsable del aumento actual del efecto invernadero?
+17. ● Verdadero o falso, justificando: «El efecto invernadero es un fenómeno dañino que habría que eliminar por completo».
+18. ●● Un invernadero de cristal para cultivar hortalizas alcanza temperaturas muy altas en su interior en un día soleado, aunque sus paredes no sean de los mismos gases que la atmósfera. Explica el parecido entre ambos procesos.
+19. ●● Explica con tus propias palabras la diferencia entre el efecto invernadero natural y el aumento del efecto invernadero causado por la actividad humana.
+20. ●●● Dos países se comprometen en un acuerdo internacional a reducir a la mitad sus emisiones de CO₂ en diez años. Explica qué consecuencia cabría esperar sobre el ritmo de calentamiento del planeta si el acuerdo se cumple.
+
+## 5. La contaminación del aire
+
+21. ● Cita dos contaminantes del aire distintos e indica el origen principal de cada uno.
+22. ● ¿Qué familia de contaminantes es la principal responsable de la lluvia ácida?
+23. ●● Una ciudad emite avisos por ozono troposférico en los días más calurosos del verano. Explica por qué el ozono, que en otra capa nos protege, se considera aquí un contaminante.
+24. ●● Una fuente histórica de piedra caliza situada en una plaza muy transitada por tráfico rodado se ha ido erosionando de forma anómala en los últimos años. Propón una explicación relacionada con la contaminación del aire.
+25. ●●● Un ayuntamiento debe elegir entre limitar el tráfico privado en el centro de la ciudad o repartir mascarillas gratuitas en los días de más contaminación. Argumenta cuál de las dos medidas ataca mejor el origen del problema.
+
+## Reto final
+
+26. ●● Relaciona cada capa con un fenómeno que ocurre en ella: troposfera, estratosfera, mesosfera, termosfera → se desintegran los meteoritos · ocurre el tiempo atmosférico · están las auroras · está la capa de ozono.
+27. ●●● Explica con tus propias palabras por qué el CO₂, siendo solo el 0,04 % del aire, tiene tanta importancia para la temperatura del planeta.
+28. ●●● Imagina que la capa de ozono desapareciera por completo de un día para otro. Describe dos consecuencias probables para los seres vivos, relacionando tu respuesta con lo aprendido en los apartados 1 y 3.

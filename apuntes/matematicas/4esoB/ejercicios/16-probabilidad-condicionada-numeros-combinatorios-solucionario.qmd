@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Probabilidad condicionada y números combinatorios"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 16
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/16-probabilidad-condicionada-numeros-combinatorios-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Sucesos dependientes e independientes
+
+1. $P(A)\cdot P(B)=\dfrac{1}{6}\cdot\dfrac{1}{2}=\dfrac{1}{12}$, que coincide con $P(A\cap B)=\dfrac{1}{12}$. Se cumple la igualdad: **son independientes**.
+
+2. No, no se esperan independientes: al sacar la primera ficha amarilla sin devolverla, quedan menos amarillas (y menos fichas en total) para la segunda extracción, así que la composición de la urna —y con ella la probabilidad de la segunda ficha— queda condicionada por lo que salió antes.
+
+3. $P(A)=\dfrac{4}{10}=\dfrac{2}{5}$. Tras sacar una amarilla quedan $3$ amarillas de $9$ fichas: $P(B|A)=\dfrac{3}{9}=\dfrac{1}{3}$.
+
+4. $P(A\cap B)=\dfrac{4}{10}\cdot\dfrac{3}{9}=\dfrac{12}{90}=\dfrac{2}{15}$. Si fueran independientes, con $P(B)=4/10$, el producto sería $\dfrac{4}{10}\cdot\dfrac{4}{10}=\dfrac{16}{100}=\dfrac{4}{25}$. Como $\dfrac{2}{15}\neq\dfrac{4}{25}$, se confirma que **no son independientes**.
+
+5. $P(A)\cdot P(B)=\dfrac{1}{6}\cdot\dfrac{1}{2}=\dfrac{1}{12}$, y $P(A\cap B)=\dfrac{3}{36}=\dfrac{1}{12}$ también. Se cumple la igualdad: **son independientes**.
+
+6. Al no devolver la carta extraída, el número total de cartas disminuye en una unidad para la segunda extracción, y además puede cambiar el número de cartas favorables (si la primera era, por ejemplo, del mismo palo que se busca en la segunda). Como las probabilidades de la segunda extracción se calculan sobre un mazo distinto según lo que haya salido antes, el resultado de la primera extracción influye necesariamente en el de la segunda.
+
+7. Cuando $A$ y $B$ son independientes, que ocurra $A$ no cambia en nada la probabilidad de $B$: por definición de independencia, $P(B|A)=P(B)$. Sustituyendo esa igualdad en la expresión general, el término condicionado desaparece y queda simplemente el producto de las dos probabilidades por separado.
+
+## Soluciones — 2. Probabilidad condicionada
+
+1. Tabla de contingencia:
+
+| | Baloncesto | No baloncesto | Total |
+|---|---|---|---|
+| **Fútbol** | $25$ | $75$ | $100$ |
+| **No fútbol** | $35$ | $45$ | $80$ |
+| **Total** | $60$ | $120$ | $180$ |
+
+$$P(\text{Baloncesto}|\text{Fútbol})=\frac{25/180}{100/180}=\frac{25}{100}=0{,}25$$
+
+2. Solo fútbol: $100-25=75$. Solo baloncesto: $60-25=35$. Ninguno: $180-75-35-25=45$. $P(\text{ninguno})=\dfrac{45}{180}=0{,}25$.
+
+3. La primera rama se reparte entre "1ª copas" ($10/40$) y "1ª no copas" ($30/40$); desde "1ª copas" sale la rama "2ª copas" con $9/39$ (quedan $9$ copas de $39$ cartas). $P(\text{ambas copas})=\dfrac{10}{40}\cdot\dfrac{9}{39}=\dfrac{90}{1\,560}=\dfrac{3}{52}\approx0{,}058$.
+
+4. $P(A\cap\text{defectuosa})=P(A)\cdot P(\text{defectuosa}|A)=0{,}55\cdot0{,}03=0{,}0165$.
+
+5. $P(\text{Fútbol}|\text{Baloncesto})=\dfrac{25/180}{60/180}=\dfrac{25}{60}=\dfrac{5}{12}\approx0{,}417$.
+
+6. Tras sacar una ficha negra quedan $2$ negras de $7$ fichas: $P(\text{2ª negra}|\text{1ª negra})=\dfrac{2}{7}\approx0{,}286$.
+
+7. Por ejemplo, en un grupo de personas, sea $A$="tener el pelo rizado" y $B$="ser zurdo". $P(A|B)$ (probabilidad de tener el pelo rizado entre los zurdos) y $P(B|A)$ (probabilidad de ser zurdo entre quienes tienen el pelo rizado) parten de grupos de referencia distintos —los zurdos en un caso, las personas con pelo rizado en el otro— y, en general, no hay ningún motivo para que ambos porcentajes coincidan.
+
+## Soluciones — 3. Números combinatorios
+
+1. $\binom{9}{4}=\dfrac{9\cdot8\cdot7\cdot6}{4\cdot3\cdot2\cdot1}=\dfrac{3\,024}{24}=126$.
+
+2. $\binom{12}{1}=12$. Elegir $1$ elemento de un total de $12$ tiene exactamente $12$ formas posibles: una por cada elemento que se podría escoger, así que el resultado no puede ser otro que el propio $12$.
+
+3. $\binom{40}{5}=658\,008$. Representa el número total de combinaciones distintas de $5$ números que se podrían formar eligiéndolos entre los $40$ del bombo, sin importar el orden en que salgan.
+
+4. $\binom{10}{4}=\dfrac{10\cdot9\cdot8\cdot7}{4\cdot3\cdot2\cdot1}=210$; $\binom{10}{6}=\dfrac{10\cdot9\cdot8\cdot7\cdot6\cdot5}{6\cdot5\cdot4\cdot3\cdot2\cdot1}=210$. Los dos resultados coinciden.
+
+5. $\binom{15}{2}=\dfrac{15\cdot14}{2\cdot1}=105$.
+
+6. $\binom{11}{4}=\dfrac{11\cdot10\cdot9\cdot8}{4\cdot3\cdot2\cdot1}=330$ formas distintas.
+
+7. Elegir $0$ elementos de un conjunto de $n$ significa, sencillamente, no escoger a nadie: sea cual sea el tamaño del conjunto de partida, solo existe una manera de "no elegir nada" (la de dejarlo todo fuera), así que ese número de formas es siempre $1$, independientemente de cuánto valga $n$.
+
+## Reto final
+
+1. $\binom{10}{2}=\dfrac{10\cdot9}{2\cdot1}=45$ parejas distintas si las dos fichas se sacaran a la vez, sin importar el orden. En el apartado 1, en cambio, el orden sí importaba (había una "primera" y una "segunda" ficha), por lo que ese razonamiento paso a paso distinguía, por ejemplo, entre sacar primero una amarilla y luego una verde, o al revés; el número combinatorio de este reto agrupa esas dos posibilidades ordenadas en una sola combinación sin orden.
+
+2. $P(\text{Fútbol})\cdot P(\text{Baloncesto})=\dfrac{100}{180}\cdot\dfrac{60}{180}=\dfrac{5}{9}\cdot\dfrac{1}{3}=\dfrac{5}{27}\approx0{,}185$. Sin embargo, $P(\text{Fútbol}\cap\text{Baloncesto})=\dfrac{25}{180}\approx0{,}139$. Como los dos valores no coinciden, los sucesos **no son independientes**: practicar uno de los deportes sí influye en la probabilidad de practicar el otro.
+
+3. Si todos los resultados son equiprobables, aplicamos la regla de Laplace dividiendo los casos favorables por el total de resultados posibles. Aquí solo hay una combinación premiada (caso favorable) de entre las $658\,008$ combinaciones posibles calculadas en el apartado 3, así que la probabilidad de acertar con un único boleto es $\dfrac{1}{658\,008}$, un número extremadamente pequeño.
+
+4. En la probabilidad condicionada del apartado 2, el orden temporal es determinante: no es lo mismo condicionar por lo que ya ocurrió primero que preguntarse por la probabilidad conjunta sin más, y por eso $P(A|B)$ puede ser muy distinto de $P(B|A)$. La independencia del apartado 1 es precisamente el caso en el que ese orden deja de importar: si dos sucesos son independientes, conocer cuál ocurrió primero no aporta ninguna información sobre el otro, y la probabilidad condicionada coincide con la probabilidad simple. Los números combinatorios del apartado 3, en cambio, cuentan agrupaciones de elementos sin ningún papel para el orden de selección: elegir primero a una persona y después a otra para un mismo grupo cuenta como la misma combinación que elegirlas al revés, así que el orden queda completamente fuera del cálculo desde el principio.

@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Sistemas de dos ecuaciones lineales"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/06-sistemas-ecuaciones-lineales.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/06-sistemas-ecuaciones-lineales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema, ordenando los pasos que se van a seguir y activando los conocimientos necesarios."
+  - codigo: "2.1"
+    texto: "Analizar y comprobar la corrección matemática de las soluciones de un problema en el contexto del mismo."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`06-sistemas-ecuaciones-lineales-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+:::
+
+## 1. Qué es un sistema y qué es su solución
+
+1. ● Comprueba si $(x,y)=(4,3)$ es solución de: $x+y=7$; $2x-y=5$.
+2. ● Comprueba si $(x,y)=(2,5)$ es solución de: $x+y=7$; $x-y=-3$.
+3. ●● Construye tú mismo un sistema de dos ecuaciones que tenga como única solución el par $x=4$, $y=1$.
+4. ●● Explica con tus propias palabras por qué un par que cumple solo una de las dos ecuaciones no basta para ser solución del sistema.
+5. ●●● Dos rectas que representan un sistema resultan ser paralelas y distintas entre sí. ¿Cuántas soluciones tendrá ese sistema? Razona tu respuesta.
+
+## 2. Método de sustitución
+
+6. ● Resuelve por sustitución: $x+y=9$; $x-y=1$.
+7. ● Resuelve por sustitución: $3x+y=14$; $y=x+2$.
+8. ●● Resuelve por sustitución: $x+3y=11$; $x-y=3$.
+9. ●● Resuelve por sustitución: $2x-y=4$; $x+y=8$.
+
+## 3. Método de igualación
+
+10. ● Resuelve por igualación: $x+y=16$; $x-y=6$.
+11. ● Resuelve por igualación: $3x+y=17$; $y=x+1$.
+12. ●● Resuelve por igualación: $x-3y=2$; $x+y=10$.
+13. ●● Resuelve por igualación: $2x+3y=19$; $x+y=7$.
+
+## 4. Método de reducción
+
+14. ● Resuelve por reducción: $x+y=13$; $x-y=5$.
+15. ● Resuelve por reducción: $3x+y=15$; $x-y=1$.
+16. ●● Resuelve por reducción: $2x+3y=14$; $x+3y=10$.
+17. ●● Resuelve por reducción: $3x+2y=13$; $2x-y=4$.
+
+## 5. Problemas con dos incógnitas
+
+18. ● La suma de dos números es 24 y su diferencia es 8. Halla los números.
+19. ●● En un aparcamiento hay coches y motos: en total hay 15 vehículos y 46 ruedas. ¿Cuántos hay de cada uno? (Los coches tienen 4 ruedas y las motos 2.)
+20. ●● Tres helados y un refresco cuestan 11 €. Dos helados y dos refrescos cuestan 10 €. Halla el precio de cada uno.
+21. ●●● Plantea como sistema este problema: un triángulo isósceles tiene su lado desigual 4 cm más corto que cada uno de los otros dos lados, iguales entre sí, y su perímetro es 29 cm. Resuélvelo.
+22. ●●● La suma de las edades de dos hermanos es 27 años, y uno de ellos tiene 5 años más que el otro. Averigua la edad de cada uno.
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 4: resuelve $x+2y=12$; $x-y=3$ primero por sustitución y después por reducción, y comprueba que ambos caminos llevan a la misma solución.
+24. ●●● Une lo aprendido en los apartados 1 y 3: comprueba si $(x,y)=(5,2)$ es solución de $x+y=7$; $2x-y=8$, y si lo es, resuélvelo también por igualación para confirmar que obtienes el mismo par.
+25. ●●● Une lo aprendido en los apartados 4 y 5: en una tienda, 4 camisetas y 2 gorras cuestan 56 €, y 2 camisetas y 3 gorras cuestan 44 €. Resuelve el sistema por reducción para averiguar el precio de cada prenda.

@@ -1,0 +1,352 @@
+---
+title: "Probabilidad"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 12
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Identificación de fenómenos deterministas y aleatorios. Determinación del
+  espacio muestral en experimentos aleatorios sencillos, simples y
+  compuestos. Experimentos simples: planificación, realización y análisis de
+  la incertidumbre asociada. Asignación de probabilidades mediante
+  experimentación, el concepto de frecuencia relativa y la regla de Laplace.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+    donde: "Apartados 2 y 4: construir el espacio muestral de un experimento compuesto y aplicar la regla de Laplace sobre él son las herramientas centrales del tema."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 5: conjeturar que la frecuencia relativa se acerca a la probabilidad teórica cuantas más veces se repite un experimento, y comprobarlo comparando datos de pocos y muchos lanzamientos."
+  - codigo: "6.2"
+    texto: "Reconocer la aportación de las matemáticas al progreso de la humanidad y su contribución a la superación de los retos que demanda la sociedad actual."
+    donde: "Apartado 1: distinguir fenómenos deterministas de aleatorios es la base matemática de la meteorología, los seguros, la genética o los ensayos clínicos, ámbitos donde la sociedad necesita gestionar la incertidumbre."
+objetivos:
+  - "Distinguir fenómenos deterministas de aleatorios"
+  - "Determinar el espacio muestral de un experimento aleatorio, simple o compuesto"
+  - "Calcular la probabilidad de un suceso seguro, imposible o contrario"
+  - "Aplicar la regla de Laplace en espacios muestrales compuestos"
+  - "Calcular la frecuencia relativa de un experimento y relacionarla con la probabilidad teórica"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_12_Estadistica.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance habitual de la probabilidad en 2º de ESO (espacio muestral, sucesos y regla de Laplace en experimentos compuestos), a partir del título y los contenidos del bloque de estadística y probabilidad del curso. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Distinguir fenómenos deterministas de aleatorios"
+    actividades: "Apartado 1 (Fenómenos deterministas y aleatorios), ejercicios de esa sección"
+    criterio: "6.2"
+  - objetivo: "Determinar el espacio muestral de un experimento aleatorio, simple o compuesto"
+    actividades: "Apartado 2 (El espacio muestral), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular la probabilidad de un suceso seguro, imposible o contrario"
+    actividades: "Apartado 3 (Sucesos: seguro, imposible y contrario), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Aplicar la regla de Laplace en espacios muestrales compuestos"
+    actividades: "Apartado 4 (Laplace en experimentos compuestos), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular la frecuencia relativa de un experimento y relacionarla con la probabilidad teórica"
+    actividades: "Apartado 5 (Frecuencia relativa y la ley de los grandes números), ejercicios de esa sección"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, diagramas de árbol/tablas de doble entrada y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho contrasta un fenómeno predecible con uno impredecible para anclar, antes de la teoría, la distinción entre determinista y aleatorio que organiza todo el tema."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | E · Estadística |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Regla de Laplace y frecuencia relativa en experimentos simples (tema 14, 1º ESO); potencias (tema 2, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** fenómenos deterministas de aleatorios.
+2. **Determinar** el espacio muestral de un experimento, simple o compuesto.
+3. **Calcular** la probabilidad de un suceso seguro, imposible o contrario.
+4. **Aplicar** la regla de Laplace en experimentos compuestos.
+5. **Calcular** la frecuencia relativa y relacionarla con la probabilidad teórica.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 14 (1º ESO): halla $P(\text{sacar un 4 en un dado})$.
+2. ¿Entre qué dos valores está siempre una probabilidad?
+3. Del tema 2 de este curso: calcula $2^3$.
+4. Si $P(A) = 0{,}4$, ¿cuánto vale la probabilidad de que A **no** ocurra?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $P = \dfrac{1}{6}$.
+2. Entre **0** (imposible) y **1** (seguro).
+3. $2^3 = 8$.
+4. $1 - 0{,}4 = 0{,}6$.
+
+La 3 no es un despiste: hoy vas a contar resultados de experimentos con más
+de una fase, y las potencias son la herramienta que lo hace rápido.
+:::
+
+## Lo que se puede predecir y lo que no
+
+Si sueltas una piedra, cae. Siempre. Con la misma altura y sin viento, tarda
+lo mismo en llegar al suelo cada vez que lo repitas. Eso es un fenómeno
+**determinista**: las condiciones iniciales determinan el resultado sin
+margen para la sorpresa.
+
+Si lanzas un dado, en cambio, nadie —ni con toda la información del mundo
+sobre tu forma de lanzarlo— puede decirte con certeza qué saldrá. Eso es un
+fenómeno **aleatorio**.
+
+La probabilidad no intenta adivinar el resultado de un experimento
+aleatorio: intenta medir **cuánto de esperable** es cada resultado posible.
+Y para medir algo, lo primero es tener claro qué se está contando.
+
+## 1. Fenómenos deterministas y aleatorios
+
+| | Determinista | Aleatorio |
+|---|---|---|
+| **Resultado** | Se puede predecir con certeza | No se puede predecir con certeza |
+| **Ejemplo** | Calentar agua a 100 °C a nivel del mar | Lanzar una moneda |
+| **Repetir el experimento** | Da siempre el mismo resultado | Puede dar resultados distintos |
+
+::: {.callout-tip title="La probabilidad fuera del aula"}
+Distinguir lo determinista de lo aleatorio no es un ejercicio abstracto: es
+la base de la meteorología (predecir el tiempo con un margen de
+incertidumbre), de los seguros (calcular el riesgo de un accidente), de la
+genética (la probabilidad de heredar un rasgo) y de los ensayos clínicos
+(si un tratamiento funciona mejor que otro por azar o de verdad).
+:::
+
+### Ejercicios
+
+1. ● Clasifica: «mezclar bicarbonato con vinagre siempre produce la misma reacción».
+2. ● Clasifica: «el resultado de repartir una carta de una baraja bien barajada».
+3. ●● Da dos ejemplos propios de fenómeno determinista y dos de aleatorio.
+4. ●● ¿Es aleatorio el resultado de una carrera de coches? Razona tu respuesta pensando en qué factores influyen y cuáles no se pueden controlar.
+
+## 2. El espacio muestral
+
+El **espacio muestral** ($E$) de un experimento aleatorio es el conjunto de
+**todos** sus resultados posibles.
+
+*Experimento simple:* lanzar un dado. $E = \{1,2,3,4,5,6\}$.
+
+*Experimento compuesto:* lanzar dos monedas. Una tabla de doble entrada
+organiza todas las combinaciones:
+
+| | Cara (2.ª) | Cruz (2.ª) |
+|---|---|---|
+| **Cara (1.ª)** | CC | CX |
+| **Cruz (1.ª)** | XC | XX |
+
+$$E = \{CC, CX, XC, XX\}$$
+
+Son 4 resultados, y los cuatro son igual de probables.
+
+::: {.callout-note title="Vocabulario"}
+- **Experimento aleatorio**: aquel cuyo resultado no se puede predecir con certeza.
+- **Espacio muestral** ($E$): el conjunto de todos los resultados posibles.
+- **Suceso**: cualquier subconjunto del espacio muestral (uno o varios resultados).
+:::
+
+Además de la tabla de doble entrada, un experimento compuesto se puede
+organizar con un **diagrama de árbol**: cada rama representa un resultado
+posible de una etapa, y los caminos completos, de principio a fin, son los
+resultados del espacio muestral.
+
+![Diagrama de árbol de dos extracciones con reposición de una bolsa con bolas rojas y azules, con la probabilidad de cada rama y de cada resultado final.](figuras/diagrama-de-arbol.svg){#fig-arbol fig-alt="Diagrama de árbol para extraer dos bolas, con reposición, de una bolsa con tres bolas rojas y dos azules. En la primera extracción hay dos ramas: roja, con probabilidad tres quintos, y azul, con probabilidad dos quintos. Como la bola se devuelve a la bolsa, en la segunda extracción, desde cada resultado, vuelven a salir las mismas dos ramas con las mismas probabilidades. Hay cuatro resultados finales: roja-roja con probabilidad 9/25, roja-azul con 6/25, azul-roja con 6/25 y azul-azul con 4/25, que suman exactamente 1."}
+
+### Ejercicios
+
+1. ● Escribe el espacio muestral de lanzar un dado.
+2. ● Escribe el espacio muestral de extraer una bola de una bolsa con una roja, una azul y una verde.
+3. ●● Escribe el espacio muestral de lanzar dos monedas (con una tabla o un diagrama de árbol).
+4. ●● Escribe el espacio muestral de lanzar un dado y una moneda. ¿Cuántos resultados tiene en total?
+5. ●●● Escribe el espacio muestral de lanzar tres monedas. ¿Cuántos resultados hay? Relaciónalo con una potencia de 2 (tema 2 de este curso).
+
+## 3. Sucesos: seguro, imposible y contrario
+
+- **Suceso seguro**: ocurre siempre; $P=1$.
+- **Suceso imposible**: no puede ocurrir nunca; $P=0$.
+- **Suceso contrario** de $A$ (se escribe $\bar{A}$, «no $A$»): ocurre exactamente cuando $A$ **no** ocurre.
+
+$$P(\bar{A}) = 1 - P(A)$$
+
+### Ejemplo resuelto
+
+*Al lanzar un dado, halla la probabilidad de sacar un número par y la de sacar
+un número impar (su contrario).*
+
+$$P(\text{par}) = \frac{3}{6} = \frac{1}{2} \qquad\qquad
+P(\text{impar}) = 1 - \frac{1}{2} = \frac{1}{2}$$
+
+Coincide con contarlo directamente: hay 3 pares (2, 4, 6) y 3 impares (1, 3, 5)
+sobre 6 posibles.
+
+### Ejercicios
+
+1. ● En un dado, ¿cuál es la probabilidad del suceso seguro «sacar un número del 1 al 6»? ¿Y del imposible «sacar un 8»?
+2. ● Si $P(A) = 0{,}3$, halla $P(\bar{A})$.
+3. ●● En una bolsa con 4 bolas rojas y 6 azules, halla $P(\text{roja})$ y $P(\text{no roja})$.
+4. ●● Si la probabilidad de que llueva mañana es del 65 %, ¿cuál es la probabilidad de que no llueva?
+
+## 4. Laplace en experimentos compuestos
+
+La regla de Laplace ($P(A) = \dfrac{\text{casos favorables}}{\text{casos posibles}}$)
+funciona igual en un espacio muestral compuesto: solo hay que contar bien
+sobre **todos** los resultados posibles, no sobre cada experimento por
+separado.
+
+### Ejemplo resuelto
+
+*Al lanzar dos dados, halla la probabilidad de que la suma sea 7.*
+
+El espacio muestral tiene $6 \times 6 = 36$ resultados igual de probables
+(cada dado, independiente del otro). Los pares que suman 7 son:
+
+$$(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$$
+
+Son 6 casos favorables:
+
+$$P(\text{suma}=7) = \frac{6}{36} = \frac{1}{6}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar que $(1,6)$ y $(6,1)$ son resultados **distintos** (el primer dado y
+el segundo son cosas diferentes), y contarlos como uno solo. Eso da un
+espacio muestral incorrecto y probabilidades que no cuadran.
+:::
+
+### Ejercicios
+
+1. ● Al lanzar dos monedas, halla $P(\text{las dos caras})$.
+2. ● Al lanzar dos monedas, halla $P(\text{al menos una cara})$ usando el suceso contrario.
+3. ●● Al lanzar un dado y una moneda, halla $P(\text{número par y cara})$.
+4. ●● Al lanzar dos dados, halla $P(\text{la suma sea 2})$.
+5. ●●● Al lanzar dos dados, halla $P(\text{la suma sea mayor que 10})$.
+
+### Ejemplo a medias
+
+*Al lanzar dos dados, halla la probabilidad de que la suma sea 4.*
+
+Pares que suman 4: $(1,3)$, $(2,2)$, $(\underline{\phantom{3}},\underline{\phantom{1}})$.
+
+$$P(\text{suma}=4) = \frac{\underline{\phantom{3}}}{36}$$
+
+## 5. Frecuencia relativa y la ley de los grandes números
+
+Cuando los resultados **no** son igual de probables (una chincheta que puede
+caer de punta o de lado, por ejemplo), Laplace no se puede aplicar: hay que
+**experimentar** y usar la frecuencia relativa, como en el tema 14 de 1º ESO.
+
+$$h = \frac{\text{veces que ocurre}}{\text{veces que se repite el experimento}}$$
+
+Cuantas **más veces** se repite el experimento, más se acerca la frecuencia
+relativa a la probabilidad teórica (cuando esta existe). Esta idea se llama
+**ley de los grandes números**.
+
+### Ejemplo resuelto
+
+*Se lanza un dado 600 veces y sale un 6 en 108 ocasiones. Compara la
+frecuencia relativa con la probabilidad teórica.*
+
+$$h = \frac{108}{600} = 0{,}18 \qquad\qquad P(\text{teórica}) = \frac{1}{6} \approx 0{,}167$$
+
+Son valores muy próximos: con muchas repeticiones, la frecuencia relativa se
+acerca a la probabilidad teórica, tal como predice la ley de los grandes
+números.
+
+### Ejercicios
+
+1. ● Se lanza una moneda 500 veces y sale cara 261 veces. Calcula la frecuencia relativa de cara.
+2. ●● Explica por qué Laplace no sirve aquí: razona si tiene sentido suponer que una chincheta cae de punta o de lado con la misma probabilidad.
+3. ●● Se lanza un dado 60 veces y sale un 6 en 15 ocasiones. Calcula la frecuencia relativa. ¿Se acerca tanto a $\frac{1}{6}$ como en el ejemplo resuelto (600 lanzamientos)? ¿Por qué crees que pasa esto?
+4. ●●● Explica con tus palabras qué dice la ley de los grandes números y por qué no basta con 10 lanzamientos para confiar en una frecuencia relativa como estimación de una probabilidad.
+
+## Resumen visual
+
+**Determinista vs. aleatorio**: predecible siempre / no predecible con certeza.
+
+**Espacio muestral**: todos los resultados posibles de un experimento.
+
+**Sucesos**
+
+$$P(\text{seguro})=1 \qquad P(\text{imposible})=0 \qquad P(\bar{A})=1-P(A)$$
+
+**Laplace, incluso en compuestos**
+
+$$P(A) = \frac{\text{casos favorables}}{\text{casos posibles}}$$
+
+contando sobre el espacio muestral **completo**.
+
+**Frecuencia relativa y ley de los grandes números**: cuantas más
+repeticiones, más se acerca $h$ a la probabilidad teórica.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un fenómeno es determinista si su resultado se puede predecir con certeza, y aleatorio si no.
+2. El espacio muestral recoge todos los resultados posibles, y en un experimento compuesto conviene organizarlo en tabla o diagrama de árbol.
+3. La probabilidad del suceso contrario es $1$ menos la probabilidad del suceso.
+4. Laplace también funciona en experimentos compuestos, contando con cuidado sobre el espacio muestral completo.
+5. Con muchas repeticiones, la frecuencia relativa se acerca a la probabilidad teórica.
+:::
+
+## Autoevaluación
+
+1. Clasifica: «el número que sale al girar una ruleta equilibrada».
+2. Escribe el espacio muestral de extraer una carta de una baraja con solo los cuatro ases.
+3. Escribe el espacio muestral de lanzar una moneda y sacar una bola de una bolsa con una bola blanca y una negra.
+4. Si $P(A)=0{,}45$, halla $P(\bar{A})$.
+5. Al lanzar dos monedas, halla $P(\text{ninguna cara})$.
+6. Al lanzar dos dados, halla $P(\text{la suma sea 6})$.
+7. **Verdadero o falso, justificando:** «$(2,5)$ y $(5,2)$ son el mismo resultado al lanzar dos dados».
+8. Se lanza una chincheta 300 veces y cae de punta 87 veces. Calcula su frecuencia relativa.
+9. **Encuentra el error.** Un alumno, al lanzar dos dados, dice que hay 11 resultados posibles para la suma (del 2 al 12) y que todos son igual de probables. ¿Qué falla?
+10. Explica por qué la probabilidad de sacar cara en una moneda no cambia aunque hayan salido diez cruces seguidas, y relaciónalo con la ley de los grandes números.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Aleatorio**: no se puede predecir con certeza el número, aunque la ruleta esté equilibrada.
+
+2. $E = \{\text{As de oros, As de copas, As de espadas, As de bastos}\}$.
+
+3. $E = \{(\text{Cara, Blanca}), (\text{Cara, Negra}), (\text{Cruz, Blanca}), (\text{Cruz, Negra})\}$.
+
+4. $P(\bar{A}) = 1-0{,}45=0{,}55$.
+
+5. $P(\text{ninguna cara}) = P(XX) = \dfrac{1}{4}$.
+
+6. Pares que suman 6: $(1,5),(2,4),(3,3),(4,2),(5,1)$: 5 casos. $P=\dfrac{5}{36}$.
+
+7. **Falso.** Son resultados distintos: el primer y el segundo dado son experimentos diferentes, aunque los números coincidan en distinto orden.
+
+8. $h = \dfrac{87}{300} = 0{,}29$.
+
+9. Los 11 resultados de la suma **no** son igual de probables: hay un solo modo de sumar 2 (1+1) pero seis modos de sumar 7. Laplace exige que todos los casos del espacio muestral sean equiprobables, y aquí los resultados equiprobables son los 36 pares $(a,b)$, no las 11 sumas posibles.
+
+10. Cada lanzamiento es independiente de los anteriores: la moneda no tiene memoria, así que la probabilidad de cara sigue siendo $\frac{1}{2}$. La ley de los grandes números dice que, a **largo plazo**, la proporción de caras se acercará a $\frac{1}{2}$, pero eso no obliga a que un lanzamiento concreto «compense» los anteriores.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir determinista de aleatorio | | | |
+| Determinar un espacio muestral compuesto | | | |
+| Calcular sucesos seguro, imposible y contrario | | | |
+| Aplicar Laplace en experimentos compuestos | | | |
+| Calcular frecuencia relativa | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Plinko probability"** — PhET Interactive Simulations, Universidad de Colorado. Muestra cómo la frecuencia relativa se acerca a la probabilidad teórica al repetir un experimento muchas veces. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/plinko-probability>
+- **Probabilidad — Proyecto Descartes (RED Descartes)** — Escenas interactivas de espacio muestral y regla de Laplace con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Mezclas, disoluciones y concentración"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/03-mezclas-disoluciones-concentracion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Clasificar la materia
+
+1. Nitrógeno: sustancia pura, elemento. Vinagre: mezcla homogénea. Mármol: mezcla heterogénea (o sustancia pura según la variedad, pero en su forma natural suele presentar vetas de distinta composición). Hielo con trocitos de fruta: mezcla heterogénea.
+
+2. Es una mezcla homogénea: el agua, las sales minerales disueltas y el gas disuelto forman una sola fase visible, pero se trata de varios componentes distintos revueltos entre sí, no de una única sustancia con composición fija.
+
+3. En el amoníaco, la proporción entre nitrógeno e hidrógeno es siempre la misma en cualquier muestra, porque están unidos químicamente formando una única sustancia; en la limonada casera, en cambio, se puede añadir más o menos agua, más o menos azúcar o más o menos zumo de limón, obteniendo limonadas distintas sin dejar de ser limonada, lo que delata que se trata de una mezcla de proporción variable.
+
+4. Este ejemplo muestra que el aspecto homogéneo de una mezcla justo después de prepararla no garantiza que lo sea de verdad: conviene dejar pasar un tiempo o aplicar otras pruebas (como observarla al microscopio o dejarla reposar) antes de concluir que una mezcla es homogénea solo por su apariencia inicial.
+
+5. Respuesta abierta. Por ejemplo: comprobar si el sólido tiene un punto de fusión definido y constante (las sustancias puras funden a una temperatura fija, mientras que las mezclas suelen fundir en un intervalo de temperaturas); o disolverlo en un disolvente adecuado y comprobar si queda algún residuo sin disolver o si aparecen dos fases distintas, lo que indicaría la presencia de más de un componente.
+
+## Soluciones — 2. Disoluciones
+
+6. Agua con sal: soluto la sal, disolvente el agua. Aleación de oro con un poco de plata: soluto la plata, disolvente el oro (por ser el componente mayoritario).
+
+7. Respuesta abierta. Por ejemplo: el acero, que es una disolución sólida de carbono en hierro.
+
+8. La mantequilla y el agua tienen una naturaleza química muy distinta, lo que hace que apenas se atraigan entre sí y no lleguen a mezclarse a nivel de partículas; otra grasa, en cambio, tiene una naturaleza química parecida a la de la mantequilla, por lo que sus partículas sí se atraen lo suficiente como para mezclarse formando una disolución homogénea.
+
+9. Sí. Una sustancia muy soluble en agua puede admitir una gran cantidad de soluto antes de llegar al límite de saturación a esa temperatura; una disolución con mucho soluto (concentrada) puede seguir estando lejos de ese límite si la sustancia disuelta admite todavía más cantidad antes de saturarse.
+
+## Soluciones — 3. La concentración
+
+10. $c = \frac{8}{0{,}4} = 20$ g/L.
+
+11. Masa de disolución: $18 + 162 = 180$ g. $\frac{18}{180} \cdot 100 = 10\ \%$.
+
+12. $m = 15 \cdot 3 = 45$ g.
+
+13. $V_{\text{soluto}} = \frac{20}{100} \cdot 300 = 60$ mL.
+
+14. $\frac{12}{100} \cdot 100 = 12\ \%$ en masa (la masa total de la disolución es $12 + 88 = 100$ g). En cuanto a la concentración en g/L: $92$ mL $= 0{,}092$ L, así que $c = \frac{12}{0{,}092} \approx 130{,}4$ g/L.
+
+## Soluciones — 4. Diluir
+
+15. El soluto se conserva: $m = 80 \cdot 0{,}150 = 12$ g. En 600 mL: $c_2 = \frac{12}{0{,}6} = 20$ g/L.
+
+16. La masa de soluto en los 250 mL iniciales es $60 \cdot 0{,}250 = 15$ g. Para que quede a 15 g/L, el volumen final debe ser $V_2 = \frac{15}{15} = 1$ L, es decir, 1000 mL. Por tanto, hay que añadir $1\,000 - 250 = 750$ mL de agua.
+
+17. «1 parte en 4 de agua» significa que el volumen final es 5 veces el volumen inicial del concentrado (1 parte de concentrado + 4 partes de agua). Como la concentración se divide entre ese mismo factor: $150 : 5 = 30$ g/L.
+
+## Soluciones — 5. Preparar una disolución en el laboratorio
+
+18. $m = 25 \cdot 0{,}400 = 10$ g.
+
+19. Primero se calcula la masa de soluto necesaria: como la disolución tiene una densidad aproximada de 1 g/mL, 200 mL equivalen a unos 200 g de disolución, y el 8 % en masa de esa cantidad son 16 g de cloruro de sodio. Se pesan esos 16 g en una balanza sobre un vidrio de reloj, se disuelven en un vaso de precipitados usando solo una porción del agua total prevista, se traslada esa disolución a un matraz aforado de 200 mL limpiando los restos del vaso con el agua sobrante, se enrasa añadiendo agua hasta que el menisco toque exactamente la marca de 200 mL, y finalmente se tapa el matraz y se agita para homogeneizar.
+
+20. Es probable que la concentración final no sea la buscada, porque al añadir 250 mL de agua a los 12 g de sal (en vez de disolver la sal y completar hasta 250 mL de disolución), el volumen final de la mezcla será algo mayor que 250 mL, ya que la sal disuelta también ocupa espacio. Como resultado, la concentración real quedará ligeramente por debajo de la que se pretendía conseguir.
+
+## Soluciones — 6. La solubilidad
+
+21. Significa que esa disolución contiene ya la máxima cantidad de esa sustancia que el disolvente es capaz de disolver a esa temperatura concreta; cualquier cantidad adicional que se añada quedará sin disolver.
+
+22. No se disuelve todo: a 20 °C el agua solo admite 32 g por cada 100 g, así que de los 45 g añadidos se disuelven 32 g y quedan $45 - 32 = 13$ g sin disolver en el fondo.
+
+23. En el líquido frío, el gas disuelto se mantiene mejor sujeto porque la solubilidad de los gases es mayor a bajas temperaturas; en el líquido calentado por el sol, la solubilidad del gas disminuye, por lo que una parte se escapa formando burbujas visibles con más rapidez y facilidad.
+
+24. La solubilidad de los gases (como el oxígeno) en el agua disminuye al aumentar la temperatura, así que un vertido de agua muy caliente reduce la cantidad de oxígeno disuelto que el tramo de río puede retener, aunque el agua vertida en sí misma no contenga ninguna sustancia contaminante; los peces pueden verse afectados simplemente por la falta de oxígeno disponible.
+
+## Soluciones — 7. Separar los componentes
+
+25. La imantación, aprovechando que el metal es atraído por un imán y la arena no.
+
+26. La evaporación del agua, que deja el azúcar como residuo sólido al desaparecer el disolvente.
+
+27. Se emplearía la destilación, aprovechando que la acetona y el agua tienen puntos de ebullición distintos. La decantación no sirve porque esta técnica requiere que los líquidos no se mezclen entre sí (sean inmiscibles) para poder separarlos por diferencia de densidad en capas distintas, y la acetona y el agua se mezclan completamente, formando una sola fase.
+
+28. Primero, filtración con agua: el azúcar se disuelve y se puede separar del corcho y del metal, que no se disuelven; con un tamiz o filtrado grueso se retiran a la vez las virutas de corcho (por tamaño y porque flotan) y el metal (por tamaño, quedando en el filtro junto con el corcho si el tamaño de poro es adecuado, o pudiendo separarse antes por decantación aprovechando que el corcho flota y el metal se hunde). Después, evaporación del filtrado con el azúcar disuelto para recuperarlo en forma sólida.
+
+## Reto final
+
+29. La masa de soluto en los 500 mL originales es $60 \cdot 0{,}5 = 30$ g, pero al tomar solo 100 mL de esa disolución, la masa de soluto en esa porción es $60 \cdot 0{,}1 = 6$ g. Al diluir esos 100 mL hasta 250 mL, la masa de soluto sigue siendo 6 g, y la concentración final es $c_2 = \frac{6}{0{,}25} = 24$ g/L.
+
+30. A 80 °C, en 100 g de agua se disuelven 180 g de sal (disolución saturada). Al enfriar hasta 20 °C, el agua solo puede mantener disueltos 40 g, así que el resto cristaliza: $180 - 40 = 140$ g de sólido aparecen al enfriar. Este proceso corresponde exactamente al método de separación llamado cristalización, que aprovecha precisamente la caída de la solubilidad de un sólido al bajar la temperatura para recuperarlo en forma pura.

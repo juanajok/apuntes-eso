@@ -1,0 +1,487 @@
+---
+title: "La nutrición I: el aparato digestivo"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 5
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Cuerpo humano"
+saberes_basicos: >
+  Argumentación sobre la importancia de la función de nutrición y los aparatos
+  que participan en ella. Anatomía y fisiología básicas del aparato digestivo.
+  Los nutrientes y los alimentos: su función en el funcionamiento del organismo.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 3: seguir el esquema del aparato y deducir qué le ocurre al alimento en cada tramo, en vez de memorizar la lista de órganos."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e información proporcionados por el docente, el razonamiento lógico, el pensamiento computacional o recursos digitales."
+    donde: "Apartado 4: explicar consecuencias fisiológicas concretas —qué pasa si falta bilis, si se extirpa parte del intestino, si el estómago produce ácido de más—."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartado 6: las recomendaciones alimentarias se justifican con lo que hace el aparato, no como una lista de normas que hay que creerse."
+objetivos:
+  - "Distinguir alimento de nutriente y clasificar los nutrientes por su función"
+  - "Nombrar los órganos del tubo digestivo y las glándulas anexas"
+  - "Explicar qué le ocurre al alimento en cada tramo del recorrido"
+  - "Relacionar la estructura de las vellosidades intestinales con la absorción"
+  - "Justificar una recomendación alimentaria con argumentos fisiológicos"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del aparato digestivo en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/alimentos_1 y biologia_geologia/alimentos_2"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque sobre alimentos y nutrientes y del tipo de actividades propuestas. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir alimento de nutriente y clasificar los nutrientes por su función"
+    actividades: "Apartado 1 (Qué son los nutrientes), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Nombrar los órganos del tubo digestivo y las glándulas anexas"
+    actividades: "Apartado 3 (El recorrido, tramo a tramo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar qué le ocurre al alimento en cada tramo del recorrido"
+    actividades: "Apartado 3 (El recorrido, tramo a tramo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Relacionar la estructura de las vellosidades intestinales con la absorción"
+    actividades: "Apartado 4 (Cómo se absorbe: las vellosidades), ejercicios de esa sección"
+    criterio: "4.1"
+  - objetivo: "Justificar una recomendación alimentaria con argumentos fisiológicos"
+    actividades: "Apartado 6 (Comer con criterio), ejercicios de esa sección"
+    criterio: "5.3"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Siete metros para deshacer un bocadillo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Cuerpo humano |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Los nutrientes de 1º ESO; niveles de organización y tejidos (tema 4) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** alimento de nutriente y clasificar los nutrientes.
+2. **Nombrar** los órganos del tubo digestivo y las glándulas anexas.
+3. **Explicar** qué le pasa al alimento en cada tramo.
+4. **Relacionar** las vellosidades intestinales con la absorción.
+5. **Justificar** una recomendación alimentaria con fisiología.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿qué diferencia hay entre un alimento y un nutriente?
+2. Del tema 4: ¿qué diferencia hay entre alimentación y nutrición?
+3. Del tema 4: ¿qué tejido recubre y protege las superficies?
+4. ¿Por qué el pan, si lo masticas mucho rato, empieza a saber dulce?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. El **alimento** es lo que comes; el **nutriente** es la sustancia útil que
+   contiene.
+2. La alimentación es voluntaria; la nutrición es el proceso involuntario por el
+   que el cuerpo aprovecha lo comido.
+3. El **epitelial**.
+4. Porque algo de tu saliva está rompiendo el almidón en azúcares más pequeños.
+   Ese algo tiene nombre y aparece en el apartado 3.
+:::
+
+## Siete metros para deshacer un bocadillo
+
+Te comes un bocadillo. Tarda unos segundos en desaparecer de tu vista.
+
+Después empieza un recorrido de unos **nueve metros** de tubo que durará entre
+veinticuatro y setenta y dos horas, en el que ese bocadillo va a ser triturado,
+empapado en ácido, atacado por al menos una decena de sustancias distintas y
+finalmente desmontado pieza a pieza hasta quedar reducido a moléculas.
+
+Todo ese despliegue tiene un único objetivo, y no es «hacer la digestión».
+
+**El objetivo es que las moléculas del pan puedan atravesar una pared celular y
+entrar en tu sangre.** Y eso, tal como venían en el bocadillo, era imposible.
+
+## 1. Qué son los nutrientes
+
+Recuerda de 1º: un **alimento** es lo que comes; un **nutriente** es cada
+sustancia útil que contiene. Casi ningún alimento tiene un solo nutriente.
+
+| Nutriente | Función | Dónde abunda |
+|---|---|---|
+| **Hidratos de carbono** | Energía de uso inmediato | Pan, pasta, arroz, legumbres, fruta |
+| **Lípidos (grasas)** | Energía de reserva; forman membranas | Aceite, frutos secos, pescado azul |
+| **Proteínas** | Construyen y reparan; enzimas y defensas | Legumbres, huevos, pescado, carne |
+| **Vitaminas** | Regulan procesos | Frutas, verduras |
+| **Minerales** | Regulan y forman estructuras | Lácteos, verduras, pescado |
+| **Agua** | Medio donde ocurre todo | Bebidas, frutas, verduras |
+| **Fibra** | No se digiere; regula el tránsito | Legumbres, verduras, integrales |
+
+Por su papel se agrupan en tres:
+
+- **Energéticos**: hidratos y lípidos.
+- **Plásticos** (construyen): proteínas y algunos minerales.
+- **Reguladores**: vitaminas, minerales y agua.
+
+### 1.1 La fibra: el nutriente que no se digiere
+
+Es un caso especial y conviene entenderlo. La fibra **no se absorbe**: llega
+prácticamente intacta al intestino grueso.
+
+¿Para qué sirve entonces? Para tres cosas: da volumen y facilita el tránsito,
+ralentiza la absorción de los azúcares y alimenta a las bacterias del intestino.
+Su utilidad está justamente en **no** ser digerida.
+
+### Ejercicios
+
+1. ● Clasifica en energético, plástico o regulador: proteínas, vitaminas, lípidos.
+2. ● ¿Qué nutriente no se digiere?
+3. ●● ¿Para qué sirven las proteínas además de para construir?
+4. ●●● ¿Por qué un alimento rico en fibra sacia más que otro sin ella?
+
+## 2. Los cuatro procesos
+
+La nutrición del aparato digestivo consta de cuatro pasos:
+
+| Proceso | Qué es | Dónde |
+|---|---|---|
+| **Ingestión** | Introducir el alimento | Boca |
+| **Digestión** | Descomponerlo hasta moléculas absorbibles | Todo el tubo |
+| **Absorción** | Pasar los nutrientes a la sangre | Sobre todo intestino delgado |
+| **Egestión** | Expulsar lo no aprovechado | Intestino grueso y ano |
+
+Y la digestión tiene a su vez dos caras que actúan a la vez:
+
+- **Digestión mecánica**: trocear y mezclar. Los dientes, los movimientos del
+  estómago, el amasado intestinal.
+- **Digestión química**: romper las moléculas grandes en pequeñas mediante
+  **enzimas**.
+
+::: {.callout-note title="Vocabulario"}
+- **Enzima**: proteína que acelera enormemente una reacción química concreta.
+- **Peristaltismo**: contracciones sucesivas del tubo digestivo que empujan el alimento.
+- **Bolo alimenticio**: la masa de alimento masticado y ensalivado.
+- **Quimo**: la papilla que sale del estómago. **Quilo**: el líquido que sale del intestino delgado.
+:::
+
+La digestión mecánica no es un preliminar prescindible: al trocear el alimento
+multiplica la superficie sobre la que pueden actuar las enzimas. Sin masticar,
+las enzimas tardarían muchísimo más.
+
+### Ejercicios
+
+1. ● Nombra los cuatro procesos de la nutrición digestiva.
+2. ● ¿Qué es una enzima?
+3. ●● ¿Por qué es importante masticar bien? Relaciónalo con las enzimas.
+4. ●●● ¿En cuál de los cuatro procesos participa el aparato circulatorio? Explícalo.
+
+## 3. El recorrido, tramo a tramo
+
+### 3.1 La boca
+
+- **Digestión mecánica**: los dientes trocean. Los incisivos cortan, los caninos
+  desgarran y los molares trituran.
+- **Digestión química**: la saliva contiene **amilasa salival**, una enzima que
+  empieza a romper el **almidón** en azúcares más pequeños.
+
+Ahí está la respuesta a la pregunta del pan: si lo masticas mucho tiempo, la
+amilasa tiene tiempo de trabajar y notas el sabor dulce de los azúcares que va
+liberando.
+
+La lengua forma el **bolo alimenticio** y lo empuja hacia la faringe.
+
+### 3.2 Faringe y esófago
+
+La **faringe** es un cruce de caminos: por ahí pasan el aire y el alimento. Al
+tragar, la **epiglotis** tapa la vía respiratoria. Cuando ese cierre falla, el
+alimento entra en la tráquea y toses: te has atragantado.
+
+El **esófago** no deja caer la comida por gravedad: la empuja con
+**peristaltismo**, ondas de contracción sucesivas. Por eso se puede beber boca
+abajo.
+
+### 3.3 El estómago
+
+Aquí ocurren dos cosas notables:
+
+- Segrega **jugo gástrico**, con **ácido clorhídrico** y la enzima **pepsina**.
+- El ácido crea un ambiente muy ácido que **desnaturaliza las proteínas** y mata
+  buena parte de los microorganismos que llegan con la comida.
+
+La **pepsina** empieza a romper las proteínas, y solo funciona en ese ambiente
+ácido: fuera del estómago no serviría.
+
+El resultado es el **quimo**, una papilla ácida que va pasando poco a poco al
+intestino.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que el estómago es donde se hace «la digestión».
+
+En el estómago se digieren sobre todo las **proteínas**, y se absorbe muy poca
+cosa: agua, algunas sales, el alcohol y ciertos medicamentos.
+
+**Donde de verdad se termina la digestión y ocurre casi toda la absorción es el
+intestino delgado.** El estómago es más bien una cámara de preparación y de
+almacenamiento.
+:::
+
+### 3.4 El intestino delgado
+
+Mide unos **6 o 7 metros** y es el protagonista real del aparato. Aquí llegan tres
+ayudas:
+
+| Sustancia | La produce | Qué hace |
+|---|---|---|
+| **Bilis** | El **hígado** (se almacena en la vesícula) | **No tiene enzimas**: emulsiona las grasas, las divide en gotitas |
+| **Jugo pancreático** | El **páncreas** | Enzimas para hidratos, proteínas y grasas |
+| **Jugo intestinal** | La propia pared | Termina de romper lo que queda |
+
+Lo primero que hace el intestino es **neutralizar** la acidez del quimo, porque
+sus enzimas no trabajarían en medio ácido.
+
+La bilis merece atención: **no digiere nada**. Lo que hace es partir las gotas
+grandes de grasa en muchas pequeñas, multiplicando la superficie para que las
+enzimas puedan atacarlas. Es el mismo truco que masticar, aplicado a las grasas
+—y exactamente lo que hace el jabón con la grasa de un plato—.
+
+![Las tres glándulas anexas no forman parte del tubo: vierten en él. Fíjate en dónde vierten el hígado y el páncreas, y en dónde se absorbe.](figuras/aparato-digestivo.svg){#fig-digestivo fig-alt="Esquema del tubo digestivo en vertical: boca, esófago, estómago, intestino delgado replegado e intestino grueso. A la derecha, tres cajas con las glándulas anexas y una flecha que indica dónde vierte cada una: las salivares aportan amilasa a la boca; el hígado, bilis al intestino delgado, que emulsiona grasas y no tiene enzimas; y el páncreas, jugo pancreático con enzimas para todos los nutrientes, también al intestino delgado. Junto al intestino delgado se señala que allí ocurre casi toda la absorción."}
+
+### 3.5 El intestino grueso
+
+Mide alrededor de **1,5 metros** y hace tres cosas:
+
+- **Reabsorbe agua** y sales. Por eso las heces se van compactando.
+- Alberga la **microbiota intestinal**: billones de bacterias que fermentan la
+  fibra, producen algunas vitaminas y compiten con los microorganismos dañinos.
+- Forma y expulsa las **heces**.
+
+### Ejercicios
+
+1. ● ¿Qué enzima hay en la saliva y sobre qué actúa?
+2. ● ¿Qué órgano produce la bilis? ¿Y dónde se almacena?
+3. ●● ¿Por qué la pepsina solo funciona en el estómago?
+4. ●● Explica qué hace la bilis y por qué no es una enzima.
+5. ●●● ¿Qué le ocurriría a alguien a quien se le extirpara la vesícula biliar? ¿Podría seguir digiriendo grasas?
+
+### Ejemplo a medias
+
+*Sigue un trozo de pan desde la boca y di dónde ocurre cada cosa.*
+
+| Dónde | Qué le pasa |
+|---|---|
+| Boca | Se tritura y la amilasa de la saliva empieza a romper el `______________` |
+| Esófago | Solo `________________`; no hay digestión |
+| Estómago | `________________________` |
+| Intestino delgado | Se completa la digestión y ocurre la `________________` |
+| Intestino grueso | Se absorbe `________` y se forman las heces |
+
+Y el control: de los cuatro procesos del apartado 2, ¿cuál **no** aparece en esta
+tabla y dónde ocurriría?
+
+## 4. Cómo se absorbe: las vellosidades
+
+Toda la digestión existe para llegar a este momento. Y el intestino delgado está
+diseñado para una sola cosa: **tener la mayor superficie posible**.
+
+Lo consigue con tres niveles de pliegues, uno dentro de otro:
+
+1. **Pliegues** grandes en la pared.
+2. **Vellosidades**: proyecciones en forma de dedo, visibles con lupa.
+3. **Microvellosidades**: prolongaciones diminutas de cada célula.
+
+El resultado es que un tubo de siete metros tiene una superficie de absorción de
+unos **30 o 40 m²**, más o menos el suelo de un aula pequeña.
+
+::: {.callout-tip title="Recuerda"}
+Quizá encuentres en libros y vídeos que esa superficie equivale a «una pista de
+tenis», unos 200-300 m². Es una cifra clásica que se repitió durante décadas y
+que las mediciones más recientes han **corregido a la baja**: está más cerca de
+los 30-40 m².
+
+Es un buen recordatorio de algo que viste en el tema 1: los datos científicos se
+revisan, y un número muy repetido no es necesariamente un número comprobado.
+:::
+
+Dentro de cada vellosidad hay dos vías de salida:
+
+- Un **capilar sanguíneo**, por donde pasan azúcares, aminoácidos, vitaminas y
+  minerales.
+- Un **vaso linfático**, por donde pasan la mayor parte de las grasas.
+
+A partir de ahí, los nutrientes son ya problema del aparato circulatorio, que es
+el tema siguiente.
+
+### Ejemplo resuelto
+
+*A una persona le extirpan un tramo largo de intestino delgado. ¿Qué problema
+tendrá y por qué?*
+
+El intestino delgado es donde ocurre casi toda la **absorción**. Si se acorta,
+queda menos superficie de vellosidades disponible.
+
+La consecuencia no es que no pueda digerir —las enzimas siguen ahí— sino que
+parte de los nutrientes ya digeridos **pasarán de largo sin absorberse**. Tendrá
+riesgo de deficiencias nutricionales aunque coma lo mismo que antes.
+
+Fíjate en la lógica: el problema no está en romper la comida, está en la
+superficie disponible para recogerla.
+
+### Ejercicios
+
+1. ● ¿Dónde se absorbe la mayoría de los nutrientes?
+2. ● ¿Qué son las vellosidades intestinales?
+3. ●● Explica los tres niveles de pliegues y para qué sirven.
+4. ●● ¿Por qué las grasas salen por una vía distinta a los azúcares?
+5. ●●● Una enfermedad daña y aplana las vellosidades intestinales. ¿Qué síntomas esperarías?
+
+## 5. La microbiota
+
+Merece un apartado propio porque es de lo que más ha cambiado en biología
+reciente.
+
+En tu intestino grueso viven **billones de bacterias**, de cientos de especies
+distintas. No son invasoras: son parte del funcionamiento normal, y su relación
+contigo es de **mutualismo**, como viste en 1º ESO.
+
+Qué hacen:
+
+- **Fermentan la fibra** que tú no puedes digerir.
+- **Producen** algunas vitaminas, como la K y varias del grupo B.
+- **Compiten** con bacterias dañinas y les quitan sitio.
+- **Entrenan** al sistema inmunitario, que estudiarás en el tema 10.
+
+Y por eso los **antibióticos** producen a menudo molestias digestivas: no
+distinguen entre bacterias dañinas y útiles, y arrasan también con las de casa.
+Es una de las razones —no la única— por las que no se toman a la ligera.
+
+### Ejercicios
+
+1. ● ¿Dónde vive la mayor parte de la microbiota intestinal?
+2. ●● Nombra dos funciones de la microbiota.
+3. ●● ¿Por qué un antibiótico puede provocar diarrea?
+4. ●●● ¿Qué tipo de relación es la que hay entre tú y tu microbiota? Justifícalo con la definición de 1º ESO.
+
+## 6. Comer con criterio
+
+Ahora las recomendaciones alimentarias dejan de ser una lista de normas y se
+pueden **justificar**:
+
+| Recomendación | Por qué, fisiológicamente |
+|---|---|
+| Masticar despacio | Multiplica la superficie para las enzimas y da tiempo a la señal de saciedad |
+| Comer fibra | Regula el tránsito, ralentiza la absorción de azúcares y alimenta la microbiota |
+| Beber agua | El agua es el medio de todos los procesos; el intestino grueso la necesita para no compactar en exceso |
+| Variar los alimentos | Ningún alimento tiene todos los nutrientes |
+| No abusar de ultraprocesados | Suelen aportar mucha energía y poca fibra, vitaminas y minerales |
+| Repartir las comidas | Evita llegar con hambre extrema y facilita el trabajo del tubo |
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: has visto que el estómago produce ácido clorhídrico. Explica por
+qué el propio estómago no se digiere a sí mismo. Pista: piensa en el tejido que
+lo recubre y en qué segrega además del ácido.
+:::
+
+### Ejercicios
+
+1. ● Da una razón fisiológica para masticar despacio.
+2. ●● Justifica con lo aprendido por qué conviene comer fibra.
+3. ●● ¿Por qué es mala idea basar la dieta en un solo alimento, aunque sea sano?
+4. ●●● Elige una recomendación alimentaria que hayas oído y decide si tiene fundamento fisiológico. Cita dónde la has encontrado.
+
+## Resumen visual
+
+**El recorrido**
+
+Boca (amilasa) → faringe → esófago (peristaltismo) → **estómago** (ácido +
+pepsina) → **intestino delgado** (bilis, jugo pancreático; **absorción**) →
+intestino grueso (agua + microbiota) → ano
+
+**Las glándulas anexas**
+
+| Glándula | Aporta |
+|---|---|
+| Salivares | Amilasa |
+| **Hígado** | Bilis (emulsiona grasas; sin enzimas) |
+| **Páncreas** | Jugo pancreático (enzimas para todo) |
+
+**Dónde pasa cada cosa**
+
+| | Digestión | Absorción |
+|---|---|---|
+| Estómago | Proteínas | Casi nada |
+| **Intestino delgado** | Se completa toda | **Casi toda** |
+| Intestino grueso | — | Agua y sales |
+
+**La absorción**
+
+Pliegues → vellosidades → microvellosidades → unos 30-40 m² de superficie
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Toda la digestión existe para que las moléculas puedan atravesar una pared y entrar en la sangre.
+2. La digestión mecánica no es un preliminar: multiplica la superficie para las enzimas.
+3. El estómago digiere proteínas; el intestino delgado hace casi toda la digestión y casi toda la absorción.
+4. La bilis no digiere: emulsiona, que es el mismo truco de masticar aplicado a las grasas.
+5. La microbiota del intestino grueso es parte del funcionamiento normal, no un invitado.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre alimento y nutriente y clasifica los nutrientes por su función.
+2. Nombra los cuatro procesos de la nutrición digestiva.
+3. Recorre el tubo digestivo nombrando sus órganos en orden.
+4. **Verdadero o falso, justificando:** «La mayor parte de la digestión ocurre en el estómago».
+5. ¿Qué es la bilis, quién la produce y qué hace exactamente?
+6. **Encuentra el error.** Un alumno escribe: «La bilis contiene enzimas que digieren las grasas». ¿Dónde falla?
+7. Explica los tres niveles de plegamiento del intestino delgado y para qué sirven.
+8. ¿Por qué las grasas absorbidas salen por los vasos linfáticos y no por los capilares sanguíneos?
+9. Nombra tres funciones de la microbiota intestinal.
+10. Justifica fisiológicamente por qué conviene incluir fibra en la dieta.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **alimento** es lo que se come; el **nutriente**, cada sustancia útil que contiene. **Energéticos**: hidratos y lípidos. **Plásticos**: proteínas y algunos minerales. **Reguladores**: vitaminas, minerales y agua.
+
+2. Ingestión, digestión, absorción y egestión.
+
+3. Boca → faringe → esófago → estómago → intestino delgado → intestino grueso → ano.
+
+4. **Falso.** En el estómago se digieren sobre todo las proteínas y se absorbe muy poco. La digestión se completa y la absorción ocurre casi por entero en el **intestino delgado**.
+
+5. Es un líquido producido por el **hígado** y almacenado en la vesícula biliar. **No contiene enzimas**: su función es emulsionar las grasas, es decir, dividir las gotas grandes en muchas pequeñas para que las enzimas del páncreas puedan atacarlas.
+
+6. La bilis **no tiene enzimas**. Solo emulsiona. Quien digiere químicamente las grasas son las enzimas del **jugo pancreático**; la bilis les prepara el trabajo.
+
+7. **Pliegues** de la pared, **vellosidades** en forma de dedo y **microvellosidades** en cada célula. Los tres multiplican la superficie de absorción hasta unos 30-40 m², de modo que quepan muchas más moléculas por unidad de longitud del tubo.
+
+8. Porque las grasas no son solubles en agua y no pueden circular libremente por la sangre. Se recogen en los vasos linfáticos de la vellosidad y se incorporan al torrente sanguíneo más adelante.
+
+9. Tres cualesquiera: fermentan la fibra que no podemos digerir; producen vitaminas como la K y varias del grupo B; compiten con bacterias dañinas ocupando su espacio; y entrenan al sistema inmunitario.
+
+10. Porque la fibra no se digiere y llega íntegra al intestino grueso: da volumen y facilita el tránsito, ralentiza la absorción de los azúcares evitando subidas bruscas, y sirve de alimento a la microbiota.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar los nutrientes | | | |
+| Recorrer el tubo digestivo | | | |
+| Explicar qué hace cada glándula anexa | | | |
+| Relacionar vellosidades y absorción | | | |
+| Justificar una recomendación con fisiología | | | |
+:::
+
+## Para ampliar
+
+- **Estrategia NAOS — Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)** — Recomendaciones oficiales de alimentación, con las bases científicas explicadas. <https://www.aesan.gob.es/AECOSAN/web/nutricion/seccion/estrategia_naos.htm>
+- **Atlas de Histología — Universidad de Vigo, sección de aparato digestivo** — Imágenes reales de vellosidades intestinales al microscopio. Ver una de verdad cambia la idea que uno se hace del apartado 4. <https://mmegias.webs.uvigo.es/inicio.html>

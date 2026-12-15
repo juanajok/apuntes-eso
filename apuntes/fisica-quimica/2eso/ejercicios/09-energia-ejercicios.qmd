@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — La energía"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/09-energia.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/09-energia-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`09-energia-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Qué es la energía
+
+1. ● Explica qué significa que la energía es "la capacidad de producir cambios" y pon un ejemplo tuyo, distinto de los que aparecen en el apunte.
+2. ● ¿En qué unidad se mide la energía en el Sistema Internacional? Escribe su símbolo.
+3. ●● Pasa a julios: 4 kJ, 0,5 kJ y 250 kJ.
+4. ●● Un compañero empuja con todas sus fuerzas una pared durante un minuto entero, pero la pared no se mueve ni un milímetro. ¿Se ha producido algún cambio en la pared? ¿Y en la persona? Razona en cuál de los dos ha actuado la energía.
+
+## 2. Los tipos de energía
+
+5. ● ¿Qué tipo de energía tiene el agua retenida en lo alto de una catarata, justo antes de empezar a caer?
+6. ● ¿Qué tipo de energía tiene una barra de chocolate guardada en una mochila?
+7. ●● Ordena de menor a mayor energía potencial elástica: una goma elástica sin estirar, la misma goma estirada un poco y la misma goma estirada al máximo.
+8. ●● Dos patinadores de la misma masa bajan la misma rampa; uno llega abajo a 4 m/s y el otro a 10 m/s. ¿Cuál de los dos tiene más energía cinética al llegar al final?
+9. ●●● Una barra de metal se calienta al rojo vivo dentro de una fragua. Indica qué tipo de energía tiene por estar caliente, y qué otro tipo tendría además si, ya caliente, la levantas y la sostienes en alto.
+
+## 3. La energía se transforma
+
+10. ● ¿En qué transforma la energía eléctrica una tostadora?
+11. ●● Escribe la cadena energética completa de un despertador de cuerda, desde que le das cuerda hasta que suena la alarma.
+12. ●● Escribe la cadena energética de un calentador solar de agua situado en el tejado de una casa, desde que le da el sol hasta que sale agua caliente del grifo.
+13. ●● Un tirachinas se carga estirando la goma con una piedra dentro y luego se suelta, disparando la piedra. Describe la cadena energética completa, desde que se estira la goma hasta que la piedra vuela por el aire.
+14. ●●● Una noria de feria funciona con un motor eléctrico que va subiendo a los pasajeros hasta lo más alto y luego los deja bajar. Describe la cadena energética completa del recorrido e indica en qué momento la energía almacenada por los pasajeros es máxima.
+
+## 4. Ni se crea ni se destruye
+
+15. ● Enuncia el principio de conservación de la energía con tus propias palabras.
+16. ●● Un ascensor recibe 4 000 J de energía eléctrica y consigue elevar a los pasajeros con 3 200 J de energía potencial gravitatoria. ¿Cuánta energía se ha degradado? ¿En qué forma habrá aparecido principalmente, pensando en el motor y los cables?
+17. ●● ¿Por qué se calienta el motor de una batidora si la usas muchos minutos seguidos?
+18. ●● Un compañero afirma: "cuando freno la bicicleta con el freno de disco, la energía cinética desaparece". Corrige esa frase explicando qué ocurre en realidad con esa energía.
+19. ●●● Si la energía nunca se destruye, ¿por qué las compañías eléctricas tienen que producir energía nueva sin parar en sus centrales? Relaciónalo con la idea de degradación.
+
+## 5. Potencia y factura: el kilovatio hora
+
+20. ● ¿Qué representa la potencia de un aparato? Indica su unidad en el Sistema Internacional.
+21. ● Pasa a kilovatios: 3 000 W, 250 W y 75 W.
+22. ●● Un secador de pelo de 1 800 W se usa 10 minutos cada día. Calcula la energía que consume en esos 10 minutos, expresada en kWh.
+23. ●● Con el kWh a 0,18 €, ¿cuánto cuesta tener encendido un ordenador de 200 W durante 5 horas?
+24. ●●● Una familia sustituye 6 bombillas incandescentes de 60 W por 6 bombillas LED de 9 W, y las tiene encendidas 3 horas al día. Calcula cuánta energía ahorran al día al hacer el cambio, y cuánto ahorran al mes (30 días) si el kWh cuesta 0,20 €.
+
+## 6. De dónde sale la energía
+
+25. ● Clasifica en renovable o no renovable: energía geotérmica, gas natural, biomasa, uranio.
+26. ●● Explica por qué el carbón se considera un combustible fósil y qué relación tiene eso con que no sea renovable.
+27. ●● ¿Qué ventaja tiene una central hidroeléctrica con embalse frente a una instalación solar en cuanto a la disponibilidad continua de electricidad?
+28. ●●● Muchos ayuntamientos animan a sus vecinos a usar más la bicicleta y el transporte público en vez del coche particular. Explica cómo esa medida, aunque parezca solo de tráfico, está relacionada con las fuentes de energía y con que sean renovables o no.
+
+## Reto final
+
+29. ●● Un calentador solar de agua y una resistencia eléctrica sumergida calientan la misma cantidad de agua hasta la misma temperatura. Indica qué fuente de energía usa cada uno y cuál de los dos resulta más ventajoso a largo plazo en términos de sostenibilidad.
+30. ●●● Un molino de viento tradicional, de los que muelen grano sin producir electricidad, y un aerogenerador moderno aprovechan la misma fuente de energía. Describe la cadena energética de cada uno y explica en qué se diferencian sus transformaciones finales.
+31. ●●● Un frigorífico de 150 W funciona, de media, un equivalente a 8 horas efectivas al día (el motor no está encendido todo el rato). Calcula su consumo diario en kWh y su coste mensual (30 días) a 0,16 €/kWh. Explica además, usando la idea de degradación, por qué el frigorífico desprende calor por su parte trasera aunque su función sea enfriar por dentro.

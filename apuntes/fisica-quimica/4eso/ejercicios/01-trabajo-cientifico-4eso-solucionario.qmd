@@ -1,0 +1,76 @@
+---
+title: "Solucionario — El trabajo científico en 4º ESO"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/01-trabajo-cientifico-4eso-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Diseñar una investigación sin guion previo
+
+1. La única hipótesis comprobable es (b): compara dos situaciones concretas (riego diario frente a riego cada tres días) y algo medible (la altura de las plantas), de modo que podría confirmarse o refutarse con datos. Las afirmaciones (a) y (c) no son comprobables porque "ser bueno para las plantas" o "gustarles el agua" no se pueden medir ni comparar de forma objetiva.
+
+2. Variable independiente: si la prenda se tiende al sol o a la sombra. Variable dependiente: el tiempo que tarda en secarse. Variables que habría que controlar: el tipo de tejido de la prenda y la cantidad de agua que retiene tras escurrirla (también podrían controlarse el viento o la humedad ambiente).
+
+3. Hipótesis: una zapatilla con suela de goma dentada frena en menor distancia sobre un suelo mojado que una con suela lisa. Variable independiente: el tipo de suela. Variable dependiente: la distancia de frenado. Como método, habría que lanzar o empujar cada zapatilla a la misma velocidad inicial sobre el mismo suelo mojado y medir, en cada caso, la distancia que recorre hasta detenerse.
+
+4. Habría que comparar los tomates tratados con el abono con otro grupo de tomates sin abono, cultivados exactamente en las mismas condiciones (mismo tipo de suelo, misma cantidad de riego, misma exposición al sol y durante el mismo periodo de tiempo). Esa comparación es imprescindible porque, sin ella, un crecimiento más rápido podría deberse simplemente a que ese año ha hecho más calor o ha llovido más, y no al abono.
+
+## Soluciones — 2. El error de una medida
+
+5. $E_a = |14{,}7 - 15{,}0| = 0{,}3$ cm. $E_r(\%) = \frac{0{,}3}{15{,}0} \cdot 100 = 2\ \%$.
+
+6. $\Delta x = \frac{16{,}4 - 16{,}2}{2} = 0{,}1$ mm.
+
+7. El valor medio es $\frac{16{,}2 + 16{,}4 + 16{,}3 + 16{,}2 + 16{,}4}{5} = \frac{81{,}5}{5} = 16{,}3$ mm. Con el $\Delta x = 0{,}1$ mm calculado antes, el resultado se expresa como $(16{,}3 \pm 0{,}1)$ mm.
+
+8. El valor medio es $\frac{12{,}3 + 12{,}5 + 12{,}4 + 12{,}6 + 12{,}2}{5} = \frac{62{,}0}{5} = 12{,}4$ s. El error absoluto es $\Delta x = \frac{12{,}6 - 12{,}2}{2} = 0{,}2$ s, así que el resultado se expresa como $(12{,}4 \pm 0{,}2)$ s. Repetir la medida varias veces permite reducir la incertidumbre porque los pequeños fallos al pulsar el cronómetro, o las variaciones involuntarias del atleta entre una vuelta y otra, se compensan parcialmente al promediarlos; una sola medida podría haber caído, por azar, más lejos del valor real.
+
+## Soluciones — 3. Ecuaciones dimensionales
+
+9. $[v] = \frac{[d]}{[t]} = \frac{L}{T} = L \cdot T^{-1}$.
+
+10. $[p] = [m] \cdot [v] = M \cdot L \cdot T^{-1} = M \cdot L \cdot T^{-1}$. Al tratarse de una ecuación que define directamente la magnitud cantidad de movimiento, no hay otro lado con el que compararla: el resultado obtenido es, por construcción, la ecuación dimensional de $p$.
+
+11. $[E_p] = [m] \cdot [g] \cdot [h] = M \cdot (L \cdot T^{-2}) \cdot L = M \cdot L^2 \cdot T^{-2}$. Cualquier forma de energía tiene dimensiones $M \cdot L^2 \cdot T^{-2}$, así que, al coincidir el resultado obtenido con esa dimensión, la fórmula es dimensionalmente coherente.
+
+12. Dimensión de la fórmula propuesta: $\left[\frac{v^2}{g}\right] = \frac{(L \cdot T^{-1})^2}{L \cdot T^{-2}} = \frac{L^2 \cdot T^{-2}}{L \cdot T^{-2}} = L$. Dimensión de la fórmula correcta: $\left[\frac{v^2}{2a}\right] = \frac{L^2 \cdot T^{-2}}{L \cdot T^{-2}} = L$ (el 2 no tiene dimensiones). Las dos fórmulas dan la misma dimensión, $L$, así que el análisis dimensional no permite descartar la propuesta de tu compañero. Esto ocurre porque $g$ y $a$ tienen exactamente la misma dimensión, y porque el análisis dimensional nunca puede detectar si falta o sobra un factor puramente numérico (como el 2), ni si se ha usado la magnitud física equivocada cuando esta comparte dimensión con la correcta.
+
+## Soluciones — 4. El laboratorio en 4º: seguridad y residuos
+
+13. Buscaría, sobre todo, los pictogramas de peligro del producto, el equipo de protección individual necesario para manipularlo, las medidas de primeros auxilios en caso de contacto o inhalación, y cómo debe desecharse correctamente una vez usado.
+
+14. Debe añadirse siempre el ácido sobre el agua, poco a poco y sin prisa, y nunca al revés. Si se vertiera el agua sobre el ácido concentrado, la reacción, muy exotérmica, podría hacer que el líquido saltara de forma violenta y provocara quemaduras.
+
+15. La disolución de sulfato de cobre debe verterse en el contenedor específico de residuos con metales pesados, etiquetado para su tratamiento especializado, y nunca por el fregadero, porque el cobre disuelto es tóxico para los organismos acuáticos incluso en concentraciones bajas.
+
+16. Mezclar un producto con lejía y un descalcificador con amoniaco genera gases de cloraminas, tóxicos si se inhalan. Habría que abandonar de inmediato la zona, ventilar bien el laboratorio, avisar al profesorado sin intentar manipular ni neutralizar la mezcla por vuestra cuenta.
+
+## Soluciones — 5. Del dato al informe: el proyecto de investigación
+
+17. Título, hipótesis, material y método, datos (normalmente en una tabla), gráfica y conclusión.
+
+18. Hipótesis: la pelota bota menos alto sobre hierba que sobre cemento, porque la hierba absorbe parte de la energía del impacto. Variable independiente: el tipo de superficie (cemento o hierba). Variable dependiente: la altura que alcanza la pelota tras el primer bote. Habría que controlar, entre otras cosas, que se use siempre la misma pelota y se suelte desde la misma altura.
+
+19. Un diagrama de barras, con la cantidad de agua diaria en el eje horizontal y el número de semillas germinadas en el eje vertical. A simple vista mostraría que las barras crecen claramente entre 5 y 15 ml, y que luego se mantienen prácticamente igual entre 15 y 20 ml.
+
+20. Los datos apoyan la hipótesis solo en parte: es cierto que más agua favorece la germinación entre 5 y 15 ml diarios, pero deja de ser cierto entre 15 y 20 ml, donde el resultado no mejora. Una posible explicación es que, a partir de 15 ml, el sustrato ya está saturado de agua y el exceso podría incluso dificultar que las semillas reciban suficiente oxígeno, en vez de ayudarlas.
+
+## Soluciones — 6. Leer ciencia con criterio
+
+21. Quién firma la noticia y qué fuente o estudio original hay detrás; qué muestra y qué grupo de comparación se ha utilizado en ese estudio; si el titular se corresponde realmente con lo que dice el cuerpo de la noticia o del estudio; y si lo que se presenta como una relación de causa y efecto podría ser en realidad solo una correlación.
+
+22. Comprobaría, por un lado, qué muestra y qué grupo de control ha usado el estudio original en el que se basa la noticia, y por otro, si dormir con la luz encendida realmente causa el aumento de peso o si ambas cosas están relacionadas con otro factor, como llevar horarios de sueño irregulares.
+
+23. Porque el número de bomberos y el tamaño de los daños no están relacionados por causa y efecto entre sí, sino que ambos dependen de una tercera variable oculta: el tamaño del incendio. Un incendio grande provoca, a la vez, que acudan más bomberos y que los daños sean mayores; los bomberos no causan el daño, sino que responden a él.
+
+24. La variable oculta es la temporada de calor: en los meses cálidos aumenta a la vez la venta de gafas de sol (por el sol más intenso) y la venta de helados (por el calor), sin que exista ninguna relación causal directa entre comprar gafas de sol y comprar helados.
+
+## Reto final
+
+25. Aplicando las cuatro preguntas del apartado 6: primero, habría que comprobar quién ha hecho el estudio que respalda el anuncio y si existe siquiera un estudio real detrás, más allá de la propia marca; segundo, con qué muestra de corredores y en qué condiciones se ha medido esa mejora; tercero, si el medio segundo de mejora que se anuncia corresponde de verdad a lo que muestran esos datos o es una exageración publicitaria; y cuarto, si esa mejora podría deberse a otro factor (por ejemplo, corredores que ya entrenaban más) y no a la zapatilla en sí. Para comprobarlo de forma experimental: hipótesis comprobable: un mismo grupo de corredores hace menos tiempo en 100 m con las zapatillas anunciadas que con sus zapatillas habituales. Variable independiente: el modelo de zapatilla (anunciada o habitual). Variable dependiente: el tiempo empleado en recorrer 100 m. Variables a controlar: el mismo corredor, la misma pista, y condiciones de viento y temperatura similares en ambas pruebas. El resultado debería compararse con el propio tiempo de cada corredor con sus zapatillas habituales, que actúa como referencia de comparación.
+
+26. El valor medio de los cinco tiempos es $\frac{14{,}2 + 14{,}4 + 14{,}3 + 14{,}1 + 14{,}5}{5} = \frac{71{,}5}{5} = 14{,}3$ s, y el error absoluto es $\Delta x = \frac{14{,}5 - 14{,}1}{2} = 0{,}2$ s, así que el resultado de las diez oscilaciones se expresa como $(14{,}3 \pm 0{,}2)$ s. Por separado, la ecuación dimensional del periodo es $[T] = \sqrt{\frac{[L]}{[g]}} = \sqrt{\frac{L}{L \cdot T^{-2}}} = \sqrt{T^2} = T$ (el factor $2\pi$ no aporta dimensiones), que coincide con la dimensión del tiempo, así que la fórmula es dimensionalmente coherente.

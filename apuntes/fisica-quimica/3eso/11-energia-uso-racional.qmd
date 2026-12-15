@@ -1,0 +1,523 @@
+---
+title: "La energía y su uso racional"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 11
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La energía"
+saberes_basicos: >
+  Diseño y comprobación experimental de hipótesis relacionadas con el uso
+  doméstico e industrial de la energía en sus distintas formas y las
+  transformaciones entre ellas. Elaboración fundamentada de hipótesis sobre el
+  medio ambiente, a partir de las diferencias entre fuentes de energía.
+  Concienciación sobre la necesidad del ahorro energético y conservación del
+  medio ambiente. Uso racional de la energía.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Identificar en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución."
+    donde: "Apartado 4: la factura de la luz de tu propia casa como problema real, y el apartado 6, donde se propone medir el consumo del centro y actuar sobre él."
+  - codigo: "5.2"
+    texto: "Desarrollar, empleando la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad."
+    donde: "Apartado 6: la auditoría energética del aula o del centro, con recogida de datos propios, cálculo del ahorro posible y propuesta presentada a quien puede decidirla."
+  - codigo: "6.2"
+    texto: "Analizar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad."
+    donde: "Apartado 3: comparar fuentes de energía atendiendo a la vez a disponibilidad, emisiones, residuos y coste, sin reducirlo a «renovable = bueno»."
+objetivos:
+  - "Identificar las formas de la energía y las transformaciones entre ellas"
+  - "Explicar por qué la energía se conserva y aun así se puede agotar"
+  - "Comparar fuentes de energía según varios criterios a la vez"
+  - "Calcular el consumo y el coste de un aparato doméstico"
+  - "Elaborar una propuesta de ahorro con datos propios"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/Energia1.pdf y 4-eso/Energia2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance habitual del tema y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/energia/energia-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de las transformaciones energéticas. No se ha reproducido ningún texto ni imagen."
+  - id: edia
+    documento: "REA de Física y Química de 3º ESO sobre energía y sostenibilidad"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de auditoría energética aplicada al centro. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Identificar las formas de la energía y las transformaciones entre ellas"
+    actividades: "Apartado 1 (Las formas de la energía), ejercicios de esa sección"
+    criterio: "1.3" # inferido, no citado en `donde`
+  - objetivo: "Explicar por qué la energía se conserva y aun así se puede agotar"
+    actividades: "Apartado 2 (Transformaciones), ejercicios de esa sección"
+    criterio: "1.3" # inferido, no citado en `donde`
+  - objetivo: "Comparar fuentes de energía según varios criterios a la vez"
+    actividades: "Apartado 3 (Las fuentes de energía), ejercicios de esa sección"
+    criterio: "6.2"
+  - objetivo: "Calcular el consumo y el coste de un aparato doméstico"
+    actividades: "Apartado 4 (Cuánto gasta tu casa), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Elaborar una propuesta de ahorro con datos propios"
+    actividades: "Apartado 6 (Proyecto: la energía de tu centro), ejercicios de esa sección"
+    criterio: "1.3, 5.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La contradicción de la factura de la luz\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | E · La energía |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Formas de energía y su conservación (FyQ 2º ESO); porcentajes (Matemáticas); efecto invernadero (tema 8) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** las formas de la energía y sus transformaciones.
+2. **Explicar** por qué se conserva y aun así hay que ahorrarla.
+3. **Comparar** fuentes de energía con varios criterios.
+4. **Calcular** el consumo y el coste de un aparato.
+5. **Elaborar** una propuesta de ahorro con datos propios.
+
+## ¿Qué necesitas recordar?
+
+1. De 2º ESO: nombra tres formas de energía.
+2. De 2º ESO: ¿qué dice el principio de conservación de la energía?
+3. Del tema 8: ¿qué gas es el principal responsable del aumento del efecto invernadero?
+4. Si la energía no se destruye, ¿por qué hay que ahorrarla?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Cinética, térmica, eléctrica, química, luminosa… hay muchas.
+2. Que **no se crea ni se destruye**: solo cambia de forma.
+3. El **CO₂**, procedente sobre todo de quemar combustibles fósiles.
+4. Esa es la pregunta del tema, y la respuesta no es evidente. Si de verdad se
+   conserva, hablar de «gastar energía» parece un error de lenguaje. El apartado
+   2.2 lo resuelve.
+:::
+
+## La contradicción de la factura de la luz
+
+Si la energía **no se crea ni se destruye**, la frase «hay que ahorrar energía»
+no debería tener sentido. Nada se pierde. La energía que había en el universo
+esta mañana sigue ahí entera.
+
+Y sin embargo pagas una factura cada mes, y los países se pelean por el petróleo.
+
+Las dos cosas son ciertas a la vez, y entender por qué es lo más valioso de este
+tema. **Lo que se agota no es la cantidad de energía: es su calidad**, es decir,
+lo aprovechable que resulta. Eso se llama degradación, y es el apartado 2.
+
+## 1. Las formas de la energía
+
+La **energía** es la capacidad de producir cambios: mover, calentar, iluminar,
+deformar, hacer reaccionar. Se mide en **julios (J)**.
+
+| Forma | Dónde está | Ejemplo |
+|---|---|---|
+| **Cinética** | En lo que se mueve | Un coche circulando |
+| **Potencial gravitatoria** | En lo que está alto | Agua en un embalse |
+| **Potencial elástica** | En lo deformado | Un muelle comprimido |
+| **Térmica** | En el movimiento de las partículas | Agua caliente |
+| **Química** | En los enlaces | Alimentos, combustibles, pilas |
+| **Eléctrica** | En las cargas en movimiento | La corriente de un enchufe |
+| **Radiante** | En la radiación | La luz del Sol |
+| **Nuclear** | En el núcleo del átomo | Uranio de una central |
+
+Del tema 2 sabes ya de dónde sale la térmica, y del tema 5, dónde reside la
+química: en los enlaces entre átomos.
+
+### Ejercicios
+
+1. ● Di qué forma de energía predomina: una pila, un balón en el aire, una plancha encendida.
+2. ●● ¿Qué energía tiene una piedra en lo alto de un acantilado? ¿Y mientras cae?
+3. ●●● ¿Puede un cuerpo tener dos formas de energía a la vez? Pon un ejemplo.
+
+## 2. Transformaciones
+
+### 2.1 La energía cambia de forma continuamente
+
+$$\text{química} \xrightarrow{\text{bombilla}} \text{eléctrica} \to
+\text{radiante} + \text{térmica}$$
+
+Algunos ejemplos que conviene saber describir en cadena:
+
+| Aparato | Transformación |
+|---|---|
+| Bombilla | Eléctrica → radiante + térmica |
+| Ventilador | Eléctrica → cinética |
+| Panel solar | Radiante → eléctrica |
+| Cuerpo humano | Química (alimentos) → cinética + térmica |
+| Central hidroeléctrica | Potencial → cinética → eléctrica |
+
+### 2.2 Se conserva, pero se degrada
+
+Aquí está la respuesta a la pregunta del principio.
+
+> **Principio de conservación.** En cualquier transformación, la energía total
+> antes y después es la misma.
+
+Pero en cada transformación **una parte acaba siempre como energía térmica
+dispersa** en el ambiente. Y esa energía sigue existiendo, solo que repartida en
+una habitación entera a temperatura casi ambiente: **ya no sirve para nada**.
+
+No se puede recogerla de vuelta para encender otra bombilla. Eso es la
+**degradación**: la energía se conserva en cantidad y se pierde en calidad.
+
+::: {.callout-tip title="Recuerda"}
+De aquí sale que expresiones como «consumir energía» o «producir energía» sean,
+en rigor, incorrectas. Nadie produce energía: se **transforma** la que ya había
+en una forma más aprovechable.
+
+Cuando en la factura pone «consumo», lo que se ha consumido es **energía útil**,
+y lo que has recibido a cambio es luz, movimiento o calor, más una parte que se
+ha degradado por el camino.
+
+Ahorrar energía no es evitar que desaparezca. Es **evitar degradar la que aún
+sirve**.
+:::
+
+### 2.3 El rendimiento
+
+$$\eta = \frac{\text{energía útil}}{\text{energía aportada}} \cdot 100$$
+
+| Dispositivo | Rendimiento aproximado |
+|---|---|
+| Bombilla incandescente | 5 % (el resto, calor) |
+| Bombilla LED | En torno al 40 % |
+| Motor eléctrico | 80-90 % |
+| Motor de gasolina | 25-30 % |
+
+Fíjate en la primera fila: una bombilla incandescente es, técnicamente, **una
+estufa que además da algo de luz**. Por eso se retiraron del mercado.
+
+### Ejemplo resuelto
+
+*Una bombilla LED recibe 10 J de energía eléctrica y emite 4 J de luz. ¿Cuál es
+su rendimiento? ¿Qué pasa con el resto?*
+
+$$\eta = \frac{4}{10} \cdot 100 = 40 \ \%$$
+
+Los 6 J restantes se han transformado en **energía térmica**, que calienta un
+poco la lámpara y el aire. No han desaparecido: se han degradado.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que un rendimiento menor del 100 % significa que **falta** energía.
+
+No falta ninguna. Si entran 10 J, salen 10 J: 4 útiles y 6 degradados. La suma
+siempre cuadra, y por eso el principio de conservación no se rompe nunca.
+
+Lo que mide el rendimiento no es cuánta energía hay, sino **qué fracción de ella
+hace lo que querías**.
+:::
+
+### Ejercicios
+
+1. ● Describe la cadena de transformaciones en un secador de pelo.
+2. ●● Un motor recibe 500 J y produce 400 J de energía cinética. Calcula el rendimiento y di qué pasa con el resto.
+3. ●● ¿Por qué una bombilla incandescente se calienta tanto y un LED no?
+4. ●●● Explica por qué no existe ninguna máquina con rendimiento del 100 %.
+
+## 3. Las fuentes de energía
+
+### 3.1 La clasificación básica
+
+| | Se agotan | Ejemplos |
+|---|---|---|
+| **No renovables** | Sí, en escala humana | Carbón, petróleo, gas natural, uranio |
+| **Renovables** | No | Solar, eólica, hidráulica, biomasa, geotérmica, mareomotriz |
+
+### 3.2 Comparar bien exige más de un criterio
+
+El criterio 6.2 del decreto pide analizar necesidades «tecnológicas,
+ambientales, económicas y sociales». Son cuatro columnas, no una, y por eso la
+comparación no se resuelve con «renovable = bueno».
+
+| Fuente | Emite CO₂ | Residuos | Disponible cuando hace falta |
+|---|---|---|---|
+| Carbón | Mucho | Cenizas, contaminantes | Sí |
+| Gas natural | Menos que el carbón | Pocos | Sí |
+| Nuclear | Muy poco | **Radiactivos de larga vida** | Sí |
+| Solar | Muy poco | Los del panel al final de su vida | **Solo con sol** |
+| Eólica | Muy poco | Los de la pala al desmontarla | **Solo con viento** |
+| Hidráulica | Muy poco | Impacto sobre el río y el valle | Regulable |
+
+Dos observaciones que suelen sorprender:
+
+- **La nuclear apenas emite CO₂** y sin embargo genera residuos que hay que
+  custodiar durante milenios. Es buena en una columna y problemática en otra.
+- **La solar y la eólica no producen a demanda.** Su problema no son las
+  emisiones sino el **almacenamiento**: hace falta guardar energía para cuando no
+  haya sol ni viento, y ese es hoy uno de los grandes problemas técnicos
+  abiertos.
+
+::: {.callout-tip title="Recuerda"}
+Cuando alguien defiende o ataca una fuente de energía con un solo argumento,
+merece la pena preguntarse **qué columna está mirando y cuál está callando**.
+
+Casi todas las fuentes son excelentes en algún criterio y malas en otro. Elegir
+entre ellas no es un problema de física: es una decisión que combina física,
+economía y prioridades sociales.
+:::
+
+### Ejercicios
+
+1. ● Clasifica en renovable o no renovable: gas natural, energía eólica, uranio, biomasa.
+2. ●● ¿Por qué la energía nuclear apenas emite CO₂ y aun así preocupa?
+3. ●● ¿Cuál es el principal problema técnico de la solar y la eólica?
+4. ●●● Elige una fuente y escribe un argumento a favor y otro en contra, cada uno desde un criterio distinto.
+
+## 4. Cuánto gasta tu casa
+
+### 4.1 Potencia y energía no son lo mismo
+
+- La **potencia** ($P$) es la rapidez con que se transforma la energía. Se mide en
+  **vatios (W)**.
+- La **energía** ($E$) es el total transformado. Depende de la potencia **y del
+  tiempo**.
+
+$$E = P \cdot t$$
+
+En la factura no se usa el julio sino el **kilovatio-hora (kWh)**, que es la
+energía que consume un aparato de 1 000 W funcionando 1 hora.
+
+### Ejemplo resuelto
+
+*Una bombilla de 60 W está encendida 5 horas. ¿Cuánta energía consume?*
+
+$$E = 60 \cdot 5 = 300 \ \text{Wh} = 0{,}3 \ \text{kWh}$$
+
+### Ejemplo resuelto
+
+*Una lavadora de 2 000 W funciona 1,5 h. Si el kWh cuesta 0,15 €, ¿cuánto cuesta
+el lavado?*
+
+$$E = 2\,000 \cdot 1{,}5 = 3\,000 \ \text{Wh} = 3 \ \text{kWh}$$
+$$\text{Coste} = 3 \cdot 0{,}15 = 0{,}45 \ \text{€}$$
+
+### Ejemplo a medias
+
+*Un televisor de 100 W se ve 4 h diarias. Calcula el consumo mensual y su coste,
+con el kWh a 0,15 €.*
+
+$$E_{\text{diaria}} = 100 \cdot 4 = \underline{\phantom{400}} \ \text{Wh}
+= \underline{\phantom{0{,}4}} \ \text{kWh}$$
+
+$$E_{\text{mensual}} = \underline{\phantom{0{,}4}} \cdot 30
+= \underline{\phantom{12}} \ \text{kWh}$$
+
+$$\text{Coste} = \underline{\phantom{12}} \cdot 0{,}15 = \underline{\phantom{1{,}80}} \ \text{€}$$
+
+Y ahora la pregunta que da sentido al cálculo: ¿te parece mucho o poco? ¿Qué
+tendrías que comparar para decidirlo?
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el kWh con una unidad de **potencia**.
+
+El kilovatio (kW) es potencia; el kilovatio-**hora** (kWh) es energía. La «h» no
+es un adorno: multiplica por el tiempo.
+
+Decir que un aparato «consume 2 kWh» sin decir durante cuánto tiempo no informa
+de su potencia, y decir que «tiene 2 kW» no dice cuánto gastará. Son las dos
+caras de $E = P \cdot t$.
+:::
+
+### 4.2 Lo que gasta sin que lo uses
+
+Muchos aparatos consumen en **espera**: el piloto rojo del televisor, el
+cargador enchufado sin móvil, el descodificador.
+
+Un solo aparato de 5 W en espera todo el año:
+
+$$E = 5 \ \text{W} \cdot 24 \ \frac{\text{h}}{\text{día}} \cdot 365 \ \text{días}
+= 43\,800 \ \text{Wh} \approx 44 \ \text{kWh}$$
+
+Parece poco por aparato, y multiplicado por los que hay en una casa deja de
+serlo. Es de los pocos ahorros que **no cuestan ninguna comodidad**: nadie
+disfruta de un piloto rojo.
+
+### Ejercicios
+
+1. ● Un radiador de 1 500 W funciona 3 h. Calcula la energía en kWh.
+2. ●● Calcula el coste del radiador anterior con el kWh a 0,15 €.
+3. ●● Un LED de 10 W sustituye a una incandescente de 60 W. Si están encendidas 1 000 h al año, ¿cuántos kWh se ahorran?
+4. ●●● Busca la potencia de tres aparatos de tu casa en su etiqueta y estima su consumo mensual.
+
+## 5. Usar la energía con criterio
+
+### 5.1 La etiqueta energética
+
+Los electrodomésticos que se venden en la Unión Europea llevan una **etiqueta
+energética** con una escala de letras de la **A** a la **G**, donde A es la más
+eficiente. La escala se reajustó en 2021, así que un aparato antiguo etiquetado
+como A puede corresponder hoy a una letra peor.
+
+Un aparato eficiente cuesta más al comprarlo y menos al usarlo. Para decidir hay
+que mirar **las dos cifras juntas** y el tiempo que lo vas a tener.
+
+### 5.2 Medidas que de verdad cambian el número
+
+Ordenadas de mayor a menor efecto en una vivienda media:
+
+1. **Aislar** ventanas y cerramientos: calefacción y aire acondicionado son el
+   grueso del consumo doméstico.
+2. **Ajustar el termostato**: bajar un grado la calefacción se nota en la factura
+   y no en el cuerpo.
+3. **Cambiar la iluminación** a LED.
+4. **Apagar la espera** de los aparatos con una regleta con interruptor.
+5. **Usar los electrodomésticos a carga completa**.
+
+Fíjate en el orden: **lo primero no es apagar bombillas**. Apagar bombillas está
+bien y es visible, pero mueve mucho menos que aislar una ventana. Distinguir el
+gesto simbólico del gesto eficaz es parte de lo que se aprende aquí.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 8: la lluvia ácida y el agujero de ozono se resolvieron y el cambio
+climático no. Con lo que sabes ahora de las fuentes de energía, explica por qué
+la sustitución no es igual de fácil en este caso.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué significa que un frigorífico tenga etiqueta A?
+2. ●● ¿Por qué un aparato eficiente puede salir más barato aunque cueste más?
+3. ●● Ordena por ahorro esperado: cambiar a LED, aislar ventanas, apagar la espera.
+4. ●●● Un LED cuesta 8 € y una incandescente 1 €. Con los datos del apartado 4, calcula en cuánto tiempo se amortiza el LED.
+
+## 6. Proyecto: la energía de tu centro
+
+Esto es lo que pide el criterio 5.2: un proyecto con datos propios que acabe en
+una propuesta real, no en una redacción.
+
+**Fase 1. Medir.** Durante una semana, recoged datos del aula o del centro:
+
+- Número y tipo de luminarias, y su potencia (viene en la etiqueta).
+- Horas diarias que están encendidas.
+- Cuántas veces se quedan encendidas en aulas vacías.
+- Aparatos en espera fuera del horario lectivo.
+- Temperatura del aula con la calefacción puesta.
+
+**Fase 2. Calcular.** Con $E = P \cdot t$, obtened el consumo actual y el que
+habría con una medida concreta. La diferencia es el ahorro, en kWh y en euros.
+
+**Fase 3. Proponer.** Una propuesta útil dice **qué, quién, cuánto cuesta y
+cuánto ahorra**. Comparad estas dos:
+
+| No sirve | Sí sirve |
+|---|---|
+| «Habría que concienciar sobre el ahorro» | «Colocar detectores de presencia en los cuatro pasillos: coste estimado X €, ahorro estimado Y kWh al año, amortizado en Z meses» |
+
+**Fase 4. Presentar.** A quien pueda decidirlo: la dirección, el AMPA, el consejo
+escolar.
+
+**Fase 5. Comprobar.** Si se aplica, volved a medir dentro de unos meses. Una
+propuesta que nadie verifica es una hipótesis sin comprobar, y eso ya sabes desde
+el tema 1 que no es ciencia.
+
+### Ejercicios
+
+1. ●● Elige qué vais a medir y diseña la tabla de recogida de datos.
+2. ●● Calcula el consumo anual actual de la iluminación de tu aula.
+3. ●●● Redacta la propuesta completa con las cuatro cifras: qué, quién, coste y ahorro.
+
+## Resumen visual
+
+**La paradoja del tema**
+
+$$\text{la energía se conserva} \quad \text{y aun así} \quad \text{hay que ahorrarla}$$
+
+Porque se **degrada**: se conserva en cantidad y se pierde en calidad.
+
+**Rendimiento**
+
+$$\eta = \frac{\text{útil}}{\text{aportada}} \cdot 100$$
+
+Lo que no es útil no desaparece: se ha convertido en calor disperso.
+
+**Fuentes**
+
+| No renovables | Se agotan | Carbón, petróleo, gas, uranio |
+|---|---|---|
+| Renovables | No se agotan | Solar, eólica, hidráulica, biomasa |
+
+Ninguna gana en todas las columnas: emisiones, residuos, disponibilidad y coste.
+
+**Consumo**
+
+$$E = P \cdot t \qquad 1 \ \text{kWh} = 1\,000 \ \text{W durante 1 h}$$
+
+El **kW** es potencia; el **kWh**, energía.
+
+**Ahorro**
+
+Aislar antes que apagar bombillas. Lo visible no siempre es lo eficaz.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Nadie produce ni consume energía: se transforma, y una parte se degrada siempre.
+2. Un rendimiento del 40 % no significa que falte energía, sino que solo esa parte hace lo que querías.
+3. Comparar fuentes con un solo criterio lleva a conclusiones falsas.
+4. El kW mide potencia y el kWh energía: la «h» no es un adorno.
+5. Una propuesta de ahorro sin cifras es una opinión.
+:::
+
+## Autoevaluación
+
+1. Nombra la forma de energía predominante: un embalse lleno, una cerilla encendida, un coche en marcha.
+2. Describe la cadena de transformaciones en una central hidroeléctrica.
+3. **Verdadero o falso, justificando:** «En una bombilla se pierde energía».
+4. Un motor recibe 800 J y produce 200 J útiles. Calcula el rendimiento.
+5. Clasifica en renovable o no renovable: geotérmica, petróleo, mareomotriz, carbón.
+6. ¿Por qué la energía solar necesita sistemas de almacenamiento y una central de gas no?
+7. Un microondas de 900 W funciona 20 minutos al día. Calcula su consumo mensual en kWh.
+8. **Encuentra el error.** Un alumno dice que su ordenador «tiene 3 kWh de potencia». ¿Dónde falla?
+9. Calcula cuánto cuesta al año un aparato de 8 W en espera permanente, con el kWh a 0,15 €.
+10. Explica por qué ahorrar energía tiene sentido aunque la energía se conserve.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Embalse: **potencial gravitatoria**. Cerilla: **química**, que pasa a térmica y radiante. Coche en marcha: **cinética**.
+
+2. Potencial gravitatoria del agua embalsada → cinética al caer → cinética de rotación de la turbina → eléctrica en el alternador. Y en cada paso, una parte se degrada como calor.
+
+3. **Falso en sentido estricto.** No se pierde: se **degrada**. La energía que no sale como luz sale como calor y sigue existiendo, pero repartida y sin poder aprovecharse.
+
+4. $\eta = \frac{200}{800} \cdot 100 = 25 \ \%$.
+
+5. Renovables: geotérmica y mareomotriz. No renovables: petróleo y carbón.
+
+6. Porque la solar solo produce cuando hay sol, y eso no coincide con cuando se necesita. Una central de gas se enciende y se apaga a voluntad, así que es **regulable**.
+
+7. $20$ min $= \frac{1}{3}$ h. Diario: $900 \cdot \frac{1}{3} = 300$ Wh $= 0{,}3$ kWh. Mensual: $0{,}3 \cdot 30 = 9$ kWh.
+
+8. Ha mezclado las dos unidades. El kWh mide **energía**, no potencia. Su ordenador tendrá una potencia de tantos vatios; los kWh son lo que consume al cabo de un tiempo. Son las dos caras de $E = P \cdot t$.
+
+9. $E = 8 \cdot 24 \cdot 365 = 70\,080$ Wh $\approx 70$ kWh. Coste: $70 \cdot 0{,}15 = 10{,}5$ € al año, por un aparato que no estás usando.
+
+10. Porque lo que escasea no es la cantidad de energía sino la **energía útil**. Cada transformación degrada una parte de forma irreversible, así que ahorrar significa no degradar innecesariamente la que todavía sirve, y de paso no emitir el CO₂ que cuesta obtenerla.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Formas de energía | | | |
+| Conservación y degradación | | | |
+| Calcular el rendimiento | | | |
+| Comparar fuentes | | | |
+| Calcular consumo y coste | | | |
+| Proponer un ahorro con datos | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Formas y cambios de energía"** — PhET Interactive Simulations, Universidad de Colorado. Muestra la energía cambiando de forma en cada paso y, sobre todo, la parte que se escapa como calor: es el apartado 2 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/energy-forms-and-changes>
+- **Simulación "Sistemas de energía"** — PhET, Universidad de Colorado. Permite montar cadenas completas desde la fuente hasta el aparato y comparar rendimientos. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/energy-forms-and-changes>
+- **Etiquetado energético de la Unión Europea** — Comisión Europea. Explica la escala A-G y el reajuste de 2021 del apartado 5.1. <https://energy-efficient-products.ec.europa.eu/energy-label-and-ecodesign_en>

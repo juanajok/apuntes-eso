@@ -1,0 +1,88 @@
+---
+title: "Solucionario — Minerales y rocas"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/03-minerales-rocas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Mineral y roca no son lo mismo
+
+1. Significa que un mineral siempre contiene los mismos elementos y en la misma proporción, sea cual sea la muestra que se analice; no varía de un trozo a otro del mismo mineral.
+
+2. **Mármol**: roca. **Halita**: mineral. **Basalto**: roca. **Cuarzo**: mineral.
+
+3. No es un mineral. Comprobando las cinco condiciones: es natural ✓ (no se fabrica en laboratorio); pero no es sólida, sino viscosa y fluye igual que un líquido espeso ✗; no es inorgánica, porque la producen las abejas a partir del néctar de las flores ✗; no tiene composición fija, porque varía según las flores de las que procede ✗; y no tiene estructura cristalina ordenada ✗. Falla en varias condiciones, y con que falle una sola ya no podría llamarse mineral.
+
+4. No, no cumple la condición de ser inorgánica: la perla se forma por la actividad de un ser vivo (la ostra), que va depositando capas de una sustancia alrededor de un cuerpo extraño. Por eso, aunque sea dura y tenga cierto brillo, no se clasifica como mineral, sino como un material de origen biológico.
+
+5. No es un mineral, es una **roca**. Un mineral de verdad se ve homogéneo, con el mismo aspecto en toda la muestra; si con la lupa se distinguen granos de colores y brillos distintos, cada uno de esos granos es un mineral diferente y lo que tiene delante es el agregado de todos ellos, es decir, una roca.
+
+## Soluciones — 2. Las propiedades de los minerales
+
+6. El **diamante**, que ocupa el número 10 de la escala de Mohs y solo puede ser rayado por otro diamante.
+
+7. La **uña**, que tiene una dureza de referencia de 2,5: si el mineral no se raya con ella, su dureza es mayor que 2,5.
+
+8. Porque un mismo mineral puede aparecer en muchos colores distintos según las impurezas que contenga (por ejemplo, el cuarzo puede ser transparente, rosa o morado), mientras que el color de su polvo —la raya— se mantiene mucho más constante de una muestra a otra del mismo mineral.
+
+9. Como no lo raya la moneda de cobre (dureza de referencia 3,5), su dureza es **mayor que 3,5**; como sí lo raya la navaja de acero (dureza de referencia 5,5), su dureza es **menor que 5,5**. Está, por tanto, entre 3,5 y 5,5.
+
+10. La propiedad que las distingue es la **exfoliación**: la muestra que se rompe en láminas planas tiene exfoliación, y la que no se rompe así, no.
+
+11. De menor a mayor dureza: **talco (1), fluorita (4), ortosa (6), cuarzo (7)**.
+
+## Soluciones — 3. Cinco pruebas y un orden
+
+12. Se hace frotando el mineral sobre una **placa de porcelana** y observando el color del polvo que deja.
+
+13. Que la muestra contiene **carbonato**, un tipo de sustancia que reacciona con el ácido desprendiendo burbujas de gas.
+
+14. Porque si se empezara por lo más duro, se dejaría una marca o raya permanente en la muestra; una vez rayada con algo duro, ya no se puede saber si también la habría rayado algo más blando, y se pierde la posibilidad de afinar el resultado probando con objetos intermedios.
+
+15. Ha alterado el **orden correcto** de las pruebas. El ácido disuelve parte de la muestra, así que si se usa el primero se pierde para siempre la posibilidad de observarla con la lupa en su estado original, comprobar su brillo o hacer bien la prueba de dureza sobre esa zona. Aunque el dato del ácido sea correcto, ha estropeado la muestra para las demás pruebas, y eso afecta también a quien tenga que analizarla después.
+
+## Soluciones — 4. Los tres tipos de rocas
+
+16. Se forma una roca **sedimentaria**.
+
+17. El mineral común a ambas es la **calcita**: la caliza está formada por calcita, y al sufrir metamorfismo se transforma en mármol, que sigue estando hecho del mismo mineral, solo que con los cristales reorganizados.
+
+18. No, no se puede descartar solo por eso. Los fósiles solo aparecen quedando enterrados en condiciones favorables, y una roca sedimentaria puede perfectamente no contener ninguno si en su zona de origen no había restos de seres vivos que se conservaran. Las capas visibles siguen siendo un indicio fuerte de origen sedimentario, aunque no haya fósiles.
+
+19. La diferencia está en la **velocidad de enfriamiento**. La roca con cristales visibles se enfrió despacio, en el interior de la Tierra, dando tiempo a que los cristales crecieran (roca plutónica, como el granito); la que no tiene cristales visibles se enfrió deprisa, al salir a la superficie por un volcán, y los cristales no tuvieron tiempo de crecer (roca volcánica, como el basalto).
+
+20. Es una roca **metamórfica**, concretamente del tipo de la pizarra, porque presenta minerales orientados que le permiten partirse en láminas planas. Lo más probable es que la roca original fuera **arcilla**, que es precisamente la que se transforma en pizarra por efecto de la presión y la temperatura.
+
+## Soluciones — 5. El ciclo de las rocas
+
+21. Al enfriarse, el magma se convierte en **roca magmática**, tanto si el enfriamiento ocurre despacio en el interior como si ocurre deprisa en la superficie.
+
+22. El camino es: roca **sedimentaria** → si queda enterrada, la presión y el calor la transforman en roca **metamórfica** → si se entierra aún más y se funde, vuelve a ser **magma**.
+
+23. Por ejemplo: una roca metamórfica puede salir a la superficie por procesos geológicos y ser erosionada directamente, convirtiéndose en sedimentos y después en roca sedimentaria, sin necesidad de fundirse primero y pasar de nuevo por el magma.
+
+24. El resultado final es una roca **sedimentaria**, en concreto una **arenisca**, porque se ha formado por acumulación y compactación de fragmentos del tamaño de la arena. El proceso completo es: el granito (roca magmática) es erosionado por el río, que arranca fragmentos de tamaño arena; esos fragmentos se transportan por el agua y se depositan en el fondo del lago; con el paso del tiempo, el peso de los sedimentos que se van acumulando encima los compacta y cementa, formando la arenisca.
+
+## Soluciones — 6. Una clave dicotómica
+
+25. Siguiendo la clave: se raya con la uña (paso 1: sí → paso 2) y no es untuoso al tacto (paso 2: no) → es **yeso**.
+
+26. Siguiendo la clave: no se raya con la uña (paso 1: no → paso 3), no burbujea con ácido (paso 3: no → paso 4) y no raya el vidrio (paso 4: no) → es **fluorita**.
+
+27. Porque una clave dicotómica avanza dando siempre dos caminos posibles (sí/no) en cada pregunta; si hubiera una tercera opción, no se sabría por cuál de las dos ramas continuar, y el esquema dejaría de funcionar como una guía paso a paso.
+
+28. Por ejemplo: **Paso 1**: ¿se raya con la uña (dureza 2,5)? Sí → es **yeso** (dureza 2, menor que 2,5). No → ir al paso 2. **Paso 2**: ¿lo raya una moneda de cobre (dureza 3,5)? Sí → es **calcita** (dureza 3, entre 2,5 y 3,5). No → es **ortosa** (dureza 6, mayor que 3,5; de hecho también rayaría el vidrio, de dureza 5,5).
+
+## Soluciones — 7. Para qué sirven y qué cuesta sacarlas
+
+29. La **arcilla** es la materia prima de ladrillos, tejas y cerámica.
+
+30. Además del vidrio, el cuarzo se usa en **componentes electrónicos**.
+
+31. Porque, aunque haya grandes cantidades de arcilla en la corteza terrestre, un yacimiento concreto tardó millones de años en formarse por procesos geológicos, y una vez agotado ese depósito concreto no se repone a una escala de tiempo humana; por eso se considera un recurso no renovable, igual que cualquier otro yacimiento de rocas o minerales.
+
+32. Fomentar el reciclaje de escombros tiene menos impacto ambiental. Abrir una cantera nueva destruye paisaje y suelo, genera polvo y ruido, y consume agua y energía en la extracción; además, la caliza es un recurso no renovable que tardó millones de años en formarse. Reciclar el hormigón de derribos permite aprovechar un material que ya existe, triturándolo para usarlo como árido, y equivale a "una cantera que no hace falta abrir": se cubre parte de la necesidad de material sin generar el impacto ambiental de una nueva extracción.

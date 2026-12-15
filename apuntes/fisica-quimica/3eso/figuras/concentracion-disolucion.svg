@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">La concentración de una disolución: mismo disolvente, distinto soluto</title>
+  <desc id="desc">Dos vasos con el mismo volumen de disolución, medio litro, representado con la misma cantidad de agua. A la izquierda hay pocos puntos dorados, que representan 5 gramos de soluto disuelto: es una disolución diluida, con una concentración de 10 gramos por litro. A la derecha hay muchos más puntos, 20 gramos de soluto en el mismo medio litro: es una disolución concentrada, con 40 gramos por litro, el cuádruple. Debajo se recuerda la fórmula: la concentración es la masa de soluto dividida entre el volumen total de la disolución.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="conc" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d7ea6"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">La concentración: mismo disolvente, distinto soluto</text>
+  <path d="M 120 90 L 260 90 L 250 260 L 130 260 Z" fill="#cfe4f0" fill-opacity="0.55" stroke="#52606d" stroke-width="1.8"/>
+  <circle cx="150.9" cy="149.3" r="5" fill="#c99a2e"/>
+  <circle cx="142.1" cy="197.0" r="5" fill="#c99a2e"/>
+  <circle cx="175.0" cy="180.2" r="5" fill="#c99a2e"/>
+  <circle cx="190.8" cy="110.5" r="5" fill="#c99a2e"/>
+  <circle cx="182.6" cy="107.5" r="5" fill="#c99a2e"/>
+  <text x="190" y="286" class="pq" text-anchor="middle">5 g de soluto en 500 mL</text>
+  <text x="190" y="304" class="et" text-anchor="middle">c = 10 g/L</text>
+  <path d="M 460 90 L 600 90 L 590 260 L 470 260 Z" fill="#cfe4f0" fill-opacity="0.55" stroke="#52606d" stroke-width="1.8"/>
+  <circle cx="484.2" cy="112.2" r="5" fill="#c99a2e"/>
+  <circle cx="566.6" cy="164.0" r="5" fill="#c99a2e"/>
+  <circle cx="499.0" cy="120.1" r="5" fill="#c99a2e"/>
+  <circle cx="580.1" cy="193.6" r="5" fill="#c99a2e"/>
+  <circle cx="518.4" cy="186.3" r="5" fill="#c99a2e"/>
+  <circle cx="479.2" cy="244.5" r="5" fill="#c99a2e"/>
+  <circle cx="506.4" cy="227.3" r="5" fill="#c99a2e"/>
+  <circle cx="487.2" cy="123.1" r="5" fill="#c99a2e"/>
+  <circle cx="565.4" cy="147.0" r="5" fill="#c99a2e"/>
+  <circle cx="539.1" cy="128.4" r="5" fill="#c99a2e"/>
+  <circle cx="515.7" cy="195.3" r="5" fill="#c99a2e"/>
+  <circle cx="481.0" cy="182.0" r="5" fill="#c99a2e"/>
+  <circle cx="497.1" cy="110.7" r="5" fill="#c99a2e"/>
+  <circle cx="521.9" cy="201.3" r="5" fill="#c99a2e"/>
+  <circle cx="539.6" cy="147.9" r="5" fill="#c99a2e"/>
+  <circle cx="507.6" cy="168.2" r="5" fill="#c99a2e"/>
+  <circle cx="552.3" cy="218.0" r="5" fill="#c99a2e"/>
+  <circle cx="538.3" cy="137.6" r="5" fill="#c99a2e"/>
+  <circle cx="572.0" cy="178.7" r="5" fill="#c99a2e"/>
+  <circle cx="506.2" cy="208.5" r="5" fill="#c99a2e"/>
+  <text x="530" y="286" class="pq" text-anchor="middle">20 g de soluto en 500 mL</text>
+  <text x="530" y="304" class="et" text-anchor="middle">c = 40 g/L</text>
+  <text x="190" y="78" class="et" text-anchor="middle">Disolución diluida</text>
+  <text x="530" y="78" class="et" text-anchor="middle">Disolución concentrada</text>
+  <text x="60" y="306" class="pq" text-anchor="start">El mismo medio litro de disolvente en los dos vasos: lo que cambia es</text>
+  <text x="60" y="324" class="pq" text-anchor="start">cuánto soluto lleva disuelto cada uno.</text>
+  <text x="60" y="326" class="pq" text-anchor="start">c = masa de soluto (g) / volumen de disolución (L)</text>
+</svg>

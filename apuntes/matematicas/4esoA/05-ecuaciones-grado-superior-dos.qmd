@@ -1,0 +1,299 @@
+---
+title: "Ecuaciones de grado superior a dos"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 5
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Resolución de ecuaciones polinómicas de grado superior a dos.
+  Introducción a la resolución de ecuaciones bicuadradas. Estrategias de
+  discusión y búsqueda de soluciones en situaciones de la vida cotidiana,
+  descartando las soluciones sin sentido en el contexto del problema.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema activando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 1: resolver una ecuación de grado 3 o 4 exige encontrar todas sus soluciones, no detenerse en la primera que se encuentra."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+    donde: "Apartado 2: en un problema real, hay que comprobar cada solución matemática y descartar las que no tengan sentido en el contexto (una longitud negativa, por ejemplo)."
+  - codigo: "3.2"
+    texto: "Crear variantes de un problema dado, modificando alguno de sus datos y observando la relación entre los diferentes resultados obtenidos."
+    donde: "Apartado 3: cambiar un coeficiente de una ecuación ya resuelta y comparar el número de soluciones reales es crear una variante del problema original."
+objetivos:
+  - "Resolver ecuaciones de grado 3 y 4 factorizables combinando factor común y Ruffini, obteniendo todas sus soluciones"
+  - "Plantear y resolver problemas reales mediante ecuaciones de grado superior a dos, descartando las soluciones sin sentido en el contexto"
+  - "Comparar cómo cambia el número de soluciones de una ecuación al modificar uno de sus coeficientes"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/04_Ec2grado4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las ecuaciones de grado superior a dos en 4º ESO A. Se comprobó que las ecuaciones de segundo grado completas e incompletas, el discriminante, la suma y el producto de las soluciones, y las ecuaciones bicuadradas ya se cubrieron en 3º de ESO (tema 7), por lo que este apunte se centra en el contenido genuinamente nuevo: ecuaciones de grado 3 y 4 más complejas (que requieren varias aplicaciones de Ruffini), su aplicación a problemas reales con descarte de soluciones sin sentido, y la comparación de variantes de una misma ecuación. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver ecuaciones de grado 3 y 4 factorizables combinando factor común y Ruffini, obteniendo todas sus soluciones"
+    actividades: "Apartado 1 (Ecuaciones de grado 3 y 4), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+  - objetivo: "Plantear y resolver problemas reales mediante ecuaciones de grado superior a dos, descartando las soluciones sin sentido en el contexto"
+    actividades: "Apartado 2 (Problemas con ecuaciones de grado superior a dos), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+  - objetivo: "Comparar cómo cambia el número de soluciones de una ecuación al modificar uno de sus coeficientes"
+    actividades: "Apartado 3 (Variantes de una ecuación), ejemplo resuelto y ejercicios"
+    criterio: "3.2"
+dua:
+  representacion: "La información va por más de un canal: texto, la reutilización de la misma ecuación cúbica en los apartados 1 y 3, y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El problema de la caja de cartón del apartado 2 se plantea con un contexto visualizable (recortar esquinas y doblar), ayudando a interpretar por qué algunas soluciones matemáticas no tienen sentido físico."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Factorización con Ruffini, ecuaciones bicuadradas, suma y producto de soluciones (tema 7, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** ecuaciones de grado 3 y 4 combinando factor común y Ruffini.
+2. **Plantear y resolver** problemas reales con ecuaciones de grado superior a dos.
+3. **Comparar** cómo cambia el número de soluciones al modificar un coeficiente.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7 (3º ESO): resuelve $x(x^2-4)=0$.
+2. Del tema 6 (3º ESO): factoriza $x^2-5x+6$.
+3. Del tema 6 (3º ESO): calcula el resto de dividir $P(x)=x^3-6$ entre $x-2$, evaluando $P(2)$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x=0$, $x=2$, $x=-2$.
+2. $x^2-5x+6=(x-2)(x-3)$.
+3. $P(2)=8-6=2$: el resto es 2, así que $x=2$ **no** es raíz.
+
+Este tema combina esas tres ideas para resolver ecuaciones de grado 3 y 4
+más elaboradas, y para aplicarlas a problemas reales.
+:::
+
+## Cuando hace falta más de un paso
+
+Ya sabes resolver $x(x^2-4)=0$ sacando factor común. Pero, ¿y
+$x^4-4x^3+x^2+6x=0$? Aquí también hay un factor común, $x$, pero lo que
+queda después es una ecuación de tercer grado que necesita Ruffini. Este
+tema encadena varias herramientas para resolver ecuaciones cada vez más
+completas, y las aplica a problemas del mundo real.
+
+## 1. Ecuaciones de grado 3 y 4
+
+Para resolver una ecuación polinómica de grado superior a dos, se
+factoriza completamente el polinomio (factor común, igualdad notable,
+Ruffini) y se iguala cada factor a cero.
+
+### Ejemplo resuelto
+
+*Resuelve $x^4-4x^3+x^2+6x=0$.*
+
+Saco factor común $x$:
+
+$$x\cdot(x^3-4x^2+x+6) = 0$$
+
+Una solución es $x=0$. Para el resto, resuelvo $x^3-4x^2+x+6=0$. Pruebo
+$x=-1$: $-1-4-1+6=0$. Es raíz. Ruffini con $a=-1$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & -4 & 1 & 6 \\
+-1 & & -1 & 5 & -6 \\
+\hline
+ & 1 & -5 & 6 & 0
+\end{array}
+$$
+
+Cociente: $x^2-5x+6=(x-2)(x-3)$. Todas las soluciones:
+
+$$x=0,\ x=-1,\ x=2,\ x=3$$
+
+::: {.callout-tip title="Recuerda"}
+El número de soluciones de una ecuación no puede superar su grado. Una
+ecuación de grado 4 tiene, como mucho, 4 soluciones reales distintas: si
+encuentras esas 4, ya has terminado.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $x^4-x^3-4x^2+4x=0$ (saca factor común $x$ primero).
+2. ● Resuelve $x^3-6x^2+11x-6=0$ (prueba si $x=1$ es raíz).
+3. ●● Resuelve la ecuación bicuadrada $x^4-13x^2+36=0$.
+4. ●●● La ecuación $x^4-2x^3-13x^2+14x+24=0$ tiene como soluciones $x=-1$, $x=2$ y $x=4$. Sabiendo que el producto de las cuatro soluciones de una ecuación de grado 4 con coeficiente principal 1 es igual a su término independiente, calcula la cuarta solución.
+
+### Ejemplo a medias
+
+*Resuelve $x^4-2x^3-3x^2=0$.*
+
+Saco factor común $x^2$:
+
+$$x^2\cdot(x^2-2x-3) = 0$$
+
+Factorizo el paréntesis buscando dos números que sumen $-2$ y multipliquen $-3$:
+
+$$x^2-2x-3 = (x-\underline{\phantom{3}})(x+\underline{\phantom{1}})$$
+
+Todas las soluciones: $x=0$ (doble), $x=\underline{\phantom{3}}$, $x=\underline{\phantom{-1}}$.
+
+## 2. Problemas con ecuaciones de grado superior a dos
+
+Muchos problemas geométricos (volúmenes, áreas que dependen de una
+variable elevada al cubo) se modelizan con ecuaciones de grado superior a
+dos. Una vez resuelta la ecuación, hay que **comprobar cada solución en el
+contexto** del problema y descartar las que no tengan sentido.
+
+### Ejemplo resuelto
+
+*Una lámina de cartón mide 16 cm por 10 cm. Se recorta un cuadrado de lado
+$x$ en cada esquina y se doblan los lados para formar una caja sin tapa.
+Si el volumen de la caja debe ser 144 cm³, calcula $x$ (con
+$0<x<5$, para que la caja tenga sentido).*
+
+El volumen es (largo por el ancho por la altura, tras recortar):
+
+$$V(x) = x\cdot(16-2x)\cdot(10-2x) = 144$$
+
+Desarrollo: $x\cdot(160-52x+4x^2)=144 \Rightarrow 4x^3-52x^2+160x-144=0$.
+Divido entre 4:
+
+$$x^3-13x^2+40x-36 = 0$$
+
+Pruebo $x=2$: $8-52+80-36=0$. Es raíz. Ruffini con $a=2$:
+
+$$
+\begin{array}{c|cccc}
+ & 1 & -13 & 40 & -36 \\
+2 & & 2 & -22 & 36 \\
+\hline
+ & 1 & -11 & 18 & 0
+\end{array}
+$$
+
+Cociente: $x^2-11x+18=(x-2)(x-9)$. Todas las soluciones matemáticas:
+$x=2$ (doble) y $x=9$.
+
+Como debe cumplirse $0<x<5$, la solución $x=9$ **no tiene sentido** (no
+cabría el recorte). La única solución válida es $x=2$ cm.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar por buenas todas las soluciones matemáticas sin comprobar el
+contexto. En problemas de longitudes, áreas o cantidades, las soluciones
+negativas o las que superen los límites físicos del problema deben
+descartarse.
+:::
+
+### Ejercicios
+
+1. ● Plantea (sin resolver) la ecuación del volumen de una caja hecha recortando cuadrados de lado $x$ de una lámina de 30 cm por 20 cm, igualado a un volumen de 1 000 cm³.
+2. ● Comprueba que $x=5$ es solución de $x^3-15x^2+50x=0$, sustituyendo en la ecuación.
+3. ●● Resuelve completamente $x^3-15x^2+50x=0$ (saca factor común $x$, y factoriza el resto).
+4. ●●● De las soluciones del ejercicio anterior, si $x$ representa el lado de un cuadrado recortado de una lámina de 15 cm de ancho (con $0<x<7{,}5$), ¿cuáles tienen sentido físico? Justifica tu respuesta.
+
+## 3. Variantes de una ecuación
+
+Cambiar un solo coeficiente de una ecuación puede alterar drásticamente
+el número de soluciones reales que tiene. Comparar la ecuación original
+con una variante ayuda a entender qué papel juega cada coeficiente.
+
+### Ejemplo resuelto
+
+*La ecuación $x^3-6x^2+11x-6=0$ tiene soluciones $x=1,2,3$ (apartado 1).
+Elimina el término independiente (cámbialo por 0) y resuelve
+$x^3-6x^2+11x=0$. Compara el número de soluciones reales.*
+
+$$x\cdot(x^2-6x+11) = 0$$
+
+Una solución es $x=0$. Para el resto, calculo el discriminante de
+$x^2-6x+11$:
+
+$$\Delta = (-6)^2-4\cdot1\cdot11 = 36-44 = -8 < 0$$
+
+Como $\Delta<0$, esa parte no tiene soluciones reales. La ecuación
+modificada tiene **una sola** solución real ($x=0$), frente a las **tres**
+de la ecuación original.
+
+### Ejercicios
+
+1. ● Comprueba que $x=1$, $x=2$ y $x=3$ son soluciones de $x^3-6x^2+11x-6=0$, sustituyendo cada una en la ecuación.
+2. ● Resuelve $x^3-6x^2+11x=0$ sacando factor común $x$, y explica por qué solo tiene una solución real.
+3. ●● Cambia el coeficiente de $x$ en $x^3-6x^2+11x-6=0$: sustituye el 11 por 8, y comprueba si $x=1$ sigue siendo solución de $x^3-6x^2+8x-6=0$.
+4. ●●● Explica, comparando los ejercicios 1 y 2, por qué eliminar el término independiente de esta ecuación cúbica reduce el número de soluciones reales de 3 a 1.
+
+## Resumen visual
+
+**Ecuaciones de grado 3 y 4**: factor común → Ruffini → factorizar el cociente, hasta llegar a factores de grado 1 o 2 sin más raíces reales.
+
+**Problemas reales**: plantear la ecuación, resolverla, y descartar soluciones sin sentido en el contexto.
+
+**Variantes**: cambiar un coeficiente y comparar cuántas soluciones reales tiene la nueva ecuación.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Resolver una ecuación de grado 3 o 4 es factorizarla completamente e igualar cada factor a cero.
+2. Una ecuación de grado $n$ tiene, como mucho, $n$ soluciones reales distintas.
+3. En problemas reales, cada solución matemática debe comprobarse en el contexto antes de aceptarla.
+4. Las soluciones negativas o fuera de los límites físicos de un problema deben descartarse.
+5. Cambiar un coeficiente de una ecuación puede cambiar drásticamente cuántas soluciones reales tiene.
+:::
+
+## Autoevaluación
+
+1. Resuelve $x^4-5x^3+4x^2=0$ (saca factor común $x^2$).
+2. Resuelve $x^3-4x^2-x+4=0$ (prueba si $x=1$ es raíz).
+3. Resuelve la ecuación bicuadrada $x^4-10x^2+9=0$.
+4. Una caja se construye recortando cuadrados de lado $x$ de una lámina de 12 cm por 8 cm, para conseguir un volumen de 60 cm³. Plantea la ecuación desarrollada de su volumen (debería quedarte $4x^3-40x^2+96x-60=0$).
+5. Comprueba que $x=1$ es solución de la ecuación del ejercicio 4, sustituyendo en $4x^3-40x^2+96x-60=0$.
+6. En una ecuación con soluciones matemáticas $x=-3$, $x=2$ y $x=6$, que representan una longitud, ¿cuáles se descartan?
+7. La ecuación $x^3-9x^2+26x-24=0$ tiene soluciones 2, 3 y 4. Elimina el término independiente (cámbialo por 0) y resuelve la ecuación resultante.
+8. **Verdadero o falso, justificando:** «Una ecuación de grado 4 siempre tiene exactamente 4 soluciones reales».
+9. **Encuentra el error.** Un alumno resuelve un problema de volúmenes y da como solución final $x=-3$ cm, sin comentar nada más. ¿Qué le falta a su respuesta?
+10. Explica con tus palabras por qué, al resolver un problema real con una ecuación, no basta con resolver la ecuación: hay que revisar las soluciones.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $x^2(x^2-5x+4)=x^2(x-1)(x-4)=0$. Soluciones: $x=0$ (doble), $x=1$, $x=4$.
+
+2. $P(1)=1-4-1+4=0$, raíz. Ruffini: cociente $x^2-3x-4=(x-4)(x+1)$. Soluciones: $x=1,4,-1$.
+
+3. $t^2-10t+9=0\Rightarrow t=9$ o $t=1$. Soluciones: $x=\pm3,\pm1$.
+
+4. $x(12-2x)(8-2x)=60 \Rightarrow 4x^3-40x^2+96x-60=0$.
+
+5. $4\cdot1^3-40\cdot1^2+96\cdot1-60 = 4-40+96-60=0$. ✓
+
+6. Se descarta $x=-3$ (una longitud no puede ser negativa).
+
+7. $x(x^2-9x+26)=0$. Discriminante de $x^2-9x+26$: $81-104=-23<0$. Solo queda la solución $x=0$.
+
+8. **Falso.** Puede tener menos de 4 soluciones reales (algunas pueden no ser reales, o coincidir como soluciones dobles).
+
+9. Le falta comprobar si $x=-3$ tiene sentido en el contexto del problema: si $x$ representa una longitud, un valor negativo debe descartarse, y hay que buscar o justificar cuál es la solución válida.
+
+10. Porque las ecuaciones no "saben" del contexto del problema: pueden dar soluciones matemáticamente correctas pero físicamente imposibles (longitudes negativas, cantidades que no caben en el objeto real, etc.), y solo la persona que resuelve el problema puede descartarlas.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver ecuaciones de grado 3 y 4 | | | |
+| Plantear y resolver problemas reales | | | |
+| Comparar variantes de una ecuación | | | |
+:::
+
+## Para ampliar
+
+- **Ecuaciones polinómicas — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra CAS Calculadora** — Para resolver ecuaciones de grado superior y comprobar factorizaciones simbólicamente. <https://www.geogebra.org/cas>

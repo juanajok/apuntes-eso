@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Sucesiones y progresiones"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/05-sucesiones-progresiones.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/05-sucesiones-progresiones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+  - codigo: "5.1"
+    texto: "Reconocer y usar con autonomía creciente las relaciones entre los conocimientos y experiencias matemáticas formando un todo coherente."
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`05-sucesiones-progresiones-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Sucesiones
+
+1. ● Con el término general $a_n=5n-2$, obtén sus cuatro primeros valores y también el que ocupa el lugar 10.
+2. ● Partiendo de $a_1=8$ y aplicando la recurrencia $a_n=a_{n-1}+6$, obtén los tres términos siguientes.
+3. ●● La sucesión definida por $a_1=4$ y la regla $a_n=a_{n-1}\cdot5$ crece muy deprisa: obtén sus tres términos siguientes.
+4. ●● La sucesión 6, 13, 20, 27, ... sigue un patrón fijo: identifica ese patrón y escribe su término general.
+5. ●●● Un vivero coloca macetas en filas siguiendo una regla desconocida: la fila 1 tiene 3 macetas, la fila 2 tiene 9, la fila 3 tiene 15 y la fila 4 tiene 21. Encuentra el término general y calcula cuántas macetas llevará la fila 25.
+
+## 2. Progresiones aritméticas
+
+1. ● La progresión aritmética 5, 11, 17, 23, ... esconde una diferencia fija: identifícala y escribe el término general correspondiente.
+2. ● Una progresión aritmética arranca en $a_1=9$ y avanza con diferencia $d=4$: obtén el valor de su término duodécimo.
+3. ●● Suma los 15 primeros términos de una progresión aritmética que empieza en $a_1=6$ y crece con diferencia $d=3$.
+4. ●●● En una progresión aritmética, $a_1=8$ y el término duodécimo vale $a_{12}=52$. Deduce la diferencia $d$ y, con ella, la suma de esos 12 primeros términos.
+5. ●●● Un auditorio tiene 18 butacas en la primera fila, y cada fila siguiente añade 5 butacas más que la anterior. Calcula cuántas butacas tiene la fila 20 y cuántas butacas hay en total sumando las 20 primeras filas.
+
+## 3. Progresiones geométricas
+
+1. ● La progresión geométrica 4, 8, 16, 32, ... multiplica siempre por el mismo número: identifica ese número y escribe su término general.
+2. ● Una progresión geométrica arranca en $a_1=6$ con razón $r=3$: obtén el valor de su quinto término.
+3. ●● Una progresión geométrica arranca en $a_1=200$ con razón $r=0{,}5$, menor que la unidad, así que cada término es la mitad del anterior: obtén el valor del quinto término.
+4. ●●● Un vídeo se comparte multiplicando por 4 el número de personas que lo han visto cada día, empezando con 5 personas el primer día. Razona por qué esta evolución diaria puede describirse con una progresión geométrica y señala qué papel juega en ella cada uno de sus dos parámetros, $a_1$ y $r$.
+5. ●●● Compara, sin construir una tabla, el sexto término de una progresión aritmética que arranca en $a_1=4$ con diferencia $d=10$, y el de una progresión geométrica que arranca también en $a_1=4$ pero con razón $r=3$. ¿Cuál de las dos ha crecido más al llegar a ese sexto término?
+
+## 4. Suma de una progresión geométrica
+
+1. ● Suma los 5 primeros términos de una progresión geométrica que arranca en $a_1=6$ y avanza con razón $r=2$.
+2. ● Una cadena de mensajes se reenvía multiplicando por 3 el número de personas que la reciben en cada ronda, empezando con 2 personas en la primera ronda. Calcula cuántas personas en total han recibido el mensaje sumando las 5 primeras rondas.
+3. ●● Suma los 6 primeros términos de una progresión geométrica que arranca en $a_1=50$ y avanza con razón $r=0{,}5$.
+4. ●●● Ingresas 1 500 € en una cuenta que ofrece un 5 % de interés compuesto anual. Aplicando lo que aprendiste en el tema anterior, obtén el capital acumulado transcurridos 4 años, y señala qué valor concreto representa aquí la razón $r$ de la progresión geométrica subyacente.
+5. ●●● Un árbol genealógico cuenta, generación a generación, con el triple de personas que la generación anterior: 1 persona en la generación 0, 3 en la 1ª, 9 en la 2ª, y así hasta la 4ª generación. Calcula el total de personas contando las cinco generaciones, sumando la progresión.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: parte de $a_1=5$ con la regla de recurrencia $a_n=a_{n-1}+9$. Comprueba que se trata de una progresión aritmética, escribe su término general y calcula la suma de sus 10 primeros términos.
+2. ●●● Une lo aprendido en los apartados 2 y 3: una progresión aritmética arranca en $a_1=4$ con diferencia $d=10$, y una progresión geométrica arranca también en $a_1=4$ pero con razón $r=3$. Obtén el sexto término de cada una y explica con tus propias palabras por qué, empezando igual, terminan tan alejadas.
+3. ●●● Une lo aprendido en los apartados 3 y 4: una progresión geométrica arranca en $a_1=7$ con razón $r=2$; obtén tanto su sexto término como la suma de esos seis primeros términos.
+4. ●●● Une lo aprendido en los apartados 1 y 4: parte de $a_1=3$ y de la recurrencia $a_n=a_{n-1}\cdot4$. Comprueba que se trata de una progresión geométrica, obtén su quinto término y la suma de sus cinco primeros términos.
+5. ●●● Une lo aprendido en los apartados 2 y 4: un club deportivo cobra una cuota anual que sube siempre 6 € respecto al año anterior, empezando en 8 € el primer año. Un segundo club cobra también 8 € el primer año, pero su cuota se multiplica cada año por 1,05. Calcula la cuota del año 10 en cada club y compáralas, explicando qué tendría que pasar con el tiempo para que la segunda cuota, que ahora crece más despacio, terminase superando a la primera.

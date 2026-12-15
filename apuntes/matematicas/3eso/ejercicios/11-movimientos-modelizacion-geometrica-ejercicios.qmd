@@ -1,0 +1,64 @@
+---
+title: "Cuaderno de ejercicios — Movimientos y modelización geométrica"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/11-movimientos-modelizacion-geometrica.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/11-movimientos-modelizacion-geometrica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+  - codigo: "6.2"
+    texto: "Identificar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados, mostrando curiosidad e interés en un conocimiento integral de la realidad."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`11-movimientos-modelizacion-geometrica-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Isometrías directas e inversas
+
+1. ● Un pentágono gira 60° sobre sí mismo. ¿Esa transformación es directa o inversa?
+2. ● Una figura se refleja respecto al eje X. ¿Esa simetría es directa o inversa?
+3. ●● Si a una figura le aplicas primero una traslación y después un giro (las dos directas), ¿el resultado final es directo o inverso? Razona.
+4. ●●● Encadena tres simetrías axiales seguidas sobre una misma figura. ¿El resultado final es directo o inverso? Justifica contando cuántas veces se invierte el sentido.
+
+## 2. Composición de movimientos
+
+1. ● Dos traslaciones, de vectores $(5,-2)$ y $(-3,6)$, se aplican una detrás de la otra: obtén el vector de la traslación única equivalente.
+2. ● Dos giros con idéntico centro, de 35° y 65°, se aplican sucesivamente: obtén el ángulo del giro equivalente.
+3. ●● Un giro de 170° y otro de 230°, con el mismo centro, actúan uno tras otro; como su suma pasa de 360°, indica a qué giro corresponde tras restar la vuelta completa.
+4. ●●● Argumenta por qué aplicar una traslación de vector $(a,b)$ seguida de otra de vector $(-a,-b)$ deja cualquier punto exactamente en su posición original.
+
+## 3. Mosaicos y el motivo mínimo
+
+1. ● ¿Mediante qué única transformación se extiende una celda unidad hasta cubrir el plano por completo?
+2. ● Si giras un motivo 120° alrededor del centro de una celda triangular equilátera, y repites ese mismo giro sobre el resultado, ¿cuántas posiciones distintas ocupará el motivo antes de volver a coincidir con la inicial?
+3. ●● En una celda pentagonal, el giro que genera el mosaico mide 72°. Calcula cuántas veces hace falta aplicarlo, uno tras otro, para que el motivo regrese a su posición de partida.
+4. ●●● Parte de un motivo sencillo y aplícale dos giros sucesivos de 120° sobre un mismo punto hasta rellenar una celda triangular; a continuación, repite esa celda mediante traslaciones para extender el diseño a varias filas del plano.
+
+## 4. Clasificación de frisos
+
+1. ● Independientemente de cuál sea el motivo, ¿qué transformación no puede faltar nunca en un friso?
+2. ● La letra "X" tiene el mismo aspecto si la reflejas de izquierda a derecha, si la reflejas de arriba abajo, o si la giras media vuelta. Teniendo en cuenta esas tres propiedades, indica qué simetrías, además de la traslación, presentará el friso "XXXXX".
+3. ●● La letra "G", tal como se escribe habitualmente, no tiene ningún eje de simetría ni coincide consigo misma al girarla 180°. ¿Qué transformaciones adicionales, más allá de la traslación, tendría el friso "GGGGG"?
+4. ●●● Observa una barandilla, una cenefa de baldosas o un mantel a rayas de tu entorno e identifica en él un friso real; describe qué simetrías presenta, aparte de la traslación que define cualquier friso.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: clasifica primero como directa o inversa una simetría axial; después, compón esa misma simetría consigo misma (aplicada dos veces seguidas sobre el mismo eje) y explica qué transformación única resulta.
+2. ●●● Une lo aprendido en los apartados 2 y 3: dos giros del mismo centro, de 100° y 290°, actúan sucesivamente en el mismo sentido; como su suma pasa de 360°, obtén a qué giro equivalen, y relaciona ese ángulo con el número de copias de un motivo que cabrían en una celda generada por un giro de ese tamaño.
+3. ●●● Une lo aprendido en los apartados 3 y 4: un mosaico tiene una celda con centro de giro de 180° (el motivo mínimo se repite 2 veces). Relaciona ese giro de 180° con la misma transformación que puede aparecer en un friso, y propón una letra que la tenga.
+4. ●●● Une lo aprendido en los apartados 1 y 4: una simetría con deslizamiento combina una simetría axial con una traslación a lo largo del propio eje. A partir de cómo se clasifica cada una de esas dos partes por separado, razona si el resultado conjunto es una isometría directa o inversa.
+5. ●●● Une lo aprendido en los apartados 2 y 4: dos giros del mismo centro, de 150° y 240°, actúan sucesivamente en el mismo sentido; como su suma pasa de 360°, obtén a qué giro equivalen, y explica si ese resultado podría coincidir con el giro de 180° que aparece en algunos frisos.

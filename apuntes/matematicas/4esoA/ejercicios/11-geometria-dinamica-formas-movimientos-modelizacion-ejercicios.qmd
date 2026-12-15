@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Geometría dinámica: formas, movimientos y modelización"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/11-geometria-dinamica-formas-movimientos-modelizacion.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/11-geometria-dinamica-formas-movimientos-modelizacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+puntos, vectores y sólidos de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`11-geometria-dinamica-formas-movimientos-modelizacion-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Traslaciones en el espacio
+
+1. ● Traslada el punto $E(2,-3,1)$ según el vector $(5,2,-4)$.
+2. ● Traslada el punto $F(-2,0,3)$ según el vector $(1,-5,2)$.
+3. ●● Un punto $G$ sufre una traslación de vector $(4,-2,6)$ y termina en $G'(9,-1,7)$. Calcula las coordenadas que tenía $G$ antes de trasladarse.
+4. ●●● Aplica dos traslaciones sucesivas al punto $H(0,1,-3)$: primero el vector $(2,3,-1)$, después el vector $(-4,1,2)$. ¿A qué vector único equivale esa traslación compuesta?
+5. ● Traslada el punto $I(4,-1,-2)$ según el vector $(-3,4,0)$.
+6. ●● Sabiendo que un punto $J$ llega a $J'(3,5,1)$ después de aplicarle el vector de traslación $(2,-4,3)$, deduce las coordenadas iniciales de $J$.
+7. ●●● Sin usar números concretos, explica qué vector habría que aplicar para deshacer una traslación de vector $(a,b,c)$ y devolver cualquier punto a su posición de partida.
+
+## 2. Centros, ejes y planos de simetría
+
+1. ● Indica si un octaedro regular tiene centro de simetría.
+2. ● Indica si un prisma triangular regular tiene centro de simetría.
+3. ●● Un dodecaedro regular, ¿tiene centro de simetría? Justifica tu respuesta pensando en cómo se relaciona cada vértice con el resto del sólido.
+4. ●●● Piensa en tres objetos que uses habitualmente (no figuras geométricas simples) que tengan eje de giro, e indica de qué orden te parece que es ese eje en cada uno.
+5. ● Indica si una esfera tiene plano de simetría, y cuántos planos de ese tipo tiene.
+6. ●● Un cono, ¿tiene plano de simetría? Razona tu respuesta.
+7. ●●● Compara un cubo con un octaedro regular: ¿tienen el mismo tipo de centro de simetría? Investiga (o recuerda) qué relación de dualidad existe entre ambos poliedros y cómo se refleja en sus elementos de simetría.
+
+## 3. Movimientos directos e inversos en el espacio
+
+1. ● Clasifica una simetría central (respecto a un punto) en el espacio como movimiento directo o inverso.
+2. ● Clasifica una simetría especular (respecto a un plano) como movimiento directo o inverso.
+3. ●● Si compones dos traslaciones sucesivas, ¿el resultado es un movimiento directo o inverso? Justifica tu respuesta apoyándote en cómo se combinan los movimientos directos entre sí.
+4. ●●● Si compones tres simetrías especulares seguidas (respecto a tres planos distintos), ¿el resultado es directo o inverso? Generaliza tu respuesta para cualquier número impar y cualquier número par de simetrías especulares encadenadas.
+5. ● Clasifica la composición de un giro y una traslación como movimiento directo o inverso.
+6. ●● Si compones una simetría especular con una simetría central, ¿el resultado es directo o inverso? Justifica tu respuesta a partir de cómo clasificarías cada movimiento por separado.
+7. ●●● Con geometría dinámica (o un objeto asimétrico recortado), investiga si dos simetrías especulares consecutivas respecto a planos paralelos producen el mismo efecto que alguna traslación. ¿Es directo o inverso el movimiento resultante, y coincide con la regla de los signos?
+
+## Reto final
+
+1. ●●● Traslada el punto $E(2,-3,1)$ del apartado 1 según el vector $(-1,3,2)$ (el mismo del ejercicio 6 de ese apartado), y clasifica qué tipo de movimiento representa siempre una traslación, apoyándote en lo visto en el apartado 3.
+2. ●●● El octaedro regular del apartado 2 tiene centro de simetría. Apoyándote en la regla de los signos del apartado 3, razona si la simetría central que define ese centro es un movimiento directo o inverso.
+3. ●●● Retoma el punto $G$ del ejercicio 3 del apartado 1 (el que termina en $G'(9,-1,7)$ tras su traslación). Si a ese resultado se le aplica después una simetría especular y el movimiento final combinado resulta inverso, ¿qué tipo de movimiento era esa simetría especular por sí sola? Explica tu razonamiento.
+4. ●●● Sintetiza los tres apartados: explica por qué, para clasificar el resultado final de una cadena larga de movimientos en el espacio que combine traslaciones, giros y simetrías especulares, basta con contar cuántas simetrías especulares hay en la cadena, sin que importe cuántas traslaciones o giros se intercalen entre ellas.

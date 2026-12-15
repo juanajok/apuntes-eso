@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — Modelos atómicos y partículas subatómicas"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/03-modelos-atomicos.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/03-modelos-atomicos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "6.1"
+    texto: "Reconocer y valorar, a través del análisis histórico de los avances científicos, así como de situaciones y contextos actuales (líneas de investigación, instituciones científicas, etc.), que la ciencia es un proceso en permanente construcción."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`03-modelos-atomicos-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. De Rutherford a Bohr
+
+1. ● Explica, en una frase, la diferencia entre un problema "experimental" y un problema "teórico" que puede hacer caer un modelo científico, y pon un ejemplo de cada tipo referido al modelo de Rutherford.
+2. ● ¿Qué significa, según la propuesta de Bohr, que "no todas las órbitas están permitidas"?
+3. ●● Un compañero afirma que "el modelo de Rutherford estaba completamente equivocado porque no servía para nada". Explica por qué esa afirmación es incorrecta, distinguiendo lo que el modelo sí explicaba de lo que no explicaba.
+4. ●●● Imagina que, en 1911, los cálculos hubieran dado que un electrón en órbita tardaría miles de años en caer al núcleo, en vez de una fracción de segundo. Razona si eso habría sido, igualmente, un problema grave para el modelo de Rutherford.
+
+## 2. El modelo de Bohr
+
+5. ● Explica con tus propias palabras qué significa que un electrón se encuentre en un "estado estacionario".
+6. ● ¿Qué nombre recibe el paquete de luz que libera un electrón al saltar a una órbita de menor energía?
+7. ●● Un electrón salta de $E_2 = -1{,}8 \cdot 10^{-19}$ J a $E_1 = -7{,}3 \cdot 10^{-19}$ J. Determina cuánta energía se libera en ese salto.
+8. ●●● Un electrón salta de $E_2 = -2{,}5 \cdot 10^{-19}$ J a $E_1 = -4{,}0 \cdot 10^{-19}$ J, liberando un fotón. Después, ese mismo electrón absorbe un fotón de energía $2{,}0 \cdot 10^{-19}$ J y salta a una órbita superior. Calcula la energía de esa nueva órbita.
+
+## 3. Los espectros atómicos
+
+9. ● ¿Por qué se dice que el espectro de emisión de un elemento es como una "huella dactilar"?
+10. ●● El calcio, en un fuego artificial, produce un color anaranjado-rojizo característico. Explica, con el modelo de Bohr, por qué ese fuego artificial no puede cambiar de color sin cambiar de sustancia.
+11. ●● Explica cómo es posible saber que una estrella lejana contiene helio en su atmósfera sin haber viajado nunca hasta ella.
+12. ●●● Dos gases distintos emiten, por pura coincidencia, una raya del mismo color en su espectro. Explica por qué eso no significa que ambos gases sean el mismo elemento.
+
+## 4. El modelo de Bohr-Sommerfeld
+
+13. ● ¿Qué subnivel contiene la primera capa ($n = 1$) y cuántos electrones admite como máximo?
+14. ● ¿Cuántos electrones caben como máximo en un subnivel $d$?
+15. ●● ¿Por qué tuvo Sommerfeld que añadir subniveles al modelo, si el de Bohr ya explicaba el espectro del hidrógeno?
+16. ●●● Calcula cuántos electrones podría alojar como máximo la tercera capa completa ($n = 3$), sumando la capacidad de sus subniveles $s$, $p$ y $d$.
+
+## 5. Las partículas subatómicas, con datos reales
+
+17. ● Compara la masa del neutrón con la del protón: ¿cuál de las dos es mayor, y por qué esa diferencia resulta prácticamente insignificante en la mayoría de los cálculos?
+18. ● Calcula las partículas del ion $^{32}_{16}\text{S}^{2-}$.
+19. ●● Calcula las partículas del ion $^{39}_{19}\text{K}^{+}$.
+20. ●●● Un ion tiene 24 electrones, 26 protones y 30 neutrones. Deduce de qué elemento se trata (Z = 26 es el hierro) y da su símbolo completo, con el número másico como superíndice izquierdo, el número atómico como subíndice izquierdo y la carga del ion como superíndice derecho.
+
+## 6. Isótopos, radiactividad y sociedad
+
+21. ● Nombra dos aplicaciones beneficiosas de la radiactividad distintas de las citadas en el apunte.
+22. ●● Los detectores de humo domésticos incorporan una pequeña cantidad de americio-241, un isótopo radiactivo. Explica qué tienen en común, a nivel del principio físico empleado, esta aplicación y la datación por carbono-14 citada en el apunte, aunque sus usos prácticos sean tan distintos.
+23. ●● Explica por qué dos isótopos de un mismo elemento (igual $Z$, distinto $A$) se comportan igual en una reacción química, pero pueden comportarse de forma muy distinta si uno de ellos es radiactivo y el otro no.
+24. ●●● Un país decide emplear sus centrales nucleares únicamente para generar electricidad y prohíbe cualquier aplicación militar de esa misma tecnología. Explica por qué esa decisión es de naturaleza política y social, y no algo que imponga por sí misma la física del fenómeno.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 2 y 3: un electrón de un átomo de neón salta de $E_2 = -1{,}2 \cdot 10^{-19}$ J a $E_1 = -3{,}6 \cdot 10^{-19}$ J, emitiendo el fotón de luz naranja-rojiza característico de los letreros de neón. Calcula la energía liberada en el salto y explica por qué, aunque se cambie la intensidad de la corriente eléctrica que excita el gas, el letrero de neón nunca cambia de color.
+26. ●●● Une lo aprendido en los apartados 4 y 5: calcula cuántos electrones caben, como máximo, en la primera capa ($n = 1$) y en la segunda capa ($n = 2$) juntas, sumando todos sus subniveles. A continuación, halla las partículas del ion $^{14}_{7}\text{N}^{3-}$ (protones, neutrones y electrones) y comprueba si su número de electrones coincide con esa suma.

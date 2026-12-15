@@ -1,0 +1,74 @@
+---
+title: "Solucionario — La energía y su uso racional"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/11-energia-uso-racional-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Las formas de la energía
+
+1. Batería de coche: química. Flecha en pleno vuelo: cinética. Olla de agua hirviendo: térmica.
+
+2. Parado en lo alto, tiene energía potencial gravitatoria, por estar a cierta altura. Mientras desciende, esa energía potencial va disminuyendo a la vez que aumenta su energía cinética, porque cada vez va más deprisa.
+
+3. En un punto intermedio de la bajada tiene a la vez energía cinética, porque se está moviendo, y energía potencial gravitatoria, porque todavía no ha llegado al punto más bajo de la ladera.
+
+## Soluciones — 2. Transformaciones
+
+4. La energía eléctrica que llega a la tostadora se transforma en energía térmica en las resistencias, que calientan el pan, y una parte se transforma también en energía radiante (el brillo rojizo que desprenden las resistencias calientes).
+
+5. $\eta = \frac{450}{600} \cdot 100 = 75\ \%$. Los $600 - 450 = 150$ J restantes no han desaparecido: se han degradado en forma de calor disperso, calentando ligeramente el motor y el aire que lo rodea.
+
+6. Porque el rendimiento de un motor de combustión es mucho más bajo (en torno al 25-30 %) que el de un motor eléctrico (80-90 %), así que una fracción mucho mayor de la energía que recibe un motor de combustión se degrada como calor en vez de convertirse en movimiento útil, y ese calor sobrante es justo lo que hace que se caliente tanto.
+
+7. No, por muy avanzada que sea la tecnología. En cualquier transformación real siempre existen pérdidas —por rozamiento, por resistencia eléctrica, por vibraciones o sonido— que degradan una parte de la energía en calor disperso; superar el 100 % de rendimiento significaría obtener más energía útil de la que se ha aportado, lo que violaría el principio de conservación de la energía.
+
+## Soluciones — 3. Las fuentes de energía
+
+8. No renovables: petróleo y gas natural. Renovables: solar térmica y biomasa.
+
+9. Muestra que fijarse solo en las emisiones de CO₂ deja fuera otros impactos relevantes, como el impacto sobre el ecosistema del río, el paisaje o las poblaciones afectadas por la inundación del valle; una fuente puede resultar excelente en la columna de las emisiones y, al mismo tiempo, generar problemas serios en otras columnas, lo que confirma que comparar fuentes de energía exige mirar varios criterios a la vez y no solo uno.
+
+10. Ambas dependen de que se den unas condiciones meteorológicas concretas (que haya sol o que haya viento) y no pueden producir electricidad a demanda en cualquier momento, mientras que una central que quema combustible puede encenderse y apagarse cuando se necesite.
+
+11. Respuesta abierta. Por ejemplo, para la biomasa: a favor, aprovecha residuos agrícolas o forestales que de otro modo se desperdiciarían; en contra, su combustión sigue emitiendo gases y partículas a la atmósfera.
+
+## Soluciones — 4. Cuánto gasta tu casa
+
+12. $E = 1\,200 \cdot 4 = 4\,800$ Wh $= 4{,}8$ kWh.
+
+13. Coste $= 4{,}8 \cdot 0{,}18 = 0{,}864$ €, es decir, unos 0,86 €.
+
+14. La diferencia de potencia es $75 - 9 = 66$ W. En 500 h, el ahorro es $66 \cdot 500 = 33\,000$ Wh $= 33$ kWh.
+
+15. Respuesta abierta, según los aparatos elegidos.
+
+16. El router, encendido todo el año, consume $6 \cdot 24 \cdot 365 = 52\,560$ Wh $\approx 52{,}6$ kWh, con un coste de $52{,}6 \cdot 0{,}18 \approx 9{,}47$ €. La bombilla LED, usada 2 h diarias, consume $9 \cdot 2 \cdot 365 = 6\,570$ Wh $\approx 6{,}6$ kWh, con un coste de unos $1{,}18$ €. El router gasta bastante más al año, a pesar de tener menos potencia, porque está encendido muchas más horas.
+
+## Soluciones — 5. Usar la energía con criterio
+
+17. Indica que ese frigorífico está entre los menos eficientes de su categoría: para el mismo servicio, consume bastante más energía que uno con una letra mejor en la misma escala.
+
+18. Porque un aparato barato suele ser menos eficiente y consumir más energía a lo largo de toda su vida útil; si se usa durante varios años, el ahorro acumulado en la factura de un aparato eficiente puede llegar a superar con creces la diferencia de precio pagada al comprarlo.
+
+19. De mayor a menor ahorro esperado: aislar las ventanas, cambiar la iluminación a LED, apagar los aparatos en espera.
+
+20. Consumo diario de la incandescente: $60 \cdot 3 = 180$ Wh $= 0{,}18$ kWh, coste $0{,}18 \cdot 0{,}18 \approx 0{,}0324$ €. Consumo diario del LED: $10 \cdot 3 = 30$ Wh $= 0{,}03$ kWh, coste $0{,}03 \cdot 0{,}18 = 0{,}0054$ €. El ahorro diario es $0{,}0324 - 0{,}0054 = 0{,}027$ €. La diferencia de precio es $6 - 1 = 5$ €, así que se amortiza en $\frac{5}{0{,}027} \approx 185$ días, es decir, en poco más de seis meses.
+
+## Soluciones — 6. Proyecto: la energía de tu centro
+
+21. Respuesta abierta. Por ejemplo: número de proyectores y su potencia, horas diarias que permanecen encendidos, y cuántas veces se quedan encendidos innecesariamente durante los cambios de clase o en aulas vacías.
+
+22. Con $E = P \cdot t$ se calcularía primero el consumo actual multiplicando la potencia de cada proyector por las horas reales que está encendido al día y por los días lectivos del año; después se calcularía el consumo que habría si se apagara durante los minutos de cada cambio de clase, y la diferencia entre ambos sería el ahorro estimado, tanto en kWh como en euros al aplicar el precio del kWh.
+
+23. Respuesta abierta, coherente con el proyecto elegido; por ejemplo, revisar la configuración de apagado automático de los ordenadores del aula de informática tras un tiempo de inactividad, indicando qué departamento debería aplicarlo, un coste aproximado (a menudo mínimo, al ser solo una configuración) y el ahorro estimado en kWh al año.
+
+## Reto final
+
+24. El secador consume diariamente $1\,800 \cdot \frac{10}{60} = 300$ Wh $= 0{,}3$ kWh. En un mes de 30 días, el consumo total es $0{,}3 \cdot 30 = 9$ kWh. De esos 9 kWh, el 90 % se aprovecha como aire caliente útil, es decir $9 \cdot 0{,}9 = 8{,}1$ kWh, mientras que el 10 % restante, $9 \cdot 0{,}1 = 0{,}9$ kWh, se ha degradado sin cumplir su función.
+
+25. No basta con sustituir una central por otra porque el parque solar solo genera electricidad cuando hay suficiente luz solar, así que no puede garantizar el suministro en todo momento como sí puede hacerlo una central térmica que se enciende a voluntad; para sustituirla de verdad haría falta resolver antes el problema del almacenamiento, guardando la energía sobrante de las horas de sol para los momentos sin sol. Además, la decisión no puede basarse solo en las emisiones de CO₂: hay que valorar también la disponibilidad, el coste de las instalaciones de almacenamiento y el impacto social y económico del cambio, exactamente los mismos criterios —tecnológico, ambiental, económico y social— que hacen falta para comparar cualquier par de fuentes de energía.

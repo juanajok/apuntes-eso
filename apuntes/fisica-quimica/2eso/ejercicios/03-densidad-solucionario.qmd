@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Masa, volumen y densidad"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/03-densidad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Propiedades generales y propiedades características
+
+1. Por ejemplo: masa, volumen y temperatura (cualquier objeto tiene estas tres, sin que sirvan para saber de qué está hecho).
+
+2. No. El volumen depende del tamaño de la pieza, no de la sustancia: un anillo grande de plata y otro pequeño de plata tienen volúmenes distintos, y un anillo de plata puede tener el mismo volumen que uno de otro metal. Es una propiedad general, no característica.
+
+3. **Generales**: volumen, masa. **Características**: densidad, temperatura de ebullición.
+
+4. Sí pueden ser del mismo tejido, siempre que tengan tamaños distintos: la masa depende de cuánta tela hay, no solo de qué está hecha. Lo que sí compartirían, si fueran el mismo tejido, es su densidad.
+
+5. Se parecen en la masa: los dos pesan exactamente 500 g. Se diferencian en el volumen que ocupa cada uno: el corcho, al ser mucho menos denso, ocupará un volumen mucho mayor que el hierro para llegar a esa misma masa. La propiedad que de verdad los distingue es la **densidad**, no la masa ni el volumen por separado.
+
+6. Para la masa, una **balanza**. Para el volumen de un cubo, basta con medir la longitud de su arista con una **regla** y aplicar la fórmula del volumen del cubo.
+
+## Soluciones — 2. La densidad
+
+7. $d = 158 : 20 = 7{,}90$ g/cm³. Según la tabla, esa densidad corresponde al **hierro**.
+
+8. $m = d \cdot V = 11{,}30 \cdot 8 = 90{,}4$ g.
+
+9. $V = m : d = 178 : 8{,}9 = 20$ cm³.
+
+10. El volumen es $45 - 30 = 15$ cm³, y la densidad $133{,}5 : 15 = 8{,}90$ g/cm³, que corresponde al **cobre**.
+
+11. $7{,}90 \cdot 1\,000 = 7\,900$ kg/m³.
+
+12. El **plomo**, porque su densidad (11,30 g/cm³) es mayor que la del cobre (8,90 g/cm³); si el volumen es el mismo, tendrá más masa el material más denso.
+
+13. $d = 90 : 5 = 18{,}0$ g/cm³. En la tabla, el oro tiene una densidad de 19,30 g/cm³. Como 18,0 no coincide con ese valor, la pieza **no es de oro puro**; probablemente lleva mezclado algún otro metal menos denso.
+
+## Soluciones — 3. Cómo medir el volumen
+
+14. $62$ mL $= 62$ cm³.
+
+15. $V = 58 - 40 = 18$ cm³.
+
+16. Le saldrá el volumen **mayor** que el real, y por tanto la densidad calculada será **menor** que la verdadera. La burbuja de aire pegada al objeto también empuja agua hacia arriba, así que el nivel sube más de lo que subiría por el sólido solo, y esa subida extra se atribuye por error al volumen del objeto.
+
+17. Un balón de baloncesto es, en la práctica, una **esfera**, que es un cuerpo regular. Por eso se mediría con la **fórmula geométrica** de la esfera, midiendo su diámetro con una cinta métrica; además, al estar lleno de aire, no tendría sentido intentar sumergirlo en una probeta.
+
+18. El volumen es $56 - 50 = 6$ cm³, y la densidad $15 : 6 = 2{,}5$ g/cm³. Como $2{,}5 > 1{,}00$, la canica **es más densa que el agua** y se hundiría.
+
+19. Primero se mide la masa del dado con una **balanza**. Como el dado tiene forma de cubo —un cuerpo regular—, se mide con una **regla** la longitud de una de sus aristas y se calcula el volumen elevando esa medida al cubo. Por último, se divide la masa entre el volumen para obtener la densidad. Si se prefiriera comprobar el resultado, también podría sumergirse el dado en una probeta con agua y calcular su volumen por la subida del nivel.
+
+## Soluciones — 4. Densidad y flotación
+
+20. Sí flota, porque su densidad (0,24 g/cm³) es menor que la del agua (1,00 g/cm³).
+
+21. Sí flotaría, porque la densidad del corcho (0,24 g/cm³) es menor que la del aceite de oliva (0,92 g/cm³).
+
+22. Sí, flotaba: el hielo tiene una densidad de 0,92 g/cm³, menor que la del agua líquida (1,00 g/cm³).
+
+23. El aluminio (2,70 g/cm³) se **hunde**, por ser más denso que el agua. El mercurio (13,60 g/cm³) también se **hunde** y se acumula en el fondo, formando una capa separada, porque además de ser mucho más denso que el agua, no se mezcla con ella.
+
+24. El chaleco, en conjunto, está formado sobre todo por aire —muy poco denso— envuelto en una pequeña cantidad de tejido. Al contar el conjunto, su densidad media resulta menor que la del agua, y por eso ayuda a que la persona que lo lleva puesto flote, aunque su cuerpo solo se hundiera.
+
+25. Sí podría hundirse el conjunto. Aunque la madera de pino sola (0,50 g/cm³) flota, si se le añade suficiente carga de hierro (7,90 g/cm³), la densidad media del conjunto —toda la masa entre todo el volumen— puede acabar superando la del agua, y entonces el conjunto se hundiría. Depende de cuánta carga se añada en relación con el volumen total de la balsa.
+
+## Soluciones — Reto final
+
+26. El volumen es $120 - 80 = 40$ cm³, y la densidad $316 : 40 = 7{,}90$ g/cm³. Según la tabla, es **hierro**, y como su densidad es mayor que la del agua, **se hundiría**.
+
+27. La masa de aluminio es $50 \cdot 2{,}70 = 135$ g, y la de plomo $50 \cdot 11{,}30 = 565$ g. La masa total es $135 + 565 = 700$ g, repartida en un volumen de 100 cm³, así que la densidad media es $700 : 100 = 7{,}0$ g/cm³. Como $7{,}0 > 1{,}00$, la mezcla **se hundiría** en agua.
+
+28. Al llenar los tanques de lastre con agua, aumenta la masa total del submarino sin que aumente apenas su volumen, así que su densidad media crece. Cuando esa densidad media supera la del agua que lo rodea, el submarino se hunde; al vaciar los tanques ocurre lo contrario y vuelve a subir.

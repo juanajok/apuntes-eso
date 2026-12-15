@@ -1,0 +1,466 @@
+---
+title: "El trabajo científico"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 1
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Proyecto científico"
+saberes_basicos: >
+  Iniciación y características básicas de la metodología científica. Formulación
+  de preguntas, hipótesis y conjeturas. Realización de trabajos experimentales
+  sencillos y de forma guiada. Obtención y selección de información a partir de
+  datos experimentales. Uso de modelos básicos. Métodos de observación y toma de
+  datos de fenómenos naturales. La labor científica y las personas dedicadas a
+  la ciencia.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "2.2"
+    texto: "Localizar y seleccionar información y citar correctamente las fuentes consultadas."
+    donde: "Apartado 5: cómo se distingue una fuente fiable de una que no lo es, y cómo se cita lo que se consulta."
+  - codigo: "2.3"
+    texto: "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella con independencia de su etnia, sexo o cultura, reconociendo el papel de las mujeres científicas y entendiendo la investigación como una labor interdisciplinar en constante evolución."
+    donde: "Apartado 6: quién hace la ciencia, con casos concretos de trabajo en equipo y de aportaciones que tardaron en reconocerse."
+  - codigo: "3.1"
+    texto: "Plantear preguntas e hipótesis sobre fenómenos biológicos o geológicos que puedan ser respondidas o contrastadas utilizando métodos científicos."
+    donde: "Apartado 2: qué distingue una pregunta investigable de una que no lo es, y cómo se convierte en hipótesis."
+  - codigo: "3.2"
+    texto: "Realizar un trabajo experimental sencillo y de forma guiada y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas a su edad con corrección."
+    donde: "Apartados 3 y 4: el diseño con variable única y grupo de control, y los instrumentos del laboratorio con sus normas."
+  - codigo: "3.3"
+    texto: "Interpretar los resultados obtenidos en los trabajos experimentales y proyectos de investigación."
+    donde: "Apartado 4: pasar de la tabla de datos a la gráfica y decidir si la hipótesis se sostiene o no."
+objetivos:
+  - "Ordenar las etapas del método científico y reconocerlas en una investigación real"
+  - "Distinguir una pregunta investigable de una que no lo es y convertirla en hipótesis"
+  - "Diseñar un experimento sencillo con una sola variable y grupo de control"
+  - "Registrar datos en una tabla y representarlos en una gráfica"
+  - "Valorar la fiabilidad de una fuente de información y citarla correctamente"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_01_Universo.pdf (apartado introductorio de método científico)"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance con que se introduce el método científico en 1º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_geodiversidad"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta de cómo se plantea el trabajo por proyectos y qué se pide al alumnado en la fase de indagación. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Ordenar las etapas del método científico y reconocerlas en una investigación real"
+    actividades: "Apartado 1 (Qué hace distinta a la ciencia), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Distinguir una pregunta investigable de una que no lo es y convertirla en hipótesis"
+    actividades: "Apartado 2 (Preguntas que se pueden investigar), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Diseñar un experimento sencillo con una sola variable y grupo de control"
+    actividades: "Apartado 3 (Un experimento se diseña, no se improvisa), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Registrar datos en una tabla y representarlos en una gráfica"
+    actividades: "Apartado 4 (Los datos: medir, anotar, dibujar), ejercicios de esa sección"
+    criterio: "3.2, 3.3"
+  - objetivo: "Valorar la fiabilidad de una fuente de información y citarla correctamente"
+    actividades: "Apartado 5 (De dónde sacas la información), ejercicios de esa sección"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Las lentejas de la ventana\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Proyecto científico |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Leer una tabla sencilla; dibujar unos ejes; medir con una regla |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Ordenar** las etapas del método científico y reconocerlas en una investigación real.
+2. **Distinguir** una pregunta investigable de una que no lo es.
+3. **Diseñar** un experimento sencillo con una sola variable y grupo de control.
+4. **Registrar** datos en una tabla y representarlos en una gráfica.
+5. **Valorar** si una fuente de información es fiable y citarla bien.
+
+## ¿Qué necesitas recordar?
+
+1. ¿Cuántos centímetros hay en un metro? ¿Y cuántos gramos en un kilogramo?
+2. Si dibujas unos ejes, ¿cómo se llama el horizontal? ¿Y el vertical?
+3. ¿Qué instrumento usarías para medir el tiempo que tarda algo en ocurrir?
+4. ¿Qué significa que dos cosas sean «iguales salvo en una»?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. 100 cm en un metro; 1 000 g en un kilogramo.
+2. El horizontal es el **eje X**; el vertical, el **eje Y**.
+3. Un **cronómetro**, o un reloj con segundero.
+4. Que comparten todo menos un detalle. Esa idea es la clave del apartado 3.
+
+Si has dudado en la 4, no pases de largo: es lo más importante del tema.
+:::
+
+## Las lentejas de la ventana
+
+Dos macetas iguales, con la misma tierra y las mismas lentejas plantadas el
+mismo día. Una la pones en la ventana y otra dentro de un armario.
+
+A las dos semanas, las de la ventana están verdes y erguidas. Las del armario
+están pálidas, largas y torcidas.
+
+Parece obvio: **la luz**. Pero espera un momento.
+
+Dentro del armario también hace más frío, hay menos corriente de aire y quizá
+te has olvidado de regarlas un par de veces. ¿Cómo sabes que la diferencia la
+ha causado la luz y no cualquiera de esas otras cosas?
+
+**Ese es el problema que resuelve el método científico**, y de eso trata este
+tema entero.
+
+## 1. Qué hace distinta a la ciencia
+
+Todo el mundo se hace preguntas sobre la naturaleza. Lo que distingue a la
+ciencia no son las preguntas, sino **cómo busca las respuestas**: proponiendo
+explicaciones y sometiéndolas a prueba.
+
+Las etapas suelen presentarse así:
+
+| Etapa | En qué consiste |
+|---|---|
+| **1. Observación** | Fijarse en un hecho y hacerse una pregunta |
+| **2. Hipótesis** | Proponer una explicación provisional |
+| **3. Experimentación** | Diseñar una prueba que la ponga a examen |
+| **4. Toma de datos** | Medir y anotar con orden |
+| **5. Análisis** | Ordenar los datos en tablas y gráficas |
+| **6. Conclusión** | Decidir si la hipótesis se sostiene |
+| **7. Comunicación** | Contarlo para que otros puedan repetirlo |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aprenderse las etapas como una receta que se sigue siempre en el mismo orden,
+de la 1 a la 7 y sin volver atrás.
+
+**La ciencia real no funciona así.** Muchas veces los datos obligan a cambiar la
+hipótesis y empezar otra vez; otras, un resultado inesperado abre una pregunta
+nueva que nadie se había hecho.
+
+Piensa en las etapas como en un **bucle**, no como en una escalera.
+:::
+
+::: {.callout-note title="Vocabulario"}
+- **Hipótesis**: explicación provisional que se propone **antes** de comprobarla.
+- **Variable**: cualquier cosa que puede cambiar en un experimento.
+- **Dato**: cada valor que se mide y se anota.
+:::
+
+### Ejercicios
+
+1. ● Ordena estas etapas: conclusión, hipótesis, observación, experimentación.
+2. ● ¿En qué etapa se propone una explicación?
+3. ●● ¿Por qué es importante la etapa de comunicación? ¿Qué pasaría sin ella?
+4. ●●● Un científico obtiene un resultado que contradice su hipótesis. ¿Ha fracasado su investigación? Razónalo.
+
+## 2. Preguntas que se pueden investigar
+
+No todas las preguntas valen para la ciencia. Una pregunta es **investigable**
+si se puede contestar **observando o midiendo** algo.
+
+| Pregunta | ¿Investigable? | Por qué |
+|---|---|---|
+| ¿Crecen más las lentejas con luz que sin luz? | **Sí** | Se pueden plantar y medir |
+| ¿Cuál es el animal más bonito? | No | «Bonito» no se mide; depende de cada uno |
+| ¿Cuántas patas tiene una araña? | Sí, pero ya está resuelta | Basta con contarlas |
+| ¿Deberíamos proteger a los lobos? | No directamente | Es una decisión, no un hecho |
+
+Fíjate en la última: **no es que la pregunta sea mala**, es que no la contesta
+la ciencia sola. La ciencia puede decirte cuántos lobos quedan y qué pasa en el
+monte si desaparecen; decidir qué hacer con esa información nos toca a todos.
+
+Una vez tienes la pregunta, la conviertes en **hipótesis** dándole forma de
+afirmación que se pueda comprobar:
+
+- Pregunta: *¿crecen más las lentejas con luz?*
+- Hipótesis: *«las lentejas que reciben luz crecen más que las que no la reciben»*.
+
+### Ejemplo resuelto
+
+*Convierte en hipótesis esta observación: «los caracoles aparecen en el jardín
+cuando llueve».*
+
+Primero, la pregunta: *¿salen los caracoles porque hay humedad?*
+
+Y ahora la hipótesis, en forma de afirmación comprobable: *«los caracoles se
+mueven más cuando el suelo está húmedo que cuando está seco»*.
+
+Fíjate en lo que hemos ganado: la frase ya dice **qué habría que medir** —cuánto
+se mueven— y **qué comparar** —suelo húmedo frente a suelo seco—.
+
+### Ejercicios
+
+1. ● ¿Cuál de estas es investigable: «¿qué planta crece más deprisa?» o «¿qué planta es más simpática?»
+2. ●● Convierte en hipótesis: «las plantas de la clase se marchitan los lunes».
+3. ●● Escribe una pregunta investigable sobre las hormigas de tu patio.
+4. ●●● ¿Puede la ciencia decidir si está bien o mal talar un bosque? Explica qué parte le corresponde y cuál no.
+
+## 3. Un experimento se diseña, no se improvisa
+
+Ahora podemos volver a las lentejas. Para que el experimento sirva, hay que
+cambiar **una sola cosa** y dejar todo lo demás igual.
+
+- La cosa que cambias es la **variable independiente**: la luz.
+- Lo que mides para ver qué pasa es la **variable dependiente**: la altura.
+- Todo lo demás —tierra, agua, temperatura, número de semillas— se mantiene
+  **constante**.
+
+Y hacen falta dos grupos:
+
+| Grupo | Qué recibe | Para qué sirve |
+|---|---|---|
+| **Experimental** | Luz | Es el que estamos probando |
+| **Control** | Sin luz, todo lo demás igual | Es el término de comparación |
+
+Sin el grupo de control no sabrías nada: las lentejas de la ventana podrían
+haber crecido igual sin luz, y no tendrías con qué compararlas.
+
+::: {.callout-tip title="Recuerda"}
+Cuantas más plantas pongas en cada grupo, más fiable será el resultado. Con una
+lenteja por grupo, cualquier semilla defectuosa te estropea la conclusión; con
+diez, una rara no cambia el total.
+
+En ciencia, **un solo caso no demuestra nada**.
+:::
+
+### Ejemplo resuelto
+
+*Diseña el experimento de las lentejas del principio, bien hecho.*
+
+- **Variable independiente**: la luz. Un grupo en la ventana, otro en el armario.
+- **Constantes**: la misma tierra, el mismo tipo de maceta, la **misma
+  temperatura** —el armario se pone en la misma habitación, no en el trastero—,
+  la misma agua y el mismo día de riego.
+- **Variable dependiente**: la altura del tallo en centímetros.
+- **Cuántas**: diez semillas por grupo, no una.
+- **Cuándo se mide**: cada tres días, siempre a la misma hora.
+
+Con ese diseño, si aparece diferencia solo puede deberse a la luz. Ahora sí.
+
+### Ejercicios
+
+1. ● En el experimento de las lentejas, ¿cuál es la variable que cambiamos a propósito?
+2. ●● ¿Por qué hay que mantener la misma temperatura en los dos grupos?
+3. ●● Quieres saber si el abono hace crecer más las plantas. Di qué cambiarías, qué mantendrías igual y qué medirías.
+4. ●●● Un alumno riega una maceta con agua y otra con refresco, y las pone en ventanas distintas. ¿Qué falla en su diseño?
+
+### Ejemplo a medias
+
+*«Las plantas regadas con agua mineral crecen más que las regadas con agua del
+grifo.» Diseña el experimento.*
+
+- **Variable independiente** (la que cambio): `________________________`
+- **Variable dependiente** (la que mido): `________________________`
+- **Tres variables que debo mantener iguales**: `______`, `______` y `______`
+- **Grupo de control**: `________________________`
+
+Y la pregunta que decide si el diseño vale: si al final las plantas del agua
+mineral son más altas, ¿podrías afirmar que fue por el agua? ¿Qué tendría que
+haber pasado con las demás variables para poder decirlo?
+
+## 4. Los datos: medir, anotar, dibujar
+
+Un experimento produce números, y los números sueltos no dicen gran cosa. Se
+ordenan primero en una **tabla**:
+
+| Día | Altura con luz (cm) | Altura sin luz (cm) |
+|---|---|---|
+| 0 | 0 | 0 |
+| 3 | 2 | 3 |
+| 6 | 4 | 6 |
+| 9 | 6 | 8 |
+| 12 | 8 | 9 |
+
+Y después se llevan a una **gráfica**, que es donde se ve el patrón: el tiempo
+en el eje X, la altura en el eje Y, y **cada eje con su unidad**.
+
+Fíjate en algo que quizá no esperabas: **las lentejas sin luz crecieron más
+altas**. Eso no contradice nada; simplemente la altura no era la mejor medida.
+Una planta a oscuras se estira buscando luz, pero está pálida y débil.
+
+La conclusión honesta sería: *«sin luz crecen más largas pero más débiles y sin
+color verde»*, y para demostrarlo habría que medir también el grosor del tallo o
+el color de las hojas.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: si las plantas del armario hubieran estado además más frías,
+¿podrías haber sacado alguna conclusión de esta tabla? ¿Por qué?
+:::
+
+### Ejemplo resuelto
+
+*Con la tabla anterior, ¿cuánto creció cada grupo entre el día 3 y el día 9?*
+
+Es una resta en cada columna:
+
+- Con luz: $6 - 2 = 4$ cm.
+- Sin luz: $8 - 3 = 5$ cm.
+
+Las de oscuras crecieron 1 cm más en ese tramo. Es un dato, no una opinión, y
+está ahí para que cualquiera lo compruebe.
+
+### Ejercicios
+
+1. ● En la tabla, ¿qué altura tenían las plantas con luz el día 6?
+2. ●● ¿Cuánto creció el grupo con luz entre el día 0 y el día 12?
+3. ●● ¿Qué magnitud pondrías en el eje X de la gráfica? ¿Y en el eje Y?
+4. ●●● Propón otra medida, además de la altura, que ayudaría a decidir qué grupo está más sano.
+
+## 5. De dónde sacas la información
+
+Buena parte del trabajo científico es leer lo que ya han averiguado otros. Pero
+no todo lo que está escrito vale lo mismo.
+
+Antes de fiarte de una página, pregúntate tres cosas:
+
+1. **¿Quién lo firma?** Una universidad, un museo, un organismo público o una
+   persona identificada con su formación. Si no hay autor, mala señal.
+2. **¿Está actualizado?** En ciencia las cosas cambian. Una página sin fecha es
+   sospechosa.
+3. **¿Dice de dónde lo saca?** Una fuente seria enlaza o cita en qué se apoya.
+
+Y cuando uses algo, **cítalo**. Citar no es un trámite: es lo que permite que
+otra persona vaya a comprobar si dijiste la verdad. Como mínimo hace falta el
+autor, el título, dónde está y la fecha en que lo consultaste.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Copiar y pegar un párrafo de internet cambiando dos palabras y no decir de dónde
+sale.
+
+Eso no es documentarse: es **plagio**, y además se nota. Lo correcto es leer
+varias fuentes, entenderlo, **escribirlo con tus palabras** y citar de dónde
+viene la información.
+
+Si necesitas reproducir una frase exacta, ponla entre comillas y di quién la
+dijo.
+:::
+
+### Ejercicios
+
+1. ● Nombra dos cosas que deberías mirar antes de fiarte de una página web.
+2. ●● ¿Por qué es importante que una fuente diga en qué se apoya?
+3. ●● Escribe cómo citarías una página web de la que has sacado un dato.
+4. ●●● Encuentras dos páginas que dicen cosas contrarias sobre el mismo tema. ¿Qué harías?
+
+## 6. Quién hace la ciencia
+
+La imagen del científico solo en su laboratorio es casi siempre falsa. La
+ciencia actual la hacen **equipos**, a menudo de países distintos, y casi
+ninguna pregunta interesante se resuelve desde una sola disciplina: entender un
+volcán necesita geólogos, químicos, informáticos y matemáticos a la vez.
+
+También conviene saber que el reconocimiento no siempre ha sido justo. Durante
+mucho tiempo las mujeres tuvieron prohibido el acceso a las universidades y a
+las academias científicas, y varias que hicieron aportaciones decisivas
+tardaron décadas en verlas reconocidas —o no las vieron nunca—.
+
+Dos ejemplos que puedes investigar por tu cuenta:
+
+- **Rosalind Franklin**, cuyas imágenes de rayos X fueron imprescindibles para
+  descubrir la estructura del ADN.
+- **Mary Anning**, que encontró en los acantilados de Inglaterra algunos de los
+  fósiles más importantes del siglo XIX sin poder pertenecer a la sociedad
+  científica que estudiaba sus hallazgos.
+
+La ciencia tampoco está terminada. Lo que estudias en este libro es lo mejor que
+sabemos **hoy**, y parte cambiará.
+
+### Ejercicios
+
+1. ● ¿Trabajan los científicos normalmente solos o en equipo?
+2. ●● Pon un ejemplo de una pregunta que necesite varias disciplinas a la vez.
+3. ●● ¿Por qué hay tan pocas mujeres científicas famosas de hace dos siglos?
+4. ●●● Busca una científica española actual, di en qué trabaja y cita la fuente donde lo has encontrado.
+
+## Resumen visual
+
+**El bucle del trabajo científico**
+
+Observación → Hipótesis → Experimentación → Datos → Análisis → Conclusión →
+Comunicación → *(y vuelta a empezar con las preguntas nuevas)*
+
+**Un experimento bien diseñado**
+
+| | |
+|---|---|
+| Variable independiente | La única que cambias a propósito |
+| Variable dependiente | La que mides |
+| Constantes | Todo lo demás, igual en los dos grupos |
+| Grupo de control | El que no recibe el cambio: sirve para comparar |
+| Repeticiones | Muchas, nunca una sola |
+
+**Antes de fiarte de una fuente**
+
+¿Quién la firma? · ¿Está actualizada? · ¿Dice de dónde lo saca?
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La ciencia no se distingue por las preguntas, sino por comprobar las respuestas.
+2. Una pregunta es investigable si se puede contestar observando o midiendo.
+3. En un experimento se cambia **una sola** variable y se compara con un grupo de control.
+4. Los datos van en tabla y luego en gráfica, con las unidades siempre puestas.
+5. Una fuente fiable tiene autor, fecha y dice en qué se apoya; y lo que uses, se cita.
+:::
+
+## Autoevaluación
+
+1. Ordena las etapas del método científico y explica por qué se dice que es un bucle.
+2. Di cuál de estas preguntas es investigable y por qué: «¿qué abono hace crecer más el trigo?» / «¿cuál es el mejor abono del mundo?».
+3. Convierte en hipótesis esta observación: «las plantas del pasillo tienen las hojas más pequeñas que las de la ventana».
+4. **Verdadero o falso, justificando:** «Si el resultado no coincide con mi hipótesis, el experimento ha salido mal».
+5. En un experimento sobre el efecto de la sal en el crecimiento de las plantas, di cuál sería la variable independiente, cuál la dependiente y dos constantes.
+6. ¿Para qué sirve el grupo de control? Explícalo con un ejemplo propio.
+7. **Encuentra el error.** Un alumno planta una semilla con abono y otra sin abono, y las riega distinto porque «la del abono necesita más agua». ¿Dónde falla?
+8. Con la tabla del apartado 4, calcula cuánto creció el grupo sin luz entre el día 6 y el día 12.
+9. Nombra las tres preguntas que hay que hacerse antes de fiarse de una fuente de internet.
+10. Explica por qué copiar un texto de internet sin citarlo está mal, incluso si lo has entendido.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Observación → hipótesis → experimentación → toma de datos → análisis → conclusión → comunicación. Es un bucle porque los resultados suelen obligar a cambiar la hipótesis y volver a empezar, o abren preguntas nuevas que reinician el proceso.
+
+2. La investigable es **«¿qué abono hace crecer más el trigo?»**, porque se puede probar y medir la altura de las plantas. «El mejor abono del mundo» no lo es: «mejor» depende de para qué —crecer rápido, gastar poco, no contaminar—, y sin definir eso no hay nada que medir.
+
+3. Por ejemplo: *«las plantas que reciben menos luz desarrollan hojas más pequeñas que las que reciben más luz»*.
+
+4. **Falso.** Un resultado que contradice la hipótesis es información valiosa: te dice que la explicación que habías propuesto no vale y hay que buscar otra. El experimento sale mal si está mal diseñado, no si el resultado no era el que esperabas.
+
+5. **Independiente**: la cantidad de sal en el agua de riego. **Dependiente**: la altura o el número de hojas. **Constantes** (dos cualesquiera): la misma tierra, la misma luz, la misma cantidad de agua, el mismo número de semillas.
+
+6. Sirve para tener con qué comparar. Por ejemplo, si quiero saber si la música afecta al crecimiento, necesito una planta idéntica **sin** música: si las dos crecen igual, la música no influye. Sin ese grupo no podría saberlo.
+
+7. Ha cambiado **dos** variables a la vez: el abono y el agua. Si al final una crece más, no puede saber si ha sido por el abono o por el riego. Hay que regar exactamente igual las dos.
+
+8. Sin luz: día 6 → 6 cm, día 12 → 9 cm. Creció $9 - 6 = 3$ cm.
+
+9. ¿Quién la firma? ¿Está actualizada? ¿Dice de dónde saca la información?
+
+10. Porque el mérito del trabajo es de quien lo hizo, y porque citar es lo que permite a otra persona ir a la fuente y comprobar si el dato es cierto. Sin cita, quien te lee no tiene manera de verificarte.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Ordenar las etapas del método científico | | | |
+| Distinguir una pregunta investigable | | | |
+| Diseñar un experimento con control | | | |
+| Pasar de tabla a gráfica | | | |
+| Valorar y citar una fuente | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Laboratorio de gráficas"** — PhET Interactive Simulations, Universidad de Colorado. Para practicar cómo unos datos se convierten en una gráfica y qué información aparece al hacerlo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/least-squares-regression>
+- **Proyecto EDIA: "Investigando la geodiversidad"** — CeDeC, INTEF. Una secuencia completa de trabajo por proyectos en Biología y Geología de 1º ESO, con las fases de indagación explicadas paso a paso. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>

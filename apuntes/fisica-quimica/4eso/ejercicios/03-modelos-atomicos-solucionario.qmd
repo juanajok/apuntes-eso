@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Modelos atómicos y partículas subatómicas"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/03-modelos-atomicos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. De Rutherford a Bohr
+
+1. Un problema experimental es un resultado de laboratorio que el modelo no predice ni explica, como si el modelo de Rutherford no hubiera podido dar cuenta del rebote de las partículas alfa. Un problema teórico es una contradicción interna con otras leyes físicas ya aceptadas, como ocurre con el electrón que, según el electromagnetismo clásico, debería perder energía en espiral hasta el núcleo.
+
+2. Significa que un electrón no puede tener cualquier energía ni situarse a cualquier distancia del núcleo: solo puede ocupar unas pocas órbitas concretas, con valores de energía determinados, y ninguna posición intermedia entre ellas.
+
+3. El modelo de Rutherford sí explicaba con éxito por qué algunas partículas alfa rebotaban al chocar contra una fina lámina metálica, así como la existencia de un núcleo pequeño y denso; lo que no explicaba era por qué los electrones no colapsaban sobre el núcleo ni por qué los espectros de emisión son de rayas y no continuos. Decir que "no servía para nada" ignora todo lo que sí explicaba correctamente.
+
+4. No, no habría sido igual de grave. El problema real era que el colapso calculado era casi instantáneo, algo claramente incompatible con la existencia estable de la materia; si el cálculo hubiera dado miles de años, seguiría siendo una imperfección teórica, pero no habría entrado en conflicto directo con el hecho evidente de que los átomos existen y son estables durante mucho más tiempo que eso.
+
+## Soluciones — 2. El modelo de Bohr
+
+5. Que ese electrón permanece en una órbita de energía constante sin perder ni ganar energía mientras no cambie de órbita, a pesar de que, según la física clásica, una carga en movimiento circular debería estar emitiendo energía de forma continua.
+
+6. Un fotón.
+
+7. $\Delta E = -1{,}8 \cdot 10^{-19} - (-7{,}3 \cdot 10^{-19}) = 5{,}5 \cdot 10^{-19}$ J.
+
+8. En el primer salto se libera $\Delta E = -2{,}5 \cdot 10^{-19} - (-4{,}0 \cdot 10^{-19}) = 1{,}5 \cdot 10^{-19}$ J, y el electrón queda en la órbita $E_1 = -4{,}0 \cdot 10^{-19}$ J. Al absorber un fotón de $2{,}0 \cdot 10^{-19}$ J, su energía aumenta hasta $-4{,}0 \cdot 10^{-19} + 2{,}0 \cdot 10^{-19} = -2{,}0 \cdot 10^{-19}$ J, que es la energía de la nueva órbita.
+
+## Soluciones — 3. Los espectros atómicos
+
+9. Porque, igual que una huella dactilar identifica a una persona sin lugar a dudas, el patrón concreto de rayas de colores que emite un elemento al excitarse es único y permite reconocerlo, sin confundirlo con ningún otro elemento.
+
+10. Los electrones del calcio solo pueden ocupar ciertos niveles de energía fijados por su propia estructura atómica, así que los saltos posibles entre esos niveles —y la frecuencia de la luz que liberan— son siempre los mismos. Para obtener un color distinto haría falta un elemento distinto, con otros niveles de energía posibles.
+
+11. Analizando la luz que llega de esa estrella y buscando en ella el patrón de rayas característico del helio; si ese patrón aparece, se puede afirmar que hay helio en la estrella, sin necesidad de haber estado allí.
+
+12. Porque lo relevante para identificar un elemento no es una sola raya aislada, sino el conjunto completo de rayas de su espectro; aunque dos elementos coincidan por casualidad en una raya concreta, es extremadamente improbable que coincidan en todas las demás, así que el espectro completo sigue permitiendo distinguirlos.
+
+## Soluciones — 4. El modelo de Bohr-Sommerfeld
+
+13. Contiene únicamente el subnivel $s$, que admite un máximo de 2 electrones.
+
+14. 10 electrones.
+
+15. Porque, aunque el modelo de Bohr explicaba bien el espectro del hidrógeno, con instrumentos más precisos se vio que algunas rayas que Bohr predecía como una sola eran, en realidad, varias rayas muy próximas entre sí; los subniveles de Sommerfeld eran necesarios para explicar ese detalle adicional que el modelo de Bohr, por sí solo, no podía justificar.
+
+16. La tercera capa contiene los subniveles $s$ (2 electrones), $p$ (6 electrones) y $d$ (10 electrones), así que en total admite $2 + 6 + 10 = 18$ electrones.
+
+## Soluciones — 5. Las partículas subatómicas, con datos reales
+
+17. El neutrón es ligeramente más pesado que el protón ($1{,}68 \cdot 10^{-27}$ kg frente a $1{,}67 \cdot 10^{-27}$ kg), pero la diferencia es tan pequeña, de menos de un uno por ciento, que en la inmensa mayoría de los cálculos se pueden tratar como si tuvieran la misma masa sin cometer un error apreciable.
+
+18. Protones: $Z = 16$. Neutrones: $32 - 16 = 16$. Electrones: el átomo neutro tendría 16, y al ganar dos (símbolo $2-$) tiene $16 + 2 = 18$.
+
+19. Protones: $Z = 19$. Neutrones: $39 - 19 = 20$. Electrones: el átomo neutro tendría 19, y al perder uno (símbolo $+$) tiene $19 - 1 = 18$.
+
+20. El elemento con $Z = 26$ es el hierro (Fe). El número másico es $A = Z + \text{neutrones} = 26 + 30 = 56$. La carga del ion es la diferencia entre protones y electrones, $26 - 24 = +2$. Su símbolo completo, con el número másico arriba a la izquierda, el número atómico abajo a la izquierda y la carga arriba a la derecha, es $^{56}_{26}\text{Fe}^{2+}$.
+
+## Soluciones — 6. Isótopos, radiactividad y sociedad
+
+21. Por ejemplo: el uso de isótopos radiactivos como trazadores para detectar fugas en tuberías industriales, y su empleo para esterilizar material médico o alimentos mediante irradiación.
+
+22. En ambos casos se aprovecha que un isótopo radiactivo se desintegra de forma espontánea y a un ritmo característico: en la datación, ese ritmo conocido permite calcular cuánto tiempo ha pasado desde que se formó una muestra; en el detector de humo, la propia radiación emitida de forma continua es lo que permite detectar, por su interrupción, la presencia de partículas de humo en el aire.
+
+23. Dos isótopos de un mismo elemento tienen el mismo número de electrones (porque tienen el mismo $Z$), y como el comportamiento químico depende de los electrones, reaccionan igual desde el punto de vista químico. Sin embargo, si uno de ellos tiene un núcleo inestable y el otro no, solo el radiactivo se desintegrará espontáneamente liberando energía y partículas, algo que no depende de los electrones sino de la composición del núcleo.
+
+24. Porque la física solo explica qué es posible hacer con la fisión nuclear —generar electricidad, o liberar esa energía de forma descontrolada—, pero no dicta para qué debe usarse esa posibilidad; decidir prohibir un uso concreto y permitir otro es una elección que depende de valores, leyes y acuerdos humanos, no de ninguna ley física que obligue a elegir una opción u otra.
+
+## Reto final
+
+25. $\Delta E = -1{,}2 \cdot 10^{-19} - (-3{,}6 \cdot 10^{-19}) = 2{,}4 \cdot 10^{-19}$ J. Aunque se aumente la corriente eléctrica, lo único que cambia es cuántos electrones del neón se excitan y cuántas veces salta cada uno, pero los niveles de energía disponibles en el átomo de neón siguen siendo los mismos; por eso el salto que da lugar al color naranja-rojizo característico se sigue produciendo siempre entre las mismas dos órbitas, y el color del letrero no cambia.
+
+26. La primera capa solo tiene el subnivel $s$ (2 electrones); la segunda capa tiene los subniveles $s$ (2 electrones) y $p$ (6 electrones), es decir, 8 electrones. Entre las dos capas suman $2 + 8 = 10$ electrones como máximo. Para el ion $^{14}_{7}\text{N}^{3-}$: protones $Z = 7$; neutrones $14 - 7 = 7$; electrones, el átomo neutro tendría 7 y al ganar tres (símbolo $3-$) tiene $7 + 3 = 10$. El número de electrones de este ion, 10, coincide exactamente con la capacidad conjunta de las capas $n=1$ y $n=2$.

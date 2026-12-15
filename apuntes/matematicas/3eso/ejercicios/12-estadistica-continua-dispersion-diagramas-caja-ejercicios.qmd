@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Estadística: variables continuas, dispersión y diagramas de caja"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/12-estadistica-continua-dispersion-diagramas-caja.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/12-estadistica-continua-dispersion-diagramas-caja-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar los enunciados de problemas matemáticos con variedad de datos y preguntas encadenadas, organizando y estableciendo las relaciones entre los datos dados y aquellos que se deben obtener, categorizando y comprendiendo las diferentes preguntas formuladas y estableciendo una secuencia adecuada para la resolución completa del problema."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana comunicando mensajes con contenido matemático con precisión y rigor creciente."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-estadistica-continua-dispersion-diagramas-caja-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Variables continuas e intervalos
+
+1. ● Calcula la marca de clase del intervalo $[60,70)$.
+2. ● Calcula la marca de clase del intervalo $[35,45)$.
+3. ●● Un intervalo tiene marca de clase 82 y amplitud 20. ¿Cuáles son sus extremos?
+4. ●● Una tabla agrupa datos en los intervalos $[2,7)$, $[7,12)$, $[12,17)$ y $[17,22)$. Calcula la marca de clase de cada uno.
+5. ●●● Compara agrupar un mismo conjunto de datos en intervalos de amplitud 2 frente a agruparlo en intervalos de amplitud 20: ¿en cuál de los dos casos la marca de clase representa mejor a los valores reales de cada intervalo? Razona tu respuesta.
+
+## 2. Media y desviación típica de datos agrupados
+
+1. ● Una tabla agrupa datos con marca de clase 14 y frecuencia 5, y marca de clase 18 y frecuencia 5. Obtén la media.
+2. ● Con los mismos datos del ejercicio anterior, obtén la varianza y la desviación típica.
+3. ●● Una tabla agrupa datos con marca de clase 14 ($f=5$), marca de clase 18 ($f=10$) y marca de clase 22 ($f=5$). Obtén la media.
+4. ●●● Con los datos del ejercicio anterior, obtén la desviación típica.
+5. ●●● Una tabla agrupa datos con marca de clase 14 ($f=5$), 18 ($f=10$), 22 ($f=10$) y 26 ($f=5$). Obtén la media y la desviación típica.
+
+## 3. Cuartiles y diagrama de caja
+
+1. ● Ordena y calcula la mediana de: 11, 6, 14, 8, 3, 17, 9.
+2. ● Con los datos del ejercicio anterior, determina $Q_1$ y $Q_3$.
+3. ●● Obtén el rango intercuartílico de: 30, 32, 34, 36, 38, 40, 42, 44, 46.
+4. ●● A partir de la mediana y los cuartiles del ejercicio anterior, indica entre qué dos valores se extendería la caja de su diagrama (sin contar los bigotes).
+5. ●●● Con los datos 5, 7, 9, 11, 13, 15, 17, 19, 80, obtén $Q_1$, $Q_3$ y el $RIC$; después, comprueba si el valor 80 queda fuera de los límites que marcan los bigotes.
+
+## 4. Interpretar y comparar diagramas de caja
+
+1. ● Si dos series de datos comparten mediana pero una tiene un rango intercuartílico bastante mayor que la otra, ¿en cuál de las dos estarán los valores más repartidos?
+2. ● En un diagrama de caja, ¿qué dos valores marcan los bordes de la caja, sin contar los bigotes?
+3. ●● Si un bigote de un diagrama de caja es mucho más largo que el otro, ¿qué te dice eso sobre cómo se reparten los datos de ese lado respecto a la mediana?
+4. ●● Si el rango intercuartílico de un conjunto de datos vale 0, ¿qué tiene que cumplirse entre $Q_1$ y $Q_3$? ¿Qué te dice eso sobre esos datos?
+5. ●●● Dos exámenes comparten la misma mediana (8) pero distinto reparto: Examen A tiene $Q_1=6$ y $Q_3=9$; Examen B tiene $Q_1=4$ y $Q_3=12$. Calcula el $RIC$ de cada uno y decide en cuál de los dos el grupo obtuvo notas más parecidas entre sí.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: agrupa estos 20 pesos de paquetes (en kg) en intervalos de amplitud 5 a partir de 30 —$[30,35)$, $[35,40)$, $[40,45)$, $[45,50)$—, calcula la marca de clase de cada intervalo y, con la tabla de frecuencias resultante, obtén la media y la desviación típica: 31, 33, 34, 36, 38, 39, 34, 41, 42, 43, 44, 44, 46, 47, 48, 41, 37, 33, 42, 39.
+2. ●●● Une lo aprendido en los apartados 2 y 3: calcula la media de esta tabla agrupada —marca de clase 25 con $f=6$; marca de clase 35 con $f=4$—; después, con los datos sueltos 18, 25, 30, 22, 35, 28, 20, calcula la mediana y el rango intercuartílico, y compara esa mediana con la media que acabas de obtener.
+3. ●●● Une lo aprendido en los apartados 3 y 4: calcula la mediana, $Q_1$, $Q_3$ y el $RIC$ de: 50, 53, 56, 59, 62, 65, 68, 71, 74; después, compara ese $RIC$ con el de otro grupo cuyo diagrama de caja tiene $Q_1=58$ y $Q_3=66$ (misma mediana, 62), y decide cuál de los dos grupos tiene los datos más dispersos.
+4. ●●● Une lo aprendido en los apartados 1 y 4: calcula la marca de clase del intervalo de edades $[24,32)$; después, compara estos dos grupos según su diagrama de caja: Grupo P ($Q_1=26$, mediana $=30$, $Q_3=34$) y Grupo Q ($Q_1=20$, mediana $=30$, $Q_3=40$), e indica cuál tiene las edades más homogéneas.
+5. ●●● Une lo aprendido en los apartados 2 y 4: calcula la media y la desviación típica de esta tabla agrupada —marca de clase 45 con $f=8$; marca de clase 55 con $f=12$—; después, sabiendo que otro grupo comparte esa misma media pero tiene un $RIC$ mucho mayor, explica qué te dice eso sobre la variedad de resultados en cada grupo.

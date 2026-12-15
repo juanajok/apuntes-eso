@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — Masa, volumen y densidad"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/03-densidad.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/03-densidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`03-densidad-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Propiedades generales y propiedades características
+
+1. ● Escribe tres propiedades generales de una botella de vidrio.
+2. ● ¿Sirve el volumen para saber si un anillo es de plata? Explica por qué.
+3. ●● Clasifica en generales o características: volumen, densidad, masa, temperatura de ebullición.
+4. ●● Dos trozos de tela del mismo tamaño pesan distinto. ¿Pueden ser del mismo tejido? Razónalo.
+5. ●●● Tienes 500 g de corcho y 500 g de hierro. ¿En qué se parecen y en qué se diferencian? Explica cuál es la propiedad que de verdad los distingue.
+6. ● ¿Qué instrumento usarías para medir la masa de una manzana, y cuál para medir su volumen si fuera un cubo perfecto?
+
+## 2. La densidad
+
+7. ● Un tornillo tiene 158 g de masa y ocupa 20 cm³. Calcula su densidad. ¿Qué metal de la tabla podría ser?
+8. ● ¿Qué masa tienen 8 cm³ de plomo? (Usa la tabla del apunte.)
+9. ●● ¿Qué volumen ocupan 178 g de cobre? Despeja el volumen de la fórmula de la densidad.
+10. ●● Al meter una pieza de metal en una probeta, el agua sube de 30 mL a 45 mL. La pieza tiene 133,5 g. ¿De qué metal es?
+11. ●● Expresa la densidad del hierro en kg/m³.
+12. ●● Dos cubos del mismo volumen, uno de cobre y otro de plomo, se colocan en una balanza. ¿Cuál pesará más? Justifica tu respuesta con la tabla de densidades, sin necesidad de calcular nada.
+13. ●●● Un joyero afirma que un colgante es de oro puro. Tiene una masa de 90 g y ocupa 5 cm³. Calcula su densidad, compárala con la de la tabla y di si el joyero dice la verdad.
+
+## 3. Cómo medir el volumen
+
+14. ● ¿Cuánto vale en cm³ un volumen de 62 mL?
+15. ●● Una tuerca sube el agua de una probeta de 40 mL a 58 mL. ¿Cuál es su volumen?
+16. ●● Un alumno mide el volumen de una piedra, pero se le queda pegada una burbuja de aire al sumergirla. ¿Le saldrá el volumen mayor o menor que el real? Razónalo.
+17. ● ¿Qué método usarías para medir el volumen de un balón de baloncesto: fórmula geométrica o desplazamiento de agua? Razona tu respuesta según su forma.
+18. ●● Una canica de cristal sube el agua de una probeta de 50 mL a 56 mL y tiene una masa de 15 g. Calcula su densidad y di si es más densa que el agua.
+19. ●●● Diseña, paso a paso, cómo medirías la densidad de un dado de parchís. Di qué instrumentos usarías y en qué orden los emplearías.
+
+## 4. Densidad y flotación
+
+20. ● ¿Flota el corcho en el agua? Justifícalo con los números de la tabla.
+21. ●● El aceite de oliva tiene una densidad de 0,92 g/cm³. ¿Flotaría un tapón de corcho sobre aceite de oliva?
+22. ● Un cubito de hielo se derrite dentro de un vaso de agua. Según la tabla, ¿flotaba antes de derretirse?
+23. ●● Se sueltan a la vez, en un recipiente con agua, un trozo de aluminio y una gota de mercurio líquido. Di cuál flota y cuál se hunde.
+24. ●● Un chaleco salvavidas contiene mucho aire en su interior y muy poco tejido. Explica, en términos de densidad media, por qué ayuda a flotar a una persona que por sí sola se hundiría.
+25. ●●● Una balsa de madera de pino transporta una carga de piezas de hierro. ¿Podría hundirse el conjunto aunque la madera sola flote? ¿De qué depende?
+
+## Reto final
+
+26. ●● Un cuerpo irregular de 316 g se sumerge en una probeta con 80 mL de agua y el nivel sube hasta 120 mL. Calcula su densidad, di de qué sustancia de la tabla se trata y si flotaría en agua.
+
+   ![Los dos niveles de la probeta, antes y después de sumergir el cuerpo, con la masa como dato aparte.](figuras/probeta-ejercicio-densidad.svg){#fig-probeta-densidad fig-alt="Dos probetas graduadas de cero a ciento cuarenta mililitros. En la primera, solo con agua, el nivel llega a ochenta. En la segunda, con el cuerpo irregular sumergido dentro, el nivel sube hasta ciento veinte. Aparte, en un recuadro, se indica que la masa del cuerpo es de trescientos dieciséis gramos."}
+27. ●●● Se funden juntos 50 cm³ de aluminio y 50 cm³ de plomo, y la mezcla resultante ocupa 100 cm³, con una masa igual a la suma de las dos masas por separado. Calcula la masa total y la densidad media de la mezcla, y di si flotaría en agua.
+28. ●● Un submarino puede hundirse o subir a voluntad llenando o vaciando de agua unos tanques internos. Explica, con lo que sabes sobre densidad media, por qué llenar esos tanques de agua lo hace hundirse.

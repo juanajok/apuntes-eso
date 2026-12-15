@@ -1,0 +1,452 @@
+---
+title: "Los animales"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 9
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Seres vivos"
+saberes_basicos: >
+  Animales vertebrados e invertebrados. Clasificación y características.
+  Identificación de las características distintivas de los principales grupos.
+  Discriminación de las características generales y singulares de cada grupo
+  taxonómico. Los animales como seres que sienten. Observación de especies
+  representativas del entorno.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Transmitir de forma comprensible información relacionada con los contenidos de la materia de Biología y Geología, utilizando la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    donde: "Apartado 5: describir un animal observado usando los rasgos que de verdad lo clasifican —número de patas, tipo de piel, cómo respira— en vez de su aspecto general."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+    donde: "Apartado 5: asignar a su grupo un animal desconocido a partir de los rasgos observables, y resolver los casos que engañan del apartado 4.4."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartado 6: los animales como seres que sienten, qué implica eso para cómo los tratamos, y qué especies del entorno están amenazadas."
+objetivos:
+  - "Distinguir un animal vertebrado de uno invertebrado"
+  - "Nombrar los principales grupos de invertebrados y sus rasgos"
+  - "Diferenciar insectos, arácnidos, crustáceos y miriápodos por su anatomía"
+  - "Caracterizar las cinco clases de vertebrados"
+  - "Asignar un animal a su grupo a partir de rasgos observables"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_09_Invertebrados.pdf y cn/Temas_1/1_Tema_10_Vertebrados.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_la_biodiversidad"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de indagación sobre fauna del entorno. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir un animal vertebrado de uno invertebrado"
+    actividades: "Apartado 1 (El gran corte: con columna o sin ella), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Nombrar los principales grupos de invertebrados y sus rasgos"
+    actividades: "Apartado 2 (Los invertebrados), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Diferenciar insectos, arácnidos, crustáceos y miriápodos por su anatomía"
+    actividades: "Apartado 3 (Los cuatro artrópodos), ejercicios de esa sección"
+    criterio: "4.1" # inferido, no citado en `donde`
+  - objetivo: "Caracterizar las cinco clases de vertebrados"
+    actividades: "Apartado 4 (Los vertebrados), ejercicios de esa sección"
+    criterio: "4.1"
+  - objetivo: "Asignar un animal a su grupo a partir de rasgos observables"
+    actividades: "Apartado 5 (Identificar un animal del entorno), ejercicios de esa sección"
+    criterio: "1.2, 4.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El grupo del que nadie habla\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | D · Seres vivos |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Los cinco reinos y las funciones vitales (tema 7); manejar una clave dicotómica (temas 3 y 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** un vertebrado de un invertebrado.
+2. **Nombrar** los principales grupos de invertebrados y sus rasgos.
+3. **Diferenciar** insectos, arácnidos, crustáceos y miriápodos.
+4. **Caracterizar** las cinco clases de vertebrados.
+5. **Asignar** un animal a su grupo con rasgos observables.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7: ¿qué tipo de nutrición tienen los animales?
+2. Del tema 7: ¿en qué se basa una clave dicotómica?
+3. ¿Cuántas patas tiene una araña? ¿Y una mosca?
+4. ¿Qué animales ponen huevos y cuáles paren crías?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. **Heterótrofa por ingestión**: toman materia orgánica ya fabricada y se la comen.
+2. En preguntas de dos salidas, contestadas con algo que se puede **observar**.
+3. La araña, **ocho**. La mosca, **seis**. Esa diferencia es la clave del apartado 3.
+4. Ponen huevos peces, anfibios, reptiles y aves; paren crías casi todos los mamíferos.
+
+Si has dicho que la araña tiene seis patas, presta atención al apartado 3: es la
+confusión más común del tema.
+:::
+
+## El grupo del que nadie habla
+
+Piensa en cinco animales. Lo más probable es que hayas pensado en un perro, un
+león, un delfín, un águila... todos vertebrados.
+
+Y sin embargo, de todas las especies animales descritas, los vertebrados son
+alrededor del **5 %**. El 95 % restante son invertebrados, y de ese 95 % la
+inmensa mayoría son **insectos**.
+
+Si un extraterrestre viniera a hacer un censo de la fauna terrestre, concluiría
+que este es el planeta de los escarabajos.
+
+**¿Por qué nos suenan tan poco los animales que son casi todos?**
+
+## 1. El gran corte: con columna o sin ella
+
+| | Vertebrados | Invertebrados |
+|---|---|---|
+| **Esqueleto** | Interno, con columna vertebral | Sin columna; a veces esqueleto externo |
+| **Nº de especies** | Alrededor del 5 % | Alrededor del 95 % |
+| **Tamaño** | Suelen ser grandes | Casi todos pequeños |
+| **Grupos** | Peces, anfibios, reptiles, aves, mamíferos | Muchos y muy variados |
+
+El esqueleto interno permite crecer mucho: crece con el animal. El **exoesqueleto**
+de los artrópodos, en cambio, es una armadura rígida que hay que **mudar** para
+crecer, y eso limita el tamaño y deja al animal indefenso durante la muda.
+
+Esa es una de las razones de que no existan insectos del tamaño de un perro.
+
+::: {.callout-note title="Vocabulario"}
+- **Vertebrado**: animal con esqueleto interno y columna vertebral.
+- **Invertebrado**: animal sin columna vertebral.
+- **Exoesqueleto**: esqueleto externo, rígido, que recubre el cuerpo.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué grupo tiene más especies: vertebrados o invertebrados?
+2. ● ¿Qué es un exoesqueleto?
+3. ●● ¿Por qué un animal con exoesqueleto tiene que mudar para crecer?
+4. ●●● Los insectos más grandes que han existido vivieron cuando había más oxígeno en el aire. ¿Qué relación puede haber?
+
+## 2. Los invertebrados
+
+| Grupo | Rasgo característico | Ejemplos |
+|---|---|---|
+| **Poríferos** | Cuerpo con poros; fijos al fondo | Esponjas |
+| **Cnidarios** | Simetría radial; células urticantes | Medusa, coral, anémona |
+| **Gusanos** | Cuerpo blando y alargado | Lombriz, tenia |
+| **Moluscos** | Cuerpo blando, a menudo con concha; pie musculoso | Caracol, mejillón, pulpo |
+| **Equinodermos** | Simetría radial de cinco; piel con espinas | Estrella de mar, erizo |
+| **Artrópodos** | **Patas articuladas y exoesqueleto** | Insecto, araña, cangrejo |
+
+Los **artrópodos** son, con muchísima diferencia, el grupo más numeroso del reino
+animal: alrededor de cuatro de cada cinco especies conocidas.
+
+Un detalle curioso de los moluscos: el pulpo, el caracol y el mejillón parecen no
+tener nada que ver, y sin embargo son parientes. El pulpo perdió la concha por el
+camino, pero conserva el resto del plan corporal.
+
+### Ejercicios
+
+1. ● ¿A qué grupo pertenece un caracol? ¿Y una medusa?
+2. ● ¿Cuál es el grupo más numeroso de invertebrados?
+3. ●● ¿Qué dos rasgos definen a un artrópodo?
+4. ●●● Un pulpo y un mejillón son moluscos. ¿Qué pueden tener en común dos animales tan distintos?
+
+## 3. Los cuatro artrópodos
+
+Como son casi todos los animales del mundo, hay que saber separarlos. Y se
+separan contando: **patas, partes del cuerpo y antenas**.
+
+| | Insectos | Arácnidos | Crustáceos | Miriápodos |
+|---|---|---|---|---|
+| **Patas** | **6** | **8** | 10 o más | Muchísimas |
+| **Partes del cuerpo** | 3: cabeza, tórax, abdomen | 2: cefalotórax y abdomen | 2: cefalotórax y abdomen | 2: cabeza y tronco |
+| **Antenas** | 2 | **Ninguna** | 4 (dos pares) | 2 |
+| **Alas** | Casi siempre | Nunca | Nunca | Nunca |
+| **Ejemplos** | Mosca, hormiga, escarabajo | Araña, escorpión, garrapata | Cangrejo, gamba, percebe | Ciempiés, milpiés |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Llamar «insecto» a una araña.
+
+**No lo es**, y las tres pruebas lo dejan claro: la araña tiene **ocho** patas y
+no seis, el cuerpo en **dos** partes y no en tres, y **no tiene antenas**.
+Tampoco tiene alas: ningún arácnido vuela.
+
+La regla más rápida para el patio: **cuenta las patas**. Seis, insecto; ocho,
+arácnido.
+:::
+
+### Ejemplo resuelto
+
+*Encuentras un animal pequeño con el cuerpo dividido en tres partes, seis patas,
+dos antenas y un par de alas. ¿Qué es?*
+
+Los cuatro datos apuntan al mismo grupo:
+
+- Tres partes del cuerpo → insecto.
+- Seis patas → insecto.
+- Dos antenas → insecto.
+- Alas → solo los insectos vuelan entre los artrópodos.
+
+Es un **insecto**. Y con un solo par de alas, seguramente del grupo de las
+moscas y los mosquitos: la mayoría de los insectos tienen dos pares.
+
+### Ejercicios
+
+1. ● ¿Cuántas patas tiene un insecto? ¿Y un arácnido?
+2. ● ¿Qué artrópodo no tiene antenas?
+3. ●● Un animal tiene ocho patas y dos partes del cuerpo. ¿Qué es?
+4. ●● ¿Por qué un ciempiés no es un insecto?
+5. ●●● Un percebe parece una piedra pegada a la roca y es un crustáceo. ¿Qué habría que mirar para comprobarlo?
+
+## 4. Los vertebrados
+
+Cinco clases, y se distinguen sobre todo por **la piel, cómo respiran y cómo se
+reproducen**.
+
+| | Peces | Anfibios | Reptiles | Aves | Mamíferos |
+|---|---|---|---|---|---|
+| **Piel** | Escamas y mucosidad | Desnuda y húmeda | Escamas secas | **Plumas** | **Pelo** |
+| **Respiración** | Branquias | Branquias de joven, pulmones de adulto | Pulmones | Pulmones y sacos aéreos | Pulmones |
+| **Reproducción** | Ovíparos | Ovíparos | Ovíparos, huevo con cáscara | Ovíparos | **Vivíparos** (casi todos) |
+| **Crías** | — | **Metamorfosis** | — | Cuidado del nido | **Maman** |
+| **Temperatura** | Variable | Variable | Variable | **Constante** | **Constante** |
+| **Medio** | Acuático | Acuático y terrestre | Terrestre | Terrestre y aéreo | Casi todos |
+
+### 4.1 Los dos rasgos que no fallan
+
+Si tuvieras que quedarte con uno por clase:
+
+- **Plumas** → ave. Ningún otro animal tiene plumas, y todas las aves las tienen.
+- **Pelo y glándulas mamarias** → mamífero. Igual de exclusivo.
+
+Los demás rasgos se comparten o tienen excepciones, pero estos dos no fallan
+nunca.
+
+### 4.2 La temperatura corporal
+
+Aves y mamíferos mantienen su temperatura **constante** gastando energía. Por eso
+comen mucho más que un reptil del mismo tamaño, y por eso pueden estar activos de
+noche o en invierno.
+
+Los demás tienen la temperatura del ambiente. De ahí que veas lagartijas al sol
+por la mañana: no están descansando, se están **calentando** para poder moverse.
+
+### 4.3 La metamorfosis de los anfibios
+
+Un anfibio vive dos vidas distintas:
+
+- **De renacuajo**: en el agua, con branquias y cola, herbívoro.
+- **De adulto**: fuera del agua, con pulmones y patas, carnívoro.
+
+*Anfibio* significa «de dos vidas», y por una vez el nombre es exacto. Su piel
+desnuda, que respira también, es la razón de que necesiten humedad y de que sean
+tan sensibles a la contaminación: absorben por ella todo lo que hay en el agua.
+Por eso los anfibios son de los primeros en desaparecer de un ecosistema que se
+degrada.
+
+### 4.4 Los que engañan
+
+| Animal | Parece | Es | Por qué |
+|---|---|---|---|
+| Delfín, ballena | Pez | **Mamífero** | Tiene pelo, pulmones y mama |
+| Murciélago | Ave | **Mamífero** | Pelo, no plumas; mama |
+| Pingüino | ¿Mamífero? | **Ave** | Tiene plumas y pone huevos |
+| Serpiente | Gusano | **Reptil** | Escamas secas y columna vertebral |
+| Tritón | Reptil | **Anfibio** | Piel desnuda y húmeda; metamorfosis |
+
+La lección de esta tabla es la misma del tema 7: **el parecido externo engaña**.
+Lo que clasifica son los rasgos internos y el parentesco, no la forma.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 7: un delfín y un tiburón se parecen porque viven igual, no porque sean
+parientes. ¿Recuerdas cómo se llamaba el criterio con el que se clasifica de
+verdad?
+:::
+
+### Ejercicios
+
+1. ● ¿Qué animales tienen plumas? ¿Y pelo?
+2. ● ¿Cómo respira un renacuajo? ¿Y una rana adulta?
+3. ●● ¿Por qué una lagartija se pone al sol por las mañanas?
+4. ●● Explica por qué un delfín no es un pez, con tres razones.
+5. ●●● Los anfibios son muy sensibles a la contaminación del agua. Relaciónalo con su piel.
+
+### Ejemplo a medias
+
+*Encuentras un animal con el cuerpo dividido en cabeza, tórax y abdomen, seis
+patas y dos antenas. ¿Qué es?*
+
+- ¿Tiene columna vertebral? `______` → es un `________________`.
+- ¿Tiene el cuerpo articulado y patas articuladas? `______` → es un
+  `________________`.
+- Ahora la tabla del apartado 3: seis patas y tres partes del cuerpo
+  corresponden a los `________________`.
+
+Comprueba tu respuesta contando: ¿cuántas patas tendría si fuera un arácnido?
+`______`.
+
+## 5. Identificar un animal del entorno
+
+Junta todo lo anterior en una clave:
+
+| Paso | Pregunta | Sí | No |
+|---|---|---|---|
+| 1 | ¿Tiene columna vertebral? | Ir al 2 | Ir al 6 |
+| 2 | ¿Tiene plumas? | **Ave** | Ir al 3 |
+| 3 | ¿Tiene pelo? | **Mamífero** | Ir al 4 |
+| 4 | ¿Tiene la piel desnuda y húmeda? | **Anfibio** | Ir al 5 |
+| 5 | ¿Vive en el agua y tiene branquias? | **Pez** | **Reptil** |
+| 6 | ¿Tiene patas articuladas? | Ir al 7 | **Otro invertebrado** |
+| 7 | ¿Cuántas patas? | 6 → **Insecto** · 8 → **Arácnido** | Muchas → miriápodo o crustáceo |
+
+Cuando salgas a observar, tres consejos que valen más que la clave:
+
+1. **Observa sin tocar.** Muchos animales pequeños se dañan con solo cogerlos.
+2. **Fotografía y suelta.** No hace falta llevarse nada para identificarlo.
+3. **Anota dónde y cuándo.** Un dato sin lugar ni fecha vale la mitad.
+
+### Ejercicios
+
+1. ● Usa la clave: animal con columna vertebral y piel desnuda y húmeda.
+2. ●● Usa la clave: animal sin columna, con patas articuladas y ocho patas.
+3. ●● ¿Por qué conviene anotar el lugar y la fecha de una observación?
+4. ●●● Encuentras un animal alargado, sin patas, con escamas secas. Recórrelo por la clave y di qué es.
+
+## 6. Animales que sienten
+
+El currículo de este curso incluye expresamente una idea que hasta hace poco no
+aparecía en los libros: **los animales son seres que sienten**.
+
+No es una opinión sentimental. Es una conclusión científica: muchos animales
+tienen sistema nervioso, receptores del dolor y respuestas de estrés medibles.
+Sienten dolor, miedo y malestar, y algunos muestran además comportamientos
+complejos de juego, duelo o cooperación.
+
+Eso los diferencia de las plantas y de la materia inerte, que responden a
+estímulos pero **sin experimentar nada**. Una planta gira hacia la luz; no le
+gusta la luz.
+
+Y de ahí se siguen consecuencias prácticas sobre cómo tratamos a los animales:
+cómo se cuidan los de compañía, en qué condiciones se cría el ganado, qué se
+hace con los animales de laboratorio o si tiene sentido un espectáculo basado en
+su sufrimiento. La ciencia aporta el dato de que sienten; qué hacemos con ese
+dato es una decisión de la sociedad, como viste en el tema 1.
+
+### 6.1 Especies amenazadas
+
+Muchas especies del entorno están en peligro, casi siempre por pérdida de hábitat.
+En España hay casos conocidos —el lince ibérico, el quebrantahuesos, el urogallo
+cantábrico— y muchos otros de invertebrados que no salen en las noticias.
+
+Cuando desaparece una especie **endémica**, como viste en el tema 8, desaparece
+del planeta entero y no hay vuelta atrás.
+
+### Ejercicios
+
+1. ● ¿Qué significa que un animal sea un ser que siente?
+2. ●● ¿En qué se diferencia la respuesta de una planta a la luz de la respuesta de un perro al dolor?
+3. ●● Nombra una especie amenazada de España y di por qué lo está.
+4. ●●● La ciencia demuestra que los animales sienten dolor. ¿Basta eso para decidir cómo debemos tratarlos? Razónalo con lo que aprendiste en el tema 1.
+
+## Resumen visual
+
+**El gran corte**
+
+| Vertebrados (~5 %) | Invertebrados (~95 %) |
+|---|---|
+| Esqueleto interno con columna | Sin columna; a veces exoesqueleto |
+
+**Los cuatro artrópodos: cuenta y resuelve**
+
+| | Patas | Partes | Antenas |
+|---|---|---|---|
+| Insectos | 6 | 3 | 2 |
+| Arácnidos | 8 | 2 | 0 |
+| Crustáceos | 10+ | 2 | 4 |
+| Miriápodos | Muchas | 2 | 2 |
+
+**Las cinco clases de vertebrados**
+
+| | Piel | Respira | Reproducción | Temperatura |
+|---|---|---|---|---|
+| Peces | Escamas | Branquias | Ovíparos | Variable |
+| Anfibios | Desnuda húmeda | Branquias → pulmones | Ovíparos | Variable |
+| Reptiles | Escamas secas | Pulmones | Ovíparos | Variable |
+| Aves | **Plumas** | Pulmones | Ovíparos | Constante |
+| Mamíferos | **Pelo** | Pulmones | Vivíparos | Constante |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Los invertebrados son el 95 % de las especies animales, y casi todos son artrópodos.
+2. Los artrópodos se separan contando: 6 patas insecto, 8 arácnido.
+3. Plumas significa ave y pelo significa mamífero; son los dos rasgos que no fallan.
+4. Aves y mamíferos mantienen la temperatura constante; los demás la tienen del ambiente.
+5. El parecido externo engaña: un delfín es mamífero y un murciélago también.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre vertebrado e invertebrado y di qué grupo tiene más especies.
+2. Nombra cuatro grupos de invertebrados con un ejemplo de cada uno.
+3. **Verdadero o falso, justificando:** «Una araña es un insecto».
+4. Rellena para insectos y arácnidos: número de patas, partes del cuerpo y antenas.
+5. ¿Por qué un artrópodo tiene que mudar su exoesqueleto para crecer?
+6. Nombra las cinco clases de vertebrados con su tipo de piel.
+7. **Encuentra el error.** Un alumno escribe: «La ballena es el pez más grande del mundo». Señala los fallos.
+8. Explica la metamorfosis de un anfibio indicando cómo respira en cada etapa.
+9. Usa la clave del apartado 5 para identificar un animal con columna vertebral, sin plumas, sin pelo y con escamas secas.
+10. Explica qué significa que los animales sean seres que sienten y qué consecuencias prácticas tiene.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **vertebrado** tiene esqueleto interno con columna vertebral; el **invertebrado** no. Los invertebrados son mucho más numerosos: alrededor del 95 % de las especies animales descritas.
+
+2. Cuatro cualesquiera: poríferos (esponja), cnidarios (medusa), moluscos (caracol), equinodermos (estrella de mar), gusanos (lombriz), artrópodos (hormiga).
+
+3. **Falso.** La araña es un **arácnido**: tiene ocho patas en lugar de seis, el cuerpo dividido en dos partes en lugar de tres, y carece de antenas. Tampoco tiene alas.
+
+4. **Insectos**: 6 patas, 3 partes, 2 antenas. **Arácnidos**: 8 patas, 2 partes, 0 antenas.
+
+5. Porque el exoesqueleto es una armadura rígida que no crece con el animal. Para aumentar de tamaño tiene que desprenderse de ella y fabricar una nueva, y durante ese rato queda blando e indefenso.
+
+6. Peces (escamas con mucosidad), anfibios (piel desnuda y húmeda), reptiles (escamas secas), aves (plumas), mamíferos (pelo).
+
+7. Dos fallos. La ballena **no es un pez**, sino un **mamífero**: tiene pelo, respira por pulmones y amamanta a sus crías. Y es el animal más grande del mundo, no el pez más grande —ese sería el tiburón ballena—.
+
+8. De renacuajo vive en el agua y respira por **branquias**; tiene cola y no tiene patas. Al transformarse pierde la cola, le salen patas y pasa a respirar por **pulmones** y por la piel, pudiendo vivir fuera del agua.
+
+9. Paso 1: sí tiene columna → paso 2. ¿Plumas? No → paso 3. ¿Pelo? No → paso 4. ¿Piel desnuda y húmeda? No → paso 5. ¿Branquias? No → **reptil**.
+
+10. Significa que tienen sistema nervioso y receptores del dolor, y que experimentan dolor, miedo y malestar de forma medible; no solo reaccionan, sino que sienten. Las consecuencias afectan a cómo se cuida a los animales domésticos, en qué condiciones se cría el ganado, cómo se usan en investigación y qué espectáculos consideramos aceptables. La ciencia aporta el dato; la decisión sobre qué hacer con él es de la sociedad.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir vertebrado de invertebrado | | | |
+| Nombrar los grupos de invertebrados | | | |
+| Separar los cuatro artrópodos | | | |
+| Caracterizar las cinco clases de vertebrados | | | |
+| Usar la clave con un animal real | | | |
+:::
+
+## Para ampliar
+
+- **Museo Nacional de Ciencias Naturales (CSIC), Madrid** — Colecciones de zoología con ejemplares de todos los grupos de este tema. Ver un exoesqueleto de verdad ahorra muchas explicaciones. <https://www.mncn.csic.es/>
+- **Biodiversidad Virtual** — Plataforma ciudadana española donde se suben fotografías de fauna y expertos ayudan a identificarlas. Sirve para practicar de verdad lo del apartado 5. <https://www.biodiversidadvirtual.org/>

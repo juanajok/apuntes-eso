@@ -1,0 +1,37 @@
+/* Estilo de los apuntes. Objetivo: legibilidad, no decoración.
+   Cada regla existe por una razón didáctica (ver APUNTES.md, "Carga cognitiva"). */
+
+/* Líneas de ~70 caracteres: más cómodo de leer para alumnado de ESO */
+body {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* Los niveles de dificultad deben distinguirse de un vistazo */
+li:has(> p:first-child) { margin-bottom: 0.4rem; }
+
+/* Las fórmulas centradas necesitan aire: si se pegan al texto, se leen peor */
+.katex-display { margin: 1.4rem 0; }
+
+/* El resumen visual es ASCII: tipografía monoespaciada y sin desbordes */
+pre {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  overflow-x: auto;
+}
+
+/* Jerarquía clara de secciones: el alumno debe ver dónde empieza cada bloque */
+h2 {
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 0.3rem;
+  margin-top: 2.5rem;
+}
+
+/* Los "Error frecuente" tienen que saltar a la vista: es donde más se aprende */
+div.callout-warning { border-left-width: 6px; }
+
+/* Al imprimir, los callouts colapsables deben verse abiertos */
+@media print {
+  details { display: block; }
+  details > summary { display: none; }
+}

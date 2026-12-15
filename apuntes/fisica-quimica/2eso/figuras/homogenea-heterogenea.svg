@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Mezcla homogénea y mezcla heterogénea vistas por dentro</title>
+  <desc id="desc">Dos recipientes. En el de la izquierda, agua con sal: los puntos que representan el soluto están repartidos de manera uniforme por todo el líquido, y dos muestras tomadas en zonas distintas contienen lo mismo. Es una mezcla homogénea o disolución. En el de la derecha, agua y aceite: hay dos capas con una frontera nítida entre ellas, y una muestra tomada arriba es aceite mientras que una tomada abajo es agua. Es una mezcla heterogénea.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="28" class="pq" text-anchor="middle">El criterio no es si se ve a través, sino si distingues los componentes</text>
+  <text x="195.0" y="44" class="et" text-anchor="middle"></text>
+  <rect x="70" y="52" width="250" height="170" rx="5" fill="#cfe4f0" stroke="#52606d" stroke-width="1.8"/>
+  <circle cx="82.7" cy="66.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="101.3" cy="66.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="120.6" cy="63.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="135.6" cy="67.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="154.8" cy="64.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="176.5" cy="65.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="193.7" cy="65.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="210.7" cy="64.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="228.7" cy="67.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="246.1" cy="67.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="264.9" cy="63.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="283.3" cy="66.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="299.0" cy="63.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="94.8" cy="83.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="112.1" cy="85.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="130.1" cy="86.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="146.5" cy="85.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="164.7" cy="86.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="184.9" cy="82.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="199.2" cy="82.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="221.3" cy="83.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="237.6" cy="83.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="255.0" cy="83.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="272.3" cy="84.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="291.4" cy="86.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="309.9" cy="86.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="85.8" cy="104.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="102.9" cy="100.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="121.8" cy="104.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="140.0" cy="102.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="157.1" cy="100.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="175.7" cy="102.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="190.9" cy="99.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="211.8" cy="104.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="225.9" cy="103.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="245.6" cy="100.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="263.0" cy="103.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="283.9" cy="99.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="300.6" cy="99.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="94.1" cy="119.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="112.9" cy="122.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="129.0" cy="122.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="146.0" cy="117.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="165.5" cy="117.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="181.5" cy="119.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="201.6" cy="118.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="216.7" cy="121.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="236.1" cy="122.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="257.0" cy="119.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="272.8" cy="120.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="291.7" cy="120.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="309.3" cy="120.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="86.2" cy="138.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="101.7" cy="139.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="118.7" cy="137.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="140.4" cy="138.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="156.2" cy="135.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="173.6" cy="138.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="189.6" cy="138.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="210.7" cy="135.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="228.6" cy="137.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="246.9" cy="137.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="265.0" cy="139.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="279.6" cy="135.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="300.9" cy="140.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="91.8" cy="155.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="111.5" cy="155.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="128.3" cy="155.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="146.3" cy="156.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="164.0" cy="155.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="184.4" cy="153.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="201.3" cy="157.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="218.1" cy="154.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="238.5" cy="154.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="253.4" cy="155.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="274.0" cy="154.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="290.1" cy="155.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="310.7" cy="155.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="85.8" cy="172.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="101.2" cy="174.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="121.9" cy="173.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="136.6" cy="172.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="156.1" cy="172.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="175.5" cy="175.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="190.4" cy="172.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="211.5" cy="174.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="229.5" cy="173.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="244.1" cy="173.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="265.5" cy="172.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="281.2" cy="173.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="299.6" cy="173.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="95.1" cy="190.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="108.5" cy="194.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="130.9" cy="194.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="146.7" cy="194.3" r="3.4" fill="#3d7ea6"/>
+  <circle cx="167.1" cy="190.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="184.2" cy="193.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="201.8" cy="192.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="217.9" cy="191.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="235.6" cy="189.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="255.4" cy="190.9" r="3.4" fill="#3d7ea6"/>
+  <circle cx="274.6" cy="189.7" r="3.4" fill="#3d7ea6"/>
+  <circle cx="293.0" cy="193.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="311.1" cy="194.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="86.0" cy="210.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="99.6" cy="211.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="118.4" cy="209.0" r="3.4" fill="#3d7ea6"/>
+  <circle cx="138.8" cy="210.1" r="3.4" fill="#3d7ea6"/>
+  <circle cx="155.6" cy="212.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="174.6" cy="209.2" r="3.4" fill="#3d7ea6"/>
+  <circle cx="190.8" cy="211.8" r="3.4" fill="#3d7ea6"/>
+  <circle cx="209.9" cy="211.4" r="3.4" fill="#3d7ea6"/>
+  <circle cx="227.3" cy="208.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="246.2" cy="211.6" r="3.4" fill="#3d7ea6"/>
+  <circle cx="262.4" cy="211.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="284.1" cy="211.5" r="3.4" fill="#3d7ea6"/>
+  <circle cx="301.6" cy="207.5" r="3.4" fill="#3d7ea6"/>
+  <text x="195.0" y="248" class="tt" text-anchor="middle">Homogénea (disolución)</text>
+  <text x="195.0" y="268" class="pq" text-anchor="middle">agua con sal · el soluto está repartido por igual</text>
+  <rect x="100" y="78" width="56" height="46" fill="none" stroke="#c0563a" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="230" y="158" width="56" height="46" fill="none" stroke="#c0563a" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="400" y="52" width="250" height="170" rx="5" fill="#f2e2c4" stroke="#52606d" stroke-width="1.8"/>
+  <path d="M 400 124 H 650 V 217 a 5 5 0 0 1 -5 5 H 405 a 5 5 0 0 1 -5 -5 Z" fill="#cfe4f0"/>
+  <line x1="400" y1="124" x2="650" y2="124" stroke="#52606d" stroke-width="1.8"/>
+  <rect x="400" y="52" width="250" height="170" rx="5" fill="none" stroke="#52606d" stroke-width="1.8"/>
+  <text x="525.0" y="98" class="et" text-anchor="middle">aceite</text>
+  <text x="525.0" y="164" class="et" text-anchor="middle">agua</text>
+  <text x="525.0" y="248" class="tt" text-anchor="middle">Heterogénea</text>
+  <text x="525.0" y="268" class="pq" text-anchor="middle">agua y aceite · se ve la frontera entre las dos</text>
+  <rect x="430" y="66" width="56" height="46" fill="none" stroke="#c0563a" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="560" y="158" width="56" height="46" fill="none" stroke="#c0563a" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="70" y="284" class="pq" text-anchor="start">Los recuadros de puntos son dos muestras tomadas en sitios distintos:</text>
+  <text x="70" y="302" class="pq" text-anchor="start">salen iguales en la homogénea y distintas en la heterogénea.</text>
+</svg>

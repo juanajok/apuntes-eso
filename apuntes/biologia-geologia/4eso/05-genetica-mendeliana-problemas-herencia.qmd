@@ -1,0 +1,609 @@
+---
+title: "Genética mendeliana: problemas de herencia"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 5
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Genética y evolución"
+saberes_basicos: >
+  Modelo simplificado de la estructura del ADN y del ARN y relación con su
+  función y síntesis. Estrategias de extracción de ADN de una célula
+  eucariota. Análisis de las etapas de la expresión génica, características
+  del código genético y resolución de problemas relacionados con estas.
+  Aproximación al concepto de gen. Dogma central de la biología molecular.
+  Transcripción y traducción del ADN. Relación entre las mutaciones, la
+  replicación del ADN, el cáncer, la evolución y la biodiversidad. Fenotipo y
+  genotipo: definición y diferencias. Estrategias de resolución de problemas
+  sencillos de herencia genética de caracteres con relación de dominancia y
+  recesividad con uno o dos genes. Estrategias de resolución de problemas
+  sencillos de herencia del sexo y de herencia genética de caracteres con
+  relación de codominancia, dominancia incompleta, alelismo múltiple y ligada
+  al sexo con uno o dos genes. Análisis del proceso evolutivo de una o más
+  características concretas de una especie determinada a la luz de la teoría
+  neodarwinista y de otras teorías con relevancia histórica (lamarckismo y
+  darwinismo). Comprensión del hecho evolutivo, estudio y valoración de los
+  mecanismos de evolución. La evolución humana y el proceso de hominización.
+  Leyes de Mendel.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.4"
+    texto: "Elaborar hipótesis de manera científica y ser capaz de contrastarlas a través de la experimentación, observación o argumentación."
+    donde: "Apartado 2 (planteas qué proporción de descendencia esperas antes de construir el cuadro de Punnett) y apartado 5 (contrastas la hipótesis de herencia mendeliana con los datos de un cruce real)."
+  - codigo: "3.4"
+    texto: "Interpretar y analizar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas y obteniendo conclusiones razonadas y fundamentadas o valorar la imposibilidad de hacerlo."
+    donde: "Apartado 5: comparar numéricamente una proporción observada en una descendencia real con la proporción teórica esperada según las leyes de Mendel y concluir si el patrón de herencia propuesto es razonable."
+objetivos:
+  - "Diferenciar genotipo, fenotipo, alelo, homocigoto y heterocigoto en un caso concreto"
+  - "Predecir la descendencia de un cruce monohíbrido mediante un cuadro de Punnett"
+  - "Deducir el genotipo de progenitores desconocidos a partir de la descendencia obtenida"
+  - "Calcular las proporciones genotípicas y fenotípicas de un cruce dihíbrido"
+  - "Contrastar una proporción observada en una descendencia con la proporción mendeliana esperada"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia, quincena 6 («La herencia genética»)"
+    autoria: "Proyecto ED@D, Ministerio de Educación y CIDEAD (autora: Lourdes Luengo)"
+    uso: "consulta del alcance y la secuencia habituales para introducir el mendelismo y los problemas de herencia de uno y dos genes en 4º de ESO. Los personajes, especies, enunciados y números de este apunte son de elaboración propia; no se ha reproducido ningún texto de la fuente."
+trazabilidad:
+  - objetivo: "Diferenciar genotipo, fenotipo, alelo, homocigoto y heterocigoto en un caso concreto"
+    actividades: "Apartado 1 (El vocabulario de la herencia), ejercicios de esa sección"
+    criterio: "1.4" # inferido, no citado en `donde`
+  - objetivo: "Predecir la descendencia de un cruce monohíbrido mediante un cuadro de Punnett"
+    actividades: "Apartado 2 (Las leyes de Mendel y el cruce de un solo carácter), ejercicios de esa sección"
+    criterio: "1.4"
+  - objetivo: "Deducir el genotipo de progenitores desconocidos a partir de la descendencia obtenida"
+    actividades: "Apartado 3 (El problema al revés: el cruce prueba), ejercicios de esa sección"
+    criterio: "1.4" # inferido, no citado en `donde`
+  - objetivo: "Calcular las proporciones genotípicas y fenotípicas de un cruce dihíbrido"
+    actividades: "Apartado 4 (Dos caracteres a la vez: el cruce dihíbrido), ejercicios de esa sección"
+    criterio: "1.4" # inferido, no citado en `donde`
+  - objetivo: "Contrastar una proporción observada en una descendencia con la proporción mendeliana esperada"
+    actividades: "Apartado 5 (¿Encajan los datos con la teoría?), ejercicios de esa sección"
+    criterio: "3.4"
+dua:
+  representacion: "La información se ofrece por varios canales a la vez: texto, cuadros de Punnett (una forma de tabla), diagramas de gametos y el resumen visual final; «Lo esencial en 5 líneas» da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente en cada apartado (ejemplo resuelto -> ejemplo a medias con huecos en el cuadro de Punnett -> ejercicios en tres niveles ●/●●/●●●), de modo que cada alumno demuestra lo aprendido al nivel que le corresponde; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (el criador de periquitos) plantea un caso real y sorprendente antes de la teoría, y ese mismo caso se retoma como hilo conductor en los apartados 1, 2 y 5 para sostener el interés."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · Genética y evolución |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Qué ocurre en la meiosis y por qué reduce a la mitad el número de cromosomas (tema 2); qué es un gen y dónde está en la célula (tema 3); qué es una mutación y por qué genera nuevos alelos (tema 4) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Diferenciar** genotipo, fenotipo, alelo, homocigoto y heterocigoto en un caso concreto.
+2. **Predecir** la descendencia de un cruce monohíbrido mediante un cuadro de Punnett.
+3. **Deducir** el genotipo de progenitores desconocidos a partir de la descendencia obtenida.
+4. **Calcular** las proporciones genotípicas y fenotípicas de un cruce dihíbrido.
+5. **Contrastar** una proporción observada en una descendencia con la proporción mendeliana esperada.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿en qué proceso celular se forman los gametos y qué le ocurre al número de cromosomas?
+2. Del tema 3: ¿qué es un gen?
+3. Del tema 3: ¿dónde se encuentran los genes dentro de la célula?
+4. Del tema 4: si un mismo gen puede tener varias versiones distintas, ¿de dónde han salido esas versiones a lo largo del tiempo?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En la **meiosis**. Una célula con el número normal de cromosomas da lugar a gametos con la **mitad** de cromosomas, para que al unirse óvulo y espermatozoide se recupere el número completo.
+2. Un **gen** es un fragmento de ADN que contiene la información necesaria para fabricar una proteína, y esa proteína acaba determinando un carácter del organismo.
+3. En el **núcleo** de la célula, formando parte de los **cromosomas**.
+4. De las **mutaciones**: cambios al azar en la secuencia de ADN de un gen que, con el tiempo, han ido generando sus distintas versiones alternativas.
+:::
+
+## El periquito que no debía ser azul
+
+Un criador tiene dos periquitos verdes, sanos y sin ningún antecedente azul en su
+jaula. Los cruza esperando una nidada de crías verdes, como sus padres.
+
+De los seis huevos, cinco crías salen verdes... y una, azul.
+
+El criador jura que no ha habido ningún error: son los mismos dos padres, la
+misma jaula, el mismo cruce. ¿De dónde ha salido el azul si ninguno de los
+padres lo era?
+
+La respuesta no está en la genética de los periquitos en concreto, sino en
+algo mucho más general: cómo se transmiten los caracteres de padres a hijos.
+Eso es lo que vas a aprender en este tema, y al final del apartado 2 sabrás
+explicar exactamente qué le ha pasado a este criador.
+
+## 1. El vocabulario de la herencia
+
+Antes de resolver ningún problema necesitas manejar unas pocas palabras con
+precisión. Si las mezclas, mezclarás también los resultados.
+
+El color de las plumas del periquito depende de un **gen**. Ese gen tiene dos
+versiones posibles, o **alelos**: uno que produce color verde (lo llamaremos
+**G**) y otro que produce color azul (**g**). Cada periquito lleva **dos
+copias** de ese gen, una heredada de cada progenitor.
+
+| Término | Qué significa | En el periquito |
+|---|---|---|
+| **Alelo** | Cada una de las versiones alternativas de un mismo gen | G (verde) o g (azul) |
+| **Genotipo** | La combinación concreta de alelos que lleva un individuo | GG, Gg o gg |
+| **Fenotipo** | Lo que se observa por fuera, el resultado visible | Verde o azul |
+| **Homocigoto** | Lleva los dos alelos iguales | GG o gg |
+| **Heterocigoto** | Lleva los dos alelos distintos | Gg |
+| **Dominante** | El alelo que se manifiesta aunque solo haya una copia | G (verde) |
+| **Recesivo** | El alelo que solo se manifiesta si está en dos copias | g (azul) |
+
+Por convenio, el alelo dominante se escribe con **mayúscula** y el recesivo
+con **minúscula**. No es una regla biológica, es solo una notación cómoda
+para no perderte al escribir un cruce.
+
+::: {.callout-note title="Vocabulario"}
+- **Carácter**: un rasgo observable y hereditario (el color de las plumas, la forma de las semillas).
+- **Cruce**: el apareamiento de dos individuos del que se estudia la descendencia.
+- **F1, F2**: la primera y la segunda generación de descendientes de un cruce inicial.
+:::
+
+Fíjate en un detalle importante: **un genotipo homocigoto recesivo (gg) es el
+único que garantiza el fenotipo recesivo**. Un individuo Gg es verde por
+fuera, exactamente igual que uno GG, aunque por dentro lleve el alelo azul.
+Ese alelo azul, escondido, es justo lo que le pasó al criador del gancho: sus
+dos periquitos verdes no eran GG, sino **Gg**, portadores silenciosos del
+azul.
+
+### Ejemplo resuelto
+
+*Un conejo de pelaje marrón (dominante, alelo M) tiene un hermano de pelaje
+blanco (recesivo, alelo m). Sus padres eran los dos de pelaje marrón.
+Indica el genotipo del hermano blanco y qué se puede deducir del genotipo de
+los padres.*
+
+**Paso 1. El fenotipo blanco solo puede corresponder a un genotipo.** Como el
+blanco es recesivo, solo aparece en homocigosis: el hermano blanco es **mm**.
+
+**Paso 2. ¿De dónde han salido esos dos alelos m?** De uno de cada padre. Si
+un padre no llevara ningún alelo m, el hijo no podría tener genotipo mm.
+
+**Paso 3. Los padres son marrones (fenotipo dominante), así que no pueden ser
+mm.** La única forma de ser marrón y llevar un alelo m es ser heterocigoto:
+los dos padres son **Mm**.
+
+Conclusión: los padres son heterocigotos (Mm) aunque su aspecto sea idéntico
+al de un homocigoto MM. El alelo recesivo viajaba oculto, exactamente como en
+el periquito del gancho.
+
+### Ejemplo a medias
+
+*En una granja de conejillos de Guinea, el pelo rizado (alelo R) domina sobre
+el pelo liso (alelo r). Dos conejillos de pelo rizado tienen una cría de pelo
+liso. Indica el genotipo de la cría y de los padres.*
+
+- La cría tiene pelo liso, el carácter recesivo, así que su genotipo tiene
+  que ser \underline{\phantom{RRoRr}} (dos alelos iguales).
+- Esos dos alelos r proceden de \underline{\phantom{unopadre}} de los padres.
+- Los padres son de pelo rizado (fenotipo dominante), así que no pueden ser
+  homocigotos recesivos. Como cada uno ha aportado un alelo r a la cría, el
+  genotipo de cada padre tiene que ser ___.
+
+### Ejercicios
+
+1. ● En el ejemplo del conejo marrón/blanco, ¿qué fenotipo tendrá siempre un individuo mm?
+2. ● Si M es dominante sobre m, ordena de menor a mayor "cantidad de información visible en el fenotipo" los genotipos MM, Mm y mm.
+3. ●● Un gato puede ser de pelo corto (dominante, C) o largo (recesivo, c). Un gato heterocigoto, ¿de qué color... perdón, de qué longitud de pelo será? Razónalo.
+4. ●● Explica con tus palabras por qué dos progenitores de fenotipo dominante pueden tener un hijo de fenotipo recesivo, y por qué nunca puede ocurrir al revés (dos recesivos no pueden tener un hijo dominante).
+5. ●●● En una población de escarabajos, el color negro (N) domina sobre el rojo (n). Encuentras un escarabajo negro y no sabes si es NN o Nn con solo mirarlo. Propón un cruce que te permita averiguarlo observando la descendencia.
+
+## 2. Las leyes de Mendel y el cruce de un solo carácter
+
+Gregor Mendel fue un monje agustino austríaco que, entre 1856 y 1863,
+cruzó miles de plantas de guisante y **contó** minuciosamente cuántas
+crías salían de cada tipo. Antes de él, nadie había tratado la herencia
+como un problema que se pudiera medir con números.
+
+De sus recuentos dedujo tres reglas que, aplicadas a un solo carácter,
+puedes resumir así:
+
+| Ley | Qué dice |
+|---|---|
+| **1ª — Uniformidad** | Si cruzas dos razas puras (homocigotas) que difieren en un carácter, toda la F1 es idéntica entre sí y muestra el carácter dominante. |
+| **2ª — Segregación** | Los dos alelos de un individuo se separan al formar los gametos: cada gameto lleva solo uno de los dos. |
+| **3ª — Independencia** | Cuando se estudian dos caracteres a la vez, cada uno se transmite sin condicionar al otro (la trabajarás en el apartado 4). |
+
+### 2.1 El cuadro de Punnett, paso a paso
+
+El **cuadro de Punnett** es una tabla que sirve para calcular, de forma
+ordenada, todas las combinaciones posibles de un cruce. El procedimiento
+tiene siempre los mismos cuatro pasos:
+
+1. Escribe el **genotipo** de cada progenitor.
+2. Deduce los **gametos** que puede producir cada uno (recuerda la ley de
+   segregación: cada gameto lleva un solo alelo de cada gen).
+3. Coloca los gametos de un progenitor en las filas y los del otro en las
+   columnas, y rellena la tabla combinándolos.
+4. Cuenta los genotipos resultantes y traduce cada uno a su fenotipo.
+
+### Ejemplo resuelto
+
+*Volvamos al periquito del gancho. El color verde (G) domina sobre el azul
+(g). Dos periquitos verdes, ambos heterocigotos Gg, tienen una nidada.
+¿Qué proporción de crías verdes y azules se espera?*
+
+**Paso 1. Genotipos de los padres**: Gg × Gg.
+
+**Paso 2. Gametos**: cada progenitor Gg forma, en igual proporción, gametos
+G y gametos g.
+
+**Paso 3. Cuadro de Punnett**:
+
+| | **G** | **g** |
+|---|---|---|
+| **G** | GG | Gg |
+| **g** | Gg | gg |
+
+**Paso 4. Recuento y fenotipos**:
+
+| Genotipo | Cantidad | Fenotipo |
+|---|---|---|
+| GG | 1 | Verde |
+| Gg | 2 | Verde |
+| gg | 1 | Azul |
+
+Proporción genotípica: 1 GG : 2 Gg : 1 gg. Proporción fenotípica: **3 verdes
+: 1 azul**.
+
+![El cuadro de Punnett del cruce Gg por Gg, con un periquito de color en cada casilla.](figuras/cuadro-punnett-periquito.svg){#fig-punnett-periquito fig-alt="Un cuadro de Punnett de dos por dos. En la fila y columna de cabecera, los gametos G y g que aporta cada progenitor Gg. Dentro, las cuatro combinaciones: GG, Gg, Gg y gg, cada una con un pequeño periquito de color. Los tres genotipos con al menos una G llevan un periquito verde, porque el verde es dominante; el genotipo gg lleva un periquito azul. Debajo, una barra horizontal dividida en cuatro partes iguales, tres verdes y una azul, resume visualmente la proporción fenotípica tres a uno."}
+
+Esto explica el gancho: los dos periquitos verdes del criador eran
+heterocigotos Gg sin que se notara por fuera. Al cruzarlos, la probabilidad
+de que una cría concreta salga azul es de 1 entre 4, así que una cría azul
+entre seis no es ninguna anomalía: es justo lo que predice la genética.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que "3 verdes : 1 azul" significa que, de cada cuatro crías exactas,
+tres serán verdes y una azul, sin excepción.
+
+Es una **proporción esperada**, no una garantía por camada. Cada cría es un
+suceso independiente con una probabilidad de ¼ de salir azul. Con pocas
+crías (4, 6, 10) es normal desviarse bastante de 3:1; con cientos de crías,
+la proporción real se acerca mucho a la teórica. Volverás sobre esta idea en
+el apartado 5.
+:::
+
+### Ejemplo a medias
+
+*En una raza de gallinas, las plumas negras (N) dominan sobre las blancas
+(n). Se cruzan dos gallinas heterocigotas Nn. Completa el cuadro de Punnett y
+la proporción final.*
+
+| | **N** | **n** |
+|---|---|---|
+| **N** | NN | ___ |
+| **n** | ___ | nn |
+
+Genotipos obtenidos: \underline{\phantom{1NN2Nn1nn}} NN : \underline{\phantom{2}} Nn : \underline{\phantom{1}} nn.
+
+Proporción fenotípica final: ___ negras : ___ blancas.
+
+### Ejercicios
+
+1. ● En un cruce Gg × Gg, ¿cuántos gametos distintos puede producir cada progenitor?
+2. ● ¿Qué proporción fenotípica se obtiene siempre al cruzar dos heterocigotos para un carácter con dominancia completa?
+3. ●● Se cruza una planta de guisante de semilla lisa (dominante, L) homocigota con otra de semilla rugosa (recesiva, l). Dibuja el cuadro de Punnett de la F1 y di qué proporción de plantas de semilla rugosa aparece.
+4. ●● Esa F1 del ejercicio anterior se deja que se autofecunde (se cruza consigo misma). Calcula la proporción fenotípica de la F2.
+5. ●●● En una tienda de mascotas te dicen que un pez naranja (dominante, sobre el blanco recesivo) es "seguro" homocigoto porque sus padres eran los dos naranjas. Explica por qué esa afirmación no está garantizada y qué cruce harías para comprobarlo.
+
+## 3. El problema al revés: el cruce prueba
+
+Hasta ahora conocías el genotipo de los padres y calculabas la descendencia.
+Muchos problemas reales van al revés: **conoces la descendencia y tienes que
+deducir el genotipo de los padres**. Es el mismo razonamiento del ejemplo
+resuelto del apartado 1, pero ahora con un cuadro de Punnett completo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: recuerda que el único genotipo que "delata" con seguridad su
+fenotipo es el homocigoto recesivo. Esa idea es la clave de todo este
+apartado.
+:::
+
+### 3.1 La estrategia: empezar por lo recesivo
+
+Cuando no conoces el genotipo de los padres, sigue este orden:
+
+1. Localiza en el problema algún individuo de **fenotipo recesivo**: su
+   genotipo es siempre el doble homocigoto recesivo, sin ambigüedad.
+2. Usa esa certeza para deducir hacia atrás: si un progenitor no era
+   recesivo pero tuvo un hijo recesivo, ese progenitor **tiene que** llevar
+   el alelo recesivo, aunque no se le note.
+3. Completa el cuadro de Punnett con los genotipos ya deducidos y comprueba
+   que las proporciones encajan con los datos del enunciado.
+
+### Ejemplo resuelto
+
+*En los labradores, el pelaje negro (B) domina sobre el chocolate (b). Un
+criador cruza dos labradores negros y obtiene una camada de 6 cachorros: 4
+negros y 2 chocolate. ¿Cuál es el genotipo de los dos padres?*
+
+**Paso 1. Busca el fenotipo recesivo en la descendencia.** Hay cachorros
+chocolate, así que su genotipo es **bb**, sin duda posible.
+
+**Paso 2. ¿De dónde salen esos dos alelos b?** De un alelo b de cada
+progenitor. Como los dos padres son negros (fenotipo dominante) pero han
+aportado un alelo b, ninguno puede ser homocigoto BB: **los dos padres son
+Bb**.
+
+**Paso 3. Comprueba con el cuadro de Punnett.**
+
+| | **B** | **b** |
+|---|---|---|
+| **B** | BB | Bb |
+| **b** | Bb | bb |
+
+La proporción esperada es 3 negros : 1 chocolate. Con 6 cachorros, lo
+esperado serían unos 4,5 negros y 1,5 chocolate: el resultado real (4 y 2)
+es una desviación pequeña, perfectamente compatible con el azar de una
+camada corta.
+
+**Conclusión: ambos padres son heterocigotos Bb.**
+
+### Ejemplo a medias
+
+*Dos plantas de tomate de fruto rojo (dominante, R) tienen una descendencia
+de 30 plantas: 22 de fruto rojo y 8 de fruto amarillo. Deduce el genotipo de
+los dos progenitores.*
+
+- Hay plantas de fruto amarillo, el fenotipo recesivo, así que su genotipo
+  es \underline{\phantom{rr}}.
+- Esos dos alelos r proceden de ___ de los progenitores.
+- Como los dos progenitores son de fruto rojo pero han aportado un alelo
+  recesivo, el genotipo de cada uno tiene que ser ___.
+- La proporción esperada para ese cruce es 3 : 1. Con 30 plantas, lo
+  esperado serían unas ___ rojas y unas ___ amarillas, un resultado cercano
+  al obtenido (22 y 8).
+
+### Ejercicios
+
+1. ● Si en una descendencia aparece un individuo de fenotipo recesivo, ¿qué sabes con seguridad de su genotipo?
+2. ● ¿Puede un individuo homocigoto recesivo tener un hijo de fenotipo dominante si su pareja es también homocigota recesiva? Razónalo.
+3. ●● Un criador de conejos cruza dos conejos de pelo marrón (dominante, M) y obtiene 5 crías marrones y 1 blanca (recesiva). Deduce el genotipo de los padres.
+4. ●● Un agricultor tiene dos plantas de guisante de flor púrpura (dominante) y, al cruzarlas, toda la descendencia (40 plantas) sale púrpura, sin ninguna blanca. ¿Puedes asegurar que las dos plantas son homocigotas? ¿Qué otra explicación es posible?
+5. ●●● Diseña un cruce (indicando genotipos y el resultado esperado) que te permita distinguir, con una sola camada, si un perro negro es BB o Bb, sin necesidad de esperar a que tenga descendencia con otro perro negro.
+
+## 4. Dos caracteres a la vez: el cruce dihíbrido
+
+Hasta aquí has trabajado con un solo carácter (herencia **monohíbrida**).
+Ahora vas a estudiar dos caracteres a la vez, cada uno controlado por un gen
+distinto y situado en un cromosoma diferente. Es la **3ª ley de Mendel**: los
+dos caracteres se heredan de forma independiente el uno del otro.
+
+En el tomate, el color del fruto puede ser rojo (dominante, R) o amarillo
+(recesivo, r), y la forma puede ser redonda (dominante, S) o de pera
+(recesiva, s). Son dos genes distintos: uno no influye en el otro.
+
+### 4.1 Formar los gametos de un doble heterocigoto
+
+Un individuo doble heterocigoto tiene el genotipo **RrSs**. Según la ley de
+segregación, sus alelos R/r se separan, y también lo hacen sus alelos S/s.
+Como los dos genes son independientes, cada gameto combina **un alelo de
+cada gen**, y hay cuatro combinaciones igual de probables:
+
+$$RS \quad Rs \quad rS \quad rs$$
+
+Ese es el paso que más se olvida: no son solo "R o r" y "S o s" por
+separado, son las **cuatro combinaciones** juntas, porque cada gameto solo
+puede llevar una copia de cada gen.
+
+### Ejemplo resuelto
+
+*Se cruzan dos tomateras dobles heterocigotas RrSs (fruto rojo y redondo).
+Calcula la proporción fenotípica de la descendencia.*
+
+**Paso 1. Gametos de cada progenitor**: RS, Rs, rS, rs (los cuatro en igual
+proporción).
+
+**Paso 2. Cuadro de Punnett de 4×4.**
+
+| | **RS** | **Rs** | **rS** | **rs** |
+|---|---|---|---|---|
+| **RS** | RRSS | RRSs | RrSS | RrSs |
+| **Rs** | RRSs | RRss | RrSs | Rrss |
+| **rS** | RrSS | RrSs | rrSS | rrSs |
+| **rs** | RrSs | Rrss | rrSs | rrss |
+
+**Paso 3. Clasifica las 16 combinaciones por fenotipo**, sabiendo que basta
+con un alelo dominante de cada gen para que se manifieste:
+
+| Fenotipo | Combinaciones | Cantidad |
+|---|---|---|
+| Rojo y redondo (R\_S\_) | 9 de las 16 | 9 |
+| Rojo y de pera (R\_ss) | 3 de las 16 | 3 |
+| Amarillo y redondo (rrS\_) | 3 de las 16 | 3 |
+| Amarillo y de pera (rrss) | 1 de las 16 | 1 |
+
+**Proporción fenotípica: 9 : 3 : 3 : 1.** Es la firma característica de
+cualquier cruce dihíbrido entre dos dobles heterocigotos, y conviene que la
+memorices tal como memorizaste el 3:1 del monohíbrido.
+
+### Ejemplo a medias
+
+*En una raza de conejos, el pelo puede ser largo (dominante, L) o corto
+(recesivo, l), y de color gris (dominante, G) o blanco (recesivo, g). Se
+cruzan dos conejos dobles heterocigotos LlGg. Completa el cuadro con los
+gametos que faltan y la proporción final.*
+
+Gametos de cada progenitor: LG, ___, lG, ___.
+
+| Fenotipo | Cantidad sobre 16 |
+|---|---|
+| Largo y gris | ___ |
+| Largo y blanco | ___ |
+| Corto y gris | ___ |
+| Corto y blanco | 1 |
+
+Proporción fenotípica: ___ : ___ : ___ : ___.
+
+### Ejercicios
+
+1. ● ¿Cuántos gametos distintos forma un individuo doble heterocigoto para dos genes independientes?
+2. ● Escribe de memoria la proporción fenotípica típica de un cruce dihíbrido entre dos dobles heterocigotos.
+3. ●● De las 16 combinaciones del cuadro de Punnett del ejemplo resuelto, ¿cuántas son dobles homocigotas? Escríbelas.
+4. ●● En una planta de guisante, semilla lisa (L) domina sobre rugosa (l) y semilla amarilla (A) domina sobre verde (a). Se cruza una planta LlAa con otra LlAa. ¿Qué fracción de la descendencia se espera de semilla rugosa y verde?
+5. ●●● En perros, pelo rizado (dominante, R) y pelo negro (dominante, N) son dos caracteres independientes. Un criador cruza dos perros RrNn y solo le interesan los cachorros de pelo liso (recesivo) sea cual sea su color. ¿Qué proporción de la camada cumplirá esa condición? Explica cómo has llegado a esa fracción sin dibujar las 16 casillas.
+
+## 5. ¿Encajan los datos con la teoría?
+
+Ya sabes predecir proporciones (apartados 2 y 4) y deducir genotipos a partir
+de datos (apartado 3). Falta un último paso, el más parecido al trabajo real
+de un genetista: cuando tienes datos de una descendencia real, ¿cómo sabes
+si respaldan o no la hipótesis de partida?
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: recuerda el error frecuente sobre el 3:1. Una proporción
+mendeliana es un promedio esperado a largo plazo, no un resultado exacto en
+cada camada o cada cosecha. Ese matiz es la base de todo este apartado.
+:::
+
+### 5.1 El procedimiento para contrastar una hipótesis genética
+
+1. Plantea la **hipótesis**: ¿qué tipo de herencia crees que sigue el
+   carácter (dominancia completa, uno o dos genes) y qué proporción predice?
+2. Calcula la proporción **esperada** aplicando esa hipótesis al número
+   total de individuos observados.
+3. Compara la proporción esperada con la **observada**.
+4. Si se parecen razonablemente, la hipótesis queda respaldada por los
+   datos. Si la diferencia es muy grande, hay que revisar la hipótesis (o
+   sospechar que la muestra es demasiado pequeña para decidir).
+
+Con el nivel de 4º ESO no vas a calcular un test estadístico formal; basta
+con expresar el porcentaje observado y compararlo con el esperado.
+
+### Ejemplo resuelto
+
+*Un botánico cruza dos plantas heterocigotas para el color de la flor
+(dominancia completa: R rojo, r blanco) y anota 120 plantas de flor roja y
+40 de flor blanca en la F2, sobre un total de 160. ¿Respaldan estos datos la
+hipótesis de un solo gen con dominancia completa?*
+
+**Paso 1. Hipótesis**: un solo gen, dominancia completa. La F2 de un cruce
+Rr × Rr predice una proporción **3:1**.
+
+**Paso 2. Proporción esperada sobre 160 plantas**: de cada 4 partes, 3 son
+rojas y 1 blanca. $160 \div 4 = 40$, así que se esperan $3 \times 40 = 120$
+rojas y $1 \times 40 = 40$ blancas.
+
+**Paso 3. Comparación**: observadas 120 rojas y 40 blancas; esperadas 120
+rojas y 40 blancas. Coinciden exactamente.
+
+**Conclusión**: los datos respaldan con mucha fuerza la hipótesis de un solo
+gen con dominancia completa y proporción 3:1.
+
+### Ejemplo a medias
+
+*Un apicultor cruza dos abejas heterocigotas para el color del abdomen
+(dominancia completa: N negro, n amarillo) y de 200 crías obtiene 142
+negras y 58 amarillas. ¿Respaldan los datos la hipótesis de un solo gen con
+dominancia completa?*
+
+- Hipótesis: un solo gen, dominancia completa. Proporción esperada en la F2:
+  \underline{\phantom{3:1}}.
+- Sobre 200 crías, $200 \div 4 = $ ___, así que se esperan ___ negras y
+  ___ amarillas.
+- Comparando con lo observado (142 y 58), la diferencia es de ___ crías en
+  cada grupo, una desviación ___ (pequeña / muy grande) sobre el total.
+- Conclusión: los datos ___ (respaldan / no respaldan) la hipótesis de
+  partida.
+
+### Ejercicios
+
+1. ● Si esperas una proporción 3:1 sobre 80 descendientes, ¿cuántos se esperan de cada tipo?
+2. ● Si esperas una proporción 9:3:3:1 sobre 320 descendientes, ¿cuántos se esperan de cada uno de los cuatro grupos?
+3. ●● Un ganadero cruza dos ovejas heterocigotas para el color de la lana (dominancia completa) y obtiene, sobre 60 corderos, 30 de un color y 30 del otro. Compara este resultado con la hipótesis de un solo gen con dominancia completa y explica si la respalda o no.
+4. ●● En una clase de 4º ESO, 27 alumnos y alumnas pueden enrollar la lengua en forma de U (carácter dominante) y 9 no pueden. Comprueba si esta proporción encaja con la hipótesis de que se trata de un carácter controlado por un solo gen con dominancia completa, considerando que la clase entera actúa como una "descendencia" de genotipos variados.
+5. ●●● Un investigador cruza dos plantas dobles heterocigotas y obtiene, sobre 640 semillas, estos resultados: 342 de tipo A, 121 de tipo B, 118 de tipo C y 59 de tipo D. Comprueba si esta distribución se aproxima a la proporción 9:3:3:1 esperada en un cruce dihíbrido, calculando los valores esperados y comparándolos.
+
+## Resumen visual
+
+**El vocabulario básico**
+
+| Alelo | Genotipo | Fenotipo | Homocigoto | Heterocigoto |
+|---|---|---|---|---|
+| Versión de un gen | Combinación de alelos | Lo que se observa | Dos alelos iguales | Dos alelos distintos |
+
+**Las proporciones que debes reconocer de memoria**
+
+| Tipo de cruce | Progenitores | Proporción fenotípica en la F2 |
+|---|---|---|
+| Monohíbrido | Rr × Rr | **3 : 1** |
+| Dihíbrido | RrSs × RrSs | **9 : 3 : 3 : 1** |
+
+**El procedimiento general para cualquier problema de herencia**
+
+1. Anota el genotipo de los progenitores (o dedúcelo del fenotipo de la descendencia si empiezas por ahí).
+2. Calcula los gametos posibles de cada uno.
+3. Construye el cuadro de Punnett.
+4. Cuenta genotipos, tradúcelos a fenotipos y expresa la proporción.
+5. Si tienes datos reales, compara la proporción observada con la esperada.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El genotipo son los alelos que se llevan; el fenotipo, lo que se ve por fuera; un heterocigoto puede ocultar un alelo recesivo.
+2. En un cruce monohíbrido entre dos heterocigotos, la F2 sale en proporción 3 dominante : 1 recesivo.
+3. Si aparece un individuo recesivo en la descendencia, su genotipo es seguro; a partir de ahí se deduce el de sus padres.
+4. En un cruce dihíbrido entre dos dobles heterocigotos, la F2 sale en proporción 9:3:3:1, porque cada gen se hereda con independencia del otro.
+5. Una proporción mendeliana es un promedio esperado: hay que comparar los datos reales con el valor esperado, no exigir que coincidan al milímetro.
+:::
+
+## Autoevaluación
+
+1. Define con tus palabras genotipo, fenotipo, alelo, homocigoto y heterocigoto.
+2. ¿Por qué un individuo heterocigoto puede tener un fenotipo idéntico al de un homocigoto dominante?
+3. Explica los cuatro pasos para construir un cuadro de Punnett de un cruce monohíbrido.
+4. Se cruzan dos plantas Aa × Aa (A domina sobre a). Calcula la proporción genotípica y fenotípica de la descendencia.
+5. Un perro de pelo negro (dominante) tiene un hermano de pelo marrón (recesivo), y sus padres eran los dos negros. Deduce el genotipo de los dos padres, del hermano negro (si es posible con certeza) y del hermano marrón.
+6. **Verdadero o falso, justificando:** «Si cruzas dos heterocigotos y obtienes exactamente 5 descendientes, 3 tienen que ser dominantes y 2 recesivos».
+7. Explica qué significa que dos genes se hereden "de forma independiente" y cómo afecta eso al número de tipos de gametos de un doble heterocigoto.
+8. Se cruzan dos plantas RrSs × RrSs. ¿Qué proporción de la descendencia será doble recesiva (rrss)?
+9. **Encuentra el error.** Un alumno escribe: «Si mis dos periquitos son verdes, sus crías tienen que ser todas verdes, porque el verde es dominante». Señala el fallo.
+10. Un ganadero cruza dos vacas heterocigotas para un carácter con dominancia completa y obtiene, sobre 100 terneros, 71 de fenotipo dominante y 29 de fenotipo recesivo. ¿Respaldan estos datos la hipótesis de un solo gen con dominancia completa? Razónalo con números.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Genotipo**: la combinación de alelos que lleva un individuo. **Fenotipo**: el carácter observable resultante. **Alelo**: cada versión alternativa de un gen. **Homocigoto**: lleva los dos alelos iguales. **Heterocigoto**: lleva los dos alelos distintos.
+
+2. Porque el alelo dominante se manifiesta con una sola copia. Un heterocigoto (Aa) y un homocigoto dominante (AA) muestran el mismo fenotipo, aunque por dentro lleven genotipos distintos: el heterocigoto oculta el alelo recesivo.
+
+3. 1) Escribir el genotipo de cada progenitor. 2) Deducir los gametos que puede formar cada uno. 3) Colocar los gametos de un progenitor en filas y los del otro en columnas, y combinarlos en la tabla. 4) Contar los genotipos resultantes y traducirlos a fenotipos.
+
+4. Genotipos: 1 AA : 2 Aa : 1 aa. Fenotipos: 3 dominante : 1 recesivo.
+
+5. El hermano marrón es de fenotipo recesivo, así que su genotipo es seguro: **bb** (usando b para marrón recesivo). Esos dos alelos b proceden de un alelo de cada padre; como los dos padres son negros (dominante) pero portan un alelo b, ambos son **Bb**. El hermano negro puede ser BB o Bb: con los datos del problema **no se puede saber con certeza** cuál de los dos es.
+
+6. **Falso.** La proporción 3:1 es un valor esperado a largo plazo (con muchos descendientes), no un resultado obligatorio en una muestra pequeña. Con solo 5 descendientes es perfectamente posible obtener 4 y 1, o incluso 5 y 0, por azar.
+
+7. Que la herencia de un gen no condiciona la del otro: al formar los gametos, el alelo que le toque a un gen no influye en cuál le toca al otro. Por eso un doble heterocigoto AaBb no forma solo dos tipos de gametos, sino **cuatro**: AB, Ab, aB y ab, combinando libremente los dos genes.
+
+8. La proporción rrss corresponde a 1 de las 16 combinaciones del cuadro de Punnett dihíbrido, es decir, **1/16** de la descendencia.
+
+9. El fallo es no distinguir genotipo de fenotipo: que los dos periquitos sean verdes por fuera no significa que sean homocigotos GG. Si alguno es heterocigoto Gg, puede aparecer descendencia azul, como ocurrió en el gancho inicial del tema.
+
+10. Hipótesis: un solo gen con dominancia completa, proporción esperada 3:1. Sobre 100 terneros, $100 \div 4 = 25$, así que se esperan $3 \times 25 = 75$ dominantes y $25$ recesivos. Los datos observados (71 y 29) están cerca de los esperados (75 y 25): la diferencia es pequeña sobre el total, así que **los datos respaldan razonablemente la hipótesis**.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Diferenciar genotipo, fenotipo, alelo, homocigoto y heterocigoto | | | |
+| Predecir la descendencia de un cruce monohíbrido | | | |
+| Deducir el genotipo de los padres a partir de la descendencia | | | |
+| Calcular las proporciones de un cruce dihíbrido | | | |
+| Contrastar datos observados con la proporción esperada | | | |
+:::
+
+## Para ampliar
+
+- **ED@D — «La herencia genética», Biología y Geología 4º ESO** (Ministerio de Educación y CIDEAD) — La quincena original en la que se basa la secuencia de este tema, con más ejercicios de mendelismo y problemas resueltos. Licencia CC BY-NC-SA 3.0 España. <http://recursostic.educacion.es/secundaria/edad/>
+- **Wikipedia — «Leyes de Mendel»** — Resumen enciclopédico con el contexto histórico de los experimentos de Mendel con guisantes. Licencia CC BY-SA. <https://es.wikipedia.org/wiki/Leyes_de_Mendel>

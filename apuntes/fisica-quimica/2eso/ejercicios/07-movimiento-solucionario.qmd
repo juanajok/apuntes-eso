@@ -1,0 +1,74 @@
+---
+title: "Solucionario — El movimiento"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/07-movimiento-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El movimiento es relativo
+
+1. Necesitamos definir un **sistema de referencia**, el cuerpo o punto respecto al cual vamos a describir el movimiento, porque no existe el "moverse" o "estar quieto" sin decir respecto a qué.
+
+2. Respecto al **propio ascensor** (o al edificio), estás quieto. Respecto al **centro de la Tierra**, te mueves, porque la Tierra gira sobre sí misma y también se traslada alrededor del Sol.
+
+3. Un ciclista ve al otro **quieto a su lado**, porque los dos avanzan a la misma velocidad y no cambia la posición de uno respecto al otro. La persona sentada en el banco, en cambio, ve a los **dos moverse** a 25 km/h, porque respecto a ella sí cambian de posición.
+
+4. Respecto al barco, la pelota **cae en línea recta hacia abajo**, porque el punto desde el que se suelta se mueve con el barco a la misma velocidad. Respecto a alguien en el muelle, la pelota **cae y a la vez avanza** en la dirección del barco, así que dibuja una trayectoria curva, igual que ocurre con la moneda soltada en el autobús del apunte.
+
+5. No tiene razón del todo, pero su frase tiene sentido si se entiende bien: las nubes no se mueven de verdad hacia atrás respecto al suelo, pero **respecto al avión** sí parece que retroceden, porque es el avión el que avanza hacia ellas. Todo depende de qué sistema de referencia se elija.
+
+## Soluciones — 2. Trayectoria y distancia recorrida
+
+6. Es un movimiento **circular**, porque su trayectoria es una circunferencia.
+
+7. La caída libre en línea recta es un movimiento **rectilíneo**. La moto en la curva tiene un movimiento **curvilíneo**, porque su trayectoria no es ni una recta ni una circunferencia completa.
+
+8. La distancia recorrida en el trayecto completo es $5 + 5 = 10$ km, porque cuentan los dos tramos, ida y vuelta. El desplazamiento es **0 km**, porque el punto de llegada coincide con el de salida.
+
+9. Sí pueden coincidir, siempre que el recorrido curvo no tenga ningún cambio de sentido ni vuelta atrás real en la separación entre el punto de salida y el de llegada; en concreto, si la trayectoria es una única curva que no se repite ni retrocede y se mide solo el segmento recto entre inicio y fin, distancia recorrida y desplazamiento pueden acercarse mucho, aunque en general una curva siempre añade recorrido de más comparado con la línea recta entre los dos puntos.
+
+## Soluciones — 3. La velocidad
+
+10. $v = 60 : 3 = 20$ km/h.
+
+11. $54 : 3{,}6 = 15$ m/s.
+
+12. Cinco minutos son $5 \cdot 60 = 300$ s. La distancia es $e = v \cdot t = 0{,}02 \cdot 300 = 6$ m.
+
+13. $t = e : v = 680 : 340 = 2$ s.
+
+14. Se podría medir la longitud de la rampa con una cinta métrica y el tiempo que tarda la pelota en recorrerla con un cronómetro, soltándola siempre desde el mismo punto sin darle impulso. Repitiendo la medida varias veces y calculando el promedio de los tiempos, la velocidad media se obtendría dividiendo la longitud de la rampa entre ese tiempo promedio, aplicando $v = e / t$.
+
+## Soluciones — 4. El movimiento rectilíneo y uniforme
+
+15. Que la trayectoria sea una **línea recta** y que la velocidad sea **constante**, sin cambiar en todo el trayecto.
+
+16. Sí es un MRU, porque avanza siempre la misma distancia en cada segundo (trayectoria recta y velocidad constante). Su velocidad es $v = 8$ m/s.
+
+17. No es un MRU, porque aunque la trayectoria pueda ser recta, la velocidad no es constante: va aumentando desde cero hasta la velocidad de crucero, así que falta la segunda condición.
+
+18. No es un MRU. Aunque la velocidad (el módulo) se mantenga constante, la trayectoria de la noria es una **circunferencia**, no una línea recta, y el MRU exige las dos condiciones a la vez.
+
+## Soluciones — 5. Las dos gráficas
+
+19. Representa la **velocidad**, en m/s.
+
+20. Indica que el cuerpo se mueve con **velocidad constante**, es decir, que está realizando un movimiento uniforme; no significa que esté parado, eso ocurre cuando el tramo horizontal aparece en la gráfica espacio-tiempo.
+
+21. Es una recta que sube desde el origen, cada vez más alta cuanto mayor es el tiempo. La distancia a los 8 s es $e = v \cdot t = 6 \cdot 8 = 48$ m, así que la recta llega hasta el punto (8 s, 48 m).
+
+22. Es una **recta horizontal**, a la altura de 6 m/s, porque la velocidad no cambia en ningún momento del movimiento.
+
+23. En el primer tramo (0 a 10 s) la gráfica sube desde 0 hasta 40 m, con una velocidad de $40 : 10 = 4$ m/s. En el segundo tramo (10 a 18 s) la línea es **horizontal** en 40 m, porque el ciclista está parado. En el tercer tramo (18 a 28 s) vuelve a subir, desde 40 hasta 60 m, con una velocidad de $20 : 10 = 2$ m/s. El ciclista iba más rápido en el **primer tramo**, porque su velocidad (4 m/s) es mayor que en el tercero (2 m/s).
+
+## Soluciones — Reto final
+
+24. $v = 180 : 2 = 90$ km/h. En m/s: $90 : 3{,}6 = 25$ m/s.
+
+25. El corredor iba más rápido al principio (más pendiente), pero después **se ha parado**, porque su línea se vuelve horizontal y su distancia deja de aumentar. El ciclista, en cambio, ha mantenido la **misma velocidad constante** durante todo el recorrido, ya que la inclinación de su recta no cambia, y por eso acaba alcanzando y superando al corredor con el tiempo.
+
+26. La velocidad media es $v = 90 : 1{,}5 = 60$ km/h. En m/s: $60 : 3{,}6 = 16{,}67$ m/s.

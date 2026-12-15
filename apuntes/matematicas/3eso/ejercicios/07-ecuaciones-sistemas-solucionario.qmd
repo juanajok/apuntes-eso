@@ -1,0 +1,120 @@
+---
+title: "Solucionario — Ecuaciones y sistemas"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/07-ecuaciones-sistemas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ecuaciones de grado superior a dos
+
+1. $x^3-16x=x(x^2-16)=0$, así que $x=0$, $x=4$ o $x=-4$.
+
+2. Con $t=x^2$: $t^2-29t+100=0 \Rightarrow t=\dfrac{29\pm\sqrt{841-400}}{2}=
+   \dfrac{29\pm21}{2} \Rightarrow t=25$ o $t=4$. Deshaciendo el cambio:
+   $t=25\Rightarrow x=\pm5$; $t=4\Rightarrow x=\pm2$. Cuatro soluciones:
+   $x=5,-5,2,-2$.
+
+3. $x^3-3x^2-x+3=(x-1)(x-3)(x+1)=0 \Rightarrow x=1$, $x=3$ o $x=-1$.
+
+4. Con $t=x^2$: $t^2-6t-27=0 \Rightarrow t=\dfrac{6\pm\sqrt{36+108}}{2}=
+   \dfrac{6\pm12}{2} \Rightarrow t=9$ o $t=-3$. Como $t=x^2$ nunca puede ser
+   negativo, el valor $t=-3$ no da ninguna solución real; solo $t=9$ es
+   válido, y de ahí $x=\pm3$. Por eso la ecuación se queda en dos
+   soluciones reales, $x=3$ y $x=-3$, en vez de cuatro.
+
+5. Los divisores de $-24$ incluyen $4$: $4^3+4^2-14\cdot4-24=64+16-56-24=0$,
+   así que $x=4$ es raíz. Dividiendo por Ruffini entre $(x-4)$ se obtiene el
+   cociente $x^2+5x+6=(x+2)(x+3)$. Soluciones: $x=4$, $x=-2$ y $x=-3$.
+
+## Soluciones — 2. Suma y producto de las raíces
+
+1. Suma $=11$, producto $=24$.
+
+2. $x_1+x_2=6+8=14=-\dfrac{-14}{1}$ ✓; $x_1\cdot x_2=6\cdot8=48=\dfrac{48}{1}$
+   ✓.
+
+3. Suma $=5+(-4)=1$; producto $=5\cdot(-4)=-20$; ecuación:
+   $x^2-x-20=0$.
+
+4. Suma $=-3+7=4$, así que $b=-4$; producto $=-3\cdot7=-21$, así que
+   $c=-21$.
+
+5. Buscando dos números que sumen 3 y multipliquen $-40$: son $8$ y $-5$
+   ($8+(-5)=3$, $8\cdot(-5)=-40$). Sustituyendo: $8^2-3\cdot8-40=64-24-40=0$
+   ✓; $(-5)^2-3\cdot(-5)-40=25+15-40=0$ ✓.
+
+## Soluciones — 3. Sistemas con una ecuación de segundo grado
+
+1. Sustituyendo $y=x+3$: $x^2+(x+3)^2=17 \Rightarrow 2x^2+6x-8=0
+   \Rightarrow x^2+3x-4=0 \Rightarrow x=1$ o $x=-4$. Soluciones: $(1,4)$ y
+   $(-4,-1)$.
+
+2. Sustituyendo $y=3x$: $x^2+3x=28 \Rightarrow x^2+3x-28=0 \Rightarrow x=4$
+   o $x=-7$. Soluciones: $(4,12)$ y $(-7,-21)$.
+
+3. Los dos números buscados cumplen $t^2-9t+20=0 \Rightarrow t=5$ o $t=4$.
+   Soluciones: $(5,4)$ y $(4,5)$.
+
+4. Sustituyendo $y=x^2$ en la segunda ecuación (despejada de $x^2-y=0$):
+   $x^2=3x+4 \Rightarrow x^2-3x-4=0 \Rightarrow x=4$ o $x=-1$. Soluciones:
+   $(4,16)$ y $(-1,1)$.
+
+5. Con $(5,4)$: $5+4=9$ ✓, $5\cdot4=20$ ✓. Con $(4,5)$: $4+5=9$ ✓,
+   $4\cdot5=20$ ✓. Las dos soluciones cumplen efectivamente el sistema
+   completo.
+
+## Soluciones — 4. Clasificación de sistemas lineales
+
+1. $\dfrac{2}{4}=\dfrac{5}{10}=0{,}5$, pero $\dfrac{8}{11}\approx0{,}73\neq
+   0{,}5$: **incompatible**.
+
+2. Las tres razones coinciden, $\dfrac{3}{6}=\dfrac{4}{8}=\dfrac{6}{12}=
+   0{,}5$: se trata, por tanto, de un sistema **compatible indeterminado**.
+
+3. $\dfrac{1}{1}=1$ y $\dfrac{4}{-4}=-1$, distintos: en efecto, compatible
+   determinado. Sumando las dos ecuaciones: $2x=10 \Rightarrow x=5$;
+   sustituyendo, $5+4y=13 \Rightarrow y=2$.
+
+4. $\dfrac{3}{6}=0{,}5$; para que el sistema sea compatible indeterminado
+   hace falta que también $\dfrac{2}{k}=0{,}5$, de donde $k=4$. Comprobación
+   con las constantes: $\dfrac{7}{14}=0{,}5$, coincide.
+
+5. $\dfrac{5}{10}=0{,}5$ y $\dfrac{-1}{-2}=0{,}5$, iguales; pero
+   $\dfrac{3}{9}\approx0{,}33\neq0{,}5$: **incompatible**.
+
+## Reto final
+
+1. Probando los divisores de 20, con $x=5$: $125-125-20+20=0$, raíz.
+   Dividiendo por Ruffini entre $(x-5)$ se obtiene el cociente $x^2-4$.
+   Sus raíces son $x=2$ y $x=-2$, así que las tres soluciones de la
+   ecuación completa son $x=5,\ 2,\ -2$. Comprobación con suma y producto
+   del factor de segundo grado $x^2-4=x^2+0x-4$: suma $=2+(-2)=0=-\dfrac{0}
+   {1}$ ✓; producto $=2\cdot(-2)=-4=\dfrac{-4}{1}$ ✓.
+
+2. Suma $=13$, producto $=40$, sin necesidad de resolver la ecuación.
+   Comprobando en el sistema: $x+y=13$ y $xy=40$ se cumplen exactamente con
+   esos mismos dos números como $x$ e $y$ (en cualquiera de los dos
+   órdenes), porque son justo la suma y el producto que definen la
+   ecuación de partida.
+
+3. Sustituyendo $y=x-6$: $x^2+(x-6)^2=26 \Rightarrow 2x^2-12x+36=26
+   \Rightarrow 2x^2-12x+10=0 \Rightarrow x^2-6x+5=0 \Rightarrow x=5$ o
+   $x=1$. Soluciones: $(5,-1)$ y $(1,-5)$. Para el sistema lineal, la
+   segunda ecuación, $2x+2y=2k$, es exactamente el doble de la primera,
+   $x+y=k$, término a término: por mucho que cambie $k$, ambas ecuaciones
+   siguen representando la misma recta, así que el sistema tiene siempre
+   infinitas soluciones, sea cual sea el valor de $k$.
+
+4. Con $t=x^2$: $t^2-25t+144=0 \Rightarrow t=\dfrac{25\pm\sqrt{625-576}}{2}
+   =\dfrac{25\pm7}{2} \Rightarrow t=16$ o $t=9$. Deshaciendo el cambio:
+   $x=\pm4$ y $x=\pm3$. Por otro lado, $\dfrac{4}{8}=\dfrac{3}{6}=0{,}5$ y
+   $\dfrac{12}{20}=0{,}6\neq0{,}5$: el sistema lineal es **incompatible**.
+
+5. Suma $=-6+5=-1$; producto $=-6\cdot5=-30$; ecuación: $x^2+x-30=0$.
+   Clasificando el sistema lineal: $\dfrac{1}{2}=0{,}5$ en ambos
+   coeficientes, pero $\dfrac{-1}{-3}\approx0{,}33\neq0{,}5$:
+   **incompatible**.

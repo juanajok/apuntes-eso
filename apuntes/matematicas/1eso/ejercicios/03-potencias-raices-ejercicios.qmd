@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — Potencias y raíces"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/03-potencias-raices.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/03-potencias-raices-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`03-potencias-raices-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Qué es una potencia
+
+1. ● Identifica base y exponente en $8^3$.
+2. ● Escribe como potencia: $4 \cdot 4 \cdot 4 \cdot 4 \cdot 4 \cdot 4$.
+3. ● Calcula: $6^3$, $4^4$, $10^4$.
+4. ●● Calcula y compara: $3^2$ y $2^3$. ¿Da igual intercambiar base y exponente?
+5. ●●● Un cultivo de bacterias parte de 1 bacteria y se duplica cada hora. Expresa como potencia, y calcula, cuántas bacterias hay al cabo de 8 horas.
+
+## 2. Las potencias de 10
+
+6. ● ¿Cuántos ceros tiene $10^7$?
+7. ●● Escribe 4 800 como suma de potencias de diez.
+8. ●● Calcula $9 \cdot 10^3$.
+9. ●●● ¿Por qué multiplicar por 1 000 equivale a añadir tres ceros al número? Apóyate en las potencias de diez para explicarlo.
+
+## 3. Las propiedades, descubiertas
+
+10. ● Simplifica: $3^4 \cdot 3^2$.
+11. ● Simplifica: $6^9 : 6^5$ y calcula el resultado.
+12. ●● Simplifica: $(2^4)^2$.
+13. ●● Calcula $3^2 + 3^1$ y comprueba que ese resultado no coincide con $3^3$.
+14. ●●● Simplifica: $\dfrac{5^4 \cdot 2^4}{10^3}$. Pista: fíjate en la propiedad del apartado 3.4.
+
+## 4. Los dos casos raros
+
+15. ● Calcula: $12^1$, $12^0$, $1^{40}$.
+16. ●● Explica, apoyándote en la propiedad del cociente, por qué $8^0 = 1$.
+17. ●● Construye la escalera de potencias de 5 desde $5^4$ hasta $5^0$.
+18. ●●● Compara $1^0$ y $0^1$. Explica por qué ninguno de los dos plantea la misma duda que $0^0$.
+
+## 5. La raíz cuadrada
+
+19. ● Calcula: $\sqrt{16}$, $\sqrt{49}$, $\sqrt{144}$.
+20. ● ¿Es 40 un cuadrado perfecto? Justifica tu respuesta.
+21. ●● Usa la factorización en primos para calcular $\sqrt{324}$.
+22. ●● ¿Entre qué dos números naturales consecutivos está $\sqrt{70}$? Justifícalo.
+23. ●●● Un patio cuadrado tiene en total 289 baldosas cuadradas. Averigua cuántas baldosas forman cada uno de sus lados.
+
+## 6. Jerarquía, ahora con potencias
+
+24. ● Calcula: $5 + 3^2$.
+25. ●● Calcula: $4 \cdot 3^2 - 6$.
+26. ●● Calcula: $(3 + 2)^2 - \sqrt{16}$.
+27. ●● Calcula: $90 : 3^2 + 2 \cdot 5^2$.
+28. ●●● Coloca paréntesis en $1 + 2^2 \cdot 3$ para que el resultado sea 27.
+
+## Reto final
+
+29. ●●● Une lo aprendido en los apartados 1 y 3: escribe $4^3$ y $4^2$ como producto de factores repetidos, multiplícalos, y comprueba el resultado aplicando la propiedad del producto de potencias de igual base.
+30. ●●● Une lo aprendido en los apartados 5 y 6: calcula $\sqrt{81} + 2^3 \cdot \sqrt{4}$ respetando la jerarquía de operaciones.
+31. ●●● Une lo aprendido en los apartados 2 y 4: explica por qué $10^0$ vale 1 apoyándote en la propiedad del cociente, y razona por qué la regla de "el exponente marca los ceros" deja de tener sentido en este caso concreto.

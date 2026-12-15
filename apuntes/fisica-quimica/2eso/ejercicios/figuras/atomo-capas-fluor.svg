@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 344"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Diagrama de capas electrónicas de un átomo neutro</title>
+  <desc id="desc">Un átomo representado con su núcleo en el centro y dos capas electrónicas alrededor, dibujadas como círculos discontinuos. En la primera capa, la más cercana al núcleo, hay dos electrones. En la segunda, más alejada, hay siete electrones. Se indica aparte que el número másico de este átomo es diecinueve, como dato adicional que no se puede leer en el propio dibujo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="28" class="tt" text-anchor="middle">¿Qué átomo es este?</text>
+  <circle cx="360" cy="176" r="10" fill="#c0563a"/>
+  <text x="360" y="180" class="et" text-anchor="middle" fill="#ffffff">+</text>
+  <circle cx="360" cy="176" r="48" fill="none" stroke="#7b8794" stroke-width="1.4" stroke-dasharray="3 5"/>
+  <circle cx="360.0" cy="128.0" r="7" fill="#3d7ea6"/>
+  <circle cx="360.0" cy="224.0" r="7" fill="#3d7ea6"/>
+  <circle cx="360" cy="176" r="88" fill="none" stroke="#7b8794" stroke-width="1.4" stroke-dasharray="3 5"/>
+  <circle cx="360.0" cy="88.0" r="7" fill="#3d7ea6"/>
+  <circle cx="428.8" cy="121.1" r="7" fill="#3d7ea6"/>
+  <circle cx="445.8" cy="195.6" r="7" fill="#3d7ea6"/>
+  <circle cx="398.2" cy="255.3" r="7" fill="#3d7ea6"/>
+  <circle cx="321.8" cy="255.3" r="7" fill="#3d7ea6"/>
+  <circle cx="274.2" cy="195.6" r="7" fill="#3d7ea6"/>
+  <circle cx="291.2" cy="121.1" r="7" fill="#3d7ea6"/>
+  <text x="360" y="60" class="pq" text-anchor="middle">capa 1: 2 electrones</text>
+  <text x="360" y="76" class="pq" text-anchor="middle">capa 2: 7 electrones</text>
+  <text x="360" y="40" class="pq" text-anchor="middle">número másico A = 19 (dato aparte, no está en el dibujo)</text>
+  <text x="60" y="272" class="pq" text-anchor="start">En un átomo neutro, electrones = protones = Z.</text>
+  <text x="60" y="290" class="pq" text-anchor="start">Cuenta los puntos de las dos capas para saber qué elemento es</text>
+  <text x="60" y="308" class="pq" text-anchor="start">antes de calcular sus neutrones.</text>
+</svg>

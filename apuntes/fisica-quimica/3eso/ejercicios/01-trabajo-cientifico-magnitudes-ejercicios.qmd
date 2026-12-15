@@ -1,0 +1,86 @@
+---
+title: "Cuaderno de ejercicios — El trabajo científico, magnitudes y unidades"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/01-trabajo-cientifico-magnitudes.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/01-trabajo-cientifico-magnitudes-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+  - codigo: "3.3"
+    texto: "Poner en práctica las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud, la conservación del medio ambiente y el cuidado de las instalaciones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+casos, cifras y afirmaciones de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-trabajo-cientifico-magnitudes-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+:::
+
+## 1. Cómo trabaja la ciencia
+
+1. ● Indica si son falsables: «los planetas cercanos a Marte tardan más en dar la vuelta al Sol»; «esta pulsera equilibra tus energías».
+2. ● ¿Qué nombre recibe la idea de que una hipótesis científica debe admitir un resultado que la refute?
+3. ●● Formula una hipótesis comprobable sobre qué hace que una planta crezca más deprisa: mucha luz, poca luz, o riego abundante.
+4. ●● Para la hipótesis del ejercicio anterior, identifica la variable independiente, la variable dependiente y dos variables que habría que controlar.
+5. ●●● Una empresa afirma que sus auriculares «mejoran la concentración en un 90 % de los usuarios». Indica qué información necesitarías conocer sobre el estudio para valorar si ese dato es fiable.
+
+## 2. Magnitudes fundamentales y derivadas
+
+6. ● Clasifica en fundamentales o derivadas: masa, superficie, intensidad de corriente, aceleración.
+7. ● Deduce la unidad SI del trabajo mecánico, sabiendo que se calcula como fuerza por distancia.
+8. ●● Un cuerpo tiene una masa de 480 g y ocupa un volumen de 60 cm³. Calcula su densidad en g/cm³.
+9. ●●● La presión atmosférica se define como fuerza entre superficie. Deduce su unidad en el Sistema Internacional partiendo de que la fuerza se mide en newtons y la superficie en metros cuadrados.
+
+## 3. Factores de conversión
+
+10. ● Pasa a metros: 2,3 km; 580 cm.
+11. ● Pasa 4 horas y cuarto a segundos.
+12. ●● Pasa 126 km/h a m/s.
+13. ●● Pasa 25 m/s a km/h.
+14. ●●● Pasa 0,79 g/cm³ (la densidad aproximada del aceite de oliva) a kg/m³ y razona, a partir de la comparación con el dato de la densidad del agua, cuál de los dos líquidos quedaría arriba al mezclarlos en un mismo recipiente.
+
+## 4. Notación científica
+
+15. ● Escribe en notación científica: 68 000; 0,0047.
+16. ● Escribe en notación decimal: $3{,}1 \cdot 10^5$; $8 \cdot 10^{-4}$.
+17. ●● Calcula: $(5 \cdot 10^7) \cdot (3 \cdot 10^{-3})$.
+18. ●● Calcula: $(6 \cdot 10^{-2}) : (2 \cdot 10^{-5})$.
+19. ●●● Calcula: $7 \cdot 10^4 + 3 \cdot 10^3$ y comprueba el resultado pasándolo a notación decimal.
+
+## 5. Cifras significativas
+
+20. ● ¿Cuántas cifras significativas tienen: 6,08; 0,00190; 45,0?
+21. ●● Calcula con las cifras correctas: $2{,}6 \cdot 3{,}184$.
+22. ●● Calcula con las cifras correctas: $15{,}7 + 2{,}38$.
+23. ●●● Explica por qué 8,0 mL y 8,00 mL, aunque representan el mismo volumen, no transmiten la misma información sobre la precisión de la medida.
+
+## 6. El laboratorio
+
+24. ● Cita dos normas de seguridad de laboratorio distintas de las citadas en el apunte y justifica una de ellas.
+25. ● ¿Qué indica el pictograma de la llama? ¿Y el del signo de exclamación?
+26. ●● Explica, con tus propias palabras, por qué no se debe devolver a su frasco original un reactivo que ha sobrado de una práctica.
+27. ●●● Localiza (en casa o buscando información) la etiqueta de un producto de limpieza o de bricolaje, identifica sus pictogramas de peligro y describe qué frase H o P aparece en ella.
+
+## 7. Comunicar: del dato al informe
+
+28. ●● Con estos datos de un resorte distinto del apunte, dibuja o describe la gráfica: 0 g → 0 cm; 50 g → 1,5 cm; 100 g → 3 cm; 150 g → 4,5 cm.
+29. ●● En la gráfica anterior, estima el alargamiento para 75 g. ¿Se trata de una interpolación o de una extrapolación?
+30. ●●● Estima el alargamiento para 400 g a partir de la misma serie de datos, y explica por qué esa estimación es mucho menos fiable que la del ejercicio anterior.
+
+## Reto final
+
+31. ●●● Une lo aprendido en los apartados 3 y 4: la distancia media entre dos ciudades es de 340 km y un tren la recorre en 2 horas. Calcula la velocidad media en m/s aplicando factores de conversión, y expresa el resultado final en notación científica.
+32. ●●● Une lo aprendido en los apartados 1 y 7: un titular de prensa afirma que «un nuevo suplemento vitamínico mejora la memoria», citando un estudio con 12 participantes sin grupo de control. Redacta, en formato de valoración crítica, qué elementos le faltarían a ese estudio para poder considerarse una comprobación científica sólida, aplicando las cuatro preguntas del apartado 7.3 y el concepto de falsabilidad del apartado 1.

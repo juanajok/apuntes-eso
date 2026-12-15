@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Geometría analítica: vectores y ecuaciones de la recta"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/10-geometria-analitica-vectores-ecuaciones-recta.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/10-geometria-analitica-vectores-ecuaciones-recta-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+puntos, vectores y rectas de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`10-geometria-analitica-vectores-ecuaciones-recta-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Puntos y vectores
+
+1. ● Dados los puntos $A(3,5)$ y $B(9,5)$, halla las componentes de $\vec{AB}$.
+2. ● ¿Cuánto mide el módulo del vector $u=(9,12)$?
+3. ●● Calcula la distancia que separa los puntos $P(-4,2)$ y $Q(4,17)$.
+4. ● A partir de $C(-3,4)$ y $D(5,-2)$, determina las componentes de $\vec{CD}$ y, con ellas, su módulo.
+5. ●● ¿A qué distancia están entre sí los puntos $M(1,-4)$ y $N(-11,1)$?
+6. ●●● Los puntos $O(0,0)$ y $A(9,12)$ son dos esquinas opuestas de un cuadrado. Halla primero cuánto mide su diagonal y, con ese dato, el lado del cuadrado.
+7. ●●● En el ejercicio 1 has obtenido $\vec{AB}$ con $A(3,5)$ y $B(9,5)$. Si en vez de eso hubieras calculado $\vec{BA}$, ¿qué parte del resultado cambiaría y cuál se mantendría igual? Razónalo.
+
+## 2. Ecuaciones de la recta
+
+1. ● La recta pasa por $A(5,-3)$ con vector de dirección $v=(4,1)$: escribe su ecuación paramétrica.
+2. ● Los puntos $A(-2,0)$ y $B(2,8)$ definen una recta. Tomando $\vec{AB}$ como vector de dirección, obtén su ecuación paramétrica.
+3. ●● Dada la recta que arranca en $A(3,-2)$ con dirección $v=(1,-4)$, pásala primero a su forma explícita y, después, a la implícita.
+4. ● Pasa a su forma implícita la recta $y=5x-2$.
+5. ●● Los puntos $A(0,-3)$ y $B(6,0)$ definen una recta: obtén su ecuación en forma explícita.
+6. ●●● Dada la recta implícita $3x-2y+6=0$, decide si el punto $(4,9)$ pertenece a ella. Antes de calcular, explica qué condición numérica tendría que cumplirse.
+7. ●●● Una recta pasa por $A(3,1)$ y $B(3,7)$. Explica por qué no admite una ecuación de la forma $y=mx+n$, y da en su lugar su ecuación implícita.
+
+## 3. Paralelismo y perpendicularidad
+
+1. ● Dos rectas tienen vectores de dirección $v=(3,5)$ y $w=(6,10)$. ¿Son paralelas?
+2. ● ¿Son perpendiculares las rectas cuyos vectores de dirección son $v=(5,2)$ y $w=(-2,5)$?
+3. ●● La recta $r$ tiene por vector de dirección $v=(4,1)$ y pasa por $A(6,-3)$. Busca un vector que marque la dirección de una recta $s$, de modo que $s$ resulte perpendicular a $r$.
+4. ●●● Los vectores $(2,3)$ y $(-4,-6)$ son proporcionales con una constante $k$ negativa. Explica por qué, a pesar del signo de $k$, ambas rectas comparten la misma dirección.
+5. ● Comprueba, con sus vectores de dirección $v=(7,-3)$ y $w=(-14,6)$, si dos rectas resultan paralelas.
+6. ●● Las rectas $r:y=3x-2$ y $s:y=-\dfrac{1}{3}x+5$ ya vienen dadas por su pendiente. Sin pasar por sus vectores de dirección, decide si son perpendiculares.
+7. ●●● Comprueba, mediante los vectores de dirección, que las rectas $r:y=-2x+4$ y $s:y=-2x-1$ son paralelas, y explica por qué su representación gráfica nunca podría llegar a cortarse.
+
+## Reto final
+
+1. ●●● Retoma el vector $\vec{CD}$ del apartado 1 (ejercicio 4: $C(-3,4)$, $D(5,-2)$). Tomando $C$ como punto de partida y ese vector como dirección, obtén la ecuación paramétrica correspondiente.
+2. ●●● Retoma la recta del apartado 2 (ejercicio 3: $A(3,-2)$, $v=(1,-4)$). Encuentra un vector de dirección perpendicular a $v$ y comprueba tu respuesta con el producto que viste en el apartado 3.
+3. ●●● Retoma los puntos $M(1,-4)$ y $N(-11,1)$ del apartado 1 (ejercicio 5). Escribe la ecuación paramétrica de la recta $MN$ y comprueba que el punto medio de $M$ y $N$ pertenece a ella.
+4. ●●● Sintetiza los tres apartados: explica por qué, conocido el vector de dirección de una recta, ese mismo vector sirve tanto para escribir sus ecuaciones (apartado 2) como para decidir si es paralela o perpendicular a otra (apartado 3), y qué papel cumplen sus componentes y su módulo (apartado 1) en ambos procesos.

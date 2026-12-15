@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Estadística bidimensional y regresión lineal"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/12-estadistica-bidimensional-regresion-lineal.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/12-estadistica-bidimensional-regresion-lineal-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Reformular problemas matemáticos de forma verbal y gráfica, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+  - codigo: "2.2"
+    texto: "Seleccionar las soluciones óptimas de un problema valorando tanto la corrección matemática como sus implicaciones desde diferentes perspectivas."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+datos, rectas y coeficientes de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-estadistica-bidimensional-regresion-lineal-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Diagrama de dispersión
+
+1. ● Con la tabla horas semanales de entrenamiento ($x$): $2,4,6,8,10$; tiempo en recorrer 5 km en minutos ($y$): $32,28,25,22,19$, clasifica la tendencia que muestra esta nube de puntos.
+2. ● Con la tabla antigüedad de un coche en años ($x$): $1,3,5,7,9$; su precio de reventa en miles de € ($y$): $18,14,11,8,5$, clasifica la tendencia que muestra esta nube de puntos.
+3. ●● El mes de nacimiento de la persona que cuida un huerto ($x$, del 1 al 12) no guarda ninguna relación aparente con el número de macetas que riega cada semana ($y$). Explica por qué, al representar estos datos, no cabría esperar ninguna tendencia clara en la nube de puntos.
+4. ●●● Con la tabla horas de sueño de un grupo ($x$): $5,6,7,8,9$; número de errores en un test de atención ($y$): $9,7,6,4,3$, describe la tendencia de la nube de puntos, y explica por qué, aunque el patrón sea claro, no basta para asegurar que dormir más sea la única causa de cometer menos errores.
+5. ● Con la tabla antigüedad de un vino en años ($x$): $2,4,6,8,10$; su precio en euros ($y$): $12,20,29,38,48$, clasifica la tendencia que muestra esta nube de puntos.
+6. ●● Con la tabla superficie cultivada de un huerto en m² ($x$): $10,20,30,40$; cosecha obtenida en kg ($y$): $8,15,24,30$, clasifica la tendencia de la nube de puntos, y valora si aquí sí parece razonable pensar en una relación de causa y efecto.
+7. ●●● Piensa en un par de magnitudes de tu entorno, distintas de las ya vistas en este apartado, que esperarías con tendencia creciente, y en otro par que esperarías con tendencia decreciente; explica brevemente el motivo de cada elección.
+
+## 2. Recta de regresión y predicción
+
+1. ● El gasto mensual en agua ($y$, en €) en función del número de personas que viven en la casa ($x$) sigue la recta $y=5x+20$, calculada con datos de casas de entre 1 y 6 personas. Obtén el gasto que corresponde a $x=4$ personas.
+2. ● Aplicando esa misma ecuación, obtén el gasto que correspondería a una casa con $x=1$ persona.
+3. ●● ¿Sería razonable usar esa misma recta para estimar el gasto de una vivienda con $x=15$ personas? Justifica tu respuesta.
+4. ●●● La recta de regresión del nivel de batería restante ($y$, en %) en función de las horas de uso continuo de un móvil ($x$) es $y=-4x+95$, calculada con datos de entre $0$ y $18$ horas. Calcula el nivel de batería que predice esa recta a las $10$ horas y a las $30$ horas. ¿Cuál de las dos predicciones merece más confianza, y tiene sentido físico la otra, recordando que la batería no puede bajar de $0\%$?
+5. ● La recta de regresión del gasto en datos móviles ($y$, en €) en función de los GB consumidos ($x$) es $y=1{,}8x+5$. Averigua el gasto que corresponde a $x=6$ GB.
+6. ●● Sustituye $x=0$ en esa misma ecuación e interpreta qué representa, en la práctica, el resultado que obtienes.
+7. ●●● Compara los rangos de datos empleados en los ejercicios 1 a 3 (entre 1 y 6 personas) y en el ejercicio 4 (entre 0 y 18 horas): sin repetir ningún cálculo, señala qué tienen en común las predicciones que resultaron poco fiables en ambos casos.
+
+## 3. Coeficiente de correlación
+
+1. ● Entre las horas de sueño y el rendimiento en un examen de un grupo de estudiantes se obtiene un coeficiente de correlación $r=0{,}81$. Interpreta este resultado.
+2. ● Al calcular el coeficiente de correlación entre el color de la mochila y la nota media de un grupo de estudiantes se obtiene $r=0{,}06$. Interpreta este resultado.
+3. ●● La velocidad del viento y el tiempo empleado en completar una carrera popular presentan un coeficiente de correlación $r=-0{,}85$. Comenta qué indican, por separado, el signo y la magnitud de ese número.
+4. ●●● Imagina que la temperatura y las ventas de un producto dan un coeficiente de correlación prácticamente igual a $0$. Explica por qué eso no descarta que exista relación entre ambas variables, pensando en un caso donde las ventas suban tanto con mucho frío como con mucho calor (una forma de V), de manera parecida a lo que ocurre con las relaciones curvas del tema 8.
+5. ● La antigüedad de un vino y su precio de venta dan un coeficiente de correlación $r=0{,}93$. Interpreta este resultado.
+6. ●● El número de mascotas de una familia y su gasto mensual en gasolina dan un coeficiente de correlación $r=0{,}015$. Interpreta este resultado.
+7. ●●● Compara los ejercicios 1 y 6 de este apartado: uno de los dos coeficientes podría describirse como "bastante alto" y el otro como "prácticamente nulo". Explica qué tipo de decisión cambiaría según cuál de esas dos situaciones te encontraras al estudiar dos variables reales.
+
+## Reto final
+
+1. ●●● Retoma los datos de entrenamiento del ejercicio 1 del apartado 1 (rango de $x$ entre 2 y 10 horas). Su recta de regresión es $y=-1{,}6x+35$. Predice el tiempo en 5 km para quien entrena $12$ horas semanales, e indica si esa predicción es una interpolación o una extrapolación.
+2. ●●● Las horas de entrenamiento y el tiempo en 5 km del ejercicio 1 del apartado 1 dan un coeficiente de correlación $r=-0{,}94$. Comenta qué indican su signo y su magnitud, y relaciónalos con la tendencia que ya describiste en aquel ejercicio.
+3. ●●● Retoma la relación entre el mes de nacimiento de la persona que cuida el huerto y el número de macetas que riega (apartado 1, ejercicio 3). Sin calcularlo, ¿qué valor aproximado esperarías para su coeficiente de correlación? Justifica tu respuesta.
+4. ●●● Sintetiza los tres apartados: explica por qué, antes de fiarte de una predicción hecha con una recta de regresión, conviene fijarse tanto en el diagrama de dispersión como en el coeficiente de correlación de esos mismos datos, y no solo en la ecuación de la recta.

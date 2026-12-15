@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Las defensas: inmunidad, vacunas y trasplantes"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/10-inmunidad-vacunas.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/10-inmunidad-vacunas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "2.2"
+    texto: "Reconocer la información sobre temas biológicos y geológicos con base científica, distinguiéndola de pseudociencias, bulos, teorías conspiratorias y creencias infundadas y manteniendo una actitud escéptica ante estos."
+  - codigo: "5.1"
+    texto: "Relacionar, con fundamentos científicos, la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`10-inmunidad-vacunas-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Las barreras: la defensa que no piensa
+
+1. ● Indica de qué tipo de barrera (mecánica, estructural, bioquímica o biológica) es cada uno de estos ejemplos: la mucosidad de la tráquea, la lisozima de la saliva, un pelo de la fosa nasal y la microbiota de la piel.
+2. ● ¿Qué función defensiva cumple el ácido presente en el estómago, además de participar en la digestión?
+3. ● Explica con tus propias palabras por qué la microbiota actúa como una barrera «por ocupación».
+4. ●● Un bebé recién nacido tiene la piel y la microbiota todavía poco desarrolladas. Explica por qué el personal sanitario extrema tanto la higiene al manipularlo, relacionándolo con dos tipos distintos de barrera.
+5. ●● Después de tomar un antibiótico durante varias semanas por una infección de garganta, una persona desarrolla una infección por hongos en la boca. Relaciona ese efecto con el papel de la microbiota como barrera.
+6. ●●● Un jardinero se hace numerosos arañazos superficiales pero muy extensos en ambos brazos al podar un seto y, unos días después, desarrolla una infección generalizada. Explica por qué una lesión superficial pero muy extensa puede llegar a ser tan peligrosa como una herida profunda de pequeño tamaño.
+
+## 2. Si entran: la respuesta inespecífica
+
+7. ● Nombra los cuatro signos característicos de una inflamación.
+8. ● ¿Qué tipo de célula es la encargada de realizar la fagocitosis?
+9. ● ¿Qué es, biológicamente hablando, el pus?
+10. ●● Un compañero se corta con un cristal roto y, dos días más tarde, la herida está enrojecida, caliente, hinchada y le duele al tocarla. Explica, paso a paso, por qué aparecen esos cuatro signos.
+11. ●● ¿Por qué se considera que la fiebre es «una respuesta deliberada» del organismo y no un simple fallo?
+12. ●●● Una madre le da a su hijo, que tiene 37,8 °C y está tranquilo y jugando, un antitérmico de inmediato «para que se le quite ya». Redacta un argumento, basado en la función biológica de la fiebre, para explicarle que no siempre conviene bajarla en cuanto aparece.
+
+## 3. La respuesta específica: linfocitos y memoria
+
+13. ● ¿Qué tipo de linfocito fabrica los anticuerpos?
+14. ● ¿Qué es un antígeno?
+15. ● Explica con tus propias palabras qué significa que «un anticuerpo encaja con un solo antígeno».
+16. ●● Compara la respuesta primaria y la secundaria en cuanto al tiempo que tardan en aparecer y a la cantidad de anticuerpos que se producen.
+17. ●● Una mujer pasó la varicela de niña y, treinta años después, convive varios días con un familiar que tiene varicela, sin llegar a desarrollar ningún síntoma. Explica qué ha ocurrido en su organismo.
+18. ●●● Describe con palabras cómo sería la gráfica de anticuerpos frente al tiempo de una persona que se expone dos veces al mismo virus con quince años de diferencia entre una exposición y otra, explicando qué cambia entre la primera curva y la segunda.
+
+## 4. Las vacunas
+
+19. ● ¿Qué contiene una vacuna, en términos generales?
+20. ● Indica dos diferencias entre una vacuna y un suero.
+21. ● ¿Qué es la inmunidad de grupo?
+22. ●● Explica, apoyándote en el concepto de memoria inmunitaria, por qué una vacuna protege sin que haga falta pasar la enfermedad.
+23. ●● Un bebé de dos meses todavía no puede vacunarse frente a una determinada enfermedad. Explica cómo le protege el hecho de que las personas de su entorno sí estén vacunadas.
+24. ●●● Redacta una respuesta razonada a alguien que dice: «Si todos los demás están vacunados, a mí no me hace falta, porque no me va a tocar la enfermedad». Explica por qué ese razonamiento resulta problemático aunque contenga una parte de verdad.
+
+## 5. Trasplantes y donación
+
+25. ● Define con tus palabras en qué consiste un trasplante de órganos, tejidos o células.
+26. ● Un órgano trasplantado recibe ataques del propio sistema defensivo del paciente. Explica a qué se debe esa reacción.
+27. ● Nombra un inconveniente de los medicamentos inmunosupresores.
+28. ●● ¿Por qué la sangre no puede fabricarse en un laboratorio y solo puede obtenerse de donantes?
+29. ●● Explica qué papel juega la compatibilidad a la hora de elegir un donante para un trasplante de riñón.
+30. ●●● Una persona quiere ser donante de órganos pero nunca se lo ha comentado a su familia. Explica por qué esa conversación resulta tan importante como la propia decisión de donar.

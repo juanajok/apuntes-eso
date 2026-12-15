@@ -1,0 +1,283 @@
+---
+title: "Ecuaciones con radicales, exponenciales y logarítmicas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 7
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Otro tipo de ecuaciones: planteamiento y resolución de ecuaciones que
+  contienen radicales. Estrategias para la resolución de ecuaciones
+  exponenciales y logarítmicas sencillas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+    donde: "Apartado 1: al resolver una ecuación irracional, hay que comprobar cada solución en la ecuación original, porque elevar al cuadrado puede introducir soluciones extrañas."
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema movilizando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 2: resolver una ecuación exponencial con bases que no coinciden exige usar logaritmos para obtener la solución exacta."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 3: usar la calculadora para comprobar que la solución de una ecuación logarítmica cumple el dominio (el argumento debe ser positivo)."
+objetivos:
+  - "Resolver ecuaciones irracionales aislando el radical y elevando al cuadrado, comprobando las soluciones en la ecuación original"
+  - "Resolver ecuaciones exponenciales, usando logaritmos cuando los dos miembros no se pueden expresar en la misma base"
+  - "Resolver ecuaciones logarítmicas aplicando las propiedades de los logaritmos, comprobando el dominio de las soluciones"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/04_Ecuaciones_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las ecuaciones irracionales, exponenciales y logarítmicas en 4º ESO B. Se comprobó que las ecuaciones exponenciales resolubles igualando exponentes de la misma base ya se cubrieron de forma introductoria en la opción A (no compartida por el alumnado de B, pero de alcance equivalente al de 3º-4º de ESO), por lo que este apunte añade, como contenido propio de la opción B, el uso de logaritmos para resolver ecuaciones exponenciales con bases distintas, y las ecuaciones logarítmicas, ausentes del reparto de la opción A. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver ecuaciones irracionales aislando el radical y elevando al cuadrado, comprobando las soluciones en la ecuación original"
+    actividades: "Apartado 1 (Ecuaciones irracionales), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+  - objetivo: "Resolver ecuaciones exponenciales, usando logaritmos cuando los dos miembros no se pueden expresar en la misma base"
+    actividades: "Apartado 2 (Ecuaciones exponenciales), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+  - objetivo: "Resolver ecuaciones logarítmicas aplicando las propiedades de los logaritmos, comprobando el dominio de las soluciones"
+    actividades: "Apartado 3 (Ecuaciones logarítmicas), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+dua:
+  representacion: "Los tres apartados siguen la misma estructura (transformar -> resolver -> comprobar), remarcada en el resumen visual, para que la comprobación se perciba como parte necesaria del procedimiento en los tres tipos de ecuación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 2 conecta con el cambio de base visto en el tema 2 de este curso, mostrando que las herramientas aprendidas antes se reutilizan para resolver problemas nuevos."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Definición y propiedades de los logaritmos, cambio de base (tema 2 de este curso); resolución de ecuaciones de segundo grado |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** ecuaciones irracionales, comprobando las soluciones.
+2. **Resolver** ecuaciones exponenciales, usando logaritmos si hace falta.
+3. **Resolver** ecuaciones logarítmicas, comprobando el dominio.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $\log_2 32$ (tema 2 de este curso).
+2. Aplica la propiedad del logaritmo de un cociente: expresa $\log a-\log b$ como un único logaritmo.
+3. Simplifica $(\sqrt{x})^2$ (para $x\ge0$).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\log_2 32=5$, porque $2^5=32$.
+2. $\log a-\log b=\log(a/b)$.
+3. $(\sqrt{x})^2=x$.
+
+Este tema usa esas tres ideas: los logaritmos y sus propiedades, y el
+hecho de que elevar al cuadrado una raíz cuadrada la elimina, para
+resolver tres tipos de ecuaciones nuevas.
+:::
+
+## La incógnita en lugares distintos
+
+Ya sabes resolver ecuaciones con la incógnita en el denominador
+(fracciones algebraicas) y en un exponente sencillo. Este tema añade tres
+casos más: la incógnita **dentro de una raíz**, la incógnita en un
+**exponente** cuando las bases no coinciden, y la incógnita **dentro de
+un logaritmo**.
+
+## 1. Ecuaciones irracionales
+
+::: {.callout-note title="Vocabulario"}
+Una **ecuación irracional** tiene la incógnita dentro de una raíz. Se
+resuelve **aislando el radical** en un miembro y **elevando al
+cuadrado** ambos miembros. Este paso puede introducir **soluciones
+extrañas**, así que hay que comprobar cada solución en la ecuación
+**original**.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $\sqrt{2x+3}=x$.*
+
+El radical ya está aislado. Elevo al cuadrado:
+
+$$2x+3=x^2 \Rightarrow x^2-2x-3=0 \Rightarrow (x-3)(x+1)=0 \Rightarrow x=3 \text{ o } x=-1$$
+
+Compruebo en la ecuación original:
+
+- $x=3$: $\sqrt{2\cdot3+3}=\sqrt{9}=3$. Coincide con $x=3$. ✓ Válida.
+- $x=-1$: $\sqrt{2\cdot(-1)+3}=\sqrt{1}=1$. Pero $x=-1$: $1\neq-1$. ✗ Extraña.
+
+La única solución es $x=3$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar por buenas las dos soluciones obtenidas tras elevar al cuadrado, sin
+comprobarlas en la ecuación original. La raíz cuadrada de un número
+siempre da un resultado **positivo o cero**, así que nunca puede ser
+igual a un número negativo.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $\sqrt{x+7}=4$.
+2. ● Resuelve $\sqrt{3x-2}=x-2$ y comprueba ambas soluciones.
+3. ●● Resuelve $\sqrt{x+1}-\sqrt{x-4}=1$ (aísla un radical antes de elevar al cuadrado, y repite el proceso una segunda vez).
+4. ●●● Explica por qué, al elevar al cuadrado ambos miembros de una ecuación, puede aparecer una solución que no cumple la ecuación original.
+
+### Ejemplo a medias
+
+*Resuelve $\sqrt{5x+1}=x+1$.*
+
+Elevo al cuadrado:
+
+$$5x+1=(x+1)^2=x^2+\underline{\phantom{2}}x+1$$
+
+Transpongo y reduzco:
+
+$$-x^2+3x=0 \Rightarrow x(x-\underline{\phantom{3}})=0 \Rightarrow x=0 \text{ o } x=\underline{\phantom{3}}$$
+
+## 2. Ecuaciones exponenciales
+
+::: {.callout-note title="Vocabulario"}
+Si los dos miembros de una ecuación exponencial se pueden escribir como
+potencias de la **misma base**, se igualan los exponentes. Si no, se
+toman **logaritmos** en ambos miembros y se aplica la propiedad
+$\log(a^n)=n\log a$.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $2^{x+1}=48$.*
+
+$48$ no es una potencia exacta de $2$, así que tomo logaritmos en ambos
+miembros:
+
+$$\log(2^{x+1})=\log48 \Rightarrow (x+1)\log2=\log48$$
+
+$$x+1=\frac{\log48}{\log2}\approx\frac{1{,}681}{0{,}301}\approx5{,}585$$
+
+$$x\approx4{,}585$$
+
+Compruebo con la calculadora: $2^{5{,}585}\approx48$. ✓
+
+::: {.callout-tip title="Recuerda"}
+Este procedimiento es el mismo cambio de base que ya conoces (tema 2):
+$\dfrac{\log48}{\log2}$ es, de hecho, $\log_2 48$.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $3^{x}=81$ (expresa $81$ como potencia de $3$).
+2. ● Resuelve $5^{2x}=\dfrac{1}{25}$.
+3. ●● Resuelve $3^{x}=20$ usando logaritmos.
+4. ●●● Resuelve $2^{x+1}=3^{x}$ (toma logaritmos en ambos miembros y despeja $x$).
+
+## 3. Ecuaciones logarítmicas
+
+::: {.callout-note title="Vocabulario"}
+Una **ecuación logarítmica** tiene la incógnita dentro de un logaritmo.
+Se aplican las propiedades de los logaritmos hasta dejar un único
+logaritmo en cada miembro, y se "quitan" los logaritmos (si
+$\log A=\log B$, entonces $A=B$). Toda solución debe cumplir que los
+argumentos de los logaritmos originales sean **positivos**.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $\log(x+2)+\log(3)=\log(x+8)$.*
+
+Aplico la propiedad del logaritmo de un producto:
+
+$$\log(3(x+2))=\log(x+8)$$
+
+Quito logaritmos:
+
+$$3(x+2)=x+8 \Rightarrow 3x+6=x+8 \Rightarrow 2x=2 \Rightarrow x=1$$
+
+Compruebo el dominio: $x+2=3>0$ y $x+8=9>0$. ✓ Válida.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+No comprobar que las soluciones cumplen el dominio del logaritmo
+(argumento positivo). Una solución que anule o haga negativo el
+argumento de algún logaritmo original debe descartarse, aunque sea
+correcta algebraicamente.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $\log(x)+\log(4)=\log(20)$.
+2. ● Resuelve $\log(x+5)-\log(2)=\log(3)$.
+3. ●● Resuelve $2\log(x)=\log(49)$ (usa que $2\log x=\log x^2$, y descarta la solución que no cumpla el dominio).
+4. ●●● Resuelve $\log(x+3)+\log(x)=\log(10)$ y comprueba que la solución negativa no es válida por el dominio del logaritmo.
+
+## Resumen visual
+
+**Ecuaciones irracionales**: aislar el radical → elevar al cuadrado → resolver → comprobar en la ecuación original.
+
+**Ecuaciones exponenciales**: misma base → igualar exponentes; bases distintas → tomar logaritmos.
+
+**Ecuaciones logarítmicas**: aplicar propiedades hasta un solo logaritmo por miembro → quitar logaritmos → comprobar el dominio.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Al elevar al cuadrado una ecuación irracional, hay que comprobar las soluciones en la ecuación original.
+2. Si las bases de una ecuación exponencial no coinciden, se resuelve tomando logaritmos.
+3. $\log(a^n)=n\log a$ es la propiedad clave para despejar un exponente.
+4. Al resolver una ecuación logarítmica, se reduce a un único logaritmo por miembro y se "quitan" los logaritmos.
+5. Toda solución de una ecuación logarítmica debe cumplir que los argumentos originales sean positivos.
+:::
+
+## Autoevaluación
+
+1. Resuelve $\sqrt{x-3}=5$.
+2. Resuelve $\sqrt{2x+1}=x-1$ y comprueba si la solución es válida.
+3. Resuelve $4^{x}=1024$ (expresa 1024 como potencia de 4, o usa logaritmos).
+4. Resuelve $5^{x}=40$ usando logaritmos.
+5. Resuelve $\log(x)+\log(5)=\log(35)$.
+6. Resuelve $3\log(x)=\log(8)$ (usa que $3\log x=\log x^3$).
+7. Resuelve $\log(x+1)+\log(x-1)=\log(15)$ (usa la propiedad del producto y comprueba el dominio de las dos soluciones).
+8. **Verdadero o falso, justificando:** «Toda solución obtenida al elevar al cuadrado una ecuación irracional es válida».
+9. **Encuentra el error.** Un alumno resuelve $\log(x-5)=1$ y obtiene $x-5=1 \Rightarrow x=6$, olvidando que la ecuación es $\log(x-5)=1$ con logaritmo decimal, es decir, $10^1=x-5$. ¿Qué falla en su procedimiento?
+10. Explica con tus palabras por qué toda solución de una ecuación logarítmica debe comprobarse en el dominio de los logaritmos originales.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $x-3=25 \Rightarrow x=28$.
+
+2. $2x+1=(x-1)^2=x^2-2x+1 \Rightarrow x^2-4x=0 \Rightarrow x(x-4)=0 \Rightarrow x=0$ o $x=4$. Compruebo: $x=0$: $\sqrt{1}=1$, pero $x-1=-1$; no coincide, extraña. $x=4$: $\sqrt{9}=3$, y $x-1=3$; coincide. La única solución válida es $x=4$.
+
+3. $1024=4^5 \Rightarrow x=5$.
+
+4. $x=\dfrac{\log40}{\log5}\approx\dfrac{1{,}602}{0{,}699}\approx2{,}29$.
+
+5. $\log(5x)=\log35 \Rightarrow 5x=35 \Rightarrow x=7$.
+
+6. $\log(x^3)=\log8 \Rightarrow x^3=8 \Rightarrow x=2$.
+
+7. $\log((x+1)(x-1))=\log15 \Rightarrow x^2-1=15 \Rightarrow x^2=16 \Rightarrow x=\pm4$. Compruebo el dominio: $x=4$ da $x+1=5>0$ y $x-1=3>0$, válida. $x=-4$ da $x+1=-3<0$, no válida. La única solución es $x=4$.
+
+8. **Falso.** Puede aparecer una solución extraña que no cumpla la ecuación original, porque elevar al cuadrado no distingue entre un número y su opuesto.
+
+9. Le falta aplicar correctamente la **definición** de logaritmo: $\log(x-5)=1$ significa $10^1=x-5$ (base 10, ya que no se indica otra base), es decir, $x-5=10 \Rightarrow x=15$, no $x-5=1$.
+
+10. Porque el logaritmo solo está definido para argumentos positivos. Al operar algebraicamente (por ejemplo, combinando logaritmos con sus propiedades o elevando a una potencia), se puede llegar a una solución que, sustituida en el logaritmo original, dé un argumento negativo o cero; esa solución no tiene sentido y debe descartarse, aunque el álgebra esté bien hecha.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver ecuaciones irracionales | | | |
+| Resolver ecuaciones exponenciales | | | |
+| Resolver ecuaciones logarítmicas | | | |
+:::
+
+## Para ampliar
+
+- **Ecuaciones irracionales, exponenciales y logarítmicas — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra CAS Calculadora** — Para resolver estas ecuaciones y comprobar simbólicamente el dominio de las soluciones. <https://www.geogebra.org/cas>

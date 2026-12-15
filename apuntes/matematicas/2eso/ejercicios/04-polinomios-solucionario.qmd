@@ -1,0 +1,94 @@
+---
+title: "Solucionario — Polinomios"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/04-polinomios-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Monomios, binomios y polinomios
+
+1. El grado es 3 (el mayor exponente presente) y el término independiente
+   es 9.
+
+2. $8x^4$ es un **monomio** (un solo término); $3x+7$ es un **binomio** (dos
+   términos); $x^2-5x+2$ es un **trinomio**, un caso particular de
+   polinomio con tres términos.
+
+3. Ordenado de mayor a menor grado: $-5x^4 - x^2 + 2x + 3$.
+
+4. Respuesta abierta: por ejemplo, $2x^3+x^2-4x$ cumple grado 3, coeficiente
+   principal 2 y término independiente 0 (no lleva número suelto).
+
+5. Respuesta abierta: por ejemplo, $x^5-3x^2+7$ tiene grado 5 y tres
+   términos. Si tuviera solo dos de esos tres términos (por ejemplo,
+   $x^5-3x^2$), se llamaría **binomio**.
+
+## Soluciones — 2. Suma y resta de polinomios
+
+6. $(3x^2+2x-4)+(x^2-6x+5) = 4x^2-4x+1$.
+
+7. $(4x^2-3x+1)-(2x^2+5x-7) = 4x^2-3x+1-2x^2-5x+7 = 2x^2-8x+8$.
+
+8. $(2x^3-x^2+4x)-(2x^3+3x^2-x+6) = 2x^3-x^2+4x-2x^3-3x^2+x-6 =
+   -4x^2+5x-6$.
+
+9. Suma: $P(x)+Q(x) = 7x^2+4x-5$. Resta: $P(x)-Q(x) = 3x^2-4x-1$.
+
+10. Buscamos $D(x)$ tal que $(3x^2-2x+1)+D(x) = 5x^2+x-4$, así que
+    $D(x) = (5x^2+x-4)-(3x^2-2x+1) = 2x^2+3x-5$.
+
+## Soluciones — 3. Multiplicación de polinomios
+
+11. $5x \cdot (2x^2-3x+4) = 10x^3-15x^2+20x$.
+
+12. $-3x^2 \cdot (x-4) = -3x^3+12x^2$.
+
+13. $(x+6)(x+2) = x^2+2x+6x+12 = x^2+8x+12$.
+
+14. $(x-5)(x+8) = x^2+8x-5x-40 = x^2+3x-40$.
+
+15. $(3x-2)(2x+5) = 6x^2+15x-4x-10 = 6x^2+11x-10$.
+
+## Soluciones — 4. Factor común
+
+16. $7x^2+14x = 7x(x+2)$.
+
+17. $4x^3-8x^2 = 4x^2(x-2)$.
+
+18. $10x^3+5x^2-15x = 5x(2x^2+x-3)$.
+
+19. $3x(4x-7) = 12x^2-21x$, tal como se pedía comprobar.
+
+20. $x^5-x^4+x^3 = x^3(x^2-x+1)$. Comprobación:
+    $x^3 \cdot x^2 = x^5$, $x^3 \cdot (-x) = -x^4$, $x^3 \cdot 1 = x^3$. ✓
+
+## Soluciones — 5. Igualdades notables
+
+21. $(x+9)^2 = x^2+18x+81$.
+
+22. $(x-4)^2 = x^2-8x+16$.
+
+23. $(x+10)(x-10) = x^2-100$.
+
+24. $(5+2)^2 = 7^2 = 49$, y $5^2+2\cdot5\cdot2+2^2 = 25+20+4=49$. Los dos
+    caminos llevan al mismo número.
+
+25. $x^2-49 = x^2-7^2 = (x+7)(x-7)$.
+
+## Reto final
+
+26. Con el modelo de área, $(x+6)(x-6)$ se descompone en
+    $x^2 -6x+6x-36 = x^2-36$. La igualdad notable del producto de suma por
+    diferencia predice directamente $x^2-6^2=x^2-36$: coinciden.
+
+27. $(6x^2+9x)-(2x^2+3x) = 4x^2+6x$. Extrayendo factor común:
+    $4x^2+6x = 2x(2x+3)$.
+
+28. $(x+3)^2 = x^2+6x+9$, de grado 2. El binomio original, $x+3$, tiene
+    grado 1; al elevarlo al cuadrado se multiplica dos veces por sí mismo,
+    así que los exponentes se duplican y el grado del resultado es el doble
+    del grado de partida.

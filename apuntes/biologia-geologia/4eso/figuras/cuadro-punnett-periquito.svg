@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Cuadro de Punnett del cruce Gg por Gg: tres periquitos verdes por cada azul</title>
+  <desc id="desc">Un cuadro de Punnett de dos por dos. En la fila y columna de cabecera, los gametos G y g que aporta cada progenitor Gg. Dentro, las cuatro combinaciones: GG, Gg, Gg y gg, cada una con un pequeño periquito de color. Los tres genotipos con al menos una G llevan un periquito verde, porque el verde es dominante; el genotipo gg lleva un periquito azul. Debajo, una barra horizontal dividida en cuatro partes iguales, tres verdes y una azul, resume visualmente la proporción fenotípica tres a uno.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="26" class="tt" text-anchor="middle">El cuadro de Punnett: cruce Gg × Gg</text>
+  <text x="400" y="76" class="pq" text-anchor="middle">Gametos del padre</text>
+  <text x="340.0" y="96" class="et" text-anchor="middle">G</text>
+  <text x="460.0" y="96" class="et" text-anchor="middle">g</text>
+  <text x="234" y="210" class="pq" text-anchor="middle">Gametos</text>
+  <text x="234" y="226" class="pq" text-anchor="middle">de la madre</text>
+  <text x="260" y="160.0" class="et" text-anchor="middle">G</text>
+  <text x="260" y="260.0" class="et" text-anchor="middle">g</text>
+  <rect x="280" y="110" width="120" height="100" class="caja"/>
+  <text x="340.0" y="132" class="et" text-anchor="middle">GG</text>
+  <ellipse cx="340.0" cy="178" rx="16" ry="12" fill="#4f8f5b"/>
+  <circle cx="326.0" cy="166" r="9" fill="#4f8f5b"/>
+  <path d="M 318.0 166 L 308.0 170 L 318.0 174 z" fill="#c99a2e"/>
+  <rect x="400" y="110" width="120" height="100" class="caja"/>
+  <text x="460.0" y="132" class="et" text-anchor="middle">Gg</text>
+  <ellipse cx="460.0" cy="178" rx="16" ry="12" fill="#4f8f5b"/>
+  <circle cx="446.0" cy="166" r="9" fill="#4f8f5b"/>
+  <path d="M 438.0 166 L 428.0 170 L 438.0 174 z" fill="#c99a2e"/>
+  <rect x="280" y="210" width="120" height="100" class="caja"/>
+  <text x="340.0" y="232" class="et" text-anchor="middle">Gg</text>
+  <ellipse cx="340.0" cy="278" rx="16" ry="12" fill="#4f8f5b"/>
+  <circle cx="326.0" cy="266" r="9" fill="#4f8f5b"/>
+  <path d="M 318.0 266 L 308.0 270 L 318.0 274 z" fill="#c99a2e"/>
+  <rect x="400" y="210" width="120" height="100" class="caja"/>
+  <text x="460.0" y="232" class="et" text-anchor="middle">gg</text>
+  <ellipse cx="460.0" cy="278" rx="16" ry="12" fill="#3d7ea6"/>
+  <circle cx="446.0" cy="266" r="9" fill="#3d7ea6"/>
+  <path d="M 438.0 266 L 428.0 270 L 438.0 274 z" fill="#c99a2e"/>
+  <text x="20" y="300" class="pq" text-anchor="start">Cada progenitor Gg aporta gametos G o g a partes iguales; el cuadro</text>
+  <text x="20" y="318" class="pq" text-anchor="start">combina las cuatro parejas posibles.</text>
+  <rect x="220" y="332" width="210.0" height="20" fill="#4f8f5b"/>
+  <rect x="430.0" y="332" width="70.0" height="20" fill="#3d7ea6"/>
+  <text x="360.0" y="324" class="pq" text-anchor="middle">3 verdes : 1 azul (proporción fenotípica)</text>
+</svg>

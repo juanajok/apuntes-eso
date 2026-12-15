@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Simetría de funciones: función par y función impar</title>
+  <desc id="desc">Dos paneles con gráficas de funciones sobre ejes de coordenadas. En el panel izquierdo, la parábola f(x) igual a x al cuadrado menos tres, con vértice en (cero, menos tres), es simétrica respecto al eje Y: los puntos (menos uno, menos dos) y (uno, menos dos) están a la misma altura, unidos por una línea de puntos dorada que muestra que f(menos uno) es igual a f(uno). En el panel derecho, la curva cúbica g(x) igual a x al cubo menos dos x pasa por el origen y es simétrica respecto a él: los puntos (menos uno, uno) y (uno, menos uno) están alineados con el origen, que actúa como centro de simetría, y una línea de puntos dorada que pasa exactamente por el origen los une, mostrando que g(menos uno) es igual a menos g(uno).</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejeflecha6" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Simetría de funciones: par e impar</text>
+  <line x1="360" y1="45" x2="360" y2="410" stroke="#e4e7eb" stroke-width="1.4"/>
+  <g transform="translate(0,25)">
+    <!-- PANEL A: funcion par -->
+  <text x="170" y="30" class="et" text-anchor="middle" fill="#3d7ea6">f(x) = x² − 3  (par)</text>
+  <line x1="40" y1="220" x2="300" y2="220" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeflecha6)"/>
+  <line x1="170" y1="380" x2="170" y2="45" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeflecha6)"/>
+  <text x="306" y="225" class="num" text-anchor="start">X</text>
+  <text x="170" y="38" class="num" text-anchor="middle">Y</text>
+    <path d="M 57.5 73.75 L 80 175 L 102.5 253.75 L 125 310 L 147.5 343.75 L 170 355 L 192.5 343.75 L 215 310 L 237.5 253.75 L 260 175 L 282.5 73.75"
+          fill="none" stroke="#3d7ea6" stroke-width="2.6"/>
+    <line x1="125" y1="310" x2="215" y2="310" stroke="#c99a2e" stroke-width="2" stroke-dasharray="5 3"/>
+    <circle cx="125" cy="310" r="4.5" fill="#1f2933"/>
+    <circle cx="215" cy="310" r="4.5" fill="#1f2933"/>
+  <text x="170" y="328" class="pq" text-anchor="middle" fill="#c99a2e">f(−1) = f(1) = −2</text>
+    <circle cx="170" cy="355" r="4.5" fill="#1f2933"/>
+  <text x="180" y="372" class="num" text-anchor="start">vértice (0, −3)</text>
+  <text x="176" y="60" class="pq" text-anchor="start" fill="#7b8794">eje de simetría</text>
+  <text x="170" y="405" class="pq" text-anchor="middle">Simétrica respecto al eje Y: f(−x) = f(x)</text>
+  </g>
+  <g transform="translate(0,25)">
+    <!-- PANEL B: funcion impar -->
+  <text x="540" y="30" class="et" text-anchor="middle" fill="#c0563a">g(x) = x³ − 2x  (impar)</text>
+  <line x1="420" y1="220" x2="660" y2="220" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeflecha6)"/>
+  <line x1="540" y1="335" x2="540" y2="85" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeflecha6)"/>
+  <text x="666" y="225" class="num" text-anchor="start">X</text>
+  <text x="540" y="78" class="num" text-anchor="middle">Y</text>
+    <path d="M 459 320.4 L 472.5 236.9 L 486 189.8 L 495 175 L 503 171 L 517.5 180.6 L 540 220 L 562.5 259.4 L 577 269 L 585 265 L 594 250.2 L 607.5 203.1 L 621 119.6"
+          fill="none" stroke="#c0563a" stroke-width="2.6"/>
+    <line x1="495" y1="175" x2="585" y2="265" stroke="#c99a2e" stroke-width="2" stroke-dasharray="5 3"/>
+    <circle cx="495" cy="175" r="4.5" fill="#1f2933"/>
+    <circle cx="585" cy="265" r="4.5" fill="#1f2933"/>
+    <circle cx="540" cy="220" r="5" fill="#1f2933"/>
+  <text x="480" y="165" class="num" text-anchor="end">(−1, 1)</text>
+  <text x="595" y="278" class="num" text-anchor="start">(1, −1)</text>
+  <text x="550" y="238" class="pq" text-anchor="start">centro de simetría (0, 0)</text>
+  <text x="540" y="405" class="pq" text-anchor="middle">Simétrica respecto al origen: g(−x) = −g(x)</text>
+  </g>
+</svg>

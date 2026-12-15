@@ -1,0 +1,428 @@
+---
+title: "Los estados de la materia"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 2
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Estados de agregación: sólido, líquido y gaseoso. Teoría cinético-molecular.
+  Cambios de estado y su denominación. Temperaturas de fusión y de ebullición
+  como propiedades características. Interpretación de gráficas de calentamiento.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Los cambios de estado del apartado 3 se nombran con el término científico —vaporización, condensación, sublimación— a partir de situaciones cotidianas: la ropa tendida, el vaho del espejo, la escarcha."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "El problema del vaso de agua abre el tema como hipótesis a contrastar, y el ejercicio ●●● del apartado 5 pide construir la gráfica de enfriamiento."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 4 (tabla de temperaturas de fusión y ebullición) y apartado 5 (gráfica de calentamiento): los mismos datos en tabla y en gráfica."
+objetivos:
+  - "Describir las propiedades de sólidos, líquidos y gases"
+  - "Explicar cada estado a partir del movimiento y la unión de sus partículas"
+  - "Nombrar los seis cambios de estado y poner un ejemplo cotidiano de cada uno"
+  - "Determinar el estado de una sustancia a una temperatura dada usando una tabla"
+  - "Interpretar una gráfica de calentamiento e identificar en ella los cambios de estado"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/LaMateria2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_1eso_la_materia-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introduce la teoría cinética y qué actividades se proponen. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Describir las propiedades de sólidos, líquidos y gases"
+    actividades: "Apartado 1 (Tres estados, tres comportamientos), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar cada estado a partir del movimiento y la unión de sus partículas"
+    actividades: "Apartado 2 (Por qué se comportan así: la teoría cinética), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Nombrar los seis cambios de estado y poner un ejemplo cotidiano de cada uno"
+    actividades: "Apartado 3 (Los cambios de estado), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Determinar el estado de una sustancia a una temperatura dada usando una tabla"
+    actividades: "Apartado 4 (Cada sustancia cambia a su temperatura), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Interpretar una gráfica de calentamiento e identificar en ella los cambios de estado"
+    actividades: "Apartado 5 (La gráfica de calentamiento), ejercicios de esa sección"
+    criterio: "2.2, 3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un vaso de agua olvidado\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La materia |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Leer un termómetro; números negativos; interpretar una gráfica sencilla |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** las propiedades de sólidos, líquidos y gases.
+2. **Explicar** cada estado a partir de cómo se mueven y se unen sus partículas.
+3. **Nombrar** los seis cambios de estado y dar un ejemplo cotidiano de cada uno.
+4. **Determinar** el estado de una sustancia a una temperatura dada usando una tabla.
+5. **Interpretar** una gráfica de calentamiento e identificar los cambios de estado.
+
+## ¿Qué necesitas recordar?
+
+1. Ordena de menor a mayor: $-10$, $5$, $-114$, $0$.
+2. ¿A qué temperatura hierve el agua? ¿Y a cuál se congela?
+3. ¿Qué ocupa más espacio: un litro de agua o un litro de aire?
+4. En una gráfica, ¿qué significa que la línea sea horizontal?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $-114 < -10 < 0 < 5$.
+2. Hierve a 100 ºC y se congela a 0 ºC (a la presión normal).
+3. Ocupan lo mismo: un litro es un litro. Lo que cambia es la **masa** que hay en ese litro — eso lo viste en el tema de densidad.
+4. Que la magnitud del eje vertical **no cambia** aunque pase el tiempo.
+
+Si has dudado en la 3, vuelve un momento al tema anterior antes de seguir.
+:::
+
+## Un vaso de agua olvidado
+
+Dejas un vaso de agua encima de la mesa y te vas de fin de semana. Al volver, el
+nivel ha bajado bastante.
+
+El agua no se ha derramado ni se la ha bebido nadie. Tampoco ha hervido: en la
+cocina no ha habido más de 25 ºC en todo el fin de semana, y tú sabes que el
+agua hierve a 100.
+
+**¿A dónde se ha ido?**
+
+Para responder no basta con mirar el agua por fuera. Hay que imaginarse de qué
+está hecha por dentro, y eso es justo lo que hace este tema.
+
+## 1. Tres estados, tres comportamientos
+
+La misma sustancia puede presentarse de tres formas distintas, que llamamos
+**estados de agregación**. El agua es el ejemplo fácil: hielo, agua líquida y
+vapor son la misma sustancia en tres estados.
+
+Se diferencian en dos cosas: si tienen forma propia y si se pueden comprimir.
+
+| | Sólido | Líquido | Gas |
+|---|---|---|---|
+| **Forma** | Fija | La del recipiente | La del recipiente |
+| **Volumen** | Fijo | Fijo | El del recipiente |
+| **¿Se comprime?** | Casi nada | Casi nada | Sí, mucho |
+
+Fíjate en la columna del líquido: tiene volumen fijo pero no forma fija. Por eso
+medio litro de agua sigue siendo medio litro lo eches en un vaso alto o en un
+plato llano, aunque su aspecto cambie por completo.
+
+::: {.callout-note title="Vocabulario"}
+- **Estado de agregación**: cada una de las tres formas —sólido, líquido o gas— en que puede presentarse una sustancia.
+- **Comprimir**: reducir el volumen apretando, sin quitar materia.
+:::
+
+### Ejemplo resuelto
+
+*¿Por qué puedes inflar una rueda de bicicleta metiendo cada vez más aire, pero
+no puedes hacer lo mismo con agua?*
+
+El aire es un **gas** y se comprime: cabe más cantidad en el mismo volumen si
+aprietas. Por eso el inflador funciona.
+
+El agua es un **líquido** y su volumen es fijo: por mucho que empujes, no
+consigues meter más agua en el mismo espacio. Si insistes, lo que se rompe es
+el recipiente.
+
+### Ejemplo a medias
+
+*Clasifica en sólido, líquido o gas: una piedra, el vapor de agua, la leche.*
+
+- La piedra tiene forma y volumen fijos → \_\_\_\_\_\_\_\_
+- El vapor ocupa todo el recipiente → \_\_\_\_\_\_\_\_
+- La leche toma la forma del vaso pero mantiene su volumen → \_\_\_\_\_\_\_\_
+
+### Ejercicios
+
+1. ● ¿Qué estado no tiene forma propia pero sí volumen propio?
+2. ● Pon dos ejemplos de gases que haya ahora mismo en la clase.
+3. ●● Explica por qué un globo se puede apretar y una canica no.
+4. ●●● Un gas se escapa de una bombona y se reparte por toda la habitación. ¿Qué propiedad de los gases explica esto?
+
+## 2. Por qué se comportan así: la teoría cinética
+
+Toda la materia está formada por **partículas** diminutas que no paran quietas.
+La diferencia entre los tres estados está en dos cosas: **cómo de juntas** están
+esas partículas y **cuánto se mueven**.
+
+| | Sólido | Líquido | Gas |
+|---|---|---|---|
+| **Unión** | Muy fuerte | Media | Casi ninguna |
+| **Distancia** | Muy juntas | Juntas | Muy separadas |
+| **Movimiento** | Vibran en su sitio | Se deslizan unas sobre otras | Se mueven libres y rápido |
+
+![Fíjate en que en el sólido y en el líquido las partículas están igual de juntas: la diferencia es el **orden**. Lo que cambia de verdad al llegar al gas es el **hueco** entre ellas.](figuras/estados-particulas.svg){#fig-particulas fig-alt="Tres recuadros con partículas dibujadas como círculos. En el sólido forman una retícula regular, se tocan y solo vibran en su sitio. En el líquido se tocan también, pero están desordenadas y se deslizan unas sobre otras. En el gas hay muy pocas en el mismo espacio, muy separadas, con trayectorias largas en todas direcciones."}
+
+Con esto ya puedes explicar la tabla del apartado anterior sin memorizarla:
+
+- El **sólido** tiene forma fija porque sus partículas están sujetas en su sitio: vibran, pero no se van.
+- El **líquido** no tiene forma fija porque sus partículas resbalan unas sobre otras, aunque siguen tocándose. Por eso su volumen no cambia.
+- El **gas** se comprime porque entre sus partículas hay hueco de sobra. Comprimir un gas es acercar sus partículas, no aplastarlas.
+
+::: {.callout-tip title="Recuerda"}
+Comprimir no es hacer las partículas más pequeñas. Es **juntarlas más**. Las
+partículas no cambian de tamaño nunca.
+:::
+
+### Ejemplo resuelto
+
+*Un gas se puede comprimir mucho y un sólido casi nada. Explícalo con las
+partículas.*
+
+En el gas las partículas están muy separadas: hay mucho espacio vacío entre
+ellas. Al apretar, ese espacio se reduce y el volumen baja bastante.
+
+En el sólido las partículas ya están pegadas unas a otras. No hay hueco que
+quitar, así que aunque aprietes fuerte el volumen apenas cambia.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que las partículas de un sólido están quietas. **No lo están**: vibran
+constantemente, solo que sin moverse de su posición.
+
+Un sólido no es materia parada, es materia con las partículas atadas corto.
+Cuando calientas un sólido, lo que haces es que vibren más fuerte, y si vibran
+lo suficiente acaban soltándose: eso es la fusión.
+:::
+
+### Ejercicios
+
+1. ● ¿En qué estado están las partículas más separadas?
+2. ●● Dibuja con círculos cómo se colocarían las partículas en los tres estados.
+3. ●● Un olor se extiende por toda la habitación en pocos minutos. Explícalo con la teoría cinética.
+4. ●●● ¿Por qué un líquido tiene volumen fijo si sus partículas se mueven?
+
+## 3. Los cambios de estado
+
+Al calentar o enfriar una sustancia, cambia el estado en el que está. Cada paso
+tiene su nombre, y conviene aprenderlos en pareja: uno al calentar y su
+contrario al enfriar.
+
+| Cambio | Nombre | Ejemplo cotidiano |
+|---|---|---|
+| Sólido → Líquido | **Fusión** | Un helado que se derrite |
+| Líquido → Sólido | **Solidificación** | El agua de la cubitera |
+| Líquido → Gas | **Vaporización** | La ropa que se seca |
+| Gas → Líquido | **Condensación** | El vaho en el espejo del baño |
+| Sólido → Gas | **Sublimación** | El ambientador sólido que se gasta |
+| Gas → Sólido | **Sublimación inversa** | La escarcha en el cristal del coche |
+
+![Los seis cambios, colocados por parejas. Cada flecha roja tiene justo debajo su contraria en azul: si sabes uno, sabes el otro.](figuras/cambios-estado.svg){#fig-cambios fig-alt="Tres cajas en fila: sólido, líquido y gas. Entre cajas contiguas, una flecha roja hacia la derecha indica el cambio al calentar —fusión y vaporización— y una flecha azul hacia la izquierda el cambio al enfriar —condensación y solidificación—. Dos arcos que se saltan la caja del líquido unen directamente sólido y gas: sublimación al calentar y sublimación inversa al enfriar."}
+
+Fíjate en que los de la izquierda (fusión, vaporización, sublimación) ocurren
+al **calentar**, y los tres restantes al **enfriar**. Y fíjate también en los
+dos arcos de la @fig-cambios: la sublimación se salta la casilla del líquido,
+que es justo lo que la hace rara.
+
+Con esto ya puedes contestar a lo del vaso de agua: se ha **vaporizado**. Y no
+hizo falta llegar a 100 ºC, porque un líquido se evapora poco a poco por su
+superficie a cualquier temperatura. Hervir es otra cosa: es vaporizarse de golpe
+y en todo el líquido a la vez.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: cuando el hielo se funde, ¿qué les pasa a sus partículas?
+Contéstalo con las palabras "vibrar" y "soltarse".
+:::
+
+### Ejemplo resuelto
+
+*Sacas una lata fría de la nevera y al rato está mojada por fuera. ¿De dónde
+sale ese agua?*
+
+No sale de dentro de la lata: sale del aire. El aire de la habitación contiene
+vapor de agua. Al tocar la superficie fría de la lata, ese vapor se enfría y
+pasa a líquido.
+
+Es una **condensación**: gas → líquido. La misma que empaña el espejo cuando te
+duchas.
+
+### Ejercicios
+
+1. ● ¿Cómo se llama el paso de líquido a sólido?
+2. ● ¿Qué cambio de estado ocurre al tender la ropa?
+3. ●● Nombra el cambio y di si hay que calentar o enfriar: vapor → agua; hielo → agua; agua → vapor.
+4. ●●● El hielo seco pasa directamente de sólido a gas. ¿Cómo se llama ese cambio y qué lo hace distinto de la fusión?
+
+## 4. Cada sustancia cambia a su temperatura
+
+Aquí viene lo importante: **la temperatura a la que una sustancia funde o hierve
+es siempre la misma**, y es distinta para cada sustancia. Es decir, son
+propiedades características, igual que la densidad del tema anterior.
+
+| Sustancia | Fusión (ºC) | Ebullición (ºC) |
+|---|---|---|
+| Oxígeno | −219 | −183 |
+| Nitrógeno | −210 | −196 |
+| Etanol | −114 | 78 |
+| Mercurio | −39 | 357 |
+| **Agua** | **0** | **100** |
+| Aluminio | 660 | 2 519 |
+| Hierro | 1 538 | 2 861 |
+
+Con esta tabla puedes saber en qué estado está cualquiera de esas sustancias a
+cualquier temperatura, con una regla de tres pasos:
+
+- Si la temperatura es **menor** que la de fusión → **sólido**.
+- Si está **entre** las dos → **líquido**.
+- Si es **mayor** que la de ebullición → **gas**.
+
+### Ejemplo resuelto
+
+*¿En qué estado está el etanol a 25 ºC?*
+
+Miramos sus dos temperaturas: funde a −114 ºC y hierve a 78 ºC.
+
+¿Dónde cae 25? Está por encima de −114 y por debajo de 78, o sea **entre las
+dos**. Por tanto el etanol a 25 ºC es **líquido**.
+
+### Ejemplo a medias
+
+*¿En qué estado está el oxígeno a 25 ºC?*
+
+Sus temperaturas son −219 ºC y −183 ºC.
+
+Compara: 25 ºC es mayor que −183 ºC, así que el oxígeno está en estado
+\_\_\_\_\_\_\_\_. Y eso encaja con lo que ya sabías: el oxígeno del aire que
+respiras.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Liarse con los números negativos. Cuidado: **−183 es mayor que −219**, aunque
+"parezca" más pequeño.
+
+Truco: colócalos en una recta. Cuanto más a la derecha, más caliente. El −219
+está más a la izquierda, así que es más frío.
+:::
+
+### Ejercicios
+
+1. ● ¿En qué estado está el hierro a 25 ºC?
+2. ●● ¿Y el mercurio a −50 ºC? Justifícalo con los dos números de la tabla.
+3. ●● Ordena de menor a mayor las temperaturas de fusión de la tabla.
+4. ●●● Necesitas un líquido que aguante sin hervir dentro de un horno a 300 ºC. ¿Cuál de la tabla te sirve? ¿Por qué los demás no?
+
+## 5. La gráfica de calentamiento
+
+Si calientas hielo y vas midiendo su temperatura cada minuto, sale una gráfica
+con una forma muy reconocible:
+
+![Cinco tramos: sube el hielo, se para en 0 ºC mientras funde, sube el agua líquida, se para en 100 ºC mientras hierve y sube el vapor.](figuras/curva-calentamiento.svg){#fig-curva fig-alt="Gráfica de temperatura frente a tiempo. La línea parte de veinte grados bajo cero y sube mientras la muestra es hielo. Al llegar a cero grados se vuelve horizontal durante un tramo largo: es la fusión, y ahí conviven hielo y agua líquida. Después vuelve a subir como agua líquida hasta cien grados, donde aparece un segundo tramo horizontal todavía más largo: la ebullición. Terminada la ebullición, la línea sube de nuevo ya como vapor."}
+
+Lo llamativo son los **tramos horizontales**. Ahí estás calentando, pero el
+termómetro no sube. ¿Por qué?
+
+Porque durante un cambio de estado toda la energía que entra se emplea en
+separar las partículas, no en que se muevan más deprisa. Y la temperatura mide
+justo eso último. Cuando termina el cambio, la temperatura vuelve a subir.
+
+### Ejemplo resuelto
+
+*En la gráfica de arriba, ¿qué hay en el vaso durante el tramo horizontal de
+0 ºC?*
+
+Hielo y agua líquida **a la vez**. Ese tramo dura desde que empieza a fundirse
+el primer trozo hasta que se funde el último.
+
+Por eso un vaso con hielo y agua se mantiene a 0 ºC: mientras quede hielo, la
+temperatura no sube.
+
+### Ejercicios
+
+1. ● ¿Qué representa el eje vertical de la gráfica?
+2. ●● ¿Qué significa un tramo horizontal en una gráfica de calentamiento?
+3. ●● Al calentar etanol, ¿a qué temperatura aparecería su tramo horizontal de ebullición?
+4. ●●● Dibuja la gráfica de **enfriamiento** del agua desde 120 ºC hasta −20 ºC. ¿Dónde estarían ahora los tramos horizontales?
+
+## Resumen visual
+
+Tres figuras y una tabla resumen el tema entero:
+
+- Las partículas de los tres estados: @fig-particulas.
+- Los seis cambios y su pareja: @fig-cambios.
+- Qué pasa con la temperatura al calentar: @fig-curva.
+
+| Si la temperatura es… | La sustancia está… |
+|---|---|
+| Menor que la de fusión | Sólida |
+| Entre fusión y ebullición | Líquida |
+| Mayor que la de ebullición | Gaseosa |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Hay tres estados: sólido (forma y volumen fijos), líquido (solo volumen fijo) y gas (ninguno de los dos).
+2. La diferencia está en las partículas: cuanto más juntas y menos móviles, más sólido.
+3. Los cambios van por parejas: fusión/solidificación, vaporización/condensación, sublimación/sublimación inversa.
+4. Cada sustancia funde y hierve a su temperatura, y esos valores la identifican.
+5. Durante un cambio de estado la temperatura no sube: la gráfica se queda plana.
+:::
+
+## Autoevaluación
+
+1. Completa: el estado que tiene volumen fijo pero no forma fija es el \_\_\_\_\_\_.
+2. Explica con partículas por qué un gas se comprime y un líquido no.
+3. Nombra los seis cambios de estado y di, para cada uno, si hay que calentar o enfriar.
+4. **Verdadero o falso, justificando:** "Las partículas de un sólido están quietas".
+5. Usando la tabla, di en qué estado está el nitrógeno a 25 ºC.
+6. Usando la tabla, di en qué estado está el mercurio a 400 ºC.
+7. **Encuentra el error.** Un alumno escribe: *"El agua solo se evapora cuando llega a 100 ºC"*. ¿Qué falla en esa frase?
+8. ¿Qué ocurre con la temperatura mientras una sustancia está fundiéndose?
+9. **Empareja** cada ejemplo con su cambio: vaho en el espejo · charco que desaparece · cubito en el congelador.
+10. Explica por qué un vaso con hielo y agua se mantiene a 0 ºC aunque esté en una habitación a 25 ºC.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **líquido**.
+
+2. En el gas las partículas están muy separadas y entre ellas hay espacio vacío: al apretar, ese hueco se reduce. En el líquido ya están en contacto, no queda hueco que quitar y el volumen no cambia.
+
+3. Fusión (calentar) · Solidificación (enfriar) · Vaporización (calentar) · Condensación (enfriar) · Sublimación (calentar) · Sublimación inversa (enfriar).
+
+4. **Falso.** Vibran continuamente en su posición. Lo que no hacen es desplazarse: están unidas con fuerza a sus vecinas.
+
+5. Nitrógeno: funde a −210 ºC y hierve a −196 ºC. Como 25 ºC es mayor que −196 ºC, está en estado **gaseoso**.
+
+6. Mercurio: funde a −39 ºC y hierve a 357 ºC. Como 400 ºC supera los 357 ºC, está en estado **gaseoso**.
+
+7. Confunde evaporarse con hervir. Un líquido se **evapora** por su superficie a cualquier temperatura —por eso se seca la ropa tendida—. A 100 ºC lo que hace el agua es **hervir**, que es vaporizarse en todo el líquido a la vez.
+
+8. **No cambia.** Toda la energía que entra se usa en separar las partículas, no en acelerarlas, y la temperatura mide lo segundo. Por eso la gráfica sale plana.
+
+9. Vaho en el espejo → condensación · Charco que desaparece → vaporización · Cubito en el congelador → solidificación.
+
+10. Porque mientras quede hielo por fundir, toda la energía que entra desde la habitación se emplea en la fusión y no en subir la temperatura. Solo cuando se ha fundido el último trozo empieza a calentarse el agua.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir los tres estados | | | |
+| Explicarlos con las partículas | | | |
+| Nombrar los cambios de estado | | | |
+| Usar la tabla de temperaturas | | | |
+| Interpretar la gráfica de calentamiento | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Estados de la materia: fundamentos"** — PhET Interactive Simulations, Universidad de Colorado. Permite calentar y enfriar una sustancia y ver a la vez las partículas y el termómetro. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/states-of-matter-basics>
+- **Simulación "Cambio de fase"** — PhET, Universidad de Colorado. Versión más completa, con control de presión además de temperatura. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/states-of-matter>

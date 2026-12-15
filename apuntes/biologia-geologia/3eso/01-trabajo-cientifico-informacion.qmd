@@ -1,0 +1,467 @@
+---
+title: "El trabajo científico y la información fiable"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 1
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Proyecto científico"
+saberes_basicos: >
+  Metodología científica: formulación de preguntas, hipótesis y conjeturas con
+  perspectiva científica. Fuentes fidedignas de información científica:
+  reconocimiento y utilización. Técnicas de búsqueda y selección de información.
+  Modelado como método de representación. Métodos de análisis de resultados y
+  diferenciación entre correlación y causalidad. Tipos de variables.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones sobre Biología y Geología localizando, seleccionando y organizando información de distintas fuentes y citándolas correctamente."
+    donde: "Apartado 4: la jerarquía de fuentes en ciencia y cómo se cita, incluida la diferencia entre un artículo revisado por pares y una nota de prensa."
+  - codigo: "2.2"
+    texto: "Reconocer la información sobre temas biológicos y geológicos con base científica, distinguiéndola de pseudociencias, bulos, teorías conspiratorias y creencias infundadas y manteniendo una actitud escéptica ante estos."
+    donde: "Apartado 5 entero: los rasgos que delatan una pseudociencia y el análisis de casos concretos que circulan hoy."
+  - codigo: "3.1"
+    texto: "Plantear preguntas e hipótesis e intentar realizar predicciones sobre fenómenos biológicos o geológicos que puedan ser respondidas o contrastadas utilizando métodos científicos."
+    donde: "Apartado 1: convertir una observación en una hipótesis que además prediga algo comprobable, que es lo que la hace útil."
+  - codigo: "3.2"
+    texto: "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y geológicos de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada."
+    donde: "Apartado 2: tipos de variable, grupo de control, muestra y el diseño a doble ciego con placebo."
+  - codigo: "3.4"
+    texto: "Interpretar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas."
+    donde: "Apartado 3: correlación frente a causalidad, y qué hace falta para poder afirmar que una cosa causa otra."
+objetivos:
+  - "Formular una hipótesis que permita hacer predicciones comprobables"
+  - "Identificar los tipos de variable de un experimento y diseñar su control"
+  - "Distinguir correlación de causalidad y explicar por qué no es lo mismo"
+  - "Jerarquizar fuentes de información científica y citarlas correctamente"
+  - "Reconocer los rasgos que delatan una pseudociencia o un bulo"
+fuentes:
+  - id: edia
+    documento: "biologia_geologia/investigando_saludables y biologia_geologia/proyecto_ciborg"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de indagación y del nivel de exigencia del trabajo por proyectos en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta de la secuencia del bloque de método científico en 3º ESO. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Formular una hipótesis que permita hacer predicciones comprobables"
+    actividades: "Apartado 1 (De la observación a la predicción), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Identificar los tipos de variable de un experimento y diseñar su control"
+    actividades: "Apartado 2 (Las variables y su control), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Distinguir correlación de causalidad y explicar por qué no es lo mismo"
+    actividades: "Apartado 3 (Correlación no es causalidad), ejercicios de esa sección"
+    criterio: "3.4"
+  - objetivo: "Jerarquizar fuentes de información científica y citarlas correctamente"
+    actividades: "Apartado 4 (De dónde sale la información), ejercicios de esa sección"
+    criterio: "2.1"
+  - objetivo: "Reconocer los rasgos que delatan una pseudociencia o un bulo"
+    actividades: "Apartado 5 (Pseudociencia, bulos y conspiraciones), ejercicios de esa sección"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un titular con dos lecturas\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | A · Proyecto científico |
+| **Sesiones** | 6 |
+| **Se da por sabido** | El método científico y el grupo de control de 1º ESO; porcentajes; leer una gráfica |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Formular** una hipótesis que permita hacer predicciones comprobables.
+2. **Identificar** los tipos de variable y diseñar su control.
+3. **Distinguir** correlación de causalidad.
+4. **Jerarquizar** fuentes científicas y citarlas.
+5. **Reconocer** los rasgos de una pseudociencia o un bulo.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿para qué sirve un grupo de control?
+2. De 1º ESO: ¿qué tres preguntas hay que hacerse ante una fuente de internet?
+3. ¿Qué significa que dos cosas «vayan juntas»?
+4. Si en un pueblo hay más cigüeñas y también nacen más niños, ¿traen los niños las cigüeñas?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Para tener con qué comparar: es el grupo al que no se le aplica el cambio.
+2. Quién la firma, si está actualizada y si dice de dónde saca la información.
+3. Que cuando una sube, la otra también —o baja—, de forma sistemática.
+4. No. Pero explicar **por qué** los datos pueden decir eso sin que sea cierto es
+   exactamente el apartado 3 de este tema.
+:::
+
+## Un titular con dos lecturas
+
+«**Las personas que desayunan tienen menos sobrepeso.**»
+
+El titular es real, aparece cada pocos meses, y detrás hay estudios de verdad
+con miles de participantes. El dato es cierto: quien desayuna pesa menos, de
+media.
+
+De ahí casi todo el mundo saca la conclusión obvia: desayunar adelgaza, así que
+hay que desayunar.
+
+Y sin embargo esa conclusión **no se sigue de ese dato**. Podría ser cierta, pero
+el estudio no lo demuestra.
+
+**¿Qué falta para poder afirmarlo?** Eso es lo que separa a alguien que lee
+titulares de alguien que entiende cómo funciona la ciencia, y de eso va este
+tema.
+
+## 1. De la observación a la predicción
+
+En 1º de ESO viste que una hipótesis es una explicación provisional que se puede
+comprobar. Ahora hay que añadirle un requisito: **una buena hipótesis predice
+algo**.
+
+No basta con explicar lo que ya ha pasado; hay que arriesgarse a decir qué
+pasará si la hipótesis es cierta. Esa predicción es lo que después se comprueba.
+
+| | Explicación sin predicción | Hipótesis con predicción |
+|---|---|---|
+| **Ejemplo** | «Estas plantas están amarillas porque les falta algo» | «Estas plantas están amarillas por falta de nitrógeno; **si les añado nitrógeno, en dos semanas reverdecerán**» |
+| **¿Se puede comprobar?** | No hay nada que medir | Sí: se añade y se mira |
+| **¿Puede fallar?** | Nunca | Sí, y eso es lo bueno |
+
+Fíjate en el detalle: la segunda **puede salir mal**, y por eso vale. Una idea
+que no se arriesga a nada tampoco puede confirmarse.
+
+::: {.callout-note title="Vocabulario"}
+- **Hipótesis**: explicación provisional que permite deducir predicciones comprobables.
+- **Predicción**: lo que debería observarse si la hipótesis fuera cierta.
+- **Falsable**: que existe algún resultado imaginable capaz de refutarlo.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué le tiene que añadir una hipótesis a una simple explicación?
+2. ●● Convierte en hipótesis con predicción: «los caracoles del jardín se han multiplicado este año».
+3. ●● ¿Por qué una idea que nunca puede fallar no sirve en ciencia?
+4. ●●● Escribe una hipótesis con predicción sobre por qué algunas plantas del centro crecen peor que otras.
+
+## 2. Las variables y su control
+
+Un experimento serio se diseña identificando qué papel juega cada cosa.
+
+| Tipo de variable | Qué es | Ejemplo (efecto de un fertilizante) |
+|---|---|---|
+| **Independiente** | La que el investigador **cambia** a propósito | Cantidad de fertilizante |
+| **Dependiente** | La que se **mide** para ver el efecto | Altura de la planta |
+| **Controladas** | Las que se mantienen **iguales** en todos los grupos | Luz, agua, tierra, temperatura |
+| **Extrañas** | Las que podrían influir y no habías previsto | La posición en el invernadero |
+
+Las **extrañas** son las peligrosas, porque no se ven venir. Si por casualidad
+todas las macetas con fertilizante quedan junto a la ventana, el resultado
+saldrá bien y por el motivo equivocado.
+
+### 2.1 Contra las variables extrañas: azar y ceguera
+
+Hay dos herramientas, y las dos son ingeniosas:
+
+- **Asignación al azar.** Si decides con un sorteo qué maceta va a cada grupo, las
+  variables extrañas se reparten por igual entre ellos, incluidas las que no
+  conoces. Es la única defensa contra lo que no se te ha ocurrido.
+- **Doble ciego.** En estudios con personas, ni el participante ni quien lo
+  evalúa saben quién ha recibido el tratamiento real y quién un **placebo**, una
+  sustancia sin efecto. Así se evita que las expectativas de unos y otros
+  contaminen el resultado.
+
+El efecto placebo es real y potente: la gente mejora al creer que la están
+tratando. Por eso, si un tratamiento nuevo solo se compara con «no hacer nada»,
+el estudio no vale gran cosa.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que un experimento con muchos participantes es automáticamente fiable.
+
+**El tamaño no arregla un diseño malo.** Si el estudio no tiene grupo de control,
+o no asigna al azar, o quien mide sabe qué grupo está mirando, aumentar la
+muestra solo hace que el error salga con más decimales.
+
+Un ensayo bien diseñado con 200 personas vale más que uno chapucero con 20 000.
+:::
+
+### Ejercicios
+
+1. ● En un experimento sobre el efecto de la luz en el crecimiento, ¿cuál es la variable independiente?
+2. ● ¿Qué es un placebo?
+3. ●● ¿Para qué sirve asignar los sujetos al azar? ¿Qué problema resuelve?
+4. ●● Explica qué significa que un ensayo sea a doble ciego y por qué se hace.
+5. ●●● Diseña un experimento para comprobar si una infusión reduce el dolor de cabeza. Di qué grupos harías y cómo evitarías el efecto placebo.
+
+## 3. Correlación no es causalidad
+
+Aquí está la idea más importante de todo el tema, y la que más se incumple en
+los titulares.
+
+Dos variables están **correlacionadas** cuando varían juntas de forma
+sistemática. Eso es un hecho estadístico y se mide.
+
+Que una **cause** la otra es una afirmación mucho más fuerte, y una correlación
+por sí sola **no la demuestra**. Cuando ves que A y B van juntas, hay al menos
+cuatro explicaciones posibles:
+
+| Posibilidad | Qué significa | Ejemplo |
+|---|---|---|
+| **A causa B** | La conclusión que sueles asumir | Fumar causa cáncer de pulmón |
+| **B causa A** | La flecha va al revés | ¿Duermen mal los estresados o estresa dormir mal? |
+| **Una tercera causa las dos** | Hay un factor oculto | Helados y ahogamientos suben juntos: la causa es el **verano** |
+| **Casualidad** | No hay ninguna relación | Con datos suficientes, siempre aparecen coincidencias absurdas |
+
+### 3.1 Vuelta al desayuno
+
+Ya puedes resolver el titular del principio. ¿Por qué desayunar y pesar menos
+van juntos?
+
+- Podría ser que desayunar ayude, sí.
+- O al revés: quien está a dieta o cuida su peso desayuna más.
+- O que haya un **tercer factor**: quien desayuna suele tener horarios
+  ordenados, duerme mejor, fuma menos y hace más ejercicio. Todo eso influye en
+  el peso, y todo eso viene junto.
+
+Para poder afirmar que desayunar causa algo haría falta un **experimento**:
+coger personas parecidas, asignarlas al azar a desayunar o no, y comparar. Un
+estudio observacional, por grande que sea, no sustituye eso.
+
+::: {.callout-tip title="Recuerda"}
+La regla práctica: cuando leas «se ha relacionado con», «se asocia a» o «las
+personas que… tienen más…», estás ante una **correlación**. Si el titular
+concluye «causa», «previene» o «provoca», el titular ha ido más lejos que el
+estudio.
+:::
+
+### Ejemplo resuelto
+
+*Un estudio encuentra que los niños que tienen más libros en casa sacan mejores
+notas. ¿Comprar libros mejora las notas?*
+
+No se puede concluir eso. Analicemos las cuatro posibilidades:
+
+- **A causa B**: es posible; tener libros a mano puede fomentar la lectura.
+- **B causa A**: poco probable en este caso.
+- **Tercera causa**: muy probable. Las familias con más libros suelen tener más
+  estudios, más recursos y más costumbre de leer con los hijos. Eso influye en
+  las notas por muchas vías, y los libros son solo un síntoma de ello.
+
+Conclusión: llenar una casa de libros sin cambiar nada más probablemente no
+mejore las notas. La correlación es real; la causa, otra.
+
+### Ejercicios
+
+1. ● ¿Qué significa que dos variables estén correlacionadas?
+2. ●● Explica con el ejemplo del verano por qué helados y ahogamientos suben a la vez.
+3. ●● Un estudio dice que quien hace deporte se pone menos enfermo. Propón una explicación distinta de «el deporte protege».
+4. ●● ¿Qué tipo de estudio hace falta para poder hablar de causa?
+5. ●●● Busca un titular de salud reciente y analiza si describe una correlación o una causa. Cita la fuente.
+
+### Ejemplo a medias
+
+*Un estudio observa que los pueblos con más cigüeñas tienen más nacimientos.
+¿Traen las cigüeñas a los niños?*
+
+- ¿Hay **correlación** entre las dos variables? `______`
+- ¿Basta eso para afirmar que una **causa** la otra? `______`
+
+Busca una tercera variable que explique las dos a la vez. Pista: los pueblos
+grandes tienen más edificios con tejado y también más habitantes.
+
+- Variable oculta: `________________________`
+- Conclusión correcta: hay correlación pero `______` causalidad.
+
+## 4. De dónde sale la información
+
+No todas las fuentes valen lo mismo, y en ciencia hay una jerarquía bastante
+clara:
+
+| Nivel | Qué es | Fiabilidad |
+|---|---|---|
+| **Revisiones sistemáticas** | Reúnen y comparan todos los estudios sobre un tema | La más alta |
+| **Artículos revisados por pares** | Investigación original, examinada por otros científicos antes de publicarse | Alta |
+| **Organismos oficiales** | Ministerios, OMS, agencias científicas | Alta |
+| **Divulgación seria** | Prensa científica, museos, universidades | Media; depende de a quién cite |
+| **Nota de prensa** | Resumen que emite la propia institución | Cuidado: suele exagerar |
+| **Publicación en redes** | Sin filtro | La más baja |
+
+La **revisión por pares** es la clave del sistema: antes de publicarse, otros
+investigadores del campo examinan el trabajo y pueden rechazarlo. No es
+infalible, pero es el mejor filtro que existe.
+
+Y presta atención al penúltimo nivel, que es donde se rompen las cosas: buena
+parte de los titulares disparatados no vienen de un estudio malo, sino de una
+**nota de prensa** que exageró un estudio correcto, y de un periodista que
+exageró la nota.
+
+### 4.1 Cómo se cita
+
+Citar no es un formalismo: es lo que permite a otra persona ir a comprobar lo
+que dices. Como mínimo hacen falta autoría, título, dónde está publicado, fecha
+y, si es una web, la fecha de consulta.
+
+Y una recomendación práctica: **cita la fuente que has leído**, no la que la
+fuente cita. Si has leído una noticia que menciona un estudio, o vas al estudio
+o citas la noticia.
+
+### Ejercicios
+
+1. ● ¿Qué es la revisión por pares?
+2. ● Ordena de más a menos fiable: una publicación en redes, un artículo revisado por pares, una nota de prensa.
+3. ●● ¿Por qué una revisión sistemática es más fiable que un solo estudio?
+4. ●● ¿Qué datos mínimos hacen falta para citar una página web?
+5. ●●● Encuentras una noticia que dice «según un estudio de la Universidad X». Explica los pasos que darías para comprobarlo.
+
+## 5. Pseudociencia, bulos y conspiraciones
+
+El criterio 2.2 del currículo pide expresamente saber distinguirlos. No es un
+adorno: es una competencia de supervivencia informativa.
+
+### 5.1 Qué delata a una pseudociencia
+
+| Señal | Por qué desconfiar |
+|---|---|
+| **No es falsable** | Cualquier resultado se explica a su favor |
+| **Se apoya en testimonios**, no en datos | Un caso no es una prueba, y los que fallaron no cuentan su historia |
+| **Apela a la antigüedad o a lo natural** | Ni lo viejo ni lo natural implica que funcione: la cicuta es natural |
+| **No cambia nunca** | La ciencia se corrige; una pseudociencia lleva décadas igual |
+| **Usa palabras científicas sin definirlas** | «Energía», «cuántico», «frecuencia vibratoria» fuera de contexto |
+| **Denuncia una conspiración** | Si nadie la acepta es «porque la ocultan», nunca porque no funcione |
+| **Vende algo** | Casi siempre hay un producto al final |
+
+### 5.2 El rasgo que más avisa
+
+De todos, el más revelador es el de la **conspiración**: convertir el hecho de
+que la comunidad científica rechace una idea en la prueba de que la idea es
+buena.
+
+Ese razonamiento es una trampa cerrada. Si los datos apoyan la idea, es que
+funciona; si no la apoyan, es que hay un complot. Nunca puede perder, y por eso
+no dice nada.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: una hipótesis vale si puede fallar. Relaciónalo con la primera
+señal de la tabla. ¿Por qué «no ser falsable» es una descalificación tan grave?
+:::
+
+### 5.3 Cómo comprobarlo tú
+
+Cuatro pasos que puedes dar en cinco minutos:
+
+1. **Busca la fuente original.** ¿Existe el estudio? ¿Dice lo que el titular
+   dice?
+2. **Mira quién lo firma** y si vende algo relacionado.
+3. **Busca qué dicen los organismos oficiales** sobre ese tema.
+4. **Desconfía de lo que te da la razón demasiado bien.** Lo que encaja
+   perfectamente con lo que ya creías merece más comprobación, no menos.
+
+El cuarto es el difícil, porque va contra uno mismo. Todos tendemos a creernos
+lo que nos conviene creer, y los científicos también: por eso existen el doble
+ciego y la revisión por pares.
+
+### Ejercicios
+
+1. ● Nombra tres rasgos que delatan a una pseudociencia.
+2. ● ¿Por qué un testimonio personal no es una prueba científica?
+3. ●● Explica por qué apelar a que algo es «natural» no demuestra que sea seguro.
+4. ●● ¿Por qué el argumento de la conspiración es una trampa cerrada?
+5. ●●● Elige un producto o una terapia que hayas visto anunciada y analízala con la tabla del apartado 5.1. Cita dónde la has encontrado.
+
+## Resumen visual
+
+**Una hipótesis útil**
+
+Explica **y** predice · puede fallar · se comprueba con un experimento
+
+**Las variables**
+
+| Independiente | Dependiente | Controladas | Extrañas |
+|---|---|---|---|
+| La que cambias | La que mides | Las que igualas | Las que no viste venir |
+
+Contra las extrañas: **azar** y **doble ciego con placebo**.
+
+**Correlación no es causalidad**
+
+Si A y B van juntas, puede ser que A cause B, que B cause A, que **una tercera
+cosa cause las dos**, o pura casualidad.
+
+**Jerarquía de fuentes**
+
+Revisión sistemática > artículo revisado por pares > organismo oficial >
+divulgación > nota de prensa > redes
+
+**Señales de pseudociencia**
+
+No falsable · testimonios · «natural» y «ancestral» · nunca cambia · palabras
+científicas vacías · conspiración · vende algo
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una hipótesis sirve si permite predecir algo que podría no cumplirse.
+2. En un experimento se controla lo conocido y se reparte al azar lo desconocido.
+3. Que dos cosas vayan juntas no significa que una cause la otra: busca la tercera causa.
+4. La revisión por pares es el mejor filtro que existe, y una nota de prensa no es un estudio.
+5. Lo que nunca puede fallar y explica su rechazo con una conspiración no es ciencia.
+:::
+
+## Autoevaluación
+
+1. Explica qué le añade una hipótesis científica a una simple explicación.
+2. Identifica las variables independiente, dependiente y dos controladas en un experimento sobre el efecto de la temperatura en la germinación.
+3. **Verdadero o falso, justificando:** «Un estudio con 50 000 personas es más fiable que uno con 300».
+4. ¿Qué es un placebo y por qué hace falta en un ensayo clínico?
+5. Explica qué es el doble ciego y qué problema resuelve.
+6. Un estudio encuentra que quien duerme más de siete horas enferma menos. Da tres explicaciones posibles distintas.
+7. **Encuentra el error.** Un titular dice: «Comer chocolate mejora la memoria, según un estudio que observó a 900 adultos». ¿Qué falla?
+8. Ordena de más a menos fiable: nota de prensa, revisión sistemática, publicación en redes, artículo revisado por pares.
+9. Nombra cuatro rasgos que delatan una pseudociencia.
+10. Explica por qué el argumento «lo rechazan porque no les interesa» no demuestra nada.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Le añade una **predicción comprobable**: no solo explica lo observado, sino que dice qué debería ocurrir si es cierta, y por tanto se expone a fallar.
+
+2. **Independiente**: la temperatura. **Dependiente**: el porcentaje de semillas germinadas o el tiempo que tardan. **Controladas** (dos cualesquiera): la misma humedad, la misma luz, el mismo lote de semillas, el mismo sustrato.
+
+3. **Falso.** El tamaño no compensa un diseño defectuoso: sin grupo de control, sin asignación al azar o sin ciego, un estudio grande solo da un error más preciso. Un ensayo bien diseñado con 300 personas puede valer mucho más.
+
+4. Es una sustancia sin efecto que se administra al grupo de control. Hace falta porque el simple hecho de creerse tratado produce mejoría real —el efecto placebo—, y sin él no se puede saber cuánta mejoría se debe al tratamiento.
+
+5. Que ni el participante ni quien evalúa saben a qué grupo pertenece cada uno. Resuelve que las expectativas de ambos contaminen el resultado: el participante por creerse tratado y el evaluador por interpretar a favor de lo que espera.
+
+6. Tres cualesquiera: que dormir bien fortalezca las defensas; que enfermar menos permita dormir mejor —la flecha al revés—; que haya un tercer factor, como tener menos estrés, mejores condiciones de vida o más ejercicio, que produzca las dos cosas.
+
+7. Ha convertido una **correlación** en una **causa**. Observar a 900 adultos permite decir que quienes comen chocolate puntúan mejor, no que el chocolate lo cause. Podría ser un tercer factor, y para afirmar causalidad haría falta un experimento con asignación al azar.
+
+8. Revisión sistemática > artículo revisado por pares > nota de prensa > publicación en redes.
+
+9. Cuatro cualesquiera: no es falsable; se apoya en testimonios en lugar de datos; apela a lo natural o a lo ancestral; no cambia con el tiempo; usa terminología científica vacía; denuncia una conspiración; y vende un producto.
+
+10. Porque es un argumento que no puede perder: si los datos lo apoyan, dice que funciona; si no lo apoyan, dice que lo ocultan. Una afirmación compatible con cualquier resultado no aporta ninguna información, igual que una hipótesis que no puede fallar.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Formular hipótesis con predicción | | | |
+| Identificar y controlar variables | | | |
+| Distinguir correlación de causalidad | | | |
+| Jerarquizar y citar fuentes | | | |
+| Detectar una pseudociencia | | | |
+:::
+
+## Para ampliar
+
+- **Oficina de Ciencia y Tecnología del Congreso (Oficina C)** — Servicio que traduce evidencia científica para los diputados. Sus informes son un buen modelo de cómo se resume lo que se sabe sobre un tema con sus incertidumbres incluidas. <https://www.oficinac.es/>
+- **Maldita Ciencia** — Verificación de bulos científicos en español, con las fuentes enlazadas en cada desmentido. Útil para practicar el apartado 5 con casos reales. <https://maldita.es/malditaciencia/>

@@ -1,0 +1,280 @@
+---
+title: "Proporcionalidad y educación financiera: tasas y números índice"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 3
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Consolidación de estrategias para enfrentarse a situaciones de
+  proporcionalidad en diferentes contextos. Educación financiera: tasas en
+  contextos financieros y sociales (TIN, TAE), números índice y su
+  aplicación al índice de precios al consumo, valorando críticamente los
+  resultados obtenidos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    donde: "Apartados 1 y 3: la tasa (una razón referida a una base) y el número índice son las herramientas de cálculo de este tema."
+  - codigo: "6.3"
+    texto: "Valorar la aportación de las matemáticas al progreso de la humanidad y su contribución en la superación de los retos que demanda la sociedad actual."
+    donde: "Apartado 2: comprender la diferencia entre TIN y TAE es una herramienta matemática que protege frente a decisiones financieras mal informadas, una necesidad real de la sociedad actual."
+  - codigo: "2.2"
+    texto: "Seleccionar las soluciones óptimas de un problema valorando tanto la corrección matemática como sus implicaciones desde diferentes perspectivas."
+    donde: "Apartado 2: comparar dos ofertas financieras por su TAE, y no solo por su TIN, exige valorar cuál es realmente más ventajosa."
+objetivos:
+  - "Calcular e interpretar una tasa (natalidad, paro, alcoholemia) como una razón referida a una base de comparación"
+  - "Distinguir el TIN del TAE y calcular el capital final de un depósito usando el TIN"
+  - "Calcular un número índice e interpretar la variación porcentual de una magnitud, como el IPC"
+  - "Valorar críticamente una decisión financiera comparando el TIN y el TAE de varias ofertas"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/02_proporciones4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la proporcionalidad y la educación financiera en 4º ESO A. Se comprobó que la proporcionalidad directa e inversa, los repartos proporcionales y el interés simple y compuesto ya se cubrieron en cursos anteriores (1º a 3º de ESO), por lo que este apunte se centra en el contenido genuinamente nuevo de la fuente: las tasas (natalidad, paro, interés), la distinción entre TIN y TAE, y los números índice (incluido el IPC). Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Calcular e interpretar una tasa (natalidad, paro, alcoholemia) como una razón referida a una base de comparación"
+    actividades: "Apartado 1 (Tasas), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Distinguir el TIN del TAE y calcular el capital final de un depósito usando el TIN"
+    actividades: "Apartado 2 (TIN y TAE), ejemplo resuelto y ejercicios"
+    criterio: "6.3"
+  - objetivo: "Calcular un número índice e interpretar la variación porcentual de una magnitud, como el IPC"
+    actividades: "Apartado 3 (Números índice y el IPC), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Valorar críticamente una decisión financiera comparando el TIN y el TAE de varias ofertas"
+    actividades: "Apartado 2, ejercicio ●●●, y apartado 3, ejercicio ●●●"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, ejemplos con datos reales de tasas sociales y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 retoma la cadena de porcentajes del tema 3 de 3º ESO para calcular la variación acumulada del IPC en dos meses, mostrando que una herramienta ya conocida sirve también para leer noticias económicas."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Proporcionalidad directa e inversa, repartos, interés simple y compuesto, cadena de porcentajes (temas 3 y 4, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** e interpretar una tasa.
+2. **Distinguir** el TIN del TAE.
+3. **Calcular** un número índice y el IPC.
+4. **Valorar** críticamente una decisión financiera.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4 (3º ESO): calcula el capital final de 1 000 € al 3 % de interés simple anual durante 4 años.
+2. Del tema 3 (3º ESO): un precio sube un 2 % y luego un 1 %. Calcula el índice total.
+3. ¿Qué significa que una cantidad sea "por cada mil habitantes"?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $1\,000\cdot(1+0{,}03\cdot4)=1\,120$ €.
+2. $1{,}02\cdot1{,}01=1{,}0302$.
+3. Que se cuenta cuántas veces ocurre algo por cada grupo de 1 000 personas, no por cada 100.
+
+Este tema aplica esas mismas ideas (interés, cadena de índices) a
+contextos que aparecen constantemente en la prensa: tasas sociales,
+condiciones bancarias e índices económicos.
+:::
+
+## El mismo número, distinta base
+
+Una tasa de natalidad de "8" y una tasa de paro de "8" no significan lo
+mismo: la primera suele expresarse por cada 1 000 habitantes, y la segunda
+por cada 100. Confundir la base de referencia de una tasa es un error
+frecuente en la lectura de noticias, y es justo lo que este tema enseña a
+evitar.
+
+## 1. Tasas
+
+Una **tasa** es una razón entre una cantidad que interesa y una cantidad
+de referencia (la población total, la población activa, un volumen de
+sangre...). La base de referencia cambia según la tasa: por cada 100
+(porcentaje), por cada 1 000 (tanto por mil), o por unidad de otra
+magnitud.
+
+### Ejemplo resuelto
+
+*Una ciudad de 50 000 habitantes tuvo 400 nacimientos en un año. Calcula
+su tasa de natalidad, expresada por cada mil habitantes. Un país tiene una
+población activa de 8 000 000 personas, de las cuales 640 000 están
+desempleadas. Calcula su tasa de paro.*
+
+$$\text{Tasa de natalidad} = \frac{400}{50\,000}\cdot1\,000 = 8 \ ‰ \text{ (por mil)}$$
+
+$$\text{Tasa de paro} = \frac{640\,000}{8\,000\,000}\cdot100 = 8 \ \%$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Comparar directamente una tasa "por mil" con una tasa "por cien" como si
+fueran del mismo tamaño. Una tasa de natalidad del 8‰ equivale a un 0,8 %,
+diez veces menos que una tasa de paro del 8 %, aunque el número escrito
+sea el mismo.
+:::
+
+### Ejercicios
+
+1. ● Una población de 200 000 habitantes tuvo 1 600 nacimientos en un año. Calcula su tasa de natalidad (por mil).
+2. ● Una población activa de 5 000 000 tiene 450 000 desempleados. Calcula su tasa de paro.
+3. ●● Si la tasa de paro de un país es del 15 % y su población activa es de 12 000 000, calcula el número de personas desempleadas.
+4. ●●● Explica por qué una tasa de natalidad de 8‰ y una tasa de paro del 8 % no representan la misma proporción real, aunque el número "8" sea igual en ambas.
+
+## 2. TIN y TAE
+
+El **TIN** (tipo de interés nominal) es el porcentaje fijo que anuncia un
+banco, y se aplica con la fórmula ya conocida:
+
+$$C_f = C\cdot(1+r\cdot n)$$
+
+Pero el TIN no incluye comisiones ni el efecto de capitalizar varias veces
+al año. El **TAE** (tasa anual equivalente) sí lo hace: es el tipo anual
+que, aplicado una sola vez al año, produce el mismo resultado final. Por
+eso el TAE es el dato más fiable para comparar productos financieros.
+
+### Ejemplo resuelto
+
+*Un capital de 1 000 € se coloca al 4 % anual (TIN) con capitalización
+semestral (dos veces al año, aplicando el 2 % cada semestre). Calcula el
+montante final tras un año y el TAE equivalente.*
+
+$$M = 1\,000\cdot\left(1+\frac{0{,}04}{2}\right)^2 = 1\,000\cdot1{,}02^2 = 1\,000\cdot1{,}0404 = 1\,040{,}4 \ €$$
+
+El TAE es el tipo anual que, con una sola capitalización, da ese mismo
+montante:
+
+$$1\,000\cdot(1+\text{TAE}) = 1\,040{,}4 \Rightarrow \text{TAE} = 0{,}0404 = 4{,}04\ \%$$
+
+El TAE (4,04 %) es ligeramente mayor que el TIN (4 %): capitalizar dos
+veces al año, en vez de una, genera un poco más de interés.
+
+### Ejercicios
+
+1. ● Calcula el capital final de un depósito de 5 000 € al 3 % de interés nominal anual (TIN) durante 3 años, usando $C_f=C(1+r\cdot n)$.
+2. ● Un préstamo de 2 000 € al 6 % TIN se amortiza en 2 años. Calcula el total a devolver con la misma fórmula.
+3. ●● Un capital de 2 000 € se coloca al 6 % anual (TIN) con capitalización semestral. Calcula el montante tras un año y el TAE equivalente.
+4. ●●● Explica por qué el TAE de un depósito con capitalización trimestral o mensual suele ser algo mayor que su TIN, mientras que ambos coincidirían si la capitalización fuera anual.
+
+### Ejemplo a medias
+
+*Un capital de 4 000 € se coloca al 8 % anual (TIN) con capitalización
+semestral. Calcula el montante tras un año.*
+
+$$M = 4\,000\cdot\left(1+\frac{0{,}08}{\underline{\phantom{2}}}\right)^{\underline{\phantom{2}}} = 4\,000\cdot1{,}04^2 = 4\,000\cdot\underline{\phantom{1{,}0816}} = \underline{\phantom{4\,326{,}40}} \ €$$
+
+## 3. Números índice y el IPC
+
+Un **número índice** compara la medida actual de una magnitud con una
+medida anterior tomada como referencia:
+
+$$NI = \frac{\text{medida actual}}{\text{medida antigua}}$$
+
+El **IPC** (índice de precios al consumo) es el número índice más
+conocido: mide cómo varía el precio medio de una cesta de productos de un
+mes o un año a otro.
+
+### Ejemplo resuelto
+
+*El precio de una cesta de la compra era de 120 € el año pasado y este año
+cuesta 126 €. Calcula el número índice y la variación porcentual. Calcula
+también la variación acumulada del IPC si sube un 0,3 % en enero y un
+0,2 % en febrero (sobre el índice ya acumulado).*
+
+$$NI = \frac{126}{120} = 1{,}05 = 105\ \% \Rightarrow \text{variación} = +5\ \%$$
+
+Para la variación acumulada, multiplico los índices de variación (tema 3,
+3º ESO):
+
+$$1{,}003\cdot1{,}002 = 1{,}005006 \Rightarrow \text{variación acumulada} \approx +0{,}5\ \%$$
+
+::: {.callout-note title="Vocabulario"}
+- **Número índice**: cociente entre una medida actual y una medida de referencia.
+- **IPC**: número índice que mide la variación media de los precios de consumo.
+:::
+
+### Ejercicios
+
+1. ● El precio de un producto era de 50 € y ahora cuesta 54 €. Calcula el número índice y la variación porcentual.
+2. ● Un índice bursátil pasa de 9 500 a 9 690 puntos. Calcula la variación porcentual.
+3. ●● El IPC sube un 0,4 % en un mes y un 0,3 % al mes siguiente. Calcula la variación acumulada de esos dos meses.
+4. ●●● Si el IPC acumulado en un año ha sido del 3,5 %, ¿cuánto costará dentro de un año un producto que hoy cuesta 200 €, si su precio sube igual que la media del IPC?
+
+## Resumen visual
+
+**Tasa**: razón entre una cantidad y su base de referencia (por cien, por mil...).
+
+**TIN**: $C_f=C(1+r\cdot n)$, sin comisiones ni capitalización repetida.
+
+**TAE**: tipo anual equivalente que sí refleja el coste o rendimiento real.
+
+**Número índice**: $NI=\dfrac{\text{medida actual}}{\text{medida antigua}}$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una tasa siempre va referida a una base (por cien, por mil...); hay que fijarse en cuál para comparar bien.
+2. El TIN es un porcentaje fijo y sencillo, pero no refleja comisiones ni el efecto de la capitalización.
+3. El TAE es el tipo anual real, y es el dato correcto para comparar ofertas financieras.
+4. Un número índice compara una medida actual con una de referencia; el IPC es el ejemplo más habitual.
+5. Las variaciones porcentuales encadenadas del IPC se multiplican, igual que cualquier cadena de porcentajes.
+:::
+
+## Autoevaluación
+
+1. Una población de 100 000 habitantes tuvo 750 nacimientos en un año. Calcula su tasa de natalidad (por mil).
+2. Una población activa de 3 000 000 tiene 210 000 desempleados. Calcula su tasa de paro.
+3. Calcula el capital final de un depósito de 3 000 € al 2 % TIN durante 4 años.
+4. Un capital de 1 500 € se coloca al 4 % anual (TIN) con capitalización semestral. Calcula el montante tras un año.
+5. Calcula el TAE equivalente al del ejercicio 4.
+6. El precio de un producto era de 80 € y ahora cuesta 84 €. Calcula el número índice y la variación porcentual.
+7. El IPC sube un 0,2 % en un mes y un 0,1 % al mes siguiente. Calcula la variación acumulada.
+8. **Verdadero o falso, justificando:** «El TAE siempre es menor que el TIN».
+9. **Encuentra el error.** Un alumno compara una tasa de natalidad del 12‰ con una tasa de paro del 10 % y concluye que la natalidad es mayor. ¿Por qué es un razonamiento incorrecto?
+10. Explica con tus palabras por qué el TAE es más fiable que el TIN para comparar dos ofertas bancarias.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\frac{750}{100\,000}\cdot1\,000=7{,}5\ ‰$.
+
+2. $\frac{210\,000}{3\,000\,000}\cdot100=7\ \%$.
+
+3. $3\,000\cdot(1+0{,}02\cdot4)=3\,000\cdot1{,}08=3\,240$ €.
+
+4. $1\,500\cdot1{,}02^2=1\,500\cdot1{,}0404=1\,560{,}6$ €.
+
+5. $\frac{1\,560{,}6}{1\,500}-1=0{,}0404=4{,}04\ \%$.
+
+6. $NI=\frac{84}{80}=1{,}05=105\ \%$; variación $=+5\ \%$.
+
+7. $1{,}002\cdot1{,}001=1{,}003002\approx+0{,}3\ \%$.
+
+8. **Falso**, en general es al revés: el TAE suele ser mayor o igual que el TIN, porque recoge el efecto añadido de capitalizar más de una vez al año y otros costes.
+
+9. Las dos tasas usan bases distintas: 12‰ equivale a un 1,2 %, mucho menor que el 10 % de paro. No se pueden comparar directamente los números sin fijarse en la base de cada una.
+
+10. Porque el TIN es solo un porcentaje orientativo que no incluye comisiones ni el efecto real de cómo se capitaliza el interés, mientras que el TAE sí resume todo eso en un único tipo anual, permitiendo comparar ofertas de forma justa.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular e interpretar una tasa | | | |
+| Distinguir TIN y TAE | | | |
+| Calcular un número índice y el IPC | | | |
+| Valorar críticamente una decisión financiera | | | |
+:::
+
+## Para ampliar
+
+- **Portal del Cliente Bancario — Banco de España** — Simuladores oficiales y gratuitos para calcular el TAE real de un préstamo. <https://clientebancario.bde.es/>
+- **Índice de Precios al Consumo (IPC) — Instituto Nacional de Estadística (INE)** — Datos públicos y actualizados del IPC en España. <https://www.ine.es/>

@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — Ecuaciones de segundo grado"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/05-ecuaciones-segundo-grado.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/05-ecuaciones-segundo-grado-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema, ordenando los pasos que se van a seguir y activando los conocimientos necesarios."
+  - codigo: "2.1"
+    texto: "Analizar y comprobar la corrección matemática de las soluciones de un problema en el contexto del mismo."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`05-ecuaciones-segundo-grado-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Qué es una ecuación de segundo grado
+
+1. ● Clasifica estas tres ecuaciones como completas o incompletas, señalando en las incompletas qué término falta: $3x^2-16=0$; $x^2-7x=0$; $5x^2+2x-4=0$.
+2. ● Identifica $a$, $b$ y $c$ en $4x^2-5x+9=0$.
+3. ●● Necesitas una ecuación de segundo grado sin término en $x$ que tenga por soluciones $6$ y $-6$. Constrúyela y comprueba que ambas la cumplen.
+4. ●● Escribe una ecuación completa con $a=2$, $b=-1$, $c=5$.
+5. ●●● Mirando solo sus coeficientes, sin resolverla, di si $7x^2-2x=0$ es completa o incompleta, y razona tu respuesta.
+
+## 2. Incompletas sin término en $x$
+
+6. ● Resuelve: $x^2-36=0$.
+7. ● Resuelve: $4x^2-64=0$.
+8. ●● Resuelve: $3x^2-75=0$.
+9. ●● Resuelve $x^2+25=0$ y explica qué ocurre.
+10. ●●● Resuelve $7x^2-63=0$ y verifica, sustituyendo cada valor en la ecuación original, que las dos soluciones son correctas.
+
+## 3. Incompletas sin término independiente
+
+11. ● Resuelve: $x^2-9x=0$.
+12. ● Resuelve: $3x^2+12x=0$.
+13. ●● Resuelve: $5x^2-35x=0$.
+14. ●● Resuelve: $x^2+7x=0$.
+15. ●●● Comprueba, sustituyendo, que tanto $x=0$ como la otra solución obtenida son válidas para $4x^2-20x=0$.
+
+## 4. Completas: la fórmula general
+
+16. ● Resuelve: $x^2-4x+3=0$.
+17. ● Resuelve: $x^2+3x-10=0$.
+18. ●● Resuelve: $3x^2-8x+4=0$.
+19. ●● Resuelve: $x^2-10x+25=0$. ¿Cuántas soluciones distintas tiene?
+20. ●●● Obtén el valor del discriminante de $x^2+2x+3=0$ y, a partir únicamente de su signo, anticipa cuántas soluciones reales existen.
+
+## 5. Problemas con ecuaciones de segundo grado
+
+21. ● Si tomas un número y lo elevas al cuadrado, obtienes lo mismo que si lo multiplicas por 8. Encuentra todos los números que cumplen esta condición.
+22. ●● La base de un rectángulo mide 5 cm más que su altura, y entre las dos encierran una superficie de 84 cm². Averigua cuánto mide cada lado.
+23. ●● Piensa en un número: si le sumas su propio cuadrado, el resultado es 20. ¿Qué número positivo es?
+24. ●●● Un cuadrado tiene 121 cm² de superficie. Escribe la ecuación que relaciona el lado con esa superficie, resuélvela y quédate solo con la solución que tenga sentido para una longitud.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 3 y 4: resuelve $2x^2-8x=0$ primero por factor común y después aplicando la fórmula general, y comprueba que ambos métodos llevan a las mismas soluciones.
+26. ●●● Une lo aprendido en los apartados 1 y 4: identifica $a$, $b$ y $c$ en $3x^2+5x-2=0$, calcula su discriminante y resuelve la ecuación.
+27. ●●● Une lo aprendido en los apartados 1 y 5: un cuadrado tiene una superficie que, sumada a 5 veces la longitud de su lado, da 84. Plantea la ecuación correspondiente, indica si es completa o incompleta, y resuélvela descartando la solución sin sentido.

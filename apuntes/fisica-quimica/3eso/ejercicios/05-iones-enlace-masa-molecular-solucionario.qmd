@@ -1,0 +1,82 @@
+---
+title: "Solucionario — Iones, enlace químico y masa molecular"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/05-iones-enlace-masa-molecular-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Por qué se unen los átomos
+
+1. Todos ellos tienen su última capa de electrones completamente llena, lo que les proporciona una configuración especialmente estable, y por eso apenas reaccionan con otros elementos.
+
+2. Tenderá a ganar esos dos electrones, ya que le resulta energéticamente más favorable completar su última capa ganando pocos electrones que perder los muchos que le faltarían para vaciarla por completo.
+
+3. Porque cada átomo de neón ya tiene su última capa completa por sí mismo; al no tener ningún electrón de más ni ningún hueco que llenar, no existe ninguna ganancia energética que empuje a dos átomos de neón a compartir, ceder o ganar electrones entre sí.
+
+4. Una reformulación más precisa sería: los átomos tienden a unirse cuando, al hacerlo, alcanzan una configuración electrónica de menor energía y mayor estabilidad que la que tenían por separado. La frase original no es una explicación científica porque atribuye a los átomos una intención o preferencia, cuando en realidad el proceso se debe únicamente a que ciertas configuraciones electrónicas resultan energéticamente más favorables que otras, sin que exista ninguna voluntad de por medio.
+
+## Soluciones — 2. Los iones
+
+5. Le sobra un electrón respecto a la configuración estable del helio, así que tenderá a perderlo formando el catión $\text{Li}^+$.
+
+6. Le faltan dos electrones para completar su última capa, así que tenderá a ganarlos formando el anión $\text{S}^{2-}$.
+
+7. El potasio neutro tiene la configuración 2, 8, 8, 1; al perder su electrón más externo para formar $\text{K}^+$, queda con la configuración 2, 8, 8, idéntica a la del argón.
+
+8. El aluminio neutro tiene la configuración 2, 8, 3, con tres electrones en su última capa; le resulta mucho más favorable perder esos tres electrones sueltos que ganar los cinco que necesitaría para completar una capa de ocho, así que pierde exactamente los tres que le sobran para quedar con la configuración estable del neón.
+
+## Soluciones — 3. El enlace iónico
+
+9. Porque el litio tiene una fuerte tendencia a ceder su único electrón de valencia y el flúor tiene una fuerte tendencia a captar un electrón para completar su octeto; al encontrarse, el litio cede ese electrón al flúor, formando dos iones de carga opuesta que se atraen eléctricamente, en vez de compartir electrones como ocurre en el enlace covalente.
+
+10. Como ambas cargas se compensan exactamente ($+1$ y $-1$), la fórmula es $\text{KBr}$.
+
+11. Cada ion $\text{Mg}^{2+}$ aporta una carga positiva doble, mientras que cada ion $\text{Cl}^-$ solo aporta una carga negativa simple; para que la carga total del compuesto sea neutra hacen falta dos iones cloruro por cada ion magnesio, de modo que la fórmula es $\text{MgCl}_2$.
+
+12. Cada ion $\text{Al}^{3+}$ aporta tres cargas positivas y cada ion $\text{S}^{2-}$ aporta dos cargas negativas; el mínimo común múltiplo de 3 y 2 es 6, así que se necesitan dos iones aluminio (que suman $+6$) y tres iones azufre (que suman $-6$) para que la carga total sea neutra, dando la fórmula $\text{Al}_2\text{S}_3$.
+
+## Soluciones — 4. El enlace covalente
+
+13. Cada átomo de flúor tiene siete electrones de valencia y le falta uno para completar el octeto; al compartir un par de electrones entre los dos átomos, cada uno de ellos cuenta ese par como propio a efectos de completar su capa, y ambos alcanzan así la configuración estable sin necesidad de ganar ni perder electrones por completo.
+
+14. Formará tres enlaces covalentes simples, ya que el nitrógeno tiene cinco electrones de valencia y necesita compartir tres electrones adicionales para completar su octeto.
+
+15. El oxígeno tiene seis electrones de valencia y le faltan dos para completar el octeto, mientras que el carbono tiene cuatro y le faltan cuatro; al formar un enlace doble (dos pares de electrones compartidos) con cada uno de los dos átomos de oxígeno, el carbono completa sus cuatro electrones que faltaban y cada oxígeno completa los dos que le faltaban a él.
+
+16. Aunque ambos compuestos presentan enlace covalente, el $\text{CO}_2$ está formado por moléculas pequeñas e independientes que solo se atraen entre sí mediante fuerzas débiles, por lo que basta poca energía para separarlas y pasar a estado gaseoso; el $\text{SiO}_2$, en cambio, no forma moléculas independientes, sino una red covalente gigante en la que cada átomo está unido a los vecinos mediante enlaces covalentes que se extienden por todo el sólido, de modo que fundirlo exige romper un número enorme de esos enlaces fuertes, lo que explica su punto de fusión tan elevado.
+
+## Soluciones — 5. El enlace metálico
+
+17. Los electrones de valencia de los átomos de cobre no permanecen ligados a un átomo concreto, sino que se mueven con libertad por todo el metal formando una especie de nube compartida por el conjunto de iones positivos.
+
+18. Los iones metálicos del hierro pueden desplazarse unos sobre otros conservando la nube de electrones que los mantiene unidos, de modo que, al aplicar una fuerza, las capas de iones se deslizan y adoptan una nueva forma sin que el enlace se rompa, lo que permite moldear el metal en láminas sin que se fracture.
+
+19. Al introducir átomos de estaño de un tamaño distinto al del cobre entre las capas de iones metálicos, se altera la disposición regular que permite a esas capas deslizarse limpiamente unas sobre otras, de modo que el desplazamiento resulta más difícil que en el cobre puro, donde todos los iones tienen el mismo tamaño. Como consecuencia práctica, el bronce resulta más duro y resistente a la deformación que el cobre puro.
+
+## Soluciones — 6. Enlace y propiedades
+
+20. Sería mal conductor en estado sólido, porque al tratarse de un compuesto iónico sus iones ocupan posiciones fijas dentro de la red cristalina y no pueden desplazarse para transportar la corriente eléctrica.
+
+21. El nitrógeno molecular es un compuesto covalente formado por moléculas pequeñas que solo se atraen débilmente entre sí, por lo que basta poca energía para separarlas y es gaseoso a temperatura ambiente; el óxido de magnesio es un compuesto iónico, cuyos iones se mantienen unidos por fuertes fuerzas de atracción eléctrica extendidas por toda la red, lo que exige mucha más energía para separarlos y explica su punto de fusión tan alto.
+
+22. El aluminio es un metal, y en los metales los electrones de valencia se mueven con libertad por todo el material, lo que permite el paso de corriente eléctrica; el sulfuro de sodio es un compuesto iónico, cuyos iones ocupan posiciones fijas en la red cristalina sólida y no pueden desplazarse, por lo que no conduce la electricidad en ese estado. Si el sulfuro de sodio se fundiera, sus iones quedarían libres para moverse y sí podría conducir la electricidad.
+
+## Soluciones — 7. Masa atómica y masa molecular
+
+23. $14 + 3 \cdot 1 = 17$ u.
+
+24. $12 + 2 \cdot 16 = 44$ u.
+
+25. $23 + 16 + 1 = 40$ u.
+
+26. $6 \cdot 12 + 12 \cdot 1 + 6 \cdot 16 = 72 + 12 + 96 = 180$ u, frente a las 18 u del agua. A pesar de tener una masa molecular diez veces mayor, la glucosa puede disolverse bien en agua porque la solubilidad no depende de la masa de la molécula, sino de que existan atracciones suficientes entre las partículas del soluto y las del disolvente; las moléculas de glucosa interaccionan bien con las de agua, lo que permite que se dispersen entre ellas igual que lo haría una sustancia mucho más ligera.
+
+## Reto final
+
+27. Como el potasio forma $\text{K}^+$ y el oxígeno forma $\text{O}^{2-}$, hacen falta dos iones potasio por cada ion óxido para compensar la carga, así que la fórmula es $\text{K}_2\text{O}$. Se trata de un compuesto con enlace iónico, formado por la cesión de electrones del potasio al oxígeno. En estado sólido no sería buen conductor de la electricidad, porque sus iones ocuparían posiciones fijas en la red cristalina, y se espera que tenga un punto de fusión alto, ya que las fuerzas de atracción eléctrica entre los iones de una red iónica suelen ser intensas y requieren mucha energía para romperse.
+
+28. $2 \cdot 14 + 4 \cdot 1 = 28 + 4 = 32$ u. El nitrógeno tiene cinco electrones de valencia, por lo que necesita compartir tres electrones más para completar su octeto; en la hidracina, cada átomo de nitrógeno completa esa cantidad formando un enlace covalente simple con el otro átomo de nitrógeno y un enlace covalente simple con cada uno de los dos átomos de hidrógeno a los que está unido, sumando así los tres enlaces que necesitaba.

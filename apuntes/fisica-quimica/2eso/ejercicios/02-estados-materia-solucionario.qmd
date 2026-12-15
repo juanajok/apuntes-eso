@@ -1,0 +1,78 @@
+---
+title: "Solucionario — Los estados de la materia"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/02-estados-materia-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Tres estados, tres comportamientos
+
+1. El **sólido**, porque no cambia ni de forma ni de volumen al cambiarlo de recipiente.
+
+2. Por ejemplo, la leche y el aceite de girasol.
+
+3. La miel es un líquido: no tiene forma propia, así que se adapta al bote nuevo sin problema. El azúcar en terrón es sólido: sus partículas están fijas en una estructura rígida y no se deslizan unas sobre otras, así que mantiene su forma hasta que se rompe por la fuerza.
+
+4. El vinagre es **líquido** (toma la forma del recipiente pero mantiene su volumen). La tiza es **sólida** (forma y volumen fijos). El butano dentro de un mechero, cuando sale y se usa como combustible, es un **gas** (se expande y ocupa todo el espacio disponible).
+
+5. El aire es un gas, y sus partículas están muy separadas con mucho hueco entre ellas; al apretar la bolsa, ese hueco se reduce y el volumen baja notablemente. El agua es un líquido, con sus partículas ya en contacto unas con otras; como apenas queda hueco que quitar, el volumen prácticamente no cambia por mucho que se apriete.
+
+## Soluciones — 2. Por qué se comportan así: la teoría cinética
+
+6. En el **sólido**.
+
+7. Al principio las partículas se mueven deslizándose unas sobre otras, como en cualquier líquido. Según avanza la congelación, van perdiendo movilidad y se van colocando en posiciones fijas y ordenadas, hasta quedar solo vibrando en su sitio cuando todo el charco se ha convertido en hielo.
+
+8. Las partículas de perfume, una vez en el aire, se mueven libres y rápidas en todas direcciones, como corresponde a un gas. Por eso se reparten por toda la habitación en poco tiempo, sin que haga falta que nadie las empuje.
+
+9. En un gas las partículas están muy separadas y hay mucho espacio vacío entre ellas, así que al apretar ese hueco se reduce con facilidad. En la plastilina, que es un sólido, las partículas ya están en contacto unas con otras; no queda apenas hueco que eliminar, así que el volumen apenas disminuye por mucho que se apriete.
+
+10. Se esperaría que el volumen disminuyera. Al moverse más despacio y acercarse, las partículas del gas dejan de estar tan separadas, y como el volumen de un gas depende precisamente de esa separación, un gas más frío ocupa menos espacio.
+
+## Soluciones — 3. Los cambios de estado
+
+11. Se llama **condensación**.
+
+12. Es una **condensación**: el vapor de agua del aliento, al tocar el cristal frío, pasa a estado líquido.
+
+13. Mantequilla que se derrite → **fusión** (calentar). Vapor que moja el techo → **condensación** (enfriar). Agua que se convierte en hielo → **solidificación** (enfriar).
+
+14. Experimenta una **sublimación**: la naftalina se convierte en gas directamente desde su forma sólida, sin llegar a formar líquido en ningún momento.
+
+15. Se llama **sublimación inversa** (gas → sólido). Se salta el estado líquido porque, a esas condiciones de temperatura, las partículas de vapor pierden energía tan deprisa al tocar la superficie fría que quedan fijas en una red sólida sin llegar a formar antes gotas de líquido.
+
+## Soluciones — 4. Cada sustancia cambia a su temperatura
+
+16. El aluminio funde a 660 ºC y hierve a 2 519 ºC. Como 25 ºC es menor que su temperatura de fusión, está en estado **sólido**.
+
+17. El nitrógeno funde a −210 ºC y hierve a −196 ºC. Como −205 ºC está entre esos dos valores, el nitrógeno está en estado **líquido**.
+
+18. De mayor a menor: hierro (2 861 ºC), aluminio (2 519 ºC), mercurio (357 ºC), etanol (78 ºC), oxígeno (−183 ºC), nitrógeno (−196 ºC).
+
+19. El agua funde a 0 ºC. Como −10 ºC es menor que esa temperatura, el agua está en estado **sólido**.
+
+20. Sirve el **nitrógeno**, porque hierve a −196 ºC, muy por debajo de −190 ºC, así que a −190 ºC ya está en forma líquida. El oxígeno hierve a −183 ºC, temperatura mayor que −190 ºC, así que a −190 ºC todavía sería sólido; el resto de sustancias de la tabla hierven a temperaturas mucho más altas y a −190 ºC estarían sólidas.
+
+## Soluciones — 5. La gráfica de calentamiento
+
+21. Representa el **tiempo** que transcurre mientras se calienta la sustancia.
+
+22. Toda la energía que reciben se emplea en separar las partículas —es decir, en cambiar de estado— y no en que se muevan más rápido, que es justamente lo que mide la temperatura. Por eso el termómetro se queda parado mientras dura el cambio.
+
+23. A **357 ºC**, que es la temperatura de fusión del mercurio según la tabla.
+
+24. Es probable que se esté fundiendo **agua** o **hielo**, ya que 0 ºC es la temperatura de fusión del agua.
+
+25. El etanol funde a −114 ºC y hierve a 78 ºC. Al calentarlo desde −150 ºC, la gráfica subiría primero como sólido hasta −114 ºC, donde aparecería un primer tramo horizontal (fusión); después subiría como líquido hasta 78 ºC, donde aparecería un segundo tramo horizontal (ebullición); y por encima de 78 ºC seguiría subiendo ya como vapor. En total, **dos** tramos horizontales.
+
+## Soluciones — Reto final
+
+26. El orden es: **sólido** (hielo a −5 ºC calentándose) → **tramo de fusión** (a 0 ºC) → **líquido** (agua calentándose) → **tramo de ebullición** (a 100 ºC) → **gas** (vapor).
+
+27. Aunque el nitrógeno hierva a una temperatura muy baja (−196 ºC), a la temperatura ambiente (unos 20 ºC) esa temperatura es muchísimo mayor que su punto de ebullición. Según la teoría cinética, a temperatura ambiente sus partículas tienen energía de sobra para moverse libres y separadas unas de otras, que es justo lo que caracteriza al estado gaseoso.
+
+28. El hielo seco sufre una **sublimación**: pasa directamente de sólido a gas sin convertirse antes en líquido, y por eso no deja charco. Un cubito de hielo de agua normal, en cambio, sufre una **fusión**: pasa de sólido a líquido, y si se deja a temperatura ambiente sí que deja un charco de agua líquida antes de evaporarse mucho más despacio.

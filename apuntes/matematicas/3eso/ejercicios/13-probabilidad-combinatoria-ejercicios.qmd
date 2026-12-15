@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Probabilidad y combinatoria"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 13
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/13-probabilidad-combinatoria.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/13-probabilidad-combinatoria-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+  - codigo: "6.1"
+    texto: "Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación: inferir, medir, comunicar, clasificar y predecir."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`13-probabilidad-combinatoria-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Diagramas de árbol
+
+1. ● Una bolsa tiene 4 fichas rosas y 2 grises. Se extrae una ficha, vuelve después a la bolsa, y se extrae una segunda. Obtén $P(\text{rosa, rosa})$.
+2. ● Con los mismos datos, calcula $P(\text{gris, gris})$.
+3. ●● Con los mismos datos, obtén la probabilidad de que las dos fichas extraídas sean de distinto color.
+4. ●● Ahora no se devuelve la primera ficha antes de sacar la segunda. Con la misma bolsa (4 rosas, 2 grises), calcula $P(\text{rosa, rosa})$ sin reposición.
+5. ●●● Un dado se lanza en dos ocasiones consecutivas. Construye su árbol de probabilidades y, con él, obtén la probabilidad de que salga algún múltiplo de 3 en, al menos, una de las dos tiradas.
+
+## 2. El principio de conteo
+
+1. ● Un desayuno combina 3 tipos de zumo y 4 tipos de bollo. ¿Cuántos desayunos distintos (un zumo y un bollo) se pueden formar?
+2. ● Un código de acceso combina 3 letras, de un alfabeto de 27, con 2 cifras del 0 al 9; tanto las letras como las cifras pueden repetirse. ¿Cuántos códigos distintos existen?
+3. ●● Se lanza un dado y, después, se gira una ruleta con 5 sectores iguales. ¿Cuántos resultados combinados hay en total?
+4. ●● Para vestirse, alguien puede elegir entre 5 bufandas, 3 abrigos y 4 gorros. ¿Cuántos conjuntos distintos puede formar combinando una prenda de cada tipo?
+5. ●●● Un restaurante ofrece 3 entrantes, 4 platos principales, 2 postres y 3 bebidas. ¿Cuántos menús completos, con un elemento de cada tipo, se pueden formar en total?
+
+## 3. Variaciones y permutaciones
+
+1. ● Calcula de cuántas formas distintas se pueden colocar 7 carpetas en una balda.
+2. ● Calcula $V_{9,2}$.
+3. ●● Una carrera reúne a 10 corredores, de los que solo los tres primeros suben al podio. Obtén de cuántas maneras distintas puede quedar formado ese podio.
+4. ●● Calcula $P_8$.
+5. ●●● La palabra "RIO" tiene tres letras, todas distintas entre sí. Obtén de cuántas maneras posibles se pueden colocar en fila, sin dejar ninguna repetida.
+
+## 4. Combinaciones y probabilidad
+
+1. ● Calcula $C_{8,2}$.
+2. ● En un grupo de 8 amigos, ¿de cuántas formas se pueden elegir 3 para formar un equipo, sin importar el orden?
+3. ●● Una bolsa tiene 8 bolas: 5 rojas y 3 azules. Al sacar 2 a la vez, obtén la probabilidad de que las dos sean rojas.
+4. ●● Con la misma bolsa, obtén la probabilidad de que, al sacar 2 a la vez, las dos sean azules.
+5. ●●● Con la misma bolsa, obtén la probabilidad de que, al sacar 2 a la vez, salga una roja y una azul.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: se lanza una moneda; si sale cara, después se lanza un dado, y si sale cruz, después se gira una ruleta de 4 sectores. Contando por ambas ramas del árbol, ¿cuántos resultados finales distintos son posibles en total?
+2. ●●● Une lo aprendido en los apartados 2 y 3: una heladería ofrece 5 sabores y 4 tipos de tarrina. ¿Cuántos helados distintos, combinando un sabor y una tarrina, se pueden pedir? Si entre esos helados posibles se sortean, sin repetir, un primer y un segundo premio, ¿de cuántas formas puede salir ese sorteo?
+3. ●●● Une lo aprendido en los apartados 3 y 4: en un grupo de 7 personas, calcula de cuántas formas se puede elegir, con cargos distintos, un presidente y un secretario. Calcula también de cuántas formas se puede elegir un comité de 2 personas sin ningún cargo asociado, y compara ambos resultados.
+4. ●●● Une lo aprendido en los apartados 1 y 4: una bolsa tiene 5 fichas rojas y 3 verdes. Mediante el diagrama de árbol, con reposición, obtén la probabilidad de sacar dos fichas rojas seguidas. Después, mediante combinaciones, sin reposición y sacando las dos fichas a la vez, obtén esa misma probabilidad, y compara los dos resultados.
+5. ●●● Une lo aprendido en los apartados 2 y 4: un examen tiene 10 preguntas, cada una con 4 opciones de respuesta posibles. Con el principio de conteo, obtén cuántas hojas de respuestas distintas son posibles en total. Si, en cambio, hay que elegir un subconjunto de 3 de esas 10 preguntas para revisar antes que las demás, sin importar en qué orden se revisen, ¿de cuántas formas se puede elegir ese subconjunto?

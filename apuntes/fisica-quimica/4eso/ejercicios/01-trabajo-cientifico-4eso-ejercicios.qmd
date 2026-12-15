@@ -1,0 +1,77 @@
+---
+title: "Cuaderno de ejercicios — El trabajo científico en 4º ESO"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/01-trabajo-cientifico-4eso.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/01-trabajo-cientifico-4eso-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos científicos a partir de situaciones tanto observadas en el mundo natural como planteadas a través de enunciados con información textual, gráfica o numérica."
+  - codigo: "2.2"
+    texto: "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+  - codigo: "3.3"
+    texto: "Aplicar con rigor las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado por las instalaciones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-trabajo-cientifico-4eso-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Diseñar una investigación sin guion previo
+
+1. ● De estas tres afirmaciones, indica cuál es la única hipótesis comprobable y explica por qué las otras dos no lo son: (a) "El calor es bueno para las plantas"; (b) "Las plantas de albahaca crecen más altas si se riegan cada día que si se riegan cada tres días"; (c) "A las plantas les gusta el agua".
+2. ● Quieres averiguar si el tiempo que tarda en secarse una prenda de ropa depende de si se tiende al sol o a la sombra. Identifica la variable independiente, la variable dependiente y dos variables que tendrías que controlar.
+3. ●● Diseña, sin necesidad de realizarlo, un experimento para responder a la pregunta: "¿influye el tipo de suela de una zapatilla en la distancia de frenado sobre un suelo mojado?". Indica la hipótesis, la variable independiente y la variable dependiente.
+4. ●●● Un anuncio afirma que un nuevo abono hace que los tomates crezcan más deprisa. Explica con qué compararías los tomates tratados con el abono para poder afirmar algo (la referencia de comparación) y por qué esa comparación es imprescindible.
+
+## 2. El error de una medida
+
+5. ● Al medir la longitud de un lápiz con una regla obtienes 14,7 cm, mientras que el valor de referencia (dado por el fabricante) es 15,0 cm. Calcula el error absoluto y el error relativo porcentual.
+6. ● Cinco medidas del diámetro de una canica con un pie de rey dan estos valores, en mm: 16,2; 16,4; 16,3; 16,2; 16,4. Calcula $\Delta x$ a partir del valor máximo y mínimo.
+7. ●● Con los datos del ejercicio anterior, calcula el valor medio y expresa el resultado final de la medida en la forma $x \pm \Delta x$, con el número de decimales adecuado.
+8. ●●● Un atleta cronometra cinco vueltas a la pista y obtiene estos tiempos, en s: 12,3; 12,5; 12,4; 12,6; 12,2. Calcula el valor medio, el error absoluto $\Delta x$ y expresa el resultado correctamente. Explica además por qué repetir la medida varias veces permite reducir la incertidumbre del resultado.
+
+## 3. Ecuaciones dimensionales
+
+9. ● Escribe la ecuación dimensional de la velocidad, $v = \frac{d}{t}$, sabiendo que $[d] = L$ y $[t] = T$.
+10. ● Comprueba si la expresión de la cantidad de movimiento, $p = m \cdot v$, es dimensionalmente coherente, sabiendo que $[m] = M$ y $[v] = L \cdot T^{-1}$.
+11. ●● Comprueba si la energía potencial gravitatoria, $E_p = m \cdot g \cdot h$, es dimensionalmente coherente, sabiendo que $[g] = L \cdot T^{-2}$ y $[h] = L$.
+12. ●●● Un compañero propone que la distancia de frenado de un coche se puede calcular como $d = \frac{v^2}{g}$, en vez de la fórmula correcta $d = \frac{v^2}{2 \cdot a}$. Comprueba si el análisis dimensional permite descartar por sí solo la fórmula de tu compañero, y explica qué tipo de errores nunca puede detectar el análisis dimensional.
+
+## 4. El laboratorio en 4º: seguridad y residuos
+
+13. ● Antes de usar un producto químico nuevo en una práctica, ¿qué información concreta buscarías primero en su ficha de datos de seguridad (FDS)?
+14. ●● Un alumno quiere diluir ácido clorhídrico concentrado en agua para preparar una disolución. Explica el orden correcto en el que debe añadir los dos líquidos y qué peligro hay si se hace al revés.
+15. ●● Explica cómo debería desecharse una disolución sobrante de sulfato de cobre tras una práctica, y por qué no puede tirarse directamente por el fregadero.
+16. ●●● Durante una práctica, dos compañeros vierten por error, en la misma cubeta de residuos, un producto con lejía y un descalcificador con amoniaco. Describe qué riesgo concreto genera esa mezcla y qué deberíais hacer de inmediato.
+
+## 5. Del dato al informe: el proyecto de investigación
+
+17. ● Enumera, en el orden habitual, las partes que debe incluir un informe científico completo.
+18. ●● Diseña, sin necesidad de realizarlo, un experimento para responder a la pregunta: "¿bota más una pelota de goma dejándola caer sobre cemento que sobre hierba, desde la misma altura?", indicando hipótesis, variable independiente y variable dependiente.
+19. ●● Un grupo ha recogido estos datos sobre la germinación de semillas de lechuga regadas con distinta cantidad de agua diaria: 5 ml → 2 semillas germinadas de 10; 10 ml → 6 de 10; 15 ml → 9 de 10; 20 ml → 9 de 10. Describe qué tipo de gráfica emplearías para representarlos y qué mostraría esa gráfica a simple vista.
+20. ●●● Con los datos del ejercicio anterior, redacta la conclusión del informe: indica si los datos apoyan o no una posible hipótesis inicial ("a más agua, mayor germinación, hasta cierto límite") y qué explicación darías al hecho de que entre 15 y 20 ml el resultado no mejore.
+
+## 6. Leer ciencia con criterio
+
+21. ● Cita las cuatro preguntas que conviene hacerse para valorar con criterio una noticia de divulgación científica.
+22. ●● Un titular afirma: "Dormir con una luz encendida engorda, según un estudio". Indica dos aspectos del titular o de la noticia que comprobarías antes de darlo por válido.
+23. ●● En una ciudad se observa que, cuantos más bomberos acuden a apagar un incendio, mayores son los daños causados por el fuego. Explica por qué este dato no significa que los bomberos provoquen esos daños.
+24. ●●● Se observa que, en las localidades costeras, los meses en los que más gafas de sol se venden coinciden con los meses en los que más helados se venden. Explica qué variable oculta explica esta correlación sin que exista una relación causal directa entre las gafas de sol y los helados.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 6: una marca anuncia que sus zapatillas "reducen tu tiempo en los 100 m en medio segundo". Aplica las cuatro preguntas del apartado 6 para valorar críticamente ese anuncio y, después, diseña un experimento controlado para comprobarlo, indicando una hipótesis comprobable, la variable independiente, la variable dependiente, dos variables que habría que controlar y con qué compararías el resultado.
+26. ●●● Une lo aprendido en los apartados 2 y 3: para comprobar la fórmula del periodo de un péndulo, $T = 2\pi\sqrt{\frac{L}{g}}$, un grupo cronometra cinco veces el tiempo de diez oscilaciones completas y obtiene, en s: 14,2; 14,4; 14,3; 14,1; 14,5. Calcula el valor medio y el error absoluto de esas cinco medidas y, por separado, comprueba si la fórmula del periodo es dimensionalmente coherente sabiendo que $[L] = L$ y $[g] = L \cdot T^{-2}$ (el factor $2\pi$ no tiene dimensiones).

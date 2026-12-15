@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Los procesos externos y el modelado del relieve"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/03-procesos-externos.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/03-procesos-externos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "6.1"
+    texto: "Interpretar el paisaje analizando sus elementos y reflexionando sobre el impacto ambiental de determinadas acciones humanas."
+  - codigo: "6.2"
+    texto: "Valorar la importancia del paisaje como patrimonio natural analizando la fragilidad de los elementos que lo componen."
+  - codigo: "6.3"
+    texto: "Relacionar los procesos geológicos externos e internos con la energía que los activa y diferenciar unos de otros."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`03-procesos-externos-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. El motor: el Sol y la gravedad
+
+1. ● Nombra los dos motores que aportan energía a los procesos geológicos externos.
+2. ● ¿La energía externa construye el relieve o lo desgasta?
+3. ●● Justifica la conexión entre la radiación solar y el funcionamiento completo del ciclo del agua.
+4. ●● ¿Qué papel juega la gravedad en los procesos geológicos externos?
+5. ●●● Si el Sol dejara de calentar la Tierra de forma desigual, ¿qué procesos externos se detendrían y cuáles seguirían funcionando gracias a la gravedad?
+6. ●●● Explica en una sola frase la diferencia entre lo que hace la energía interna y lo que hace la externa.
+
+## 2. Primero se altera: la meteorización
+
+7. ● ¿Qué diferencia hay entre meteorización física y meteorización química?
+8. ● ¿Qué proceso de meteorización física se debe a que el agua se congela dentro de una grieta?
+9. ●● Explica por qué la haloclastia es típica de las costas y de las zonas áridas.
+10. ●● Un bloque de caliza situado junto al mar lleva décadas expuesto a la sal y a la lluvia. ¿Qué dos tipos de meteorización actúan sobre él? Descríbelos.
+11. ●●● ¿Por qué una roca de granito que llevaba enterrada mucha profundidad puede empezar a agrietarse al quedar expuesta tras una excavación?
+12. ●●● En un clima muy frío y con poca agua líquida disponible, ¿qué tipo de meteorización esperarías que predominara: la física o la química? Justifícalo.
+
+## 3. Después se mueve: erosión, transporte y sedimentación
+
+13. ● Ordena correctamente estos tres procesos: transporte, sedimentación, erosión.
+14. ● ¿Qué forma de valle deja un glaciar? ¿Y un río?
+15. ●● En un río imaginario llamado Duernas hay bloques grandes y angulosos cerca del nacimiento, y solo arena muy fina en la desembocadura. Explica por qué.
+16. ●● Define qué es una morrena y explica por qué en ella aparecen mezclados fragmentos de todos los tamaños.
+17. ●●● En una zona sin ríos cercanos pero con vientos fuertes y constantes aparecen granos de arena muy pulidos, redondeados y de tamaño uniforme. ¿Qué agente los ha transportado? Justifícalo.
+18. ●●● Un valle tiene el fondo ancho y plano, las paredes casi verticales, y en vez de bloques mezclados presenta terrazas escalonadas con cantos clasificados por tamaño. ¿Qué agente lo formó? Razona tu respuesta comparándola con la firma característica de un glaciar.
+
+## 4. El modelado kárstico
+
+19. ● ¿Sobre qué tipo de roca se desarrolla el modelado kárstico?
+20. ● ¿Cuál de las dos formaciones crece desde el suelo hacia arriba: la estalactita o la estalagmita?
+21. ●● Explica por qué el agua de lluvia, que parece pura, es capaz de disolver la caliza.
+22. ●●● Una estalagmita mide 45 cm. Estimando el ritmo de crecimiento indicado en el apunte, calcula aproximadamente cuánto tiempo ha tardado en formarse y explica qué implica ese dato para su conservación.
+23. ●● Ordena de menor a mayor tamaño estas tres formas kársticas: dolina, lapiaz, sima.
+24. ●●● Un grupo de espeleólogos encuentra varias estalactitas rotas en una cueva recién descubierta. Explica por qué ese daño no se puede reparar en el plazo de una vida humana.
+
+## 5. El paisaje: frágil y aprovechado
+
+25. ● Nombra dos riesgos geológicos de origen externo.
+26. ● ¿De qué materia prima se obtiene principalmente el vidrio?
+27. ●● Explica por qué construir viviendas en una llanura de inundación aumenta el riesgo frente a una crecida.
+28. ●● Argumenta por qué al paisaje se le atribuye la condición de patrimonio que no puede regenerarse en el tiempo de una vida humana.
+29. ●●● Un ayuntamiento construye un paseo marítimo retirando las dunas de una playa cercana. Con lo aprendido en el apartado, predice qué le puede ocurrir a esa costa con el paso de los años.
+30. ●●● Elige un objeto cotidiano distinto del que aparece en el apunte y relaciona los minerales o rocas de los que probablemente esté hecho con sus usos, apoyándote en la tabla del apartado 5.3.

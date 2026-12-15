@@ -1,0 +1,155 @@
+---
+title: "Solucionario — Ecuaciones y sistemas no lineales"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/05-ecuaciones-sistemas-no-lineales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ecuaciones de grado 3 y 4
+
+1. $4^3-10\cdot4^2+29\cdot4-20=64-160+116-20=0$. El polinomio se anula, así
+   que $x=4$ es raíz.
+
+2. Ruffini con $a=4$:
+
+   $$
+   \begin{array}{c|cccc}
+    & 1 & -10 & 29 & -20 \\
+   4 & & 4 & -24 & 20 \\
+   \hline
+    & 1 & -6 & 5 & 0
+   \end{array}
+   $$
+
+   Cociente: $x^2-6x+5=(x-1)(x-5)$. Todas las soluciones:
+   $x=1,\ x=4,\ x=5$.
+
+3. Con $z=x^2$: $z^2-40z+144=0 \Rightarrow z=4$ o $z=36$. Como $z=x^2$:
+   $x=\pm2$, $x=\pm6$. Factorización completa:
+   $x^4-40x^2+144=(x-2)(x+2)(x-6)(x+6)$.
+
+4. Saco factor común $x$: $x(x^3-7x^2+7x+15)=0$. Una solución es $x=0$.
+   Pruebo $x=-1$ en el cociente cúbico: $-1-7-7+15=0$. Es raíz. Ruffini
+   con $a=-1$: cociente $x^2-8x+15=(x-3)(x-5)$. Todas las soluciones:
+   $x=0,\ x=-1,\ x=3,\ x=5$.
+
+5. $1^3-4\cdot1^2-15\cdot1+18=1-4-15+18=0$. El resultado es cero, así que
+   $x=1$ es raíz.
+
+6. Aplico Ruffini con el valor $a=1$ sobre este cociente:
+
+   $$
+   \begin{array}{c|cccc}
+    & 1 & -4 & -15 & 18 \\
+   1 & & 1 & -3 & -18 \\
+   \hline
+    & 1 & -3 & -18 & 0
+   \end{array}
+   $$
+
+   Cociente: $x^2-3x-18=(x-6)(x+3)$. Todas las soluciones:
+   $x=-3,\ x=1,\ x=6$.
+
+7. Al sustituir $z=x^2$, cada valor de $x$ (positivo o negativo) da lugar
+   al mismo valor de $z$, porque elevar al cuadrado borra el signo; por
+   eso la ecuación en $z$ resulta siempre de segundo grado, con como
+   mucho dos soluciones $z_1$, $z_2$. Deshaciendo el cambio, cada solución
+   $z>0$ produce dos valores opuestos de $x$ (su raíz cuadrada positiva y
+   su raíz cuadrada negativa), ya que ambos, elevados al cuadrado, dan el
+   mismo $z$; un valor $z<0$, en cambio, no aporta ninguna solución real,
+   porque ningún número real elevado al cuadrado puede dar negativo.
+
+## Soluciones — 2. Sistemas no lineales
+
+1. $x^2=x+30 \Rightarrow x^2-x-30=0 \Rightarrow (x-6)(x+5)=0 \Rightarrow
+   x=6$ o $x=-5$. Con $y=x+30$: $(6,36)$ y $(-5,25)$.
+
+2. $x^2=-2x+35 \Rightarrow x^2+2x-35=0 \Rightarrow (x+7)(x-5)=0
+   \Rightarrow x=-7$ o $x=5$. Con $y=-2x+35$: $(-7,49)$ y $(5,25)$.
+
+3. $x^2-7=x+5 \Rightarrow x^2-x-12=0 \Rightarrow (x-4)(x+3)=0
+   \Rightarrow x=4$ o $x=-3$. Con $y=x+5$: $(4,9)$ y $(-3,2)$.
+
+4. $x^2+4=5x \Rightarrow x^2-5x+4=0 \Rightarrow (x-1)(x-4)=0
+   \Rightarrow x=1$ o $x=4$. Con $y=5x$: $(1,5)$ y $(4,20)$.
+
+5. $x^2-3=2x+5 \Rightarrow x^2-2x-8=0 \Rightarrow (x-4)(x+2)=0
+   \Rightarrow x=4$ o $x=-2$. Con $y=2x+5$: $(4,13)$ y $(-2,1)$.
+
+6. Despejando $y=x+2$ y llevándolo a la circunferencia:
+   $x^2+(x+2)^2=20 \Rightarrow x^2+x^2+4x+4=20 \Rightarrow
+   2x^2+4x-16=0 \Rightarrow x^2+2x-8=0 \Rightarrow (x+4)(x-2)=0
+   \Rightarrow x=-4$ o $x=2$. Con $y=x+2$: $(-4,-2)$ y $(2,4)$. Compruebo
+   en la circunferencia: $(-4)^2+(-2)^2=16+4=20$ ✓; $2^2+4^2=4+16=20$ ✓.
+
+7. Le falta la mitad del trabajo: obtener la solución de la ecuación
+   sustituida solo da el valor de una incógnita, y esa incógnita puede
+   satisfacer una de las dos curvas sin satisfacer necesariamente la
+   otra si el planteamiento inicial tenía algún error. El paso
+   imprescindible es calcular también el valor de la segunda incógnita y
+   sustituir el par completo en las dos ecuaciones originales; solo así
+   queda garantizado que el punto obtenido pertenece de verdad a ambas
+   curvas a la vez.
+
+## Soluciones — 3. Variantes: número de puntos de corte
+
+1. Sustituyendo: $6x+k=x^2+2 \Rightarrow x^2-6x+(2-k)=0$.
+
+2. Con $k=-3$: $x^2-6x+5=0 \Rightarrow (x-1)(x-5)=0 \Rightarrow x=1$ o
+   $x=5$. Corresponden **dos** puntos de corte.
+
+3. Con $k=-12$: $x^2-6x+14=0$; discriminante
+   $\Delta=(-6)^2-4\cdot1\cdot14=36-56=-20<0$. Al ser negativo, no existe
+   ningún valor real de $x$ que resuelva la ecuación, así que la recta no
+   corta a la parábola en este caso.
+
+4. Con $k=0$: el discriminante es $\Delta=(-6)^2-4\cdot1\cdot2=36-8=28$,
+   que es positivo; corresponde, por tanto, al caso **secante** (dos
+   soluciones), sin necesidad de resolver la ecuación.
+
+5. $\Delta=(-6)^2-4(2-k)=36-8+4k=4k+28$. Para que haya dos soluciones
+   distintas hace falta $\Delta>0$: $4k+28>0 \Rightarrow k>-7$.
+
+6. Impongo $\Delta=0$: $4k+28=0 \Rightarrow k=-7$. Con ese valor,
+   $x^2-6x+9=0 \Rightarrow (x-3)^2=0 \Rightarrow x=3$ (doble). Con
+   $y=6(3)-7=11$: el punto de tangencia es $(3,11)$.
+
+7. La expresión $4k+28$ depende de $k$ mediante un único sumando, $4k$,
+   sin ningún término en $k^2$ ni de grado superior: al aumentar o
+   disminuir $k$ en una unidad, el discriminante cambia siempre en la
+   misma cantidad, $4$. Como una función así solo puede valer $0$ en un
+   único punto (despejando $k$ de $4k+28=0$ se obtiene un valor y solo
+   uno), existe exactamente **un** valor de $k$ para el que la recta es
+   tangente a la parábola, ni más ni menos.
+
+## Reto final
+
+1. Sustituyo $x=-5$: en la parábola, $(-5)^2=25$ ✓; en la recta,
+   $-5+30=25$ ✓. Cumple ambas. No basta con comprobarlo en una sola
+   ecuación porque un punto puede pertenecer a la parábola sin pertenecer
+   a la recta (o al revés); solo perteneciendo a las dos curvas a la vez
+   es, de verdad, un punto de corte del sistema.
+
+2. El valor hallado en el ejercicio 6 del apartado 3 es $k=-7$.
+   Sustituyendo en $4k+28$: $4(-7)+28=-28+28=0$, exactamente el valor que
+   corresponde al caso de tangencia (una única solución).
+
+3. Las tres soluciones obtenidas, $x=1$, $x=4$ y $x=5$, son los tres
+   valores de $x$ para los que $y=0$; la gráfica de
+   $y=x^3-10x^2+29x-20$ corta al eje $X$ exactamente **tres** veces, en
+   los puntos $(1,0)$, $(4,0)$ y $(5,0)$.
+
+4. En los tres apartados aparece la misma exigencia: no basta con hallar
+   una solución cualquiera, hay que dar con **todas**. Al factorizar un
+   polinomio de grado 3 o 4 (apartado 1), detenerse tras la primera raíz
+   deja pendientes las demás, ocultas en el cociente; al resolver un
+   sistema no lineal (apartado 2), la sustitución produce una ecuación
+   que puede tener más de una solución, y cada una debe comprobarse por
+   separado en las dos ecuaciones originales; y al estudiar un parámetro
+   mediante el discriminante (apartado 3), clasificar un único valor de
+   $k$ no dice nada sobre los demás, hace falta la expresión general en
+   función de $k$ para cubrir todos los casos posibles a la vez.

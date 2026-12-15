@@ -1,0 +1,109 @@
+---
+title: "Solucionario — Proporcionalidad, porcentajes y consumo"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/07-proporcionalidad-porcentajes-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Razón y proporción
+
+1. $\frac{16}{24} = \frac{2}{3}$: por cada 2 tomateras hay 3 lechugas.
+
+2. $6 \cdot 21 = 126$ y $9 \cdot 14 = 126$. Coinciden, así que **sí** son
+   proporcionales.
+
+3. $x = \dfrac{2 \cdot 35}{7} = 10$.
+
+4. La razón entre agua y concentrado es $3 : 1$. Para 250 mL de concentrado
+   hacen falta $3 \cdot 250 = 750$ mL de agua.
+
+## Soluciones — 2. Proporcionalidad directa
+
+5. La constante es 4: $3 \to 12$, $6 \to 24$, $9 \to 36$.
+
+6. Precio de un cuaderno: $6 : 5 = 1{,}20$ €. Ocho cuadernos cuestan
+   $8 \cdot 1{,}20 = 9{,}60$ €.
+
+7. Consumo por kilómetro: $15 : 210 = \frac{1}{14}$ L/km. Para 350 km:
+   $350 \cdot \frac{1}{14} = 25$ L.
+
+8. Escala del plano: $8 : 3$ m por cm. Para 10,5 cm: $10{,}5 \cdot
+   \frac{8}{3} = 28$ m.
+
+9. Por cada 4 kg de tomate salen 10 kg de salsa, razón $2 : 5$. Para 35 kg
+   de salsa: $35 \cdot \frac{4}{10} = 14$ kg de tomate.
+
+## Soluciones — 3. Proporcionalidad inversa (y lo que no es proporcional)
+
+10. La constante que se conserva es el producto, $3 \cdot 40 = 120$:
+    $4 \to 120 : 4 = 30$, $5 \to 120 : 5 = 24$.
+
+11. $6 \cdot 9 = 54$. Con 4 grifos: $x = 54 : 4 = 13{,}5$ horas, es decir 13
+    horas y media.
+
+12. $12 \cdot 18 = 216$. Con 9 animales: $x = 216 : 9 = 24$ días.
+
+13. (a) **Directa**: leyendo siempre al mismo ritmo, el doble de páginas
+    lleva el doble de tiempo. (b) **Inversa**: cuanta más gente ayude, menos
+    tiempo se tarda en total. (c) **Ninguna**: el mes de nacimiento no
+    guarda ninguna relación con la estatura.
+
+## Soluciones — 4. Porcentajes
+
+14. $0{,}40 \cdot 90 = 36$.
+
+15. $0{,}20 \cdot 65 = 13$. $0{,}05 \cdot 65 = 3{,}25$.
+
+16. $25 \cdot 0{,}70 = 17{,}5$ €.
+
+17. $650 \cdot 1{,}04 = 676$ €.
+
+18. Los índices son $1{,}10$ y $0{,}85$: $1{,}10 \cdot 0{,}85 = 0{,}935$. El
+    precio final queda en el 93,5 % del inicial, así que la variación total
+    es una **bajada del 6,5 %**, no del 5 %.
+
+## Soluciones — 5. Cuatro contextos donde se usa
+
+19. $6 \cdot 40\,000 = 240\,000$ cm $= 2\,400$ m.
+
+20. $220 : 1{,}10 = 200$ €.
+
+21. $30 : 24 = 1{,}25$ h, es decir 1 hora y cuarto.
+
+22. $242 : 1{,}21 = 200$ €.
+
+## Soluciones — 6. Decidir bien: consumo responsable
+
+23. $2{,}40 : 0{,}8 = 3$ €/kg.
+
+24. $6{,}40 : 8 = 0{,}80$ €/brick. $4{,}25 : 5 = 0{,}85$ €/brick. Sale mejor
+    el paquete de 8 bricks.
+
+25. Sin oferta, dos unidades costarían el doble de una. Con la oferta pagas
+    solo una y te llevas la segunda gratis, así que pagas la mitad de lo
+    que costarían las dos: un descuento del **50 %** sobre el total.
+
+26. Sin oferta, tres unidades costarían $3p$ (siendo $p$ el precio de una).
+    Con la oferta pagas $2p$ por las tres, así que el ahorro es
+    $\frac{p}{3p} = \frac{1}{3} \approx 33{,}3\ \%$ sobre el total. Si solo
+    necesitas dos unidades, comprarlas sueltas también cuesta $2p$: es
+    exactamente lo mismo que activar la oferta, así que conviene llevarse
+    la tercera igualmente, aunque sea de más, porque no supone ningún coste
+    adicional.
+
+## Reto final
+
+27. El equipo tiene $9 + 15 = 24$ personas. Las chicas son
+    $\frac{9}{24} = 0{,}375$, es decir el **37,5 %**.
+
+28. Con un total fijo de comida, más excursionistas hacen que dure menos
+    días: es proporcionalidad **inversa**. El producto se conserva:
+    $8 \cdot 5 = 40$. Con 10 personas: $x = 40 : 10 = 4$ días.
+
+29. El paquete de 250 g cuesta $3{,}50 : 0{,}25 = 14$ €/kg. El de 500 g, con
+    el descuento, cuesta $8 \cdot 0{,}8 = 6{,}40$ € en total, es decir
+    $6{,}40 : 0{,}5 = 12{,}80$ €/kg. Sale más barato el segundo paquete.

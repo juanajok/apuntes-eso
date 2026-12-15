@@ -1,0 +1,497 @@
+---
+title: "Las defensas: inmunidad, vacunas y trasplantes"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 10
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Salud y enfermedad"
+saberes_basicos: >
+  Análisis de los diferentes tipos de barreras del organismo frente a agentes
+  patógenos (mecánicas, estructurales, bioquímicas y biológicas). Mecanismos de
+  defensa frente a agentes patógenos: barreras externas y sistema inmunitario.
+  Funcionamiento básico del sistema inmune. Importancia de la vacunación y modo
+  de actuación de las vacunas. Avances y aportaciones de las ciencias
+  biomédicas. Importancia de los trasplantes y la donación de células, órganos y
+  sangre. Compatibilidad.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 3: leer la gráfica de respuesta primaria y secundaria, que es donde se ve de un vistazo qué es la memoria inmunitaria."
+  - codigo: "2.2"
+    texto: "Reconocer la información sobre temas biológicos y geológicos con base científica, distinguiéndola de pseudociencias, bulos, teorías conspiratorias y creencias infundadas y manteniendo una actitud escéptica ante estos."
+    donde: "Apartado 4.4: los bulos sobre vacunas, analizados uno a uno con el mecanismo biológico delante."
+  - codigo: "5.1"
+    texto: "Relacionar, con fundamentos científicos, la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartado 4.3: la inmunidad de grupo como bien colectivo, y el apartado 5 sobre donación."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartado 4.3: vacunarse como decisión que afecta a terceros, explicada por el mecanismo y no por obligación."
+objetivos:
+  - "Clasificar las barreras defensivas del organismo por su tipo"
+  - "Distinguir la respuesta inespecífica de la específica"
+  - "Explicar qué es la memoria inmunitaria y cómo se ve en una gráfica"
+  - "Explicar cómo funciona una vacuna y qué es la inmunidad de grupo"
+  - "Justificar la importancia de la donación y explicar qué es la compatibilidad"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque de inmunidad en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/gabinete-microbiologico_web"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque sobre microorganismos y defensas en secundaria. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Clasificar las barreras defensivas del organismo por su tipo"
+    actividades: "Apartado 1 (Las barreras: la defensa que no piensa), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir la respuesta inespecífica de la específica"
+    actividades: "Apartado 3 (La respuesta específica: linfocitos y memoria), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar qué es la memoria inmunitaria y cómo se ve en una gráfica"
+    actividades: "Apartado 3 (La respuesta específica: linfocitos y memoria), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar cómo funciona una vacuna y qué es la inmunidad de grupo"
+    actividades: "Apartado 4 (Las vacunas), ejercicios de esa sección"
+    criterio: "2.2, 5.1, 5.3"
+  - objetivo: "Justificar la importancia de la donación y explicar qué es la compatibilidad"
+    actividades: "Apartado 5 (Trasplantes y donación), ejercicios de esa sección"
+    criterio: "5.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La vaca de Gloucestershire\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · Salud y enfermedad |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Agentes patógenos (tema 9); la sangre y sus componentes (tema 6); leer una gráfica (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** las barreras defensivas del organismo.
+2. **Distinguir** respuesta inespecífica de específica.
+3. **Explicar** la memoria inmunitaria y verla en una gráfica.
+4. **Explicar** cómo funciona una vacuna y qué es la inmunidad de grupo.
+5. **Justificar** la importancia de la donación y explicar la compatibilidad.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 9: ¿qué es un patógeno?
+2. Del tema 6: ¿qué componente de la sangre se encarga de la defensa?
+3. Del tema 5: ¿qué hace la microbiota frente a las bacterias dañinas?
+4. ¿Por qué el sarampión se pasa una sola vez en la vida?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Un agente capaz de causar enfermedad.
+2. Los **glóbulos blancos**.
+3. Compite con ellas y les quita espacio y alimento.
+4. Porque el cuerpo «se acuerda» de él. Cómo lo hace exactamente es el apartado 3.
+:::
+
+## La vaca de Gloucestershire
+
+A finales del siglo XVIII, la viruela mataba a una de cada tres personas que la
+contraía y desfiguraba a casi todas las demás.
+
+Edward Jenner, médico rural inglés, se fijó en algo que en su comarca se comentaba
+sin darle importancia: las ordeñadoras que habían pasado la **viruela de las
+vacas** —una enfermedad leve— **no enfermaban de viruela humana**.
+
+En 1796 puso a prueba esa observación popular. Funcionó. De ahí salió la palabra
+**vacuna**, que viene literalmente de *vaca*.
+
+En 1980 la Organización Mundial de la Salud declaró la viruela **erradicada del
+planeta**. Es la única enfermedad humana que hemos conseguido borrar del mapa.
+
+**¿Qué pasa exactamente dentro del cuerpo para que eso sea posible?**
+
+## 1. Las barreras: la defensa que no piensa
+
+Antes de que el sistema inmunitario tenga que intervenir, hay barreras que
+impiden la entrada. El currículo distingue cuatro tipos:
+
+| Tipo | Qué es | Ejemplos |
+|---|---|---|
+| **Mecánicas** | Impiden físicamente el paso | Piel intacta; los cilios que expulsan mucosidad; toser y estornudar |
+| **Estructurales** | La propia disposición del cuerpo | Mucosas que atrapan; pelos de la nariz |
+| **Bioquímicas** | Sustancias que destruyen patógenos | **Lisozima** de las lágrimas y la saliva; **ácido** del estómago; sudor |
+| **Biológicas** | Otros seres vivos que nos protegen | **La microbiota** |
+
+Dos que merecen atención:
+
+- El **ácido del estómago**, que viste en el tema 5 como parte de la digestión,
+  es además una barrera defensiva de primer orden: mata la mayoría de los
+  microorganismos que llegan con la comida.
+- La **microbiota** defiende por ocupación: al llenar el espacio disponible, no
+  deja sitio a las bacterias dañinas. Por eso un tratamiento antibiótico largo
+  puede facilitar otras infecciones, como viste en el tema 5.
+
+La piel es la barrera principal, y es asombrosamente eficaz **mientras esté
+intacta**. Una herida es exactamente eso: una puerta abierta.
+
+### Ejercicios
+
+1. ● Nombra los cuatro tipos de barrera con un ejemplo de cada uno.
+2. ● ¿Qué sustancia de las lágrimas destruye bacterias?
+3. ●● ¿Por qué la microbiota se considera una barrera defensiva?
+4. ●●● ¿Por qué una quemadura extensa es tan peligrosa aunque no afecte a ningún órgano interno?
+
+## 2. Si entran: la respuesta inespecífica
+
+Cuando un patógeno atraviesa las barreras, actúa primero la respuesta
+**inespecífica**: rápida, siempre igual, y sin distinguir de qué patógeno se
+trata.
+
+### 2.1 La inflamación
+
+Es lo que ves cuando te haces una herida que se infecta: **rojez, calor,
+hinchazón y dolor**. No es la infección: es tu respuesta a ella.
+
+Ocurre así:
+
+1. Las células dañadas liberan sustancias de aviso.
+2. Los capilares de la zona se dilatan: llega más sangre, y de ahí la rojez y el
+   calor.
+3. Se hacen más permeables: sale líquido al tejido, y de ahí la hinchazón.
+4. Con la sangre llegan glóbulos blancos, que atraviesan la pared del capilar y
+   van hacia el foco.
+
+Los cuatro signos son, por tanto, **el efecto secundario de traer refuerzos**.
+
+### 2.2 La fagocitosis
+
+Ciertos glóbulos blancos —los **fagocitos**— engloban al patógeno y lo digieren
+en su interior. El **pus** es, en buena medida, el resultado: fagocitos y
+bacterias muertos.
+
+### 2.3 La fiebre
+
+Subir la temperatura es una respuesta **deliberada** del organismo, no un fallo.
+Dificulta la multiplicación de muchos patógenos y acelera las reacciones del
+sistema inmunitario.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que la fiebre es la enfermedad y que hay que bajarla siempre.
+
+**La fiebre es una defensa**, no el problema. Se trata cuando es muy alta o
+produce mucho malestar, pero bajarla sistemáticamente no acelera la curación.
+
+Lo mismo vale para la inflamación y para la tos: son mecanismos defensivos. La
+tos, de hecho, es como se expulsa lo que ha entrado en las vías respiratorias.
+:::
+
+### Ejercicios
+
+1. ● Nombra los cuatro signos de la inflamación.
+2. ● ¿Qué es la fagocitosis?
+3. ●● Explica por qué una zona inflamada está roja y caliente.
+4. ●● ¿Por qué se dice que la fiebre es una defensa?
+5. ●●● ¿Qué es el pus y de dónde sale?
+
+## 3. La respuesta específica: linfocitos y memoria
+
+Si lo anterior no basta, entra en juego la respuesta **específica**: más lenta,
+pero dirigida contra **ese patógeno concreto**. La ejecutan los **linfocitos**,
+un tipo de glóbulo blanco.
+
+| Tipo | Qué hace |
+|---|---|
+| **Linfocitos B** | Fabrican **anticuerpos**: proteínas que se acoplan al patógeno y lo marcan |
+| **Linfocitos T** | Destruyen células infectadas y coordinan al resto |
+
+Un **anticuerpo** encaja con **un solo antígeno**, como una llave en una
+cerradura. Por eso los anticuerpos de la gripe no sirven contra el sarampión.
+
+::: {.callout-note title="Vocabulario"}
+- **Antígeno**: molécula extraña que el sistema inmunitario reconoce.
+- **Anticuerpo**: proteína fabricada por los linfocitos B que se une a un antígeno concreto.
+- **Inmunidad**: capacidad de resistir a un patógeno determinado.
+:::
+
+### 3.1 La memoria inmunitaria
+
+Aquí está la clave de todo el tema, y la respuesta a la pregunta del sarampión.
+
+Tras vencer una infección, quedan **linfocitos de memoria**: células que
+conservan el reconocimiento de ese antígeno durante años o toda la vida.
+
+Si el mismo patógeno vuelve:
+
+| | **Primera vez** (respuesta primaria) | **Segunda vez** (respuesta secundaria) |
+|---|---|---|
+| **Tarda** | Días o semanas | **Horas** |
+| **Cantidad de anticuerpos** | Poca | **Muchísima** |
+| **¿Notas la enfermedad?** | Sí | Normalmente no |
+
+En una gráfica de anticuerpos frente al tiempo se ve perfectamente: la primera
+respuesta es una curva baja y tardía; la segunda, un pico altísimo y casi
+inmediato. Tan rápida que el patógeno se elimina antes de causar síntomas.
+
+![La primera joroba no llega al nivel que protege: por eso enfermas. La segunda lo supera con muchísimo margen y en horas.](figuras/respuesta-inmunitaria.svg){#fig-inmunidad fig-alt="Gráfica de anticuerpos frente al tiempo con dos exposiciones al mismo antígeno. Tras la primera, la curva tarda días en subir, alcanza un valor bajo que no llega al nivel de protección, y desciende: es la respuesta primaria, durante la cual la persona enferma. Tras la segunda, la curva sube casi de inmediato hasta un valor mucho más alto, muy por encima del nivel que protege: es la respuesta secundaria, y elimina al patógeno antes de que haya síntomas."}
+
+Eso es «pasar el sarampión una sola vez»: lo vuelves a coger, pero tu cuerpo lo
+liquida antes de que te enteres. En la @fig-inmunidad se ve de un vistazo: la
+segunda joroba es de otro orden de magnitud.
+
+### Ejercicios
+
+1. ● ¿Qué célula fabrica los anticuerpos?
+2. ● ¿Por qué los anticuerpos de una enfermedad no sirven para otra?
+3. ●● Explica las diferencias entre la respuesta primaria y la secundaria.
+4. ●● ¿Por qué hay enfermedades que se pasan una sola vez?
+5. ●●● La gripe se puede pasar muchas veces. ¿Contradice eso la memoria inmunitaria? Piensa en si el virus es exactamente el mismo cada año.
+
+### Ejemplo resuelto
+
+*Te haces un corte con un cristal sucio. Describe, por orden, las tres líneas de
+defensa que actúan.*
+
+**Primera línea: las barreras.** Han fallado, y por eso hay infección: el corte
+ha roto la piel, que era la barrera física.
+
+**Segunda línea: la respuesta inespecífica.** Actúa en minutos y es igual sea
+cual sea el microorganismo. Llegan los fagocitos, que engloban a los invasores, y
+aparece la inflamación: la zona se pone roja, caliente e hinchada porque llega
+más sangre.
+
+**Tercera línea: la respuesta específica.** Tarda días. Los linfocitos reconocen
+al patógeno concreto y fabrican anticuerpos hechos a su medida.
+
+Fíjate en el orden y en los tiempos: **la rápida no distingue y la que distingue
+no es rápida**. Por eso hacen falta las dos.
+
+### Ejemplo a medias
+
+*¿Por qué no vuelves a pasar el sarampión si ya lo pasaste de pequeño?*
+
+- Al pasarlo, tu cuerpo activó la respuesta `________________`.
+- Además de eliminar el virus, generó `________________ ______________`.
+- Si el virus vuelve a entrar, la respuesta es mucho más `______` y más
+  `______`, así que no llegas a enfermar.
+
+Y la conexión que da sentido al apartado siguiente: una vacuna consigue eso mismo
+**sin** que tengas que `________________________`.
+
+## 4. Las vacunas
+
+Ya se puede explicar lo de Jenner.
+
+Una **vacuna** contiene el antígeno de un patógeno —el microorganismo debilitado
+o muerto, un fragmento suyo, o las instrucciones para que tus células fabriquen
+ese fragmento— **sin capacidad de causar la enfermedad**.
+
+El sistema inmunitario lo reconoce, monta la respuesta primaria y, sobre todo,
+**genera memoria**. Cuando llegue el patógeno de verdad, tu cuerpo ya tiene la
+respuesta secundaria preparada.
+
+> Una vacuna es un simulacro de incendio. Nadie se quema, y cuando hay fuego de
+> verdad todo el mundo sabe qué hacer.
+
+### 4.1 Vacuna y suero no son lo mismo
+
+| | **Vacuna** | **Suero** |
+|---|---|---|
+| **Qué contiene** | Antígenos | **Anticuerpos ya fabricados** |
+| **Qué hace tu cuerpo** | Los produce él mismo | Los recibe hechos |
+| **Cuándo se usa** | **Antes**: prevención | **Después**: cuando ya hay urgencia |
+| **Cuánto dura** | Años o toda la vida | Semanas |
+| **Genera memoria** | **Sí** | **No** |
+
+Por eso una vacuna previene y un suero trata: si te muerde un animal con rabia,
+no da tiempo a esperar una respuesta primaria, y se administran anticuerpos ya
+hechos.
+
+### 4.2 El calendario de vacunación
+
+Las vacunas se administran a edades concretas por razones biológicas: cuando el
+sistema inmunitario ya puede responder y antes de la edad de mayor riesgo. Las
+**dosis de recuerdo** existen porque en algunas enfermedades la memoria se va
+debilitando.
+
+### 4.3 La inmunidad de grupo
+
+Aquí hay una idea que va más allá de la biología individual.
+
+Cuando una proporción alta de la población está vacunada, el patógeno **no
+encuentra a quién infectar**: cada persona inmunizada corta una cadena de
+transmisión. La enfermedad deja de circular.
+
+Y eso protege también a quienes **no pueden vacunarse**: bebés demasiado
+pequeños, personas con el sistema inmunitario dañado, quienes tienen alergia a un
+componente.
+
+Por eso vacunarse no es solo una decisión personal: **es la única medida médica
+en la que protegerte a ti protege a otros**. Y si la proporción de vacunados baja
+lo suficiente, la enfermedad vuelve a circular y los primeros afectados son
+justamente los que no podían protegerse.
+
+### 4.4 Los bulos, uno a uno
+
+Aplicando el tema 1 y el mecanismo que acabas de aprender:
+
+| Bulo | Por qué no se sostiene |
+|---|---|
+| «Las vacunas causan autismo» | Salió de un artículo de 1998 **fraudulento**, retirado por la revista, y a su autor se le retiró la licencia médica. Decenas de estudios posteriores con millones de niños no han hallado relación |
+| «Es mejor pasar la enfermedad» | Pasarla da inmunidad, sí, pero al precio de sus complicaciones y de contagiar a otros. La vacuna da la memoria sin la enfermedad |
+| «Tienen sustancias tóxicas» | La dosis hace el veneno; las cantidades son ínfimas y están evaluadas |
+| «Si funcionan, ¿por qué te importa que yo no me vacune?» | Por la inmunidad de grupo: hay personas que no pueden vacunarse y dependen de las demás |
+| «Se hicieron muy rápido, no son seguras» | Se acortaron los trámites y la financiación, no las fases de ensayo, que se hicieron completas |
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: uno de los rasgos de la pseudociencia era denunciar una conspiración.
+Localiza cuál de los bulos de la tabla usa ese recurso y explica por qué es una
+trampa cerrada.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué contiene una vacuna?
+2. ● ¿Qué diferencia hay entre una vacuna y un suero?
+3. ●● Explica con la memoria inmunitaria por qué una vacuna protege.
+4. ●● ¿Qué es la inmunidad de grupo y a quién protege?
+5. ●●● Rebate con argumentos biológicos la frase: «si tú estás vacunado, mi decisión no te afecta».
+
+## 5. Trasplantes y donación
+
+Un **trasplante** consiste en sustituir un órgano o tejido dañado por otro sano
+procedente de un donante. Puede ser de órganos —riñón, hígado, corazón, pulmón—,
+de tejidos —córnea, hueso, piel— o de células —médula ósea, sangre—.
+
+### 5.1 El problema es el mismo sistema inmunitario
+
+Aquí aparece la cara incómoda de todo lo anterior. El sistema inmunitario está
+diseñado para atacar lo que reconoce como ajeno. Y un órgano trasplantado **es
+ajeno**.
+
+De ahí el **rechazo**: el propio sistema defensivo ataca al órgano que salva la
+vida al paciente.
+
+Para evitarlo hacen falta dos cosas:
+
+- **Compatibilidad**: buscar un donante cuyas moléculas de superficie se parezcan
+  lo más posible a las del receptor. En sangre son los grupos ABO y Rh; en
+  órganos, un sistema más complejo.
+- **Inmunosupresores**: medicamentos que frenan la respuesta inmunitaria. Con un
+  coste: bajan también las defensas frente a infecciones.
+
+### 5.2 La donación en España
+
+España es **líder mundial en donación de órganos** desde hace más de tres
+décadas, y no por casualidad: hay un sistema organizado de coordinadores en cada
+hospital, gestionado por la **Organización Nacional de Trasplantes**.
+
+Tres cosas que conviene saber:
+
+- **Donar sangre** es un acto sencillo, rápido y repetible. La sangre no se
+  fabrica: solo se obtiene de donantes.
+- **Donar médula ósea** puede curar leucemias, y el registro es internacional.
+- **Ser donante de órganos** se comunica sobre todo **hablándolo con la familia**,
+  porque es a ella a quien se consulta.
+
+### Ejercicios
+
+1. ● ¿Qué es un trasplante?
+2. ● ¿Por qué se produce el rechazo?
+3. ●● ¿Qué son los inmunosupresores y qué inconveniente tienen?
+4. ●● ¿Por qué la sangre solo puede obtenerse de donantes?
+5. ●●● Explica por qué el rechazo es, en el fondo, una consecuencia lógica de todo lo que has estudiado en este tema.
+
+## Resumen visual
+
+**Las tres líneas de defensa**
+
+| 1. Barreras | 2. Inespecífica | 3. Específica |
+|---|---|---|
+| Mecánicas, estructurales, bioquímicas, biológicas | Inflamación, fagocitosis, fiebre | Linfocitos B y T, anticuerpos |
+| Impiden entrar | Rápida, igual para todos | Lenta, dirigida, **con memoria** |
+
+**La memoria inmunitaria**
+
+| Primera vez | Segunda vez |
+|---|---|
+| Días o semanas · pocos anticuerpos · enfermas | Horas · muchísimos · no te enteras |
+
+**Vacuna frente a suero**
+
+| Vacuna | Suero |
+|---|---|
+| Antígenos · tu cuerpo fabrica · **antes** · con memoria | Anticuerpos hechos · los recibes · **después** · sin memoria |
+
+**Inmunidad de grupo**
+
+Muchos vacunados → el patógeno no encuentra a quién infectar → protegidos también
+los que **no pueden** vacunarse.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La piel intacta es la mejor defensa que tienes; una herida es una puerta abierta.
+2. La inflamación y la fiebre no son la enfermedad: son tu respuesta a ella.
+3. Un anticuerpo encaja con un solo antígeno, como una llave con una cerradura.
+4. La vacuna da la memoria sin pasar la enfermedad, y además protege a quien no puede vacunarse.
+5. El rechazo de un trasplante es el sistema inmunitario haciendo exactamente su trabajo.
+:::
+
+## Autoevaluación
+
+1. Clasifica las barreras defensivas en sus cuatro tipos con un ejemplo de cada una.
+2. Explica por qué la piel intacta es una defensa tan importante.
+3. **Verdadero o falso, justificando:** «La fiebre es la enfermedad y hay que bajarla siempre».
+4. Describe qué ocurre en una inflamación y por qué aparecen sus cuatro signos.
+5. Explica la diferencia entre respuesta inespecífica y específica.
+6. ¿Qué es un anticuerpo y por qué es específico?
+7. **Encuentra el error.** Un alumno escribe: «La vacuna me mete anticuerpos para que no enferme». ¿Qué confunde?
+8. Explica qué es la memoria inmunitaria y cómo se refleja en una gráfica de anticuerpos.
+9. Explica qué es la inmunidad de grupo y por qué vacunarse afecta a terceros.
+10. ¿Por qué se produce el rechazo en un trasplante y cómo se intenta evitar?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Mecánicas**: la piel, los cilios, la tos. **Estructurales**: las mucosas, los pelos de la nariz. **Bioquímicas**: la lisozima de las lágrimas, el ácido del estómago. **Biológicas**: la microbiota.
+
+2. Porque impide físicamente la entrada de patógenos en todo el cuerpo. Mientras está intacta es prácticamente infranqueable; cualquier herida es una puerta abierta directa a los tejidos internos.
+
+3. **Falso.** La fiebre es un mecanismo **defensivo**: dificulta la multiplicación de muchos patógenos y acelera la respuesta inmunitaria. Se trata cuando es muy alta o causa gran malestar, pero bajarla sistemáticamente no acelera la curación.
+
+4. Las células dañadas liberan sustancias de aviso; los capilares se dilatan, llega más sangre y aparecen la **rojez** y el **calor**; se hacen más permeables y sale líquido al tejido, causando la **hinchazón**; y esa presión sobre las terminaciones nerviosas produce el **dolor**. Todo ello sirve para traer glóbulos blancos a la zona.
+
+5. La **inespecífica** es rápida, actúa igual frente a cualquier patógeno y no genera memoria. La **específica** es más lenta, va dirigida contra un patógeno concreto mediante linfocitos y anticuerpos, y **sí genera memoria**.
+
+6. Es una proteína fabricada por los linfocitos B que se une a un antígeno. Es específico porque su forma encaja con la de un antígeno concreto, como una llave en una cerradura; por eso no sirve contra otro patógeno distinto.
+
+7. Confunde vacuna con **suero**. La vacuna no aporta anticuerpos: aporta **antígenos** para que sea tu propio cuerpo el que fabrique los anticuerpos y, sobre todo, genere memoria. Quien aporta anticuerpos ya fabricados es el suero, y no deja memoria.
+
+8. Es la permanencia de linfocitos que conservan el reconocimiento de un antígeno. En una gráfica de anticuerpos frente al tiempo, la primera exposición da una curva baja y tardía; la segunda, un pico mucho más alto y casi inmediato, tan rápido que elimina al patógeno antes de que aparezcan síntomas.
+
+9. Es la protección que aparece cuando una proporción alta de la población está inmunizada: el patógeno no encuentra personas susceptibles y deja de circular. Afecta a terceros porque protege a quienes **no pueden** vacunarse —bebés, personas inmunodeprimidas, alérgicas—, que dependen de que los demás sí lo estén.
+
+10. Porque el sistema inmunitario reconoce el órgano trasplantado como **ajeno** y lo ataca, que es exactamente su función. Se intenta evitar buscando la mayor **compatibilidad** posible entre donante y receptor y administrando **inmunosupresores**, que frenan la respuesta inmunitaria a costa de bajar también las defensas frente a infecciones.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar las barreras | | | |
+| Distinguir inespecífica y específica | | | |
+| Explicar la memoria inmunitaria | | | |
+| Explicar cómo funciona una vacuna | | | |
+| Justificar la donación y la compatibilidad | | | |
+:::
+
+## Para ampliar
+
+- **Organización Nacional de Trasplantes (ONT)** — Datos oficiales del sistema español de donación, el de mayor tasa del mundo, y cómo funciona. <https://www.ont.es/>
+- **Asociación Española de Vacunología** — Información técnica y divulgativa sobre vacunas, con las fuentes citadas. Útil para contrastar los bulos del apartado 4.4. <https://www.vacunas.org/>

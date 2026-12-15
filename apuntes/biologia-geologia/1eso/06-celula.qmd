@@ -1,0 +1,512 @@
+---
+title: "La célula"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 6
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La célula"
+saberes_basicos: >
+  La célula como unidad estructural y funcional de los seres vivos.
+  Reconocimiento de que los seres vivos están constituidos por células y
+  características que los diferencian de la materia inerte. Analogías y
+  diferencias entre célula procariota y eucariota, y entre célula animal y
+  vegetal. Estudio y reconocimiento de sus partes. Estrategias de observación y
+  comparación de muestras microscópicas con el microscopio óptico.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartados 4 y 5: leer los esquemas de célula procariota, animal y vegetal y sacar de ellos las diferencias, en vez de memorizar listas de orgánulos."
+  - codigo: "3.2"
+    texto: "Realizar un trabajo experimental sencillo y de forma guiada y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas a su edad con corrección."
+    donde: "Apartado 6: manejo del microscopio óptico paso a paso, cálculo de los aumentos y preparación de una muestra de epidermis de cebolla."
+  - codigo: "3.3"
+    texto: "Interpretar los resultados obtenidos en los trabajos experimentales y proyectos de investigación."
+    donde: "Apartado 6: decidir, a partir de lo que se ve en el ocular, si la muestra es vegetal o animal, y qué estructuras permiten afirmarlo."
+objetivos:
+  - "Enunciar la teoría celular y explicar qué aporta cada uno de sus puntos"
+  - "Distinguir un ser vivo de la materia inerte por sus funciones vitales"
+  - "Nombrar las tres partes comunes a toda célula"
+  - "Comparar célula procariota y eucariota, y célula animal y vegetal"
+  - "Manejar el microscopio óptico y calcular los aumentos a los que se observa"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_06_Los_SSVV_diversidad.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/celulamania"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque y de las actividades propuestas sobre la célula en 1º ESO. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Enunciar la teoría celular y explicar qué aporta cada uno de sus puntos"
+    actividades: "Apartado 1 (La teoría celular), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir un ser vivo de la materia inerte por sus funciones vitales"
+    actividades: "Apartado 2 (Vivo o no vivo), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Nombrar las tres partes comunes a toda célula"
+    actividades: "Apartado 3 (Lo que toda célula tiene), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Comparar célula procariota y eucariota, y célula animal y vegetal"
+    actividades: "Apartado 4 (Procariota y eucariota), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Manejar el microscopio óptico y calcular los aumentos a los que se observa"
+    actividades: "Apartado 6 (El microscopio), ejercicios de esa sección"
+    criterio: "3.2, 3.3"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Lo que vio Hooke en un trozo de corcho\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | C · La célula |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Multiplicar números de dos cifras; el trabajo con instrumentos del tema 1 |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Enunciar** la teoría celular y explicar qué aporta cada punto.
+2. **Distinguir** un ser vivo de la materia inerte por sus funciones vitales.
+3. **Nombrar** las tres partes comunes a toda célula.
+4. **Comparar** procariota con eucariota, y animal con vegetal.
+5. **Manejar** el microscopio y calcular los aumentos.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $10 \cdot 40$ y $10 \cdot 4$.
+2. ¿Qué instrumento se usa para ver cosas muy pequeñas?
+3. Del tema 1: ¿por qué hay que anotar con qué instrumento se ha hecho una observación?
+4. ¿Está vivo un cristal de sal? ¿Y una semilla seca?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $10 \cdot 40 = 400$ y $10 \cdot 4 = 40$.
+2. El **microscopio** (o una lupa, para cosas menos pequeñas).
+3. Porque otra persona necesita saberlo para repetir la observación y comprobarla.
+4. El cristal de sal, **no**. La semilla seca **sí**: está viva, solo que en reposo, y germina al darle agua.
+
+La 4 es más difícil de lo que parece, y el apartado 2 la resuelve.
+:::
+
+## Lo que vio Hooke en un trozo de corcho
+
+En 1665, Robert Hooke cortó una lámina finísima de corcho y la puso bajo un
+microscopio que él mismo había construido.
+
+Lo que vio le recordó a las celdas de un panal o a los cuartos de un monasterio,
+así que las llamó *cells*: **celdillas**. Publicó el dibujo y el nombre se quedó.
+
+Pero Hooke no vio células vivas. El corcho es tejido muerto: lo que estaba
+mirando eran las **paredes vacías** de células que habían muerto hacía tiempo.
+Dio nombre a la unidad de la vida observando sus ruinas.
+
+**Hicieron falta casi dos siglos más para entender qué era realmente aquello.**
+
+## 1. La teoría celular
+
+Que todos los seres vivos estén hechos de células no es una observación
+inmediata: es una conclusión que costó doscientos años y muchos microscopios.
+
+| Año | Quién | Qué aportó |
+|---|---|---|
+| 1665 | Robert Hooke | Ve y nombra las «celdillas» del corcho |
+| 1674 | Anton van Leeuwenhoek | Observa por primera vez seres vivos microscópicos |
+| 1838-1839 | Schleiden y Schwann | Todo ser vivo está formado por células |
+| 1855 | Rudolf Virchow | Toda célula procede de otra célula |
+
+Con eso queda enunciada la **teoría celular**, en tres puntos:
+
+1. **Todo ser vivo está formado por células.**
+2. **La célula es la unidad estructural y funcional**: es la parte más pequeña
+   capaz de realizar por sí sola las funciones de la vida.
+3. **Toda célula procede de otra célula anterior.**
+
+El tercer punto es el más importante de los tres y el que más tardó en
+aceptarse. Antes se creía en la *generación espontánea*: que la vida podía surgir
+sola de la materia inerte, que los gusanos aparecían de la carne podrida. El
+punto 3 lo niega: la vida solo procede de vida.
+
+::: {.callout-note title="Vocabulario"}
+- **Célula**: unidad más pequeña capaz de realizar las funciones vitales.
+- **Unicelular**: ser vivo formado por una sola célula.
+- **Pluricelular**: ser vivo formado por muchas células.
+:::
+
+### Ejercicios
+
+1. ● ¿Quién dio nombre a las células y qué estaba observando?
+2. ● Enuncia los tres puntos de la teoría celular.
+3. ●● ¿Por qué se dice que Hooke no vio células vivas?
+4. ●●● El tercer punto niega la generación espontánea. Explica qué significaba esa idea y por qué era razonable creerla antes del microscopio.
+
+## 2. Vivo o no vivo
+
+¿Cómo se decide si algo está vivo? No por moverse —un río se mueve— ni por
+crecer —un cristal crece—. Se decide por las **tres funciones vitales**, y hay
+que cumplir las tres:
+
+| Función | En qué consiste |
+|---|---|
+| **Nutrición** | Tomar materia y energía del exterior y transformarlas |
+| **Relación** | Captar lo que ocurre alrededor y responder |
+| **Reproducción** | Originar nuevos individuos parecidos |
+
+Un cristal de sal crece, pero no se nutre ni responde a estímulos ni se
+reproduce: es materia inerte. Un coche se mueve y consume combustible, pero no
+se reproduce ni responde por sí mismo.
+
+Y hay tres rasgos más que separan lo vivo de lo inerte:
+
+- **Composición**: los seres vivos contienen sobre todo agua, y moléculas de
+  carbono que la materia inerte no fabrica.
+- **Organización**: en niveles encajados, uno dentro de otro.
+- **Ciclo vital**: nacen, crecen, se desarrollan y mueren.
+
+### 2.1 Los niveles de organización
+
+$$\text{átomo} \rightarrow \text{molécula} \rightarrow \textbf{célula}
+\rightarrow \text{tejido} \rightarrow \text{órgano} \rightarrow
+\text{aparato} \rightarrow \text{organismo}$$
+
+La célula está justo en la frontera: por debajo de ella nada está vivo; a partir
+de ella, todo lo está. Un átomo de carbono no está vivo ni muerto, sencillamente
+no aplica. Una célula sí.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que algo está vivo porque se mueve.
+
+**Moverse no es una función vital.** Una nube se mueve, el agua de un río se
+mueve, un robot se mueve. Ninguno está vivo.
+
+Y al revés: un árbol no se desplaza en toda su vida y está tan vivo como tú. Lo
+que hay que comprobar son las **tres funciones**: nutrición, relación y
+reproducción.
+:::
+
+### Ejemplo resuelto
+
+*¿Está vivo un virus?*
+
+Repasemos las tres funciones:
+
+- **Reproducción**: sí, pero **solo dentro de una célula ajena**. Fuera no puede.
+- **Nutrición**: no tiene. No toma materia ni energía del medio.
+- **Relación**: no responde a estímulos.
+
+Además no está formado por células: es material genético envuelto en proteínas.
+Por eso la mayoría de los biólogos **no los considera seres vivos**, aunque el
+debate sigue abierto. Es un buen ejemplo de que la naturaleza no siempre encaja
+en nuestras clasificaciones.
+
+### Ejercicios
+
+1. ● Nombra las tres funciones vitales.
+2. ● ¿Está vivo un cristal de sal? Justifícalo con las tres funciones.
+3. ●● Ordena los niveles de organización desde el átomo hasta el organismo.
+4. ●● Explica por qué moverse no basta para estar vivo, con dos ejemplos.
+5. ●●● Un ordenador procesa información y responde a lo que le pides. ¿Cumple la función de relación? ¿Está vivo? Razónalo.
+
+## 3. Lo que toda célula tiene
+
+Por distintas que sean, todas las células comparten tres elementos:
+
+| Parte | Qué es | Para qué sirve |
+|---|---|---|
+| **Membrana plasmática** | Una envoltura fina | Separa el interior del exterior y controla lo que entra y sale |
+| **Citoplasma** | Un medio acuoso interior | Es donde ocurren las reacciones y donde están los orgánulos |
+| **Material genético** | ADN | Contiene las instrucciones para funcionar y reproducirse |
+
+La membrana es más lista de lo que parece: no es un muro, sino un **filtro
+selectivo**. Deja pasar lo que la célula necesita y retiene lo que no, y esa
+capacidad de elegir es lo que mantiene el interior distinto del exterior.
+
+### Ejercicios
+
+1. ● Nombra las tres partes que tiene toda célula.
+2. ● ¿Qué contiene el material genético?
+3. ●● ¿Por qué se dice que la membrana es selectiva y no un simple muro?
+4. ●●● Si una célula pierde la membrana, ¿podría seguir viviendo? Razónalo.
+
+## 4. Procariota y eucariota
+
+Aquí está la gran división del mundo vivo, y depende de **una sola cosa**: si el
+material genético está encerrado en un núcleo o no.
+
+| | Procariota | Eucariota |
+|---|---|---|
+| **Núcleo** | **No**: el ADN está suelto en el citoplasma | **Sí**: el ADN está dentro de un núcleo |
+| **Tamaño** | Pequeña (1-5 µm) | Grande (10-100 µm) |
+| **Orgánulos** | Casi ninguno | Muchos y especializados |
+| **Quién la tiene** | Bacterias y arqueas | Todos los demás: protistas, hongos, plantas, animales |
+| **Antigüedad** | Las primeras que existieron | Muy posteriores |
+
+*Procariota* significa «antes del núcleo» y *eucariota*, «núcleo verdadero». Los
+nombres cuentan la historia: durante más de mil millones de años en la Tierra
+solo hubo células procariotas.
+
+Una idea de la diferencia de tamaño: en el volumen de una sola célula eucariota
+caben **miles** de bacterias.
+
+### Ejercicios
+
+1. ● ¿Cuál es la diferencia principal entre procariota y eucariota?
+2. ● ¿Qué tipo de célula tiene una bacteria?
+3. ●● ¿Qué significan los nombres «procariota» y «eucariota»?
+4. ●●● Las procariotas aparecieron mucho antes y siguen siendo los seres más abundantes del planeta. ¿Qué dice eso de la idea de que lo «más evolucionado» es lo mejor?
+
+### Ejemplo a medias
+
+*Al microscopio ves una célula con núcleo bien definido, pared rígida y unos
+orgánulos verdes. ¿Qué es?*
+
+Ve descartando por pasos:
+
+- ¿Tiene núcleo definido? `______` → entonces es `________________`, no
+  procariota.
+- ¿Tiene pared rígida? `______` → eso descarta la célula `______________`.
+- ¿Qué son esos orgánulos verdes y para qué sirven? `________________`
+
+Conclusión: es una célula `________________`.
+
+## 5. Animal y vegetal
+
+Las dos son eucariotas y comparten casi todo: núcleo, membrana, citoplasma,
+mitocondrias. Las diferencias son **tres**, y las tres vienen de lo mismo: la
+célula vegetal fabrica su propio alimento y no se mueve.
+
+| | Célula animal | Célula vegetal |
+|---|---|---|
+| **Pared celular** | No | **Sí**, de celulosa, rígida, por fuera de la membrana |
+| **Cloroplastos** | No | **Sí**: hacen la fotosíntesis y dan el color verde |
+| **Vacuola** | Pequeñas y varias | **Una grande** que ocupa casi toda la célula |
+| **Forma** | Redondeada, variable | Prismática, fija |
+
+Las diferencias explican cosas que ves todos los días:
+
+- La **pared celular** es lo que hace que un tallo se sostenga de pie sin
+  esqueleto, y lo que hace que la lechuga cruja.
+- Los **cloroplastos** son la razón de que las plantas sean verdes y de que no
+  necesiten comer nada.
+- La **vacuola** llena de agua empuja contra la pared y mantiene la planta
+  turgente. Cuando le falta agua, la vacuola se vacía y la planta se **marchita**:
+  eso es exactamente lo que ves en una maceta sin regar.
+
+![Fíjate en el tamaño: la procariota está dibujada al mismo aumento que las otras dos. En una sola célula eucariota caben miles de bacterias.](figuras/celulas-comparadas.svg){#fig-celulas fig-alt="Tres células al mismo aumento. A la izquierda una procariota, muy pequeña y alargada, sin núcleo y con el ADN suelto en el citoplasma, de uno a cinco micrómetros. En el centro una eucariota animal, redondeada y mucho mayor, con núcleo y mitocondrias, pero sin pared ni cloroplastos. A la derecha una eucariota vegetal, prismática, con una pared celular gruesa, el núcleo desplazado a un lado, cuatro cloroplastos verdes y una vacuola central que ocupa buena parte del interior."}
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 4: la célula vegetal tiene pared celular y núcleo. ¿Es procariota o
+eucariota? Cuidado: tener pared no la convierte en bacteria, aunque las bacterias
+también tengan.
+:::
+
+::: {.callout-tip title="Recuerda"}
+Truco para no confundirse: la célula vegetal tiene **todo lo de la animal, y
+tres cosas más**. Nunca al revés.
+
+Así que si dudas si algo lo tiene la vegetal, la respuesta suele ser sí.
+:::
+
+### Ejemplo resuelto
+
+*Miras una muestra al microscopio y ves células con forma rectangular, muy
+ordenadas, con una pared gruesa alrededor de cada una. ¿Es animal o vegetal?*
+
+Dos pistas apuntan a lo mismo:
+
+- **Forma rectangular y regular**: las células animales son redondeadas e
+  irregulares.
+- **Pared gruesa**: las animales no tienen pared, solo membrana.
+
+Es **vegetal**. Y si además ves puntos verdes, son cloroplastos y ya no hay duda
+posible.
+
+### Ejercicios
+
+1. ● Nombra las tres diferencias entre célula animal y vegetal.
+2. ● ¿De qué está hecha la pared celular?
+3. ●● ¿Por qué las plantas se sostienen de pie sin tener esqueleto?
+4. ●● Explica qué le pasa a la vacuola cuando una planta se marchita.
+5. ●●● Los hongos tienen pared celular pero no cloroplastos. ¿Pueden fabricar su alimento? ¿De qué se alimentan entonces?
+
+## 6. El microscopio
+
+Las células son demasiado pequeñas para verlas a simple vista. Un microscopio
+óptico salva esa distancia con dos lentes en serie.
+
+### 6.1 Las partes
+
+| Parte | Para qué sirve |
+|---|---|
+| **Ocular** | La lente por donde miras. Suele ser de 10 aumentos |
+| **Objetivos** | Las lentes de abajo, en un revólver giratorio: 4×, 10×, 40× |
+| **Platina** | La plataforma donde se coloca la preparación |
+| **Tornillo macrométrico** | Enfoque rápido, para acercarse |
+| **Tornillo micrométrico** | Enfoque fino, para afinar |
+| **Foco o espejo** | Ilumina la muestra desde abajo |
+
+### 6.2 Los aumentos
+
+Se multiplican:
+
+$$\text{aumentos totales} = \text{ocular} \times \text{objetivo}$$
+
+*Ejemplo:* con un ocular de 10× y el objetivo de 40×:
+
+$$10 \times 40 = 400\ \text{aumentos}$$
+
+La muestra se ve 400 veces más grande de lo que es.
+
+### 6.3 Cómo se usa
+
+1. Prepara la muestra: una lámina **muy fina** sobre el portaobjetos, una gota de
+   agua o de colorante y encima el cubreobjetos, apoyado en ángulo para que no
+   queden burbujas.
+2. Empieza **siempre por el objetivo de menor aumento** (4×). Es el que tiene más
+   campo de visión y el único con el que encontrarás algo.
+3. Enfoca con el tornillo macrométrico **subiendo** la platina mientras miras
+   desde fuera, y luego bajando mientras miras por el ocular.
+4. Cuando lo tengas centrado, gira el revólver al objetivo siguiente y afina solo
+   con el micrométrico.
+5. Dibuja lo que ves y **anota los aumentos**. Un dibujo sin los aumentos no dice
+   nada del tamaño real.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Empezar directamente por el objetivo de 40× porque «se ve más grande».
+
+Con 40× el campo de visión es diminuto y la lente queda a menos de un milímetro
+del cubreobjetos. Dos consecuencias: no vas a encontrar la muestra, y es fácil
+que al enfocar **claves la lente contra el cristal** y rompas las dos cosas.
+
+Siempre de menor a mayor.
+:::
+
+### Ejemplo resuelto
+
+*Observas una preparación con un ocular de 10× y el objetivo de 10×. Ves unas
+células alargadas y con pared. ¿A cuántos aumentos estás mirando y qué muestra
+es?*
+
+Los aumentos:
+
+$$10 \times 10 = 100\ \text{aumentos}$$
+
+Y la muestra: células alargadas, ordenadas y con pared celular visible es la
+descripción exacta de la **epidermis de cebolla**, la preparación clásica de
+clase. Es vegetal.
+
+Fíjate en que no tiene cloroplastos, y no pasa nada: la capa fina de cebolla
+crece bajo tierra, sin luz, así que no los necesita.
+
+### Ejercicios
+
+1. ● ¿Cómo se calculan los aumentos totales de un microscopio?
+2. ● Con un ocular de 10× y el objetivo de 4×, ¿a cuántos aumentos ves?
+3. ●● ¿Por qué hay que empezar siempre por el objetivo de menor aumento?
+4. ●● Calcula los aumentos de un microscopio con ocular de 15× y objetivo de 60×.
+5. ●●● Ves burbujas redondas y perfectas en tu preparación. ¿Son células? ¿De dónde han salido y cómo lo evitarías?
+
+## Resumen visual
+
+**La teoría celular**
+
+1. Todo ser vivo está formado por células.
+2. La célula es la unidad estructural y funcional.
+3. Toda célula procede de otra célula.
+
+**Vivo o inerte**
+
+Las tres funciones vitales, y hay que cumplir las tres: **nutrición**,
+**relación** y **reproducción**.
+
+**Los dos grandes cortes**
+
+| | Procariota | Eucariota |
+|---|---|---|
+| Núcleo | No | Sí |
+| Tamaño | 1-5 µm | 10-100 µm |
+| Quién | Bacterias, arqueas | Todo lo demás |
+
+| | Animal | Vegetal |
+|---|---|---|
+| Pared celular | No | Sí |
+| Cloroplastos | No | Sí |
+| Vacuola | Pequeñas | Una enorme |
+
+**El microscopio**
+
+$$\text{aumentos} = \text{ocular} \times \text{objetivo}$$
+
+Y siempre de menor a mayor objetivo.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todo ser vivo está formado por células, y toda célula procede de otra célula.
+2. Está vivo lo que cumple las tres funciones vitales, no lo que se mueve.
+3. Toda célula tiene membrana, citoplasma y material genético.
+4. La procariota no tiene núcleo; la eucariota sí. La vegetal tiene lo mismo que la animal más pared, cloroplastos y una vacuola grande.
+5. Los aumentos se multiplican, y el microscopio se enfoca siempre empezando por el objetivo pequeño.
+:::
+
+## Autoevaluación
+
+1. Enuncia los tres puntos de la teoría celular.
+2. Explica por qué el tercer punto acabó con la idea de la generación espontánea.
+3. **Verdadero o falso, justificando:** «Todo lo que se mueve está vivo».
+4. Nombra las tres partes comunes a cualquier célula y di para qué sirve cada una.
+5. ¿Cuál es la diferencia fundamental entre una célula procariota y una eucariota?
+6. Escribe las tres diferencias entre la célula animal y la vegetal.
+7. **Encuentra el error.** Un alumno escribe: «La célula animal tiene pared celular para protegerse». ¿Dónde falla?
+8. Calcula los aumentos de un microscopio con ocular de 10× y objetivo de 40×.
+9. Explica por qué hay que empezar a enfocar con el objetivo de menor aumento.
+10. Miras una muestra y ves células rectangulares con pared y puntos verdes dentro. Di qué tipo de célula es y en qué te basas.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Todo ser vivo está formado por células; la célula es la parte más pequeña capaz de realizar por sí sola las funciones de la vida; toda célula procede de otra célula anterior.
+
+2. Porque afirma que la vida solo puede surgir de vida preexistente. La generación espontánea sostenía que los seres vivos podían aparecer solos a partir de materia inerte —gusanos de la carne podrida, por ejemplo—, y el tercer punto lo descarta.
+
+3. **Falso.** Moverse no es una función vital: una nube, un río o un robot se mueven y no están vivos. Y un árbol no se desplaza nunca y sí lo está. Lo que decide son las tres funciones vitales.
+
+4. **Membrana plasmática**: separa el interior del exterior y controla lo que entra y sale. **Citoplasma**: medio acuoso donde ocurren las reacciones y están los orgánulos. **Material genético (ADN)**: contiene las instrucciones para funcionar y reproducirse.
+
+5. Que la procariota **no tiene núcleo** —su ADN está suelto en el citoplasma— y la eucariota **sí**, con el ADN encerrado en él.
+
+6. La vegetal tiene **pared celular** de celulosa, **cloroplastos** y **una vacuola grande**; la animal no tiene pared ni cloroplastos y sus vacuolas son pequeñas.
+
+7. La célula animal **no tiene pared celular**, solo membrana plasmática. La pared es propia de las vegetales, y también la tienen hongos y bacterias, pero nunca los animales.
+
+8. $10 \times 40 = 400$ aumentos.
+
+9. Porque el objetivo pequeño tiene mucho más campo de visión y permite localizar la muestra, y porque el de 40× queda tan cerca del cubreobjetos que al enfocar se puede clavar contra el cristal y romper la lente y la preparación.
+
+10. Es una célula **vegetal**. La forma rectangular y la pared descartan que sea animal, y los puntos verdes son **cloroplastos**, que solo tienen las vegetales.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Enunciar la teoría celular | | | |
+| Distinguir vivo de inerte | | | |
+| Nombrar las partes de la célula | | | |
+| Comparar procariota y eucariota | | | |
+| Comparar animal y vegetal | | | |
+| Manejar el microscopio y sus aumentos | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto EDIA: "Celulamanía"** — CeDeC, INTEF. Secuencia completa sobre la célula para 1º ESO, con actividades de observación y construcción de modelos. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>
+- **Simulación "Membranas celulares"** — PhET Interactive Simulations, Universidad de Colorado. Muestra cómo la membrana deja pasar unas sustancias y otras no, que es la idea del apartado 3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/membrane-channels>

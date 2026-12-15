@@ -1,0 +1,68 @@
+---
+title: "Solucionario — Funciones: dominio, simetría, TVM y funciones a trozos"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/12-funciones-dominio-simetria-tvm-trozos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Dominio de una función
+
+1. El denominador se anula en $x=8$: $\text{Dom}(f)=\mathbb{R}-\{8\}$.
+
+2. El radicando debe cumplir $x-11\ge0 \Rightarrow x\ge11$: $\text{Dom}(f)=[11,+\infty)$.
+
+3. Factorizo el denominador: $x^2-25=(x-5)(x+5)$, que se anula en $x=5$ y en $x=-5$. $\text{Dom}(f)=\mathbb{R}-\{-5,5\}$.
+
+4. Aquí hay dos condiciones a la vez: el radicando no puede ser negativo, pero tampoco puede ser $0$, porque está dividiendo. Así que debe ser estrictamente positivo: $\dfrac{1}{x+4}>0$, lo que ocurre exactamente cuando $x+4>0$, es decir, $x>-4$. $\text{Dom}(f)=(-4,+\infty)$.
+
+5. El denominador se anula en $x=-2$: $\text{Dom}(f)=\mathbb{R}-\{-2\}$.
+
+6. Factorizo el denominador: $x^2-4x=x(x-4)$, que se anula en $x=0$ y en $x=4$. $\text{Dom}(f)=\mathbb{R}-\{0,4\}$.
+
+7. Una raíz de índice par (cuadrada, cuarta...) deshace un elevado al cuadrado o similar, y ningún número real elevado a una potencia par da un resultado negativo; por eso, si el radicando fuera negativo, no habría ningún número real cuya potencia par lo produjera, y la raíz no existiría. Una raíz de índice impar, en cambio, sí puede deshacer un signo negativo: por ejemplo, $\sqrt[3]{-8}=-2$, porque $(-2)^3=-8$. Al no haber ningún radicando prohibido, $f(x)=\sqrt[3]{x}$ tiene por dominio todos los números reales.
+
+## Soluciones — 2. Simetría: funciones pares e impares
+
+1. $f(-x)=(-x)^6-4=x^6-4=f(x)$: **es par**.
+
+2. $f(-x)=-3(-x)=3x$. Como $-f(x)=-(-3x)=3x$, se cumple $f(-x)=-f(x)$: **es impar**.
+
+3. $f(-x)=(-x)^2-6(-x)=x^2+6x$. No coincide con $f(x)=x^2-6x$ ni con $-f(x)=-x^2+6x$: **no es ni par ni impar**.
+
+4. Sean $f$ y $g$ dos funciones impares, así que $f(-x)=-f(x)$ y $g(-x)=-g(x)$. Para su producto $h(x)=f(x)\cdot g(x)$: $h(-x)=f(-x)\cdot g(-x)=(-f(x))\cdot(-g(x))=f(x)\cdot g(x)=h(x)$, porque el producto de dos signos negativos da positivo. Por tanto, $h(-x)=h(x)$: el producto de dos funciones impares es siempre par.
+
+5. $f(-x)=(-x)^5=-x^5=-f(x)$: **es impar**.
+
+6. $f(-x)=(-x)^4+(-x)^2=x^4+x^2=f(x)$: **es par**.
+
+7. Como $f$ es impar, se cumple $f(-x)=-f(x)$ para cualquier $x$, en particular para $x=3$: $f(-3)=-f(3)=-7$.
+
+## Soluciones — 3. TVM y funciones a trozos
+
+1. Con la primera fórmula: $f(4)=3\cdot4=12$ €. Con la segunda: $f(4)=12+2\cdot(4-4)=12+0=12$ €. Coinciden.
+
+2. $f(1)=1^2+2=3$; $f(3)=3^2+2=11$. $\text{TVM}=\dfrac{11-3}{3-1}=\dfrac{8}{2}=4$.
+
+3. Como $-3<0$, uso la primera fórmula: $f(-3)=2\cdot(-3)-1=-7$. Como $0\ge0$ y $4\ge0$, uso la segunda: $f(0)=0+3=3$; $f(4)=4+3=7$. $\text{TVM}=\dfrac{7-(-7)}{4-(-3)}=\dfrac{14}{7}=2$.
+
+4. Una TVM de posición de $-2$ m/s significa que, en promedio, el objeto retrocede $2$ metros por cada segundo transcurrido en ese intervalo: el signo negativo indica que se mueve en sentido contrario al que se toma como positivo, no que la distancia recorrida sea negativa. El valor numérico ($2$) da la rapidez media de ese retroceso, y las unidades (m/s) dejan claro que se trata de una variación de posición respecto al tiempo.
+
+5. Usando hasta $5$ GB no se supera el límite, así que el coste es fijo: $f(5)=8$ €. Para $12$ GB se supera: $f(12)=8+1{,}2\cdot(12-5)=8+1{,}2\cdot7=8+8{,}4=16{,}4$ €.
+
+6. $f(-1)=(-1)^3=-1$; $f(2)=2^3=8$. $\text{TVM}=\dfrac{8-(-1)}{2-(-1)}=\dfrac{9}{3}=3$.
+
+7. Primero calculo cuánto cuestan los $20$ GB con la fórmula del segundo tramo: $8+1{,}2\cdot(20-5)=8+1{,}2\cdot15=8+18=26$ €. A partir de ahí, los $5$ GB adicionales (de $20$ a $25$) cuestan $2$ € cada uno: $26+2\cdot(25-20)=26+10=36$ €.
+
+## Reto final
+
+1. $f(-x)=\dfrac{3(-x)}{(-x)^2-25}=\dfrac{-3x}{x^2-25}=-f(x)$: la función es **impar**.
+
+2. No tiene sentido plantearse esa pregunta directamente sobre toda la función, porque ser par o impar exige que la propiedad se cumpla para **todo** $x$ de su dominio, incluyendo pares de valores opuestos como $x$ y $-x$; aquí, si $x<0$ entonces $-x>0$, así que $f(x)$ y $f(-x)$ se calculan casi siempre con fórmulas distintas de la función a trozos, y no hay ninguna razón para que ese cruce entre dos expresiones distintas produzca la igualdad $f(-x)=f(x)$ ni $f(-x)=-f(x)$ de forma general.
+
+3. $\text{TVM}=\dfrac{f(20)-f(5)}{20-5}=\dfrac{26-8}{15}=\dfrac{18}{15}=1{,}2$ €/GB: en promedio, cada GB adicional entre el quinto y el vigésimo sale a $1{,}2$ € más, que es precisamente el precio por GB que fija esa fórmula del segundo tramo.
+
+4. Tanto la comprobación de simetría como el cálculo de una TVM exigen evaluar la función en valores concretos de $x$ (en $x$ y $-x$ para la simetría, en los dos extremos del intervalo para la TVM); si alguno de esos valores queda fuera del dominio, la función no está definida ahí y la operación no tiene sentido. Por eso conviene determinar primero el dominio: evita intentar clasificar una función usando un valor de $x$ prohibido, o calcular una TVM en un intervalo que contenga algún punto excluido.

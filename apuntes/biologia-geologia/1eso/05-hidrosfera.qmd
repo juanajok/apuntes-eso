@@ -1,0 +1,462 @@
+---
+title: "La hidrosfera"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 5
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Ecología y sostenibilidad"
+saberes_basicos: >
+  Análisis de las funciones de la hidrosfera y su papel esencial para la vida en
+  la Tierra. La hidrosfera. Agua dulce y salada, importancia para los seres
+  vivos. Contaminación de la hidrosfera. Interpretación y relación de los
+  principales contaminantes con los problemas causados y con su origen.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartado 2: leer el reparto del agua del planeta en porcentajes y deducir de él cuánta hay realmente disponible; y apartado 3, interpretar el esquema del ciclo."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartados 4 y 5: qué propiedades del agua hacen posible la vida y qué le ocurre a un ecosistema acuático cuando se contamina."
+  - codigo: "5.2"
+    texto: "Entender y adoptar hábitos sostenibles analizando las actividades propias y ajenas, a partir de los propios razonamientos y de la información adquirida."
+    donde: "Apartado 6: de dónde sale el agua del grifo, adónde va después, y qué decisiones propias y colectivas reducen el consumo y la contaminación."
+objetivos:
+  - "Describir el reparto del agua del planeta entre salada y dulce"
+  - "Explicar el ciclo del agua nombrando sus procesos"
+  - "Relacionar las propiedades del agua con su importancia para los seres vivos"
+  - "Identificar los principales contaminantes del agua y su origen"
+  - "Distinguir potabilización de depuración y situarlas en el recorrido del agua"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_04_La_hidrosfera.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_la_hidrosfera"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de indagación y del tipo de actividades propuestas sobre la hidrosfera. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Describir el reparto del agua del planeta entre salada y dulce"
+    actividades: "Apartado 2 (Dónde está el agua), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar el ciclo del agua nombrando sus procesos"
+    actividades: "Apartado 3 (El ciclo del agua), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Relacionar las propiedades del agua con su importancia para los seres vivos"
+    actividades: "Apartado 4 (Por qué el agua es especial), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Identificar los principales contaminantes del agua y su origen"
+    actividades: "Apartado 5 (El agua contaminada), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Distinguir potabilización de depuración y situarlas en el recorrido del agua"
+    actividades: "Apartado 6 (De dónde viene y adónde va el agua del grifo), ejercicios de esa sección"
+    criterio: "5.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un vaso de agua de mar\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | E · Ecología y sostenibilidad |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Porcentajes; las esferas de la Tierra (tema 2); los estados de la materia a nivel intuitivo |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** cómo se reparte el agua del planeta entre salada y dulce.
+2. **Explicar** el ciclo del agua nombrando cada proceso.
+3. **Relacionar** las propiedades del agua con la vida.
+4. **Identificar** los principales contaminantes del agua y su origen.
+5. **Distinguir** potabilización de depuración.
+
+## ¿Qué necesitas recordar?
+
+1. ¿Cuánto es el 3 % de 100? ¿Y el 97 %?
+2. Del tema 2: ¿cómo se llama la esfera que contiene toda el agua del planeta?
+3. ¿Qué le pasa al agua de un charco cuando sale el sol?
+4. ¿Flota el hielo en el agua o se hunde?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. 3 y 97.
+2. La **hidrosfera**.
+3. Se **evapora**: pasa de líquido a gas y se va al aire.
+4. **Flota.** Piénsalo, porque no es lo normal: casi todas las sustancias sólidas
+   se hunden en su propio líquido.
+
+La 4 va a salir en el apartado 4, y tiene más consecuencias de las que parece.
+:::
+
+## Un vaso de agua de mar
+
+Estás en una playa, hace calor y tienes sed. Delante tienes un océano entero.
+
+Y no puedes beber ni un trago.
+
+El planeta se ve azul desde el espacio, está cubierto de agua en sus tres
+cuartas partes, y sin embargo la falta de agua potable es uno de los problemas
+más serios que existen: miles de millones de personas no tienen acceso seguro a
+ella.
+
+**¿Cómo puede faltar agua en un planeta que es casi todo agua?**
+
+## 1. La esfera de agua
+
+La **hidrosfera** es el conjunto de toda el agua de la Tierra, esté donde esté y
+en el estado que esté: océanos, ríos, lagos, hielo de los polos, agua
+subterránea, y también el vapor de la atmósfera y el agua que hay dentro de los
+seres vivos.
+
+Cubre el **71 %** de la superficie del planeta. De ahí lo del planeta azul.
+
+::: {.callout-note title="Vocabulario"}
+- **Hidrosfera**: conjunto de toda el agua de la Tierra, en cualquier estado.
+- **Agua dulce**: la que tiene muy pocas sales disueltas.
+- **Agua salada**: la de mares y océanos, con unos 35 gramos de sales por litro.
+:::
+
+## 2. Dónde está el agua
+
+Aquí está la respuesta a la pregunta del principio. Del total del agua del
+planeta:
+
+| | Proporción |
+|---|---|
+| **Agua salada** (mares y océanos) | **97 %** |
+| **Agua dulce** | **3 %** |
+
+Y ese 3 % de agua dulce tampoco está todo disponible:
+
+| Dónde está el agua dulce | Aproximadamente |
+|---|---|
+| Glaciares y hielo polar | Dos tercios |
+| Aguas subterráneas | Casi todo el resto |
+| Ríos, lagos, atmósfera y seres vivos | **Menos del 1 %** del agua dulce |
+
+Haz la cuenta despacio, porque es lo importante del apartado: de cada 100 litros
+de agua del planeta, 3 son dulces; de esos 3, la mayoría está congelada en los
+polos o bajo tierra; y lo que queda en ríos y lagos, que es de donde bebemos, es
+una fracción minúscula de esos 3 litros.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que el agua es un recurso inagotable porque «el ciclo del agua la
+devuelve siempre».
+
+Es verdad que el agua no desaparece del planeta. Pero **puede dejar de estar
+disponible donde y cuando hace falta**: un acuífero se agota si se extrae más
+deprisa de lo que se rellena, y un río contaminado deja de servir aunque siga
+llevando agua.
+
+Lo escaso no es el agua: es el **agua dulce, limpia y en el sitio adecuado**.
+:::
+
+### Ejemplo resuelto
+
+*Si toda el agua del planeta cupiera en 100 vasos, ¿cuántos serían de agua
+dulce accesible en ríos y lagos?*
+
+Tres vasos serían de agua dulce; los otros 97, de agua salada.
+
+De esos 3 vasos, unos 2 estarían congelados y casi todo el que queda estaría bajo
+tierra. Lo de ríos y lagos no llenaría ni una **cucharada**.
+
+Y de esa cucharada bebe toda la humanidad.
+
+### Ejercicios
+
+1. ● ¿Qué porcentaje del agua del planeta es salada?
+2. ● ¿Qué porcentaje de la superficie terrestre está cubierta de agua?
+3. ●● ¿Dónde está la mayor parte del agua dulce?
+4. ●● Explica por qué puede faltar agua en un planeta cubierto de agua.
+5. ●●● Si se derritieran los glaciares, ¿aumentaría el agua dulce disponible? Piensa adónde iría a parar.
+
+## 3. El ciclo del agua
+
+El agua no se queda quieta: circula continuamente entre la hidrosfera, la
+atmósfera, la geosfera y los seres vivos. Ese recorrido es el **ciclo del agua**,
+y lo mueve la energía del Sol.
+
+| Proceso | Qué ocurre |
+|---|---|
+| **Evaporación** | El agua de mares, ríos y lagos pasa a vapor por el calor del Sol |
+| **Transpiración** | Las plantas expulsan vapor de agua por las hojas |
+| **Condensación** | El vapor se enfría al subir y forma las nubes |
+| **Precipitación** | El agua cae en forma de lluvia, nieve o granizo |
+| **Infiltración** | Parte del agua penetra en el suelo y forma aguas subterráneas |
+| **Escorrentía** | El resto corre por la superficie y forma arroyos y ríos |
+
+![Todo el recorrido lo mueve una sola cosa: la energía del Sol.](figuras/ciclo-agua.svg){#fig-ciclo-agua fig-alt="Un paisaje con el mar a la derecha y tierra con relieve a la izquierda, y el Sol en la esquina superior. Del mar sube una flecha de evaporación hacia una nube; de un árbol sube otra de transpiración. En la nube el vapor se condensa y caen gotas de precipitación sobre la tierra. Ya en el suelo, una flecha horizontal muestra la escorrentía que devuelve el agua al mar y otra vertical la infiltración hacia el subsuelo."}
+
+Dos detalles que se pasan por alto:
+
+- **Las plantas mueven muchísima agua.** Un bosque grande transpira más agua a la
+  atmósfera de la que se evapora de un lago del mismo tamaño. Por eso talar un
+  bosque cambia el régimen de lluvias de la zona.
+- **Al evaporarse, el agua deja atrás las sales.** Por eso la lluvia es dulce
+  aunque proceda del mar. Es una destilación natural, gigantesca y gratuita.
+
+### Ejemplo resuelto
+
+*Un charco de agua salada se seca al sol. ¿Qué queda?*
+
+El agua se **evapora** y sube a la atmósfera. Las sales no se evaporan: se quedan
+donde estaban.
+
+Queda una **costra blanca de sal** en el fondo. Es exactamente el procedimiento
+con que se obtiene la sal en las salinas: dejar que el sol haga el trabajo.
+
+Y de paso explica por qué el mar es salado: los ríos arrastran sales al mar
+continuamente, y del mar solo se va el agua.
+
+### Ejercicios
+
+1. ● ¿Qué proceso convierte el agua líquida en vapor?
+2. ● ¿Cómo se llama el agua que se filtra en el suelo?
+3. ●● ¿Qué energía mueve el ciclo del agua?
+4. ●● ¿Por qué la lluvia no es salada si buena parte del vapor viene del mar?
+5. ●●● Explica cómo puede afectar la tala de un bosque a las lluvias de la zona.
+
+### Ejemplo a medias
+
+*De toda el agua del planeta, ¿qué porcentaje podría beber una persona?*
+
+Del apartado 2:
+
+- Agua salada: ≈ `______` %
+- Agua dulce: ≈ `______` %
+
+Pero de esa agua dulce, la mayor parte está en `________________` y
+`________________`, no disponible. La que queda en ríos y lagos accesibles es
+una fracción todavía menor.
+
+Escríbelo con tus palabras en una frase: «de cada 100 litros de agua de la
+Tierra, solo `______` son dulces, y de esos solo una pequeña parte…».
+
+## 4. Por qué el agua es especial
+
+El agua no es un líquido cualquiera. Tiene unas propiedades poco habituales, y
+la vida depende de todas ellas.
+
+| Propiedad | Consecuencia para la vida |
+|---|---|
+| **Disuelve muchísimas sustancias** | Transporta nutrientes dentro de los seres vivos y por el suelo |
+| **Le cuesta mucho cambiar de temperatura** | Los mares suavizan el clima; tu cuerpo mantiene su temperatura |
+| **El hielo flota** | Los lagos se congelan por arriba y siguen líquidos debajo |
+| **Sube por tubos finos** | La savia llega hasta lo alto de un árbol |
+
+La tercera es la más rara de todas. Casi cualquier sustancia se contrae al
+solidificarse y su sólido se hunde en su propio líquido. El agua hace lo
+contrario: al congelarse se **expande**, y por eso el hielo flota.
+
+Si no fuera así, los lagos se congelarían **desde el fondo**, y todo lo que vive
+en ellos moriría cada invierno. La capa de hielo que se forma arriba actúa como
+una manta que protege el agua de abajo.
+
+Y también explica que una botella llena de agua reviente en el congelador.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: si el agua se evapora dejando atrás las sales, ¿qué le va
+pasando poco a poco a la concentración de sal de un lago sin salida al mar, como
+el mar Muerto?
+:::
+
+### Ejercicios
+
+1. ● Nombra dos propiedades del agua importantes para la vida.
+2. ●● ¿Qué pasaría en un lago si el hielo se hundiera?
+3. ●● ¿Por qué las ciudades costeras tienen inviernos más suaves que las del interior?
+4. ●●● El agua sube por tubos muy finos. Relaciónalo con cómo llega la savia a la copa de un árbol de 30 metros.
+
+## 5. El agua contaminada
+
+Un agua está **contaminada** cuando contiene sustancias o microorganismos que la
+hacen inadecuada para el uso que se le quiere dar o dañina para los seres vivos.
+
+| Origen | Qué contiene | Qué provoca |
+|---|---|---|
+| **Urbano** | Aguas residuales, detergentes, restos orgánicos | Falta de oxígeno; enfermedades |
+| **Industrial** | Metales pesados, productos químicos, agua caliente | Envenenamiento; muerte de peces |
+| **Agrícola y ganadero** | Nitratos de fertilizantes, pesticidas, purines | Eutrofización; contaminación de acuíferos |
+| **Vertidos de petróleo** | Hidrocarburos | Mareas negras; asfixia de aves y peces |
+| **Plásticos** | Envases, microplásticos | Entran en la cadena alimentaria |
+
+### 5.1 La eutrofización
+
+Merece un apartado propio porque parece contradictoria: **echar nutrientes a un
+lago lo mata**.
+
+Funciona así:
+
+1. Llegan al agua nitratos y fosfatos, procedentes de abonos o detergentes.
+2. Con tanto alimento, las algas de la superficie se multiplican sin control y
+   forman una capa verde.
+3. Esa capa **impide que la luz llegue al fondo**, y las plantas de abajo mueren.
+4. Las bacterias descomponen toda esa materia muerta, y al hacerlo **consumen el
+   oxígeno** disuelto en el agua.
+5. Sin oxígeno mueren los peces y todo lo demás.
+
+El resultado es un agua verdosa, maloliente y sin vida. Y empezó por añadir
+comida.
+
+::: {.callout-tip title="Recuerda"}
+La contaminación térmica también cuenta. Una industria que devuelve al río el
+agua que ha usado para refrigerar, más caliente, altera el ecosistema aunque el
+agua salga limpia: el agua caliente retiene menos oxígeno disuelto.
+:::
+
+### Ejercicios
+
+1. ● Nombra tres orígenes de la contaminación del agua.
+2. ● ¿Qué son los nitratos y de dónde vienen?
+3. ●● Explica los pasos de la eutrofización.
+4. ●● ¿Por qué es un problema devolver al río agua caliente, aunque esté limpia?
+5. ●●● Un río tiene menos peces cada año pero el agua se ve transparente. Propón dos hipótesis y di cómo las comprobarías.
+
+## 6. De dónde viene y adónde va el agua del grifo
+
+El agua que sale de tu grifo hace un recorrido con dos tratamientos, y conviene
+no confundirlos porque van en momentos distintos:
+
+**Antes de llegar a casa: potabilización.** En una ETAP se le quitan las
+partículas, se filtra y se desinfecta —normalmente con cloro— para que se pueda
+beber sin riesgo.
+
+**Después de usarla: depuración.** En una EDAR se le retiran los sólidos, se deja
+que las bacterias digieran la materia orgánica y se devuelve al río en
+condiciones aceptables.
+
+$$\text{río} \rightarrow \text{ETAP} \rightarrow
+\underbrace{\text{tu casa}}_{\text{la usas}} \rightarrow
+\text{EDAR} \rightarrow \text{río}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que la depuradora deja el agua potable.
+
+**No es lo mismo.** La EDAR devuelve al río un agua aceptable para el
+ecosistema, pero no apta para beber. Potabilizar es el proceso contrario del
+recorrido y ocurre antes, en la ETAP.
+
+Y ninguna depuradora lo quita todo: los medicamentos, los microplásticos y
+algunos productos químicos atraviesan el proceso. Por eso importa lo que se echa
+por el desagüe, no solo lo que se depura después.
+:::
+
+### 6.1 Qué se puede hacer
+
+**Lo que depende de cada uno**: cerrar el grifo mientras te cepillas los dientes,
+ducha en lugar de baño, no tirar aceite ni medicamentos por el desagüe —el
+aceite se lleva al punto limpio y los medicamentos a la farmacia—, lavadora y
+lavavajillas llenos.
+
+**Lo que depende de decisiones colectivas**: redes de distribución sin fugas
+—en muchas ciudades se pierde una parte notable del agua por el camino—,
+depuradoras suficientes y bien mantenidas, riego eficiente en la agricultura,
+que es con diferencia el mayor consumidor, y control de vertidos industriales.
+
+### Ejercicios
+
+1. ● ¿Qué se hace en una ETAP? ¿Y en una EDAR?
+2. ● ¿Es potable el agua que sale de una depuradora?
+3. ●● ¿Por qué no hay que tirar aceite por el fregadero?
+4. ●● ¿Qué sector consume más agua: los hogares o la agricultura?
+5. ●●● Propón tres medidas para reducir el consumo de agua en tu centro y estima cuál tendría más efecto.
+
+## Resumen visual
+
+**El reparto del agua**
+
+| | |
+|---|---|
+| Agua salada | 97 % |
+| Agua dulce | 3 % — y de ese 3 %, casi todo en hielo o bajo tierra |
+| Ríos y lagos | Menos del 1 % del agua dulce |
+
+**El ciclo**
+
+Evaporación y transpiración → condensación → precipitación → infiltración y
+escorrentía → y vuelta a empezar. Lo mueve el **Sol**.
+
+**Cuatro propiedades y su consecuencia**
+
+| Propiedad | Consecuencia |
+|---|---|
+| Buen disolvente | Transporta nutrientes |
+| Cuesta calentarla y enfriarla | Suaviza el clima |
+| El hielo flota | Los lagos no se hielan por dentro |
+| Sube por tubos finos | La savia llega a la copa |
+
+**El recorrido del agua urbana**
+
+río → **ETAP** (potabilizar) → casa → **EDAR** (depurar) → río
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El 97 % del agua del planeta es salada, y de la dulce casi toda está en hielo o bajo tierra.
+2. El ciclo del agua lo mueve el Sol, y al evaporarse el agua deja atrás las sales.
+3. El hielo flota porque el agua se expande al congelarse, y eso salva la vida de los lagos.
+4. La eutrofización mata un lago por exceso de nutrientes: las algas tapan la luz y las bacterias consumen el oxígeno.
+5. Potabilizar es antes de usar el agua y depurar es después: no son lo mismo.
+:::
+
+## Autoevaluación
+
+1. Define hidrosfera y di qué porcentaje de la superficie terrestre ocupa el agua.
+2. Explica por qué puede faltar agua potable en un planeta cubierto de agua.
+3. Nombra los seis procesos del ciclo del agua.
+4. **Verdadero o falso, justificando:** «Como el agua nunca se destruye, es un recurso inagotable».
+5. ¿Por qué la lluvia es dulce si gran parte del vapor procede del mar?
+6. Explica qué pasaría en un lago si el hielo se hundiera en lugar de flotar.
+7. **Encuentra el error.** Un alumno escribe: «El agua que sale de la depuradora ya se puede beber». ¿Dónde falla?
+8. Describe los pasos de la eutrofización y di por qué es paradójica.
+9. **Empareja** cada contaminante con su origen: nitratos · metales pesados · hidrocarburos → industria · agricultura · vertido de petróleo.
+10. Explica la diferencia entre potabilizar y depurar, y di en qué orden ocurren.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Es el conjunto de toda el agua de la Tierra, en cualquier estado y lugar: océanos, ríos, hielo, agua subterránea, vapor atmosférico y el agua de los seres vivos. Cubre el **71 %** de la superficie.
+
+2. Porque el 97 % es salada y no sirve para beber. Del 3 % restante, unos dos tercios están congelados en glaciares y casi todo lo demás está bajo tierra. Lo accesible en ríos y lagos es una fracción minúscula.
+
+3. Evaporación, transpiración, condensación, precipitación, infiltración y escorrentía.
+
+4. **Falso.** El agua no desaparece, pero puede dejar de estar disponible donde hace falta: un acuífero se agota si se extrae más deprisa de lo que se rellena, y un río contaminado deja de servir aunque siga llevando agua.
+
+5. Porque al evaporarse solo pasa a la atmósfera el agua; las sales, que no se evaporan, se quedan en el mar. Es una destilación natural.
+
+6. El hielo se acumularía en el fondo y el lago acabaría congelándose por completo, matando cada invierno a todo lo que vive dentro. Al flotar, la capa de hielo actúa como una manta que mantiene líquida el agua de debajo.
+
+7. Confunde depurar con potabilizar. La **EDAR** devuelve al río un agua aceptable para el ecosistema, pero no apta para el consumo humano. Potabilizar se hace **antes**, en la ETAP, y es un proceso distinto.
+
+8. Llegan nitratos y fosfatos; las algas se multiplican y forman una capa verde; esa capa impide el paso de la luz y mueren las plantas del fondo; las bacterias descomponen la materia muerta y consumen el oxígeno; sin oxígeno mueren los peces. Es paradójico porque el proceso que mata el lago empieza por **añadirle nutrientes**.
+
+9. Nitratos → agricultura. Metales pesados → industria. Hidrocarburos → vertido de petróleo.
+
+10. **Potabilizar** (ETAP) es tratar el agua para que se pueda beber, y ocurre **antes** de llegar a las casas. **Depurar** (EDAR) es limpiar el agua ya usada antes de devolverla al río, y ocurre **después**.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir el reparto del agua | | | |
+| Explicar el ciclo del agua | | | |
+| Relacionar propiedades del agua y vida | | | |
+| Identificar contaminantes y su origen | | | |
+| Distinguir potabilizar de depurar | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto EDIA: "Investigando la hidrosfera"** — CeDeC, INTEF. Secuencia completa de trabajo por proyectos sobre el agua para 1º ESO, con actividades de indagación. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>
+- **Canal de Isabel II — El viaje del agua** — Información pública sobre de dónde sale el agua que se bebe en Madrid, cómo se potabiliza y cómo se depura después. Sirve para poner nombres reales al esquema del apartado 6. <https://www.canaldeisabelsegunda.es/>

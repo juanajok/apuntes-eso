@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — Probabilidad, conjuntos y combinatoria"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 13
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/13-probabilidad-conjuntos-combinatoria.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/13-probabilidad-conjuntos-combinatoria-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada estudiando patrones, propiedades y relaciones."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+conjuntos, probabilidades y tablas de este cuaderno son distintos de los
+que aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo
+el razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`13-probabilidad-conjuntos-combinatoria-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Álgebra de conjuntos aplicada a sucesos
+
+1. ● Trabajando con $E=\{1,2,\dots,12\}$ y $A$="múltiplo de 4" $=\{4,8,12\}$, obtén el complementario de $A$.
+2. ● Este segundo suceso se define sobre el mismo $E$: $B$="múltiplo de 3" $=\{3,6,9,12\}$. Determina qué números pertenecen a la vez a $A$ (del ejercicio anterior) y a $B$.
+3. ●● Ahora reúne en un solo conjunto todos los elementos que pertenecen a $A$, a $B$, o a ambos.
+4. ●●● En un instituto, $A$="alumnos apuntados a la orquesta" y $B$="alumnos apuntados al equipo de robótica". Redacta, sin usar símbolos, qué significaría pertenecer a la vez a los dos grupos, qué significaría pertenecer a alguno de los dos, y qué significaría no pertenecer a ninguno de los dos a la vez.
+5. ● Se lanza un dado, $E=\{1,\dots,6\}$, y se define $C$="número mayor que 4" $=\{5,6\}$. Halla qué resultados del dado no cumplen esa condición.
+6. ●● Sobre el mismo dado se define $D$="número primo" $=\{2,3,5\}$. Obtén, por un lado, los resultados comunes a $C$ (del ejercicio anterior) y $D$, y por otro, todos los resultados que cumplen al menos una de las dos condiciones.
+7. ●●● Sin recurrir a ningún conjunto concreto, argumenta por qué, para cualquier suceso $A$ de un espacio muestral $E$, negar dos veces la condición que define a $A$ termina describiendo de nuevo al propio $A$.
+
+## 2. Regla de la suma y del complementario
+
+1. ● En una clase, $P(\text{tiene hermanos})=0{,}7$, $P(\text{tiene mascota})=0{,}4$ y $P(\text{ambas cosas})=0{,}25$. Calcula la probabilidad de tener hermanos o mascota (o ambas cosas).
+2. ● Calcula $P(A')$ si $P(A)=0{,}65$.
+3. ●● En un grupo, $P(\text{natación})=0{,}5$, $P(\text{atletismo})=0{,}35$ y $P(\text{ambos deportes})=0{,}1$. Calcula la probabilidad de practicar al menos uno de los dos deportes.
+4. ●●● Cuando dos sucesos $A$ y $B$ son **incompatibles** (es decir, $A\cap B=\varnothing$), simplifica la fórmula de la regla de la suma para ese caso particular, y úsala para obtener la probabilidad de sacar el as de oros o el rey de copas al extraer una carta de una baraja de 40, sabiendo que cada una de esas dos cartas tiene probabilidad $1/40$.
+5. ● Calcula $P(A')$ si $P(A)=0{,}18$.
+6. ●● En una encuesta, $P(\text{usa transporte público})=0{,}55$, $P(\text{tiene coche})=0{,}3$ y $P(\text{las dos cosas})=0{,}12$. Calcula la probabilidad de usar transporte público o tener coche.
+7. ●●● Compara los ejercicios 1 y 6 de este apartado: los dos piden $P(A\cup B)$ a partir de tres datos parecidos en magnitud, aunque uno hable de "tener" y el otro de "usar". Explica por qué la fórmula que se aplica no depende del contexto de la pregunta, sino únicamente de los valores de $P(A)$, $P(B)$ y $P(A\cap B)$.
+
+## 3. Tablas de contingencia
+
+Se pregunta a 150 personas si usan la bicicleta para desplazarse y si
+reciclan habitualmente:
+
+| | Recicla | No recicla | Total |
+|---|---|---|---|
+| Usa bicicleta | 55 | 15 | 70 |
+| No usa bicicleta | 40 | 40 | 80 |
+| Total | 95 | 55 | 150 |
+
+1. ● A partir de esta tabla, obtén qué proporción de las personas encuestadas usa la bicicleta.
+2. ● Obtén qué proporción de las personas encuestadas usa la bicicleta y además recicla.
+3. ●● Aplicando la regla de la suma, obtén la probabilidad de que una persona no use la bicicleta o no recicle; verifica después ese resultado contando filas y columnas directamente sobre la propia tabla.
+4. ●●● A 90 personas se les pregunta si les gusta la montaña y si les gusta la playa: a 55 les gusta la montaña, a 40 la playa, y a 20 ambas cosas. Organiza estos datos en una tabla de doble entrada como la anterior, y obtén a partir de ella qué proporción no tiene preferencia por ninguna de las dos.
+5. ● Usa la tabla que acabas de montar en el ejercicio anterior para obtener la probabilidad de que a alguien le guste la montaña, la playa, o ambas.
+6. ●● Verifica que el valor que obtuviste en el ejercicio 5 coincide con restar a $1$ la proporción de personas sin preferencia por ninguna de las dos, calculada en el ejercicio 4.
+7. ●●● Fíjate en que, en la tabla de bicicleta y reciclaje, la fila "usa bicicleta" suma $70$ en total y la columna "recicla" suma $95$ en total. Obtén las sumas de fila y de columna equivalentes en la tabla que montaste tú mismo, y razona qué relación deben cumplir siempre esas sumas entre sí y con el número total de personas encuestadas.
+
+## Reto final
+
+1. ●●● Con el conjunto $A$="múltiplo de 4" del apartado 1 ($E=\{1,\dots,12\}$), calcula $P(A)$ mediante la regla de Laplace, y comprueba que coincide con $1-P(A')$ usando el complementario $A'$ que ya obtuviste en el ejercicio 1 de ese apartado.
+2. ●●● Con los sucesos $C$ y $D$ del apartado 1 (ejercicios 5 y 6, el dado), calcula $P(C\cup D)$ contando directamente los elementos de $C\cup D$, y después aplicando la regla de la suma del apartado 2. Comprueba que ambos caminos llevan al mismo resultado.
+3. ●●● Retoma la tabla de bicicleta y reciclaje del apartado 3. Comprueba que "usa bicicleta" y "recicla" no son sucesos incompatibles, y señala qué celda concreta de la tabla lo demuestra.
+4. ●●● Sintetiza los tres apartados: explica con tus propias palabras cómo se relacionan el álgebra de conjuntos (apartado 1), la regla de la suma (apartado 2) y una tabla de contingencia (apartado 3) a la hora de calcular la probabilidad de que ocurra al menos uno de dos sucesos.

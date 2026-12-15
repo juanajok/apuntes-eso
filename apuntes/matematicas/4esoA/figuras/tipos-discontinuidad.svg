@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Los tres tipos de discontinuidad en un punto x = a</title>
+  <desc id="desc">Tres gráficas pequeñas, una junto a otra, cada una centrada en un punto x igual a a marcado con una línea vertical de puntos. La primera, en azul, muestra una discontinuidad evitable: la curva se acerca por ambos lados a un mismo valor, marcado con un círculo hueco porque ahí falta o difiere el valor real de la función, mientras que un círculo relleno más abajo, en la misma vertical, señala el valor que realmente toma f en a. La segunda, en naranja, muestra una discontinuidad de salto finito: la curva de la izquierda se acerca a un valor con un círculo hueco, y la curva de la derecha arranca en un valor claramente más alto con un círculo relleno; hay un salto entre ambos, pero los dos valores son finitos. La tercera, en dorado, muestra una discontinuidad de salto infinito: la línea vertical de puntos es ahora una asíntota vertical, la rama de la izquierda se hunde hacia abajo sin límite (menos infinito) al acercarse a a, y la rama de la derecha sale disparada hacia arriba sin límite (más infinito) justo después de a.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="flechadisc" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <g transform="translate(20,30)">
+  <text x="100" y="10" class="tt" text-anchor="middle" fill="#3d7ea6">Evitable</text>
+  <line x1="10" y1="210" x2="190" y2="210" stroke="#1f2933" stroke-width="1.6" marker-end="url(#flechadisc)"/>
+    <line x1="100" y1="22" x2="100" y2="215" stroke="#52606d" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="100" y="228" class="num" text-anchor="middle">a</text>
+    <path d="M 15,180 Q 55,100 95,65" fill="none" stroke="#3d7ea6" stroke-width="2.6"/>
+    <path d="M 105,65 Q 145,100 185,180" fill="none" stroke="#3d7ea6" stroke-width="2.6"/>
+    <line x1="100" y1="70" x2="100" y2="135" stroke="#3d7ea6" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="100" cy="60" r="5.5" fill="#ffffff" stroke="#3d7ea6" stroke-width="2.4"/>
+    <circle cx="100" cy="140" r="5.5" fill="#3d7ea6"/>
+  <text x="112" y="52" class="pq" text-anchor="start" fill="#3d7ea6">límite</text>
+  <text x="112" y="144" class="pq" text-anchor="start" fill="#3d7ea6">f(a)</text>
+  <text x="100" y="250" class="pq" text-anchor="middle">el límite existe; f(a) vale otra cosa</text>
+  </g>
+  <g transform="translate(280,30)">
+  <text x="100" y="10" class="tt" text-anchor="middle" fill="#c0563a">Salto finito</text>
+  <line x1="10" y1="210" x2="190" y2="210" stroke="#1f2933" stroke-width="1.6" marker-end="url(#flechadisc)"/>
+    <line x1="100" y1="22" x2="100" y2="215" stroke="#52606d" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="100" y="228" class="num" text-anchor="middle">a</text>
+    <path d="M 15,190 Q 55,150 95,125" fill="none" stroke="#c0563a" stroke-width="2.6"/>
+    <path d="M 105,55 Q 145,45 185,30" fill="none" stroke="#c0563a" stroke-width="2.6"/>
+    <circle cx="100" cy="122" r="5.5" fill="#ffffff" stroke="#c0563a" stroke-width="2.4"/>
+    <circle cx="100" cy="55" r="5.5" fill="#c0563a"/>
+  <text x="30" y="140" class="pq" text-anchor="start" fill="#c0563a">límite − </text>
+  <text x="112" y="48" class="pq" text-anchor="start" fill="#c0563a">límite +</text>
+  <text x="100" y="250" class="pq" text-anchor="middle">límites laterales finitos, pero distintos</text>
+  </g>
+  <g transform="translate(540,30)">
+  <text x="100" y="10" class="tt" text-anchor="middle" fill="#c99a2e">Salto infinito</text>
+  <line x1="10" y1="210" x2="190" y2="210" stroke="#1f2933" stroke-width="1.6" marker-end="url(#flechadisc)"/>
+    <line x1="100" y1="14" x2="100" y2="218" stroke="#c99a2e" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="100" y="228" class="num" text-anchor="middle">a</text>
+    <path d="M 15,110 Q 60,130 96,208" fill="none" stroke="#c99a2e" stroke-width="2.6"/>
+    <path d="M 104,20 Q 140,60 185,140" fill="none" stroke="#c99a2e" stroke-width="2.6"/>
+  <text x="108" y="26" class="pq" text-anchor="start" fill="#c99a2e">+∞</text>
+  <text x="55" y="204" class="pq" text-anchor="middle" fill="#c99a2e">−∞</text>
+  <text x="100" y="250" class="pq" text-anchor="middle">un límite lateral es infinito: asíntota</text>
+  </g>
+</svg>

@@ -1,0 +1,479 @@
+---
+title: "Perímetros, áreas y el círculo"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 12
+sesiones_estimadas: 14
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido de la medida"
+saberes_basicos: >
+  Longitudes y áreas en figuras planas: deducción de las principales fórmulas
+  para su cálculo, interpretación y aplicación en contextos geométricos
+  sencillos. Triángulos, cuadriláteros y polígonos regulares. Circunferencia,
+  círculo, arco y sector circular. Representaciones de objetos geométricos con
+  propiedades fijadas, como las longitudes de sus lados.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartado 6: las figuras compuestas, donde la estrategia —partir en trozos conocidos o restar de un rectángulo— importa más que la fórmula."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 5: medir el contorno y el diámetro de varios objetos redondos y comprobar que el cociente sale siempre el mismo número. Es descubrir π midiendo, no recibiéndolo como dato."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartados 3 y 4: todas las fórmulas de área se deducen recortando y recolocando hasta llegar al rectángulo, en lugar de aprenderse por separado."
+objetivos:
+  - "Calcular perímetros de figuras planas"
+  - "Deducir las fórmulas del área a partir del rectángulo"
+  - "Calcular áreas de triángulos, cuadriláteros y polígonos regulares"
+  - "Calcular la longitud de la circunferencia y el área del círculo"
+  - "Resolver problemas de áreas de figuras compuestas"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 10 Geometria.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "REA de matemáticas de 1º ESO sobre áreas y perímetros"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de deducción manipulativa de las fórmulas. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Calcular perímetros de figuras planas"
+    actividades: "Apartado 1 (Perímetro), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Deducir las fórmulas del área a partir del rectángulo"
+    actividades: "Apartado 3 (De dónde salen las demás fórmulas), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Calcular áreas de triángulos, cuadriláteros y polígonos regulares"
+    actividades: "Apartado 3 (De dónde salen las demás fórmulas), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Calcular la longitud de la circunferencia y el área del círculo"
+    actividades: "Apartado 5 (Circunferencia y círculo), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Resolver problemas de áreas de figuras compuestas"
+    actividades: "Apartado 6 (Figuras compuestas), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos vallas y un césped\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | B · Medida y geometría |
+| **Sesiones** | 14 |
+| **Se da por sabido** | Unidades de superficie (tema 10); figuras planas (tema 11); decimales y redondeo (tema 6) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** perímetros de figuras planas.
+2. **Deducir** las fórmulas del área a partir del rectángulo.
+3. **Calcular** áreas de triángulos, cuadriláteros y polígonos regulares.
+4. **Calcular** la longitud de la circunferencia y el área del círculo.
+5. **Resolver** problemas de figuras compuestas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 11: ¿cuánto mide el diámetro si el radio es 4 cm?
+2. Del tema 10: ¿cuántos cm² tiene un m²?
+3. Del tema 6: redondea 3,14159 a las centésimas.
+4. Un rectángulo mide 5 cm por 3 cm. ¿Cuántos cuadraditos de 1 cm de lado caben?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2 \cdot 4 = 8$ cm.
+2. $10\,000$ cm². Va de 100 en 100.
+3. $3{,}14$.
+4. **15**, en 5 columnas de 3. Y eso es exactamente lo que significa
+   «área = base por altura»: cuántos cuadraditos caben.
+:::
+
+## Dos vallas y un césped
+
+Un jardín rectangular necesita dos cosas distintas: **una valla alrededor** y
+**césped por dentro**.
+
+La valla se mide en metros y depende del **contorno**. El césped se mide en
+metros cuadrados y depende de la **superficie**.
+
+Son dos preguntas distintas con dos unidades distintas, y confundirlas es el
+error central del tema. Compara dos jardines:
+
+| | Área | Perímetro |
+|---|---|---|
+| 20 m × 5 m | 100 m² | 50 m |
+| 10 m × 10 m | 100 m² | 40 m |
+
+**Misma área, distinto perímetro.** El segundo jardín da exactamente el mismo
+césped y necesita diez metros menos de valla. Perímetro y área no son la misma
+magnitud, y una no se deduce de la otra.
+
+## 1. Perímetro
+
+El **perímetro** es la longitud del contorno: la suma de todos los lados. Se mide
+en unidades de **longitud** (m, cm…).
+
+| Figura | Perímetro |
+|---|---|
+| Cuadrado de lado $l$ | $P = 4l$ |
+| Rectángulo de lados $a$ y $b$ | $P = 2a + 2b$ |
+| Triángulo de lados $a$, $b$, $c$ | $P = a+b+c$ |
+| Polígono regular de $n$ lados | $P = n \cdot l$ |
+
+No hay nada que memorizar más allá de eso: **se suman los lados**.
+
+### Ejercicios
+
+1. ● Halla el perímetro de un cuadrado de 7 cm de lado.
+2. ● Halla el perímetro de un rectángulo de 12 cm × 5 cm.
+3. ●● Un hexágono regular tiene 6 cm de lado. ¿Cuál es su perímetro?
+4. ●●● Un rectángulo tiene 30 cm de perímetro y su base mide 9 cm. Halla la altura planteando una ecuación.
+
+## 2. Área: qué significa
+
+El **área** es la medida de la superficie: cuántos cuadrados unidad caben dentro.
+Se mide en unidades **cuadradas** (m², cm²…).
+
+$$A_{\text{rectángulo}} = b \cdot h$$
+
+Esta es **la única fórmula que hay que aceptar de partida**. Todas las demás
+salen de ella recortando y recolocando, que es lo que hace el apartado
+siguiente.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar el área en unidades de longitud o el perímetro en unidades cuadradas.
+
+$$P = 26 \ \text{cm} \qquad\qquad A = 40 \ \text{cm}^2$$
+
+El cuadradito del exponente no es decoración: dice que estás contando
+**superficies**, no longitudes. Un resultado de área sin el $^2$ está mal aunque
+el número sea correcto.
+:::
+
+### Ejercicios
+
+1. ● Halla el área de un rectángulo de 8 cm × 5 cm.
+2. ● Halla el área de un cuadrado de 6 cm de lado.
+3. ●● Un rectángulo tiene 48 cm² de área y 8 cm de base. Halla la altura.
+4. ●●● Dibuja dos rectángulos distintos de 36 cm² de área y compara sus perímetros.
+
+## 3. De dónde salen las demás fórmulas
+
+### 3.1 El romboide: es un rectángulo disfrazado
+
+Corta el triángulo de un extremo y pégalo al otro. Sale un rectángulo con la
+misma base y la misma altura:
+
+```
+    ╱────────╱          ┌────────┐
+   ╱        ╱     →     │        │
+  ╱────────╱            └────────┘
+```
+
+$$A_{\text{romboide}} = b \cdot h$$
+
+Cuidado: la **altura** es la perpendicular, no el lado inclinado.
+
+### 3.2 El triángulo: es medio romboide
+
+Junta dos triángulos iguales por un lado y obtienes un romboide:
+
+$$A_{\text{triángulo}} = \frac{b \cdot h}{2}$$
+
+### 3.3 El rombo: es medio rectángulo
+
+Encierra el rombo en el rectángulo justo que lo contiene. Sus lados son las dos
+diagonales, y el rombo ocupa exactamente la mitad:
+
+$$A_{\text{rombo}} = \frac{D \cdot d}{2}$$
+
+### 3.4 El trapecio: dos trapecios hacen un romboide
+
+Junta el trapecio con una copia suya girada media vuelta. Sale un romboide de
+base $B + b$ y la misma altura, así que el trapecio es la mitad:
+
+$$A_{\text{trapecio}} = \frac{(B + b) \cdot h}{2}$$
+
+### 3.5 El polígono regular: son triángulos desde el centro
+
+Un polígono regular de $n$ lados se parte en $n$ triángulos iguales de base $l$
+y altura la **apotema**:
+
+$$A = n \cdot \frac{l \cdot a}{2} = \frac{P \cdot a}{2}$$
+
+![Tres deducciones. En las tres, el `:2` sale de que la figura es la mitad de otra.](figuras/areas-del-rectangulo.svg){#fig-areas fig-alt="Tres paneles que muestran cómo se deduce cada fórmula de área. En el primero, un triángulo sombreado y, junto a él, una copia suya girada media vuelta dibujada con línea discontinua: entre los dos forman un romboide, así que el triángulo es la mitad de base por altura. La altura aparece marcada como un segmento perpendicular a la base, no como el lado inclinado. En el segundo, un rombo sombreado inscrito en el rectángulo que lo encierra justo; los lados de ese rectángulo miden lo mismo que las dos diagonales del rombo, y el rombo ocupa exactamente la mitad. En el tercero, un trapecio sombreado y una copia girada que lo completa hasta formar un romboide cuya base es la suma de las dos bases."}
+
+::: {.callout-tip title="Recuerda"}
+Fíjate en cuántas fórmulas llevan un $:2$. No es casualidad: **todas las figuras
+que salen de partir o duplicar un rectángulo lo arrastran.**
+
+Si te aprendes cinco fórmulas sueltas, tendrás que recordar cinco. Si recuerdas
+de dónde sale cada una, con saber la del rectángulo puedes reconstruirlas.
+:::
+
+### Ejemplo resuelto
+
+*Un trapecio tiene bases de 10 cm y 6 cm y altura 4 cm. Halla su área.*
+
+$$A = \frac{(10+6) \cdot 4}{2} = \frac{16 \cdot 4}{2} = \frac{64}{2} = 32 \ \text{cm}^2$$
+
+### Ejemplo resuelto
+
+*Un hexágono regular tiene 6 cm de lado y 5,2 cm de apotema. Halla su área.*
+
+$$P = 6 \cdot 6 = 36 \ \text{cm}
+\qquad
+A = \frac{36 \cdot 5{,}2}{2} = \frac{187{,}2}{2} = 93{,}6 \ \text{cm}^2$$
+
+### Ejercicios
+
+1. ● Halla el área de un triángulo de base 10 cm y altura 6 cm.
+2. ● Halla el área de un rombo de diagonales 12 cm y 8 cm.
+3. ●● Halla el área de un trapecio de bases 9 cm y 5 cm y altura 6 cm.
+4. ●● Un triángulo tiene 24 cm² de área y 8 cm de base. Halla su altura.
+5. ●●● Un pentágono regular tiene 4 cm de lado y 2,75 cm de apotema. Halla su perímetro y su área.
+
+### Ejemplo a medias
+
+*Un rombo tiene 12 cm² de área y una diagonal de 6 cm. Halla la otra.*
+
+Parto de la fórmula y sustituyo lo que sé:
+
+$$A = \frac{D \cdot d}{2}
+\qquad\Longrightarrow\qquad
+\underline{\phantom{12}} = \frac{6 \cdot d}{2}$$
+
+Es una ecuación como las del tema 9 de Matemáticas. Despeja:
+
+$$6 \cdot d = \underline{\phantom{24}}
+\qquad\Longrightarrow\qquad
+d = \underline{\phantom{4}} \ \text{cm}$$
+
+## 4. El número π
+
+Mide con una cinta el contorno de varios objetos redondos —un vaso, una lata, una
+papelera— y mide también su diámetro. Divide una medida entre la otra.
+
+| Objeto | Contorno | Diámetro | Cociente |
+|---|---|---|---|
+| Lata | 22 cm | 7 cm | 3,14 |
+| Vaso | 25 cm | 8 cm | 3,13 |
+| Papelera | 88 cm | 28 cm | 3,14 |
+
+Sale **siempre lo mismo**, dentro del error de medida. Ese número se llama **pi**
+y se escribe $\pi$:
+
+$$\pi = 3{,}14159\ldots$$
+
+Tiene infinitas cifras decimales que no se repiten nunca, así que **nunca se
+escribe exacto**: en este curso se usa $\pi \approx 3{,}14$.
+
+Que ese cociente valga lo mismo para una lata que para la órbita de un planeta
+es una de las cosas más notables de la geometría, y lo has comprobado con una
+cinta métrica.
+
+### Ejercicios
+
+1. ● Mide con una cinta un objeto redondo de tu casa y calcula el cociente. ¿Cuánto te sale?
+2. ●● ¿Por qué no salen exactamente 3,14 en todas las medidas del apartado?
+3. ●●● Busca cuántas cifras de π se conocen hoy y cuántas hacen falta en la práctica para la ingeniería.
+
+## 5. Circunferencia y círculo
+
+De la definición de π sale directamente la fórmula del contorno, porque
+$\pi = \frac{L}{d}$:
+
+$$L = \pi \cdot d = 2 \pi r$$
+
+Y para la superficie:
+
+$$A = \pi r^2$$
+
+### Ejemplo resuelto
+
+*Una circunferencia tiene 5 cm de radio. Halla su longitud y el área del círculo.*
+
+$$L = 2 \cdot 3{,}14 \cdot 5 = 31{,}4 \ \text{cm}$$
+$$A = 3{,}14 \cdot 5^2 = 3{,}14 \cdot 25 = 78{,}5 \ \text{cm}^2$$
+
+Fíjate en las unidades: la longitud en cm y el área en cm². Y en el orden de las
+operaciones: **primero el cuadrado y después la multiplicación**, que es la
+jerarquía del tema 1.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir $\pi r^2$ con $(\pi r)^2$, o usar el diámetro donde va el radio.
+
+$$A = \pi \cdot 5^2 = 78{,}5 \qquad\text{pero}\qquad (\pi \cdot 5)^2 = 246{,}49$$
+
+Y si el enunciado da el **diámetro**, hay que dividirlo entre dos antes de
+elevar. Un círculo de 10 cm de diámetro tiene $r = 5$ y área 78,5 cm², no
+314 cm².
+:::
+
+### 5.1 Arco y sector circular
+
+Un sector de $n$ grados es la fracción $\frac{n}{360}$ del círculo entero:
+
+$$A_{\text{sector}} = \pi r^2 \cdot \frac{n}{360}
+\qquad\qquad
+L_{\text{arco}} = 2\pi r \cdot \frac{n}{360}$$
+
+*Ejemplo:* un cuarto de círculo de radio 4 cm ($n = 90°$):
+
+$$A = 3{,}14 \cdot 16 \cdot \frac{90}{360} = 50{,}24 \cdot \frac{1}{4} = 12{,}56 \ \text{cm}^2$$
+
+Es la proporcionalidad del tema 7: a más ángulo, proporcionalmente más área.
+
+### Ejercicios
+
+1. ● Halla la longitud de una circunferencia de 3 cm de radio.
+2. ● Halla el área de un círculo de 6 cm de radio.
+3. ●● Una circunferencia tiene 10 cm de diámetro. Halla su longitud y el área del círculo.
+4. ●● Halla el área de un sector de 60° en un círculo de 6 cm de radio.
+5. ●●● La rueda de una bicicleta tiene 70 cm de diámetro. ¿Cuántos metros avanza en 100 vueltas?
+
+## 6. Figuras compuestas
+
+Casi ninguna forma real es un triángulo o un círculo puro. La estrategia:
+
+1. **Partir** la figura en trozos cuya área sepas calcular, y sumar.
+2. O **restar**: calcular una figura mayor y quitarle lo que sobra.
+
+Muchas veces la segunda es mucho más corta, y elegir bien es lo que se evalúa.
+
+### Ejemplo resuelto
+
+*Una pista tiene forma de rectángulo de 10 m × 6 m rematado por un semicírculo
+de 3 m de radio en un extremo. Halla su área.*
+
+**Parto en dos trozos:**
+
+$$A_{\text{rect}} = 10 \cdot 6 = 60 \ \text{m}^2$$
+$$A_{\text{semi}} = \frac{3{,}14 \cdot 3^2}{2} = \frac{28{,}26}{2} = 14{,}13 \ \text{m}^2$$
+
+$$A_{\text{total}} = 60 + 14{,}13 = 74{,}13 \ \text{m}^2$$
+
+### Ejemplo resuelto
+
+*Halla el área de una corona circular de radio exterior 5 cm e interior 3 cm.*
+
+Aquí conviene **restar**:
+
+$$A = \pi \cdot 5^2 - \pi \cdot 3^2 = 3{,}14 \cdot 25 - 3{,}14 \cdot 9
+= 78{,}5 - 28{,}26 = 50{,}24 \ \text{cm}^2$$
+
+Calcular esa figura sumando trozos sería mucho más largo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: la primera fase era comprender el problema antes de calcular. En una
+figura compuesta eso significa **decidir la estrategia sobre el dibujo** —dónde
+partir, o qué restar— antes de escribir ninguna fórmula. Prueba a resolver el
+último ejemplo por partición y compara el trabajo.
+:::
+
+### Ejercicios
+
+1. ●● Halla el área de una figura formada por un cuadrado de 6 cm de lado y un triángulo de base 6 cm y altura 4 cm encima.
+2. ●● A un cuadrado de 10 cm de lado se le recorta un círculo de 4 cm de radio. Halla el área que queda.
+3. ●● Halla el área de una corona circular de radios 8 cm y 5 cm.
+4. ●●● Una ventana tiene forma de rectángulo de 80 cm × 120 cm rematado por un semicírculo. Halla su área y su perímetro.
+
+## Resumen visual
+
+**Dos magnitudes distintas**
+
+| Perímetro | Contorno | cm, m |
+|---|---|---|
+| Área | Superficie | cm², m² |
+
+**Todo sale del rectángulo**
+
+$$A_{\text{rect}} = b \cdot h$$
+
+| Romboide | $b \cdot h$ |
+|---|---|
+| Triángulo | $\dfrac{b \cdot h}{2}$ |
+| Rombo | $\dfrac{D \cdot d}{2}$ |
+| Trapecio | $\dfrac{(B+b) \cdot h}{2}$ |
+| Polígono regular | $\dfrac{P \cdot a}{2}$ |
+
+**El círculo**
+
+$$L = 2\pi r \qquad\qquad A = \pi r^2 \qquad\qquad \pi \approx 3{,}14$$
+
+Y un sector de $n$ grados es la fracción $\frac{n}{360}$ de todo.
+
+**Compuestas**
+
+Partir y sumar, o encerrar y restar. Decide antes de calcular.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Perímetro y área no son la misma magnitud ni llevan la misma unidad.
+2. Con la fórmula del rectángulo puedes reconstruir todas las demás.
+3. La altura de un triángulo o un romboide es la perpendicular, no el lado.
+4. π es el mismo cociente para cualquier circunferencia, y se puede medir.
+5. Si el dato es el diámetro, divídelo entre dos antes de usar $\pi r^2$.
+:::
+
+## Autoevaluación
+
+1. Halla el perímetro y el área de un rectángulo de 9 cm × 4 cm.
+2. **Verdadero o falso, justificando:** «Dos rectángulos con la misma área tienen el mismo perímetro».
+3. Halla el área de un triángulo de base 14 cm y altura 5 cm.
+4. Halla el área de un rombo de diagonales 10 cm y 6 cm.
+5. Halla el área de un trapecio de bases 12 cm y 8 cm y altura 5 cm.
+6. Un octógono regular tiene 5 cm de lado y 6 cm de apotema. Halla su área.
+7. Halla la longitud y el área de un círculo de 4 cm de radio.
+8. **Encuentra el error.** Un alumno calcula el área de un círculo de 12 cm de **diámetro** así: $A = 3{,}14 \cdot 12^2 = 452{,}16$ cm². ¿Dónde falla?
+9. Halla el área de un sector de 45° en un círculo de 8 cm de radio.
+10. A un rectángulo de 12 cm × 8 cm se le quita un triángulo de base 12 cm y altura 8 cm. ¿Qué área queda? ¿Podías haberlo predicho sin calcular?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $P = 2 \cdot 9 + 2 \cdot 4 = 26$ cm y $A = 9 \cdot 4 = 36$ cm².
+
+2. **Falso.** Uno de 6 × 6 y otro de 4 × 9 tienen los dos 36 cm², pero sus perímetros son 24 cm y 26 cm. Son magnitudes independientes.
+
+3. $\frac{14 \cdot 5}{2} = 35$ cm².
+
+4. $\frac{10 \cdot 6}{2} = 30$ cm².
+
+5. $\frac{(12+8) \cdot 5}{2} = \frac{100}{2} = 50$ cm².
+
+6. $P = 8 \cdot 5 = 40$ cm, luego $A = \frac{40 \cdot 6}{2} = 120$ cm².
+
+7. $L = 2 \cdot 3{,}14 \cdot 4 = 25{,}12$ cm y $A = 3{,}14 \cdot 16 = 50{,}24$ cm².
+
+8. Ha usado el diámetro donde va el radio. Como $r = 6$, lo correcto es $A = 3{,}14 \cdot 36 = 113{,}04$ cm². Su resultado es cuatro veces mayor, porque al doblar el radio el área se multiplica por cuatro.
+
+9. $3{,}14 \cdot 64 \cdot \frac{45}{360} = 200{,}96 \cdot \frac{1}{8} = 25{,}12$ cm².
+
+10. $A_{\text{rect}} = 96$ cm² y $A_{\text{tri}} = \frac{12 \cdot 8}{2} = 48$ cm², luego quedan **48 cm²**. Y **sí se podía predecir**: el triángulo tiene la misma base y la misma altura que el rectángulo, así que ocupa justo la mitad. Queda la otra mitad.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir perímetro y área | | | |
+| Áreas de cuadriláteros | | | |
+| Áreas de triángulos y polígonos | | | |
+| Longitud de la circunferencia | | | |
+| Área del círculo y del sector | | | |
+| Figuras compuestas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Constructor de áreas"** — PhET Interactive Simulations, Universidad de Colorado. Construye figuras con cuadrados unidad y muestra a la vez el área y el perímetro, que es justo la distinción del apartado 1. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/area-builder>
+- **GeoGebra Geometría** — Para comprobar arrastrando que el área de un triángulo no cambia si mueves el vértice superior en paralelo a la base. <https://www.geogebra.org/geometry>

@@ -1,0 +1,600 @@
+---
+title: "Cinemática: movimiento rectilíneo y circular"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 11
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La interacción"
+saberes_basicos: >
+  Predicción y comprobación, utilizando la experimentación y el razonamiento
+  matemático, de las principales magnitudes, ecuaciones y gráficas que
+  describen el movimiento de un cuerpo, relacionándolo con situaciones
+  cotidianas y con la mejora de la calidad de vida. Movimiento rectilíneo y
+  uniforme. Movimiento rectilíneo uniformemente acelerado. Movimiento
+  circular uniforme.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 1, 2, 4 y 5: los problemas numéricos de MRU, MRUA, caída libre y MCU, resueltos con las ecuaciones adecuadas, pasando siempre a unidades del SI y expresando el resultado con precisión."
+  - codigo: "2.2"
+    texto: "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+    donde: "Apartado 3: predecir la forma de las gráficas s-t y v-t del MRUA antes de construirlas a partir de los datos, y comprobar la predicción calculando pendientes y áreas."
+objetivos:
+  - "Aplicar la ecuación del MRU para calcular la posición, la velocidad o el tiempo"
+  - "Aplicar las ecuaciones del MRUA para calcular la velocidad, la posición, la aceleración o el tiempo"
+  - "Interpretar gráficas posición-tiempo y velocidad-tiempo de MRU y MRUA, incluyendo el área bajo la curva"
+  - "Resolver problemas de caída libre con las ecuaciones del MRUA"
+  - "Calcular el periodo, la frecuencia, la velocidad angular y la velocidad lineal en el MCU"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/ConceptosMov.pdf, 4-eso/ApuntesMRU.pdf, 4-eso/ApuntesMRUA.pdf y 4-eso/ApuntesMCU.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales de la formalización de MRU, MRUA y MCU en 4º ESO, y del nivel de exigencia de los problemas. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: fisiquimicamente
+    documento: "4eso/movimientos/movimientos-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de las gráficas de MRU y MRUA. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Aplicar la ecuación del MRU para calcular la posición, la velocidad o el tiempo"
+    actividades: "Apartado 1 (El MRU: ecuación y gráficas), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Aplicar las ecuaciones del MRUA para calcular la velocidad, la posición, la aceleración o el tiempo"
+    actividades: "Apartado 2 (El MRUA: las tres ecuaciones), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Interpretar gráficas posición-tiempo y velocidad-tiempo de MRU y MRUA, incluyendo el área bajo la curva"
+    actividades: "Apartado 1.2 y apartado 3 (Gráficas del MRUA), ejercicios de esas secciones"
+    criterio: "2.2"
+  - objetivo: "Resolver problemas de caída libre con las ecuaciones del MRUA"
+    actividades: "Apartado 4 (La caída libre), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular el periodo, la frecuencia, la velocidad angular y la velocidad lineal en el MCU"
+    actividades: "Apartado 5 (El movimiento circular uniforme), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, ecuaciones, gráficas en ASCII, tablas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Cómo sabe un GPS dónde vas a estar dentro de tres segundos\") ancla el tema en una tecnología cotidiana que depende exactamente de las ecuaciones de este tema, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | D · La interacción |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Movimiento, velocidad media y aceleración de forma cualitativa (FyQ 3º ESO); magnitudes escalares y vectoriales (FyQ 3º ESO); pasar de km/h a m/s (FyQ 3º ESO); ecuaciones de segundo grado (Matemáticas) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** la ecuación del MRU para calcular posición, velocidad o tiempo.
+2. **Aplicar** las ecuaciones del MRUA.
+3. **Interpretar** gráficas de posición y de velocidad, incluida el área bajo la curva.
+4. **Resolver** problemas de caída libre.
+5. **Calcular** magnitudes del movimiento circular uniforme.
+
+## ¿Qué necesitas recordar?
+
+1. De 3º ESO: ¿qué fórmula relaciona velocidad media, espacio y tiempo?
+2. De 3º ESO: pasa 108 km/h a m/s.
+3. De 3º ESO: ¿qué significa que un cuerpo tenga aceleración?
+4. De Matemáticas: resuelve $x^2 - 5x + 6 = 0$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $v_m = \dfrac{\Delta x}{\Delta t}$.
+2. $108 : 3{,}6 = 30$ m/s.
+3. Que su velocidad **cambia**: aumenta, disminuye o cambia de dirección.
+4. $x = 2$ y $x = 3$. Vas a necesitar exactamente esta herramienta en el
+   apartado 2, cuando una ecuación de posición del MRUA tenga el tiempo al
+   cuadrado.
+:::
+
+## Cómo sabe un GPS dónde vas a estar dentro de tres segundos
+
+Un GPS no adivina tu posición futura: la **calcula**. Con tu velocidad y tu
+aceleración actuales, resuelve una ecuación y predice dónde estarás dentro de
+un instante, antes de que ocurra. Es exactamente lo que hace el sistema de
+frenada de emergencia de un coche moderno para decidir, en milisegundos, si
+va a haber una colisión.
+
+En 3º ESO describiste el movimiento con palabras: más rápido, más lento,
+acelerando. Este tema da el paso siguiente: **escribir esas descripciones
+como ecuaciones** que se pueden resolver, predecir y comprobar. Ese es el
+salto real de 3º a 4º, y es el mismo salto que separa «voy deprisa» de un
+GPS que calcula tu posición exacta dentro de tres segundos.
+
+## 1. El MRU: ecuación y gráficas
+
+### 1.1 La ecuación
+
+En un movimiento rectilíneo uniforme (MRU) la velocidad es constante, así
+que la posición cambia siempre lo mismo por unidad de tiempo:
+
+$$x = x_0 + v \cdot t$$
+
+donde $x_0$ es la posición inicial (en $t = 0$), $v$ la velocidad (constante,
+con signo) y $t$ el tiempo transcurrido.
+
+### 1.2 Las gráficas
+
+```
+   x (m)                          v (m/s)
+    │           ╱                  │
+    │      ╱                       │
+    │  ╱                           ●───────────
+    │╱                             │
+    └──────────── t (s)            └──────────── t (s)
+```
+
+En la gráfica **posición-tiempo** sale una recta cuya pendiente **es** la
+velocidad. En la gráfica **velocidad-tiempo** sale una recta horizontal,
+porque la velocidad no cambia.
+
+### 1.3 El área bajo la gráfica v-t
+
+Esta es la idea nueva de 4º ESO: en la gráfica velocidad-tiempo, el **área**
+entre la recta y el eje del tiempo es el **espacio recorrido**. Para un MRU
+esa área es un rectángulo:
+
+$$\text{área} = v \cdot t = \text{espacio recorrido}$$
+
+Es la misma ecuación de siempre, vista desde la gráfica en vez de desde la
+fórmula. Esta lectura te va a servir en el apartado 3, donde la gráfica ya
+no es un rectángulo tan sencillo.
+
+::: {.callout-note title="Vocabulario"}
+- **MRU**: movimiento rectilíneo uniforme, con velocidad constante.
+- **Pendiente**: en una gráfica $x$-$t$, la velocidad; mide cuánto sube $x$ por cada unidad de $t$.
+- **Área bajo la gráfica $v$-$t$**: el espacio recorrido en ese intervalo de tiempo.
+:::
+
+### Ejemplo resuelto
+
+*Un AVE circula a 250 km/h constantes. Si en $t = 0$ está en el kilómetro
+0, ¿en qué posición estará a los 3 minutos?*
+
+Primero al SI: $250 : 3{,}6 = 69{,}4$ m/s, y $3$ min $= 180$ s.
+
+$$x = x_0 + v \cdot t = 0 + 69{,}4 \cdot 180 = 12\,500 \ \text{m} = 12{,}5 \ \text{km}$$
+
+**Comprobación de sentido**: a casi 70 m/s, en 3 minutos recorre del orden de
+12 km. Es razonable para un tren de alta velocidad.
+
+### Ejemplo a medias
+
+*Un ciclista mantiene 21,6 km/h constantes y parte del kilómetro 2 de una
+ruta. ¿En qué posición estará a los 10 minutos?*
+
+Al SI: $21{,}6 : 3{,}6 = \underline{\phantom{6}}$ m/s, y $10$ min $=
+\underline{\phantom{600}}$ s. La posición inicial es $x_0 = 2\,000$ m.
+
+$$x = 2\,000 + \underline{\phantom{6}} \cdot \underline{\phantom{600}} =
+\underline{\phantom{5\,600}} \ \text{m}$$
+
+Y ahora pásalo a kilómetros: `______` km.
+
+### Ejercicios
+
+1. ● Un coche va a 90 km/h constantes. ¿Cuántos metros recorre en 1 minuto?
+2. ● En una gráfica $x$-$t$, ¿qué representa la pendiente de la recta?
+3. ●● Un mensajero en bici parte del punto $x_0 = 500$ m y va a $-4$ m/s (se acerca al origen). ¿En qué posición estará a los 60 s?
+4. ●● Calcula, con el área bajo la gráfica, el espacio recorrido por un cuerpo que va a 12 m/s constantes durante 15 s.
+5. ●●● Dos ciclistas parten del mismo punto: uno a 6 m/s y otro a 4 m/s, en el mismo sentido. ¿Cuánta distancia los separa a los 30 s?
+
+## 2. El MRUA: las tres ecuaciones
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si en el MRU la velocidad es constante, ¿qué es lo que ahora
+va a cambiar en cada instante en el MRUA? Y de 3º ESO: recuerda la fórmula de
+la aceleración, $a = \dfrac{v_f - v_i}{t}$, porque de ahí sale la primera
+ecuación de este apartado.
+:::
+
+En un movimiento rectilíneo uniformemente acelerado (MRUA) la aceleración es
+**constante**, y la velocidad cambia siempre lo mismo cada segundo. De ahí
+salen tres ecuaciones, que conviene aprender juntas porque comparten las
+mismas magnitudes.
+
+$$v = v_0 + a \cdot t$$
+
+$$x = x_0 + v_0 \cdot t + \frac{1}{2} a \cdot t^2$$
+
+$$v^2 = v_0^2 + 2 a \, (x - x_0)$$
+
+La primera calcula la velocidad en un instante. La segunda, la posición. La
+tercera es útil cuando **no conoces el tiempo**: relaciona velocidades y
+posiciones sin necesidad de él.
+
+### Ejemplo resuelto
+
+*Un coche parte del reposo y acelera a 2,5 m/s² durante 8 s. Calcula la
+velocidad que alcanza y la distancia recorrida.*
+
+**Velocidad:**
+
+$$v = v_0 + a \cdot t = 0 + 2{,}5 \cdot 8 = 20 \ \text{m/s}$$
+
+**Distancia**, con $x_0 = 0$:
+
+$$x = 0 + 0 \cdot 8 + \frac{1}{2} \cdot 2{,}5 \cdot 8^2 = \frac{1}{2} \cdot 2{,}5 \cdot 64 = 80 \ \text{m}$$
+
+**Comprobación con la tercera ecuación**, sin usar el tiempo:
+
+$$v^2 = 0^2 + 2 \cdot 2{,}5 \cdot 80 = 400 \quad \Rightarrow \quad v = \sqrt{400} = 20 \ \text{m/s}$$
+
+Coincide con el resultado de la primera ecuación: es una buena forma de
+comprobar que no te has equivocado.
+
+### Ejemplo a medias
+
+*Una moto que va a 15 m/s frena con una aceleración de $-3$ m/s² hasta
+pararse. Calcula cuánto tiempo tarda y qué distancia recorre al frenar.*
+
+**Tiempo**, despejando de la primera ecuación con $v = 0$:
+
+$$0 = 15 + (-3) \cdot t \quad \Rightarrow \quad t =
+\underline{\phantom{5}} \ \text{s}$$
+
+**Distancia**, con la tercera ecuación:
+
+$$0^2 = 15^2 + 2 \cdot (-3) \cdot (x - 0) \quad \Rightarrow \quad
+x = \underline{\phantom{37{,}5}} \ \text{m}$$
+
+Y comprueba con la segunda ecuación, usando el tiempo que ya calculaste:
+¿te sale la misma distancia?
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar que $x_0$ y $v_0$ **no siempre valen cero**.
+
+Si el problema dice que un cuerpo «parte del reposo», entonces $v_0 = 0$.
+Pero si dice que «ya iba a 15 m/s cuando empezó a frenar», $v_0$ es 15, no
+cero. Lee siempre el enunciado buscando cuál es el instante $t = 0$ y qué
+valores tienen $x_0$ y $v_0$ en ese instante, antes de sustituir en ninguna
+ecuación.
+:::
+
+### Ejercicios
+
+1. ● Un cuerpo parte del reposo con $a = 4$ m/s². Calcula su velocidad a los 5 s.
+2. ● Con los datos anteriores, calcula la distancia recorrida en esos 5 s.
+3. ●● Un tren que va a 40 m/s frena con $a = -2$ m/s². ¿Cuánto tarda en pararse?
+4. ●● Un coche acelera de 10 a 30 m/s en una distancia de 200 m. Calcula su aceleración con la tercera ecuación.
+5. ●●● Un ciclista con $v_0 = 5$ m/s acelera a 0,8 m/s². ¿Cuánto tiempo tarda en recorrer 50 m? (vas a necesitar resolver una ecuación de segundo grado)
+
+## 3. Gráficas del MRUA
+
+### 3.1 La gráfica velocidad-tiempo
+
+Como la velocidad cambia siempre lo mismo cada segundo, la gráfica $v$-$t$
+es una **recta inclinada**, y su pendiente es la aceleración:
+
+```
+  v (m/s)
+     │                    ╱
+     │               ╱
+     │          ╱
+     │     ╱
+     ●╱
+     └──────────────────── t (s)
+```
+
+$$\text{pendiente} = \frac{\Delta v}{\Delta t} = a$$
+
+Y el **área bajo esta recta** sigue siendo el espacio recorrido, solo que
+ahora la figura es un trapecio en vez de un rectángulo.
+
+### 3.2 La gráfica posición-tiempo
+
+Como la posición ya no crece a ritmo constante —cada segundo se recorre más
+espacio que el anterior—, la gráfica $x$-$t$ es una **parábola**, no una
+recta.
+
+```
+  x (m)
+     │                     ●
+     │                ●
+     │           ●
+     │      ●
+     ●───────────────────── t (s)
+```
+
+Cuanto más se empina la curva, más deprisa va el cuerpo en ese instante: la
+pendiente de la parábola en cada punto es la velocidad instantánea, igual
+que antes la pendiente de la recta era la velocidad constante del MRU.
+
+::: {.callout-tip title="Recuerda"}
+Compara con el apartado 1: en el MRU, $x$-$t$ es **recta** y $v$-$t$ es
+**horizontal**. En el MRUA, $x$-$t$ es **parábola** y $v$-$t$ es **recta
+inclinada**. Antes de leer cualquier gráfica de este tema, identifica primero
+qué tipo de movimiento describe fijándote en su forma.
+:::
+
+![Comparación de las gráficas velocidad-tiempo y espacio-tiempo de un MRU y un MRUA.](figuras/graficas-mru-mrua.svg){#fig-mru-mrua fig-alt="Dos pares de gráficas. A la izquierda, velocidad frente a tiempo: una recta horizontal azul para el MRU, porque la velocidad no cambia, y una recta roja inclinada hacia arriba para el MRUA, porque la velocidad crece a ritmo constante. A la derecha, espacio frente a tiempo: una recta azul para el MRU y una curva roja cada vez más inclinada para el MRUA."}
+
+### Ejemplo resuelto
+
+*La gráfica $v$-$t$ de un cuerpo muestra que parte de 4 m/s y llega a 12 m/s
+en 4 s, en línea recta. Calcula la aceleración y el espacio recorrido usando
+el área.*
+
+**Aceleración**, con la pendiente:
+
+$$a = \frac{12 - 4}{4} = 2 \ \text{m/s}^2$$
+
+**Espacio recorrido**, con el área del trapecio (base menor $4$, base mayor
+$12$, altura $4$):
+
+$$x = \frac{(4 + 12) \cdot 4}{2} = \frac{64}{2} = 32 \ \text{m}$$
+
+**Comprobación con la ecuación del apartado 2**:
+
+$$x = 4 \cdot 4 + \frac{1}{2} \cdot 2 \cdot 4^2 = 16 + 16 = 32 \ \text{m}$$
+
+Los dos caminos dan el mismo resultado, como debe ser: el área bajo la
+gráfica y la ecuación de posición son la misma información en dos formatos.
+
+### Ejemplo a medias
+
+*Un cuerpo parte del reposo y su gráfica $v$-$t$ llega a 10 m/s en 5 s, en
+línea recta. Calcula la aceleración y el espacio recorrido con el área.*
+
+**Aceleración**: $a = \dfrac{10 - 0}{5} = \underline{\phantom{2}} \
+\text{m/s}^2$.
+
+**Área** (aquí es un triángulo, no un trapecio, porque $v_0 = 0$):
+
+$$x = \frac{10 \cdot 5}{2} = \underline{\phantom{25}} \ \text{m}$$
+
+Y comprueba con la ecuación $x = \dfrac{1}{2} a t^2$: ¿te sale lo mismo?
+
+### Ejercicios
+
+1. ● En una gráfica $v$-$t$, ¿qué tipo de línea corresponde a un MRUA?
+2. ● En una gráfica $x$-$t$, ¿qué forma tiene la curva de un MRUA?
+3. ●● Un cuerpo va de 0 a 20 m/s en 10 s, en línea recta en su gráfica $v$-$t$. Calcula $a$ y el espacio recorrido con el área.
+4. ●● ¿Por qué la pendiente de la parábola $x$-$t$ va cambiando y la de la recta $v$-$t$ no?
+5. ●●● Dibuja a mano alzada la gráfica $v$-$t$ de un cuerpo que primero acelera y después se mueve a velocidad constante. ¿Qué le pasa a la gráfica $x$-$t$ en el cambio?
+
+## 4. La caída libre
+
+Cuando sueltas un objeto y solo actúa la gravedad, cae con una aceleración
+**constante** dirigida hacia abajo: es un caso particular de MRUA, con
+$a = -g \approx -9{,}8 \ \text{m/s}^2$ si tomas como positivo hacia arriba.
+
+Las mismas tres ecuaciones del apartado 2 sirven, cambiando $a$ por $-g$ y
+$x$ por la altura $h$:
+
+$$v = v_0 - g \cdot t \qquad h = h_0 + v_0 \cdot t - \frac{1}{2} g \cdot t^2$$
+
+### Ejemplo resuelto
+
+*Se deja caer una piedra desde 20 m de altura, sin velocidad inicial.
+Calcula cuánto tarda en llegar al suelo y con qué velocidad llega.*
+
+Tomando el suelo como $h = 0$ y hacia arriba como positivo, $h_0 = 20$ m,
+$v_0 = 0$:
+
+$$0 = 20 + 0 \cdot t - \frac{1}{2} \cdot 9{,}8 \cdot t^2$$
+
+$$4{,}9 \, t^2 = 20 \quad \Rightarrow \quad t^2 = 4{,}08 \quad \Rightarrow
+\quad t = 2{,}02 \ \text{s}$$
+
+**Velocidad de llegada**:
+
+$$v = 0 - 9{,}8 \cdot 2{,}02 = -19{,}8 \ \text{m/s}$$
+
+El signo negativo confirma que va hacia abajo, y su módulo, 19,8 m/s, son
+unos 71 km/h: cae más rápido de lo que parece a simple vista.
+
+### Ejemplo a medias
+
+*Lanzas una pelota hacia arriba a 15 m/s desde el suelo. Calcula cuánto
+tarda en llegar al punto más alto.*
+
+En el punto más alto la velocidad se anula ($v = 0$), así que con
+$v = v_0 - g \cdot t$:
+
+$$0 = 15 - 9{,}8 \cdot t \quad \Rightarrow \quad t =
+\underline{\phantom{1{,}53}} \ \text{s}$$
+
+Y una pregunta de control: en ese instante, ¿la aceleración también vale
+cero? Repasa el tema 9 de 3º ESO si dudas.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 9 de 3º ESO: en el punto más alto de un lanzamiento, la velocidad es
+cero pero la aceleración sigue siendo $-9{,}8$ m/s². Explica, con esa idea,
+por qué la pelota no se queda flotando en ese punto.
+:::
+
+### Ejercicios
+
+1. ● Se suelta un objeto desde 5 m de altura. Calcula cuánto tarda en llegar al suelo.
+2. ● Calcula la velocidad de llegada del objeto anterior.
+3. ●● Una piedra se lanza hacia abajo a 3 m/s desde 25 m. Calcula cuánto tarda en llegar al suelo.
+4. ●● Un objeto lanzado hacia arriba a 20 m/s, ¿a qué altura máxima llega?
+5. ●●● Desde un balcón a 8 m de altura se deja caer un objeto a la vez que, desde el suelo, se lanza otro hacia arriba a 12 m/s. ¿Se cruzan? ¿En qué instante?
+
+## 5. El movimiento circular uniforme
+
+En un movimiento circular uniforme (MCU) la trayectoria es una circunferencia
+y el **módulo** de la velocidad es constante. Pero su dirección cambia
+constantemente, porque siempre es tangente a la circunferencia.
+
+### 5.1 Ángulo y velocidad angular
+
+El ángulo barrido se mide en **radianes** (rad): una vuelta completa son
+$2\pi$ rad, es decir, 360°.
+
+La **velocidad angular** ($\omega$) mide la rapidez con la que se barre
+ángulo:
+
+$$\omega = \frac{\Delta \theta}{\Delta t}$$
+
+Su unidad SI es el **rad/s**.
+
+### 5.2 Periodo y frecuencia
+
+El **periodo** ($T$) es el tiempo que tarda en completar una vuelta entera,
+en segundos. La **frecuencia** ($f$) es el número de vueltas por segundo, en
+**hercios** (Hz), y es la inversa del periodo:
+
+$$f = \frac{1}{T} \qquad \omega = \frac{2\pi}{T} = 2\pi f$$
+
+### 5.3 Velocidad lineal y velocidad angular
+
+La velocidad lineal ($v$, en m/s) y la angular ($\omega$, en rad/s) están
+relacionadas por el radio de la circunferencia:
+
+$$v = \omega \cdot R$$
+
+Por eso, en un tiovivo, un caballito del borde exterior va más deprisa (más
+$v$) que uno cerca del centro, aunque los dos den una vuelta completa en el
+mismo tiempo: comparten $\omega$, pero tienen $R$ distinto.
+
+::: {.callout-note title="Vocabulario"}
+- **Radián**: unidad de ángulo; una vuelta completa son $2\pi$ rad.
+- **Velocidad angular ($\omega$)**: ángulo barrido por unidad de tiempo, en rad/s.
+- **Periodo ($T$)**: tiempo de una vuelta completa, en s.
+- **Frecuencia ($f$)**: vueltas por segundo, en Hz; $f = 1/T$.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que, como la **rapidez** no cambia, un MCU no tiene aceleración.
+
+**Sí la tiene.** La velocidad es un vector, y aunque su módulo no cambie, su
+**dirección** cambia en todo momento porque el cuerpo va girando. Un cambio
+de dirección es un cambio de velocidad, y todo cambio de velocidad implica
+aceleración —dirigida hacia el centro de la circunferencia—. «Uniforme»
+aquí solo se refiere al módulo de la velocidad, no a que no haya
+aceleración. El origen de esa aceleración, y la fuerza que la produce, se
+estudia en el tema siguiente.
+:::
+
+### Ejemplo resuelto
+
+*Una rueda de bicicleta de 30 cm de radio da 2 vueltas por segundo. Calcula
+su periodo, su velocidad angular y la velocidad lineal de un punto del
+borde.*
+
+**Frecuencia**: $f = 2$ Hz. **Periodo**:
+
+$$T = \frac{1}{f} = \frac{1}{2} = 0{,}5 \ \text{s}$$
+
+**Velocidad angular**:
+
+$$\omega = 2\pi f = 2\pi \cdot 2 = 12{,}57 \ \text{rad/s}$$
+
+**Velocidad lineal**, con $R = 0{,}3$ m:
+
+$$v = \omega \cdot R = 12{,}57 \cdot 0{,}3 = 3{,}77 \ \text{m/s}$$
+
+### Ejemplo a medias
+
+*Un disco gira con un periodo de 0,2 s. Calcula su frecuencia y su velocidad
+angular.*
+
+$$f = \frac{1}{T} = \frac{1}{0{,}2} = \underline{\phantom{5}} \ \text{Hz}$$
+
+$$\omega = 2\pi f = 2\pi \cdot \underline{\phantom{5}} =
+\underline{\phantom{31{,}4}} \ \text{rad/s}$$
+
+Y si el radio del disco es 15 cm, calcula la velocidad lineal de un punto de
+su borde: `______` m/s.
+
+### Ejercicios
+
+1. ● Un ventilador da 5 vueltas por segundo. Calcula su periodo.
+2. ● Calcula la velocidad angular del ventilador anterior.
+3. ●● Un satélite tarda 90 minutos en dar una vuelta a la Tierra. Calcula su frecuencia en Hz.
+4. ●● Dos puntos de un tiovivo, uno a 1 m del centro y otro a 3 m, giran con la misma $\omega$. ¿Cuál tiene mayor velocidad lineal, y cuántas veces más?
+5. ●●● Una noria de 10 m de radio completa una vuelta en 4 minutos. Calcula $\omega$ y la velocidad lineal de una cabina.
+
+## Resumen visual
+
+**Tres movimientos, tres ecuaciones**
+
+| MRU | $x = x_0 + v \cdot t$ |
+|---|---|
+| MRUA | $v = v_0 + a t \quad x = x_0 + v_0 t + \frac{1}{2} a t^2 \quad v^2 = v_0^2 + 2a(x - x_0)$ |
+| Caída libre | Las de MRUA con $a = -g \approx -9{,}8 \ \text{m/s}^2$ |
+| MCU | $\omega = \dfrac{2\pi}{T} = 2\pi f \qquad v = \omega \cdot R$ |
+
+**Las gráficas**
+
+| | $x$-$t$ | $v$-$t$ |
+|---|---|---|
+| MRU | Recta | Horizontal |
+| MRUA | Parábola | Recta inclinada (pendiente $= a$) |
+
+El **área bajo la gráfica $v$-$t$** es siempre el espacio recorrido.
+
+**El MCU sí tiene aceleración**, aunque el módulo de la velocidad no cambie:
+lo que cambia constantemente es su dirección.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El MRU tiene una ecuación; el MRUA, tres, y comparten las mismas magnitudes.
+2. Antes de sustituir, identifica $t = 0$ y los valores de $x_0$ y $v_0$ en ese instante.
+3. El área bajo la gráfica $v$-$t$ es el espacio recorrido, sea rectángulo, triángulo o trapecio.
+4. La caída libre es un MRUA con $a = -g$: las mismas ecuaciones, otro nombre.
+5. En el MCU la rapidez no cambia, pero la dirección sí: por eso hay aceleración aunque sea «uniforme».
+:::
+
+## Autoevaluación
+
+1. Un coche va a 72 km/h constantes. Calcula cuántos metros recorre en 20 s.
+2. En una gráfica $x$-$t$ de un MRU, ¿qué representa la pendiente?
+3. Un cuerpo parte del reposo con $a = 3$ m/s². Calcula su velocidad a los 6 s y la distancia recorrida.
+4. **Verdadero o falso, justificando:** «En un problema de MRUA, $v_0$ siempre vale cero».
+5. La gráfica $v$-$t$ de un cuerpo es una recta que va de 0 a 16 m/s en 4 s. Calcula la aceleración y el espacio recorrido con el área.
+6. Se deja caer un objeto desde 45 m. Calcula cuánto tarda en llegar al suelo y su velocidad de llegada.
+7. **Encuentra el error.** Un alumno calcula la velocidad angular de una rueda que da 3 vueltas por segundo como $\omega = 3$ rad/s. ¿Dónde falla?
+8. Calcula el periodo de una rueda que gira con $\omega = 10$ rad/s.
+9. **Verdadero o falso, justificando:** «Un cuerpo en MCU no tiene aceleración porque su velocidad no cambia».
+10. Un punto situado a 0,5 m del eje de una noria tiene una velocidad lineal de 2 m/s. Calcula su velocidad angular.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $72 : 3{,}6 = 20$ m/s. $x = 20 \cdot 20 = 400$ m.
+
+2. La **velocidad** del movimiento: cuanto más inclinada, mayor velocidad.
+
+3. $v = 0 + 3 \cdot 6 = 18$ m/s. $x = 0 + 0 \cdot 6 + \frac{1}{2} \cdot 3 \cdot 6^2 = 54$ m.
+
+4. **Falso.** $v_0$ es la velocidad en el instante que tomas como $t = 0$, y puede ser cualquier valor: cero solo si el cuerpo parte del reposo en ese instante.
+
+5. $a = \dfrac{16 - 0}{4} = 4$ m/s². Área (triángulo): $x = \dfrac{16 \cdot 4}{2} = 32$ m.
+
+6. $45 = \frac{1}{2} \cdot 9{,}8 \cdot t^2 \Rightarrow t^2 = 9{,}18 \Rightarrow t = 3{,}03$ s. $v = 9{,}8 \cdot 3{,}03 = 29{,}7$ m/s.
+
+7. Ha confundido vueltas por segundo (frecuencia, en Hz) con rad/s. Hay que multiplicar por $2\pi$: $\omega = 2\pi \cdot 3 = 18{,}85$ rad/s.
+
+8. $T = \dfrac{2\pi}{\omega} = \dfrac{2\pi}{10} = 0{,}63$ s.
+
+9. **Falso.** La rapidez (módulo de la velocidad) no cambia, pero la dirección sí, constantemente, y eso ya es un cambio de velocidad, es decir, una aceleración dirigida hacia el centro.
+
+10. $v = \omega \cdot R \Rightarrow \omega = \dfrac{v}{R} = \dfrac{2}{0{,}5} = 4$ rad/s.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Ecuación del MRU | | | |
+| Ecuaciones del MRUA | | | |
+| Leer gráficas $x$-$t$ y $v$-$t$ | | | |
+| Caída libre | | | |
+| Magnitudes del MCU | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "El hombre móvil"** — PhET Interactive Simulations, Universidad de Colorado. Se arrastra un muñeco y se generan a la vez las gráficas de posición y velocidad: útil para comprobar predicciones del apartado 3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/legacy/moving-man>
+- **Simulación "Movimiento en 2D"** — PhET, Universidad de Colorado. Permite construir trayectorias, incluida la circular, y observar cómo cambia el vector velocidad en cada punto: es el apartado 5 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/motion-2d>

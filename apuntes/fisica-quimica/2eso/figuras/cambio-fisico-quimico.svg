@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Cambio físico y cambio químico vistos en las partículas</title>
+  <desc id="desc">Arriba, un cambio físico: a la izquierda ocho moléculas iguales muy juntas y ordenadas, que representan el hielo; a la derecha, las mismas ocho moléculas, idénticas, solo que desordenadas y algo más separadas, que representan el agua líquida. Ninguna molécula ha cambiado. Abajo, un cambio químico: a la izquierda cuatro moléculas formadas por dos átomos del primer tipo y cuatro formadas por dos átomos del segundo; a la derecha, ocho moléculas nuevas, cada una con un átomo de cada tipo. Los átomos son los mismos y siguen siendo dieciséis, pero están agrupados de otra manera: por eso la masa se conserva aunque las sustancias sean distintas.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="cam" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="28" class="tt" text-anchor="middle">Cambio físico: las mismas moléculas</text>
+  <rect x="120" y="46" width="150" height="96" rx="6" class="caja"/>
+  <circle cx="150" cy="76" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="168" cy="76" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="150" cy="108" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="168" cy="108" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="206" cy="76" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="224" cy="76" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="206" cy="108" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="224" cy="108" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <text x="195" y="160" class="pq" text-anchor="middle">hielo</text>
+  <rect x="450" y="46" width="150" height="96" rx="6" class="caja"/>
+  <circle cx="476" cy="70" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="494" cy="70" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="550" cy="80" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="568" cy="80" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="484" cy="120" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="502" cy="120" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="546" cy="124" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="564" cy="124" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <text x="525" y="160" class="pq" text-anchor="middle">agua líquida</text>
+  <line x1="290" y1="94" x2="430" y2="94" stroke="#c0563a" stroke-width="2.2" marker-end="url(#cam)"/>
+  <text x="360" y="84" class="et" text-anchor="middle">fundir</text>
+  <text x="360" y="204" class="tt" text-anchor="middle">Cambio químico: los mismos átomos, otras moléculas</text>
+  <rect x="120" y="226" width="150" height="96" rx="6" class="caja"/>
+  <circle cx="150" cy="256" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="168" cy="256" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="206" cy="256" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="224" cy="256" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="150" cy="292" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="168" cy="292" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="206" cy="292" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="224" cy="292" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <rect x="450" y="226" width="150" height="96" rx="6" class="caja"/>
+  <circle cx="478" cy="258" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="496" cy="258" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="538" cy="258" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="556" cy="258" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="478" cy="294" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="496" cy="294" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="538" cy="294" r="9" fill="#3d7ea6" stroke="#52606d" stroke-width="1.1"/>
+  <circle cx="556" cy="294" r="9" fill="#c0563a" stroke="#52606d" stroke-width="1.1"/>
+  <line x1="290" y1="274" x2="430" y2="274" stroke="#c0563a" stroke-width="2.2" marker-end="url(#cam)"/>
+  <text x="360" y="264" class="et" text-anchor="middle">reaccionar</text>
+  <text x="195" y="340" class="pq" text-anchor="middle">reactivos</text>
+  <text x="525" y="340" class="pq" text-anchor="middle">productos</text>
+  <text x="660" y="274" class="pq" text-anchor="middle">8 + 8</text>
+  <text x="660" y="290" class="pq" text-anchor="middle">átomos</text>
+  <text x="60" y="274" class="pq" text-anchor="middle">8 + 8</text>
+  <text x="60" y="290" class="pq" text-anchor="middle">átomos</text>
+</svg>

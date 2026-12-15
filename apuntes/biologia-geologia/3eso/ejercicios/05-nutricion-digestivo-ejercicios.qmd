@@ -1,0 +1,75 @@
+---
+title: "Cuaderno de ejercicios — La nutrición I: el aparato digestivo"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/05-nutricion-digestivo.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/05-nutricion-digestivo-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e información proporcionados por el docente, el razonamiento lógico, el pensamiento computacional o recursos digitales."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`05-nutricion-digestivo-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Qué son los nutrientes
+
+1. ● Clasifica estos tres nutrientes según su función: agua, hidratos de carbono, vitaminas.
+2. ● ¿Qué grupo de nutrientes se considera principalmente energético?
+3. ●● Un batido de frutas con leche contiene azúcares, proteínas, vitaminas y agua. Indica qué tipo de nutriente aporta la mayor parte de la energía inmediata de esa bebida y explica por qué.
+4. ●● Explica, con un ejemplo de alimento distinto de los que aparecen en el apunte, por qué casi ningún alimento se puede clasificar dentro de un único grupo de nutrientes.
+5. ●●● Una persona mantiene durante varias semanas una dieta basada casi solo en pan blanco, evitando frutas, verduras y legumbres. ¿Qué tipos de nutrientes le faltarán probablemente y qué consecuencia general cabría esperar?
+
+## 2. Los cuatro procesos
+
+6. ● ¿Cómo se llama el proceso por el cual se introduce el alimento en el cuerpo?
+7. ● ¿Qué nombre recibe la sustancia que acelera una reacción química concreta durante la digestión?
+8. ●● Explica la diferencia entre digestión mecánica y digestión química poniendo un ejemplo de cada una que no sea la masticación.
+9. ●● Un niño pequeño traga un trozo de manzana casi sin masticarlo. Razona qué proceso digestivo se verá dificultado por ello y por qué.
+10. ●●● Explica con tus propias palabras la diferencia entre ingestión, digestión, absorción y egestión, aplicándolo al caso de comerte una naranja entera.
+
+## 3. El recorrido, tramo a tramo
+
+11. ● ¿Qué estructura impide que el alimento entre en la tráquea al tragar?
+12. ● ¿Qué órgano produce la bilis y en qué otro órgano se almacena antes de usarse?
+13. ●● Explica dos funciones distintas que cumple el ácido clorhídrico del jugo gástrico, además de crear el ambiente en el que trabaja la pepsina.
+14. ●● A un paciente se le extirpa el páncreas por una enfermedad grave. Explica por qué tendrá dificultades para digerir varios tipos de nutrientes, relacionándolo con lo que aporta esa glándula.
+15. ●●● Un bebé de pocos meses todavía produce muy poca amilasa salival. Razona qué tipo de alimento le costará más digerir en la boca y por qué.
+
+## 4. Cómo se absorbe: las vellosidades
+
+16. ● ¿Qué estructura microscópica aumenta todavía más la superficie de cada célula del intestino delgado?
+17. ● Cita dos sustancias que se absorban a través de los capilares sanguíneos de una vellosidad intestinal.
+18. ●● Explica por qué un intestino delgado liso, sin pliegues ni vellosidades, absorbería muchos menos nutrientes que uno normal aunque midiera exactamente lo mismo.
+19. ●● ¿Por qué las grasas absorbidas no siguen el mismo camino inmediato que los azúcares y los aminoácidos?
+20. ●●● Una persona con una enfermedad intestinal crónica presenta pérdida de peso y cansancio a pesar de comer con normalidad. Relaciona esos síntomas con un posible daño en las vellosidades intestinales.
+
+## 5. La microbiota
+
+21. ● ¿En qué tramo del aparato digestivo vive la mayor parte de la microbiota?
+22. ● Cita una vitamina que las bacterias del intestino grueso puedan producir.
+23. ●● Explica qué relación existe entre la microbiota y la fibra que llega al intestino grueso.
+24. ●● Tras un tratamiento largo con antibióticos, una persona nota molestias digestivas durante varios días. Relaciona ese efecto con lo que sabes sobre la microbiota.
+25. ●●● Justifica por qué se dice que la microbiota mantiene contigo una relación de mutualismo y no una simple convivencia sin beneficio mutuo.
+
+## 6. Comer con criterio
+
+26. ● Da una razón fisiológica para beber suficiente agua a lo largo del día.
+27. ● ¿Por qué conviene variar los alimentos que se comen en vez de repetir siempre los mismos?
+28. ●● Un anuncio recomienda sustituir las comidas por un batido «para no perder tiempo masticando». Evalúa esa recomendación con argumentos fisiológicos del tema.
+29. ●● Explica por qué comer muchos ultraprocesados y poca fibra puede afectar a la vez a la digestión y a la microbiota intestinal.
+30. ●●● Propón y justifica fisiológicamente dos recomendaciones alimentarias distintas de las que aparecen en el apunte, apoyándote en lo que sabes sobre los nutrientes y el recorrido digestivo.

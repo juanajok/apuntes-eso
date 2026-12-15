@@ -1,0 +1,363 @@
+---
+title: "Semejanza de triángulos: criterios, altura, cateto y aplicaciones"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 11
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Razón entre longitudes de cuerpos semejantes; aplicación a la resolución
+  de problemas geométricos. Criterios de semejanza de triángulos.
+  Relaciones trigonométricas de un ángulo agudo aplicadas a problemas de
+  medición. Transformaciones elementales investigadas con programas de
+  geometría dinámica. Elaboración y comprobación de conjeturas sobre
+  propiedades geométricas con esas mismas herramientas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+    donde: "Apartado 1: investigar y comprobar, con varios ejemplos numéricos, la conjetura de que basta con que dos triángulos tengan dos ángulos iguales para garantizar que el tercero también lo sea, y que por tanto son semejantes. Apartado 4: investigar con geometría dinámica qué se conserva y qué cambia en cada movimiento."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 2: distinguir con terminología apropiada cuándo aplicar el teorema de la altura (relaciona los dos segmentos de la hipotenusa) y cuándo el teorema del cateto (relaciona un cateto con la hipotenusa y su proyección)."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+    donde: "Apartado 3: medir la altura de un objeto inaccesible (un árbol, un edificio) combinando la semejanza de triángulos formados por sombras con las razones trigonométricas."
+objetivos:
+  - "Determinar si dos triángulos son semejantes aplicando los criterios de semejanza (dos ángulos iguales; tres lados proporcionales; dos lados proporcionales y el ángulo que forman igual)"
+  - "Aplicar el teorema de la altura y el teorema del cateto para calcular longitudes en un triángulo rectángulo"
+  - "Resolver problemas de medición indirecta de alturas combinando la semejanza de triángulos y las razones trigonométricas"
+  - "Investigar con geometría dinámica qué propiedades se conservan y cuáles cambian en una traslación, un giro y una simetría, y formular esa conjetura con precisión"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/07_Semejanza_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de los criterios de semejanza de triángulos y del teorema de la altura y del cateto (apartados 3.1 y 3.2 de la fuente) en 4º ESO B. Se comprobó que la definición de figuras semejantes, la razón de semejanza, el teorema de Tales y la relación entre longitudes, áreas y volúmenes de figuras semejantes ($k$, $k^2$, $k^3$) ya se cubrieron en 2º de ESO (tema 8), por lo que este apunte no los repite y se centra en lo nuevo: la formalización de los tres criterios de semejanza de triángulos, el teorema de la altura y del cateto en triángulos rectángulos, y su aplicación a problemas de medición junto con las razones trigonométricas de un ángulo agudo, ya trabajadas en profundidad (incluida su extensión a cualquier ángulo) en el tema 8 de este curso. Contenido, ejemplos y actividades de este apunte son de elaboración propia, con valores numéricos distintos a los de la fuente."
+  - id: decreto65-2022
+    documento: "BOCM-20220726-2.PDF, anexo II, Matemáticas B, 4º ESO, bloque C.3 y C.4"
+    autoria: "Comunidad de Madrid (texto legal)"
+    uso: "el apartado 4 (movimientos y geometría dinámica) cubre los bloques C.3 (Movimientos y transformaciones) y C.4 (Visualización, razonamiento y modelización geométrica), que no tenían tema asignado en ningún tema de 4º ESO B; en la opción A, este mismo par de bloques está cubierto por el tema 11 («Geometría dinámica: formas, movimientos y modelización»). Las traslaciones, giros y simetrías ya se definieron en cursos anteriores; este apartado no repite esas definiciones, se centra en lo que pide el bloque para 4º: investigar con software de geometría dinámica qué propiedades se conservan (longitudes, ángulos) y cuáles cambian (posición, orientación) bajo cada movimiento, formulando y comprobando la conjetura. No procede de Marea Verde ni de ninguna otra fuente didáctica externa; contenido, ejemplos y actividades de elaboración propia."
+trazabilidad:
+  - objetivo: "Determinar si dos triángulos son semejantes aplicando los criterios de semejanza (dos ángulos iguales; tres lados proporcionales; dos lados proporcionales y el ángulo que forman igual)"
+    actividades: "Apartado 1 (Criterios de semejanza de triángulos), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Aplicar el teorema de la altura y el teorema del cateto para calcular longitudes en un triángulo rectángulo"
+    actividades: "Apartado 2 (Teorema de la altura y del cateto), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+  - objetivo: "Resolver problemas de medición indirecta de alturas combinando la semejanza de triángulos y las razones trigonométricas"
+    actividades: "Apartado 3 (Medir alturas inaccesibles), ejemplo resuelto y ejercicios"
+    criterio: "6.1"
+  - objetivo: "Investigar con geometría dinámica qué propiedades se conservan y cuáles cambian en una traslación, un giro y una simetría, y formular esa conjetura con precisión"
+    actividades: "Apartado 4 (Movimientos y geometría dinámica), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+dua:
+  representacion: "Los tres criterios de semejanza del apartado 1 se presentan siempre en el mismo orden (ángulos, lados, lado-ángulo-lado) y se etiquetan de forma abreviada, para que el resumen visual funcione como una tabla de consulta rápida durante los ejercicios."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 3 usa el método clásico de las sombras para medir alturas inaccesibles, conectando la semejanza con una técnica que se puede reproducir físicamente en el patio del centro con una estaca y una cinta métrica."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | C · Geometría |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Figuras semejantes, razón de semejanza y teorema de Tales (2º ESO); razones trigonométricas de un ángulo agudo y cualquiera (tema 8 de este curso) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Determinar** si dos triángulos son semejantes con los criterios de semejanza.
+2. **Aplicar** el teorema de la altura y el teorema del cateto.
+3. **Medir** alturas inaccesibles combinando semejanza y trigonometría.
+4. **Investigar** con geometría dinámica qué se conserva y qué cambia en un movimiento.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula el área de un triángulo rectángulo de catetos $6$ cm y $8$ cm.
+2. Calcula la hipotenusa de ese mismo triángulo rectángulo (teorema de Pitágoras).
+3. Calcula $\tan37^{\circ}$ con la calculadora (redondea a 4 decimales).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Área $=\dfrac{6\cdot8}{2}=24$ cm².
+2. $\sqrt{6^2+8^2}=\sqrt{36+64}=\sqrt{100}=10$ cm.
+3. $\tan37^{\circ}\approx0{,}7536$.
+
+Este tema combina estas tres ideas —área, Pitágoras y razones
+trigonométricas— con la semejanza de triángulos que ya conoces, para
+resolver problemas de medición.
+:::
+
+## Triángulos que se repiten dentro de un triángulo
+
+Cuando trazas la altura sobre la hipotenusa de un triángulo rectángulo,
+aparecen dos triángulos más pequeños que son semejantes al original. Esa
+propiedad, y los criterios que permiten reconocer la semejanza sin medir
+todo, tienen aplicaciones muy prácticas: desde comprobar un plano a
+escala hasta medir la altura de un edificio sin subir a él.
+
+## 1. Criterios de semejanza de triángulos
+
+::: {.callout-note title="Vocabulario"}
+Dos triángulos son semejantes si se cumple **alguno** de estos tres
+criterios:
+
+- **Ángulo-ángulo (AA):** tienen dos ángulos iguales (el tercero es
+  automáticamente igual, porque los tres suman $180^{\circ}$).
+- **Lado-lado-lado (LLL):** tienen los tres lados proporcionales.
+- **Lado-ángulo-lado (LAL):** tienen dos lados proporcionales y el
+  ángulo que forman es igual.
+:::
+
+### Ejemplo resuelto
+
+*Calcula $b'$ y $c'$ para que el triángulo de lados $a=9$ cm, $b=6$ cm, $c=12$ cm sea semejante a otro con $a'=6$ cm.*
+
+Por el criterio LLL, los lados deben ser proporcionales:
+
+$$k=\frac{a'}{a}=\frac{6}{9}=\frac{2}{3}$$
+
+$$b'=b\cdot k=6\cdot\frac{2}{3}=4\text{ cm} \qquad c'=c\cdot k=12\cdot\frac{2}{3}=8\text{ cm}$$
+
+### Ejercicios
+
+1. ● Indica si son semejantes dos triángulos con ángulos $50^{\circ}$, $70^{\circ}$ y $50^{\circ}$, $60^{\circ}$. Justifica tu respuesta calculando el tercer ángulo de cada uno.
+2. ● Un triángulo tiene lados $5$ cm, $7$ cm, $9$ cm. Otro triángulo semejante tiene un lado de $10$ cm correspondiente al de $5$ cm. Calcula los otros dos lados.
+3. ●● Dos triángulos tienen $\hat{A}=40^{\circ}$, $b=8$ cm, $c=6$ cm y $\hat{A'}=40^{\circ}$, $b'=12$ cm, $c'=9$ cm. Comprueba si son semejantes (criterio LAL) y calcula la razón de semejanza.
+4. ●●● Un triángulo tiene lados $6$ cm, $8$ cm, $11$ cm. ¿Puede ser semejante a otro triángulo de lados $9$ cm, $12$ cm, $15$ cm? Comprueba los tres cocientes antes de responder.
+
+### Ejemplo a medias
+
+*Calcula $b'$ y $c'$ para que el triángulo de lados $a=10$ cm, $b=8$ cm, $c=14$ cm sea semejante a otro con $a'=5$ cm.*
+
+$$k=\frac{a'}{a}=\frac{5}{10}=0{,}5$$
+
+$$b'=8\cdot0{,}5=\underline{\phantom{4}}\text{ cm} \qquad c'=14\cdot0{,}5=\underline{\phantom{7}}\text{ cm}$$
+
+## 2. Teorema de la altura y del cateto
+
+::: {.callout-note title="Vocabulario"}
+Al trazar la **altura** $h$ sobre la hipotenusa de un triángulo
+rectángulo, esta la divide en dos segmentos, $m$ y $n$ (las
+**proyecciones** de los catetos sobre la hipotenusa). Los dos triángulos
+resultantes son semejantes al original, y de esa semejanza se deducen:
+
+$$\textbf{Teorema de la altura: } h^2=m\cdot n$$
+
+$$\textbf{Teorema del cateto: } b^2=a\cdot m \qquad c^2=a\cdot n$$
+
+donde $a$ es la hipotenusa y $b$, $c$ son los catetos.
+:::
+
+![La altura h es media proporcional entre los dos segmentos m y n en que divide a la hipotenusa.](figuras/teorema-altura-cateto.svg){#fig-teorema-altura-cateto fig-alt="Un triángulo rectángulo con el ángulo recto en el vértice superior. La altura trazada desde ese vértice llega perpendicularmente a la hipotenusa y la divide en dos segmentos, m (izquierda) y n (derecha); la propia altura se etiqueta h. Los dos catetos se etiquetan b (izquierdo) y c (derecho). Pequeños cuadrados marcan el ángulo recto del vértice superior y el que forma la altura con la hipotenusa."}
+
+### Ejemplo resuelto
+
+*En un triángulo rectángulo, la altura sobre la hipotenusa mide $12$ cm, y uno de los segmentos en que la divide mide $9$ cm. Calcula el otro segmento, la hipotenusa y los dos catetos.*
+
+Por el teorema de la altura:
+
+$$h^2=m\cdot n \Rightarrow 12^2=9\cdot n \Rightarrow 144=9n \Rightarrow n=16\text{ cm}$$
+
+La hipotenusa es $a=m+n=9+16=25$ cm. Por el teorema del cateto:
+
+$$b^2=a\cdot m=25\cdot9=225 \Rightarrow b=15\text{ cm}$$
+
+$$c^2=a\cdot n=25\cdot16=400 \Rightarrow c=20\text{ cm}$$
+
+Compruebo con Pitágoras: $15^2+20^2=225+400=625=25^2$. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir la fórmula del teorema de la altura ($h^2=m\cdot n$, relaciona
+los **dos segmentos** de la hipotenusa) con la del teorema del cateto
+($b^2=a\cdot m$, relaciona un **cateto** con la hipotenusa completa y su
+propia proyección).
+:::
+
+### Ejercicios
+
+1. ● En un triángulo rectángulo, los catetos miden $3$ cm y $4$ cm. Calcula la altura sobre la hipotenusa (la hipotenusa mide $5$ cm; usa el área del triángulo de dos formas distintas).
+2. ● Con los mismos catetos ($3$ cm y $4$ cm), calcula las proyecciones de cada cateto sobre la hipotenusa con el teorema del cateto.
+3. ●● La altura sobre la hipotenusa de un triángulo rectángulo mide $8$ cm y uno de los segmentos en que la divide mide $4$ cm. Calcula el otro segmento y la hipotenusa.
+4. ●●● Demuestra, a partir del teorema del cateto aplicado a los dos catetos ($b^2=a\cdot m$ y $c^2=a\cdot n$, con $m+n=a$), que $b^2+c^2=a^2$.
+
+## 3. Medir alturas inaccesibles
+
+::: {.callout-note title="Vocabulario"}
+El **método de las sombras** mide la altura de un objeto inaccesible
+comparando su sombra con la de un objeto de altura conocida, medidas en
+el mismo instante: los dos triángulos (objeto-sombra) son semejantes,
+porque comparten el ángulo de elevación del sol. Con las razones
+trigonométricas también se puede calcular ese ángulo.
+:::
+
+### Ejemplo resuelto
+
+*Un árbol proyecta una sombra de $18$ m. En el mismo instante, una estaca vertical de $1{,}5$ m clavada en el suelo proyecta una sombra de $2$ m. Calcula la altura del árbol y el ángulo de elevación del sol.*
+
+Los dos triángulos (estaca-sombra y árbol-sombra) son semejantes, así
+que sus lados son proporcionales:
+
+$$\frac{h_{\text{árbol}}}{18}=\frac{1{,}5}{2} \Rightarrow h_{\text{árbol}}=\frac{18\cdot1{,}5}{2}=13{,}5\text{ m}$$
+
+El ángulo de elevación del sol es el mismo en los dos triángulos:
+
+$$\tan\theta=\frac{1{,}5}{2}=0{,}75 \Rightarrow \theta=\arctan(0{,}75)\approx36{,}87^{\circ}$$
+
+Compruebo con el triángulo grande: $\tan\theta=13{,}5/18=0{,}75$. ✓
+
+### Ejercicios
+
+1. ● Una farola de $4$ m de altura proyecta una sombra de $3$ m. En el mismo instante, un edificio proyecta una sombra de $27$ m. Calcula la altura del edificio.
+2. ● Calcula el ángulo de elevación del sol del ejercicio anterior.
+3. ●● Una persona de $1{,}7$ m de altura proyecta una sombra de $1{,}2$ m. En el mismo instante, la sombra de una torre mide $24$ m. Calcula la altura de la torre y el ángulo de elevación del sol.
+4. ●●● Explica por qué el método de las sombras para medir alturas solo funciona si las dos sombras se miden en el mismo instante (o en instantes muy próximos).
+
+## 4. Movimientos y geometría dinámica
+
+Un programa de **geometría dinámica** (como GeoGebra) permite construir
+una figura y luego arrastrarla, girarla o reflejarla, viendo el resultado
+al instante. Eso lo convierte en una herramienta perfecta para
+**investigar conjeturas**: en vez de demostrar primero y comprobar
+después, se arrastra, se observa un patrón y se formula la conjetura.
+
+::: {.callout-note title="Vocabulario"}
+Los tres **movimientos** (o transformaciones) elementales del plano:
+
+- **Traslación**: desplaza la figura según un vector, sin girarla ni
+  voltearla.
+- **Giro**: rota la figura un ángulo alrededor de un punto (el centro).
+- **Simetría**: refleja la figura respecto a un eje (simetría axial) o
+  un punto (simetría central).
+
+Los tres son **isometrías**: conservan las distancias y los ángulos. Lo
+único que cambia es la posición y, en la simetría, la orientación.
+:::
+
+### Ejemplo resuelto
+
+*En un programa de geometría dinámica, se construye un triángulo y se le
+aplica un giro de $90^{\circ}$ alrededor de uno de sus vértices. Antes de
+medir nada, formula una conjetura sobre qué cambia y qué se conserva.
+Después, comprueba arrastrando un vértice del triángulo original y
+observando qué pasa con la figura girada.*
+
+**Conjetura**: como un giro es una isometría, los lados y los ángulos del
+triángulo girado deberían medir exactamente lo mismo que los del
+original; solo debería cambiar su orientación en el plano (hacia dónde
+"mira").
+
+**Comprobación**: al arrastrar un vértice del triángulo original, el
+triángulo girado se deforma exactamente igual y en el mismo instante
+(porque está definido a partir del original), y las medidas de lados y
+ángulos —mostradas por el programa— coinciden siempre entre las dos
+figuras, para cualquier forma que tome el triángulo. La conjetura queda
+confirmada: el giro conserva longitudes y ángulos, y solo cambia la
+posición.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que un giro o una simetría "deforman un poco" la figura, o
+confundir simetría con giro. En una simetría axial, además de cambiar de
+posición, la figura se invierte (como en un espejo): si el triángulo
+original tiene sus vértices en sentido horario, el simétrico los tiene en
+sentido antihorario. En un giro, en cambio, el sentido se mantiene.
+:::
+
+### Ejercicios
+
+1. ● Indica qué movimiento (traslación, giro o simetría) corresponde a
+   cada situación: a) las manecillas de un reloj se mueven de una hora a
+   otra; b) la imagen de un objeto en un espejo plano; c) un vagón de tren
+   que avanza en línea recta.
+2. ● ¿Qué dos magnitudes se conservan siempre en cualquiera de los tres
+   movimientos elementales?
+3. ●● Un triángulo tiene sus vértices etiquetados en sentido horario. Al
+   aplicarle una simetría axial, ¿en qué sentido quedan sus vértices?
+   ¿Y si en vez de una simetría se le aplica un giro?
+4. ●●● Con un programa de geometría dinámica (o a mano, con papel y
+   transparencia), construye un triángulo y su imagen tras un giro de
+   $180^{\circ}$ alrededor de su baricentro. Formula una conjetura sobre
+   la figura que forman el triángulo original y el girado juntos, y
+   compruébala.
+
+## Resumen visual
+
+**Criterios de semejanza de triángulos**: AA (dos ángulos iguales), LLL (tres lados proporcionales), LAL (dos lados proporcionales y ángulo comprendido igual).
+
+**Teorema de la altura**: $h^2=m\cdot n$. **Teorema del cateto**: $b^2=a\cdot m$, $c^2=a\cdot n$ (con $a$ la hipotenusa).
+
+**Método de las sombras**: dos triángulos objeto-sombra semejantes (comparten el ángulo de elevación del sol); se puede calcular la altura y, con la tangente, el propio ángulo.
+
+**Movimientos**: traslación, giro y simetría son isometrías: conservan longitudes y ángulos; solo cambia la posición (y, en la simetría, la orientación).
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Dos triángulos son semejantes si cumplen el criterio AA, LLL o LAL.
+2. Teorema de la altura: $h^2=m\cdot n$; teorema del cateto: $b^2=a\cdot m$ (y análogo para $c$).
+3. El método de las sombras mide alturas inaccesibles con triángulos semejantes, y la tangente del ángulo de elevación es la misma en ambos.
+4. Traslación, giro y simetría conservan longitudes y ángulos: solo cambia la posición.
+5. En una simetría, además, se invierte el sentido de la figura (horario ↔ antihorario); en un giro, no.
+:::
+
+## Autoevaluación
+
+1. Indica si dos triángulos con ángulos $55^{\circ}$, $65^{\circ}$ y $55^{\circ}$, $60^{\circ}$ son semejantes. Justifica calculando el tercer ángulo de cada uno.
+2. Un triángulo tiene lados $4$ cm, $5$ cm, $7$ cm. Otro triángulo semejante tiene el lado correspondiente al de $4$ cm midiendo $12$ cm. Calcula los otros dos lados.
+3. Dos triángulos tienen $\hat{A}=55^{\circ}$, $b=6$ cm, $c=10$ cm y $\hat{A'}=55^{\circ}$, $b'=9$ cm, $c'=15$ cm. ¿Son semejantes? ¿Qué criterio cumplen?
+4. Un triángulo tiene lados $5$ cm, $6$ cm, $10$ cm. ¿Es semejante a otro de lados $10$ cm, $11$ cm, $20$ cm? Comprueba los tres cocientes.
+5. En un triángulo rectángulo, la altura sobre la hipotenusa mide $6$ cm y uno de los segmentos en que la divide mide $4$ cm. Calcula el otro segmento y la hipotenusa.
+6. En un triángulo rectángulo de catetos $6$ cm y $8$ cm (hipotenusa $10$ cm), calcula la proyección del cateto de $6$ cm sobre la hipotenusa con el teorema del cateto.
+7. **Verdadero o falso, justificando:** «El teorema de la altura y el teorema del cateto son consecuencia de que la altura sobre la hipotenusa divide un triángulo rectángulo en dos triángulos semejantes al original».
+8. Una farola de $5$ m de altura proyecta una sombra de $4$ m. En el mismo instante, un árbol proyecta una sombra de $12$ m. Calcula la altura del árbol.
+9. Calcula el ángulo de elevación del sol del ejercicio anterior.
+10. Explica con tus palabras por qué, para calcular una altura con el método de las sombras, necesitas medir **dos** sombras (la del objeto de altura conocida y la del objeto de altura desconocida) y no basta con medir solo una.
+11. Nombra los tres movimientos elementales del plano y di qué tienen en común los tres.
+12. **Verdadero o falso, justificando:** «Una simetría axial conserva las longitudes y los ángulos, igual que un giro o una traslación».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Triángulo 1: $55^{\circ}$, $65^{\circ}$, tercer ángulo $=180^{\circ}-55^{\circ}-65^{\circ}=60^{\circ}$. Triángulo 2: $55^{\circ}$, $60^{\circ}$, tercer ángulo $=180^{\circ}-55^{\circ}-60^{\circ}=65^{\circ}$. Los dos triángulos tienen los mismos tres ángulos ($55^{\circ}$, $60^{\circ}$, $65^{\circ}$), así que **son semejantes** (criterio AA).
+
+2. $k=12/4=3$. Los otros lados miden $5\cdot3=15$ cm y $7\cdot3=21$ cm.
+
+3. $b'/b=9/6=1{,}5$ y $c'/c=15/10=1{,}5$: mismo cociente, y el ángulo comprendido ($55^{\circ}$) es igual. **Son semejantes**, por el criterio LAL, con razón $k=1{,}5$.
+
+4. $10/5=2$, $11/6\approx1{,}83$, $20/10=2$. Como los tres cocientes no son iguales, **no son semejantes**.
+
+5. $h^2=m\cdot n \Rightarrow 36=4\cdot n \Rightarrow n=9$ cm. Hipotenusa $=4+9=13$ cm.
+
+6. $b^2=a\cdot m \Rightarrow 6^2=10\cdot m \Rightarrow 36=10m \Rightarrow m=3{,}6$ cm.
+
+7. **Verdadero.** Al trazar la altura sobre la hipotenusa, los dos triángulos que se forman comparten un ángulo con el triángulo original (y el ángulo recto), así que son semejantes a él; de esa semejanza (lados proporcionales) se deducen directamente las fórmulas de ambos teoremas.
+
+8. $h_{\text{árbol}}/12=5/4 \Rightarrow h_{\text{árbol}}=12\cdot5/4=15$ m.
+
+9. $\tan\theta=5/4=1{,}25 \Rightarrow \theta=\arctan(1{,}25)\approx51{,}3^{\circ}$.
+
+10. Porque la altura desconocida se calcula a partir de una proporción entre dos triángulos semejantes: la sombra y la altura del objeto conocido forman uno de los triángulos, y la sombra del objeto desconocido, el otro. Sin la sombra (y la altura) del objeto conocido no hay ninguna proporción con la que calcular la altura desconocida a partir de su sombra; y las dos sombras deben medirse en el mismo instante porque el ángulo de elevación del sol —el ángulo que comparten ambos triángulos y que hace que sean semejantes— cambia continuamente a lo largo del día.
+
+11. Traslación, giro y simetría. Los tres son isometrías: conservan las longitudes y los ángulos de la figura original.
+
+12. **Verdadero.** Las tres son isometrías. La simetría, además, invierte el sentido de la figura (algo que ni el giro ni la traslación hacen), pero eso no afecta a que las longitudes y los ángulos se conserven igual que en los otros dos movimientos.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar los criterios de semejanza de triángulos | | | |
+| Aplicar el teorema de la altura y del cateto | | | |
+| Medir alturas inaccesibles con semejanza y trigonometría | | | |
+| Investigar qué se conserva en un movimiento con geometría dinámica | | | |
+:::
+
+## Para ampliar
+
+- **Semejanza de triángulos — Proyecto Descartes (RED Descartes)** — Escenas interactivas para comprobar los criterios de semejanza y el teorema de la altura. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra: Teorema de la altura y del cateto** — Applets manipulables para visualizar la semejanza de los tres triángulos. <https://www.geogebra.org/m/teorema-altura-cateto>

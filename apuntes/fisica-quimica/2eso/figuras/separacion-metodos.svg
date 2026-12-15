@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Tres montajes de separación de mezclas</title>
+  <desc id="desc">Filtración: un embudo con papel de filtro retiene la arena mientras el agua pasa y se recoge en un vaso debajo; sirve cuando el sólido no se disuelve. Decantación: un embudo de decantación con aceite arriba y agua abajo, separados por una frontera nítida, y una llave en la parte inferior por la que sale primero el agua; sirve cuando dos líquidos no se mezclan y tienen distinta densidad. Destilación: un matraz que se calienta, un tubo refrigerante inclinado por el que sube el vapor y un recipiente donde se recoge el líquido condensado; sirve cuando los dos líquidos hierven a temperaturas distintas.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="goteo" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d7ea6"/>
+  </marker>
+  <text x="360" y="28" class="tt" text-anchor="middle">Cada método aprovecha una diferencia distinta</text>
+  <text x="140" y="62" class="et" text-anchor="middle">Filtración</text>
+  <text x="140" y="80" class="pq" text-anchor="middle">el sólido no se disuelve</text>
+  <path d="M 102 96 L 178 96 L 140 152 Z" fill="#fdf6e3" stroke="#52606d" stroke-width="1.8"/>
+  <circle cx="114" cy="106" r="3.2" fill="#7b8794"/>
+  <circle cx="126" cy="106" r="3.2" fill="#7b8794"/>
+  <circle cx="138" cy="106" r="3.2" fill="#7b8794"/>
+  <circle cx="150" cy="106" r="3.2" fill="#7b8794"/>
+  <circle cx="162" cy="106" r="3.2" fill="#7b8794"/>
+  <circle cx="114" cy="117" r="3.2" fill="#7b8794"/>
+  <circle cx="126" cy="117" r="3.2" fill="#7b8794"/>
+  <circle cx="138" cy="117" r="3.2" fill="#7b8794"/>
+  <circle cx="150" cy="117" r="3.2" fill="#7b8794"/>
+  <line x1="140" y1="152" x2="140" y2="196" stroke="#3d7ea6" stroke-width="2" marker-end="url(#goteo)"/>
+  <path d="M 106 202 L 174 202 L 166 260 L 114 260 Z" fill="#cfe4f0" stroke="#52606d" stroke-width="1.8"/>
+  <text x="140" y="288" class="pq" text-anchor="middle">la arena queda arriba</text>
+  <text x="370" y="62" class="et" text-anchor="middle">Decantación</text>
+  <text x="370" y="80" class="pq" text-anchor="middle">no se mezclan · distinta densidad</text>
+  <path d="M 334 96 L 406 96 L 406 168 L 374 214 L 366 214 L 334 168 Z" fill="#f2e2c4" stroke="#52606d" stroke-width="1.8"/>
+  <path d="M 334 140 L 406 140 L 406 168 L 374 214 L 366 214 L 334 168 Z" fill="#cfe4f0" stroke="none"/>
+  <line x1="334" y1="140" x2="406" y2="140" stroke="#52606d" stroke-width="1.6"/>
+  <text x="370" y="124" class="pq" text-anchor="middle">aceite</text>
+  <text x="370" y="164" class="pq" text-anchor="middle">agua</text>
+  <rect x="364" y="214" width="12" height="16" fill="#52606d"/>
+  <line x1="370" y1="230" x2="370" y2="252" stroke="#3d7ea6" stroke-width="2" marker-end="url(#goteo)"/>
+  <text x="370" y="288" class="pq" text-anchor="middle">se abre la llave: sale el agua</text>
+  <text x="600" y="62" class="et" text-anchor="middle">Destilación</text>
+  <text x="600" y="80" class="pq" text-anchor="middle">distinta T de ebullición</text>
+  <path d="M 540 130 a 26 26 0 1 0 52 0 L 572 100 L 560 100 Z" fill="#cfe4f0" stroke="#52606d" stroke-width="1.8"/>
+  <path d="M 554 176 q -5 -12 0 -18 q 5 8 0 18 z" fill="#c0563a" fill-opacity="0.85"/>
+  <path d="M 566 176 q -5 -12 0 -18 q 5 8 0 18 z" fill="#c0563a" fill-opacity="0.85"/>
+  <path d="M 578 176 q -5 -12 0 -18 q 5 8 0 18 z" fill="#c0563a" fill-opacity="0.85"/>
+  <line x1="544" y1="178" x2="588" y2="178" stroke="#52606d" stroke-width="2.4"/>
+  <text x="566" y="198" class="pq" text-anchor="middle">calor</text>
+  <path d="M 572 104 L 652 148" fill="none" stroke="#52606d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 572 104 L 652 148" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="652" y1="150" x2="652" y2="192" stroke="#3d7ea6" stroke-width="2" marker-end="url(#goteo)"/>
+  <path d="M 634 198 L 670 198 L 666 244 L 638 244 Z" fill="#cfe4f0" stroke="#52606d" stroke-width="1.8"/>
+  <text x="600" y="288" class="pq" text-anchor="middle">hierve antes el de menor T</text>
+</svg>

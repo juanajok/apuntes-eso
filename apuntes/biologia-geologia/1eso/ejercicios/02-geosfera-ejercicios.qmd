@@ -1,0 +1,66 @@
+---
+title: "Cuaderno de ejercicios — La geosfera: la Tierra por dentro"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/02-geosfera.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/02-geosfera-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`02-geosfera-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. La geosfera y las otras esferas
+
+1. ● ¿Cómo se llama la esfera que agrupa el conjunto de los seres vivos del planeta?
+2. ● ¿En qué tema del curso se estudiará la atmósfera?
+3. ●● Una persona bucea en el mar con una botella de aire comprimido. ¿En qué esfera o esferas se encuentra a la vez? Razónalo.
+4. ●● ¿Qué diferencia de tamaño hay entre la geosfera y las otras tres esferas del planeta?
+5. ●●● Si la geosfera es, con diferencia, la esfera más grande del planeta, ¿por qué en las clases de ciencias se dedica tanto tiempo a la biosfera, que es mucho más pequeña?
+
+## 2. Tres capas: corteza, manto y núcleo
+
+6. ● Ordena estas capas de más profunda a menos profunda: corteza, núcleo interno, manto, núcleo externo.
+7. ● ¿Cuál de las cuatro capas de la geosfera es líquida?
+8. ●● ¿En qué capa te encontrarías a 100 km de profundidad? ¿Y a 3 500 km?
+9. ●● Explica por qué no es correcto decir que el manto es "un mar de roca líquida", a pesar de que fluye lentamente.
+10. ●●● El núcleo interno y el núcleo externo están hechos, en su mayor parte, del mismo material y el interno soporta más presión y más temperatura. Aun así, uno es sólido y el otro es líquido. Explica a qué se debe.
+11. ●● Un equipo de perforación anuncia que ha alcanzado los 15 km de profundidad. ¿Ha llegado a atravesar la corteza? Justifica tu respuesta con los datos de la tabla del apunte.
+
+## 3. La corteza no es igual en todas partes
+
+12. ● ¿Qué roca predomina en la corteza continental?
+13. ● ¿Cuál de las dos cortezas es más antigua, la continental o la oceánica?
+14. ●● ¿Por qué se dice que el fondo oceánico se está "fabricando y destruyendo" continuamente, mientras que los continentes se conservan durante muchísimo más tiempo?
+15. ●● Bajo una llanura la corteza mide unos 35 km, y bajo una cordillera cercana mide 60 km. ¿A qué se debe esa diferencia de espesor?
+16. ●●● Si la corteza oceánica es más densa que la continental, ¿qué relación tiene ese dato con que los fondos marinos estén más bajos que los continentes?
+17. ● ¿Cuál de las dos cortezas es más fina, la continental o la oceánica?
+
+## 4. Cómo se sabe todo esto
+
+18. ● ¿Cuál es la prueba principal para conocer el interior de la Tierra sin haber bajado hasta allí?
+19. ●● Una estación sísmica en Australia no registra cierto tipo de ondas procedentes de un terremoto ocurrido en Islandia. ¿Qué se puede deducir de esa ausencia?
+20. ●● ¿Por qué la densidad media de todo el planeta es una pista de que en el interior debe de haber materiales metálicos?
+21. ●● ¿Qué relación hay entre el campo magnético terrestre y el estado del núcleo externo?
+22. ●●● ¿Qué papel han jugado los meteoritos para averiguar de qué está hecho el interior de la Tierra?
+23. ● ¿Quién dedujo la existencia del núcleo interno sólido, y a partir de qué tipo de datos?
+
+## Reto final
+
+24. ●● Un yacimiento hipotético de diamantes se formaría a 150 km bajo la superficie. Indica en qué capa se encontraría y explica por qué, a esa profundidad, da igual que esté bajo un océano o bajo un continente.
+25. ●●● Tras un terremoto, ciertas ondas no se registran en el punto opuesto del planeta, lo que confirma la existencia de una capa líquida en el interior. Explica, con lo visto en el apartado 3, por qué esa capa líquida no puede ser la corteza oceánica.
+26. ●● Resume en una lista ordenada las cuatro capas de la geosfera, indicando de cada una su profundidad aproximada y su estado.
+27. ● Verdadero o falso, justificando: "la corteza es la capa más importante de la geosfera porque es la única que se ha podido estudiar de forma directa".

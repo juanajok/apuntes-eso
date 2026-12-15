@@ -1,0 +1,80 @@
+---
+title: "Solucionario — La energía interna: volcanes y terremotos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/02-energia-interna-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El motor: la energía interna
+
+1. La fuente principal es la **desintegración radiactiva** de ciertos elementos del interior del planeta, que sigue generando calor en la actualidad (el calor residual de la formación de la Tierra es la otra fuente, pero menor).
+
+2. La energía **interna**, porque el calor procedente del interior es capaz de levantar montañas y crear relieve nuevo, frente a la externa, que lo desgasta.
+
+3. El calor hace que el material caliente del manto ascienda, se enfríe cerca de la superficie, se vuelva más denso y vuelva a descender, formando un ciclo continuo, igual que ocurre con el agua de un cazo puesto al fuego: lo que está junto al fondo se calienta, sube, y al enfriarse arriba vuelve a bajar.
+
+4. Porque, aunque el manto está formado por roca sólida, a lo largo de escalas de millones de años esa roca se comporta como si fluyera muy lentamente, deformándose sin llegar a fundirse del todo.
+
+5. Sin energía interna, dejarían de formarse montañas, volcanes y terremotos nuevos, pero la energía externa (Sol y gravedad) seguiría desgastando el relieve existente mediante erosión y transporte. Con el tiempo, sin nada que lo renueve, la superficie tendería a aplanarse.
+
+6. La **litosfera** es la capa rígida más externa, formada por la corteza y la parte más alta y fría del manto, y es la que se divide en placas. La **astenosfera** está justo debajo, dentro del manto, y aunque sigue siendo sólida, se deforma con mucha más facilidad, lo que permite que las placas se desplacen sobre ella.
+
+## Soluciones — 2. La tectónica de placas
+
+7. Se llama borde **divergente**.
+
+8. Se mueven a una velocidad de unos pocos centímetros al año, un orden de magnitud parecido al crecimiento de las uñas.
+
+9. Se hunde la placa **oceánica**, porque es más densa que la continental; en un choque, la más densa siempre queda por debajo.
+
+10. Porque ninguna de las dos placas continentales es lo bastante densa como para hundirse con facilidad bajo la otra, así que el material se acumula y se arruga hacia arriba, levantando una cadena montañosa en vez de producirse subducción.
+
+11. Dos cualesquiera: el encaje de las costas a ambos lados del océano Atlántico; la existencia de fósiles iguales en continentes hoy separados por el mar; y la coincidencia entre los mapas de terremotos, de volcanes y de bordes de placa, que señalan la misma línea.
+
+12. El error es doble: lo que se mueve no son solo los continentes, sino placas completas de litosfera que incluyen también fondo oceánico; y debajo no hay un mar de magma, sino la astenosfera, que es roca sólida capaz de deformarse muy lentamente, no líquida.
+
+## Soluciones — 3. Los volcanes
+
+13. Cámara magmática, chimenea, cráter y cono.
+
+14. Son fragmentos sólidos expulsados por el volcán, de tamaños muy variados: desde ceniza muy fina hasta bloques grandes llamados bombas volcánicas.
+
+15. Se esperaría una erupción **explosiva**. Un magma con mucha sílice y menos temperatura es más viscoso, lo que impide que los gases escapen con facilidad; al acumularse la presión, el volcán termina explotando en vez de derramar lava tranquilamente.
+
+16. Porque los gases atrapados no pueden salir a medida que se generan, así que la presión en el interior va aumentando hasta que supera la resistencia de la roca y el volcán revienta, de forma parecida a una botella de bebida con gas agitada con el tapón puesto.
+
+17. El volcán A tiene un magma **fluido** (basáltico), pobre en sílice, que deja escapar los gases con facilidad: su erupción es efusiva y el peligro principal es el avance lento de la lava, que da tiempo a evacuar. El volcán B tiene un magma **viscoso** (ácido), que atrapa los gases: su erupción es explosiva y mucho más repentina, por lo que ofrece menos margen para escapar.
+
+18. Porque el tipo de magma depende del contexto geológico en el que se forma: en unos bordes de placa el magma procede de materiales que funden con poca sílice, dando lugar a magmas fluidos, mientras que en otros —por ejemplo, donde interviene material fundido de la propia corteza continental— el magma resulta más rico en sílice y por tanto más viscoso.
+
+## Soluciones — 4. Los terremotos
+
+19. El **hipocentro** (o foco) es el punto en el interior de la Tierra donde se origina y libera la energía del terremoto; el **epicentro** es el punto de la superficie situado justo encima del hipocentro.
+
+20. La magnitud se mide con la escala de **Richter** (u otras escalas de magnitud); la intensidad se mide con la escala de **Mercalli**, que usa números romanos de I a XII.
+
+21. Dos puntos de magnitud suponen que la energía se multiplica aproximadamente por $32 \times 32 \approx 1\,000$; de magnitud 4 a magnitud 6 hay exactamente esa diferencia de dos puntos, así que libera unas 1000 veces más energía.
+
+22. Podría deberse a que el tipo de terreno sea distinto (unos suelos amplifican más las vibraciones que otros) o a que los edificios de una localidad estén construidos con normativa sismorresistente y los de la otra no.
+
+23. Porque la magnitud mide la energía liberada en el foco, que es un único valor para todo el terremoto, mientras que la intensidad mide los efectos y daños observados en cada lugar, que dependen de la distancia al epicentro, el terreno y las construcciones, y por tanto varían de un sitio a otro.
+
+24. Porque la intensidad aporta información práctica que la magnitud no da por sí sola: permite saber en qué zonas concretas los daños han sido mayores, algo esencial para organizar la ayuda y las reparaciones, aunque ya se conozca con precisión cuánta energía se liberó.
+
+## Soluciones — 5. El riesgo no es solo el fenómeno
+
+25. Peligrosidad, exposición y vulnerabilidad.
+
+26. La **peligrosidad**, porque depende de fenómenos naturales que no se pueden evitar.
+
+27. No es posible anticipar un seísmo señalando un día y una hora concretos, porque la tensión acumulada durante años se libera de repente y no existe ningún indicio previo fiable de que vaya a ocurrir. Las erupciones volcánicas, en cambio, sí suelen mostrar avisos con antelación —enjambres de sismos de poca intensidad, hinchazón o cambios de forma en el terreno, variaciones en la composición de los gases expulsados—, lo que da margen de días o semanas para reaccionar.
+
+28. Porque el mismo fenómeno natural (la peligrosidad) es igual en ambas, pero la vulnerabilidad es muy distinta: los edificios sismorresistentes de Puerto Alto resisten mejor las sacudidas y su población entrenada sabe cómo actuar, mientras que en Bajamar la falta de normativa y de preparación convierte el mismo terremoto en una catástrofe mucho mayor.
+
+29. Porque aunque se reduzca la vulnerabilidad construyendo muy bien el edificio, la exposición sigue siendo máxima: se coloca un bien de mucho valor (un hospital, con pacientes que no pueden evacuar con facilidad) justo en el punto de mayor peligrosidad posible. El riesgo es el producto de los tres factores, y tenerlos todos altos a la vez multiplica las consecuencias.
+
+30. Reduce la **vulnerabilidad**, porque entrena a las personas para reaccionar mejor y más rápido ante el fenómeno, lo que disminuye los daños si ocurre. No reduce la peligrosidad, porque no cambia la probabilidad de que el terremoto ocurra, ni la exposición, porque no cambia cuánta gente ni cuántos bienes hay en la zona.

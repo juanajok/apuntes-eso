@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Proporcionalidad, porcentajes y educación financiera"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/03-proporcionalidad-porcentajes-financiera.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/03-proporcionalidad-porcentajes-financiera-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar y analizar detenidamente enunciados de problemas matemáticos de diversa índole organizando los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema, su aplicación en situaciones de la vida cotidiana, y su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`03-proporcionalidad-porcentajes-financiera-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Repartos proporcionales
+
+1. ● Reparte 900 € en partes proporcionales a 1, 2 y 6.
+2. ● Reparte 480 € entre dos hermanos en proporción 5 : 7.
+3. ● Reparte 800 kg de café entre dos productores en proporción 3 : 5.
+4. ●● Cuatro primos heredan 60 000 € repartidos en proporción a sus edades: 12, 18, 20 y 30 años. Calcula cuánto recibe cada uno.
+5. ●● Una comunidad de vecinos reparte una derrama de 1 050 € entre tres portales según su número de viviendas: 6, 7 y 8. Calcula cuánto paga cada portal.
+6. ●● Reparte 936 kg de trigo entre tres almacenes en proporción 4 : 5 : 9.
+7. ●● Reparte 720 € entre tres primos en proporción a los años que llevan de socios: 3, 4 y 5.
+8. ●●● Un concurso de repostería reparte 900 € entre tres finalistas dando más premio a quien menos tardó: los tiempos fueron 3, 4 y 6 minutos, y el reparto se hace en proporción inversa a esos tiempos. Para resolverlo, calcula antes los inversos de esos tres números y redúcelos a común denominador.
+
+## 2. El porcentaje equivalente a una cadena de variaciones
+
+9. ● Obtén el índice de variación asociado a una subida de precio del 25 %.
+10. ● Obtén el índice de variación asociado a una bajada de precio del 12 %.
+11. ●● Un precio sube un 40 % y después baja un 40 %. Exprésalo como una única variación porcentual, indicando si el resultado queda por encima o por debajo del precio original.
+12. ●● Un artículo se rebaja un 15 % dos veces seguidas. ¿A qué descuento único equivale aplicar esas dos rebajas una tras otra?
+13. ●● Un abono de transporte sube un 8 % y, dos meses después, sube otro 5 % adicional sobre el nuevo precio. Determina en qué porcentaje único ha subido el precio final tras esas dos subidas.
+14. ●●● Un ahorro se revaloriza un 6 % cada año durante 4 años. Halla en qué porcentaje ha crecido en total al cabo de esos 4 años, con una cifra decimal de precisión.
+15. ●●● Un sueldo baja un 35 % durante una crisis y, cuando la empresa se recupera, sube un 35 % sobre el nuevo valor. ¿Recupera el trabajador su sueldo original? Justifícalo con el índice total.
+
+## 3. Educación financiera: interés simple y decisiones de consumo
+
+16. ● Calcula el interés simple de 1 200 € al 3 % anual durante 5 años.
+17. ● ¿Cuánto dinero tendrás en total si depositas 750 € al 4 % anual durante 2 años?
+18. ●● Calcula el interés simple de 950 € al 2,5 % anual durante 3 años, y halla el capital final.
+19. ●● Una tienda financia una compra de 450 € en 9 meses con un recargo total del 6 %. ¿Cuánto se paga en total? Si el recargo se divide en cuotas mensuales de igual importe, calcula el valor de cada una.
+20. ●● Depositar 500 € al 3 % anual simple durante 6 años no es lo mismo que guardarlo sin más: calcula cuánto se gana de más al cabo de esos 6 años respecto a no invertirlo.
+21. ●●● Un banco ofrece un interés del 4 % anual simple, y ese año la inflación es del 2 %. Determina, comparando ambos porcentajes, si el capital depositado termina teniendo más, menos o el mismo poder adquisitivo.
+22. ●●● Compara dos ofertas para depositar 2 000 €: la primera da un 3 % de interés simple durante 2 años; la segunda entrega directamente 130 € fijos al cabo de esos 2 años. ¿Cuál conviene más?
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 1 y 2: reparte 1 000 € en partes proporcionales a 2, 3 y 5; después calcula qué porcentaje de variación supondría, sobre la parte menor obtenida, subirla primero un 20 % y bajarla después un 20 %.
+24. ●●● Une lo aprendido en los apartados 2 y 3: un capital de 2 000 € sube un 15 % un año y baja un 15 % al año siguiente por efecto del mercado. Calcula cuánto queda tras esas dos variaciones y compáralo con el interés simple que habría generado ese mismo capital al 3 % anual simple durante esos 2 años.
+25. ●●● Une lo aprendido en los apartados 1 y 3: reparte un capital de 1 800 € entre tres inversores en proporción 2 : 3 : 4, y calcula el interés simple que generaría la parte del inversor mayoritario al 5 % anual durante 3 años.

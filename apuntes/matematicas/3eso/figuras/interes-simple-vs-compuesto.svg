@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Interés simple frente a interés compuesto: 1 000 € al 5 % anual</title>
+  <desc id="desc">Una gráfica con los años en el eje horizontal, del 0 al 5, y el capital en euros en el eje vertical, de 1000 a 1300. Dos líneas parten del mismo punto, 1000 euros en el año 0. La línea del interés simple, en azul y discontinua, es una recta que sube siempre la misma cantidad cada año: 1000, 1050, 1100, 1150, 1200 y 1250 euros. La línea del interés compuesto, en naranja, empieza igual pero se va curvando hacia arriba cada vez más deprisa: 1000, 1050, 1102 con 5, 1157 con 63, 1215 con 51 y 1276 con 28 euros. En el año 1 ambas líneas coinciden exactamente en 1050 euros; a partir de ahí la naranja se separa cada vez más por encima de la azul, mostrando que el interés compuesto termina superando claramente al simple.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejeic" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Capital de 1 000 € al 5 % anual, durante 5 años</text>
+  <line x1="100" y1="350" x2="640" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="303.3" x2="640" y2="303.3" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="256.7" x2="640" y2="256.7" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="210" x2="640" y2="210" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="163.3" x2="640" y2="163.3" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="116.7" x2="640" y2="116.7" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="70" x2="640" y2="70" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="100" y1="70" x2="100" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="208" y1="70" x2="208" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="316" y1="70" x2="316" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="424" y1="70" x2="424" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="532" y1="70" x2="532" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="640" y1="70" x2="640" y2="350" stroke="#e4e7eb" stroke-width="1"/>
+  <line x1="90" y1="350" x2="662" y2="350" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejeic)"/>
+  <line x1="100" y1="360" x2="100" y2="52" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejeic)"/>
+  <text x="670" y="355" class="et" text-anchor="start">Años</text>
+  <text x="30" y="205" class="et" text-anchor="middle" transform="rotate(-90 30 205)">Capital (€)</text>
+  <text x="100" y="372" class="num" text-anchor="middle">0</text>
+  <text x="208" y="372" class="num" text-anchor="middle">1</text>
+  <text x="316" y="372" class="num" text-anchor="middle">2</text>
+  <text x="424" y="372" class="num" text-anchor="middle">3</text>
+  <text x="532" y="372" class="num" text-anchor="middle">4</text>
+  <text x="640" y="372" class="num" text-anchor="middle">5</text>
+  <text x="90" y="354" class="num" text-anchor="end">1000</text>
+  <text x="90" y="260.7" class="num" text-anchor="end">1100</text>
+  <text x="90" y="167.3" class="num" text-anchor="end">1200</text>
+  <text x="90" y="74" class="num" text-anchor="end">1300</text>
+  <polyline points="100,350 208,303.3 316,256.7 424,210 532,163.3 640,116.7" fill="none" stroke="#3d7ea6" stroke-width="2.6" stroke-dasharray="7 4"/>
+  <circle cx="100" cy="350" r="4" fill="#3d7ea6"/>
+  <circle cx="208" cy="303.3" r="4" fill="#3d7ea6"/>
+  <circle cx="316" cy="256.7" r="4" fill="#3d7ea6"/>
+  <circle cx="424" cy="210" r="4" fill="#3d7ea6"/>
+  <circle cx="532" cy="163.3" r="4" fill="#3d7ea6"/>
+  <circle cx="640" cy="116.7" r="4" fill="#3d7ea6"/>
+  <text x="646" y="120" class="pq" text-anchor="start" fill="#3d7ea6">1 250 €</text>
+  <polyline points="100,350 208,303.3 316,254.3 424,202.9 532,148.9 640,92.1" fill="none" stroke="#c0563a" stroke-width="2.6"/>
+  <circle cx="100" cy="350" r="4" fill="#c0563a"/>
+  <circle cx="208" cy="303.3" r="4" fill="#c0563a"/>
+  <circle cx="316" cy="254.3" r="4" fill="#c0563a"/>
+  <circle cx="424" cy="202.9" r="4" fill="#c0563a"/>
+  <circle cx="532" cy="148.9" r="4" fill="#c0563a"/>
+  <circle cx="640" cy="92.1" r="4" fill="#c0563a"/>
+  <text x="646" y="90" class="pq" text-anchor="start" fill="#c0563a">1 276,28 €</text>
+  <circle cx="208" cy="303.3" r="7" fill="none" stroke="#7b8794" stroke-width="1.4"/>
+  <text x="220" y="330" class="pq" text-anchor="start">Coinciden en el año 1</text>
+  <rect x="470" y="185" width="170" height="60" rx="6" class="caja"/>
+  <line x1="482" y1="204" x2="512" y2="204" stroke="#3d7ea6" stroke-width="2.6" stroke-dasharray="7 4"/>
+  <text x="518" y="208" class="pq" text-anchor="start">Interés simple (recta)</text>
+  <line x1="482" y1="228" x2="512" y2="228" stroke="#c0563a" stroke-width="2.6"/>
+  <text x="518" y="232" class="pq" text-anchor="start">Interés compuesto (se acelera)</text>
+</svg>

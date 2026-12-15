@@ -1,0 +1,299 @@
+---
+title: "Poliedros, la esfera y el teorema de Euler"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 10
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Cuerpos geométricos: identificación y clasificación de poliedros
+  regulares. Relación de Euler entre caras, vértices y aristas de un
+  poliedro convexo. La esfera: secciones planas y aplicación a las
+  coordenadas geográficas del globo terráqueo.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+    donde: "Apartados 1 y 3: organizar en una tabla el número de caras, vértices y aristas de cada poliedro regular, y distinguir visualmente un poliedro convexo de uno cóncavo."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+    donde: "Apartado 2: el teorema de Euler se comprueba con varios poliedros convexos antes de aceptarlo como una regla general."
+  - codigo: "6.1"
+    texto: "Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación: inferir, medir, comunicar, clasificar y predecir."
+    donde: "Apartado 4: los meridianos y paralelos del globo terráqueo son un ejemplo real de secciones planas de una esfera."
+objetivos:
+  - "Identificar los cinco poliedros regulares y contar sus caras, vértices y aristas"
+  - "Aplicar el teorema de Euler para poliedros convexos y usarlo para calcular un elemento desconocido"
+  - "Distinguir un poliedro convexo de uno no convexo"
+  - "Reconocer los círculos máximos y menores de una esfera y aplicarlos a las coordenadas geográficas del globo terráqueo"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/10 geometria del espacio 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de poliedros regulares, teorema de Euler y globo terráqueo en 3º de ESO. Se comprobó que gran parte de ese capítulo (áreas y volúmenes de prismas, pirámides, cilindros, conos y esferas) ya se cubrió en 2º de ESO (tema 9), por lo que este apunte se centra en el contenido genuinamente nuevo: poliedros regulares, el teorema de Euler, la clasificación en convexos y no convexos, y las secciones planas de la esfera aplicadas al globo terráqueo. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Identificar los cinco poliedros regulares y contar sus caras, vértices y aristas"
+    actividades: "Apartado 1 (Poliedros regulares), tabla y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Aplicar el teorema de Euler para poliedros convexos y usarlo para calcular un elemento desconocido"
+    actividades: "Apartado 2 (El teorema de Euler), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Distinguir un poliedro convexo de uno no convexo"
+    actividades: "Apartado 3 (Poliedros convexos y no convexos), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Reconocer los círculos máximos y menores de una esfera y aplicarlos a las coordenadas geográficas del globo terráqueo"
+    actividades: "Apartado 4 (La esfera y el globo terráqueo), ejemplo resuelto y ejercicios"
+    criterio: "6.1"
+dua:
+  representacion: "La información va por más de un canal: texto, una tabla de los cinco poliedros regulares y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 4 conecta con la razón coseno del tema anterior para calcular el radio de un paralelo, reforzando la trigonometría en un contexto completamente distinto: la geografía."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Geometría |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Elementos de un poliedro: cara, arista, vértice; áreas y volúmenes de prismas, pirámides, cilindros, conos y esfera (tema 9, 2º ESO); razones trigonométricas (tema 9, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** los cinco poliedros regulares.
+2. **Aplicar** el teorema de Euler.
+3. **Distinguir** un poliedro convexo de uno no convexo.
+4. **Reconocer** los círculos máximos y menores de una esfera.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 9 (2º ESO): nombra los elementos de un poliedro (las tres partes que lo forman).
+2. Del tema 9 (2º ESO): ¿cuántas caras tiene un cubo?
+3. Del tema 9 (3º ESO): calcula $\cos60°$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. **Caras**, **aristas** y **vértices**.
+2. **6** caras.
+3. $\cos60°=0{,}5$.
+
+Este tema no vuelve a explicar qué es un poliedro ni sus fórmulas de área y
+volumen: da un paso más y estudia qué poliedros son "perfectos" y qué
+relación numérica cumplen siempre.
+:::
+
+## Cinco formas y ninguna más
+
+Desde la Antigua Grecia se sabe que solo existen **cinco** poliedros cuyas
+caras son todas polígonos regulares iguales y en los que, además, en cada
+vértice concurre el mismo número de caras: el tetraedro, el cubo, el
+octaedro, el dodecaedro y el icosaedro. Ni uno más. ¿Por qué justo cinco, y
+no seis o cien? Este tema empieza por ahí.
+
+## 1. Poliedros regulares
+
+Un **poliedro regular** cumple dos condiciones: todas sus caras son
+polígonos regulares iguales entre sí, y en cada vértice concurre el mismo
+número de caras. Solo hay cinco, llamados también **sólidos platónicos**:
+
+| Poliedro | Forma de cada cara | Caras (C) | Vértices (V) | Aristas (A) |
+|---|---|---|---|---|
+| Tetraedro | Triángulo | 4 | 4 | 6 |
+| Cubo (hexaedro) | Cuadrado | 6 | 8 | 12 |
+| Octaedro | Triángulo | 8 | 6 | 12 |
+| Dodecaedro | Pentágono | 12 | 20 | 30 |
+| Icosaedro | Triángulo | 20 | 12 | 30 |
+
+::: {.callout-note title="Vocabulario"}
+- **Poliedro regular**: caras iguales y regulares, mismo número de caras en cada vértice.
+- **Sólido platónico**: sinónimo de poliedro regular, en honor a Platón.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántas caras tiene un octaedro? ¿Qué polígono forma cada cara?
+2. ● ¿Qué poliedro regular tiene 12 caras pentagonales?
+3. ●● ¿Cuántas aristas y cuántos vértices tiene un icosaedro?
+4. ●●● El ángulo interior de un hexágono regular mide 120°. Explica por qué no puede existir un poliedro regular con caras hexagonales, sabiendo que en cada vértice deben concurrir al menos 3 caras cuyos ángulos sumen menos de 360°.
+
+## 2. El teorema de Euler
+
+Para cualquier poliedro **convexo**, el número de caras (C), vértices (V) y
+aristas (A) cumple siempre:
+
+$$V - A + C = 2$$
+
+### Ejemplo resuelto
+
+*Comprueba el teorema de Euler en el tetraedro y en el cubo. Comprueba
+también que se cumple en un prisma pentagonal, que no es un poliedro
+regular pero sí convexo (2 caras pentagonales y 5 rectangulares, 10
+vértices y 15 aristas).*
+
+$$\text{Tetraedro: } 4-6+4=2 \ ✓ \qquad\qquad \text{Cubo: } 8-12+6=2 \ ✓$$
+
+$$\text{Prisma pentagonal: } V=10,\ A=15,\ C=2+5=7 \qquad\qquad 10-15+7=2 \ ✓$$
+
+El teorema se cumple en los tres, aunque solo uno de ellos sea regular:
+funciona para cualquier poliedro convexo, no solo para los cinco
+platónicos.
+
+![Un prisma pentagonal, como el del ejemplo, con sus vértices, aristas y caras marcados para poder contarlos uno a uno.](figuras/poliedro-euler.svg){#fig-euler fig-alt="Un prisma pentagonal en perspectiva, formado por dos pentágonos (uno delante, con relleno azul, y otro detrás, con línea discontinua) unidos por cinco aristas laterales; una de las cinco caras rectangulares laterales se resalta en naranja. Se marcan con puntos los diez vértices del prisma, cinco en cada pentágono. En total tiene V=10 vértices, A=15 aristas (5+5+5) y C=7 caras (2 pentagonales y 5 rectangulares). A la derecha se comprueba el teorema de Euler con los valores sustituidos: 10 − 15 + 7 = 2."}
+
+::: {.callout-tip title="Recuerda"}
+Conociendo dos de los tres números, el teorema de Euler permite calcular
+el tercero sin tener que contar nada directamente sobre el poliedro:
+$A = V+C-2$.
+:::
+
+### Ejercicios
+
+1. ● Comprueba el teorema de Euler para el octaedro ($V=6$, $A=12$, $C=8$).
+2. ● Un poliedro convexo tiene 5 caras y 5 vértices. Calcula sus aristas.
+3. ●● Un poliedro convexo tiene 9 vértices y 16 aristas. Calcula sus caras.
+4. ●●● En un poliedro con todas las caras triangulares, cada cara aporta 3 aristas y cada arista es compartida por 2 caras, así que $3C=2A$. Comprueba esta relación en el icosaedro, sabiendo que tiene 20 caras y 30 aristas.
+
+### Ejemplo a medias
+
+*Un poliedro convexo tiene 6 caras y 12 aristas. Calcula sus vértices.*
+
+$$V = A - C + 2 = \underline{\phantom{12}} - \underline{\phantom{6}} + 2 = \underline{\phantom{8}}$$
+
+## 3. Poliedros convexos y no convexos
+
+Un poliedro es **convexo** cuando el segmento que une dos puntos
+cualesquiera de él queda siempre dentro del poliedro; ninguna de sus caras
+"entra hacia dentro". Los cinco poliedros regulares son siempre convexos,
+pero existen poliedros irregulares (por ejemplo, con forma de estrella)
+que no lo son. El teorema de Euler, tal como se ha enunciado en el
+apartado 2, solo garantiza $V-A+C=2$ para poliedros **convexos**.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aplicar el teorema de Euler a cualquier poliedro sin comprobar que es
+convexo. En un poliedro no convexo, o en uno con un agujero que lo
+atraviesa (como un marco de cuadro), el resultado de $V-A+C$ puede no ser
+2.
+:::
+
+### Ejercicios
+
+1. ● Explica con tus palabras qué significa que un poliedro sea convexo.
+2. ● ¿Es un cubo un poliedro convexo? ¿Y una pirámide? Justifica.
+3. ●● Imagina un poliedro con forma de estrella tridimensional, con puntas que entran y salen entre los picos. ¿Sería convexo? Razona tu respuesta.
+4. ●●● Un poliedro con forma de "marco de cuadro" (un prisma rectangular con un agujero rectangular atravesándolo) tiene $V=16$, $A=24$ y $C=16$. Calcula $V-A+C$ y comprueba que no da 2. ¿Qué tiene de especial este poliedro respecto a los convexos?
+
+## 4. La esfera y el globo terráqueo
+
+Al cortar una esfera con un plano se obtiene siempre una circunferencia:
+
+- Si el plano pasa por el **centro** de la esfera, se obtiene un **círculo máximo**, cuyo radio coincide con el de la esfera.
+- Si el plano no pasa por el centro, se obtiene un **círculo menor**, de radio menor que el de la esfera.
+
+En el globo terráqueo, el **ecuador** y los **meridianos** son círculos
+máximos; los **paralelos** (excepto el ecuador) son círculos menores. La
+posición de un punto se da mediante sus **coordenadas geográficas**:
+**latitud** (ángulo desde el ecuador, de 0° a 90° N o S) y **longitud**
+(ángulo desde el meridiano de Greenwich, de 0° a 180° E o O).
+
+### Ejemplo resuelto
+
+*El radio de la Tierra es aproximadamente $R=6\,378$ km. El radio de un
+paralelo situado a latitud $\varphi$ es $r=R\cos\varphi$ (una aplicación
+del coseno del tema anterior). Calcula el radio del paralelo 60°N, sabiendo
+que $\cos60°=0{,}5$.*
+
+$$r = 6\,378 \cdot 0{,}5 = 3\,189 \ \text{km}$$
+
+Tiene sentido: cuanto más cerca del polo, menor es el paralelo, y en el
+polo (latitud 90°) el radio sería $6\,378\cdot\cos90°=6\,378\cdot0=0$ km,
+un punto.
+
+::: {.callout-note title="Vocabulario"}
+- **Meridiano**: círculo máximo que pasa por los polos.
+- **Paralelo**: circunferencia perpendicular al eje de la Tierra; el ecuador es el único paralelo que es círculo máximo.
+:::
+
+### Ejercicios
+
+1. ● ¿Es el ecuador un círculo máximo o un círculo menor? Justifica.
+2. ● ¿Es el paralelo 45°N un círculo máximo o un círculo menor?
+3. ●● Calcula el radio del paralelo 45°N, sabiendo que $R=6\,378$ km y $\cos45°\approx0{,}71$.
+4. ●●● Dos ciudades están sobre el mismo meridiano, pero a distinta latitud. ¿Están sobre el mismo círculo máximo? Razona tu respuesta.
+
+## Resumen visual
+
+**Poliedros regulares**: solo 5 (tetraedro, cubo, octaedro, dodecaedro, icosaedro).
+
+**Teorema de Euler** (poliedros convexos)
+
+$$V - A + C = 2$$
+
+**Convexo**: el segmento entre dos puntos cualesquiera queda dentro del poliedro.
+
+**Esfera**: plano por el centro → círculo máximo (radio = radio de la esfera); si no, círculo menor.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Solo existen cinco poliedros regulares: tetraedro, cubo, octaedro, dodecaedro e icosaedro.
+2. El teorema de Euler, $V-A+C=2$, se cumple en cualquier poliedro convexo.
+3. Un poliedro es convexo si el segmento entre dos de sus puntos siempre queda dentro de él.
+4. Al cortar una esfera con un plano se obtiene una circunferencia: máxima si pasa por el centro, menor si no.
+5. En el globo terráqueo, el ecuador y los meridianos son círculos máximos; los demás paralelos son círculos menores.
+:::
+
+## Autoevaluación
+
+1. ¿Cuántas caras, vértices y aristas tiene un dodecaedro?
+2. ¿Qué polígono forma las caras de un tetraedro?
+3. Comprueba el teorema de Euler para el dodecaedro.
+4. Un poliedro convexo tiene 7 caras y 10 vértices. Calcula sus aristas.
+5. Un poliedro convexo tiene 12 aristas y 8 vértices. Calcula sus caras.
+6. ¿Es una pirámide un poliedro convexo?
+7. Calcula el radio del paralelo 30°N, sabiendo que $R=6\,378$ km y $\cos30°\approx0{,}87$.
+8. **Verdadero o falso, justificando:** «Todos los poliedros, sean convexos o no, cumplen $V-A+C=2$».
+9. **Encuentra el error.** Un alumno afirma que existen seis poliedros regulares porque ha contado el cubo dos veces (como cubo y como hexaedro). ¿Dónde está el error?
+10. Explica con tus palabras la diferencia entre un círculo máximo y un círculo menor de una esfera.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. 12 caras, 20 vértices, 30 aristas.
+
+2. El **triángulo** (equilátero).
+
+3. $20-30+12=2$. ✓
+
+4. $A = V+C-2 = 10+7-2 = 15$.
+
+5. $C = 2-V+A = 2-8+12 = 6$.
+
+6. **Sí**, una pirámide es un poliedro convexo.
+
+7. $r = 6\,378 \cdot 0{,}87 \approx 5\,548{,}9$ km.
+
+8. **Falso.** Solo se garantiza para poliedros convexos (o, más en general, sin agujeros); un poliedro con un agujero que lo atraviesa puede no cumplirlo.
+
+9. Cubo y hexaedro son **el mismo poliedro** con dos nombres distintos ("hexaedro" significa, literalmente, "de seis caras"): no hay que contarlo dos veces. Los poliedros regulares siguen siendo cinco.
+
+10. Un círculo máximo se obtiene al cortar la esfera con un plano que pasa por su centro, y su radio coincide con el de la esfera; un círculo menor se obtiene con un plano que no pasa por el centro, y su radio es menor que el de la esfera.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Identificar los poliedros regulares | | | |
+| Aplicar el teorema de Euler | | | |
+| Distinguir poliedros convexos y no convexos | | | |
+| Reconocer círculos máximos y menores | | | |
+:::
+
+## Para ampliar
+
+- **Poliedros regulares — Proyecto Descartes (RED Descartes)** — Escenas interactivas en 3D para explorar los cinco sólidos platónicos y comprobar el teorema de Euler. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra 3D Calculadora** — Para construir y girar poliedros regulares y contar directamente sus caras, vértices y aristas. <https://www.geogebra.org/3d>

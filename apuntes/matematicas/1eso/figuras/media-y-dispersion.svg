@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Por qué la media sola no describe un conjunto de datos</title>
+  <desc id="desc">Dos escalas numeradas del cero al diez, una encima de la otra. En la de arriba, llamada grupo A, los cinco datos son todos un cinco y se apilan en una única columna justo sobre ese valor; su rango es cero. En la de abajo, llamada grupo B, los cinco datos son uno, tres, cinco, siete y nueve, repartidos por toda la escala; su rango es ocho. Una línea vertical de puntos marca la media en las dos escalas, y en las dos cae exactamente sobre el cinco. Es decir: los dos grupos tienen la misma media y describen situaciones completamente distintas, y solo la dispersión lo revela.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="32" class="tt" text-anchor="middle">Los dos grupos tienen media 5</text>
+  <line x1="360" y1="64" x2="360" y2="302" stroke="#c0563a" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="360" y="56" class="pq" text-anchor="middle" fill="#c0563a">media = 5</text>
+  <text x="96" y="175" class="tt" text-anchor="end">A</text>
+  <line x1="120" y1="170" x2="600" y2="170" stroke="#1f2933" stroke-width="1.6"/>
+  <line x1="120" y1="170" x2="120" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="120" y="192" class="num" text-anchor="middle">0</text>
+  <line x1="168" y1="170" x2="168" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="168" y="192" class="num" text-anchor="middle">1</text>
+  <line x1="216" y1="170" x2="216" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="216" y="192" class="num" text-anchor="middle">2</text>
+  <line x1="264" y1="170" x2="264" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="264" y="192" class="num" text-anchor="middle">3</text>
+  <line x1="312" y1="170" x2="312" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="312" y="192" class="num" text-anchor="middle">4</text>
+  <line x1="360" y1="170" x2="360" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="360" y="192" class="num" text-anchor="middle">5</text>
+  <line x1="408" y1="170" x2="408" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="408" y="192" class="num" text-anchor="middle">6</text>
+  <line x1="456" y1="170" x2="456" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="456" y="192" class="num" text-anchor="middle">7</text>
+  <line x1="504" y1="170" x2="504" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="504" y="192" class="num" text-anchor="middle">8</text>
+  <line x1="552" y1="170" x2="552" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="552" y="192" class="num" text-anchor="middle">9</text>
+  <line x1="600" y1="170" x2="600" y2="176" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="600" y="192" class="num" text-anchor="middle">10</text>
+  <circle cx="360" cy="158" r="6" fill="#3d7ea6"/>
+  <circle cx="360" cy="142" r="6" fill="#3d7ea6"/>
+  <circle cx="360" cy="126" r="6" fill="#3d7ea6"/>
+  <circle cx="360" cy="110" r="6" fill="#3d7ea6"/>
+  <circle cx="360" cy="94" r="6" fill="#3d7ea6"/>
+  <text x="616" y="175" class="pq" text-anchor="start">rango 0</text>
+  <text x="96" y="295" class="tt" text-anchor="end">B</text>
+  <line x1="120" y1="290" x2="600" y2="290" stroke="#1f2933" stroke-width="1.6"/>
+  <line x1="120" y1="290" x2="120" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="120" y="312" class="num" text-anchor="middle">0</text>
+  <line x1="168" y1="290" x2="168" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="168" y="312" class="num" text-anchor="middle">1</text>
+  <line x1="216" y1="290" x2="216" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="216" y="312" class="num" text-anchor="middle">2</text>
+  <line x1="264" y1="290" x2="264" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="264" y="312" class="num" text-anchor="middle">3</text>
+  <line x1="312" y1="290" x2="312" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="312" y="312" class="num" text-anchor="middle">4</text>
+  <line x1="360" y1="290" x2="360" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="360" y="312" class="num" text-anchor="middle">5</text>
+  <line x1="408" y1="290" x2="408" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="408" y="312" class="num" text-anchor="middle">6</text>
+  <line x1="456" y1="290" x2="456" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="456" y="312" class="num" text-anchor="middle">7</text>
+  <line x1="504" y1="290" x2="504" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="504" y="312" class="num" text-anchor="middle">8</text>
+  <line x1="552" y1="290" x2="552" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="552" y="312" class="num" text-anchor="middle">9</text>
+  <line x1="600" y1="290" x2="600" y2="296" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="600" y="312" class="num" text-anchor="middle">10</text>
+  <circle cx="168" cy="278" r="6" fill="#c99a2e"/>
+  <circle cx="264" cy="278" r="6" fill="#c99a2e"/>
+  <circle cx="360" cy="278" r="6" fill="#c99a2e"/>
+  <circle cx="456" cy="278" r="6" fill="#c99a2e"/>
+  <circle cx="552" cy="278" r="6" fill="#c99a2e"/>
+  <text x="616" y="295" class="pq" text-anchor="start">rango 8</text>
+</svg>

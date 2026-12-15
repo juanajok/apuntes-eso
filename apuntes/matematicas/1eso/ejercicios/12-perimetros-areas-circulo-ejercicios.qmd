@@ -1,0 +1,76 @@
+---
+title: "Cuaderno de ejercicios — Perímetros, áreas y el círculo"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/12-perimetros-areas-circulo.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/12-perimetros-areas-circulo-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`12-perimetros-areas-circulo-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Perímetro
+
+1. ● Un cuadrado tiene 11 cm de lado. ¿Cuánto mide su contorno completo?
+2. ● Un jardín rectangular mide 15 m de largo por 7 m de ancho. ¿Cuántos metros de valla harían falta para rodearlo?
+3. ●● Un octógono regular tiene 4 cm de lado. Calcula la suma de todos sus lados.
+4. ●●● La base de un rectángulo mide 13 cm y su contorno completo mide 40 cm. Plantea una ecuación con la altura como incógnita y resuélvela.
+
+## 2. Área: qué significa
+
+5. ● Una baldosa rectangular mide 9 cm por 6 cm. Calcula cuántas unidades cuadradas de 1 cm de lado se necesitan para cubrirla por completo.
+6. ● Calcula la superficie de un cuadrado de 8 cm de lado.
+7. ●● Una parcela rectangular tiene 54 m² de superficie y 9 m de uno de sus lados. Averigua cuánto mide el otro lado.
+8. ●●● Dibuja dos rectángulos distintos que tengan los dos 24 cm² de superficie y compara cuánta valla necesitaría cada uno.
+
+## 3. De dónde salen las demás fórmulas
+
+9. ● Un triángulo tiene 12 cm de base y 5 cm de altura. Calcula su superficie.
+10. ● Las diagonales de un rombo miden 14 cm y 10 cm. Obtén su área.
+11. ●● Un trapecio tiene bases de 11 cm y 7 cm, y su altura es de 8 cm. Calcula su superficie.
+12. ●● Un triángulo ocupa 30 cm² y su base mide 10 cm. Deduce cuánto mide su altura.
+13. ●●● Un hexágono regular tiene 5 cm de lado y una apotema de 4,3 cm. Obtén primero la suma de sus lados y después su superficie.
+
+## 4. El número π
+
+14. ● Busca en tu entorno un objeto redondo distinto de los que aparecen en el apunte, mide su contorno y su diámetro con una cinta, y calcula el cociente entre ambas medidas. ¿A qué número se acerca?
+15. ●●● Explica por qué, por mucho cuidado que pongas al medir, nunca vas a obtener exactamente 3,14159… al dividir el contorno de un objeto real entre su diámetro.
+
+## 5. Circunferencia y círculo
+
+16. ● Una circunferencia tiene 9 cm de radio. ¿Cuánto mide su contorno?
+17. ● Un círculo tiene 7 cm de radio. Calcula la superficie que ocupa.
+18. ●● El diámetro de una circunferencia mide 16 cm. Obtén tanto su contorno como la superficie del círculo que encierra.
+19. ●● Un círculo tiene 9 cm de radio y se marca en él un sector de 120°. Calcula la superficie de ese sector.
+20. ●●● Un tiovivo tiene una plataforma circular de 4 m de diámetro. ¿Cuántos metros recorre un punto de su borde exterior al dar 50 vueltas completas?
+
+## 6. Figuras compuestas
+
+21. ●● Un cuadrado de 8 cm de lado tiene encima un triángulo de 8 cm de base y 5 cm de altura. Obtén la superficie total de esa figura.
+22. ●● A un cuadrado de 12 cm de lado se le quita, recortándolo, un círculo de 3 cm de radio. ¿Qué superficie queda?
+23. ●● Una corona circular tiene radio exterior de 9 cm y radio interior de 6 cm. Calcula su superficie.
+24. ●●● Un ventanal rectangular de 90 cm de ancho y 200 cm de alto lleva un remate semicircular en su parte superior. Calcula el área total de la figura y la longitud de todo su contorno, borde recto más arco.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 3: un rombo tiene 52 cm de perímetro (los cuatro lados iguales) y una de sus diagonales mide 24 cm. Sabiendo que las diagonales de un rombo se cortan perpendicularmente por la mitad, deduce cuánto mide la otra diagonal y calcula la superficie del rombo.
+26. ●●● Une lo aprendido en los apartados 5 y 6: un semicírculo de 6 cm de radio corona un rectángulo de 12 cm por 4 cm situado justo debajo. Obtén la superficie total de la figura completa.
+27. ●●● Une lo aprendido en los apartados 2 y 5: ¿cuántas veces mayor es la superficie de un círculo de 10 cm de radio que la de uno de 5 cm de radio? ¿Es el doble, como cabría pensar al doblar el radio? Explica el resultado apoyándote en la fórmula.

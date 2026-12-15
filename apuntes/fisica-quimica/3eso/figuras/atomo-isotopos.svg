@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Dos isótopos del carbono: el mismo número atómico, distinto número másico</title>
+  <desc id="desc">Dos átomos de carbono, cada uno con su núcleo central y dos capas de electrones alrededor, dos y cuatro respectivamente. A la izquierda, el carbono-12: en el núcleo hay 6 protones, en naranja, y 6 neutrones, en gris, así que Z vale 6 y A vale 12. A la derecha, el carbono-14: el mismo número de protones, 6, pero 8 neutrones en vez de 6, así que Z sigue siendo 6 pero A sube a 14. Tienen el mismo número atómico porque son el mismo elemento, y distinto número másico porque llevan distinto número de neutrones: esa es exactamente la definición de isótopo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="iso" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">Isótopos: mismos protones, distintos neutrones</text>
+  <circle cx="203.0" cy="172.0" r="5.5" fill="#c0563a"/>
+  <circle cx="204.7" cy="180.5" r="5.5" fill="#7b8794"/>
+  <circle cx="200.5" cy="190.2" r="5.5" fill="#7b8794"/>
+  <circle cx="190.0" cy="185.0" r="5.5" fill="#c0563a"/>
+  <circle cx="181.5" cy="186.7" r="5.5" fill="#7b8794"/>
+  <circle cx="171.8" cy="182.5" r="5.5" fill="#7b8794"/>
+  <circle cx="177.0" cy="172.0" r="5.5" fill="#c0563a"/>
+  <circle cx="175.3" cy="163.5" r="5.5" fill="#c0563a"/>
+  <circle cx="179.5" cy="153.8" r="5.5" fill="#c0563a"/>
+  <circle cx="190.0" cy="159.0" r="5.5" fill="#7b8794"/>
+  <circle cx="198.5" cy="157.3" r="5.5" fill="#7b8794"/>
+  <circle cx="208.2" cy="161.5" r="5.5" fill="#c0563a"/>
+  <circle cx="190" cy="172" r="50" fill="none" stroke="#7b8794" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="190" cy="172" r="78" fill="none" stroke="#7b8794" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="240.0" cy="172.0" r="4.5" fill="#3d7ea6"/>
+  <circle cx="140.0" cy="172.0" r="4.5" fill="#3d7ea6"/>
+  <circle cx="261.8" cy="202.4" r="4.5" fill="#3d7ea6"/>
+  <circle cx="159.6" cy="243.8" r="4.5" fill="#3d7ea6"/>
+  <circle cx="118.2" cy="141.6" r="4.5" fill="#3d7ea6"/>
+  <circle cx="220.4" cy="100.2" r="4.5" fill="#3d7ea6"/>
+  <text x="190" y="284" class="tt" text-anchor="middle">Carbono-12</text>
+  <text x="190" y="304" class="pq" text-anchor="middle">6 protones, 6 neutrones</text>
+  <text x="190" y="320" class="pq" text-anchor="middle">Z = 6   A = 12</text>
+  <circle cx="543.0" cy="172.0" r="5.5" fill="#c0563a"/>
+  <circle cx="545.3" cy="179.4" r="5.5" fill="#c0563a"/>
+  <circle cx="543.1" cy="188.4" r="5.5" fill="#c0563a"/>
+  <circle cx="532.9" cy="184.7" r="5.5" fill="#c0563a"/>
+  <circle cx="526.2" cy="188.6" r="5.5" fill="#7b8794"/>
+  <circle cx="516.9" cy="188.4" r="5.5" fill="#7b8794"/>
+  <circle cx="518.3" cy="177.6" r="5.5" fill="#7b8794"/>
+  <circle cx="513.0" cy="172.0" r="5.5" fill="#7b8794"/>
+  <circle cx="511.1" cy="162.9" r="5.5" fill="#7b8794"/>
+  <circle cx="521.9" cy="161.8" r="5.5" fill="#c0563a"/>
+  <circle cx="526.2" cy="155.4" r="5.5" fill="#7b8794"/>
+  <circle cx="534.7" cy="151.5" r="5.5" fill="#c0563a"/>
+  <circle cx="538.1" cy="161.8" r="5.5" fill="#7b8794"/>
+  <circle cx="545.3" cy="164.6" r="5.5" fill="#7b8794"/>
+  <circle cx="530" cy="172" r="50" fill="none" stroke="#7b8794" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="530" cy="172" r="78" fill="none" stroke="#7b8794" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="580.0" cy="172.0" r="4.5" fill="#3d7ea6"/>
+  <circle cx="480.0" cy="172.0" r="4.5" fill="#3d7ea6"/>
+  <circle cx="601.8" cy="202.4" r="4.5" fill="#3d7ea6"/>
+  <circle cx="499.6" cy="243.8" r="4.5" fill="#3d7ea6"/>
+  <circle cx="458.2" cy="141.6" r="4.5" fill="#3d7ea6"/>
+  <circle cx="560.4" cy="100.2" r="4.5" fill="#3d7ea6"/>
+  <text x="530" y="284" class="tt" text-anchor="middle">Carbono-14</text>
+  <text x="530" y="304" class="pq" text-anchor="middle">6 protones, 8 neutrones</text>
+  <text x="530" y="320" class="pq" text-anchor="middle">Z = 6   A = 14</text>
+  <circle cx="330" cy="56" r="6" fill="#c0563a"/>
+  <text x="342" y="60" class="pq" text-anchor="start">protón</text>
+  <circle cx="400" cy="56" r="6" fill="#7b8794"/>
+  <text x="412" y="60" class="pq" text-anchor="start">neutrón</text>
+</svg>

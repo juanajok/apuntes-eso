@@ -1,0 +1,519 @@
+---
+title: "Los números decimales"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 6
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Uso de los números decimales en la expresión de cantidades en contextos de la
+  vida cotidiana. Reconocimiento y aplicación de diferentes formas de
+  representación, incluida la recta numérica. Obtención de números decimales a
+  partir de números fraccionarios. Reconocimiento y aplicación de las
+  operaciones con números decimales en situaciones contextualizadas sencillas.
+  Realización de estimaciones con la precisión requerida en función del
+  contexto.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartado 6: problemas de precios, medidas y consumo, donde el número casi nunca sale exacto y hay que decidir con cuántos decimales tiene sentido responder."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+    donde: "Apartado 5: estimar el resultado antes de multiplicar o dividir decimales es lo que detecta el error de la coma mal colocada, que es el error típico del tema."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 3: qué fracciones dan decimal exacto se decide factorizando el denominador, con la herramienta del tema 2. Fracción y decimal son el mismo número escrito de dos maneras."
+objetivos:
+  - "Interpretar el valor posicional de las cifras decimales"
+  - "Obtener la expresión decimal de una fracción y clasificarla"
+  - "Comparar y ordenar números decimales y situarlos en la recta"
+  - "Operar con decimales colocando bien la coma"
+  - "Redondear con la precisión que pide el contexto"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 06 Decimales.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de números decimales de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se secuencian los tipos de decimal y el redondeo. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Interpretar el valor posicional de las cifras decimales"
+    actividades: "Apartado 1 (Qué hay detrás de la coma), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Obtener la expresión decimal de una fracción y clasificarla"
+    actividades: "Apartado 2 (De fracción a decimal), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Comparar y ordenar números decimales y situarlos en la recta"
+    actividades: "Apartado 4 (Comparar decimales), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Operar con decimales colocando bien la coma"
+    actividades: "Apartado 5 (Operar con decimales), ejercicios de esa sección"
+    criterio: "2.1"
+  - objetivo: "Redondear con la precisión que pide el contexto"
+    actividades: "Apartado 6 (Redondear: decidir cuánta precisión hace falta), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Tres décimas de segundo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Factorización en primos (tema 2); potencias de 10 (tema 3); fracciones (tema 5) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Interpretar** el valor posicional de las cifras decimales.
+2. **Obtener** la expresión decimal de una fracción y clasificarla.
+3. **Comparar** y ordenar decimales, y situarlos en la recta.
+4. **Operar** con decimales colocando bien la coma.
+5. **Redondear** con la precisión que pide el contexto.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 3: ¿cuánto vale $10^2$? ¿Y $10^3$?
+2. Del tema 5: ¿qué otra lectura tiene la fracción $\frac{3}{4}$ además de «tres cuartos»?
+3. Del tema 2: descompón 20 en factores primos.
+4. ¿Qué es mayor, 0,7 o 0,65?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $10^2 = 100$ y $10^3 = 1\,000$.
+2. Es una **división**: $3 : 4$.
+3. $20 = 2^2 \cdot 5$.
+4. **0,7**. Si has dicho 0,65, no eres el único: es el error más repetido del
+   tema y el apartado 4 lo desmonta.
+
+La 2 es la llave de todo: un decimal y una fracción son el mismo número escrito
+de dos formas.
+:::
+
+## Tres décimas de segundo
+
+En los 100 metros lisos, la diferencia entre el oro y el cuarto puesto suele ser
+de unas décimas de segundo. En una final olímpica, a veces de centésimas.
+
+Y sin embargo, si alguien te pregunta cuánto has tardado en llegar al instituto,
+no contestas «catorce minutos y treinta y siete centésimas». Contestas «un cuarto
+de hora».
+
+**La misma magnitud, y dos precisiones completamente distintas.**
+
+Los decimales sirven para medir con la precisión que hace falta, ni más ni
+menos. Y buena parte de este tema es aprender a decidir cuánta hace falta.
+
+## 1. Qué hay detrás de la coma
+
+Del tema 3 recuerdas que en 3 407 cada posición vale diez veces más que la de su
+derecha. Los decimales siguen la misma regla **hacia el otro lado**: cada
+posición vale diez veces **menos**.
+
+| Posición | Nombre | Vale |
+|---|---|---|
+| 1.ª tras la coma | Décimas | $\frac{1}{10}$ |
+| 2.ª tras la coma | Centésimas | $\frac{1}{100}$ |
+| 3.ª tras la coma | Milésimas | $\frac{1}{1\,000}$ |
+
+Así, el número 3,25 se descompone:
+
+$$3{,}25 = 3 + \frac{2}{10} + \frac{5}{100}$$
+
+La coma no separa dos números: separa la **parte entera** de la **parte
+decimal** de un único número.
+
+::: {.callout-note title="Vocabulario"}
+- **Parte entera**: lo que va delante de la coma.
+- **Parte decimal**: lo que va detrás.
+- **Cifra decimal**: cada una de las cifras de la parte decimal.
+:::
+
+::: {.callout-tip title="Recuerda"}
+Los **ceros finales** de la parte decimal no cambian el valor:
+
+$$0{,}7 = 0{,}70 = 0{,}700$$
+
+Siete décimas son setenta centésimas. Esto parece un detalle y es la herramienta
+que resuelve la comparación del apartado 4.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué valor tiene la cifra 6 en 4,26? ¿Y en 4,62?
+2. ● Descompón 8,34 en parte entera, décimas y centésimas.
+3. ●● Escribe con cifras: «doce unidades y siete centésimas».
+4. ●●● ¿Cuántas centésimas hay en 2,5? ¿Y cuántas milésimas?
+
+## 2. De fracción a decimal
+
+Como una fracción es una división, para pasarla a decimal basta con **dividir**:
+
+$$\frac{3}{4} = 3 : 4 = 0{,}75$$
+$$\frac{1}{8} = 1 : 8 = 0{,}125$$
+$$\frac{2}{5} = 2 : 5 = 0{,}4$$
+
+### 2.1 Tres tipos de decimal
+
+No todas las divisiones acaban:
+
+| Tipo | Qué pasa | Ejemplo |
+|---|---|---|
+| **Exacto** | La división termina | $\frac{3}{4} = 0{,}75$ |
+| **Periódico puro** | Se repite un grupo de cifras desde la coma | $\frac{1}{3} = 0{,}333\ldots = 0{,}\widehat{3}$ |
+| **Periódico mixto** | Hay cifras que no se repiten y luego el periodo | $\frac{1}{6} = 0{,}1666\ldots = 0{,}1\widehat{6}$ |
+
+El grupo que se repite se llama **periodo** y se marca con un arco encima.
+
+### Ejercicios
+
+1. ● Pasa a decimal: $\frac{1}{2}$, $\frac{1}{4}$, $\frac{1}{5}$.
+2. ●● Pasa a decimal y clasifica: $\frac{2}{3}$, $\frac{7}{8}$.
+3. ●● Pasa a decimal y clasifica: $\frac{5}{6}$.
+4. ●●● ¿Puede una división entre naturales dar un decimal que no sea exacto ni periódico? Piensa cuántos restos distintos puede haber.
+
+## 3. Cómo saberlo sin dividir
+
+Aquí se conecta con el tema 2, y es un resultado bonito.
+
+> Una fracción **irreducible** da decimal **exacto** si su denominador, al
+> descomponerlo en factores primos, **solo contiene doses y cincos**.
+
+La razón es que nuestro sistema es de base 10, y $10 = 2 \cdot 5$. Solo los
+denominadores fabricados con esos dos ladrillos encajan.
+
+| Fracción | Denominador factorizado | ¿Solo 2 y 5? | Resultado |
+|---|---|---|---|
+| $\frac{3}{4}$ | $4 = 2^2$ | Sí | Exacto: 0,75 |
+| $\frac{7}{20}$ | $20 = 2^2 \cdot 5$ | Sí | Exacto: 0,35 |
+| $\frac{1}{3}$ | $3$ | **No** | Periódico |
+| $\frac{5}{6}$ | $6 = 2 \cdot 3$ | **No** (hay un 3) | Periódico |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aplicar la regla **sin simplificar antes**.
+
+Mira $\frac{6}{12}$: el denominador es $12 = 2^2 \cdot 3$, y hay un 3, así que
+parecería periódico. Pero $\frac{6}{12} = \frac{1}{2} = 0{,}5$, que es exacto.
+
+La regla vale solo para la fracción **irreducible**. Simplifica primero, y
+después mira el denominador.
+:::
+
+### Ejemplo resuelto
+
+*Sin dividir, di si $\dfrac{9}{24}$ dará decimal exacto.*
+
+Primero simplifico, que es el paso que casi todo el mundo se salta:
+
+$$\text{m.c.d.}(9, 24) = 3 \qquad \frac{9}{24} = \frac{3}{8}$$
+
+Ahora factorizo el denominador de la irreducible:
+
+$$8 = 2^3$$
+
+Solo hay doses, así que **sí es exacto**. Y en efecto: $3 : 8 = 0{,}375$.
+
+### Ejercicios
+
+1. ● Sin dividir, di si $\frac{7}{25}$ da decimal exacto.
+2. ●● Sin dividir, di si $\frac{4}{15}$ da decimal exacto.
+3. ●● Sin dividir, di si $\frac{10}{30}$ da decimal exacto. Cuidado con el paso previo.
+4. ●●● Explica por qué la regla habla de doses y cincos y no de otros primos.
+
+### Ejemplo a medias
+
+*Sin dividir, decide si $\dfrac{6}{15}$ da decimal exacto.*
+
+Primero simplifico, que es el paso que casi todo el mundo se salta:
+
+$$\text{m.c.d.}(6, 15) = \underline{\phantom{3}}
+\qquad \frac{6}{15} = \frac{\underline{\phantom{2}}}{\underline{\phantom{5}}}$$
+
+Ahora factorizo el denominador de la irreducible: $\underline{\phantom{5}} = ?$
+
+¿Solo tiene doses y cincos? Entonces es `____________`.
+
+## 4. Comparar decimales
+
+Aquí está el error más repetido del tema, así que conviene un método fijo:
+
+1. Compara primero las **partes enteras**.
+2. Si empatan, compara **cifra a cifra** de izquierda a derecha, empezando por
+   las décimas.
+3. Si una tiene menos cifras, **complétala con ceros**. Puedes, porque los ceros
+   finales no cambian el valor.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Comparar las partes decimales como si fueran números enteros:
+
+$$0{,}7 \ \text{y} \ 0{,}65 \quad \longrightarrow \quad
+\text{«65 es mayor que 7, luego } 0{,}65 > 0{,}7\text{»}$$
+
+**Falso.** Completa con ceros y se ve:
+
+$$0{,}70 \quad \text{frente a} \quad 0{,}65 \qquad\Longrightarrow\qquad
+0{,}7 > 0{,}65$$
+
+Siete décimas son setenta centésimas, y setenta es más que sesenta y cinco. Lo
+que engaña es que la parte decimal se lee como si fuera un entero independiente,
+y no lo es: cada posición tiene su valor.
+
+Con dinero se ve al instante: 0,70 € son setenta céntimos y 0,65 € son sesenta y
+cinco.
+:::
+
+### Ejemplo resuelto
+
+*Ordena de menor a mayor: 2,5 · 2,45 · 2,507 · 2,05.*
+
+Todos tienen parte entera 2, así que voy a las décimas. Completo con ceros para
+verlo alineado:
+
+| | Décimas | Centésimas | Milésimas |
+|---|---|---|---|
+| 2,500 | 5 | 0 | 0 |
+| 2,450 | 4 | 5 | 0 |
+| 2,507 | 5 | 0 | 7 |
+| 2,050 | 0 | 5 | 0 |
+
+Por décimas: el 2,050 va primero (0), luego 2,450 (4), y quedan 2,500 y 2,507
+empatados en 5. Entre esos dos decide la milésima:
+
+$$2{,}05 < 2{,}45 < 2{,}5 < 2{,}507$$
+
+### Ejercicios
+
+1. ● Compara: 3,4 y 3,39.
+2. ● Compara: 0,8 y 0,08.
+3. ●● Ordena de menor a mayor: 1,2 · 1,15 · 1,02 · 1,201.
+4. ●● Escribe un decimal que esté entre 0,3 y 0,4.
+5. ●●● ¿Cuántos decimales hay entre 0,3 y 0,4? Justifica tu respuesta.
+
+## 5. Operar con decimales
+
+### 5.1 Sumar y restar
+
+**Se alinean las comas**, se completan con ceros si hace falta, y se opera como
+siempre. La coma del resultado va en la misma columna.
+
+$$\begin{array}{r}
+13{,}70 \\
++\ \ 2{,}45 \\
+\hline
+16{,}15
+\end{array}$$
+
+### 5.2 Multiplicar
+
+Se multiplica **ignorando las comas** y, al final, el resultado lleva **tantas
+cifras decimales como tengan entre los dos factores**.
+
+$$3{,}2 \cdot 1{,}5 \quad\longrightarrow\quad 32 \cdot 15 = 480
+\quad\longrightarrow\quad 1 + 1 = 2 \ \text{decimales}
+\quad\longrightarrow\quad 4{,}80 = 4{,}8$$
+
+### 5.3 Dividir
+
+Si el divisor tiene decimales, **se corre la coma en los dos números** las
+mismas posiciones hasta que el divisor sea entero. La división no cambia porque
+es como multiplicar arriba y abajo por 10.
+
+$$7{,}2 : 0{,}4 \quad\longrightarrow\quad 72 : 4 = 18$$
+
+::: {.callout-tip title="Recuerda"}
+Antes de operar, **estima**. Es lo del tema 1 y aquí salva de la coma mal
+colocada, que es el error clásico.
+
+$$3{,}2 \cdot 1{,}5 \approx 3 \cdot 1{,}5 = 4{,}5$$
+
+Si te sale 48 o 0,48, sabes sin mirar nada más que la coma está en otro sitio.
+:::
+
+### Ejemplo resuelto
+
+*Compro 2,4 kg de fruta a 1,85 €/kg. ¿Cuánto pago?*
+
+**Estimación primero**: unos 2,5 kg a unos 2 € serían unos 5 €.
+
+$$24 \cdot 185 = 4\,440$$
+
+Entre los dos factores hay $1 + 2 = 3$ cifras decimales:
+
+$$4{,}440 = 4{,}44 \ \text{€}$$
+
+Cerca de los 5 € estimados. Correcto.
+
+### Ejercicios
+
+1. ● Calcula: $5{,}6 + 12{,}45$.
+2. ● Calcula: $20 - 7{,}35$.
+3. ●● Calcula: $0{,}25 \cdot 0{,}4$.
+4. ●● Calcula: $4{,}5 : 1{,}5$.
+5. ●●● Estima primero y calcula después: $19{,}8 \cdot 4{,}2$. Comprueba que la coma está donde debe.
+
+## 6. Redondear: decidir cuánta precisión hace falta
+
+Casi ninguna medida real sale exacta, y arrastrar quince decimales no sirve de
+nada. Hay que **aproximar**, y hay dos formas:
+
+| | Qué se hace | 2,867 a las décimas |
+|---|---|---|
+| **Truncar** | Cortar y tirar el resto | 2,8 |
+| **Redondear** | Mirar la cifra siguiente: si es 5 o más, se sube | 2,9 |
+
+**Redondear es mejor**, porque el error que comete es menor: se queda con el
+valor más cercano.
+
+### 6.1 Cuántos decimales
+
+Lo decide el **contexto**, no la calculadora:
+
+| Situación | Precisión razonable |
+|---|---|
+| Dinero en euros | 2 decimales (céntimos) |
+| Altura de una persona | 2 decimales en metros (centímetros) |
+| Nota de un examen | 1 o 2 decimales |
+| Tiempo en una carrera escolar | 1 decimal (décimas) |
+| Reparto de gente | Ninguno: no hay medias personas |
+
+La última fila importa: si un problema pregunta cuántos autobuses hacen falta y
+sale 3,2, la respuesta no es 3,2 ni 3. Son **4**, porque los 0,2 restantes
+también viajan.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: la fase de comprobar incluía preguntarse si la respuesta tiene
+sentido. Aplícalo aquí: si un problema de reparto de personas te da 3,2, ¿qué te
+está diciendo ese resultado sobre la pregunta que te hacían?
+:::
+
+### Ejemplo resuelto
+
+*Redondea 3,14159 a las centésimas y a las milésimas.*
+
+**A las centésimas**: me quedo con 3,14 y miro la siguiente cifra, que es 1. Como
+es menor que 5, no subo:
+
+$$3{,}14159 \approx 3{,}14$$
+
+**A las milésimas**: me quedo con 3,141 y miro la siguiente, que es 5. Como es 5
+o más, subo la última:
+
+$$3{,}14159 \approx 3{,}142$$
+
+### Ejercicios
+
+1. ● Redondea 6,283 a las décimas.
+2. ● Trunca 6,283 a las décimas y compara con el resultado anterior.
+3. ●● Redondea 0,0649 a las centésimas.
+4. ●● Un paquete de 500 g cuesta 3,79 €. ¿Cuánto cuesta el kilo? Redondea a céntimos.
+5. ●●● Para una excursión de 130 personas hay autobuses de 55 plazas. Calcula cuántos hacen falta y explica por qué no se redondea de la forma habitual.
+
+## Resumen visual
+
+**Valor posicional**
+
+$$3{,}25 = 3 + \frac{2}{10} + \frac{5}{100}$$
+
+Y los ceros finales no cambian el valor: $0{,}7 = 0{,}70$.
+
+**De fracción a decimal**
+
+Dividir. Y sin dividir, mirando la **irreducible**: si el denominador solo tiene
+**doses y cincos**, el decimal es exacto.
+
+| Exacto | Periódico puro | Periódico mixto |
+|---|---|---|
+| 0,75 | $0{,}\widehat{3}$ | $0{,}1\widehat{6}$ |
+
+**Comparar**
+
+Parte entera → décimas → centésimas… y completar con ceros.
+
+$$0{,}7 > 0{,}65 \quad \text{porque} \quad 0{,}70 > 0{,}65$$
+
+**Operar**
+
+| Sumar y restar | Alinear las comas |
+|---|---|
+| Multiplicar | Ignorar comas y contar decimales al final |
+| Dividir | Correr la coma en los dos hasta que el divisor sea entero |
+
+Y estimar antes, siempre: es lo que caza la coma descolocada.
+
+**Redondear**
+
+Mirar la cifra siguiente: 5 o más, sube. La precisión la decide el contexto.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un decimal y una fracción son el mismo número escrito de dos maneras.
+2. Los ceros finales no cambian el valor, y son la herramienta para comparar.
+3. Da decimal exacto la fracción irreducible cuyo denominador solo tiene doses y cincos.
+4. Al multiplicar decimales, el resultado lleva tantos decimales como los dos factores juntos.
+5. Cuántos decimales conservar no lo decide la calculadora: lo decide para qué es el número.
+:::
+
+## Autoevaluación
+
+1. Descompón 5,08 indicando el valor de cada cifra decimal.
+2. **Verdadero o falso, justificando:** «0,9 es menor que 0,85 porque 85 es mayor que 9».
+3. Pasa a decimal y clasifica: $\frac{5}{8}$ y $\frac{4}{9}$.
+4. Sin dividir, decide si $\frac{7}{40}$ da decimal exacto. Explica el criterio.
+5. Sin dividir, decide si $\frac{12}{18}$ da decimal exacto. Cuidado con el paso previo.
+6. Ordena de menor a mayor: 4,3 · 4,25 · 4,309 · 4,03.
+7. Calcula: $18{,}4 - 9{,}75$.
+8. **Encuentra el error.** Un alumno escribe: $0{,}3 \cdot 0{,}2 = 0{,}6$. ¿Dónde falla?
+9. Redondea 7,4962 a las centésimas y a las décimas.
+10. Una furgoneta lleva 8 cajas y pesa en total 43,6 kg sin contar la furgoneta. ¿Cuánto pesa cada caja? Redondea a los gramos.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $5{,}08 = 5 + \frac{0}{10} + \frac{8}{100}$: cinco unidades, cero décimas y ocho centésimas.
+
+2. **Falso.** Hay que comparar posición a posición, no la parte decimal como si fuera un entero. Completando con ceros: $0{,}90$ frente a $0{,}85$, y noventa centésimas son más que ochenta y cinco. Luego $0{,}9 > 0{,}85$.
+
+3. $\frac{5}{8} = 0{,}625$, **exacto**. $\frac{4}{9} = 0{,}444\ldots = 0{,}\widehat{4}$, **periódico puro**.
+
+4. $\frac{7}{40}$ ya es irreducible, y $40 = 2^3 \cdot 5$: solo doses y cincos, así que **sí** es exacto. (Es 0,175.)
+
+5. Hay que simplificar primero: $\text{m.c.d.}(12,18) = 6$, luego $\frac{12}{18} = \frac{2}{3}$. El denominador de la irreducible es 3, que no es ni 2 ni 5, así que **no** es exacto: da $0{,}\widehat{6}$.
+
+6. $4{,}03 < 4{,}25 < 4{,}3 < 4{,}309$.
+
+7. $18{,}40 - 9{,}75 = 8{,}65$.
+
+8. No ha contado las cifras decimales. Multiplicando sin comas: $3 \cdot 2 = 6$. Entre los dos factores hay $1+1 = 2$ decimales, así que el resultado es $0{,}06$, no $0{,}6$. Una estimación lo habría cazado: menos de un tercio de algo menor que uno no puede dar más de medio.
+
+9. A las centésimas: miro la milésima, que es 6, y subo: $7{,}50$. A las décimas: miro la centésima, que es 9, y subo: $7{,}5$.
+
+10. $43{,}6 : 8 = 5{,}45$ kg por caja. Son 5,450 kg, es decir **5 450 g** exactos: en este caso no hace falta redondear porque la división es exacta.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Valor posicional | | | |
+| De fracción a decimal | | | |
+| Decidir si es exacto sin dividir | | | |
+| Comparar decimales | | | |
+| Operar colocando la coma | | | |
+| Redondear según el contexto | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Decimales: intro"** — PhET Interactive Simulations, Universidad de Colorado. Relaciona la escritura decimal con la fracción y con el valor posicional. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/fractions-intro>
+- **Números decimales — Proyecto Descartes (RED Descartes)** — Escenas interactivas de comparación, operaciones y redondeo con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

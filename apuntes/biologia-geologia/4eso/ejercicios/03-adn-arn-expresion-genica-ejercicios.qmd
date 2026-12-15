@@ -1,0 +1,77 @@
+---
+title: "Cuaderno de ejercicios — ADN, ARN y expresión génica"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/03-adn-arn-expresion-genica.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/03-adn-arn-expresion-genica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "1.2"
+    texto: "Transmitir opiniones propias fundamentadas e información sobre Biología y Geología de forma clara y rigurosa, facilitando su comprensión y análisis mediante el uso de la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`03-adn-arn-expresion-genica-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. El ADN: estructura y qué guarda
+
+1. ● Completa de memoria, sin mirar el apartado, una tabla con las cuatro bases nitrogenadas del ADN y con qué base se empareja cada una.
+2. ● ¿Qué mantiene unidas entre sí las dos cadenas de la doble hélice?
+3. ●● Dada esta cadena de ADN, C-C-A-T-G-A, obtén la secuencia de bases de su pareja.
+4. ●● Explica por qué, si conoces la secuencia de bases de una sola cadena de ADN, ya conoces automáticamente la secuencia completa de la doble hélice.
+5. ●●● Una cadena de ADN tiene 300 nucleótidos, de los cuales 90 son adenina. Calcula cuántos nucleótidos de timina tendrá la cadena complementaria y razona tu respuesta con la regla de emparejamiento.
+
+## 2. Extraer ADN de una célula
+
+6. ● ¿Para qué sirve la sal común en una extracción casera de ADN?
+7. ● ¿Qué sustancia se añade para romper las membranas celulares, incluida la del núcleo?
+8. ●● Un grupo extrae ADN de plátano pero lo tritura muy poco antes de añadir el detergente. ¿Qué esperas que ocurra con el resultado final? Razónalo.
+9. ●● Explica por qué añadir el alcohol frío como primer paso, antes que el detergente, no serviría de nada.
+10. ●●● Redacta un informe breve de laboratorio (objetivo, materiales, procedimiento, resultado esperado) para hacer, en el laboratorio del instituto, una extracción de ADN a partir de espinacas.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: imagina que, al filtrar el líquido de una extracción, te quedas por accidente solo con una de las dos cadenas del ADN. ¿Perderías para siempre la información de la cadena que falta, o hay alguna forma de recuperarla? Justifica tu respuesta.
+:::
+
+## 3. El concepto de gen
+
+11. ● Define «gen» con tus propias palabras.
+12. ● Un compañero afirma que un gen concreto «fabrica» el color de ojos de una persona. Indica qué paso intermedio se está saltando esa afirmación.
+13. ●● Un gen de una especie de ave acuática contiene la información para fabricar una enzima que participa en la incorporación de carotenoides (pigmentos anaranjados obtenidos de la dieta) a las plumas. Explica la cadena completa gen → proteína → carácter para el color del plumaje de esta ave.
+14. ●● Explica, con un ejemplo propio distinto a los vistos en el apartado, la cadena gen → proteína → carácter.
+15. ●●● Algunas personas notan un sabor amargo muy intenso en verduras como el brócoli, y otras casi no lo perciben. Investiga o razona qué tipo de proteína podría estar detrás de esa diferencia y cómo se traduciría, en la práctica, tener una forma más o menos funcional de esa proteína.
+
+## 4. El ARN: primo del ADN, con otro trabajo
+
+16. ● Completa una tabla comparativa de memoria con tres rasgos en los que se diferencian el ADN y el ARN.
+17. ● ¿Qué tipo de ARN forma parte de los ribosomas?
+18. ●● Con una analogía propia, distinta a la de un libro de recetas, explica por qué el ADN permanece en el núcleo mientras que el ARN puede salir al citoplasma.
+19. ●● Encuentras una molécula de una sola cadena que contiene adenina, guanina, citosina y uracilo. ¿Es ADN o ARN? Justifícalo citando dos pistas distintas.
+20. ●●● Explica por qué las vacunas basadas en ARN mensajero se pueden fabricar más rápido que las vacunas clásicas, relacionándolo con cómo se construye una molécula de ARN a partir de una secuencia conocida.
+
+## 5. El dogma central: de gen a proteína
+
+21. ● Nombra las dos etapas del dogma central en el orden correcto.
+22. ● ¿En qué parte de la célula ocurre la traducción?
+23. ●● Tras estimular una célula, aparecen muchas moléculas nuevas de ARN mensajero en el núcleo antes de que se detecte ninguna proteína nueva en el citoplasma. Explica ese retraso con lo que sabes del dogma central.
+24. ●● Explica qué tienen en común y en qué se diferencian la transcripción y la duplicación del ADN.
+25. ●●● Si una mutación afecta a un gen antes de que se transcriba, ¿en qué molécula o moléculas aparecerá copiado ese cambio, y en qué orden, siguiendo la cadena del dogma central?
+
+## 6. El código genético: leer el mensaje
+
+26. ● ¿Cuántas bases forman un triplete y cuántos tripletes distintos son posibles en total?
+27. ● ¿Qué significa que el código genético sea «redundante»?
+28. ●● Usando la tabla del apartado, traduce la secuencia de ARN mensajero AUG-GGC-UUU-GGC-UAA.
+29. ●● Traduce la secuencia AUG-UUU-UUU-GGC-UAA e indica la proteína resultante.
+30. ●●● Explica por qué un error de copia que cambiara el triplete de stop (UAA) por otro que sí codifica un aminoácido tendría consecuencias graves para la proteína final.

@@ -1,0 +1,86 @@
+---
+title: "Solucionario — ADN, ARN y expresión génica"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/03-adn-arn-expresion-genica-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El ADN: estructura y qué guarda
+
+1. Adenina (A), timina (T), guanina (G) y citosina (C). La regla de emparejamiento es siempre A con T y G con C.
+
+2. Las bases nitrogenadas de una cadena encajan de forma fija con las de la otra (complementariedad de bases): A solo con T, G solo con C. Ese emparejamiento constante es lo que mantiene unidas las dos cadenas de la doble hélice.
+
+3. Recorriendo la cadena dada posición por posición y sustituyendo cada letra por su pareja fija: C→G, C→G, A→T, T→A, G→C, A→T. Resultado: **G-G-T-A-C-T**.
+
+4. Porque cada base de una cadena solo puede emparejarse con una base concreta de la otra (A con T, G con C). Al conocer una cadena entera, ya se sabe qué base ocupa cada posición de la cadena opuesta, sin necesidad de observarla directamente.
+
+5. Si 90 de los 300 nucleótidos de la cadena son adenina, la cadena complementaria tendrá exactamente **90 nucleótidos de timina**, porque cada adenina de la primera cadena se empareja siempre con una timina en la segunda; el número de timinas en la cadena complementaria coincide, por tanto, con el número de adeninas de la cadena original.
+
+## Soluciones — 2. Extraer ADN de una célula
+
+6. La sal hace que las proteínas que van pegadas al ADN se despeguen de él y queden aparte, de forma que la hebra que precipite después sea de ADN más puro, no una mezcla turbia.
+
+7. El **detergente**: al estar formadas por lípidos, tanto la membrana externa de la célula como la que envuelve al núcleo se deshacen en contacto con él, y así el ADN queda suelto en el líquido.
+
+8. Si el plátano no se tritura bien, muchas células quedarán todavía intactas, con su contenido sin liberar. El resultado será una cantidad de ADN visible mucho menor de la esperada, porque solo se libera el material genético de las células que sí se han roto.
+
+9. Sin haber roto antes las membranas con el detergente, el ADN sigue encerrado dentro de las células y no está libre en el líquido. Añadir el alcohol en ese momento no serviría de nada, porque no hay ADN disuelto en la mezcla que pueda precipitar: precipitaría, como mucho, algún resto disperso, pero no la cantidad de ADN esperada.
+
+10. Objetivo: comprobar que es posible extraer y visualizar ADN de una célula vegetal usando materiales caseros. Materiales: espinacas trituradas, agua, detergente, sal común, alcohol muy frío, un colador y un tubo o vaso transparente. Procedimiento: triturar las espinacas con un poco de agua, mezclar con detergente y sal, colar el líquido resultante y añadir alcohol muy frío despacio por las paredes del recipiente. Resultado esperado: aparición de una hebra blanquecina y visible en la superficie del líquido, correspondiente al ADN precipitado de las células de espinaca.
+
+::: {.callout-note title="Recuperación resuelta"}
+No se pierde nada: la información de la cadena ausente se puede reconstruir entera a partir de la que queda, aplicando el emparejamiento fijo entre bases (adenina con timina, guanina con citosina) a cada posición de la cadena disponible.
+:::
+
+## Soluciones — 3. El concepto de gen
+
+11. Respuesta orientativa: un gen es como una receta guardada dentro del ADN, un trozo delimitado de esa larguísima molécula que trae escrito, con el alfabeto de las cuatro bases, cómo construir una proteína en concreto.
+
+12. Se salta el paso de la **proteína**. Ningún gen construye por sí solo un rasgo visible; primero da lugar a una proteína, y es el trabajo de esa proteína en el organismo (a veces combinado con condiciones del entorno) lo que termina notándose como un carácter observable.
+
+13. Ese gen trae las instrucciones para construir la enzima en cuestión. Al fabricarse, la enzima toma parte en la reacción que incorpora los carotenoides de la comida a la pluma en crecimiento. Cuanta más cantidad de esos pigmentos quede incorporada, más intenso resultará el tono anaranjado que finalmente se observa en el plumaje.
+
+14. Respuesta abierta: por ejemplo, un gen puede llevar escritas las instrucciones de una proteína implicada en endurecer la queratina de las uñas; según cómo funcione esa proteína, las uñas resultantes serán más gruesas y resistentes, o más finas y quebradizas, y eso es lo que se observa a simple vista.
+
+15. La proteína implicada sería un tipo de **receptor gustativo** de la lengua, capaz de detectar compuestos amargos presentes en el brócoli. Si el gen tiene una versión activa de ese receptor, la persona percibirá con intensidad el sabor amargo de esa verdura; si tiene una versión menos activa o inactiva, apenas lo notará, aunque otras personas sí lo perciban con fuerza.
+
+## Soluciones — 4. El ARN: primo del ADN, con otro trabajo
+
+16. Tres rasgos válidos: el número de cadenas (dos en el ADN, enrolladas entre sí, frente a una sola en el ARN); la base exclusiva de cada uno (timina en un caso, uracilo en el otro); y por dónde se mueve cada molécula dentro de la célula (el ADN nunca sale del núcleo, mientras que el ARN circula también por el citoplasma).
+
+17. El **ARN ribosómico (ARNr)**.
+
+18. Respuesta orientativa: el ADN es como el disco duro original de un ordenador, que permanece siempre guardado en un lugar seguro; el ARN es como un archivo temporal copiado en un USB que sí se puede sacar y llevar a otro sitio para trabajar con él sin arriesgar el original.
+
+19. Es **ARN**. Dos pistas: tiene una sola cadena (el ADN siempre tiene dos) y contiene uracilo (el ADN nunca lo tiene, usa timina en su lugar).
+
+20. Las vacunas de ARN mensajero se pueden fabricar más rápido porque, una vez conocida la secuencia genética de la parte del virus que se quiere imitar, basta con sintetizar directamente esa molécula de ARN en el laboratorio, sin necesidad de cultivar el virus completo ni de producir la proteína viral por otros métodos más lentos.
+
+## Soluciones — 5. El dogma central: de gen a proteína
+
+21. **Transcripción** (primero) y **traducción** (después).
+
+22. En el **citoplasma**, concretamente sobre los ribosomas.
+
+23. Ese retraso ocurre porque la transcripción (fabricar el ARN mensajero a partir del gen) ocurre en el núcleo y es un paso previo; la proteína no aparece hasta que ese ARN mensajero sale al citoplasma y se completa la traducción sobre los ribosomas. Por eso primero se acumula ARN mensajero y, un poco después, empieza a detectarse la proteína correspondiente.
+
+24. Ambas comparten el uso de la complementariedad de bases para construir una molécula nueva a partir de una cadena molde. Se diferencian en que la duplicación del ADN copia la molécula completa y usa las cuatro bases del ADN (incluida la timina), mientras que la transcripción copia solo un fragmento (un gen) y produce una molécula distinta, el ARN, que sustituye la timina por uracilo.
+
+25. El cambio aparecerá primero copiado en la molécula de **ARN mensajero**, durante la transcripción, y después, si ese ARN se traduce, el error podría reflejarse también en la secuencia de aminoácidos de la **proteína** resultante. El orden es: ADN (con el error) → ARN mensajero (con el error copiado) → proteína (posiblemente alterada).
+
+## Soluciones — 6. El código genético: leer el mensaje
+
+26. Un triplete está formado por **3 bases**, y existen 4 × 4 × 4 = **64** tripletes distintos posibles.
+
+27. Significa que un mismo aminoácido puede quedar «escrito» de más de una manera: existe más de un triplete capaz de dar la orden de incorporarlo. Gracias a eso, algunos cambios accidentales en la secuencia de bases no llegan a notarse en la proteína final.
+
+28. AUG → Metionina (inicio); GGC → Glicina; UUU → Fenilalanina; GGC → Glicina; UAA → stop. Proteína resultante: **Metionina - Glicina - Fenilalanina - Glicina**.
+
+29. AUG → Metionina (inicio); UUU → Fenilalanina; UUU → Fenilalanina; GGC → Glicina; UAA → stop. Proteína resultante: **Metionina - Fenilalanina - Fenilalanina - Glicina**.
+
+30. Si el triplete de stop cambiara por otro que sí codifica un aminoácido, el ribosoma no recibiría la señal de parada y seguiría añadiendo aminoácidos más allá del punto donde la proteína debería terminar. El resultado sería una proteína anormalmente larga, con una secuencia añadida que no debería estar ahí, lo que probablemente alteraría su forma y le impediría cumplir su función correctamente.

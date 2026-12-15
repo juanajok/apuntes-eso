@@ -1,0 +1,479 @@
+---
+title: "El reino de las plantas"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 8
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Seres vivos"
+saberes_basicos: >
+  Reconocimiento del papel de las plantas y el proceso de la nutrición
+  autótrofa, relacionándolo con su importancia para el conjunto de todos los
+  seres vivos. Identificación de las características distintivas de los
+  principales grupos. Identificación de ejemplares de plantas del entorno o de
+  interés especial por ser especies en peligro de extinción o endémicas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartado 3: leer el esquema de la fotosíntesis y el recorrido de las dos savias, y deducir de ahí qué entra y qué sale por cada parte de la planta."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+    donde: "Apartado 4: explicar por qué un musgo no puede crecer alto y un pino sí, a partir de la presencia o ausencia de vasos conductores."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    donde: "Apartado 6: qué aportan las plantas al conjunto de la vida y qué se pierde con la desaparición de un bosque o de una especie endémica."
+objetivos:
+  - "Nombrar las partes de una planta y la función de cada una"
+  - "Explicar la fotosíntesis e indicar qué entra y qué sale del proceso"
+  - "Distinguir fotosíntesis de respiración en una planta"
+  - "Clasificar una planta en musgo, helecho, gimnosperma o angiosperma"
+  - "Justificar la importancia de las plantas para el resto de los seres vivos"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_08_Reino_plantas.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_la_biodiversidad"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de indagación sobre biodiversidad vegetal del entorno. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Nombrar las partes de una planta y la función de cada una"
+    actividades: "Apartado 1 (Las partes de una planta), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar la fotosíntesis e indicar qué entra y qué sale del proceso"
+    actividades: "Apartado 3 (La fotosíntesis, y por qué no es lo único), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Distinguir fotosíntesis de respiración en una planta"
+    actividades: "Apartado 3 (La fotosíntesis, y por qué no es lo único), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Clasificar una planta en musgo, helecho, gimnosperma o angiosperma"
+    actividades: "Apartado 4 (Los cuatro grupos), ejercicios de esa sección"
+    criterio: "4.1"
+  - objetivo: "Justificar la importancia de las plantas para el resto de los seres vivos"
+    actividades: "Apartado 6 (Qué aportan las plantas), ejercicios de esa sección"
+    criterio: "5.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un sauce de setenta y cinco kilos\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | D · Seres vivos |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Célula vegetal y cloroplastos (tema 6); nutrición autótrofa y reinos (tema 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Nombrar** las partes de una planta y la función de cada una.
+2. **Explicar** la fotosíntesis: qué entra y qué sale.
+3. **Distinguir** fotosíntesis de respiración.
+4. **Clasificar** una planta en musgo, helecho, gimnosperma o angiosperma.
+5. **Justificar** la importancia de las plantas para el resto de la vida.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 6: ¿qué orgánulo hace la fotosíntesis y de qué color es?
+2. Del tema 7: ¿qué significa que una planta sea autótrofa?
+3. Del tema 6: ¿qué tres cosas tiene la célula vegetal que no tiene la animal?
+4. Del tema 5: ¿cómo se llama el proceso por el que las plantas expulsan vapor de agua?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. El **cloroplasto**, y es verde.
+2. Que fabrica su propia materia orgánica en lugar de tomarla de otros.
+3. **Pared celular**, **cloroplastos** y una **vacuola grande**.
+4. La **transpiración**.
+
+La 4 aparecía en el ciclo del agua y vuelve aquí: es el mismo proceso visto
+desde la planta.
+:::
+
+## Un sauce de setenta y cinco kilos
+
+En el siglo XVII, Jan Baptista van Helmont plantó un sauce pequeño en una maceta.
+Pesó el árbol —2,3 kg— y pesó la tierra seca —90 kg—. Y durante cinco años solo
+le añadió agua.
+
+Al cabo de ese tiempo volvió a pesarlo todo. El sauce había pasado a pesar unos
+**77 kg**. La tierra había perdido apenas unos gramos.
+
+Setenta y cinco kilos de madera nuevos, y no salieron de la tierra.
+
+**¿De dónde salió toda esa materia?**
+
+Van Helmont concluyó que del agua, y se equivocó a medias. La respuesta completa
+tardó otro siglo, y es la más contraintuitiva de este curso: la mayor parte de un
+árbol **sale del aire**.
+
+## 1. Las partes de una planta
+
+| Parte | Función |
+|---|---|
+| **Raíz** | Fija la planta al suelo y absorbe agua y sales minerales |
+| **Tallo** | Sostiene la planta y transporta las savias |
+| **Hojas** | Hacen la fotosíntesis y el intercambio de gases |
+| **Flor** | Órgano reproductor |
+| **Fruto** | Protege la semilla y ayuda a dispersarla |
+| **Semilla** | Contiene el embrión de una planta nueva |
+
+Las tres primeras son **órganos vegetativos** —sirven para vivir— y las tres
+últimas, **reproductores**. No todas las plantas tienen las seis: un musgo no
+tiene ni flores ni frutos, como verás en el apartado 4.
+
+### 1.1 La hoja por dentro
+
+La hoja es donde ocurre casi todo, y está diseñada para dos cosas a la vez:
+captar luz y controlar la pérdida de agua.
+
+- Es **plana y ancha** para interceptar el máximo de luz.
+- Está llena de **cloroplastos**, sobre todo en la cara superior.
+- En el envés tiene **estomas**: unos poros diminutos que se abren y se cierran.
+
+Por los estomas entra el CO₂, sale el oxígeno y sale también vapor de agua. Y ahí
+está el dilema de toda planta: **para comer tiene que abrir los estomas, y al
+abrirlos pierde agua**. Por eso muchas plantas de secano los cierran a mediodía
+aunque haya sol de sobra.
+
+::: {.callout-note title="Vocabulario"}
+- **Estoma**: poro microscópico del envés de la hoja por el que la planta intercambia gases.
+- **Savia bruta**: agua y sales minerales que suben de la raíz a las hojas.
+- **Savia elaborada**: alimento fabricado en las hojas que se reparte por toda la planta.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué parte de la planta absorbe el agua?
+2. ● ¿Dónde están los estomas y para qué sirven?
+3. ●● ¿Por qué las hojas son planas y anchas?
+4. ●●● Un cactus tiene las hojas convertidas en espinas. ¿Dónde hace la fotosíntesis y qué ventaja obtiene?
+
+## 2. Las dos savias
+
+Dentro del tallo hay dos sistemas de tubos, y van en sentidos contrarios:
+
+| | Savia bruta | Savia elaborada |
+|---|---|---|
+| **Qué lleva** | Agua y sales minerales | Materia orgánica fabricada |
+| **De dónde** | De la raíz | De las hojas |
+| **Hacia dónde** | A las hojas | A toda la planta |
+| **Sentido** | Hacia arriba | En todas direcciones |
+
+La savia bruta sube porque las hojas están transpirando continuamente: al
+evaporarse agua arriba, tira de la columna de agua que hay debajo, como si
+bebieras con una pajita muy larga. Un árbol grande puede subir así **cientos de
+litros al día** sin gastar energía en bombearlos.
+
+### Ejercicios
+
+1. ● ¿Qué savia sube desde la raíz?
+2. ● ¿Dónde se fabrica la savia elaborada?
+3. ●● Explica por qué sube la savia bruta sin ninguna bomba.
+4. ●●● Si haces un corte anular en la corteza de un tronco, la parte de arriba sigue viva un tiempo pero la de abajo muere antes. ¿Qué savia has cortado?
+
+## 3. La fotosíntesis, y por qué no es lo único
+
+Ya puedes contestar a lo del sauce. En los cloroplastos, con la energía de la
+luz, la planta fabrica materia orgánica:
+
+$$\underbrace{\text{CO}_2}_{\text{del aire}} +
+\underbrace{\text{agua}}_{\text{de la raíz}} +
+\underbrace{\text{luz}}_{\text{del sol}}
+\longrightarrow
+\underbrace{\text{materia orgánica}}_{\text{la planta}} +
+\underbrace{\text{oxígeno}}_{\text{al aire}}$$
+
+El carbono de esa materia orgánica viene del **CO₂ del aire**. Por eso los 75 kg
+del sauce no salieron de la tierra: salieron, literalmente, del aire y del agua.
+La tierra solo aportó unos gramos de sales minerales, que es justo lo que
+perdió.
+
+### 3.1 Las plantas también respiran
+
+Aquí está el punto que más se confunde de todo el tema.
+
+| | Fotosíntesis | Respiración |
+|---|---|---|
+| **Cuándo** | Solo con luz | **Siempre**, día y noche |
+| **Dónde** | En los cloroplastos | En las mitocondrias |
+| **Toma** | CO₂ | Oxígeno |
+| **Libera** | Oxígeno | CO₂ |
+| **Materia orgánica** | La fabrica | La consume |
+| **Energía** | La almacena | La libera |
+
+Las plantas respiran las 24 horas, igual que tú. Lo que ocurre es que **de día
+la fotosíntesis es mucho más intensa que la respiración**, y por eso el balance
+neto es que producen oxígeno.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que «las plantas respiran de noche y hacen la fotosíntesis de día», como
+si fueran dos turnos.
+
+**No es así.** La respiración no para nunca: es la manera que tiene cualquier ser
+vivo de obtener energía de su alimento. Lo que se enciende y se apaga con la luz
+es la **fotosíntesis**.
+
+De ahí sale también el mito de que las plantas en el dormitorio «roban oxígeno de
+noche». Respiran, sí, pero tan poco que su efecto es despreciable comparado con
+el de la persona que duerme al lado.
+:::
+
+### Ejemplo resuelto
+
+*Metemos una planta en una caja cerrada y transparente y la dejamos al sol.
+¿Aumenta o disminuye el oxígeno de dentro?*
+
+Ocurren las dos cosas a la vez: la planta respira, consumiendo oxígeno, y hace
+la fotosíntesis, produciéndolo.
+
+Con luz, la fotosíntesis va mucho más deprisa que la respiración. El balance es
+positivo, así que el oxígeno **aumenta**.
+
+*¿Y si tapamos la caja para que quede a oscuras?*
+
+Sin luz no hay fotosíntesis, pero la respiración sigue. Ahora el oxígeno
+**disminuye** y el CO₂ sube.
+
+### Ejercicios
+
+1. ● ¿Qué gas toma la planta del aire para hacer la fotosíntesis?
+2. ● ¿Cuándo respiran las plantas?
+3. ●● Escribe las diferencias entre fotosíntesis y respiración en cuatro puntos.
+4. ●● ¿De dónde sale la mayor parte de la masa de un árbol?
+5. ●●● Un invernadero cerrado se queda sin CO₂ una tarde soleada. ¿Qué le pasa a las plantas y por qué?
+
+### Ejemplo a medias
+
+*Escribe la ecuación de la fotosíntesis completando lo que falta.*
+
+$$\text{dióxido de carbono} + \text{______} \ \xrightarrow{\ \text{luz}\ } \
+\text{glucosa} + \text{______}$$
+
+Ahora responde: ¿de dónde saca la planta cada uno de los dos reactivos? Uno lo
+toma del `________` por las hojas y el otro del `________` por la raíz.
+
+Y la pregunta que más se falla: ese oxígeno que sale, ¿lo fabrica la planta de
+la nada o procede de alguno de los reactivos?
+
+## 4. Los cuatro grupos
+
+Las plantas se clasifican según dos cosas: si tienen **vasos conductores** y cómo
+se **reproducen**.
+
+| Grupo | Vasos | Se reproduce por | Ejemplos | Cómo se reconoce |
+|---|---|---|---|---|
+| **Musgos** | **No** | Esporas | Musgo | Pequeños, en sitios húmedos y a la sombra |
+| **Helechos** | Sí | Esporas | Helecho, cola de caballo | Hojas grandes divididas; puntos marrones en el envés |
+| **Gimnospermas** | Sí | **Semilla desnuda** | Pino, abeto, ciprés | Piñas; hojas en aguja; verdes todo el año |
+| **Angiospermas** | Sí | **Semilla en un fruto** | Encina, rosal, trigo, manzano | **Flores** y **frutos** |
+
+### 4.1 Por qué el musgo es pequeño
+
+Los musgos no tienen vasos conductores. El agua les llega célula a célula, por
+contacto, y eso limita brutalmente su tamaño: por encima de unos pocos
+centímetros el agua ya no llega arriba.
+
+Tampoco tienen raíz de verdad, solo unos filamentos que los sujetan, y necesitan
+que llueva o que haya humedad para reproducirse.
+
+Por eso los encuentras donde los encuentras: pegados al suelo, en la cara norte
+de las rocas y de los troncos, donde no da el sol.
+
+### 4.2 Semilla desnuda y semilla protegida
+
+- En las **gimnospermas** —«semilla desnuda»— la semilla se forma sobre las
+  escamas de una piña, sin nada que la envuelva.
+- En las **angiospermas** —«semilla en vasija»— la flor se transforma en fruto y
+  la semilla queda dentro.
+
+Ese fruto es lo que ha hecho a las angiospermas el grupo más numeroso con
+diferencia: protege la semilla y, sobre todo, consigue que los animales la
+transporten lejos al comérselo.
+
+::: {.callout-tip title="Recuerda"}
+La regla rápida para el campo: **si tiene flores, es angiosperma**. Si tiene
+piñas y hojas en aguja, gimnosperma. Si tiene hojas divididas y puntitos marrones
+por debajo, helecho. Si es una alfombra verde de un centímetro en la sombra,
+musgo.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: los musgos no tienen vasos conductores. ¿Qué savia les falta
+entonces, la bruta, la elaborada o las dos? ¿Cómo se apañan?
+:::
+
+### Ejemplo resuelto
+
+*Encuentras una planta de un metro, con hojas grandes muy divididas y sin
+flores. Al mirar el envés ves montoncitos marrones. ¿Qué es?*
+
+Vamos por partes:
+
+- **Un metro de altura**: tiene vasos conductores, así que no es un musgo.
+- **Sin flores ni frutos**: no es angiosperma.
+- **Sin piñas ni hojas en aguja**: no es gimnosperma.
+- **Puntos marrones en el envés**: son los **soros**, donde se producen las
+  esporas.
+
+Es un **helecho**.
+
+### Ejercicios
+
+1. ● ¿Qué grupo de plantas no tiene vasos conductores?
+2. ● ¿Qué grupo tiene flores y frutos?
+3. ●● Explica por qué los musgos no pueden ser altos.
+4. ●● ¿Qué diferencia hay entre la semilla de un pino y la de una manzana?
+5. ●●● ¿Qué ventaja da el fruto a una planta? Relaciónalo con los animales.
+
+## 5. Cómo se reproducen las angiospermas
+
+Como son el grupo más abundante y el que ves todos los días, merece un apartado.
+
+1. **Polinización.** El polen viaja de una flor a otra, llevado por el viento o
+   por un animal —abejas, mariposas, murciélagos—.
+2. **Fecundación.** El polen llega al óvulo de la flor y se unen.
+3. **Formación del fruto y la semilla.** El óvulo fecundado se convierte en
+   semilla y la flor, en fruto.
+4. **Dispersión.** El fruto se lo come un animal, o lo lleva el viento o el agua,
+   y la semilla acaba lejos de la planta madre.
+5. **Germinación.** Con agua, temperatura y oxígeno adecuados, la semilla brota.
+
+El paso 4 explica por qué muchos frutos son dulces y de colores llamativos: **no
+es casualidad ni generosidad**. Es la estrategia de la planta para que un animal
+se los coma y disperse las semillas en sus excrementos, lejos y con abono
+incluido.
+
+### Ejercicios
+
+1. ● ¿Cómo se llama el transporte del polen de una flor a otra?
+2. ●● Ordena: germinación, polinización, dispersión, fecundación.
+3. ●● ¿Por qué muchos frutos son dulces y de colores llamativos?
+4. ●●● Las plantas polinizadas por el viento suelen tener flores pequeñas y sin color, y producen muchísimo polen. Explica por qué.
+
+## 6. Qué aportan las plantas
+
+Es difícil exagerar aquí. Las plantas:
+
+- **Producen el oxígeno** de la atmósfera. El que respiras ahora salió de una
+  planta o de un alga.
+- **Están en la base de toda la alimentación.** Como viste en el tema 7, toda la
+  materia orgánica del planeta procede de organismos autótrofos.
+- **Retiran CO₂ del aire**, y por tanto frenan el aumento del efecto invernadero
+  que estudiaste en el tema 4.
+- **Sujetan el suelo** con sus raíces e impiden que la lluvia se lo lleve.
+- **Regulan el ciclo del agua** con su transpiración, como viste en el tema 5.
+- **Nos dan** madera, fibras, medicamentos, papel y casi toda la comida.
+
+Por eso la desaparición de un bosque no es solo la pérdida de unos árboles: se
+va con él el suelo, la humedad local, la fauna que dependía de él y el CO₂ que
+retiraba.
+
+Y hay especies que solo existen en un sitio del mundo —se llaman **endémicas**—.
+Cuando desaparece un endemismo, desaparece del planeta entero. En España hay
+muchos, sobre todo en las islas y en las montañas.
+
+### Ejercicios
+
+1. ● Nombra tres cosas que aportan las plantas.
+2. ● ¿Qué es una especie endémica?
+3. ●● Explica por qué al talar un bosque se pierde también suelo.
+4. ●●● Elige uno de los aportes de la lista y explica qué pasaría si desapareciera.
+
+## Resumen visual
+
+**Las partes y las savias**
+
+Raíz (absorbe) → tallo (sostiene y transporta) → hoja (fotosíntesis)
+
+| Savia bruta | Savia elaborada |
+|---|---|
+| Agua y sales, de la raíz a las hojas | Alimento, de las hojas a toda la planta |
+
+**Fotosíntesis frente a respiración**
+
+| | Fotosíntesis | Respiración |
+|---|---|---|
+| Cuándo | Solo con luz | Siempre |
+| Toma | CO₂ | O₂ |
+| Libera | O₂ | CO₂ |
+| Materia orgánica | La fabrica | La consume |
+
+**Los cuatro grupos**
+
+| | Vasos | Reproducción | Señal en el campo |
+|---|---|---|---|
+| Musgos | No | Esporas | Alfombra verde en la sombra |
+| Helechos | Sí | Esporas | Soros en el envés |
+| Gimnospermas | Sí | Semilla desnuda | Piñas y acículas |
+| Angiospermas | Sí | Semilla en fruto | **Flores y frutos** |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La mayor parte de la masa de una planta sale del CO₂ del aire, no de la tierra.
+2. La fotosíntesis fabrica materia orgánica con luz y libera oxígeno; ocurre solo de día.
+3. La respiración no para nunca, ni de día ni de noche, en las plantas igual que en ti.
+4. Sin vasos conductores no se puede ser alto: por eso los musgos son diminutos.
+5. Si tiene flores y frutos, es angiosperma, el grupo más numeroso con diferencia.
+:::
+
+## Autoevaluación
+
+1. Nombra las seis partes de una planta y la función de cada una.
+2. Explica qué son la savia bruta y la elaborada, y en qué dirección va cada una.
+3. **Verdadero o falso, justificando:** «Las plantas respiran solo de noche».
+4. Escribe la ecuación de la fotosíntesis e indica de dónde procede cada ingrediente.
+5. Explica de dónde sale la mayor parte de la materia de un árbol y en qué experimento se basa.
+6. Nombra los cuatro grupos de plantas e indica cuáles tienen vasos conductores.
+7. **Encuentra el error.** Un alumno escribe: «Los musgos son pequeños porque viven a la sombra y no les da el sol». ¿Dónde falla?
+8. ¿Qué diferencia hay entre gimnospermas y angiospermas? Pon un ejemplo de cada una.
+9. Ordena los pasos de la reproducción de una angiosperma y explica para qué sirve el fruto.
+10. Explica tres consecuencias de talar un bosque, más allá de perder los árboles.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Raíz**: fija y absorbe agua y sales. **Tallo**: sostiene y transporta. **Hojas**: fotosíntesis e intercambio de gases. **Flor**: reproducción. **Fruto**: protege y dispersa la semilla. **Semilla**: contiene el embrión.
+
+2. La **savia bruta** es agua con sales minerales y sube de la raíz a las hojas. La **savia elaborada** es el alimento fabricado en las hojas y se reparte desde ellas a toda la planta, en todas direcciones.
+
+3. **Falso.** Las plantas respiran **siempre**, día y noche, porque es como obtienen energía. Lo que solo ocurre de día es la fotosíntesis. Como de día esta última es mucho más intensa, el balance neto es que producen oxígeno.
+
+4. Dióxido de carbono + agua + luz → materia orgánica + oxígeno. El CO₂ viene del **aire**, el agua de la **raíz** y la luz del **Sol**.
+
+5. Sale del **CO₂ del aire**. Lo mostró el experimento del sauce de van Helmont: el árbol ganó unos 75 kg en cinco años mientras la tierra perdía solo unos gramos, así que la materia no podía proceder del suelo.
+
+6. Musgos (**sin** vasos), helechos, gimnospermas y angiospermas (los tres últimos **con** vasos).
+
+7. Confunde la causa con la consecuencia. Los musgos son pequeños porque **no tienen vasos conductores** y el agua no puede subir más de unos centímetros. Viven a la sombra y en humedad justamente porque, al no tener vasos ni raíz verdadera, dependen del agua del ambiente.
+
+8. La **gimnosperma** tiene la semilla desnuda sobre las escamas de una piña —un pino—. La **angiosperma** tiene flores, y la semilla queda encerrada dentro de un fruto —un manzano—.
+
+9. Polinización → fecundación → formación del fruto y la semilla → dispersión → germinación. El fruto protege la semilla y, sobre todo, consigue que un animal se lo coma y la transporte lejos de la planta madre.
+
+10. Tres cualesquiera: se pierde el suelo, que las raíces sujetaban, y la lluvia se lo lleva; se altera el ciclo del agua de la zona, porque desaparece la transpiración y llueve menos; se deja de retirar CO₂ del aire; y desaparece la fauna que dependía de ese bosque, incluidas posibles especies endémicas.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Nombrar las partes y su función | | | |
+| Explicar la fotosíntesis | | | |
+| Distinguirla de la respiración | | | |
+| Clasificar en los cuatro grupos | | | |
+| Justificar la importancia de las plantas | | | |
+:::
+
+## Para ampliar
+
+- **Real Jardín Botánico (CSIC), Madrid** — Colección viva de plantas de los cuatro grupos, con herbario y actividades educativas. Es la manera más directa de ver en una tarde todo lo de este tema. <https://www.rjb.csic.es/>
+- **Anthos — Sistema de información sobre las plantas de España** — Base de datos pública del CSIC y la Fundación Biodiversidad. Permite consultar qué especies vegetales hay citadas en tu provincia y cuáles son endémicas. <https://www.anthos.es/>

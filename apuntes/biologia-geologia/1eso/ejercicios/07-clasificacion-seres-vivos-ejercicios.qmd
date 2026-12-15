@@ -1,0 +1,77 @@
+---
+title: "Cuaderno de ejercicios — Los seres vivos y su clasificación"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/07-clasificacion-seres-vivos.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/07-clasificacion-seres-vivos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Transmitir de forma comprensible información relacionada con los contenidos de la materia de Biología y Geología, utilizando la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`07-clasificacion-seres-vivos-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Qué hacen todos los seres vivos
+
+1. ● ¿Qué tipo de nutrición tiene una zanahoria? ¿Y una hiena?
+2. ● Indica qué gas entra por las hojas de una planta y cuál sale durante la fotosíntesis.
+3. ●● ¿De dónde procede, en último término, el alimento de un tiburón? Sigue la cadena hacia atrás hasta llegar a un organismo autótrofo.
+4. ●● Cita dos ejemplos de que una planta se relaciona con el medio, distintos de los que aparecen en el apunte.
+5. ●●● Un coral no tiene cloroplastos y permanece fijo al fondo marino toda su vida, pero en sus tejidos viven millones de algas microscópicas que le proporcionan buena parte de su alimento mediante la fotosíntesis. ¿Dirías que el coral, por sí mismo, es autótrofo o heterótrofo? Razona la respuesta.
+
+## 2. Cómo se clasifica
+
+6. ● Nombra dos criterios que se usan para clasificar seres vivos.
+7. ● ¿Qué es un reino, en el sentido en que se usa en biología?
+8. ●● Una ballena y un pez espada viven en el mismo medio, tienen forma alargada y una aleta en la espalda, y sin embargo no están en el mismo grupo taxonómico. Explica por qué.
+9. ●● Explica con tus palabras el significado de la palabra «taxonomía».
+10. ●●● Un tigre y una leona pueden cruzarse en cautividad y tener una cría, llamada «ligre», que resulta estéril. ¿Son el tigre y el león la misma especie? Justifícalo con la definición de especie.
+
+## 3. Los cinco reinos
+
+11. ● ¿Qué tipo de célula tienen todos los organismos del reino moneras?
+12. ● ¿A qué reino pertenece un moho que crece sobre el pan? ¿Y un alga verde de una charca?
+13. ●● Un compañero afirma: «los hongos son un tipo de planta que no tiene flores». Da dos razones por las que esa afirmación es incorrecta.
+14. ●● ¿Qué son las arqueas y en qué se diferencian de las bacterias, aparte de en el nombre?
+15. ●●● Clasifica en su reino, razonando con la cascada de preguntas del apartado 3: una amapola, un paramecio, un champiñón y una hormiga.
+
+## 4. Ni todo encaja siempre
+
+16. ● ¿Pertenecen los virus a alguno de los cinco reinos? Justifícalo.
+17. ●● Un compañero dice que una ameba microscópica y un alga gigante de varios metros no deberían estar en el mismo reino, porque no se parecen en nada. ¿Qué le responderías, teniendo en cuenta cómo está formado el reino protoctista?
+18. ●● Explica por qué se dice que la clasificación en cinco reinos es un modelo y no una ley de la naturaleza.
+19. ●●● Un liquen cubre la corteza de troncos muy viejos y también algunos tejados de pizarra, superficies donde casi no crece ninguna otra cosa. Explica qué aporta cada uno de los dos seres vivos que forman esa asociación.
+
+## 5. Cómo se nombra una especie
+
+20. ● ¿Cuántas palabras tiene un nombre científico y en qué idioma se escriben?
+21. ● Corrige, si hace falta, la forma de escribir estos nombres: felis catus, PANTHERA LEO, Ursus Arctos.
+22. ●● ¿Por qué resulta útil que todos los científicos del mundo usen el mismo nombre en latín para una especie, en lugar del nombre común de su propio idioma?
+23. ●● ¿Quién propuso el sistema de nomenclatura binomial y en qué siglo?
+24. ●●● El gato doméstico es *Felis catus* y el gato montés es *Felis silvestris*. ¿Qué te dice esto sobre el parentesco entre ambos?
+
+## 6. Identificar con una clave
+
+25. ● Usa la clave del apartado 6: un animal tiene columna vertebral y el cuerpo cubierto de pelo. ¿A qué grupo llega la clave?
+26. ●● Usa la clave del apartado 6: un animal no tiene columna vertebral, tiene el cuerpo dividido en tres partes y seis patas. ¿A qué grupo llega?
+27. ●● ¿Qué tienen en común todas las claves dicotómicas que has usado en este tema y en el tema 3, aunque sirvan para identificar cosas distintas?
+28. ●●● Un excursionista encuentra bajo una piedra un animal pequeño, sin columna vertebral, con el cuerpo dividido en tres partes, seis patas y sin alas. Recórrelo por la clave del apartado 6 e indica qué información sobre ese animal **no** puedes obtener solo con estos datos.
+
+## Reto final
+
+29. ●● Un naturalista describe un organismo que vive bajo la corteza de un tronco en descomposición: es pluricelular, sus células tienen pared, se alimenta absorbiendo materia orgánica del tronco y se reproduce por esporas. Aplica la cascada de preguntas de los cinco reinos, paso a paso, y di a qué reino pertenece.
+30. ●●● El nombre científico completo de la salamandra común es *Salamandra salamandra*. Indica qué información aporta cada una de las dos palabras, corrige el nombre si apareciera escrito como «salamandra Salamandra», y explica a qué reino pertenece este animal aplicando la cascada de preguntas del apartado 3.
+31. ●●● Une lo del apartado 2 y lo del apartado 3: explica por qué, para decidir el reino de un organismo, no sirve fijarse en si se parece por fuera a otro ser vivo ya conocido, sino en los criterios de tipo de célula, número de células y tipo de nutrición.

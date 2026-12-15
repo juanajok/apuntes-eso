@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Probabilidad"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/12-probabilidad.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/12-probabilidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "6.2"
+    texto: "Reconocer la aportación de las matemáticas al progreso de la humanidad y su contribución a la superación de los retos que demanda la sociedad actual."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-probabilidad-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Fenómenos deterministas y aleatorios
+
+1. ● Clasifica: «calentar hielo a presión atmosférica siempre lo funde a 0 °C».
+2. ● Clasifica: «el número de mensajes que recibirás mañana en el móvil».
+3. ●● Propón dos situaciones cotidianas tuyas, una determinista y otra aleatoria, y explica por qué lo son.
+4. ●● ¿Es aleatorio el resultado de una partida de ajedrez entre dos jugadores expertos? Razona tu respuesta pensando en qué depende de la suerte y qué depende de la habilidad.
+
+## 2. El espacio muestral
+
+5. ● Escribe el espacio muestral de lanzar una moneda.
+6. ● Escribe el espacio muestral de extraer una canica de una bolsa con una blanca, una negra y una roja.
+7. ●● Describe el espacio muestral de lanzar dos dados (puedes usar una tabla de doble entrada) y di cuántos resultados tiene en total.
+8. ●● Un dado y una bolsa con una bola verde y una amarilla se usan a la vez: escribe el espacio muestral combinado y di cuántos resultados posibles hay.
+9. ●●● Escribe el espacio muestral de lanzar cuatro monedas. ¿Cuántos resultados hay en total? Relaciónalo con una potencia de 2.
+
+## 3. Sucesos: seguro, imposible y contrario
+
+10. ● En una baraja de 40 cartas, indica la probabilidad de que salga «una carta que sea de algún palo» (suceso seguro) y de que salga «un 12» (suceso imposible).
+11. ● Si $P(B) = 0{,}7$, halla $P(\bar{B})$.
+12. ●● Una bolsa contiene 5 bolas verdes y 3 amarillas. Obtén $P(\text{verde})$ y $P(\text{no verde})$.
+13. ●● La probabilidad de que un vuelo salga con retraso es del 20 %. Deduce la probabilidad de que salga puntual.
+
+## 4. Laplace en experimentos compuestos
+
+14. ● Calcula $P(\text{las dos cruces})$ al lanzar dos monedas.
+15. ● Calcula $P(\text{ninguna cruz})$ al lanzar dos monedas y, usando el suceso contrario, deduce $P(\text{al menos una cruz})$.
+16. ●● Combina el lanzamiento de un dado y una moneda para hallar $P(\text{número impar y cruz})$.
+17. ●● Lanza (mentalmente) dos dados y obtén la probabilidad de que la suma de sus caras valga 3.
+18. ●●● Lanza (mentalmente) dos dados y obtén la probabilidad de que la suma de sus caras sea menor que 4.
+
+## 5. Frecuencia relativa y la ley de los grandes números
+
+19. ● Se lanza una moneda 400 veces y sale cruz 189 veces. Calcula la frecuencia relativa de cruz.
+20. ●● Un fabricante quiere saber si un tostador concreto se estropeará este año. Razona por qué Laplace no sirve aquí y qué habría que hacer en su lugar.
+21. ●● Se lanza un dado 50 veces y sale un 3 en 12 ocasiones. Calcula la frecuencia relativa. ¿Se aleja mucho de $\frac{1}{6}$? ¿Por qué crees que pasa eso con pocas repeticiones?
+22. ●●● Explica con tus palabras qué relación hay entre el número de repeticiones de un experimento y la fiabilidad de su frecuencia relativa como estimación de la probabilidad.
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 4: describe el espacio muestral que resulta de lanzar dos dados y, a partir de él, obtén la probabilidad de que la suma de sus caras valga 5.
+24. ●●● Une lo aprendido en los apartados 3 y 4: al lanzar dos monedas, obtén $P(\text{ninguna cara})$ y, a partir de ese dato, la probabilidad del suceso contrario, «al menos una cara».
+25. ●●● Une lo aprendido en los apartados 1 y 5: propón un experimento aleatorio cuyos resultados no sean igual de probables, y explica cómo emplearías la frecuencia relativa, en lugar de Laplace, para estimar la probabilidad de uno de sus resultados.

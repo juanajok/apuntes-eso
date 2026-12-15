@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Árbol de clasificación de la materia</title>
+  <desc id="desc">Esquema que parte de la materia y se bifurca según dos preguntas. Primera pregunta: ¿una sola sustancia o varias? Si es una sola, es sustancia pura, con composición y propiedades fijas. Si son varias, es mezcla, de composición variable y separable por medios físicos. Segunda pregunta, solo para las mezclas: ¿distingues los componentes? Si no los distingues es homogénea, también llamada disolución, y se describe como soluto más disolvente. Si los distingues es heterogénea.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <rect x="290" y="16" width="140" height="48" rx="7" fill="#1f2933" fill-opacity="0.14" stroke="#1f2933" stroke-width="2.4"/>
+  <text x="360.0" y="42" class="tt" text-anchor="middle">MATERIA</text>
+  <path d="M 360 64 V 90.0 H 150 V 116" fill="none" stroke="#7b8794" stroke-width="1.6"/>
+  <path d="M 360 64 V 90.0 H 570 V 116" fill="none" stroke="#7b8794" stroke-width="1.6"/>
+  <text x="360" y="106" class="pq" text-anchor="middle">¿una sola sustancia, o varias?</text>
+  <rect x="40" y="116" width="220" height="92" rx="7" fill="#3d6b8c" fill-opacity="0.14" stroke="#3d6b8c" stroke-width="1.6"/>
+  <text x="150.0" y="142" class="tt" text-anchor="middle">Sustancia pura</text>
+  <text x="150.0" y="162" class="pq" text-anchor="middle">composición fija</text>
+  <text x="150.0" y="178" class="pq" text-anchor="middle">propiedades fijas</text>
+  <text x="150.0" y="194" class="pq" text-anchor="middle">agua destilada, hierro, oro</text>
+  <rect x="460" y="116" width="220" height="92" rx="7" fill="#c0563a" fill-opacity="0.14" stroke="#c0563a" stroke-width="1.6"/>
+  <text x="570.0" y="142" class="tt" text-anchor="middle">Mezcla</text>
+  <text x="570.0" y="162" class="pq" text-anchor="middle">composición variable</text>
+  <text x="570.0" y="178" class="pq" text-anchor="middle">se separa por medios físicos</text>
+  <text x="570.0" y="194" class="pq" text-anchor="middle">aire, agua del mar, granito</text>
+  <path d="M 570 208 V 229.0 H 400 V 250" fill="none" stroke="#7b8794" stroke-width="1.6"/>
+  <path d="M 570 208 V 229.0 H 610 V 250" fill="none" stroke="#7b8794" stroke-width="1.6"/>
+  <text x="500" y="242" class="pq" text-anchor="middle">¿distingues los componentes?</text>
+  <rect x="290" y="250" width="220" height="92" rx="7" fill="#c0563a" fill-opacity="0.14" stroke="#c0563a" stroke-width="1.6"/>
+  <text x="400.0" y="276" class="tt" text-anchor="middle">Homogénea</text>
+  <text x="400.0" y="296" class="pq" text-anchor="middle">no distingues nada</text>
+  <text x="400.0" y="312" class="pq" text-anchor="middle">= disolución</text>
+  <text x="400.0" y="328" class="pq" text-anchor="middle">agua con sal, acero</text>
+  <rect x="530" y="250" width="160" height="92" rx="7" fill="#c0563a" fill-opacity="0.14" stroke="#c0563a" stroke-width="1.6"/>
+  <text x="610.0" y="276" class="tt" text-anchor="middle">Heterogénea</text>
+  <text x="610.0" y="296" class="pq" text-anchor="middle">sí los distingues</text>
+  <text x="610.0" y="312" class="pq" text-anchor="middle">a simple vista</text>
+  <text x="610.0" y="328" class="pq" text-anchor="middle">agua y arena</text>
+  <path d="M 400 342 V 354.0 H 400 V 366" fill="none" stroke="#7b8794" stroke-width="1.6"/>
+  <rect x="290" y="366" width="220" height="32" rx="7" fill="#3d7ea6" fill-opacity="0.14" stroke="#3d7ea6" stroke-width="1.6"/>
+  <text x="400.0" y="392" class="tt" text-anchor="middle">soluto + disolvente</text>
+</svg>

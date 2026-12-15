@@ -1,0 +1,75 @@
+---
+title: "Cuaderno de ejercicios — La función de relación: sistema nervioso y sentidos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/07-funcion-relacion.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/07-funcion-relacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante modelos y diagramas, utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`07-funcion-relacion-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. El esquema que lo explica todo
+
+1. ● Ordena estos cinco términos en el orden en que aparecen en la función de relación: efector, estímulo, receptor, respuesta, centro de coordinación.
+2. ● ¿Qué dos tipos de estructura pueden actuar como efector? Pon un ejemplo de respuesta propio de cada tipo.
+3. ●● Aplica el esquema completo a esta situación: notas un pinchazo de hambre a media tarde y coges una pieza de fruta del frutero.
+4. ●● Un perro percibe que se acerca su dueño y empieza a mover la cola con fuerza. Indica qué parte de la situación corresponde a cada elemento del esquema.
+5. ●●● Un aparato detecta automáticamente que una habitación se queda a oscuras y enciende una luz. Explica por qué, aunque siga los mismos pasos de detección y respuesta, no tiene sentido llamarlo «función de relación» en el sentido biológico del término.
+
+## 2. Los receptores: los sentidos
+
+6. ● ¿Qué órgano capta las vibraciones del aire y las transforma en señal nerviosa?
+7. ● Indica qué estructura y qué tipo de estímulo detecta el sentido del gusto.
+8. ●● Una persona sufre una infección de oído y, en los días siguientes, nota mareos y pérdida de equilibrio al andar. Relaciona ese síntoma con la localización del sentido del equilibrio.
+9. ●● Con un ejemplo distinto al de notar frío sin dolor, explica por qué se afirma que el tacto agrupa en realidad varios sentidos distintos.
+10. ●●● Dos personas miran la misma fotografía y describen colores distintos en una de las prendas de ropa. Explica por qué ese desacuerdo no demuestra que a una de ellas «le falle la vista», y qué relación tiene con la idea de que «verlo con los propios ojos» no basta como prueba en ciencia.
+
+## 3. El sistema nervioso
+
+11. ● Nombra la parte de la neurona que recibe la señal y la que la transmite hacia la siguiente célula.
+12. ● **Verdadero o falso, justificando:** «El impulso nervioso puede recorrer una neurona indistintamente en cualquiera de los dos sentidos, según convenga».
+13. ●● Explica qué ocurre exactamente en la sinapsis y por qué buena parte de los medicamentos que afectan al comportamiento actúan precisamente ahí.
+14. ●● Una persona sufre una lesión leve en el cerebelo y otra sufre una lesión de la misma gravedad en el bulbo raquídeo. Explica por qué las consecuencias son tan distintas, a partir de la función de cada estructura.
+15. ●●● Un compañero de clase asegura que «las personas solo usamos una pequeña parte del cerebro; el resto está de reserva por si acaso». Rebate esa afirmación con al menos dos argumentos distintos.
+
+## 4. Actos voluntarios y actos reflejos
+
+16. ● Indica si decide el cerebro o la médula espinal en un acto reflejo.
+17. ● Clasifica en voluntario o reflejo: firmar un examen, toser al atragantarte, saludar con la mano, apartar el pie al pisar algo afilado.
+18. ●● Ordena estos elementos de un arco reflejo: neurona motora, receptor, médula espinal, músculo, neurona sensitiva.
+19. ●● Explica por qué un acto reflejo resulta más rápido que uno voluntario, señalando qué trayecto se evita.
+20. ●●● Al explorar el reflejo rotuliano, el médico golpea el tendón situado bajo la rodilla y la pierna se extiende sin que el paciente decida nada. Explica qué utilidad tiene comprobar ese reflejo para valorar el estado del sistema nervioso de una persona.
+
+## 5. El otro sistema de coordinación: el endocrino
+
+21. ● ¿Por qué medio viaja una hormona hasta las células que la necesitan?
+22. ● Cita una hormona que regule el nivel de glucosa en sangre y la glándula que la produce.
+23. ●● Aparte de la rapidez con la que actúa cada uno, señala otros dos rasgos en los que se diferencian el sistema nervioso y el endocrino.
+24. ●● Explica por qué una hormona que circula por todo el cuerpo a través de la sangre solo produce efecto en unos órganos concretos y no en todos.
+25. ●●● Una persona recibe una noticia totalmente inesperada: primero pega un respingo brusco sin pensarlo y, unos segundos después, nota el corazón acelerado y las manos húmedas, sensación que tarda varios minutos en desaparecer. Explica qué sistema de coordinación interviene en cada una de esas dos fases y por qué.
+
+## 6. Cuidar el sistema nervioso
+
+26. ● ¿Qué proceso realiza el sistema nervioso mientras dormimos, en relación con lo aprendido durante el día?
+27. ● Nombra dos medidas de protección física para evitar lesiones graves del sistema nervioso.
+28. ●● Explica en qué parte de la comunicación entre neuronas actúan sustancias como el alcohol o la nicotina, y qué le hacen a esa comunicación.
+29. ●● ¿Por qué el consumo de alcohol resulta más perjudicial para el sistema nervioso de una persona de 14 años que para el de una persona de 40?
+30. ●●● Una alumna se acuesta siempre pasada la medianoche mirando el móvil y después le cuesta concentrarse en clase. Relaciona ese hábito con dos ideas del tema: qué efecto tiene la luz de las pantallas sobre la señal de sueño, y qué función cumple el sueño respecto a lo estudiado ese día.

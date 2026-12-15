@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Inecuaciones y sistemas de inecuaciones"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/06-inecuaciones-sistemas-inecuaciones.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/06-inecuaciones-sistemas-inecuaciones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+inecuaciones y sistemas de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`06-inecuaciones-sistemas-inecuaciones-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Inecuaciones de primer y segundo grado
+
+1. ● Resuelve $3x-12>0$.
+2. ● Resuelve $-2x+10\le0$.
+3. ●● Resuelve $x^2-25\le0$.
+4. ●● Resuelve $x^2-7x>0$.
+5. ●●● Resuelve $-x^2+36\ge0$ (fíjate en que el coeficiente principal es negativo).
+6. ●●● Resuelve $x^2+6x+9>0$ (¿qué le ocurre a la solución cuando la raíz es doble?).
+7. ●●● Un compañero afirma que, para resolver cualquier inecuación de segundo grado, basta con hallar las raíces y quedarse siempre con el intervalo situado entre ellas. Explica por qué esa regla falla cuando el coeficiente principal es negativo, y qué hay que comprobar en cada caso para no equivocarse.
+
+## 2. Sistemas de inecuaciones con una variable
+
+1. ● Resuelve $\begin{cases}x+5>0\\x-9\le0\end{cases}$.
+2. ● Resuelve $\begin{cases}4x\ge-16\\3x<21\end{cases}$.
+3. ●● Resuelve $\begin{cases}x^2-36\le0\\x>1\end{cases}$, donde una de las dos condiciones es de segundo grado y la otra de primer grado.
+4. ●● Plantea, tú mismo, un sistema de inecuaciones con una variable que tenga como solución exactamente el intervalo $[-2,10)$.
+5. ● Resuelve $\begin{cases}x-10>0\\x+2\le15\end{cases}$.
+6. ●●● Resuelve $\begin{cases}5x+15\ge0\\x^2-49<0\end{cases}$.
+7. ●●● Dos amigos plantean, cada uno, una inecuación con una variable, y ninguno de los dos intervalos solución tiene ningún punto en común con el otro. Razona qué se puede afirmar sobre la solución del sistema formado por esas dos inecuaciones juntas.
+
+## 3. Sistemas de inecuaciones con dos variables
+
+1. ● Comprueba si el punto $(2,2)$ cumple las tres inecuaciones del sistema $\begin{cases}x+y\le10\\x\ge0\\y\ge0\end{cases}$.
+2. ● Comprueba si el punto $(9,9)$ cumple el mismo sistema.
+3. ●● Averigua cómo es la región solución del sistema $\begin{cases}x-y\le3\\y\le5\end{cases}$, hallando antes dónde corta cada recta frontera a los ejes de coordenadas.
+4. ●●● Una pastelería elabora panes ($x$) y tartas ($y$) sujeta a las restricciones $3x+5y\le90$, $x\ge0$, $y\ge0$. Comprueba si, con esos límites, le es posible elaborar 20 panes y 6 tartas en un mismo día.
+5. ● Con el sistema del ejercicio 4, comprueba si es posible elaborar 4 panes y 4 tartas.
+6. ●● Averigua en qué puntos toca la recta frontera $3x+5y=90$ del ejercicio 4 a cada uno de los dos ejes, y describe brevemente qué forma tiene la región solución del sistema completo.
+7. ●●● Explica por qué, al incorporar una tercera inecuación a un sistema de dos variables que ya tenía una región solución, esa región nunca puede ampliarse: como mucho permanece igual, o se reduce.
+
+## Reto final
+
+1. ●●● Retoma la inecuación $x^2+6x+9>0$ del apartado 1 (ejercicio 6). Indica para qué valor exacto de $x$ la expresión vale $0$ y, por tanto, ese punto queda excluido de la solución, aunque el resto de la recta real sí la cumpla.
+2. ●●● Retoma el sistema $\begin{cases}x^2-36\le0\\x>1\end{cases}$ del apartado 2 (ejercicio 3). Compara su solución con la que tendría la inecuación $x^2-36\le0$ resuelta ella sola, y describe qué parte de esta última se pierde al añadir la segunda condición.
+3. ●●● Retoma el sistema de la pastelería del apartado 3 (ejercicios 4 a 6). Si un día decidiera no elaborar ningún pan ($x=0$), calcula cuántas tartas como máximo le permite fabricar la restricción $3x+5y\le90$.
+4. ●●● Sintetiza los tres apartados: en resolver una inecuación sola (apartado 1), un sistema de inecuaciones con una variable (apartado 2) y un sistema con dos variables (apartado 3), explica qué significa en cada caso la palabra "intersección" y por qué añadir condiciones nunca puede ampliar el conjunto de soluciones, solo mantenerlo o reducirlo.

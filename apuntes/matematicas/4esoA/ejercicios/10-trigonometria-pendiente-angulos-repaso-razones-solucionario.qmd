@@ -1,0 +1,117 @@
+---
+title: "Solucionario — Trigonometría: pendiente, ángulos y repaso de razones"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/10-trigonometria-pendiente-angulos-repaso-razones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Pendiente y ángulo
+
+1. $\tan\alpha=5 \Rightarrow \alpha=\arctan(5)\approx78{,}69°$.
+
+2. $\tan\alpha=0{,}25 \Rightarrow \alpha=\arctan(0{,}25)\approx14{,}04°$.
+
+3. $m=\tan(10°)\approx0{,}176$.
+
+4. $m_1\cdot m_2=3\cdot\left(-\dfrac{1}{3}\right)=-1$: son perpendiculares.
+   $\alpha_1=\arctan(3)\approx71{,}57°$; como $m_2$ es negativa, su recta
+   forma un ángulo obtuso: $\alpha_2=180°-\arctan(1/3)\approx
+   180°-18{,}43°=161{,}57°$.
+
+5. $m=-1$, que es negativa, así que el ángulo es obtuso:
+   $\alpha=180°-\arctan(1)=180°-45°=135°$.
+
+6. $m=\tan(22°)\approx0{,}404$.
+
+7. $m_1\cdot m_2=\dfrac{2}{5}\cdot\left(-\dfrac{5}{2}\right)=-1$: son
+   perpendiculares. $\alpha_1=\arctan(2/5)\approx21{,}80°$; para la
+   segunda, al ser $m_2$ negativa: $\alpha_2=180°-\arctan(5/2)\approx
+   180°-68{,}20°=111{,}80°$.
+
+## Soluciones — 2. Repaso de las razones trigonométricas
+
+1. Con hipotenusa $10$ y cateto opuesto $6$ (el otro cateto mide $8$):
+   $\sin\alpha=0{,}6$; $\cos\alpha=0{,}8$; $\tan\alpha=0{,}75$.
+
+2. Con hipotenusa $29$ y cateto opuesto $20$ (el otro cateto mide $21$):
+   $\sin\alpha=20/29\approx0{,}690$; $\cos\alpha=21/29\approx0{,}724$;
+   $\tan\alpha=20/21\approx0{,}952$.
+
+3. $\alpha=\arccos(0{,}8)\approx36{,}87°$.
+
+4. $\tan(40°)=\dfrac{h}{15} \Rightarrow h=15\cdot\tan(40°)\approx
+   15\cdot0{,}8391\approx12{,}59$ m.
+
+5. Con hipotenusa $26$ y cateto opuesto $24$ (el otro cateto mide $10$):
+   $\sin\alpha=24/26\approx0{,}923$; $\cos\alpha=10/26\approx0{,}385$;
+   $\tan\alpha=2{,}4$.
+
+6. $\beta=\arcsin(0{,}96)\approx73{,}74°$.
+
+7. El ángulo del ejercicio 6 ($\approx73{,}74°$) es mayor que el del
+   ejercicio 3 ($\approx36{,}87°$). Tiene sentido: un coseno de $0{,}8$
+   deja bastante recorrido hasta $90°$, mientras que un seno de $0{,}96$
+   ya está muy cerca del máximo valor posible ($1$), que se alcanza
+   precisamente en $90°$; por eso ese ángulo debe estar mucho más
+   próximo a los $90°$ que el otro.
+
+## Soluciones — 3. Ecuación fundamental de la trigonometría
+
+1. $\cos^2\alpha=1-0{,}5^2=0{,}75 \Rightarrow \cos\alpha=\sqrt{0{,}75}
+   \approx0{,}866$. $\tan\alpha=\dfrac{0{,}5}{0{,}866}\approx0{,}577$.
+
+2. $\sin^2\alpha=1-0{,}8^2=0{,}36 \Rightarrow \sin\alpha=0{,}6$.
+   $\tan\alpha=\dfrac{0{,}6}{0{,}8}=0{,}75$. Estos son los mismos tres
+   valores obtenidos en el ejercicio 1 del apartado anterior, porque
+   partir de $\cos\alpha=0{,}8$ y partir de un triángulo $6$-$8$-$10$
+   describen exactamente el mismo ángulo.
+
+3. $\cos^2\alpha=1-0{,}96^2=1-0{,}9216=0{,}0784 \Rightarrow
+   \cos\alpha=\sqrt{0{,}0784}=0{,}28$.
+
+4. Del triángulo de catetos $20$ y $21$ (hipotenusa $29$):
+   $\sin\alpha=20/29\approx0{,}690$; $\cos\alpha=21/29\approx0{,}724$.
+   Comprobación: $\left(\dfrac{20}{29}\right)^2+
+   \left(\dfrac{21}{29}\right)^2=\dfrac{400+441}{841}=\dfrac{841}{841}=1$.
+   ✓
+
+5. $\sin^2\alpha=1-0{,}96^2=0{,}0784 \Rightarrow \sin\alpha=0{,}28$.
+   $\tan\alpha=\dfrac{0{,}28}{0{,}96}\approx0{,}292$.
+
+6. Del triángulo de catetos $10$ y $24$ (hipotenusa $26$):
+   $\sin\alpha=24/26\approx0{,}923$; $\cos\alpha=10/26\approx0{,}385$.
+   Comprobación: $\dfrac{24/26}{10/26}=\dfrac{24}{10}=2{,}4$, que coincide
+   con la tangente dada.
+
+7. En el ejercicio 3, el $0{,}96$ es el seno, y de él se obtiene un
+   coseno pequeño ($0{,}28$), porque cuando el seno está cerca de $1$ el
+   ángulo está cerca de $90°$ y su coseno se acerca a $0$. En el
+   ejercicio 5, el $0{,}96$ es el coseno, y de él se obtiene un seno
+   pequeño ($0{,}28$), por la razón simétrica: un coseno cercano a $1$
+   corresponde a un ángulo cercano a $0°$, con seno próximo a $0$. Son
+   dos ángulos distintos (uno cercano a $90°$ y otro cercano a $0°$) que
+   comparten el mismo número de partida en razones diferentes.
+
+## Reto final
+
+1. $\tan\alpha=0{,}75$, que es la misma tangente que la del ejercicio 1
+   del apartado 2 ($6/8=0{,}75$): $\alpha=\arctan(0{,}75)\approx36{,}87°$,
+   el mismo ángulo hallado allí mediante el coseno.
+
+2. Del ejercicio 1 del apartado 2: $\sin\alpha=0{,}6$, $\cos\alpha=0{,}8$.
+   $0{,}6^2+0{,}8^2=0{,}36+0{,}64=1$. ✓ Se cumple la ecuación
+   fundamental.
+
+3. La pendiente $20/21$ coincide con la tangente hallada en el
+   ejercicio 2 del apartado 2, cuyo triángulo daba $\sin\alpha=
+   20/29\approx0{,}690$. Por tratarse del mismo ángulo, ese es también el
+   seno pedido, sin necesidad de calcular $\alpha$.
+
+4. Para $\tan\alpha=\dfrac{2}{5}$: usando el triángulo de catetos $2$ y
+   $5$ (hipotenusa $\sqrt{29}$), $\sin\alpha=\dfrac{2}{\sqrt{29}}
+   \approx0{,}371$ y $\cos\alpha=\dfrac{5}{\sqrt{29}}\approx0{,}928$.
+   Comprobación: $0{,}371^2+0{,}928^2\approx0{,}138+0{,}862=1$. ✓

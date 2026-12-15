@@ -1,0 +1,136 @@
+---
+title: "Solucionario — Números reales: conjuntos, intervalos y estimación"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/01-numeros-reales-conjuntos-intervalos-estimacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Conjuntos numéricos
+
+1. $-12$ es un entero negativo: $\mathbb{Z}$. $\dfrac{7}{4}$ no es entero:
+   $\mathbb{Q}$. $0$ es natural: $\mathbb{N}$.
+
+2. $\sqrt{16}=4$: al ser un cuadrado perfecto, el resultado es un número
+   natural, $\mathbb{N}$. $\sqrt{10}$ no es exacta ($10$ no es un
+   cuadrado perfecto): $\mathbb{I}$.
+
+3. $5{,}3\overline{2}$ es un decimal periódico, tiene fracción
+   generatriz: $\mathbb{Q}$. $-\sqrt{3}$ no es exacta: $\mathbb{I}$.
+
+4. Todo número natural $n$ se puede escribir como $n$ o como
+   $-(-n)$, es decir, encaja en la definición de entero (un natural o el
+   opuesto de un natural). A su vez, todo entero $n$ se puede escribir
+   como la fracción $\dfrac{n}{1}$, que es un cociente de dos enteros, así
+   que también es racional; y todo racional es, por definición, un
+   número real. Por eso un número natural pertenece, a la vez, a los
+   cuatro conjuntos.
+
+5. $-\sqrt{64}=-8$: pese a la apariencia de raíz, al simplificarla se
+   obtiene un número entero: $\mathbb{Z}$.
+
+6. $7{,}0=7$: $\mathbb{N}$. $-\sqrt{20}$ no es exacta ($20$ no es un
+   cuadrado perfecto): $\mathbb{I}$.
+
+7. Ejemplo válido de racional no entero: $\dfrac{5}{2}$ (no se puede
+   escribir sin parte fraccionaria, así que no es entero, pero sí es
+   cociente de dos enteros). Ejemplo válido de real no racional:
+   $\sqrt{7}$ (no es exacta, así que no tiene fracción generatriz, pero
+   sí es un punto de la recta real).
+
+## Soluciones — 2. Intervalos y semirrectas
+
+1. $(-5,+\infty)$.
+
+2. $(-\infty,8]$.
+
+3. $(1,9]$.
+
+4. La unión $(-\infty,-3)\cup(2,+\infty)$ representado en la recta real
+   son dos semirrectas: una hacia la izquierda que termina justo antes
+   del $-3$ (sin incluirlo), y otra hacia la derecha que empieza justo
+   después del $2$ (sin incluirlo). Los números que **no** pertenecen a
+   esa unión son los del intervalo $[-3,2]$, es decir, todos los
+   comprendidos entre $-3$ y $2$, ambos incluidos.
+
+5. $[-6,0)$.
+
+6. Los números excluidos de $[-2,5]$ son los que quedan estrictamente
+   antes de $-2$ o estrictamente después de $5$: $(-\infty,-2)\cup
+   (5,+\infty)$.
+
+7. En ambos casos, el extremo incluido ($3$) se representa igual, con un
+   círculo relleno. La diferencia radical está en el otro lado: en
+   $[3,7]$ el conjunto termina en un segundo extremo también definido
+   ($7$), mientras que en $[3,+\infty)$ no hay ningún límite superior:
+   el conjunto continúa indefinidamente hacia la derecha.
+
+## Soluciones — 3. Estimación con acotación del error
+
+1. Estimación central: $24$ m. Intervalo: $[22,26]$ m.
+
+2. Área mínima: $10\cdot5=50$ cm². Área máxima: $12\cdot7=84$ cm². Área
+   $\in[50,84]$ cm², con estimación central $11\cdot6=66$ cm².
+
+3. Volumen mínimo: $6\cdot20=120$ litros. Volumen máximo: $9\cdot20=180$
+   litros. Volumen $\in[120,180]$ litros, con estimación central
+   $7{,}5\cdot20=150$ litros.
+
+4. Si una cantidad está en $[a_1,a_2]$ y otra en $[b_1,b_2]$, el valor
+   más pequeño posible de la suma se obtiene sumando los dos valores más
+   pequeños, $a_1+b_1$, y el más grande posible sumando los dos valores
+   más grandes, $a_2+b_2$: no hay ninguna combinación cruzada que dé un
+   resultado más extremo, porque sumar es una operación que crece si
+   crece cualquiera de los dos sumandos. Por eso el intervalo de la suma
+   es, simplemente, $[a_1+b_1,\ a_2+b_2]$. Al multiplicar, en cambio, hay
+   que comprobar las cuatro combinaciones posibles de extremos para saber
+   cuál da el mínimo y cuál el máximo.
+
+5. Estimación central: $4$ m. Intervalo: $[3{,}5,4{,}5]$ m.
+
+6. El volumen que entra está en $[15\cdot10,\ 18\cdot10]=[150,180]$
+   litros; el que sale está en $[2\cdot10,\ 4\cdot10]=[20,40]$ litros.
+   El volumen neto mínimo se obtiene con la entrada mínima y la salida
+   **máxima**: $150-40=110$ litros. El máximo, con la entrada máxima y
+   la salida **mínima**: $180-20=160$ litros. Volumen neto
+   $\in[110,160]$ litros.
+
+7. En una suma, el mínimo del resultado se obtiene combinando los dos
+   mínimos, y el máximo combinando los dos máximos (ejercicio 4). En una
+   resta, en cambio, los extremos se combinan **cruzados**: el mínimo
+   del resultado sale de restar el máximo de la segunda cantidad al
+   mínimo de la primera, y el máximo sale de restar el mínimo de la
+   segunda al máximo de la primera, tal y como se ha hecho en el
+   ejercicio 6. Esto ocurre porque restar una cantidad grande hace que
+   el resultado sea más pequeño, así que el peor caso para el mínimo es
+   restar lo máximo posible, no lo mínimo.
+
+## Reto final
+
+1. $-\sqrt{64}=-8$, que se sitúa en la recta real ocho unidades a la
+   izquierda del $0$. Como $-8<-3$, sí pertenece al intervalo
+   $(-\infty,-3)$.
+
+2. Caudal de entrada central: $16{,}5$ L/min, durante $10$ minutos:
+   $165$ litros. Caudal de salida central: $3$ L/min, durante $10$
+   minutos: $30$ litros. Volumen neto central: $165-30=135$ litros, que
+   efectivamente está dentro del intervalo $[110,160]$ obtenido en el
+   ejercicio 6 del apartado 3.
+
+3. $\dfrac{5}{2}=2{,}5$ sí pertenece a $(0,5)$: es un ejemplo de racional
+   no entero dentro de ese intervalo. $\sqrt{7}\approx2{,}65$ también
+   pertenece a $(0,5)$: es un ejemplo de real no racional dentro del
+   mismo intervalo.
+
+4. Al estimar una cantidad con acotación de error, los cálculos suelen
+   involucrar productos o cocientes de datos medidos (longitudes,
+   caudales...), y el resultado puede no tener una expresión decimal
+   exacta, aunque sea perfectamente real: por eso conviene recordar que
+   no todo número real es racional (apartado 1). La notación de
+   intervalos (apartado 2) permite expresar con precisión ese resultado
+   como un rango de valores posibles, en lugar de fingir una exactitud
+   que los datos de partida no tienen: da tanto el valor mínimo como el
+   máximo, sin necesidad de escribir el número exacto que hay en medio.

@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Semejanza de triángulos: criterios, altura, cateto y aplicaciones"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/11-semejanza-triangulos-altura-cateto-aplicaciones.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/11-semejanza-triangulos-altura-cateto-aplicaciones-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+  - codigo: "6.1"
+    texto: "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas, y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+triángulos, medidas y escenarios de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`11-semejanza-triangulos-altura-cateto-aplicaciones-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Criterios de semejanza de triángulos
+
+1. ● Un triángulo tiene ángulos de $48^{\circ}$ y $72^{\circ}$; otro tiene ángulos de $48^{\circ}$ y $60^{\circ}$. Halla el tercer ángulo de cada uno y decide si son semejantes.
+2. ● Un triángulo de lados $9$ cm, $11$ cm y $6$ cm tiene un semejante cuyo lado correspondiente al de $6$ cm mide $24$ cm. Obtén los otros dos lados de ese segundo triángulo.
+3. ●● Dos triángulos tienen $\hat{A}=35^{\circ}$, $b=10$ cm, $c=8$ cm y $\hat{A'}=35^{\circ}$, $b'=15$ cm, $c'=12$ cm. Decide si cumplen el criterio LAL y, en ese caso, obtén la razón de semejanza.
+4. ●● Un triángulo de lados $8$ cm, $10$ cm y $14$ cm, ¿puede ser semejante a otro de lados $20$ cm, $25$ cm y $35$ cm? Comprueba los tres cocientes.
+5. ●●● El criterio AA solo exige comprobar dos ángulos, nunca los tres. Argumenta por qué basta con esos dos para garantizar que el triángulo entero es semejante.
+6. ●●● Un triángulo de lados $5$ cm, $9$ cm y $12$ cm, ¿es semejante a otro de lados $15$ cm, $27$ cm y $32$ cm? Comprueba los tres cocientes antes de responder.
+
+## 2. Teorema de la altura y del cateto
+
+1. ● En un triángulo rectángulo de catetos $5$ cm y $12$ cm (hipotenusa $13$ cm), halla la altura sobre la hipotenusa apoyándote en el área del triángulo calculada de dos formas.
+2. ● Con esos mismos catetos ($5$ cm y $12$ cm), aplica el teorema del cateto para obtener las dos proyecciones que dejan sobre la hipotenusa.
+3. ●● Un triángulo rectángulo tiene, sobre su hipotenusa, una altura de $9$ cm; uno de los dos segmentos en que la divide mide $3$ cm. Encuentra el segmento que falta y la hipotenusa completa.
+4. ●● En un triángulo rectángulo de hipotenusa $20$ cm, un cateto mide $12$ cm. Obtén la proyección de ese cateto sobre la hipotenusa y, con ella, el otro cateto.
+5. ●●● Los dos segmentos que la altura determina sobre la hipotenusa de un triángulo rectángulo miden $m=3{,}6$ cm y $n=6{,}4$ cm. Calcula, en este orden, la hipotenusa, la altura y los dos catetos.
+6. ●●● A partir de Pitágoras, $a^2=b^2+c^2$, y de las dos igualdades del teorema del cateto ($b^2=am$ y $c^2=an$), deduce la relación $m+n=a$ sin dar por supuesto ese dato de partida.
+
+## 3. Medir alturas inaccesibles
+
+1. ● Un poste de $3$ m de altura proyecta una sombra de $2$ m; a esa misma hora, un mástil cercano proyecta una sombra de $10$ m. Calcula la altura del mástil.
+2. ● Con los datos del poste y el mástil del ejercicio anterior, obtén también el ángulo con el que incide el sol.
+3. ●● Una persona de $1{,}6$ m de estatura deja una sombra de $1$ m; junto a ella, y a la misma hora, una antena deja una sombra de $15$ m. Averigua la altura de la antena y el ángulo de incidencia del sol.
+4. ●●● El método de las sombras exige comparar dos objetos que estén en el mismo lugar (o muy cerca) además de en el mismo instante. Explica por qué también importa la cercanía entre ambos, y no solo el momento en que se miden.
+5. ●●● Una fachada proyecta una sombra de $45$ m cuando el ángulo de elevación del sol es de $28^{\circ}$. Sin usar ningún segundo objeto de referencia, calcula la altura de la fachada aplicando la tangente directamente sobre ese dato.
+6. ● Una señal de tráfico de $2$ m de altura proyecta una sombra de $1{,}5$ m. En el mismo instante, un poste eléctrico proyecta una sombra de $6$ m. Calcula la altura del poste.
+
+## 4. Movimientos y geometría dinámica
+
+1. ● Indica qué movimiento corresponde a cada situación: a) una cabina de una noria que gira alrededor de su eje central; b) una cinta transportadora que desplaza cajas en línea recta; c) el reflejo de un edificio en la superficie de un lago en calma.
+2. ●● Un cuadrilátero tiene sus vértices etiquetados en sentido antihorario. Averigua qué pasa con ese sentido al aplicarle una traslación, y qué pasaría en su lugar si la transformación elegida fuera una simetría axial.
+3. ●●● Con un programa de geometría dinámica, construye una figura y aplícale dos simetrías axiales seguidas, respecto a dos ejes que se corten en un punto. Formula una conjetura sobre qué movimiento único produce el mismo efecto que esas dos simetrías combinadas, y compruébala arrastrando la figura.
+
+## Reto final
+
+1. ●●● Retoma el triángulo del apartado 2 (ejercicio 4: hipotenusa $20$ cm, catetos $12$ cm y $16$ cm). Usando el criterio LLL del apartado 1, comprueba que ese triángulo es semejante al triángulo de lados $3$, $4$ y $5$.
+2. ●●● Retoma el mástil del apartado 3 (ejercicio 1: poste de $3$ m con sombra de $2$ m, mástil con sombra de $10$ m, altura $15$ m). Calcula primero el ángulo de elevación del sol y, aplicando la tangente directamente sobre la sombra del mástil (como en el ejercicio 5 de ese mismo apartado), comprueba que se llega a la misma altura.
+3. ●●● Retoma el cuadrilátero del apartado 4 (ejercicio 2, vértices en sentido antihorario). Si le aplicas primero una traslación y después una simetría axial, ¿en qué sentido acaban quedando sus vértices? Explica combinando lo que ya sabes de cada movimiento por separado.
+4. ●●● Sintetiza los cuatro apartados: explica qué tienen en común el criterio LAL de semejanza (apartado 1), el teorema del cateto (apartado 2) y el método de las sombras (apartado 3) —los tres se apoyan en triángulos semejantes—, y por qué, en cambio, los movimientos del apartado 4 no dependen de la semejanza, sino de una propiedad distinta: conservar los tamaños exactamente, no solo mantenerlos proporcionales.

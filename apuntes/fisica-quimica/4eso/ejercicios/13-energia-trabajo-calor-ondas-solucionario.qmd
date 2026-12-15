@@ -1,0 +1,78 @@
+---
+title: "Solucionario — Energía, trabajo, calor y ondas"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 13
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/13-energia-trabajo-calor-ondas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Energía cinética y energía potencial
+
+1. $E_c = \dfrac{1}{2} \cdot 55 \cdot 6^2 = \dfrac{1}{2} \cdot 55 \cdot 36 = 990$ J.
+
+2. $E_p = 4 \cdot 9{,}8 \cdot 6 = 235{,}2$ J.
+
+3. Al ir la velocidad al cuadrado en la fórmula, si se reduce a la mitad, la energía cinética queda multiplicada por $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$: se reduce a la cuarta parte de la original.
+
+4. Como $E_p = m \cdot g \cdot h$ es la misma para ambos, el producto $m \cdot h$ tiene que coincidir; al ser menor la masa de 5 kg, necesita una altura mayor para compensarlo. El cuerpo de 5 kg está situado más alto.
+
+## Soluciones — 2. La energía mecánica y su conservación
+
+5. $v^2 = 2 \cdot 9{,}8 \cdot 6 = 117{,}6 \Rightarrow v = \sqrt{117{,}6} \approx 10{,}84$ m/s.
+
+6. Despejando la altura de $E_c = m \cdot g \cdot h$: $h = \dfrac{8}{0{,}4 \cdot 9{,}8} \approx 2{,}04$ m.
+
+7. $v^2 = 2 \cdot 9{,}8 \cdot 12 = 235{,}2 \Rightarrow v = \sqrt{235{,}2} \approx 15{,}34$ m/s.
+
+8. Esa parte de la energía no ha desaparecido: el rozamiento con el aire la ha convertido en calor, repartido entre el aire y la superficie del propio ciclista, en vez de quedar disponible como energía cinética al final del descenso.
+
+## Soluciones — 3. El trabajo y la potencia
+
+9. Al ir la fuerza en la misma dirección que el desplazamiento: $W = 35 \cdot 10 = 350$ J.
+
+10. El peso de la bandeja no realiza ningún trabajo sobre ella, porque es vertical mientras que el desplazamiento es horizontal: al formar 90° entre sí, $\cos(90°) = 0$ y el producto se anula.
+
+11. $P = \dfrac{9\,000}{15} = 600$ W.
+
+12. La potencia y el tiempo son inversamente proporcionales para un mismo trabajo; el ascensor que tarda un tercio del tiempo necesita desarrollar el triple de potencia que el otro.
+
+## Soluciones — 4. El calor
+
+13. El trabajo transfiere energía asociada a una fuerza que provoca un desplazamiento; el calor la transfiere por existir una diferencia de temperatura entre dos cuerpos, sin que medie ningún desplazamiento. Ambos son formas de transferir energía, pero por vías distintas.
+
+14. $Q = 2{,}5 \cdot 4\,180 \cdot (95 - 15) = 2{,}5 \cdot 4\,180 \cdot 80 = 836\,000$ J $= 836$ kJ.
+
+15. Parte del calor liberado se emplea en vencer rozamientos internos del motor y se disipa hacia el ambiente en vez de convertirse en movimiento; ningún dispositivo real logra aprovechar absolutamente toda la energía que recibe.
+
+16. El aluminio, al tener mayor calor específico, necesita más energía para subir cada grado; con la misma cantidad de calor recibida y la misma masa, su incremento de temperatura será menor. El plomo, con $c$ mucho más bajo, es el que más sube su temperatura.
+
+## Soluciones — 5. Las ondas
+
+17. El eco de una montaña y las olas del mar son ondas **mecánicas** (necesitan un medio material que vibre); la señal de wifi es una onda **electromagnética** (se propaga también en el vacío).
+
+18. Fuera de la nave no hay atmósfera, así que no existe un medio material en el que el sonido pueda propagarse; las ondas de radio, al ser electromagnéticas, sí atraviesan el vacío del espacio exterior y permiten la comunicación.
+
+19. $v = \lambda \cdot f = 3 \cdot 8 = 24$ m/s.
+
+20. La luz viaja a una velocidad enormemente mayor que el sonido, así que el destello llega prácticamente al instante, mientras que el ruido del trueno tarda un tiempo apreciable en recorrer la misma distancia hasta el observador.
+
+## Soluciones — 6. La energía en nuestro mundo
+
+21. De más a menos: el lavavajillas durante un ciclo completo (bastantes minutos calentando agua y accionando motores), después cargar el portátil una hora, y por último encender una vela (una llama pequeña apenas consume energía eléctrica, de hecho no consume ninguna).
+
+22. Respuesta abierta: se multiplica la potencia leída en vatios por las horas de uso de cada lavado y por el número de lavados al mes, convirtiendo el resultado final a kWh.
+
+23. Significa que, a lo largo de mucho tiempo, la fuente no se agota ni se agotará en una escala humana, pero su producción depende de una condición externa que no siempre se cumple. Por ejemplo, la energía eólica es renovable, pero solo genera electricidad cuando sopla viento suficiente.
+
+24. Respuesta abierta: hay que medir o buscar la potencia de cada sistema, estimar las horas de funcionamiento necesarias para climatizar la habitación, y aplicar $E = P \cdot t$ a cada uno para comparar el consumo total en kWh.
+
+## Reto final
+
+25. $E_p = 3 \cdot 9{,}8 \cdot 15 = 441$ J. Como no hay rozamiento, toda esa energía se transforma en cinética justo antes de tocar el suelo: $E_c = 441$ J. Despejando la velocidad: $v = \sqrt{\dfrac{2 \cdot 441}{3}} = \sqrt{294} \approx 17{,}15$ m/s.
+
+26. $P = \dfrac{50\,000}{25} = 2\,000$ W. El incremento de temperatura: $\Delta T = \dfrac{50\,000}{1 \cdot 4\,180} \approx 11{,}96 \ °\text{C}$, así que el agua llega a $20 + 11{,}96 \approx 31{,}96 \ °\text{C}$.
+
+27. $\lambda = \dfrac{3 \times 10^8}{88 \times 10^6} \approx 3{,}41$ m. Esa señal es una onda electromagnética, capaz de propagarse sin necesitar ningún medio material; el calor de una estufa, en cambio, se transmite entre las partículas del aire o por radiación, y su transferencia por conducción o convección sí depende de que exista materia entre el emisor y el receptor.

@@ -1,0 +1,313 @@
+---
+title: "Interés simple y compuesto"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 4
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Educación financiera: información numérica en contextos financieros
+  sencillos. Introducción a las matemáticas financieras. Problemas de
+  interés simple y compuesto. Métodos y estrategias para la toma de
+  decisiones de consumo responsable atendiendo a las relaciones
+  calidad-precio y valor-precio, incluidos los cambios de divisas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartados 1 y 2: la fórmula del interés simple (repaso) y la del interés compuesto son las herramientas de cálculo del tema."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+    donde: "Apartado 3: comparar interés simple y compuesto exige valorar la situación desde la perspectiva de quien ahorra y desde la de quien debe dinero, no solo calcular cada capital."
+  - codigo: "6.2"
+    texto: "Identificar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados, mostrando curiosidad e interés en un conocimiento integral de la realidad."
+    donde: "Apartado 4: los cambios de divisas conectan las matemáticas con la economía y con situaciones reales como viajar a otro país."
+objetivos:
+  - "Calcular el interés simple generado por un capital, repasando la fórmula ya conocida"
+  - "Calcular el capital final de una inversión mediante interés compuesto aplicando su fórmula"
+  - "Comparar la evolución del interés simple y compuesto para un mismo capital, tipo y plazo"
+  - "Convertir cantidades de dinero entre divisas utilizando el tipo de cambio"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/07 Educacion financiera 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de los intereses (simple y compuesto) y los cambios de divisas en 3º de ESO. Esa fuente incluye además préstamos, cuadros de amortización y comisiones bancarias con un nivel bastante más avanzado (su propio pie de página la identifica como material de Bachillerato General), contenido descartado por exceder el nivel de 3º de ESO. Este apunte se limita al interés simple (repaso), el interés compuesto, su comparación y los cambios de divisas. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Calcular el interés simple generado por un capital, repasando la fórmula ya conocida"
+    actividades: "Apartado 1 (Repaso: interés simple), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular el capital final de una inversión mediante interés compuesto aplicando su fórmula"
+    actividades: "Apartado 2 (Interés compuesto), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Comparar la evolución del interés simple y compuesto para un mismo capital, tipo y plazo"
+    actividades: "Apartado 3 (Simple frente a compuesto), tabla comparativa y ejercicios"
+    criterio: "2.2"
+  - objetivo: "Convertir cantidades de dinero entre divisas utilizando el tipo de cambio"
+    actividades: "Apartado 4 (Cambios de divisas), ejemplo resuelto y ejercicios"
+    criterio: "6.2"
+dua:
+  representacion: "La información va por más de un canal: texto, una tabla comparativa año a año y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho compara dos ofertas de ahorro reales en apariencia idénticas para hacer evidente, antes de dar ninguna fórmula, que el interés compuesto no es solo \"más de lo mismo\" que el simple."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Interés simple, porcentaje equivalente a una cadena de variaciones (tema 3, 2º ESO); potencias (tema 2, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** el interés simple generado por un capital.
+2. **Calcular** el capital final mediante interés compuesto.
+3. **Comparar** la evolución del interés simple y compuesto.
+4. **Convertir** cantidades de dinero entre divisas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 3 (2º ESO): calcula el interés simple de 500€ al 2 % anual durante 3 años.
+2. Del tema 2 (3º ESO): calcula $1{,}05^2$.
+3. Del tema 3 (2º ESO): ¿qué índice multiplica un capital que sube un 4 %?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $I = 500 \cdot 0{,}02 \cdot 3 = 30$ €.
+2. $1{,}05^2 = 1{,}1025$.
+3. $1{,}04$.
+
+Si las tres te han salido, ya tienes lo que hace falta para entender por qué
+el interés compuesto no es más que aplicar ese índice varias veces seguidas.
+:::
+
+## Dos ofertas que no son iguales
+
+Un banco te ofrece dos formas de ahorrar 1 000 € durante 5 años al 5 % anual:
+la **oferta A** paga cada año el 5 % del capital que depositaste al
+principio; la **oferta B** paga cada año el 5 % de lo que tienes en la cuenta
+en ese momento, intereses ya incluidos.
+
+Al cabo de un año, ambas dan exactamente lo mismo: 1 050 €. Pero, ¿pasa lo
+mismo al cabo de cinco años? La oferta A es el interés simple que ya
+conoces. La oferta B es el **interés compuesto**, y la diferencia entre
+ambas es la protagonista de este tema.
+
+## 1. Repaso: interés simple
+
+El **interés simple** que genera un capital $C$ a un tipo anual $r$ (en
+tanto por uno) durante $t$ años se calcula siempre sobre el **mismo** capital
+inicial:
+
+$$I = C \cdot r \cdot t \qquad\qquad \text{Capital final} = C + I$$
+
+### Ejemplo resuelto
+
+*Deposita 500 € al 4 % anual simple durante 3 años. Calcula el interés y el
+capital final.*
+
+$$I = 500 \cdot 0{,}04 \cdot 3 = 60 \ €$$
+
+$$\text{Capital final} = 500 + 60 = 560 \ €$$
+
+### Ejercicios
+
+1. ● Calcula el interés simple de 2 000 € al 4 % anual durante 3 años.
+2. ● ¿Cuánto dinero tendrás en total si depositas 1 500 € al 3 % anual durante 2 años?
+3. ●● Calcula el interés simple de 800 € al 2,5 % anual durante 18 meses (pasa antes el tiempo a años).
+
+## 2. Interés compuesto
+
+En el **interés compuesto**, al final de cada periodo los intereses se
+suman al capital, y en el periodo siguiente el tanto por ciento se aplica
+sobre esa nueva cantidad: son "intereses sobre intereses". Aplicar el mismo
+índice de variación $n$ veces seguidas equivale a elevarlo a la potencia
+$n$:
+
+$$C_f = C \cdot (1+r)^n$$
+
+donde $C$ es el capital inicial, $r$ el tipo de interés anual en tanto por
+uno y $n$ el número de años.
+
+### Ejemplo resuelto
+
+*Deposita 1 000 € al 5 % anual compuesto durante 3 años. Calcula el capital
+final año a año, y comprueba el resultado con la fórmula.*
+
+$$1\,000 \cdot 1{,}05 = 1\,050 \qquad 1\,050 \cdot 1{,}05 = 1\,102{,}5 \qquad 1\,102{,}5 \cdot 1{,}05 = 1\,157{,}625$$
+
+Con la fórmula:
+
+$$C_f = 1\,000 \cdot 1{,}05^3 = 1\,000 \cdot 1{,}157625 = 1\,157{,}625 \ €$$
+
+Redondeando a los céntimos: **1 157,63 €**.
+
+::: {.callout-note title="Vocabulario"}
+- **Capitalización**: el proceso de ir sumando los intereses al capital para que generen, a su vez, nuevos intereses.
+- **Periodo**: cada intervalo de tiempo (normalmente un año) tras el cual se calculan y se suman los intereses.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar la fórmula del interés simple ($C\cdot(1+r\cdot t)$) cuando el problema
+pide interés **compuesto** ($C\cdot(1+r)^n$). Para $t=n=3$ años al 5 %, la
+primera da $1\,150$ € y la segunda $1\,157{,}625$ €: cuantos más años pasen,
+mayor será la diferencia entre ambas.
+:::
+
+### Ejercicios
+
+1. ● Calcula el capital final de 500 € al 4 % de interés compuesto anual durante 2 años.
+2. ● Calcula el capital final de 2 000 € al 3 % compuesto anual durante 3 años.
+3. ●● Calcula el interés (no solo el capital final) generado por 1 200 € al 6 % compuesto durante 4 años.
+4. ●●● Un capital de 3 000 € se invierte al 4 % compuesto durante 5 años. Calcula el capital final.
+
+### Ejemplo a medias
+
+*Calcula el capital final de 1 000 € al 4 % compuesto durante 2 años.*
+
+$$C_f = 1\,000 \cdot 1{,}\underline{\phantom{04}}^{\,\underline{\phantom{2}}} = 1\,000 \cdot \underline{\phantom{1{,}0816}} = \underline{\phantom{1\,081{,}60}} \ €$$
+
+## 3. Simple frente a compuesto
+
+Para el mismo capital, tipo y plazo, el capital compuesto **nunca es menor**
+que el simple, y a partir del segundo año siempre es mayor.
+
+*Capital de 1 000 € al 5 % anual:*
+
+| Año | Interés simple | Interés compuesto |
+|---|---|---|
+| 1 | 1 050 € | 1 050 € |
+| 2 | 1 100 € | 1 102,50 € |
+| 3 | 1 150 € | 1 157,63 € |
+| 4 | 1 200 € | 1 215,51 € |
+| 5 | 1 250 € | 1 276,28 € |
+
+En el año 1 ambos coinciden: aplicar el índice una sola vez es lo mismo en
+los dos métodos. A partir de ahí, el compuesto se despega cada vez más,
+porque cada año genera intereses también sobre los intereses ya
+acumulados, no solo sobre el capital inicial.
+
+![Mismo punto de partida, distinto ritmo: la recta crece siempre igual, la curva cada vez más deprisa.](figuras/interes-simple-vs-compuesto.svg){#fig-interes-simple-compuesto fig-alt="Una gráfica con los años en el eje horizontal, del 0 al 5, y el capital en euros en el eje vertical, de 1000 a 1300. Dos líneas parten del mismo punto, 1000 euros en el año 0. La línea del interés simple, azul y discontinua, es una recta que sube siempre la misma cantidad cada año: 1000, 1050, 1100, 1150, 1200 y 1250 euros. La línea del interés compuesto, naranja, empieza igual pero se va curvando hacia arriba cada vez más deprisa: 1000, 1050, 1102,5, 1157,63, 1215,51 y 1276,28 euros. En el año 1 ambas líneas coinciden exactamente en 1050 euros; a partir de ahí la naranja se separa cada vez más por encima de la azul."}
+
+::: {.callout-tip title="Recuerda"}
+Quien **ahorra** prefiere el interés compuesto, porque su dinero crece más
+rápido. Quien **debe** dinero (un préstamo, una tarjeta de crédito) preferiría
+que se le aplicara el interés simple, porque su deuda crecería más despacio.
+:::
+
+### Ejercicios
+
+1. ● Con los datos de la tabla, calcula la diferencia entre el capital compuesto y el simple en el año 5.
+2. ●● Explica por qué el interés simple y el compuesto coinciden exactamente en el año 1, pero no en los siguientes.
+3. ●●● Un banco te ofrece un préstamo con interés simple y otro banco, la misma cantidad al mismo tipo, pero con interés compuesto. Si tienes que devolver el dinero dentro de 4 años, ¿cuál te conviene más como deudor? Razona tu respuesta.
+
+## 4. Cambios de divisas
+
+El **tipo de cambio** entre dos divisas (monedas) indica cuántas unidades
+de una equivalen a una unidad de la otra. Para convertir, se multiplica o se
+divide según la dirección del cambio.
+
+### Ejemplo resuelto
+
+*Supón un tipo de cambio de 1 € = 1,08 USD. Convierte 250 € a dólares.
+Convierte después 300 USD a euros con ese mismo tipo de cambio.*
+
+$$250 \cdot 1{,}08 = 270 \ \text{USD}$$
+
+$$300 : 1{,}08 = 277{,}78 \ € \quad \text{(redondeado a los céntimos)}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Multiplicar en los dos sentidos. Si 1 € equivale a 1,08 USD, para pasar de
+euros a dólares se **multiplica** por 1,08, pero para pasar de dólares a
+euros hay que **dividir** entre 1,08 (o multiplicar por su inverso).
+:::
+
+### Ejercicios
+
+1. ● Con el tipo de cambio 1 € = 1,08 USD, convierte 150 € a dólares.
+2. ● Con el mismo tipo de cambio, convierte 300 USD a euros.
+3. ●● Un viaje cuesta 850 USD. Con el tipo de cambio 1 € = 1,08 USD, ¿cuántos euros necesitas (redondeado a los céntimos)?
+4. ●●● Un banco te da 1,05 USD por cada euro cuando cambias euros a dólares, pero solo te da 1 € por cada 1,10 USD cuando cambias de vuelta. Cambias 500 € a dólares y, justo después, vuelves a cambiar esos dólares a euros. ¿Recuperas los 500 €? Calcula cuánto ganas o pierdes.
+
+## Resumen visual
+
+**Interés simple**
+
+$$I = C \cdot r \cdot t \qquad \text{Capital final} = C \cdot (1+r\cdot t)$$
+
+**Interés compuesto**
+
+$$C_f = C \cdot (1+r)^n$$
+
+A partir del segundo periodo, compuesto $>$ simple, para el mismo $C$, $r$ y
+tiempo.
+
+**Divisas**: multiplicar o dividir por el tipo de cambio según el sentido de
+la conversión.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El interés simple se calcula siempre sobre el capital inicial: $I=C\cdot r\cdot t$.
+2. El interés compuesto aplica el índice $n$ veces seguidas: $C_f=C\cdot(1+r)^n$.
+3. Simple y compuesto coinciden en el primer periodo; después, el compuesto siempre es mayor.
+4. Quien ahorra prefiere el compuesto; quien debe dinero preferiría el simple.
+5. Para convertir divisas, multiplica o divide por el tipo de cambio según el sentido de la conversión.
+:::
+
+## Autoevaluación
+
+1. Calcula el interés simple de 1 000 € al 3 % anual durante 4 años.
+2. Calcula el capital final de 1 000 € al 3 % compuesto anual durante 4 años.
+3. Calcula el capital final de 600 € al 5 % compuesto durante 2 años.
+4. Calcula el interés generado por 2 000 € al 4 % compuesto durante 3 años.
+5. ¿Cuánto dinero total tendrás si depositas 900 € al 2 % simple anual durante 5 años?
+6. Con el tipo de cambio 1 € = 1,08 USD, convierte 400 € a dólares.
+7. Con el mismo tipo de cambio, convierte 216 USD a euros.
+8. **Verdadero o falso, justificando:** «El interés compuesto de un año coincide siempre con el interés simple de ese mismo año, para el mismo capital y tipo».
+9. **Encuentra el error.** Un alumno calcula el capital final de 500 € al 4 % compuesto durante 3 años como $500 \cdot (1+0{,}04\cdot3)$. ¿Dónde falla?
+10. Explica con tus palabras por qué, a igualdad de capital y tipo, alguien que pide un préstamo preferiría que se le aplicara interés simple.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $I = 1\,000 \cdot 0{,}03 \cdot 4 = 120$ €.
+
+2. $C_f = 1\,000 \cdot 1{,}03^4 = 1\,000 \cdot 1{,}12550881 \approx 1\,125{,}51$ €.
+
+3. $C_f = 600 \cdot 1{,}05^2 = 600 \cdot 1{,}1025 = 661{,}50$ €.
+
+4. $C_f = 2\,000 \cdot 1{,}04^3 = 2\,000 \cdot 1{,}124864 = 2\,249{,}73$ €; interés $= 2\,249{,}73 - 2\,000 = 249{,}73$ €.
+
+5. $I = 900 \cdot 0{,}02 \cdot 5 = 90$ €; total $= 990$ €.
+
+6. $400 \cdot 1{,}08 = 432$ USD.
+
+7. $216 : 1{,}08 = 200$ €.
+
+8. **Verdadero solo para el primer año.** Con un único periodo, aplicar el índice una vez es igual en los dos métodos; a partir del segundo periodo dejan de coincidir porque el compuesto genera intereses sobre los intereses ya acumulados.
+
+9. Ha aplicado la fórmula del interés **simple** en vez de la del compuesto. El cálculo correcto es $500 \cdot 1{,}04^3 = 500 \cdot 1{,}124864 \approx 562{,}43$ €.
+
+10. Porque en el interés simple la deuda crece siempre la misma cantidad cada año (sobre el capital inicial), mientras que en el compuesto la deuda crece cada vez más deprisa, ya que los intereses de un año se suman a la deuda y generan, a su vez, nuevos intereses.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular el interés simple | | | |
+| Calcular el interés compuesto | | | |
+| Comparar simple y compuesto | | | |
+| Convertir entre divisas | | | |
+:::
+
+## Para ampliar
+
+- **Calculadora de interés compuesto — Proyecto Descartes (RED Descartes)** — Escena interactiva para visualizar la evolución del capital año a año. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Finanzas para todos — CNMV y Banco de España** — Recursos oficiales y gratuitos de educación financiera para el alumnado de secundaria. <https://www.finanzasparatodos.es/>

@@ -1,0 +1,83 @@
+---
+title: "Cuaderno de ejercicios — La electricidad"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/11-electricidad.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/11-electricidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`11-electricidad-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. La materia es eléctrica
+
+1. ● ¿Qué partícula del átomo es la que se mueve cuando un cuerpo se electriza por frotamiento?
+2. ● Un cuerpo gana electrones al frotarlo. ¿Con qué signo de carga se queda?
+3. ●● Al peinarte con un peine de plástico en un día muy seco, el pelo se te queda de punta y se separa mechón a mechón. Explica qué ha pasado con los electrones del peine y del pelo.
+4. ●● Se electrizan dos bolas de corcho: una tocando una varilla de vidrio previamente frotada, y la otra tocando una varilla de plástico previamente frotada, de modo que quedan con signos contrarios. Si se acercan las dos bolas, ¿se atraen o se repelen? Razónalo.
+5. ●●● Si al frotar dos cuerpos uno de ellos queda con una carga de $+8$ unidades, ¿qué carga tendrá el otro? Explica por qué tiene que ser exactamente ese valor.
+
+## 2. La corriente eléctrica
+
+6. ● ¿Qué dos elementos hacen falta para que exista una corriente eléctrica continua en un circuito?
+7. ● Clasifica en conductor o aislante: plata, madera seca, grafito, goma.
+8. ●● Explica por qué un pájaro puede posarse sobre un cable de alta tensión sin electrocutarse, mientras que una persona que tocara ese mismo cable y, a la vez, el suelo, sí correría un peligro grave.
+9. ●●● Un electricista tiene que elegir entre un cable con núcleo de aluminio y otro con núcleo de cobre para instalar en una vivienda; los dos van recubiertos de plástico. Explica qué papel cumple el material del núcleo y qué papel cumple el recubrimiento, y por qué ninguno de los dos podría sustituir al otro.
+
+## 3. El circuito eléctrico
+
+10. ● ¿Qué le ocurre a la corriente en el resto del circuito si se rompe un cable en un solo punto?
+11. ●● Describe, indicando los símbolos que usarías, el esquema de un circuito formado por una pila, un interruptor y un motor, todo en un único camino cerrado.
+12. ●● Un ventilador de pilas tiene cuatro partes: las pilas, los cables, la hélice movida por un motor y un botón de encendido. Indica a qué tipo de elemento de un circuito corresponde cada una.
+13. ●●● Explica por qué un esquema de circuito se dibuja con símbolos normalizados en vez de con dibujos realistas de cada objeto, y qué ventaja tiene que esos símbolos sean iguales en todo el mundo.
+
+## 4. Las tres magnitudes
+
+14. ● ¿Qué instrumento se usa para medir el voltaje, y cómo se conecta al circuito?
+15. ● ¿Qué instrumento se usa para medir la resistencia, y en qué condición debe estar el circuito para poder medirla?
+16. ●● Calcula la intensidad que circula por una resistencia de 15 $\Omega$ conectada a una pila de 3 V.
+17. ●● Un ventilador conectado a 12 V deja pasar una intensidad de 4 A. Calcula su resistencia.
+18. ●● Calcula el voltaje necesario para que por una resistencia de 8 $\Omega$ circulen 2,5 A.
+19. ●●● Una misma bombilla se conecta primero a una pila de 1,5 V y después a una pila de 3 V, sin cambiar nada más. ¿En cuál de los dos casos circulará más intensidad? Justifícalo con la fórmula, sabiendo que su resistencia no cambia.
+
+## 5. Serie y paralelo
+
+20. ● En una conexión en serie, ¿qué le ocurre a las demás lámparas si se funde una de ellas?
+21. ● En una conexión en paralelo, ¿qué magnitud reciben todos los receptores por igual?
+22. ●● Cuatro resistencias iguales de 6 $\Omega$ se conectan en serie a una pila de 48 V. Calcula la resistencia total y la intensidad que circula.
+
+   ![Circuito en serie con cuatro resistencias iguales.](figuras/circuito-serie-ejercicio.svg){#fig-circuito-serie-ejercicio fig-alt="Un circuito rectangular cerrado con una pila de cuarenta y ocho voltios y cuatro resistencias de seis ohmios cada una, dibujadas como rectángulos, todas colocadas una tras otra en el tramo superior del circuito, formando un único camino."}
+23. ●● Una guirnalda de luces moderna está diseñada de manera que, si se funde una bombilla, las demás se quedan encendidas. ¿Cómo tienen que estar conectadas? Explícalo.
+24. ●●● En un circuito en serie con tres lámparas iguales conectadas a una pila de 12 V, ¿qué voltaje le corresponde a cada una? ¿Y si estuvieran conectadas en paralelo?
+
+## 6. De dónde viene y cómo no matarse
+
+25. ● ¿Qué mueve el generador en una central hidroeléctrica?
+26. ●● Calcula la potencia de una tostadora conectada a 230 V por la que pasan 4 A.
+27. ●● Explica por qué en el laboratorio hay que montar el circuito completo antes de conectar la pila, y no al revés.
+28. ●●● Compara una central nuclear y una planta fotovoltaica: qué transforma cada una en electricidad, cuál de las dos necesita una pieza que gire y cuál no, y cuál es renovable.
+
+## Reto final
+
+29. ●● Un secador de pelo de 1 200 W funciona conectado a 230 V. Calcula la intensidad que circula, usando $P = V \cdot I$.
+30. ●●● Un radiador eléctrico portátil tiene una resistencia de 23 $\Omega$ y se conecta a 230 V. Calcula la intensidad que circula y la potencia que consume, y a partir de ese resultado calcula cuánto costaría tenerlo encendido 2 horas si el kWh cuesta 0,15 €.
+31. ●●● Un panel solar fotovoltaico de una casa aislada carga una batería durante el día, y por la noche esa batería alimenta varias bombillas LED conectadas en paralelo. Describe la cadena energética completa desde la luz del sol hasta la luz de las bombillas, e indica qué pasaría si se fundiera una de ellas.

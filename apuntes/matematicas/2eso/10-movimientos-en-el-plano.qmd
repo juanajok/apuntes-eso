@@ -1,0 +1,325 @@
+---
+title: "Movimientos en el plano"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 10
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Transformaciones elementales: traslaciones, giros y simetrías en
+  situaciones diversas, utilizando herramientas manipulativas y
+  coordenadas. Los ejes de simetría de una figura plana y de un cuerpo
+  geométrico.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 2, ejercicio ●●●: comprobar que aplicar dos veces un giro de 90° equivale a un giro de 180°; y apartado 5: conjeturar cuántos ejes de simetría tiene un polígono regular a partir de varios casos."
+  - codigo: "6.1"
+    texto: "Identificar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados sencillos."
+    donde: "Apartado 5: la simetría en los mosaicos, los logotipos y los seres vivos conecta este contenido con el arte, el diseño y la biología."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartados 1 a 4: usar coordenadas para calcular el resultado de una traslación, un giro o una simetría es elaborar una representación algebraica de una transformación geométrica."
+objetivos:
+  - "Aplicar una traslación a un punto o una figura usando coordenadas"
+  - "Aplicar un giro de 90°, 180° o 270° respecto al origen usando coordenadas"
+  - "Aplicar una simetría axial respecto a los ejes o a una recta paralela a ellos"
+  - "Aplicar una simetría central respecto a un punto y relacionarla con el giro de 180°"
+  - "Determinar los ejes de simetría de polígonos regulares y de cuerpos geométricos sencillos"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_08_Movimientos.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance habitual (traslaciones, giros y simetrías) que da título a este capítulo de 2º de ESO, a partir del listado de contenidos del curso. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Aplicar una traslación a un punto o una figura usando coordenadas"
+    actividades: "Apartado 1 (Traslaciones), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Aplicar un giro de 90°, 180° o 270° respecto al origen usando coordenadas"
+    actividades: "Apartado 2 (Giros), ejercicios de esa sección"
+    criterio: "7.1, 3.1"
+  - objetivo: "Aplicar una simetría axial respecto a los ejes o a una recta paralela a ellos"
+    actividades: "Apartado 3 (Simetría axial), ejercicios de esa sección"
+    criterio: "7.1"
+  - objetivo: "Aplicar una simetría central respecto a un punto y relacionarla con el giro de 180°"
+    actividades: "Apartado 4 (Simetría central), ejemplo resuelto y ejercicios"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Determinar los ejes de simetría de polígonos regulares y de cuerpos geométricos sencillos"
+    actividades: "Apartado 5 (Ejes de simetría de figuras y cuerpos), ejercicios de esa sección"
+    criterio: "3.1, 6.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de reglas de coordenadas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho conecta los movimientos con mosaicos y logotipos reales, y el apartado 5 refuerza esa conexión con el arte y la naturaleza, para sostener la relevancia percibida del contenido."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | C · Geometría en el plano y el espacio |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Plano cartesiano y coordenadas (tema 13, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** una traslación a un punto o una figura usando coordenadas.
+2. **Aplicar** un giro de 90°, 180° o 270° respecto al origen.
+3. **Aplicar** una simetría axial respecto a los ejes o a una recta paralela.
+4. **Aplicar** una simetría central respecto a un punto.
+5. **Determinar** los ejes de simetría de polígonos y cuerpos geométricos.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 13 (1º ESO): sitúa el punto $(3,-2)$ en unos ejes.
+2. ¿En qué se diferencia $(2,5)$ de $(5,2)$?
+3. Si a un número le sumas $-4$, ¿qué le pasa?
+4. ¿Cuántos ejes de simetría tiene un cuadrado?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Tres unidades a la derecha del origen y dos hacia abajo.
+2. Son puntos distintos: el orden de las coordenadas importa.
+3. Se le resta 4 (sumar un número negativo es restar su valor absoluto).
+4. **4**: las dos diagonales y las dos rectas que unen los puntos medios de lados opuestos.
+
+Todo este tema consiste en aplicar reglas sencillas a las coordenadas de un
+punto, como en la 1 y la 3.
+:::
+
+## Mosaicos, logotipos y una sola idea
+
+Fíjate en un mosaico de azulejos, en el logotipo de una marca de coches o en
+un copo de nieve. Todos repiten un mismo motivo, desplazado, girado o
+reflejado una y otra vez.
+
+Detrás de esa repetición hay solo **cuatro movimientos básicos**:
+trasladar, girar, reflejar respecto a un eje y reflejar respecto a un punto.
+Este tema da la regla exacta —con coordenadas— para cada uno de los cuatro,
+y todos comparten algo: no cambian el tamaño ni la forma de la figura, solo
+su posición.
+
+![El mismo triángulo transformado de tres formas distintas: trasladado, girado y reflejado.](figuras/traslacion-giro-simetria.svg){#fig-movimientos fig-alt="Tres paneles con un triángulo escaleno en gris y una copia transformada en otro color. A la izquierda, la copia azul está desplazada según un vector: una traslación. En el centro, la copia naranja está girada 90 grados alrededor de un punto marcado como centro. A la derecha, una recta discontinua vertical es el eje de simetría, y la copia dorada es el reflejo del triángulo original al otro lado de esa recta, como en un espejo."}
+
+## 1. Traslaciones
+
+Una **traslación** desplaza cada punto la misma distancia y en la misma
+dirección, marcada por un **vector** $(a,b)$:
+
+$$(x,y) \;\longrightarrow\; (x+a, \ y+b)$$
+
+### Ejemplo resuelto
+
+*Traslada el punto $A(2,3)$ según el vector $(4,-1)$.*
+
+$$A'(2+4, \ 3-1) = A'(6,2)$$
+
+### Ejercicios
+
+1. ● Traslada $B(1,5)$ según el vector $(3,2)$.
+2. ● Traslada $C(-2,4)$ según el vector $(0,-5)$.
+3. ●● Traslada el triángulo de vértices $A(0,0)$, $B(3,0)$, $C(0,4)$ según el vector $(2,3)$ y da las coordenadas de los tres nuevos vértices.
+4. ●● Un punto $D$ se traslada según el vector $(5,-2)$ y llega a $D'(7,1)$. ¿Cuáles eran las coordenadas originales de $D$?
+
+## 2. Giros
+
+Un **giro** mueve cada punto un cierto ángulo alrededor de un **centro**. Para
+giros de 90°, 180° y 270° (en sentido antihorario) respecto al **origen**,
+hay reglas directas con coordenadas:
+
+| Giro respecto al origen | Regla |
+|---|---|
+| 90° antihorario | $(x,y) \to (-y,x)$ |
+| 180° | $(x,y) \to (-x,-y)$ |
+| 270° antihorario (= 90° horario) | $(x,y) \to (y,-x)$ |
+
+### Ejemplo resuelto
+
+*Gira el punto $A(3,2)$ 90° en sentido antihorario respecto al origen, y
+también 180°.*
+
+$$\text{90°: } A'(-2,3) \qquad\qquad \text{180°: } A''(-3,-2)$$
+
+### Ejercicios
+
+1. ● Gira $B(4,1)$ 180° respecto al origen.
+2. ● Gira $C(2,5)$ 90° en sentido antihorario respecto al origen.
+3. ●● Gira $D(-3,2)$ 90° en sentido horario respecto al origen (usa la regla del giro de 270° antihorario).
+4. ●● Comprueba, con el punto $E(1,4)$, que aplicar **dos veces seguidas** un giro de 90° antihorario da el mismo resultado que un giro de 180° directo.
+
+## 3. Simetría axial
+
+Una **simetría axial** refleja cada punto respecto a una recta (el **eje de
+simetría**), como en un espejo.
+
+| Eje | Regla |
+|---|---|
+| Eje X | $(x,y) \to (x,-y)$ |
+| Eje Y | $(x,y) \to (-x,y)$ |
+| Recta vertical $x=k$ | $(x,y) \to (2k-x, \ y)$ |
+| Recta horizontal $y=k$ | $(x,y) \to (x, \ 2k-y)$ |
+
+### Ejemplo resuelto
+
+*Refleja el punto $A(3,5)$ respecto al eje X y respecto al eje Y.*
+
+$$\text{Eje X: } A'(3,-5) \qquad\qquad \text{Eje Y: } A''(-3,5)$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir qué coordenada cambia de signo en cada eje. Al reflejar respecto al
+eje X (horizontal), lo que cambia es la **altura**, o sea la $y$. Al
+reflejar respecto al eje Y (vertical), cambia lo horizontal, la $x$. Truco:
+el nombre del eje coincide con la coordenada que se **mantiene igual**, no
+con la que cambia.
+:::
+
+### Ejercicios
+
+1. ● Refleja $C(5,3)$ respecto al eje X.
+2. ● Refleja $D(-2,6)$ respecto al eje Y.
+3. ●● Refleja $E(3,7)$ respecto a la recta $y=2$.
+4. ●● Un pentágono regular, ¿cuántos ejes de simetría tiene?
+
+### Ejemplo a medias
+
+*Refleja $B(4,-2)$ respecto a la recta $x=1$.*
+
+$$B' = (2\cdot\underline{\phantom{1}} - 4, \ -2) = (\underline{\phantom{-2}}, -2)$$
+
+## 4. Simetría central
+
+Una **simetría central** refleja cada punto respecto a un **punto** $O(a,b)$:
+
+$$(x,y) \;\longrightarrow\; (2a-x, \ 2b-y)$$
+
+### Ejemplo resuelto
+
+*Halla el simétrico de $A(3,4)$ respecto al punto $O(1,1)$.*
+
+$$A' = (2\cdot1-3, \ 2\cdot1-4) = (-1,-2)$$
+
+::: {.callout-tip title="Recuerda"}
+Cuando el centro de simetría es el **origen** $(0,0)$, la regla queda
+$(x,y)\to(-x,-y)$: exactamente la misma del giro de 180° del apartado 2. Una
+simetría central respecto al origen **es** un giro de 180° respecto al
+origen: es la misma transformación con dos nombres.
+:::
+
+### Ejercicios
+
+1. ● Halla el simétrico de $B(5,2)$ respecto al origen.
+2. ● Halla el simétrico de $C(4,6)$ respecto al punto $O(2,3)$.
+3. ●● Halla el simétrico de $D(-1,5)$ respecto al punto $O(3,-2)$.
+4. ●● Comprueba, con el punto $E(6,-3)$, que su simétrico respecto al origen coincide con girarlo 180° respecto al origen.
+
+## 5. Ejes de simetría de figuras y cuerpos
+
+Un polígono regular de $n$ lados tiene exactamente $n$ ejes de simetría.
+
+| Figura | Ejes de simetría |
+|---|---|
+| Triángulo equilátero | 3 |
+| Cuadrado | 4 |
+| Pentágono regular | 5 |
+| Hexágono regular | 6 |
+| Círculo | Infinitos |
+
+Y en el espacio, los cuerpos geométricos tienen **planos** de simetría en
+lugar de ejes: un cubo tiene 9 planos de simetría (3 paralelos a las caras y
+6 diagonales), y una esfera tiene infinitos, igual que el círculo en el plano.
+
+::: {.callout-tip title="La simetría no se queda en clase de mates"}
+Los mosaicos de la Alhambra, muchos logotipos y la mayoría de los seres
+vivos (con su **simetría bilateral**, un eje que divide el cuerpo en dos
+mitades parecidas) usan estas mismas ideas. Reconocer la simetría es una
+herramienta que comparten las matemáticas, el diseño gráfico y la biología.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántos ejes de simetría tiene un triángulo equilátero? ¿Y un cuadrado?
+2. ● ¿Cuántos ejes de simetría tiene un rectángulo que no es cuadrado?
+3. ●● ¿Cuántos ejes de simetría tiene un hexágono regular? Generaliza la regla para un polígono regular de $n$ lados.
+4. ●● Un círculo, ¿cuántos ejes de simetría tiene? Explica por qué es un caso especial frente a los polígonos.
+5. ●●● Un cubo tiene 9 planos de simetría y un cuadrado (su cara) tiene 4 ejes. ¿Por qué tiene más un cubo que un cuadrado? Piensa en qué tipos de planos hay (paralelos a caras y diagonales).
+
+## Resumen visual
+
+| Movimiento | Regla (respecto al origen o eje) |
+|---|---|
+| Traslación según $(a,b)$ | $(x,y)\to(x+a,y+b)$ |
+| Giro 90° antihorario | $(x,y)\to(-y,x)$ |
+| Giro 180° | $(x,y)\to(-x,-y)$ |
+| Simetría respecto al eje X | $(x,y)\to(x,-y)$ |
+| Simetría respecto al eje Y | $(x,y)\to(-x,y)$ |
+| Simetría central respecto a $O(a,b)$ | $(x,y)\to(2a-x,2b-y)$ |
+
+**Ejes de simetría**: un polígono regular de $n$ lados tiene $n$ ejes.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todos los movimientos del tema cambian la posición de una figura, nunca su tamaño ni su forma.
+2. Una traslación suma un vector a cada punto.
+3. Un giro de 180° y una simetría central respecto al origen son la misma transformación.
+4. Una simetría axial refleja respecto a una recta; una central, respecto a un punto.
+5. Un polígono regular de $n$ lados tiene $n$ ejes de simetría.
+:::
+
+## Autoevaluación
+
+1. Traslada $A(3,2)$ según el vector $(-1,4)$.
+2. Gira $B(5,-2)$ 90° en sentido antihorario respecto al origen.
+3. Gira $C(-4,-1)$ 180° respecto al origen.
+4. Refleja $D(6,3)$ respecto al eje X.
+5. Refleja $E(-2,7)$ respecto al eje Y.
+6. Halla el simétrico de $F(4,5)$ respecto al punto $O(0,0)$.
+7. Halla el simétrico de $G(2,-3)$ respecto al punto $O(1,1)$.
+8. **Verdadero o falso, justificando:** «Una simetría central respecto al origen y un giro de 90° dan siempre el mismo resultado».
+9. ¿Cuántos ejes de simetría tiene un octógono regular?
+10. **Encuentra el error.** Un alumno traslada $H(2,3)$ según el vector $(1,-5)$ y obtiene $(1,8)$. ¿Dónde falla? Corrígelo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $A'(3-1, 2+4) = (2,6)$.
+
+2. $B'(2,5)$ (regla $(x,y)\to(-y,x)$, con $(5,-2) \to (2,5)$).
+
+3. $C'(4,1)$.
+
+4. $D'(6,-3)$.
+
+5. $E'(2,7)$.
+
+6. $F'(-4,-5)$.
+
+7. $G' = (2\cdot1-2, \ 2\cdot1-(-3)) = (0,5)$.
+
+8. **Falso.** La simetría central respecto al origen coincide con el giro de **180°**, no con el de 90°. Compruébalo con un punto: $(2,1)$ girado 90° antihorario da $(-1,2)$, y su simétrico respecto al origen es $(-2,-1)$: no coinciden.
+
+9. **8** ejes (un polígono regular de $n$ lados tiene $n$ ejes de simetría).
+
+10. Ha sumado mal las componentes: $x+a = 2+1=3$ (no 1) y $y+b=3+(-5)=-2$ (no 8). Correcto: $H'(3,-2)$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar una traslación | | | |
+| Aplicar un giro | | | |
+| Aplicar una simetría axial | | | |
+| Aplicar una simetría central | | | |
+| Determinar ejes de simetría | | | |
+:::
+
+## Para ampliar
+
+- **GeoGebra Calculadora Gráfica** — Para construir una figura y aplicarle traslaciones, giros y simetrías con las herramientas de transformación, comprobando las reglas de coordenadas del tema. <https://www.geogebra.org/graphing>
+- **Simetrías y movimientos — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

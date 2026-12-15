@@ -1,0 +1,25 @@
+---
+title: "Apuntes de Ciencias — ESO"
+---
+
+Apuntes de Matemáticas, Física y Química, y Biología y Geología para la ESO,
+consolidados a partir de materiales educativos abiertos y redactados siguiendo
+las directrices didácticas de [`APUNTES.md`](APUNTES.md).
+
+## Cómo usar estos apuntes
+
+Cada tema es autónomo y sigue siempre la misma estructura: qué vas a aprender,
+qué necesitas recordar, desarrollo con ejemplos resueltos, resumen y
+autoevaluación con soluciones.
+
+Los ejercicios están marcados por nivel:
+
+- **●** básico — resoluble leyendo solo la sección
+- **●●** medio
+- **●●●** reto
+
+## Licencia
+
+Estos materiales derivan de [Apuntes Marea Verde](https://www.apuntesmareaverde.org.es/)
+y se publican bajo **CC BY-NC-SA 4.0**: puedes copiarlos y adaptarlos citando la
+autoría, sin uso comercial y manteniendo la misma licencia.

@@ -1,0 +1,536 @@
+---
+title: "Minerales y rocas"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 3
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Conceptos de roca y mineral: características y propiedades. Estrategias de
+  clasificación de las rocas: sedimentarias, metamórficas e ígneas. El ciclo de
+  las rocas. Rocas y minerales relevantes o del entorno: identificación.
+  Identificación mediante claves de rocas y minerales, a partir de sus
+  propiedades, utilizando diversos instrumentos (navaja, lima, ácido, balanza,
+  lupa, etc.).
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.2"
+    texto: "Realizar un trabajo experimental sencillo y de forma guiada y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas a su edad con corrección."
+    donde: "Apartado 3: las cinco pruebas de identificación con navaja, lima, moneda, ácido y lupa, y la clave dicotómica del apartado 6 para aplicarlas en orden."
+  - codigo: "6.2"
+    texto: "Reconocer las propiedades y características de los minerales y de las rocas, utilizando criterios razonados que permitan diferenciarlos y clasificarlos, y destacar su importancia económica y la gestión sostenible de los mismos."
+    donde: "Apartados 2 y 3 (propiedades y criterios), 4 y 5 (clasificación de rocas y su ciclo) y 7 (para qué se usan y qué cuesta extraerlas)."
+objetivos:
+  - "Distinguir un mineral de una roca y justificar la diferencia"
+  - "Identificar un mineral a partir de su dureza, su raya y su reacción con el ácido"
+  - "Clasificar una roca como magmática, sedimentaria o metamórfica"
+  - "Describir el ciclo de las rocas y explicar cómo una roca se convierte en otra"
+  - "Relacionar rocas y minerales de uso frecuente con su aplicación y con el coste de extraerlos"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_05_La_geosfera.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_geodiversidad y biologia_geologia/geopaisajes"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta de cómo se plantea la identificación de rocas y minerales como trabajo práctico. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir un mineral de una roca y justificar la diferencia"
+    actividades: "Apartado 1 (Mineral y roca no son lo mismo), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Identificar un mineral a partir de su dureza, su raya y su reacción con el ácido"
+    actividades: "Apartado 3 (Cinco pruebas y un orden), ejercicios de esa sección"
+    criterio: "3.2, 6.2"
+  - objetivo: "Clasificar una roca como magmática, sedimentaria o metamórfica"
+    actividades: "Apartado 4 (Los tres tipos de rocas), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Describir el ciclo de las rocas y explicar cómo una roca se convierte en otra"
+    actividades: "Apartado 5 (El ciclo de las rocas), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Relacionar rocas y minerales de uso frecuente con su aplicación y con el coste de extraerlos"
+    actividades: "Apartado 7 (Para qué sirven y qué cuesta sacarlas), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos piedras grises\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | B · Geología |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Las capas de la geosfera (tema 2); manejar una tabla de doble entrada; densidad a nivel intuitivo |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** un mineral de una roca y justificar la diferencia.
+2. **Identificar** un mineral por su dureza, su raya y su reacción con el ácido.
+3. **Clasificar** una roca como magmática, sedimentaria o metamórfica.
+4. **Describir** el ciclo de las rocas.
+5. **Relacionar** rocas y minerales de uso común con su aplicación y su coste.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿de qué está hecha sobre todo la corteza terrestre?
+2. ¿Qué es más duro: tu uña o un cristal de ventana?
+3. Del tema 2: ¿qué roca predomina en los continentes? ¿Y en el fondo oceánico?
+4. ¿Qué significa que algo tenga «composición fija»?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. De **silicatos**, rocas relativamente ligeras.
+2. El **cristal**, bastante más. Con la uña no rayas un vidrio.
+3. Granito en los continentes; basalto en el fondo oceánico.
+4. Que siempre contiene lo mismo y en la misma proporción, sea cual sea la muestra.
+
+La 4 es justo lo que separa un mineral de una roca.
+:::
+
+## Dos piedras grises
+
+Sobre la mesa hay dos piedras que a primera vista son casi iguales: grises,
+del mismo tamaño, algo rugosas.
+
+Les echas encima una gota de ácido rebajado. Una no hace nada. La otra empieza a
+**burbujear**.
+
+No has mirado el color, ni el peso, ni la forma. Has hecho una sola prueba, ha
+tardado tres segundos, y ya sabes que son cosas distintas.
+
+**Ese es el trabajo de este tema**: aprender qué pruebas hacer y en qué orden
+para saber qué tienes delante.
+
+## 1. Mineral y roca no son lo mismo
+
+Un **mineral** es una sustancia natural, sólida, de origen inorgánico, con una
+composición química definida y sus átomos ordenados formando un cristal.
+
+Una **roca** es un agregado de minerales. Casi siempre de varios, a veces de uno
+solo repetido.
+
+La comparación que mejor funciona: el mineral es el **ingrediente** y la roca es
+el **plato**. El granito es una roca; el cuarzo, el feldespato y la mica que lo
+forman son sus minerales.
+
+| | Mineral | Roca |
+|---|---|---|
+| **Qué es** | Una sustancia | Una mezcla de minerales |
+| **Composición** | Fija y definida | Variable |
+| **Ejemplo** | Cuarzo, calcita, yeso | Granito, caliza, mármol |
+| **Se ve** | Cristales de una sola clase | Granos de aspecto distinto |
+
+Cinco condiciones que debe cumplir un mineral, y ninguna sobra:
+
+1. **Natural**: no fabricado en un laboratorio.
+2. **Sólido**: el agua no es un mineral; el hielo de un glaciar sí.
+3. **Inorgánico**: no producido por seres vivos.
+4. **Composición química definida**.
+5. **Estructura cristalina**: los átomos colocados en un orden que se repite.
+
+::: {.callout-note title="Vocabulario"}
+- **Mineral**: sustancia natural, sólida, inorgánica, de composición definida y estructura cristalina.
+- **Roca**: agregado de uno o varios minerales.
+- **Cristal**: sólido cuyos átomos están ordenados de forma regular y repetida.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Llamar «mineral» a cualquier piedra que se recoge del suelo.
+
+La inmensa mayoría de lo que encuentras en el campo son **rocas**, no minerales.
+Coge una lupa y mira una: verás granos de colores y brillos distintos. Cada uno
+de esos granos es un mineral; el conjunto es la roca.
+
+Un mineral de verdad se ve homogéneo por dentro, con el mismo aspecto en toda la
+muestra.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué es un agregado de minerales?
+2. ● Clasifica en mineral o roca: cuarzo, granito, caliza, yeso.
+3. ●● ¿Es el azúcar un mineral? Comprueba las cinco condiciones.
+4. ●●● El carbón procede de restos de plantas. ¿Cumple la condición de ser inorgánico? ¿Qué problema plantea eso?
+
+## 2. Las propiedades de los minerales
+
+Como el color engaña —el cuarzo puede ser transparente, rosa, morado o
+lechoso—, los minerales se identifican por un conjunto de propiedades.
+
+| Propiedad | Qué es | Cómo se comprueba |
+|---|---|---|
+| **Dureza** | Resistencia a ser rayado | Intentando rayarlo con objetos conocidos |
+| **Raya** | Color del polvo que deja | Frotándolo contra una placa de porcelana |
+| **Brillo** | Cómo refleja la luz | A simple vista: metálico o no metálico |
+| **Exfoliación** | Si se rompe en láminas planas | Golpeándolo con cuidado |
+| **Densidad** | Masa por unidad de volumen | Balanza y probeta |
+| **Reacción con ácido** | Si burbujea | Una gota de ácido clorhídrico rebajado |
+
+La **raya** es más fiable que el color, y por eso se usa tanto: un mineral puede
+presentarse de muchos colores, pero su polvo es casi siempre del mismo.
+
+### 2.1 La escala de Mohs
+
+Para medir la dureza se usa una escala de diez minerales, del más blando al más
+duro, propuesta por Friedrich Mohs en 1812. Cada uno raya a todos los anteriores
+y es rayado por los siguientes:
+
+| Dureza | Mineral | Referencia práctica |
+|---|---|---|
+| 1 | Talco | Se raya con la uña con facilidad |
+| 2 | Yeso | **Se raya con la uña (2,5)** |
+| 3 | Calcita | **Se raya con una moneda de cobre (3,5)** |
+| 4 | Fluorita | Se raya con una navaja |
+| 5 | Apatito | **Se raya con una navaja de acero (5,5)** |
+| 6 | Ortosa | **Raya el vidrio (5,5)** |
+| 7 | Cuarzo | Raya el acero y el vidrio |
+| 8 | Topacio | — |
+| 9 | Corindón | — |
+| 10 | Diamante | Solo lo raya otro diamante |
+
+Con tres objetos que tienes a mano —la uña, una moneda de cobre y una navaja o
+lima de acero— ya puedes situar cualquier mineral en cuatro tramos, que es
+suficiente para la mayoría de las identificaciones de clase.
+
+### Ejemplo resuelto
+
+*Tienes un mineral blanco. No lo rayas con la uña, pero sí con una moneda de
+cobre. ¿Qué dureza tiene aproximadamente?*
+
+Razonemos con las referencias:
+
+- No se raya con la uña → su dureza es **mayor** que 2,5.
+- Sí se raya con la moneda → su dureza es **menor** que 3,5.
+
+Está entre 2,5 y 3,5, así que ronda el **3**. En la escala, eso es la **calcita**.
+
+Y hay una prueba que lo confirma en un segundo: la calcita burbujea con el
+ácido. Si burbujea, está resuelto.
+
+### Ejercicios
+
+1. ● ¿Qué mineral ocupa el número 1 de la escala de Mohs? ¿Y el 10?
+2. ● ¿Por qué la raya es más fiable que el color?
+3. ●● Un mineral raya el vidrio pero no raya el topacio. ¿Entre qué valores está su dureza?
+4. ●● ¿Puede el yeso rayar a la calcita? Justifícalo con la escala.
+5. ●●● Dos muestras tienen el mismo color y la misma raya, pero una pesa mucho más para el mismo tamaño. ¿Son el mismo mineral? ¿Qué propiedad las separa?
+
+## 3. Cinco pruebas y un orden
+
+En el laboratorio conviene hacer las pruebas en un orden fijo, empezando por las
+que no estropean la muestra:
+
+1. **Mira con la lupa.** ¿Se ven granos distintos? Entonces es una roca, no un
+   mineral.
+2. **Observa el brillo.** ¿Metálico, como un metal pulido, o no metálico?
+3. **Haz la raya** sobre porcelana. Anota el color del polvo.
+4. **Prueba la dureza**, de menor a mayor: uña, moneda, navaja, vidrio.
+5. **Echa una gota de ácido**, y solo al final: si burbujea, hay carbonato.
+
+::: {.callout-tip title="Recuerda"}
+La prueba del ácido va la última y se hace en una esquina de la muestra. El
+ácido **disuelve** el mineral: si empiezas por ahí, echas a perder el ejemplar
+para las demás pruebas y para quien venga detrás.
+
+Y la prueba de dureza siempre de blando a duro. Si empiezas rayando con lo más
+duro, dejas la muestra marcada y ya no puedes afinar.
+:::
+
+### Ejercicios
+
+1. ● ¿Con qué instrumento se hace la prueba de la raya?
+2. ● ¿Qué indica que una muestra burbujee con ácido?
+3. ●● ¿Por qué la prueba del ácido se deja para el final?
+4. ●●● Diseña el orden de pruebas que harías para distinguir yeso, calcita y cuarzo, tres minerales blancos. Di qué prueba separa cada par.
+
+## 4. Los tres tipos de rocas
+
+Las rocas se clasifican según **cómo se han formado**, no según su aspecto.
+
+| Tipo | Cómo se forma | Cómo se reconoce | Ejemplos |
+|---|---|---|---|
+| **Magmática** (o ígnea) | Al enfriarse el magma | Cristales entrelazados, sin capas | Granito, basalto |
+| **Sedimentaria** | Al acumularse y compactarse sedimentos | **Capas** (estratos); a veces fósiles | Arenisca, caliza, conglomerado |
+| **Metamórfica** | Al transformarse otra roca por presión y temperatura | Minerales orientados, aspecto de hojas | Mármol, pizarra, gneis |
+
+### 4.1 Magmáticas: cuestión de prisa
+
+Todas se forman del mismo material —magma que se enfría— y lo único que cambia
+es la **velocidad**:
+
+- Si se enfría **despacio**, en el interior, los cristales tienen tiempo de
+  crecer y se ven a simple vista: es el **granito**. Se llaman plutónicas.
+- Si se enfría **deprisa**, al salir a la superficie por un volcán, los cristales
+  no crecen y la roca sale casi lisa y oscura: es el **basalto**. Se llaman
+  volcánicas.
+
+Es una regla muy útil: **cristales grandes, enfriamiento lento**.
+
+### 4.2 Sedimentarias: cuestión de tiempo
+
+Los fragmentos que el agua y el viento arrancan de otras rocas se depositan en
+el fondo de lagos y mares, se van acumulando en **capas** y con el peso de las
+de encima acaban compactándose y cementándose.
+
+Por eso son las únicas que pueden contener **fósiles**: solo aquí un resto de ser
+vivo puede quedar enterrado suavemente sin fundirse ni aplastarse.
+
+Según el tamaño del fragmento salen unas u otras:
+
+| Fragmento | Roca |
+|---|---|
+| Cantos grandes | Conglomerado |
+| Arena | Arenisca |
+| Barro muy fino | Arcilla |
+
+Y algunas no vienen de fragmentos sino de sustancias disueltas que precipitan:
+la **caliza**, la **sal gema**, el **yeso**.
+
+### 4.3 Metamórficas: cuestión de presión
+
+Una roca que queda enterrada a mucha profundidad soporta presiones y
+temperaturas enormes. Sin llegar a fundirse, sus minerales se reorganizan y
+sale una roca distinta:
+
+| Roca original | Se convierte en |
+|---|---|
+| Caliza | **Mármol** |
+| Arcilla | **Pizarra** |
+| Arenisca | Cuarcita |
+| Granito | Gneis |
+
+Fíjate en el detalle que las delata: los minerales quedan **orientados** por la
+presión, todos en la misma dirección. Por eso la pizarra se parte en láminas
+planas tan limpias, y por eso se usa para tejados.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: la caliza y el mármol están hechos del mismo mineral, la
+calcita. ¿Burbujeará también el mármol con el ácido? Contéstalo antes de mirar
+la solución en el apartado 6.
+:::
+
+### Ejemplo resuelto
+
+*Una roca tiene capas bien visibles y dentro se ve la huella de una concha.
+¿De qué tipo es?*
+
+Dos pistas y las dos apuntan al mismo sitio:
+
+- **Capas**: se ha formado por acumulación de sedimentos.
+- **Fósil**: solo se conservan en rocas que no han pasado por temperaturas
+  altas.
+
+Es **sedimentaria**. Y como la concha indica un ambiente marino, seguramente se
+formó en el fondo del mar, aunque hoy esté en una montaña.
+
+### Ejercicios
+
+1. ● ¿Qué tipo de roca puede contener fósiles?
+2. ● ¿En qué se convierte la caliza al sufrir metamorfismo?
+3. ●● El granito tiene cristales grandes y el basalto no, aunque los dos son magmáticos. Explica por qué.
+4. ●● ¿Por qué la pizarra se parte en láminas planas?
+5. ●●● Encuentras una roca con cristales grandes entrelazados y sin capas. ¿De qué tipo es? ¿Se enfrió deprisa o despacio?
+
+### Ejemplo a medias
+
+*Tienes una roca formada por granos visibles de distintos colores, bien
+encajados entre sí, sin capas y sin fósiles. ¿De qué tipo es?*
+
+Recorre la tabla del apartado 4:
+
+- ¿Tiene capas o estratos? `______` → eso descarta las `________________`.
+- ¿Tiene fósiles? `______` → lo confirma.
+- ¿Los granos están encajados como un puzle, sin orientarse en bandas? `______`
+  → eso apunta a `________________` antes que a metamórfica.
+
+Conclusión: es una roca `________________`, y como los granos se ven a simple
+vista, se enfrió `____________` (deprisa / despacio).
+
+## 5. El ciclo de las rocas
+
+Ningún tipo de roca es definitivo. Las tres se transforman unas en otras en un
+proceso continuo que dura millones de años:
+
+1. El **magma** se enfría → roca **magmática**.
+2. En la superficie, el agua, el hielo y el viento la **erosionan** y arrancan
+   fragmentos.
+3. Esos fragmentos se transportan y se **depositan** → roca **sedimentaria**.
+4. Si queda enterrada, la presión y el calor la transforman → roca
+   **metamórfica**.
+5. Si se entierra aún más y se funde, vuelve a ser **magma**, y empieza otra vez.
+
+![Las flechas continuas son el camino largo; la discontinua, el atajo. Ninguna roca está en su destino final.](figuras/ciclo-rocas.svg){#fig-ciclo-rocas fig-alt="Esquema circular con tres cajas —roca magmática arriba, sedimentaria a la derecha y metamórfica a la izquierda— y el magma en el centro. Del magma sale una flecha hacia la magmática marcada «se enfría»; de la magmática a la sedimentaria, «erosión y depósito»; de la sedimentaria a la metamórfica, «presión y calor»; y de la metamórfica de vuelta al magma, «se funde». Una flecha discontinua une directamente la metamórfica con la sedimentaria: el atajo por el que una roca se erosiona sin llegar a fundirse."}
+
+Y el ciclo tiene atajos, como muestra la línea discontinua de la
+@fig-ciclo-rocas: una roca metamórfica puede salir a la superficie y erosionarse
+sin haberse fundido nunca; una sedimentaria puede fundirse directamente.
+
+Lo importante que hay que llevarse: **la roca que pisas ha sido otras cosas
+antes**, y volverá a serlo.
+
+### Ejercicios
+
+1. ● ¿Qué le pasa a una roca magmática cuando la erosionan el agua y el viento?
+2. ●● Ordena el camino desde el magma hasta una roca metamórfica.
+3. ●● ¿Puede una roca metamórfica convertirse en sedimentaria sin fundirse? Explica cómo.
+4. ●●● Una arenisca contiene granos de cuarzo procedentes de un granito. Cuenta la historia completa de esos granos.
+
+## 6. Una clave dicotómica
+
+Una **clave dicotómica** es una lista de preguntas de dos salidas que te lleva
+paso a paso hasta el nombre. Se usa igual para minerales que para seres vivos
+—volverás a verla en el tema 7—.
+
+Prueba con estos cinco minerales frecuentes:
+
+| Paso | Pregunta | Sí | No |
+|---|---|---|---|
+| 1 | ¿Se raya con la uña? | Ir al 2 | Ir al 3 |
+| 2 | ¿Es blando y untuoso al tacto? | **Talco** | **Yeso** |
+| 3 | ¿Burbujea con el ácido? | **Calcita** | Ir al 4 |
+| 4 | ¿Raya el vidrio? | **Cuarzo** | **Fluorita** |
+
+Fíjate en cómo está construida: cada pregunta se contesta con **una prueba
+concreta**, no con una impresión. «¿Es bonito?» no sirve; «¿raya el vidrio?» sí.
+
+Y ya puedes contestar a la duda del apartado 4: **el mármol también burbujea**,
+porque sigue siendo calcita. Lo que cambió con el metamorfismo fue la
+disposición de los cristales, no su composición.
+
+### Ejercicios
+
+1. ● Usa la clave: un mineral no se raya con la uña y burbujea con ácido. ¿Cuál es?
+2. ●● Usa la clave: no se raya con la uña, no burbujea y raya el vidrio. ¿Cuál es?
+3. ●● ¿Por qué las preguntas de una clave deben tener solo dos respuestas posibles?
+4. ●●● Añade un paso a la clave para separar el cuarzo del topacio, sabiendo que el topacio es más duro.
+
+## 7. Para qué sirven y qué cuesta sacarlas
+
+Casi todo lo que te rodea salió de una cantera o de una mina:
+
+| Roca o mineral | Para qué se usa |
+|---|---|
+| Caliza | Cemento y hormigón |
+| Granito y mármol | Encimeras, suelos, fachadas |
+| Arcilla | Ladrillos, tejas, cerámica |
+| Yeso | Escayola y tabiques |
+| Pizarra | Tejados |
+| Sal gema | Alimentación y carreteras en invierno |
+| Cuarzo | Vidrio, componentes electrónicos |
+| Carbón | Combustible |
+
+Pero extraerlas tiene un coste que no aparece en el precio. Una cantera destruye
+el paisaje y el suelo, genera polvo y ruido, y consume mucha agua y energía.
+Además, los yacimientos son **recursos no renovables**: tardaron millones de años
+en formarse y no se reponen a escala humana.
+
+De ahí la idea de **gestión sostenible**, que en la práctica significa tres
+cosas:
+
+- **Extraer solo lo necesario**, y no más porque sea barato hoy.
+- **Restaurar** la cantera cuando se agota, devolviéndole suelo y vegetación.
+- **Reciclar**. El hormigón de un derribo puede triturarse y volver a usarse como
+  árido, y eso es una cantera que no hace falta abrir.
+
+### Ejercicios
+
+1. ● ¿Qué roca es la materia prima del cemento?
+2. ● ¿Para qué se usa la pizarra en las casas?
+3. ●● ¿Por qué se dice que un yacimiento de granito es un recurso no renovable?
+4. ●● Nombra dos impactos ambientales de una cantera.
+5. ●●● Reciclar hormigón «es como abrir una cantera menos». Explica esa frase.
+
+## Resumen visual
+
+**Mineral y roca**
+
+| Mineral | Roca |
+|---|---|
+| Una sustancia, composición fija, cristalina | Agregado de minerales, composición variable |
+| Cuarzo, calcita, yeso | Granito, caliza, mármol |
+
+**Las pruebas, en orden**
+
+Lupa → brillo → raya → dureza (uña 2,5 · moneda 3,5 · navaja 5,5 · vidrio 5,5) →
+ácido (¡la última!)
+
+**Los tres tipos de rocas**
+
+| | Magmática | Sedimentaria | Metamórfica |
+|---|---|---|---|
+| **Se forma** | Magma que se enfría | Sedimentos que se compactan | Roca transformada por presión y calor |
+| **Se reconoce** | Cristales entrelazados | Capas, fósiles | Minerales orientados |
+| **Ejemplo** | Granito, basalto | Caliza, arenisca | Mármol, pizarra |
+
+Y las tres se convierten unas en otras: es el **ciclo de las rocas**.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El mineral es el ingrediente y la roca es el plato: una roca es un agregado de minerales.
+2. El color engaña; la raya, la dureza y la reacción con el ácido, no.
+3. Las rocas se clasifican por cómo se formaron: magmáticas, sedimentarias y metamórficas.
+4. Cristales grandes significan enfriamiento lento; capas y fósiles, origen sedimentario.
+5. Ninguna roca es definitiva: el ciclo de las rocas las va convirtiendo unas en otras.
+:::
+
+## Autoevaluación
+
+1. Explica con tus palabras la diferencia entre mineral y roca, con un ejemplo de cada uno.
+2. Enumera las cinco condiciones que debe cumplir un mineral.
+3. **Verdadero o falso, justificando:** «El color es la mejor propiedad para identificar un mineral».
+4. Un mineral se raya con una navaja pero raya una moneda de cobre. ¿Entre qué valores está su dureza?
+5. Describe qué pruebas harías, y en qué orden, para identificar una muestra desconocida.
+6. Clasifica en magmática, sedimentaria o metamórfica: mármol, basalto, arenisca, granito, pizarra.
+7. **Encuentra el error.** Un alumno escribe: «El granito tiene cristales grandes porque se enfrió muy deprisa». ¿Dónde falla?
+8. ¿Por qué solo las rocas sedimentarias contienen fósiles?
+9. Usando la clave del apartado 6, identifica un mineral que se raya con la uña y es untuoso al tacto.
+10. Explica en qué consiste la gestión sostenible de una cantera y por qué hace falta.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **mineral** es una sustancia con composición química fija y estructura cristalina, como el cuarzo. La **roca** es un agregado de uno o varios minerales, con composición variable, como el granito, que contiene cuarzo, feldespato y mica.
+
+2. Natural, sólido, inorgánico, de composición química definida y con estructura cristalina.
+
+3. **Falso.** Un mismo mineral puede presentarse en muchos colores: el cuarzo es transparente, rosa, morado o blanco. La **raya** —el color del polvo— es mucho más constante, y la dureza y la reacción con el ácido todavía más fiables.
+
+4. Si raya la moneda (3,5) es más duro que 3,5; si la navaja (5,5) lo raya a él, es más blando que 5,5. Está **entre 3,5 y 5,5**.
+
+5. Primero la lupa, para ver si es roca o mineral. Después el brillo, la raya sobre porcelana y la dureza probando de blando a duro (uña, moneda, navaja, vidrio). El ácido **al final**, porque disuelve la muestra.
+
+6. Mármol: **metamórfica**. Basalto: **magmática**. Arenisca: **sedimentaria**. Granito: **magmática**. Pizarra: **metamórfica**.
+
+7. Es al revés. Los cristales grandes indican enfriamiento **lento**, en el interior de la Tierra, porque los cristales tuvieron tiempo de crecer. El enfriamiento rápido, en la superficie, da cristales diminutos: eso es el basalto.
+
+8. Porque son las únicas que se forman a temperaturas y presiones suaves, por acumulación de sedimentos. En las magmáticas todo se ha fundido y en las metamórficas el calor y la presión destruyen los restos.
+
+9. El **talco**.
+
+10. Consiste en extraer solo lo necesario, restaurar la cantera cuando se agota devolviéndole suelo y vegetación, y reciclar materiales como el hormigón de derribos. Hace falta porque los yacimientos son recursos **no renovables** —tardaron millones de años en formarse— y porque una cantera destruye paisaje y suelo mientras está activa.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir mineral de roca | | | |
+| Usar dureza, raya y ácido | | | |
+| Clasificar los tres tipos de roca | | | |
+| Explicar el ciclo de las rocas | | | |
+| Manejar una clave dicotómica | | | |
+| Relacionar uso y coste ambiental | | | |
+:::
+
+## Para ampliar
+
+- **Museo Geominero (IGME-CSIC), Madrid** — Colección pública de minerales, rocas y fósiles, con entrada gratuita. Es la manera más rápida de ver de verdad casi todo lo que aparece en este tema. <https://www.igme.es/museo/>
+- **Proyecto EDIA: "Geopaisajes"** — CeDeC, INTEF. Secuencia de trabajo sobre el paisaje geológico y las rocas del entorno, pensada para 1º ESO. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>

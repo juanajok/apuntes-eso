@@ -1,0 +1,122 @@
+---
+title: "Solucionario — Proporcionalidad: consolidación"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/03-proporcionalidad-consolidacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Mezclas
+
+1. $v=\dfrac{5\cdot5+5\cdot9}{5+5}=\dfrac{25+45}{10}=\dfrac{70}{10}=7$
+   €/kg.
+
+2. $v=\dfrac{4\cdot100+6\cdot0}{4+6}=\dfrac{400}{10}=40\%$.
+
+3. Llamo $x$ a los kg de café de $6$ €/kg, e $y$ a los de $10$ €/kg.
+   $x+y=8$, $6x+10y=56$. De la primera, $y=8-x$. Sustituyendo:
+   $6x+10(8-x)=56 \Rightarrow 6x+80-10x=56 \Rightarrow -4x=-24
+   \Rightarrow x=6$, $y=2$: $6$ kg del café de $6$ €/kg y $2$ kg del de
+   $10$ €/kg.
+
+4. El valor de la mezcla se calcula repartiendo, entre el peso total, la
+   suma de cada cantidad multiplicada por su propio precio; eso siempre
+   da un resultado comprendido entre los dos precios de partida: si se
+   sustituyeran ambos precios por el más alto de los dos, el resultado
+   sería exactamente ese precio máximo; como al menos uno de los dos
+   precios reales es menor o igual, la media ponderada real no puede
+   superar
+   ese máximo.
+
+5. $v=\dfrac{3\cdot12+7\cdot4}{3+7}=\dfrac{36+28}{10}=\dfrac{64}{10}=
+   6{,}4$ €/kg.
+
+## Soluciones — 2. Aleaciones: ley y quilates
+
+1. $\text{Ley}=\dfrac{63}{90}=0{,}7$.
+
+2. $60\times\dfrac{16}{24}=40$ g.
+
+3. $80\times0{,}65=52$ g.
+
+4. $\text{Ley}=\dfrac{30}{48}=0{,}625$; en quilates:
+   $0{,}625\times24=15$.
+
+5. $\text{Ley}=\dfrac{108}{120}=0{,}9$.
+
+## Soluciones — 3. Directa o inversa: decide antes de resolver
+
+1. Directa: a más manzanas, más dinero, en la misma proporción.
+
+2. Inversa: más obreros, menos días.
+
+3. Inversa: más grifos abiertos a la vez, menos tiempo hace falta.
+   $8\cdot1=4\cdot x \Rightarrow x=\dfrac{8}{4}=2$ horas.
+
+4. Directa: más páginas impresas, más cartuchos consumidos, en la misma
+   proporción. $\dfrac{150}{3}=\dfrac{250}{x} \Rightarrow
+   x=\dfrac{250\cdot3}{150}=5$ cartuchos.
+
+5. Inversa: más camiones para repartir las mismas cajas, menos cajas le
+   corresponden a cada uno.
+
+## Soluciones — 4. Educación financiera: comparar antes de decidir
+
+1. $250\cdot(1-0{,}20)=200$; $200\cdot(1-0{,}05)=190$ €. El descuento
+   total real es del $24\%$, no del $25\%$ que resultaría de sumar
+   ambos porcentajes.
+
+2. $200\cdot1{,}25=250$; $250\cdot0{,}75=187{,}5$ €. No se recupera el
+   valor original: queda por debajo de los $200$ € de partida.
+
+3. Interés simple: $2\,000\cdot0{,}04\cdot3=240$ €. Interés compuesto:
+   $2\,000\cdot(1{,}039^3-1)\approx243{,}24$ €. El depósito de interés
+   compuesto resulta ligeramente más rentable a los 3 años.
+
+4. $1\,800\cdot(1-0{,}12-0{,}064)=1\,800\cdot0{,}816=1\,468{,}8$ €.
+
+5. $300\cdot1{,}10=330$; $330\cdot0{,}90=297$ €. El resultado queda por
+   debajo de los $300$ € iniciales: subir y bajar el mismo porcentaje no
+   deja el precio igual.
+
+## Reto final
+
+1. Aumentar la cantidad del té más barato (manteniendo fija la del más
+   caro) da más peso, dentro de la media ponderada, al precio más bajo,
+   así que el precio final de la mezcla se acercaría **hacia abajo**,
+   hacia los $4$ €/kg.
+
+2. Es un ejemplo de proporcionalidad **directa**: el cociente entre el
+   peso de oro puro y el peso total (la propia ley) se mantiene
+   constante, así que si el peso total de una pieza aumenta manteniendo
+   la misma ley, el peso de oro puro aumenta en la misma proporción.
+
+3. Encadenar dos proporcionalidades directas equivale a **multiplicar**
+   dos factores, uno por cada descuento (por ejemplo, $0{,}80$ y
+   $0{,}95$), no a sumar los porcentajes. Como $0{,}80\times0{,}95=0{,}76$
+   es distinto de $1-0{,}25=0{,}75$, el resultado de aplicar los dos
+   descuentos sucesivos no coincide con restar directamente $20+5=25$
+   puntos porcentuales.
+
+4. En el caso de los grifos, cada grifo adicional divide el tiempo
+   necesario entre un factor mayor: es una relación **inversa**, en la
+   que aumentar una magnitud (el número de grifos) hace que la otra
+   (el tiempo) disminuya. En el caso del interés compuesto, cada año
+   adicional no suma una cantidad fija de interés, sino que multiplica
+   el capital acumulado hasta ese momento: es una relación de
+   crecimiento **acumulativo**, en la que el efecto de cada año depende
+   de los años anteriores, por lo que termina superando al interés
+   simple (que sí crece de forma proporcional y constante con el
+   tiempo).
+
+5. En los cuatro casos, antes de hacer ningún cálculo hay que identificar
+   qué tipo de relación gobierna el problema: una media ponderada fija
+   por las cantidades (mezclas), un cociente constante entre dos
+   magnitudes (aleaciones), un cociente o un producto constante entre dos
+   variables (proporcionalidad directa o inversa), o una sucesión de
+   factores multiplicativos aplicados uno tras otro (finanzas). Elegir
+   mal esa relación de partida lleva a plantear una ecuación incorrecta,
+   por más cuidado que se ponga después en los cálculos.

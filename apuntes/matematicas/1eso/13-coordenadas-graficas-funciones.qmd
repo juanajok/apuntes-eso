@@ -1,0 +1,418 @@
+---
+title: "Coordenadas, gráficas y funciones"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 13
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial y sentido algebraico"
+saberes_basicos: >
+  Relaciones espaciales: localización y descripción mediante coordenadas
+  geométricas y otros sistemas de representación. El plano cartesiano.
+  Relaciones cuantitativas en situaciones de la vida cotidiana y clases de
+  funciones. Relaciones lineales: identificación y comparación de diferentes
+  modos de representación —tablas, gráficas o expresiones algebraicas— y sus
+  propiedades a partir de ellas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 4: la misma relación aparece como tabla, como gráfica y como expresión algebraica. Y la proporcionalidad directa del tema 7 resulta ser exactamente una recta que pasa por el origen."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartados 3 y 4: construir la gráfica de una situación (una tarifa, un depósito que se vacía) para poder responder preguntas que en la tabla no se ven."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartados 3 y 5: describir con precisión lo que hace una gráfica (crece, decrece, máximo) y detectar cuándo una gráfica está construida para engañar."
+objetivos:
+  - "Situar y leer puntos en el plano cartesiano"
+  - "Interpretar gráficas describiendo crecimiento, máximos y mínimos"
+  - "Pasar de tabla a gráfica y de gráfica a tabla"
+  - "Reconocer la proporcionalidad directa como recta por el origen"
+  - "Detectar gráficas engañosas"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 12 graficas.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "REA de matemáticas de 1º ESO sobre funciones y gráficas"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de lectura cualitativa de gráficas antes de la expresión algebraica. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Situar y leer puntos en el plano cartesiano"
+    actividades: "Apartado 1 (El plano cartesiano), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Interpretar gráficas describiendo crecimiento, máximos y mínimos"
+    actividades: "Apartado 3 (Leer una gráfica), ejercicios de esa sección"
+    criterio: "7.1, 8.1"
+  - objetivo: "Pasar de tabla a gráfica y de gráfica a tabla"
+    actividades: "Apartado 4 (Tabla, gráfica y fórmula: tres caras de lo mismo), ejercicios de esa sección"
+    criterio: "5.1, 7.1"
+  - objetivo: "Reconocer la proporcionalidad directa como recta por el origen"
+    actividades: "Apartado 4 (Tabla, gráfica y fórmula: tres caras de lo mismo), ejercicios de esa sección"
+    criterio: "5.1, 7.1"
+  - objetivo: "Detectar gráficas engañosas"
+    actividades: "Apartado 5 (Gráficas que engañan), ejercicios de esa sección"
+    criterio: "8.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una mosca en el techo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | C · Geometría en el plano · D · Álgebra |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Enteros y recta numérica (tema 4); proporcionalidad (tema 7); lenguaje algebraico (tema 8) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Situar** y leer puntos en el plano cartesiano.
+2. **Interpretar** gráficas describiendo lo que ocurre.
+3. **Pasar** de tabla a gráfica y al revés.
+4. **Reconocer** la proporcionalidad directa como recta por el origen.
+5. **Detectar** gráficas construidas para engañar.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: sitúa $-3$ en la recta numérica.
+2. Del tema 7: si 1 kg cuesta 2 €, completa: 3 kg → ?; 5 kg → ?
+3. Del tema 8: halla el valor numérico de $2x+1$ para $x = 0, 1, 2$.
+4. ¿Cómo le explicarías a alguien por teléfono dónde está una casilla en un tablero de ajedrez?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Tres unidades a la izquierda del cero.
+2. 6 € y 10 €.
+3. $1$, $3$ y $5$.
+4. Con **dos datos**: la columna y la fila. Con uno solo no basta, y esa es toda
+   la idea del plano cartesiano.
+:::
+
+## Una mosca en el techo
+
+Cuenta la leyenda que Descartes, enfermo en la cama, se quedó mirando una mosca
+que se paseaba por el techo y se preguntó cómo describir su posición con
+números.
+
+Con **uno** no se puede: el techo tiene dos direcciones. Pero con **dos** —cuánto
+a la derecha y cuánto hacia el fondo— la posición queda fijada sin
+ambigüedad.
+
+De ahí salió el sistema de coordenadas que lleva su nombre, y con él la
+posibilidad de convertir la geometría en números y los números en dibujos. Es
+probablemente la idea más útil de las matemáticas de secundaria: cada vez que
+ves un gráfico en un periódico, estás usándola.
+
+## 1. El plano cartesiano
+
+Dos rectas numéricas perpendiculares que se cortan en el **origen**:
+
+- El **eje X** o de abscisas, horizontal.
+- El **eje Y** o de ordenadas, vertical.
+
+```
+              Y
+              │
+    2.º       │       1.º
+   (-,+)      │      (+,+)
+              │
+  ────────────┼────────────  X
+              │ O
+    3.º       │       4.º
+   (-,-)      │      (+,-)
+              │
+```
+
+Un punto se escribe $P(x, y)$, y **el orden importa**: primero la abscisa,
+después la ordenada.
+
+![Los dos pasos que hay que dar para situar A, en ese orden. Cambiarlos lleva a otro punto.](figuras/plano-cartesiano.svg){#fig-plano fig-alt="Dos ejes perpendiculares sobre una cuadrícula, con el origen marcado con la letra O donde se cortan. El eje horizontal es el X y el vertical el Y, y dividen el plano en cuatro cuadrantes numerados en sentido contrario a las agujas del reloj empezando por el de arriba a la derecha. Hay cuatro puntos señalados, uno en cada cuadrante: A en el tres y el dos, B en el menos dos y el tres, C en el menos tres y el menos uno, y D en el cuatro y el menos dos. Desde el origen hasta el punto A se han trazado dos líneas de puntos: una horizontal que avanza tres unidades a la derecha, marcada como primer paso, y otra vertical que sube dos unidades, marcada como segundo paso."}
+
+$$A(3, 2) \qquad B(-2, 4) \qquad C(-3, -1) \qquad D(4, -2)$$
+
+Cada uno cae en un cuadrante distinto, y el signo te dice cuál sin necesidad de
+dibujar.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Cambiar el orden de las coordenadas.
+
+$$(3, 2) \neq (2, 3)$$
+
+Son dos puntos distintos. Regla nemotécnica: **primero se anda y luego se sube**,
+como al leer un mapa.
+:::
+
+::: {.callout-note title="Vocabulario"}
+- **Origen**: el punto $(0,0)$ donde se cortan los ejes.
+- **Abscisa**: la primera coordenada, la del eje X.
+- **Ordenada**: la segunda, la del eje Y.
+- **Cuadrante**: cada una de las cuatro zonas en que los ejes dividen el plano.
+:::
+
+### Ejercicios
+
+1. ● Di en qué cuadrante está cada punto: $(5,1)$, $(-4,3)$, $(-2,-6)$, $(1,-3)$.
+2. ● Representa en papel cuadriculado: $A(2,3)$, $B(-1,4)$, $C(0,-2)$.
+3. ●● ¿Dónde están todos los puntos cuya ordenada es 0? ¿Y los de abscisa 0?
+4. ●●● Representa $A(1,1)$, $B(5,1)$, $C(5,4)$ y únelos. ¿Qué figura falta para cerrar un rectángulo? Da sus coordenadas.
+
+## 2. Qué es una función
+
+Una **función** relaciona dos magnitudes de modo que **a cada valor de la primera
+le corresponde uno y solo uno de la segunda**.
+
+- El tiempo transcurrido y la temperatura: a cada instante, una temperatura.
+- Los kilos comprados y lo que pagas: a cada cantidad, un precio.
+
+La magnitud que eliges se llama **variable independiente** ($x$) y la que resulta
+es la **variable dependiente** ($y$), porque su valor depende de la otra.
+
+### Ejercicios
+
+1. ● ¿Cuál es la variable independiente en «el precio depende de los kilos»?
+2. ●● Pon dos ejemplos de magnitudes relacionadas de tu vida diaria.
+3. ●●● ¿Es función la relación «a cada persona, su edad»? ¿Y «a cada edad, las personas que la tienen»? Explica la diferencia.
+
+## 3. Leer una gráfica
+
+Antes de calcular nada, una gráfica se **lee**. Y para describirla hay
+vocabulario preciso:
+
+| Se dice | Cuando |
+|---|---|
+| **Crece** | Al avanzar hacia la derecha, sube |
+| **Decrece** | Al avanzar hacia la derecha, baja |
+| **Constante** | Se mantiene horizontal |
+| **Máximo** | El punto más alto |
+| **Mínimo** | El punto más bajo |
+
+### Ejemplo resuelto
+
+*La gráfica de la temperatura de un día muestra: sube desde las 7:00 hasta las
+16:00, se mantiene hasta las 18:00 y baja hasta medianoche.*
+
+Descripción correcta: **crece** entre las 7 y las 16, donde alcanza el
+**máximo**; es **constante** entre las 16 y las 18; y **decrece** desde las 18.
+
+Fíjate en que ese párrafo tiene toda la información sin dar un solo número. Eso
+es leer una gráfica.
+
+::: {.callout-tip title="Recuerda"}
+Antes de interpretar cualquier gráfica, mira **qué hay en cada eje y en qué
+unidades**. Una curva que sube puede significar cosas opuestas según si el eje
+vertical es «dinero ganado» o «tiempo de espera».
+
+Es el criterio de comunicación aplicado a la lectura: sin etiquetas, un dibujo no
+dice nada.
+:::
+
+### Ejercicios
+
+1. ● Describe con las palabras del cuadro una gráfica que sube, se mantiene y vuelve a subir.
+2. ●● Dibuja la gráfica de la altura de una pelota que lanzas hacia arriba y cae. ¿Dónde está el máximo?
+3. ●● Dibuja la gráfica del nivel de agua de una bañera que se llena, se usa y se vacía.
+4. ●●● Una gráfica de un viaje en coche tiene un tramo horizontal. ¿Significa que el coche está parado? Depende de qué haya en el eje vertical: explica los dos casos posibles.
+
+## 4. Tabla, gráfica y fórmula: tres caras de lo mismo
+
+Una relación se puede expresar de tres maneras, y saber pasar de una a otra es el
+objetivo del tema.
+
+### Ejemplo resuelto
+
+*Un kilo de manzanas cuesta 2 €. Expresa la relación de las tres formas.*
+
+**Tabla:**
+
+| Kilos ($x$) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Precio ($y$) | 0 | 2 | 4 | 6 | 8 |
+
+**Fórmula:** $y = 2x$
+
+**Gráfica:** los puntos $(0,0)$, $(1,2)$, $(2,4)$… están **alineados**, y la
+recta **pasa por el origen**.
+
+### 4.1 La conexión con el tema 7
+
+Ese último detalle no es casualidad:
+
+> Dos magnitudes son directamente proporcionales **si y solo si** su gráfica es
+> una recta que pasa por el origen.
+
+Y tiene sentido: pasar por el origen significa que a cero kilos corresponden cero
+euros, que es justo lo que exige la proporcionalidad.
+
+### Ejemplo resuelto
+
+*Un taxi cobra 3 € de bajada de bandera más 1,20 € por kilómetro. ¿Es
+proporcional?*
+
+| Kilómetros | 0 | 1 | 2 | 5 |
+|---|---|---|---|---|
+| Precio (€) | 3 | 4,20 | 5,40 | 9 |
+
+**Fórmula:** $y = 1{,}20x + 3$.
+
+La gráfica es una recta, pero **no pasa por el origen**: en el kilómetro cero ya
+pagas 3 €. Por tanto **no es proporcionalidad directa**, aunque lo parezca.
+
+Compruébalo con el cociente del tema 7: $\frac{4{,}20}{1} = 4{,}20$ pero
+$\frac{5{,}40}{2} = 2{,}70$. No es constante.
+
+![Misma inclinación, distinta altura de salida. Solo la de la izquierda es proporcionalidad.](figuras/proporcional-o-no.svg){#fig-proporcional fig-alt="Dos gráficas con los mismos ejes. La de la izquierda representa y igual a dos x: una recta que arranca exactamente en el origen, marcado con un punto grueso. Al duplicar el valor de x, el de y también se duplica. La de la derecha representa y igual a dos x más tres: tiene la misma inclinación pero arranca tres unidades por encima del origen, y una línea de puntos señala ese hueco. Cuando x vale cero, y ya vale tres, y al pasar x de uno a dos, y pasa de cinco a siete, que no es el doble."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Llamar proporcional a todo lo que da una recta.
+
+$$y = 2x \ \text{es proporcional} \qquad y = 2x + 3 \ \text{no lo es}$$
+
+Las dos son rectas. La diferencia es ese $+3$, que la levanta del origen. Si
+duplicas $x$ en la segunda, $y$ **no** se duplica: pasa de 5 a 7, no a 10.
+:::
+
+### Ejercicios
+
+1. ● Haz la tabla de $y = 3x$ para $x = 0, 1, 2, 3$ y representa los puntos.
+2. ●● Haz la tabla de $y = x + 2$ para $x = 0, 1, 2, 3$. ¿Pasa por el origen?
+3. ●● De estas relaciones, di cuáles son proporcionales: $y = 5x$; $y = x - 1$; $y = 0{,}5x$.
+4. ●● Un gimnasio cobra 20 € de matrícula más 30 € al mes. Escribe la fórmula y di si es proporcional.
+5. ●●● Una gráfica es una recta que pasa por $(0,0)$ y $(4,10)$. Halla la fórmula y calcula $y$ para $x = 6$.
+
+### Ejemplo a medias
+
+*Un taller cobra 25 € de mano de obra fija más 15 € por cada hora. Escribe la
+fórmula y di si es proporcional.*
+
+| Horas ($x$) | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Coste ($y$) | 25 | $\underline{\phantom{40}}$ | $\underline{\phantom{55}}$ | $\underline{\phantom{70}}$ |
+
+Fórmula: $y = \underline{\phantom{15}}x + \underline{\phantom{25}}$
+
+Para $x = 0$ el coste es `______` €, así que la recta **no** pasa por el
+`____________` y por tanto `______` es proporcionalidad directa.
+
+## 5. Gráficas que engañan
+
+Una gráfica correcta en sus datos puede dar una impresión falsa. Las trampas más
+comunes:
+
+- **Empezar el eje vertical en un valor distinto de cero.** Una subida del 2 %
+  parece un salto enorme si el eje va de 98 a 102.
+- **Escalas irregulares** en el eje horizontal: años de 1 en 1 y de repente un
+  salto de 10.
+- **Dibujos en vez de barras**: si al doblar un dato dibujas un muñeco del doble
+  de alto, ocupa **cuatro veces** más superficie y parece cuatro veces más.
+
+La defensa es siempre la misma: **mirar los ejes antes que la forma**.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 12: si duplicas el lado de un cuadrado, ¿por cuánto se multiplica su
+área? Relaciónalo con la tercera trampa de la lista.
+:::
+
+### Ejercicios
+
+1. ●● Busca en un periódico o en internet una gráfica y comprueba dónde empieza su eje vertical.
+2. ●● Dibuja los mismos datos dos veces: una con el eje desde 0 y otra desde un valor alto. Compara la impresión.
+3. ●●● ¿Por qué un pictograma que dobla la altura de la figura exagera el dato? Usa lo del tema 12.
+
+## Resumen visual
+
+**Plano cartesiano**
+
+$$P(x, y) \qquad \text{primero la abscisa, después la ordenada}$$
+
+Cuatro cuadrantes, y el signo dice cuál.
+
+**Leer una gráfica**
+
+Crece · decrece · constante · máximo · mínimo. Y **mirar los ejes primero**.
+
+**Tres representaciones**
+
+$$\text{Tabla} \ \longleftrightarrow \ \text{Gráfica} \ \longleftrightarrow \
+\text{Fórmula}$$
+
+**La clave del tema**
+
+| $y = 2x$ | Recta **por el origen** | Proporcional |
+|---|---|---|
+| $y = 2x + 3$ | Recta que **no** pasa por el origen | No proporcional |
+
+**Engaños**
+
+Eje truncado · escalas irregulares · dibujos que crecen en dos dimensiones.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Hacen falta dos números para situar un punto, y en ese orden.
+2. Una gráfica se lee antes de calcularse: qué crece, qué baja, dónde está el máximo.
+3. Tabla, gráfica y fórmula dicen lo mismo de tres maneras.
+4. Proporcionalidad directa es exactamente «recta que pasa por el origen».
+5. Antes de creerte una gráfica, mira dónde empieza el eje vertical.
+:::
+
+## Autoevaluación
+
+1. Di el cuadrante de: $(2,7)$, $(-5,2)$, $(-1,-1)$, $(6,-4)$.
+2. **Verdadero o falso, justificando:** «Los puntos $(4,1)$ y $(1,4)$ son el mismo».
+3. ¿Qué tienen en común todos los puntos del eje X?
+4. Haz la tabla de $y = 4x$ para $x = 0, 1, 2, 3$.
+5. ¿Es $y = 4x$ una proporcionalidad directa? ¿Y $y = 4x - 2$? Justifícalo.
+6. Una recta pasa por $(0,0)$ y por $(3,12)$. Halla su fórmula.
+7. Un fontanero cobra 40 € por desplazamiento más 25 € por hora. Escribe la fórmula del coste de una reparación de $x$ horas y calcula el de 3 horas.
+8. **Encuentra el error.** Un alumno dice: «la relación $y = 5x + 1$ es proporcional porque su gráfica es una recta». ¿Dónde falla?
+9. Describe con vocabulario preciso: una gráfica que baja, se mantiene y luego sube.
+10. Una gráfica de ventas empieza su eje vertical en 950 y llega a 1 000. ¿Por qué puede resultar engañosa?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $(2,7)$ primero; $(-5,2)$ segundo; $(-1,-1)$ tercero; $(6,-4)$ cuarto.
+
+2. **Falso.** El orden importa: $(4,1)$ está cuatro a la derecha y uno arriba, y $(1,4)$ uno a la derecha y cuatro arriba. Son puntos distintos.
+
+3. Todos tienen **ordenada 0**, es decir, son de la forma $(x, 0)$.
+
+4. $0, 4, 8, 12$.
+
+5. $y = 4x$ **sí**: pasa por el origen y el cociente $\frac{y}{x}$ vale siempre 4. $y = 4x - 2$ **no**: para $x=0$ da $y=-2$, así que no pasa por el origen.
+
+6. Como pasa por el origen es de la forma $y = kx$. De $(3,12)$: $k = \frac{12}{3} = 4$. Luego $y = 4x$.
+
+7. $y = 25x + 40$. Para $x = 3$: $25 \cdot 3 + 40 = 115$ €.
+
+8. Ser una recta no basta: hace falta además que **pase por el origen**. En $y = 5x+1$, con $x = 0$ sale $y = 1$, no 0. Y al duplicar $x$ de 1 a 2, $y$ pasa de 6 a 11, que no es el doble.
+
+9. **Decrece**, luego es **constante** y después **crece**. El **mínimo** está en todo el tramo constante.
+
+10. Porque el eje truncado agranda visualmente las diferencias: una variación de 50 unidades sobre 1 000 —un 5 %— ocupa toda la altura de la gráfica y parece un cambio enorme.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Situar y leer puntos | | | |
+| Describir una gráfica | | | |
+| Pasar de tabla a gráfica | | | |
+| Obtener la fórmula | | | |
+| Reconocer la proporcionalidad | | | |
+| Detectar engaños | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Graficando rectas"** — PhET Interactive Simulations, Universidad de Colorado. Se mueve la recta y se ve cómo cambia la fórmula al instante, que es la conexión del apartado 4. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/graphing-lines>
+- **GeoGebra Calculadora Gráfica** — Para escribir una fórmula y ver su gráfica, o al revés. <https://www.geogebra.org/graphing>

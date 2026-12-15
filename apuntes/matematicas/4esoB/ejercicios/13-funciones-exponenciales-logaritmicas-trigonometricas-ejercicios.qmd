@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Funciones exponenciales, logarítmicas y trigonométricas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 13
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/13-funciones-exponenciales-logaritmicas-trigonometricas.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/13-funciones-exponenciales-logaritmicas-trigonometricas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+  - codigo: "5.2"
+    texto: "Analizar y poner en práctica conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+funciones y contextos de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`13-funciones-exponenciales-logaritmicas-trigonometricas-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Función exponencial
+
+1. ● Halla los valores de $y=6^x$ cuando $x$ toma, sucesivamente, $0$, $1$, $2$, $3$ y $4$, y organízalos en una tabla.
+2. ● Repite el proceso del ejercicio anterior con $y=\left(\dfrac{1}{4}\right)^x$, dando los mismos cinco valores de $x$.
+3. ●● Compara $b^x$ con $b^{x+1}$ cuando $0<b<1$ y explica por qué, en ese caso, la función siempre decrece al aumentar $x$.
+4. ●●● Un cultivo de hongos se multiplica por $4$ cada día, empezando con $2$ ejemplares: $y=2\cdot4^x$. Calcula cuántos ejemplares hay a los $0$, $2$ y $3$ días.
+5. ● Sin calcular ninguna potencia, indica qué punto tienen en común las gráficas de $y=6^x$, $y=\left(\dfrac{1}{4}\right)^x$ e $y=8^x$, y explica por qué.
+6. ●● Una cantidad crece según $y=3x$ (lineal) y otra según $y=3^x$ (exponencial), ambas partiendo de $x=0$. Calcula ambas para $x=0,1,2,3,4$ y señala a partir de qué valor de $x$ el crecimiento exponencial supera claramente al lineal.
+7. ●●● Compara la función exponencial $y=2^x$ con la función potencial $y=x^2$ calculando ambas en $x=5$, y explica por qué, aun siendo parecidas en ese punto, representan crecimientos de naturaleza distinta.
+
+## 2. Función logarítmica
+
+1. ● Calcula $g(x)=\log_5x$ para $x=1,5,25,125$.
+2. ● Comprueba que $f(x)=4^x$ y $g(x)=\log_4x$ son inversas, calculando $f(3)$ y $g(f(3))$.
+3. ●● Explica por qué no existe $\log_a(0)$, para ninguna base $a$ válida.
+4. ●●● Sabiendo que $f(x)=6^x$ y $g(x)=\log_6x$ son inversas, calcula $g(f(9))$ sin hacer ningún cálculo intermedio.
+5. ● Calcula $\log_381$ aplicando la definición de logaritmo.
+6. ●● Con $f(x)=7^x$ y $g(x)=\log_7x$, calcula $f(g(49))$, aplicando esta vez las dos funciones en el orden contrario al del ejemplo resuelto.
+7. ●●● El punto $(3,343)$ pertenece a la gráfica de $y=7^x$. Indica qué punto de la gráfica de su inversa, $y=\log_7x$, se corresponde con él, y explica la relación general entre un punto de una función y el punto correspondiente de su inversa.
+
+## 3. Funciones trigonométricas: periodicidad
+
+1. ● La función $f(t)=\sin\left(\dfrac{2\pi}{10}t\right)$ es periódica. Obtén su periodo.
+2. ● Una señal se repite cada $T=25$ s. Obtén su frecuencia.
+3. ●● El coseno es una función par. Partiendo de $\cos(70^{\circ})=0{,}342$, deduce cuánto vale $\cos(-70^{\circ})$.
+4. ●●● El seno es una función impar. Partiendo de $\sin(80^{\circ})=0{,}985$, deduce cuánto vale $\sin(-80^{\circ})$.
+5. ● La temperatura de una habitación sigue aproximadamente $h(t)=20+3\cos\left(\dfrac{2\pi}{24}t\right)$ (temperatura en °C, $t$ en horas). Calcula el periodo y la temperatura a las $t=0$ y $t=6$ horas.
+6. ●● Sabiendo que el recorrido de la función coseno es $[-1,1]$, indica cuáles son la temperatura máxima y mínima que puede alcanzar la función $h(t)$ del ejercicio anterior.
+7. ●●● **Encuentra el error.** Un alumno afirma que $\cos(-80^{\circ})=-\cos(80^{\circ})$ porque «el coseno es una función impar». ¿Qué propiedad ha aplicado mal, y cuál es el valor correcto de $\cos(-80^{\circ})$?
+
+## Reto final
+
+1. ●●● Retoma el cultivo de hongos del apartado 1 (ejercicio 4: $y=2\cdot4^x$). Calcula a qué día ($x$ entero) el número de ejemplares supera por primera vez los $1000$, comprobando tu respuesta con dos valores consecutivos de $x$.
+2. ●●● Retoma el punto $(3,8)$ de la función $y=2^x$ del apartado 2 (ejercicio 7). Comprueba, aplicando la función logarítmica $g(x)=\log_2x$ al segundo valor de ese punto, que recuperas exactamente el primero.
+3. ●●● Retoma la temperatura del apartado 3 (ejercicios 5 y 6: $h(t)=20+3\cos\left(\dfrac{2\pi}{24}t\right)$, con máximo $23$ y mínimo $17$ °C). Calcula cuántas horas tienen que pasar, como mínimo, para que la temperatura vuelva a valer exactamente lo mismo que en $t=0$.
+4. ●●● Sintetiza los tres apartados: explica qué tienen en común la función exponencial y la logarítmica del apartado 1 y 2 (ambas construidas a partir de una única base fija), y en qué se diferencian radicalmente de las funciones trigonométricas del apartado 3, que no crecen ni decrecen sin límite sino que se repiten siempre dentro del mismo recorrido acotado.

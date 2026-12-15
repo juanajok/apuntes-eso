@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — El enlace químico"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 5
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/05-enlace-quimico.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/05-enlace-quimico-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`05-enlace-quimico-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Por qué se unen los átomos
+
+1. ● ¿Qué buscan todos los átomos, sea cual sea el tipo de enlace que acaben formando?
+2. ● ¿Qué propiedad de los átomos implicados determina si el enlace resultante será iónico, covalente o metálico?
+3. ●● El litio, un metal poco electronegativo, entra en contacto con el flúor, un no metal muy electronegativo. Predice qué tipo de enlace se formará entre ambos y justifica tu respuesta.
+4. ●●● Cuando dos átomos de nitrógeno se aproximan para enlazarse, ninguno de los dos puede arrebatarle electrones al otro, porque ambos tienen idéntica electronegatividad. Deduce qué tipo de enlace se forma en este caso.
+
+## 2. El enlace iónico
+
+5. ● Define, con tus propias palabras, qué es un catión y qué es un anión.
+6. ● ¿Por qué un compuesto iónico forma un cristal continuo en vez de moléculas aisladas?
+7. ●● Explica la formación del óxido de potasio ($\text{K}_2\text{O}$) a partir del potasio ($2, 8, 8, 1$) y el oxígeno ($2, 6$), sabiendo que hacen falta dos átomos de potasio por cada átomo de oxígeno.
+8. ●●● Los compuestos iónicos disueltos en agua conducen la electricidad, mientras que en estado sólido no lo hacen. Utilizando lo que sabes sobre la estructura de la red cristalina, razona a qué se debe esta diferencia.
+
+## 3. El enlace covalente
+
+9. ● ¿Cuántos electrones de valencia aporta el oxígeno (grupo 16) a un enlace covalente?
+10. ● El oxígeno molecular ($\text{O}_2$) forma un enlace doble en vez de uno simple entre sus dos átomos. Teniendo en cuenta cuántos electrones le faltan a cada átomo de oxígeno para completar el octeto, explica por qué.
+11. ●● Deduce el diagrama de Lewis del amoníaco ($\text{NH}_3$), sabiendo que el nitrógeno tiene 5 electrones de valencia y forma 3 enlaces simples, uno con cada hidrógeno.
+12. ●●● Se sabe que, en la molécula de disulfuro de carbono ($\text{CS}_2$), cada átomo de azufre queda unido al carbono mediante un par doble de electrones compartidos. Deduce el diagrama de Lewis completo de esta molécula.
+
+## 4. La polaridad del enlace covalente
+
+13. ● En la molécula de bromo ($\text{Br}_2$), ¿el enlace entre sus dos átomos es polar o apolar? Justifica tu respuesta.
+14. ● El carbono y el nitrógeno forman un enlace C—N. Como la electronegatividad del nitrógeno supera a la del carbono, indica hacia qué átomo queda desplazada la carga negativa de ese enlace.
+15. ●● Los enlaces H—Cl, H—Br y H—F son todos polares, pero no en el mismo grado. Sabiendo que entre los halógenos la electronegatividad crece al subir en el grupo (F > Cl > Br), ordénalos de menor a mayor polaridad.
+16. ●●● El carbono y el hidrógeno tienen electronegatividades bastante parecidas. Explica por qué, aun así, el enlace C—H se sigue clasificando como (ligeramente) polar y no como un enlace completamente apolar.
+
+## 5. El enlace metálico
+
+17. ● Explica, con tus propias palabras, en qué consiste el llamado "mar de electrones" del enlace metálico.
+18. ● ¿Por qué la plata es un excelente conductor del calor, según el modelo del enlace metálico?
+19. ●● Una lámina de aluminio se puede doblar repetidamente sin que llegue a romperse. Justifica esta propiedad recurriendo al modelo del enlace metálico.
+20. ●●● Compara, con el modelo, por qué el aluminio metálico conduce la corriente eléctrica tanto en estado sólido como fundido, mientras que un compuesto iónico como el cloruro de potasio solo conduce fundido o disuelto, nunca en estado sólido.
+
+## 6. Comparando los tres enlaces
+
+21. ● Clasifica el tipo de enlace de: el sulfuro de sodio, la plata y el metano.
+22. ●● Un material es duro, funde a temperatura muy alta y conduce la electricidad fundido o disuelto en agua, pero nunca en estado sólido. ¿Qué tipo de enlace tiene, con toda probabilidad?
+23. ●● Un cierto material resulta ser maleable y conduce la electricidad igual de bien en estado sólido que en estado fundido. A la vista de estas dos propiedades, ¿qué tipo de enlace tiene con toda probabilidad?
+24. ●●● Busca (o recuerda) un objeto cotidiano fabricado con un material de enlace covalente molecular y explica, apoyándote en la tabla de este apartado, por qué ese tipo de enlace resulta adecuado para su función.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 2: el calcio (metal, poco electronegativo, configuración $2, 8, 8, 2$) y el cloro (no metal, muy electronegativo, configuración $2, 8, 7$) forman un compuesto. Predice primero el tipo de enlace y, después, explica su formación indicando cuántos átomos de cloro hacen falta por cada átomo de calcio para que ambos alcancen una configuración de gas noble.
+26. ●●● Une lo aprendido en los apartados 3 y 4: deduce el diagrama de Lewis del ácido fluorhídrico (HF), sabiendo que el flúor tiene 7 electrones de valencia, y a continuación determina si el enlace H—F resulta polar o apolar, señalando hacia qué elemento se inclina la carga negativa del enlace.

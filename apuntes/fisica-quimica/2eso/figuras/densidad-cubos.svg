@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Masa de un centímetro cúbico de seis sustancias</title>
+  <desc id="desc">Seis cubos dibujados exactamente del mismo tamaño, uno por sustancia, con la masa que tiene ese centímetro cúbico: corcho 0,24 gramos; agua 1,00; aluminio 2,70; hierro 7,90; plomo 11,30; oro 19,30. Debajo, una barra por sustancia cuya altura es proporcional a esa masa, para comparar de un vistazo: la del oro es unas ochenta veces la del corcho aunque los dos cubos ocupen lo mismo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="30" class="tt" text-anchor="middle">Un cubo de 1 cm³ de cada sustancia</text>
+  <text x="360" y="50" class="pq" text-anchor="middle">mismo tamaño · masas muy distintas</text>
+  <polygon points="46,96 62,80 124,80 108,96" fill="#cbae7f" fill-opacity="0.55" stroke="#52606d" stroke-width="1.3"/>
+  <polygon points="108,96 124,80 124,142 108,158" fill="#cbae7f" fill-opacity="0.75" stroke="#52606d" stroke-width="1.3"/>
+  <rect x="46" y="96" width="62" height="62" fill="#cbae7f" stroke="#52606d" stroke-width="1.6"/>
+  <text x="77.0" y="184" class="et" text-anchor="middle">Corcho</text>
+  <text x="77.0" y="204" class="et" text-anchor="middle">0,24 g</text>
+  <polygon points="154,96 170,80 232,80 216,96" fill="#cfe4f0" fill-opacity="0.55" stroke="#52606d" stroke-width="1.3"/>
+  <polygon points="216,96 232,80 232,142 216,158" fill="#cfe4f0" fill-opacity="0.75" stroke="#52606d" stroke-width="1.3"/>
+  <rect x="154" y="96" width="62" height="62" fill="#cfe4f0" stroke="#52606d" stroke-width="1.6"/>
+  <text x="185.0" y="184" class="et" text-anchor="middle">Agua</text>
+  <text x="185.0" y="204" class="et" text-anchor="middle">1,00 g</text>
+  <polygon points="262,96 278,80 340,80 324,96" fill="#b8bfc6" fill-opacity="0.55" stroke="#52606d" stroke-width="1.3"/>
+  <polygon points="324,96 340,80 340,142 324,158" fill="#b8bfc6" fill-opacity="0.75" stroke="#52606d" stroke-width="1.3"/>
+  <rect x="262" y="96" width="62" height="62" fill="#b8bfc6" stroke="#52606d" stroke-width="1.6"/>
+  <text x="293.0" y="184" class="et" text-anchor="middle">Aluminio</text>
+  <text x="293.0" y="204" class="et" text-anchor="middle">2,70 g</text>
+  <polygon points="370,96 386,80 448,80 432,96" fill="#8a939b" fill-opacity="0.55" stroke="#52606d" stroke-width="1.3"/>
+  <polygon points="432,96 448,80 448,142 432,158" fill="#8a939b" fill-opacity="0.75" stroke="#52606d" stroke-width="1.3"/>
+  <rect x="370" y="96" width="62" height="62" fill="#8a939b" stroke="#52606d" stroke-width="1.6"/>
+  <text x="401.0" y="184" class="et" text-anchor="middle">Hierro</text>
+  <text x="401.0" y="204" class="et" text-anchor="middle">7,90 g</text>
+  <polygon points="478,96 494,80 556,80 540,96" fill="#6b7078" fill-opacity="0.55" stroke="#52606d" stroke-width="1.3"/>
+  <polygon points="540,96 556,80 556,142 540,158" fill="#6b7078" fill-opacity="0.75" stroke="#52606d" stroke-width="1.3"/>
+  <rect x="478" y="96" width="62" height="62" fill="#6b7078" stroke="#52606d" stroke-width="1.6"/>
+  <text x="509.0" y="184" class="et" text-anchor="middle">Plomo</text>
+  <text x="509.0" y="204" class="et" text-anchor="middle">11,30 g</text>
+  <polygon points="586,96 602,80 664,80 648,96" fill="#c99a2e" fill-opacity="0.55" stroke="#52606d" stroke-width="1.3"/>
+  <polygon points="648,96 664,80 664,142 648,158" fill="#c99a2e" fill-opacity="0.75" stroke="#52606d" stroke-width="1.3"/>
+  <rect x="586" y="96" width="62" height="62" fill="#c99a2e" stroke="#52606d" stroke-width="1.6"/>
+  <text x="617.0" y="184" class="et" text-anchor="middle">Oro</text>
+  <text x="617.0" y="204" class="et" text-anchor="middle">19,30 g</text>
+  <line x1="46" y1="246" x2="674" y2="246" stroke="#7b8794" stroke-width="1"/>
+  <rect x="54" y="244.6" width="62" height="1.4" fill="#c0563a" fill-opacity="0.7"/>
+  <rect x="162" y="243.2" width="62" height="2.8" fill="#c0563a" fill-opacity="0.7"/>
+  <rect x="270" y="240.2" width="62" height="5.8" fill="#c0563a" fill-opacity="0.7"/>
+  <rect x="378" y="231.1" width="62" height="14.9" fill="#c0563a" fill-opacity="0.7"/>
+  <rect x="486" y="225.1" width="62" height="20.9" fill="#c0563a" fill-opacity="0.7"/>
+  <rect x="594" y="211.0" width="62" height="35.0" fill="#c0563a" fill-opacity="0.7"/>
+  <text x="46" y="274" class="pq" text-anchor="start">Altura de la barra ∝ masa de 1 cm³ (= densidad, en g/cm³)</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Los tres desenlaces posibles al comparar empuje y peso</title>
+  <desc id="desc">Tres cubetas con agua, cada una con un cuerpo sumergido y dos flechas: el empuje, hacia arriba, y el peso, hacia abajo. En el primer panel, «flota», el empuje es mayor que el peso, se dibuja más largo, y el cuerpo asoma sobre la superficie. En el segundo, «equilibrio», el empuje y el peso son iguales, las dos flechas miden lo mismo, y el cuerpo queda suspendido en mitad del agua sin tocar el fondo. En el tercero, «se hunde», el peso es mayor que el empuje, se dibuja más largo, y el cuerpo, sumergido del todo, descansa en el fondo de la cubeta.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="emp4" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d7ea6"/>
+  </marker>
+  <marker id="pes4" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">El empuje frente al peso: tres desenlaces posibles</text>
+  <text x="115.0" y="54" class="tt" text-anchor="middle">Flota</text>
+  <rect x="10" y="124" width="210" height="126" fill="#cfe4f0"/>
+  <path d="M 10 90 L 10 250 L 220 250 L 220 90" fill="none" stroke="#52606d" stroke-width="2"/>
+  <rect x="90.0" y="104.0" width="50" height="50" rx="4" fill="#7b8794" stroke="#52606d" stroke-width="1.6"/>
+  <line x1="99.0" y1="129.0" x2="99.0" y2="75.0" stroke="#3d7ea6" stroke-width="2.2" marker-end="url(#emp4)"/>
+  <text x="99.0" y="67.0" class="et" text-anchor="middle">E</text>
+  <line x1="131.0" y1="129.0" x2="131.0" y2="159.0" stroke="#c0563a" stroke-width="2.2" marker-end="url(#pes4)"/>
+  <text x="131.0" y="177.0" class="et" text-anchor="middle">P</text>
+  <text x="115.0" y="314" class="et" text-anchor="middle">E > P</text>
+  <text x="355.0" y="54" class="tt" text-anchor="middle">Equilibrio</text>
+  <rect x="250" y="124" width="210" height="126" fill="#cfe4f0"/>
+  <path d="M 250 90 L 250 250 L 460 250 L 460 90" fill="none" stroke="#52606d" stroke-width="2"/>
+  <rect x="330.0" y="154.0" width="50" height="50" rx="4" fill="#7b8794" stroke="#52606d" stroke-width="1.6"/>
+  <line x1="339.0" y1="179.0" x2="339.0" y2="137.0" stroke="#3d7ea6" stroke-width="2.2" marker-end="url(#emp4)"/>
+  <text x="339.0" y="129.0" class="et" text-anchor="middle">E</text>
+  <line x1="371.0" y1="179.0" x2="371.0" y2="221.0" stroke="#c0563a" stroke-width="2.2" marker-end="url(#pes4)"/>
+  <text x="371.0" y="239.0" class="et" text-anchor="middle">P</text>
+  <text x="355.0" y="314" class="et" text-anchor="middle">E = P</text>
+  <text x="595.0" y="54" class="tt" text-anchor="middle">Se hunde</text>
+  <rect x="490" y="124" width="210" height="126" fill="#cfe4f0"/>
+  <path d="M 490 90 L 490 250 L 700 250 L 700 90" fill="none" stroke="#52606d" stroke-width="2"/>
+  <rect x="570.0" y="198.0" width="50" height="50" rx="4" fill="#7b8794" stroke="#52606d" stroke-width="1.6"/>
+  <line x1="579.0" y1="223.0" x2="579.0" y2="197.0" stroke="#3d7ea6" stroke-width="2.2" marker-end="url(#emp4)"/>
+  <text x="579.0" y="189.0" class="et" text-anchor="middle">E</text>
+  <line x1="611.0" y1="223.0" x2="611.0" y2="263.0" stroke="#c0563a" stroke-width="2.2" marker-end="url(#pes4)"/>
+  <text x="611.0" y="281.0" class="et" text-anchor="middle">P</text>
+  <text x="595.0" y="314" class="et" text-anchor="middle">E < P</text>
+  <text x="10" y="334" class="pq" text-anchor="start">La longitud de cada flecha refleja la magnitud relativa de esa fuerza.</text>
+</svg>

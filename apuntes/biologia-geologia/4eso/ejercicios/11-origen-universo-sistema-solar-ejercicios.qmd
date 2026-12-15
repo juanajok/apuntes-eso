@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — El origen del universo y el sistema solar"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/11-origen-universo-sistema-solar.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/11-origen-universo-sistema-solar-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "1.2"
+    texto: "Transmitir opiniones propias fundamentadas e información sobre Biología y Geología de forma clara y rigurosa, facilitando su comprensión y análisis mediante el uso de la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+estrellas, planetas y exoplanetas de este cuaderno son distintos de los que
+aparecen resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento y los datos numéricos. Las soluciones desarrolladas están en un
+fichero aparte: `11-origen-universo-sistema-solar-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. El origen del universo: el Big Bang
+
+1. ● ¿Qué estaba concentrado en un único punto, según el Big Bang, antes de que el universo empezara a expandirse?
+2. ● Nombra el fenómeno que produce el desplazamiento hacia el rojo de la luz de las galaxias lejanas.
+3. ●● Un compañero de clase dibuja el Big Bang como una bola de fuego que estalla dentro de una habitación vacía y oscura. Señala qué idea de ese dibujo es incorrecta y corrígela con tus propias palabras.
+4. ●●● Un telescopio detecta que una galaxia muy lejana se aleja de nosotros a una velocidad mucho mayor que otra galaxia situada a la mitad de distancia. Relaciona esta observación con una de las dos evidencias del Big Bang y explica qué información aporta sobre el pasado del universo.
+
+## 2. Medir lo inmenso: unidad astronómica y año luz
+
+5. ● ¿Qué unidad astronómica se usa para medir distancias entre estrellas y galaxias?
+6. ● Indica si el año luz mide una distancia o un intervalo de tiempo.
+7. ●● Júpiter está, de media, a unas 5,2 unidades astronómicas del Sol. Calcula, de forma aproximada, a cuántos kilómetros equivale esa distancia.
+8. ●●● Una estrella ficticia llamada Vela Azul se encuentra a 6,5 años luz de la Tierra. Explica cuánto tiempo lleva viajando la luz que observarías hoy si miraras esa estrella, y qué significa eso sobre lo que realmente estás viendo.
+
+## 3. El sistema solar: qué hay y cómo se formó
+
+9. ● Según la tabla del apunte, ¿qué tipo de cuerpo del sistema solar desarrolla una cola de gas y partículas al acercarse al Sol?
+10. ● Cita un ejemplo de satélite y explica por qué no se clasifica como planeta.
+11. ●● Un objeto helado, más pequeño que la Luna, orbita alrededor de Neptuno en vez de orbitar directamente al Sol. Clasifícalo según la tabla de componentes del sistema solar y justifica tu elección.
+12. ●●● Explica, con tus propias palabras y usando el concepto de acreción, por qué al principio de la formación del sistema solar había muchísimos más cuerpos pequeños que hoy, y por qué ahora hay unos pocos cuerpos grandes.
+
+## 4. Dos familias de planetas
+
+13. ● Indica a qué familia de planetas pertenece Urano y razona tu respuesta con al menos un dato de la tabla.
+14. ● Nombra dos características que diferencian a un gigante gaseoso de un planeta rocoso, distintas de las citadas en el ejercicio anterior.
+15. ●● Explica por qué, según la teoría nebular, era de esperar que los planetas más próximos al Sol acabaran siendo pequeños y de composición rocosa.
+16. ●●● Se detecta, orbitando muy cerca de su estrella, un planeta compuesto casi por completo de hidrógeno y helio, sin superficie sólida definida. Valora si este hallazgo encaja con el patrón explicado en el apartado para el propio sistema solar, o si resulta llamativo, y plantea una posible explicación.
+
+## 5. ¿Qué hizo habitable a la Tierra?
+
+17. ● Cita tres de las seis condiciones que, combinadas, hicieron habitable a la Tierra.
+18. ● ¿Qué función cumple el campo magnético de un planeta respecto a su atmósfera?
+19. ●● Un planeta rocoso, con un tamaño comparable al terrestre, se sitúa en la franja donde su estrella permite agua líquida en superficie, pero gira muy despacio sobre sí mismo y carece de un núcleo metálico en movimiento. Explica qué condición de la tabla del apartado 5 estaría en riesgo en este planeta y por qué.
+20. ●●● Un planeta ficticio tiene una atmósfera muy densa de dióxido de carbono, similar en tamaño a la Tierra, pero orbita fuera de la zona de habitabilidad de su estrella, mucho más cerca de ella. Con lo aprendido sobre el efecto invernadero y la distancia a la estrella, razona por qué sería previsible que ese planeta tuviera una temperatura superficial extremadamente alta.
+
+## 6. Analizar un planeta con datos
+
+21. ● ¿Qué dos condiciones básicas se comparan primero al valorar la posible habitabilidad de un exoplaneta?
+22. ●● Redacta, en dos o tres frases y empleando el vocabulario propio de este tema, una valoración razonada de por qué un tamaño similar al de la Tierra no basta, por sí solo, para considerar habitable un exoplaneta.
+23. ●●● Se ha confirmado que un exoplaneta recién descubierto tiene un tamaño algo mayor que el terrestre y se sitúa a la distancia adecuada de su estrella para permitir agua líquida, pero todavía no existen mediciones de su campo magnético ni de la composición de su atmósfera. Escribe un breve informe (4-5 líneas), empleando la terminología de este tema, con tu valoración razonada sobre si, con esos datos, puede darse por confirmada su habitabilidad.
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 2 y 4: si un telescopio detecta un planeta gigante gaseoso orbitando una estrella a una distancia equivalente a 30 unidades astronómicas, y la luz de esa estrella tarda varias horas en llegar hasta él, explica por qué ambos datos —el tamaño y composición del planeta, y su lejanía respecto a la estrella— son coherentes entre sí según lo explicado sobre la formación del sistema solar.
+25. ●●● Une lo aprendido en los apartados 5 y 6: un exoplaneta rocoso, de tamaño similar a la Tierra, orbita en la zona de habitabilidad de su estrella y tiene una atmósfera detectada con gases parecidos a los terrestres, pero no hay datos sobre si posee un núcleo metálico en rotación. Redacta una conclusión fundamentada, usando el vocabulario del tema, sobre qué se puede afirmar con los datos disponibles y qué información adicional sería imprescindible antes de considerarlo un buen candidato a ser habitable.

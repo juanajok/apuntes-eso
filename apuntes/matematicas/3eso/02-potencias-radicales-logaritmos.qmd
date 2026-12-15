@@ -1,0 +1,377 @@
+---
+title: "Potencias, radicales y logaritmos"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 2
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Números irracionales: comprensión de su significado, simplificación de
+  radicales de índice cualquiera y cálculos (suma, multiplicación y
+  división) aplicando correctamente sus propiedades. Comprensión y cálculo
+  de expresiones que contienen potencias de exponente entero y fraccionario.
+  Definición de logaritmo y sus propiedades.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartados 1, 2 y 3: pasar de radical a potencia fraccionaria, simplificar extrayendo factores y operar con radicales son las herramientas de cálculo del tema."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+    donde: "Apartado 5: las propiedades de los logaritmos se comprueban primero con la calculadora sobre casos concretos, y después se generalizan."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana comunicando mensajes con contenido matemático con precisión y rigor creciente."
+    donde: "Apartado 4: reconocer el logaritmo detrás de escalas que aparecen en medios de comunicación, como el Richter o el pH."
+objetivos:
+  - "Calcular raíces de índice cualquiera y expresarlas como potencias de exponente fraccionario"
+  - "Simplificar un radical extrayendo factores"
+  - "Sumar, multiplicar y dividir radicales del mismo índice"
+  - "Calcular el logaritmo de un número en una base dada, aplicando su definición"
+  - "Aplicar las propiedades de los logaritmos para simplificar expresiones"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/02 potencias 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia de raíces de índice cualquiera, potencias de exponente fraccionario y extracción de factores en 3º de ESO. Se comprobó que esa fuente no incluye logaritmos (índice del capítulo revisado completo), contenido de este apunte que es por tanto íntegramente original. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Calcular raíces de índice cualquiera y expresarlas como potencias de exponente fraccionario"
+    actividades: "Apartado 1 (Raíces de índice cualquiera), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Simplificar un radical extrayendo factores"
+    actividades: "Apartado 2 (Simplificar radicales), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Sumar, multiplicar y dividir radicales del mismo índice"
+    actividades: "Apartado 3 (Operaciones con radicales), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular el logaritmo de un número en una base dada, aplicando su definición"
+    actividades: "Apartado 4 (Definición de logaritmo), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+  - objetivo: "Aplicar las propiedades de los logaritmos para simplificar expresiones"
+    actividades: "Apartado 5 (Propiedades de los logaritmos), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de propiedades y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho presenta el logaritmo como la pregunta inversa a la potencia, apoyándose en la escalera de potencias ya conocida de 2º ESO, para que el concepto nuevo no aparezca de la nada."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Propiedades de las potencias y exponente negativo, raíz cuadrada (temas 2 y 3, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** raíces de índice cualquiera y expresarlas como potencias.
+2. **Simplificar** un radical extrayendo factores.
+3. **Sumar, multiplicar y dividir** radicales del mismo índice.
+4. **Calcular** el logaritmo de un número en una base dada.
+5. **Aplicar** las propiedades de los logaritmos.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2 (2º ESO): calcula $2^{-3}$.
+2. Del tema 2: simplifica $\sqrt{50}$.
+3. Del tema 3 (1º ESO): ¿cuál es la propiedad de $a^m \cdot a^n$?
+4. ¿Qué número elevado al cuadrado da 81?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2^{-3} = \frac{1}{8}$.
+2. $50 = 2 \cdot 5^2$, así que $\sqrt{50} = 5\sqrt{2}$.
+3. $a^m \cdot a^n = a^{m+n}$.
+4. El **9** (y también el $-9$, aunque $\sqrt{81}$ solo designa el positivo).
+
+La 4 es justo la pregunta que hoy vas a invertir de otra manera: en vez de
+preguntar «¿qué número elevado a 2 da 81?», preguntarás «¿a qué tengo que
+elevar la base para obtener este número?». Eso es un logaritmo.
+:::
+
+## La pregunta al revés de una potencia
+
+$2^3 = 8$. Esa cuenta la sabes hacer sin pensar: dada la base y el exponente,
+calculas el resultado.
+
+Pero hay otra pregunta escondida en la misma igualdad: **¿a qué exponente
+hay que elevar el 2 para obtener 8?** La respuesta es 3, claro, porque ya
+conocías la cuenta de partida. Pero si te preguntara a qué exponente hay que
+elevar el 2 para obtener 100, la respuesta no es tan inmediata.
+
+Esa pregunta —el exponente que falta— tiene nombre: **logaritmo**. Y antes
+de llegar a él, este tema completa las raíces: no solo cuadradas, sino de
+cualquier índice, y sus operaciones.
+
+## 1. Raíces de índice cualquiera
+
+La **raíz enésima** de un número $a$ es el número $x$ tal que $x^n=a$:
+
+$$\sqrt[n]{a} = x \iff x^n = a$$
+
+- Si $n$ es **par**, solo existe para $a \ge 0$ (ningún número real al
+  cuadrado, o a la cuarta, da negativo).
+- Si $n$ es **impar**, existe siempre, incluso para $a<0$: por ejemplo,
+  $\sqrt[3]{-8}=-2$, porque $(-2)^3=-8$.
+
+Toda raíz se puede escribir como una **potencia de exponente fraccionario**,
+lo que permite aplicarle las propiedades de las potencias que ya conoces:
+
+$$\sqrt[n]{a^m} = a^{\frac{m}{n}}$$
+
+### Ejemplo resuelto
+
+*Calcula $\sqrt[3]{64}$ y exprésalo como potencia. Calcula también
+$9^{\frac{3}{2}}$.*
+
+$$\sqrt[3]{64} = 64^{\frac{1}{3}} = 4 \qquad (\text{porque } 4^3=64)$$
+
+$$9^{\frac{3}{2}} = \sqrt[2]{9^3} = \sqrt{729} = 27
+\qquad \text{o, más fácil: } \left(\sqrt{9}\right)^3 = 3^3 = 27$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Buscar $\sqrt{-16}$ pensando que «con la calculadora seguro que sale». No
+existe ningún número real que al elevarlo al cuadrado dé $-16$: el índice es
+par y el radicando es negativo. En cambio $\sqrt[3]{-64}=-4$ sí existe,
+porque el índice es impar.
+:::
+
+### Ejercicios
+
+1. ● Calcula $\sqrt[3]{64}$.
+2. ● Calcula $\sqrt[3]{-8}$.
+3. ●● Calcula $9^{\frac{3}{2}}$ usando el atajo $\left(\sqrt{9}\right)^3$.
+4. ●● Explica por qué $\sqrt{-16}$ no existe pero $\sqrt[3]{-64}$ sí, y calcula esta última.
+5. ●●● Expresa como potencia de exponente fraccionario: $\sqrt[5]{x^3}$.
+
+## 2. Simplificar radicales
+
+Igual que con la raíz cuadrada (tema 2, 2º ESO), un radical de cualquier
+índice se simplifica factorizando el radicando y agrupando los exponentes de
+$n$ en $n$ (siendo $n$ el índice): cada grupo completo sale fuera de la
+raíz, y el resto se queda dentro.
+
+### Ejemplo resuelto
+
+*Simplifica $\sqrt[3]{54}$.*
+
+Factorizo: $54 = 2 \cdot 3^3$. El exponente del 3 ya forma un grupo completo
+de 3 (el índice), así que sale fuera:
+
+$$\sqrt[3]{54} = \sqrt[3]{2 \cdot 3^3} = 3\sqrt[3]{2}$$
+
+### Ejercicios
+
+1. ● Simplifica $\sqrt[3]{16}$.
+2. ● Simplifica $\sqrt[4]{48}$.
+3. ●● Simplifica $\sqrt[3]{72}$ y compáralo con $\sqrt{72}$ (tema 2, 2º ESO). ¿Por qué no dan el mismo resultado?
+4. ●● Simplifica $\sqrt[4]{162}$.
+
+## 3. Operaciones con radicales
+
+Para multiplicar o dividir radicales **del mismo índice**, se opera dentro
+de una única raíz:
+
+$$\sqrt[n]{a} \cdot \sqrt[n]{b} = \sqrt[n]{a \cdot b}
+\qquad\qquad
+\sqrt[n]{a} : \sqrt[n]{b} = \sqrt[n]{a:b}$$
+
+Para sumar o restar, hace falta que sean **radicales semejantes** (mismo
+índice y mismo radicando, a veces solo tras simplificar), y entonces se
+suman los coeficientes, igual que con los términos semejantes del tema 4 de
+2º ESO.
+
+### Ejemplo resuelto
+
+*Calcula $\sqrt[3]{4} \cdot \sqrt[3]{16}$. Simplifica y suma después
+$\sqrt[3]{16} + \sqrt[3]{54}$.*
+
+$$\sqrt[3]{4} \cdot \sqrt[3]{16} = \sqrt[3]{64} = 4$$
+
+Para la suma, simplifico cada radical por separado:
+
+$$\sqrt[3]{16} = \sqrt[3]{2^3 \cdot 2} = 2\sqrt[3]{2}
+\qquad\qquad
+\sqrt[3]{54} = \sqrt[3]{2 \cdot 3^3} = 3\sqrt[3]{2}$$
+
+Ahora sí son semejantes:
+
+$$2\sqrt[3]{2} + 3\sqrt[3]{2} = 5\sqrt[3]{2}$$
+
+::: {.callout-tip title="Recuerda"}
+Dos radicales pueden parecer distintos y ser semejantes en realidad. Antes
+de decir que no se pueden sumar, **simplifica cada uno primero**.
+:::
+
+### Ejercicios
+
+1. ● Calcula: $\sqrt[3]{5} \cdot \sqrt[3]{25}$.
+2. ● Calcula: $3\sqrt[3]{4} + 2\sqrt[3]{4}$.
+3. ●● Simplifica y suma: $\sqrt[3]{16} + \sqrt[3]{2}$.
+4. ●● Calcula: $\sqrt[4]{32} : \sqrt[4]{2}$.
+5. ●●● Simplifica y suma: $\sqrt[3]{24} + \sqrt[3]{81}$.
+
+### Ejemplo a medias
+
+*Simplifica y suma $\sqrt[3]{8} + \sqrt[3]{27}$.*
+
+$$\sqrt[3]{8} = \underline{\phantom{2}} \qquad\qquad \sqrt[3]{27} = \underline{\phantom{3}}$$
+
+Como los dos radicales son en realidad números enteros (no quedan radicales
+al simplificar), la suma es directamente $\underline{\phantom{5}}$.
+
+## 4. Definición de logaritmo
+
+El **logaritmo en base $a$ de $b$** es el exponente al que hay que elevar
+$a$ para obtener $b$:
+
+$$\log_a b = c \iff a^c = b \qquad (a>0,\ a \neq 1,\ b>0)$$
+
+### Ejemplo resuelto
+
+*Calcula $\log_2 16$.*
+
+Busco $x$ tal que $2^x=16$. Como $2^4=16$:
+
+$$\log_2 16 = 4$$
+
+::: {.callout-note title="Vocabulario"}
+- **Logaritmo**: el exponente que resuelve $a^x=b$.
+- **Base** ($a$): la misma base de la potencia asociada.
+- **Argumento** ($b$): el número del que se calcula el logaritmo; siempre positivo.
+:::
+
+::: {.callout-tip title="El logaritmo en la vida cotidiana"}
+Muchas escalas que aparecen en las noticias son logarítmicas: la escala
+**Richter** de los terremotos, el **pH** de una disolución o los
+**decibelios** del sonido. En todas ellas, subir «un punto» en la escala no
+significa el doble de intensidad real, sino multiplicarla por 10 (o por
+otro factor fijo): es la misma idea que un exponente que crece de uno en
+uno mientras la potencia crece multiplicando.
+:::
+
+### Ejercicios
+
+1. ● Calcula $\log_{10} 1000$.
+2. ● Calcula $\log_5 25$.
+3. ●● Calcula $\log_2 32$.
+4. ●● Calcula $\log_3 \frac{1}{9}$ (pista: recuerda el exponente negativo del tema 2, 2º ESO).
+5. ●●● Explica por qué no existe $\log_a 0$ ni el logaritmo de un número negativo, pensando en qué valores puede tomar $a^x$.
+
+## 5. Propiedades de los logaritmos
+
+$$\log(a \cdot b) = \log a + \log b \qquad
+\log\left(\frac{a}{b}\right) = \log a - \log b \qquad
+\log(a^n) = n \cdot \log a$$
+
+(Aquí $\log$ sin subíndice significa logaritmo en base 10, la que usa
+directamente la calculadora.)
+
+### Ejemplo resuelto
+
+*Sabiendo que $\log 2 \approx 0{,}301$ y $\log 3 \approx 0{,}477$, calcula
+$\log 6$ y $\log 9$ sin usar la calculadora directamente sobre 6 y 9.*
+
+$$\log 6 = \log(2 \cdot 3) = \log 2 + \log 3 \approx 0{,}301+0{,}477=0{,}778$$
+
+$$\log 9 = \log(3^2) = 2 \log 3 \approx 2 \cdot 0{,}477 = 0{,}954$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que $\log(a+b) = \log a + \log b$. **No** existe esa propiedad: la
+suma dentro del logaritmo no se puede separar. Compruébalo con $a=2,b=3$:
+$\log(2+3)=\log 5 \approx 0{,}699$, mientras que $\log 2+\log 3 \approx
+0{,}778$. No coinciden.
+:::
+
+### Ejercicios
+
+1. ● Sabiendo que $\log 2 \approx 0{,}301$, calcula $\log 4$ (pista: $4=2^2$).
+2. ● Sabiendo que $\log 2 \approx 0{,}301$ y $\log 5 \approx 0{,}699$, calcula $\log 10$ sumando ambos y comprueba que da 1.
+3. ●● Sabiendo que $\log 3 \approx 0{,}477$, calcula $\log 27$.
+4. ●● Sabiendo que $\log 2 \approx 0{,}301$ y $\log 3 \approx 0{,}477$, calcula $\log\left(\frac{2}{3}\right)$. ¿Por qué sale negativo?
+5. ●●● Usando las propiedades, simplifica $\log(a^2 \cdot b) - \log b$ sin conocer los valores de $a$ y $b$.
+
+## Resumen visual
+
+**Raíces e índice cualquiera**
+
+$$\sqrt[n]{a^m} = a^{\frac{m}{n}} \qquad n \text{ par y } a<0 \to \text{no existe}$$
+
+**Simplificar**: agrupar exponentes de $n$ en $n$ tras factorizar.
+
+**Operar**: multiplicar/dividir mismo índice dentro de una raíz; sumar solo
+radicales semejantes (simplificando antes si hace falta).
+
+**Logaritmo**
+
+$$\log_a b = c \iff a^c=b$$
+
+$$\log(a\cdot b)=\log a+\log b \qquad \log\left(\frac{a}{b}\right)=\log a-\log b \qquad \log(a^n)=n\log a$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Toda raíz es una potencia de exponente fraccionario: $\sqrt[n]{a^m}=a^{m/n}$.
+2. Con índice par, no existe la raíz de un número negativo; con índice impar, sí.
+3. Solo se suman radicales semejantes, y a veces hay que simplificar antes para verlo.
+4. El logaritmo en base $a$ de $b$ es el exponente al que hay que elevar $a$ para obtener $b$.
+5. El logaritmo de un producto es la suma de logaritmos; el de una potencia, el exponente por el logaritmo de la base.
+:::
+
+## Autoevaluación
+
+1. Calcula $\sqrt[3]{125}$ y exprésalo como potencia.
+2. Calcula $\sqrt[3]{-27}$.
+3. Simplifica $\sqrt[3]{40}$.
+4. Calcula: $\sqrt[3]{9} \cdot \sqrt[3]{3}$.
+5. Simplifica y suma: $\sqrt[3]{54} + \sqrt[3]{2}$.
+6. Calcula $\log_2 8$.
+7. Calcula $\log_{10} 0{,}01$.
+8. Sabiendo que $\log 2 \approx 0{,}301$, calcula $\log 8$.
+9. **Verdadero o falso, justificando:** «$\log(4+6) = \log 4 + \log 6$».
+10. **Encuentra el error.** Un alumno calcula $\sqrt{-9}$ y dice que el resultado es $-3$. ¿Dónde falla?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\sqrt[3]{125}=5=125^{\frac{1}{3}}$.
+
+2. $\sqrt[3]{-27}=-3$.
+
+3. $40=2^3\cdot5$, así que $\sqrt[3]{40}=2\sqrt[3]{5}$.
+
+4. $\sqrt[3]{9}\cdot\sqrt[3]{3}=\sqrt[3]{27}=3$.
+
+5. $\sqrt[3]{54}=3\sqrt[3]{2}$; sumando: $3\sqrt[3]{2}+\sqrt[3]{2}=4\sqrt[3]{2}$.
+
+6. $\log_2 8 = 3$, porque $2^3=8$.
+
+7. $\log_{10} 0{,}01 = -2$, porque $10^{-2}=0{,}01$.
+
+8. $\log 8 = \log(2^3) = 3\log 2 \approx 3 \cdot 0{,}301 = 0{,}903$.
+
+9. **Falso.** No existe propiedad para la suma dentro del logaritmo. $\log(10)=1$, mientras que $\log 4+\log 6 \approx 0{,}602+0{,}778=1{,}380$.
+
+10. $\sqrt{-9}$ **no existe** como número real: el índice es par (2) y el radicando es negativo. No hay ningún número real que al elevarlo al cuadrado dé $-9$ (ni $3^2$ ni $(-3)^2$ dan negativo).
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular raíces de índice cualquiera | | | |
+| Simplificar radicales | | | |
+| Operar con radicales | | | |
+| Calcular un logaritmo por definición | | | |
+| Aplicar las propiedades de los logaritmos | | | |
+:::
+
+## Para ampliar
+
+- **Radicales y logaritmos — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Científica** — Para comprobar cálculos de raíces de índice cualquiera y logaritmos en distintas bases. <https://www.geogebra.org/scientific>

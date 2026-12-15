@@ -1,0 +1,70 @@
+---
+title: "Solucionario — Semejanza de triángulos: criterios, altura, cateto y aplicaciones"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/11-semejanza-triangulos-altura-cateto-aplicaciones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Criterios de semejanza de triángulos
+
+1. Primer triángulo: $180^{\circ}-48^{\circ}-72^{\circ}=60^{\circ}$. Segundo triángulo: $180^{\circ}-48^{\circ}-60^{\circ}=72^{\circ}$. Los dos comparten los mismos tres ángulos ($48^{\circ}$, $60^{\circ}$, $72^{\circ}$), así que **son semejantes**.
+
+2. La razón entre el lado correspondiente es $24/6=4$. Los otros dos lados miden $9\cdot4=36$ cm y $11\cdot4=44$ cm.
+
+3. Comparo los cocientes de los lados que rodean al ángulo igual: $b'/b=15/10=1{,}5$ y $c'/c=12/8=1{,}5$. Al coincidir, y siendo iguales los ángulos comprendidos, **cumplen LAL**, con razón de semejanza $k=1{,}5$.
+
+4. $20/8=2{,}5$; $25/10=2{,}5$; $35/14=2{,}5$. Los tres cocientes coinciden, así que **sí son semejantes**.
+
+5. Si dos ángulos de un triángulo son iguales a los de otro, el tercero queda determinado sin ninguna libertad: al sumar siempre $180^{\circ}$, basta con restar los dos conocidos para obtenerlo, y ese resultado será forzosamente igual en ambos triángulos. Por eso comprobar el tercer ángulo no aporta ninguna información nueva, y dos ángulos ya bastan para fijar la forma completa del triángulo.
+
+6. $15/5=3$; $27/9=3$; $32/12\approx2{,}67$. Como el tercer cociente no coincide con los otros dos, **no son semejantes**.
+
+## Soluciones — 2. Teorema de la altura y del cateto
+
+1. El área con los catetos es $\dfrac{5\cdot12}{2}=30$ cm². Esa misma área, usando la hipotenusa como base y la altura buscada, vale $\dfrac{13\cdot h}{2}$; igualando, $\dfrac{13h}{2}=30 \Rightarrow h=\dfrac{60}{13}\approx4{,}62$ cm.
+
+2. $m=\dfrac{5^2}{13}=\dfrac{25}{13}\approx1{,}92$ cm (proyección del cateto de $5$); $n=\dfrac{12^2}{13}=\dfrac{144}{13}\approx11{,}08$ cm (proyección del cateto de $12$). Compruebo que suman la hipotenusa: $1{,}92+11{,}08\approx13$. ✓
+
+3. $h^2=m\cdot n \Rightarrow 9^2=3\cdot n \Rightarrow 81=3n \Rightarrow n=27$ cm. La hipotenusa completa es $3+27=30$ cm.
+
+4. $b^2=a\cdot m \Rightarrow 12^2=20\cdot m \Rightarrow 144=20m \Rightarrow m=7{,}2$ cm. El otro segmento es $20-7{,}2=12{,}8$ cm, y el otro cateto: $c^2=20\cdot12{,}8=256 \Rightarrow c=16$ cm.
+
+5. La hipotenusa es la suma de los dos segmentos: $a=3{,}6+6{,}4=10$ cm. La altura: $h^2=3{,}6\cdot6{,}4=23{,}04 \Rightarrow h=4{,}8$ cm. Los catetos: $b^2=10\cdot3{,}6=36 \Rightarrow b=6$ cm; $c^2=10\cdot6{,}4=64 \Rightarrow c=8$ cm.
+
+6. Sumando las dos igualdades del teorema del cateto: $b^2+c^2=am+an=a(m+n)$. Por Pitágoras, ese mismo miembro de la izquierda vale también $a^2$, así que $a^2=a(m+n)$. Dividiendo los dos lados entre $a$ (que no puede ser $0$, al ser una longitud), queda $a=m+n$: la hipotenusa es, en efecto, la suma de las dos proyecciones, sin necesidad de suponerlo de entrada.
+
+## Soluciones — 3. Medir alturas inaccesibles
+
+1. Los dos triángulos (poste-sombra y mástil-sombra) son semejantes: $\dfrac{h_{\text{mástil}}}{10}=\dfrac{3}{2} \Rightarrow h_{\text{mástil}}=\dfrac{10\cdot3}{2}=15$ m.
+
+2. La tangente del ángulo de incidencia es la misma en ambos triángulos: $\tan\theta=\dfrac{3}{2}=1{,}5 \Rightarrow \theta=\arctan(1{,}5)\approx56{,}3^{\circ}$.
+
+3. Por semejanza de triángulos: $\dfrac{h_{\text{antena}}}{15}=\dfrac{1{,}6}{1} \Rightarrow h_{\text{antena}}=15\cdot1{,}6=24$ m. El ángulo: $\tan\theta=\dfrac{1{,}6}{1}=1{,}6 \Rightarrow \theta=\arctan(1{,}6)\approx58{,}0^{\circ}$.
+
+4. Si los dos objetos no están próximos, el sol puede incidir sobre ellos con ángulos ligeramente distintos por el propio movimiento aparente del sol a lo largo del cielo, o incluso por diferencias en el terreno (una pequeña pendiente cambia la longitud real de la sombra proyectada). El método supone que el ángulo de elevación es exactamente el mismo para los dos triángulos; cuanto más separados estén el objeto de referencia y el objeto que se quiere medir, menos garantizada queda esa igualdad, y el resultado pierde precisión aunque las dos medidas se hayan tomado en el mismo instante.
+
+5. $h=45\cdot\tan(28^{\circ})\approx45\cdot0{,}5317\approx23{,}93$ m.
+
+6. $\dfrac{h_{\text{poste}}}{6}=\dfrac{2}{1{,}5} \Rightarrow h_{\text{poste}}=\dfrac{6\cdot2}{1{,}5}=8$ m.
+
+## Soluciones — 4. Movimientos y geometría dinámica
+
+1. a) Giro (la cabina recorre una circunferencia alrededor de un centro fijo). b) Traslación (el desplazamiento es en línea recta, sin rotar ni voltear nada). c) Simetría (el reflejo en el agua invierte la imagen como lo haría un espejo).
+
+2. Una traslación no gira ni invierte la figura, así que el sentido de sus vértices se mantiene antihorario. Una simetría axial, en cambio, invierte ese sentido: los vértices quedarían en sentido horario.
+
+3. Al combinar dos simetrías axiales cuyos ejes se cortan en un punto, el resultado equivale a un único giro alrededor de ese punto de corte, con un ángulo igual al doble del que forman los dos ejes entre sí. Arrastrando la figura original se comprueba que la imagen final se mueve exactamente como si se hubiera aplicado ese giro directamente, sin pasar por ninguna de las dos simetrías por separado.
+
+## Reto final
+
+1. Comparo los tres lados: $12/3=4$; $16/4=4$; $20/5=4$. Los tres cocientes coinciden, así que, por el criterio LLL, el triángulo de catetos $12$ y $16$ e hipotenusa $20$ es semejante al triángulo $3$-$4$-$5$, con razón $k=4$.
+
+2. El ángulo de incidencia, calculado con el poste, es $\arctan(1{,}5)\approx56{,}3^{\circ}$. Aplicando la tangente directamente sobre la sombra del mástil: $h_{\text{mástil}}=10\cdot\tan(56{,}3^{\circ})\approx10\cdot1{,}5=15$ m, el mismo resultado que se obtuvo por proporción directa entre las dos sombras: los dos caminos —comparar sombras o pasar por el ángulo— llevan a la misma altura, porque ambos parten de la misma tangente constante.
+
+3. La traslación no altera el sentido de los vértices, así que tras ella el cuadrilátero sigue en sentido antihorario; al aplicar después la simetría axial, ese sentido se invierte una única vez, y el resultado final queda en sentido horario.
+
+4. El criterio LAL, el teorema del cateto y el método de las sombras comparten una misma idea de fondo: identificar dos triángulos semejantes y aprovechar que sus lados guardan la misma proporción para despejar una longitud desconocida a partir de otras ya conocidas. Los movimientos del apartado 4, en cambio, no comparan un triángulo con otro de distinto tamaño: una traslación, un giro o una simetría producen una figura exactamente igual en tamaño y forma a la original (solo cambia su posición o su orientación), así que no interviene ninguna razón de semejanza distinta de $k=1$; por eso pertenecen a una categoría distinta, la de las isometrías, y no a la de la semejanza.

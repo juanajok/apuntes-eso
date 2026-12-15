@@ -1,0 +1,82 @@
+---
+title: "Solucionario — Electricidad y magnetismo"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/12-electricidad-magnetismo-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La carga eléctrica
+
+1. Positiva, porque al perder electrones se queda con más protones que electrones.
+
+2. Se repelen, por tener el mismo signo de carga.
+
+3. Al frotar el peine con la lana, el peine arranca electrones de la lana y queda cargado eléctricamente; ese peine cargado, al acercarse a los trocitos de papel (que son neutros), redistribuye sus cargas internas por inducción y consigue atraerlos sin necesidad de tocarlos.
+
+4. El paño queda cargado positivamente. Como la regla ha ganado electrones (por eso queda negativa), esos electrones han tenido que salir de algún sitio: del paño, que se queda con un defecto de electrones y, por tanto, con carga positiva.
+
+## Soluciones — 2. Fuerza eléctrica y fuerza gravitatoria
+
+5. Las dos actúan a distancia, sin necesidad de contacto, y en ambas la fuerza cae con el cuadrado de la separación entre los cuerpos implicados.
+
+6. Porque tanto tú como las paredes estáis formados por átomos neutros, con tantos protones como electrones; al haber el mismo número de cargas positivas que negativas, sus efectos eléctricos se cancelan casi por completo, y por eso no se nota ninguna atracción ni repulsión apreciable.
+
+7. Porque en un cuerpo grande como un planeta las cargas positivas y negativas se cancelan casi exactamente entre sí, de modo que su efecto eléctrico neto es prácticamente nulo, mientras que la masa nunca se cancela, sino que siempre se suma; una fuerza intensísima que se anula a sí misma pierde frente a una fuerza débil que se va acumulando sin límite.
+
+## Soluciones — 3. La corriente eléctrica
+
+8. El amperímetro mide la intensidad. El voltímetro mide el voltaje (la diferencia de potencial). El óhmetro mide la resistencia.
+
+9. En paralelo, conectándolo entre los dos puntos cuya diferencia de potencial se quiere medir, sin interrumpir el circuito.
+
+10. Si aumenta mucho la resistencia sin cambiar el voltaje, la intensidad disminuye mucho: es como si la tubería se volviera muchísimo más estrecha manteniendo la misma altura del depósito, de modo que saldrían muchos menos litros de agua por segundo.
+
+11. No pasa corriente porque el aire que separa los dos cables es un material aislante, con una resistencia altísima, y además no forma un circuito cerrado entre ambos; aunque los dos cables tengan mucho voltaje respecto a tierra, sin un camino conductor que los una no puede establecerse ninguna corriente entre ellos.
+
+## Soluciones — 4. La ley de Ohm
+
+12. $I = \frac{15}{5} = 3$ A.
+
+13. $V = 4 \cdot 25 = 100$ V.
+
+14. $R = \frac{125}{5} = 25$ Ω.
+
+15. $R = \frac{230}{8} = 28{,}75$ Ω. $P = 230 \cdot 8 = 1\,840$ W.
+
+16. Con $V=4$ V e $I=1$ A: $R = \frac{4}{1} = 4$ Ω. Con $V=16$ V e $I=4$ A: $R = \frac{16}{4} = 4$ Ω. Sale el mismo valor, $R = 4$ Ω, en los dos casos.
+
+17. La intensidad también se reduce a la mitad. Como $I = \frac{V}{R}$ y la resistencia no cambia, dividir el voltaje entre dos divide directamente la intensidad entre dos.
+
+## Soluciones — 5. Asociación de resistencias
+
+18. $R_{\text{eq}} = 8 + 12 = 20$ Ω.
+
+19. $\frac{1}{R_{\text{eq}}} = \frac{1}{15} + \frac{1}{15} = \frac{2}{15}$, luego $R_{\text{eq}} = \frac{15}{2} = 7{,}5$ Ω.
+
+20. $\frac{1}{R_{\text{eq}}} = \frac{1}{9} + \frac{1}{18} = \frac{2}{18} + \frac{1}{18} = \frac{3}{18} = \frac{1}{6}$, luego $R_{\text{eq}} = 6$ Ω. En efecto, 6 Ω es menor que 9 Ω.
+
+21. $R_{\text{eq}} = 15 \cdot 3 = 45$ Ω. $I = \frac{45}{45} = 1$ A.
+
+22. Al conectar varios aparatos en paralelo se abren varios caminos a la vez para la corriente, y aunque cada aparato reciba el mismo voltaje y consuma su propia intensidad de forma independiente, la intensidad total que tiene que suministrar la instalación es la suma de las intensidades de todos los aparatos conectados; si esa suma total supera el límite para el que está diseñado el automático, este salta para evitar que el cableado se caliente en exceso.
+
+## Soluciones — 6. Magnetismo
+
+23. Se atraen, por tratarse de polos de distinto tipo.
+
+24. La aguja se desviaría de la dirección en la que apuntaba, orientándose según el nuevo campo magnético que crea la corriente al circular por el cable cercano.
+
+25. La ventaja es que se puede encender y apagar a voluntad: la grúa activa la corriente para que el electroimán atraiga la chatarra y la sujete mientras la transporta, y basta con cortar la corriente para que suelte la carga exactamente donde se desee, algo que un imán permanente no permitiría hacer sin separar la chatarra a la fuerza.
+
+## Soluciones — 7. Seguridad eléctrica
+
+26. Porque el agua del suelo mojado, junto con la humedad de la piel, reduce mucho la resistencia del cuerpo y facilita el contacto eléctrico con el suelo; si el secador tuviera un fallo eléctrico, esa resistencia tan baja permitiría que circulara por la persona una intensidad mucho mayor que si estuviera con la piel y el suelo secos.
+
+27. El magnetotérmico protege la instalación: salta cuando la intensidad supera un límite, evitando que el cableado se caliente en exceso y pueda llegar a arder. El diferencial protege a las personas: vigila constantemente si toda la corriente que va hacia un aparato regresa íntegra por el otro cable, y en cuanto detecta que falta una parte —señal de que se está fugando por algún camino inesperado, posiblemente a través de alguien— corta el suministro en milisegundos.
+
+## Reto final
+
+28. $\frac{1}{R_{\text{eq}}} = \frac{1}{24} + \frac{1}{40} = \frac{5}{120} + \frac{3}{120} = \frac{8}{120} = \frac{1}{15}$, luego $R_{\text{eq}} = 15$ Ω. La intensidad total es $I = \frac{12}{15} = 0{,}8$ A. Si las mismas dos resistencias se conectaran en serie a la misma pila, la resistencia equivalente sería $24 + 40 = 64$ Ω y la intensidad sería solo $\frac{12}{64} \approx 0{,}19$ A. La intensidad en paralelo sale mucho mayor porque cada resistencia ofrece su propio camino independiente a la corriente, y esos caminos se suman; en serie, en cambio, toda la corriente tiene que atravesar obligatoriamente las dos resistencias una detrás de otra, lo que multiplica la oposición total al paso de la corriente.

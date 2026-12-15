@@ -1,0 +1,76 @@
+---
+title: "Solucionario — El átomo, los isótopos y la tabla periódica"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/04-atomo-isotopos-tabla-periodica-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Los modelos atómicos
+
+1. Dalton, Thomson, Rutherford, Bohr.
+
+2. El modelo de Rutherford.
+
+3. Según el modelo de Thomson, la carga positiva estaba repartida de forma uniforme por todo el átomo, como una masa blanda; una carga tan diluida no podría generar nunca una repulsión lo bastante intensa como para hacer rebotar una partícula alfa hacia atrás, por lo que ese resultado experimental resultaba inexplicable con ese modelo.
+
+4. El problema teórico era que, según las leyes físicas conocidas en aquel momento, un electrón que gira perdiendo energía debería acabar cayendo sobre el núcleo en un tiempo brevísimo, lo que haría inestable a cualquier átomo y, por tanto, imposible la existencia de materia estable tal como se observa. Esto cuenta como una forma válida de avanzar en ciencia porque un modelo puede resultar insuficiente no solo por chocar con un experimento nuevo, sino también por no ser coherente con las leyes ya establecidas; corregir esa incoherencia interna es tan legítimo como responder a un dato experimental inesperado.
+
+## Soluciones — 2. Las partículas del átomo
+
+5. Protones: 9. Neutrones: $19 - 9 = 10$. Electrones: 9.
+
+6. $Z = 12$ y $A = 12 + 12 = 24$.
+
+7. Como es neutro, tiene 18 protones (Z = 18), y su A es $18 + 22 = 40$.
+
+8. Ha calculado los neutrones restando al revés, $Z - A$, en vez de $A - Z$; ese error siempre da un resultado negativo, lo cual ya avisa de que algo está mal, porque el número de neutrones nunca puede ser negativo. El cálculo correcto es $A - Z = 31 - 15 = 16$ neutrones.
+
+## Soluciones — 3. Los isótopos
+
+9. Se parecen en que ambos son átomos de cobre, con el mismo número de protones (29) y, por tanto, las mismas propiedades químicas. Se diferencian en el número de neutrones: el $^{63}\text{Cu}$ tiene 34 y el $^{65}\text{Cu}$ tiene 36, lo que hace que su masa sea distinta.
+
+10. $18 - 8 = 10$ neutrones.
+
+11. $0{,}79 \cdot 24 + 0{,}21 \cdot 26 = 18{,}96 + 5{,}46 = 24{,}42$.
+
+12. Como el carbono-14 se desintegra a un ritmo conocido y constante con el paso del tiempo, cuanto menos quede en la muestra respecto a la cantidad original, más tiempo ha debido de transcurrir desde que el organismo dejó de incorporar carbono nuevo; por tanto, un resto con muy poco carbono-14 restante indica que se trata de un hallazgo considerablemente antiguo.
+
+## Soluciones — 4. La corteza: electrones por capas
+
+13. Berilio (Z = 4): 2, 2. Flúor (Z = 9): 2, 7. Magnesio (Z = 12): 2, 8, 2.
+
+14. Tiene 5 electrones de valencia (configuración 2, 8, 5).
+
+15. Potasio (Z = 19): 2, 8, 8, 1.
+
+16. Ambos tienen 7 electrones en su capa más externa (el flúor 2, 7 y el cloro 2, 8, 7): comparten el mismo número de electrones de valencia, aunque tengan un número distinto de capas.
+
+## Soluciones — 5. La tabla periódica
+
+17. Nitrógeno (2, 5): dos capas → periodo 2; cinco electrones de valencia → grupo 15.
+
+18. Silicio (2, 8, 4): tres capas → periodo 3; cuatro electrones de valencia → grupo 14.
+
+19. La configuración 2, 8, 4 corresponde a $Z = 2 + 8 + 4 = 14$; tres capas → periodo 3; cuatro electrones de valencia → grupo 14.
+
+20. Demuestra que una tabla que se limita a clasificar lo ya conocido no es lo mismo que una teoría científica sólida: esta última no solo ordena los datos existentes, sino que es capaz de anticipar propiedades de algo que todavía no se ha observado, y esa capacidad de predecir con éxito es una de las pruebas más convincentes de que el patrón subyacente que ha encontrado la teoría es real y no una simple coincidencia.
+
+## Soluciones — 6. Familias y propiedades
+
+21. Calcio (Z = 20): alcalinotérreo. Cloro (Z = 17): halógeno. Neón (Z = 10): gas noble.
+
+22. El argón tiene la configuración 2, 8, 8, con su última capa completamente llena de electrones; al no tener ningún hueco que llenar ni ningún electrón sobrante que le convenga perder, no tiene ninguna tendencia energéticamente favorable a ganar, perder o compartir electrones, por lo que apenas participa en reacciones químicas.
+
+23. El aluminio (2, 8, 3) tiene tres electrones de más respecto a la capa completa anterior (2, 8), así que le resulta más favorable perder esos tres electrones que ganar los cinco que le faltarían para completar una capa de ocho.
+
+24. Respuesta abierta razonada. Una posible explicación es que el hidrógeno, a diferencia de los alcalinos, no tiene ninguna capa interna llena de electrones debajo de su único electrón: le basta con perderlo para quedarse sin electrones (un núcleo desnudo), pero también podría ganar un electrón para completar una capa de solo dos (como el helio), algo que ningún alcalino puede hacer; esta doble posibilidad hace que el hidrógeno se comporte de forma distinta en muchas reacciones, acercándose a veces más al comportamiento de los halógenos que al de los propios alcalinos.
+
+## Reto final
+
+25. $0{,}90 \cdot 20 + 0{,}05 \cdot 21 + 0{,}05 \cdot 22 = 18 + 1{,}05 + 1{,}1 = 20{,}15$. A pesar de tener masas distintas, los tres isótopos tienen el mismo número de protones y, por tanto, el mismo número de electrones en un átomo neutro; como el comportamiento químico depende de los electrones (y en concreto de los de valencia) y no de los neutrones del núcleo, los tres isótopos reaccionan exactamente de la misma manera.
+
+26. La configuración 2, 8, 3 corresponde a $Z = 2 + 8 + 3 = 13$ (aluminio). Tiene tres capas, así que está en el periodo 3, y tres electrones de valencia, así que está en el grupo 13. Al estar en la zona izquierda-centro de la tabla, se trata de un metal. Por tener solo tres electrones en su última capa, muy lejos de completar los ocho que necesitaría ganando electrones, le resultará mucho más favorable perder esos tres electrones para alcanzar la configuración estable del neón, el gas noble más próximo.

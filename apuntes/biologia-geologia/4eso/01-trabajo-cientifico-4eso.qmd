@@ -1,0 +1,551 @@
+---
+title: "El trabajo científico en 4º ESO"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 1
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Proyecto científico"
+saberes_basicos: >
+  Formulación de preguntas, hipótesis y conjeturas con perspectiva científica.
+  Estrategias de utilización de herramientas digitales para la búsqueda de
+  información: técnicas de búsqueda y selección teniendo en cuenta la
+  autoría, el propósito, la objetividad y la actualización. Utilización de
+  herramientas de colaboración y comunicación de procesos, resultados o ideas
+  científicas en formatos habituales en ciencia (presentación, gráficas,
+  vídeo, póster, informe). Fuentes fidedignas de información científica.
+  Controles experimentales (positivos y negativos): diseño y argumentación
+  sobre su importancia para la obtención de resultados científicos objetivos
+  y fiables. Respuesta a cuestiones científicas mediante la experimentación y
+  el trabajo de campo. Métodos de observación y de toma de datos. Métodos de
+  análisis de resultados y diferenciación entre correlación y causalidad;
+  tipos de variables. La labor científica y las personas dedicadas a la
+  ciencia.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones y profundizar en aspectos biológicos y geológicos localizando, seleccionando, organizando y analizando críticamente la información de distintas fuentes y citándolas con respeto por la propiedad intelectual."
+    donde: "Apartado 5: qué es la propiedad intelectual, qué es el plagio y cómo se cita una fuente para respetarla."
+  - codigo: "2.2"
+    texto: "Contrastar la veracidad de la información sobre temas biológicos y geológicos o trabajos científicos, utilizando fuentes fiables y adoptando una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc."
+    donde: "Apartado 4: criterios para evaluar una fuente digital (autoría, propósito, objetividad, actualización) y estrategias de búsqueda fiable."
+  - codigo: "3.1"
+    texto: "Plantear preguntas e hipótesis que puedan ser respondidas o contrastadas utilizando métodos científicos, en la explicación de fenómenos biológicos y geológicos y la realización de predicciones sobre estos."
+    donde: "Apartado 1: formular una hipótesis con perspectiva científica y una predicción comprobable a partir de una pregunta de investigación."
+  - codigo: "3.2"
+    texto: "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y geológicos de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada evitando sesgos."
+    donde: "Apartados 2 y 3: identificación de variables y sesgos, y diseño de un control positivo y un control negativo para evitarlos."
+objetivos:
+  - "Formular una hipótesis contrastable con una predicción comprobable"
+  - "Diseñar un experimento identificando sus variables y sus fuentes de sesgo"
+  - "Justificar la necesidad de un control positivo y un control negativo en un experimento"
+  - "Seleccionar fuentes fiables de información científica aplicando criterios de autoría, propósito y actualización"
+  - "Citar correctamente una fuente respetando la propiedad intelectual"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia (búsqueda dirigida en las 12 quincenas del bloque de proyecto científico y en el resto del curso)"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "revisión de los materiales de 4º de Biología y Geología del proyecto en busca de un bloque específico de método científico. No existe como tal en este proyecto (el peso metodológico recae en otros cursos); ese hueco confirma que este apunte amplía, con criterio propio, lo ya trabajado en 3º ESO con el contenido específico que pide el decreto de 4º (controles positivo/negativo, propiedad intelectual). No se ha reproducido ningún texto de la fuente."
+trazabilidad:
+  - objetivo: "Formular una hipótesis contrastable con una predicción comprobable"
+    actividades: "Apartado 1 (Preguntas e hipótesis con rigor científico), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Diseñar un experimento identificando sus variables y sus fuentes de sesgo"
+    actividades: "Apartado 2 (Variables y sesgos: diseñar sin trampas), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Justificar la necesidad de un control positivo y un control negativo en un experimento"
+    actividades: "Apartado 3 (Control positivo y control negativo), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Seleccionar fuentes fiables de información científica aplicando criterios de autoría, propósito y actualización"
+    actividades: "Apartado 4 (Fuentes fiables en la era digital), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Citar correctamente una fuente respetando la propiedad intelectual"
+    actividades: "Apartado 5 (Citar con respeto a la propiedad intelectual), ejercicios de esa sección"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas (tipos de sesgo, jerarquía de fuentes, estructura de una cita) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El ajo que no mató a nada\") parte de un proyecto de feria de la ciencia mal diseñado, cercano a lo que el alumnado va a hacer este curso, para sostener el interés y el sentido de la tarea antes de la teoría."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | A · Proyecto científico |
+| **Sesiones** | 8 |
+| **Se da por sabido** | El método científico y la información fiable de 3º ESO: hipótesis con predicción, tipos de variable, correlación y causalidad, jerarquía de fuentes y rasgos de la pseudociencia |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Formular** una hipótesis contrastable con una predicción comprobable.
+2. **Diseñar** un experimento identificando sus variables y sus fuentes de sesgo.
+3. **Justificar** la necesidad de un control positivo y un control negativo.
+4. **Seleccionar** fuentes fiables de información científica.
+5. **Citar** correctamente una fuente respetando la propiedad intelectual.
+
+## ¿Qué necesitas recordar?
+
+1. De 3º ESO: ¿qué le añade una hipótesis científica a una simple explicación?
+2. De 3º ESO: nombra los cuatro tipos de variable de un experimento.
+3. De 3º ESO: si dos cosas van juntas, ¿implica eso que una causa la otra?
+4. De 3º ESO: ordena de más a menos fiable: nota de prensa, artículo revisado por pares, publicación en redes.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Le añade una **predicción comprobable**: dice qué debería observarse si es cierta, y por tanto puede fallar.
+2. Independiente, dependiente, controladas y extrañas.
+3. No. Puede haber una tercera variable oculta que explique las dos, o ser pura casualidad.
+4. Artículo revisado por pares > nota de prensa > publicación en redes.
+
+Si alguna te ha costado, este tema da por hecho que la dominas: es la base sobre la que se construye todo lo nuevo.
+:::
+
+## El ajo que no mató a nada
+
+Un grupo de 3º hizo un proyecto para la feria de la ciencia: comprobar si el
+ajo triturado mataba bacterias. Sembraron una placa con bacterias, pusieron
+ajo en el centro y, al lado, otra placa igual pero solo con agua.
+
+Ninguna de las dos placas mostró un halo sin bacterias alrededor. Conclusión
+del grupo: **el ajo no sirve como desinfectante**.
+
+Pero espera. ¿Y si las bacterias que sembraron eran resistentes a *cualquier*
+cosa? ¿Y si el problema estuvo en cómo prepararon la placa, no en el ajo? Con
+lo que hicieron, **no hay forma de saberlo**.
+
+Les faltó una tercera placa: una con un desinfectante que **sí** sabían que
+funciona. Ese detalle, que parece menor, es el tema de este tema.
+
+## 1. Preguntas e hipótesis con rigor científico
+
+En 3º ESO aprendiste que una hipótesis vale si permite una **predicción
+comprobable**. En 4º hay que dar un paso más: separar con precisión tres
+cosas que se mezclan con facilidad.
+
+| Elemento | Qué es | Ejemplo |
+|---|---|---|
+| **Pregunta de investigación** | Lo que quieres averiguar, en forma de pregunta | ¿Afecta la música a la memoria al estudiar? |
+| **Hipótesis** | Tu respuesta provisional y explicada | Escuchar música sin letra mejora la memorización porque reduce las distracciones del entorno |
+| **Predicción** | Lo que debería observarse si la hipótesis es cierta | Quien estudie con música instrumental recordará más palabras de una lista que quien estudie en silencio |
+
+Una pregunta de investigación no se contrasta directamente: primero necesita
+una hipótesis, y la hipótesis necesita una predicción que se pueda medir.
+
+::: {.callout-note title="Vocabulario"}
+- **Hipótesis con perspectiva científica**: explicación provisional, basada en lo que ya se sabe, que se formula para poder ser puesta a prueba.
+- **Predicción**: consecuencia observable y medible que se deduce de la hipótesis.
+- **Falsable**: que existe algún resultado posible capaz de refutarla.
+:::
+
+### Ejemplo resuelto
+
+*Pregunta de investigación: «¿influye la temperatura del agua en la
+velocidad a la que germinan las lentejas?»*
+
+- **Hipótesis**: a mayor temperatura del agua de riego, dentro de un rango
+  razonable, las lentejas germinan antes, porque las reacciones químicas de
+  la germinación se aceleran con el calor.
+- **Predicción**: lentejas regadas con agua a 30 °C germinarán, de media, en
+  menos días que lentejas regadas con agua a 10 °C.
+- **¿Es falsable?** Sí: si al medir resultara que germinan igual o más
+  despacio con agua caliente, la hipótesis quedaría refutada.
+
+Fíjate en que la predicción incluye **qué se mide** (días hasta germinar) y
+**qué se compara** (dos temperaturas). Sin esos dos datos no es una
+predicción, es solo una intuición.
+
+### Ejemplo a medias
+
+*Pregunta de investigación: «¿el tipo de suelo afecta a la altura que
+alcanza el trigo?»*
+
+- Hipótesis: el trigo crece más alto en suelo `________________` porque
+  `________________`.
+- Predicción: al medir la altura de plantas de trigo cultivadas en dos tipos
+  de suelo distintos, se observará que `________________`.
+- ¿Es falsable? `______` (razónalo en una frase).
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre una pregunta de investigación y una hipótesis?
+2. ● ¿Qué tiene que incluir siempre una predicción para ser útil?
+3. ●● Convierte en hipótesis con predicción: «los caracoles del jardín del instituto han aumentado este curso».
+4. ●●● Plantea una pregunta de investigación, una hipótesis y una predicción sobre algo que puedas observar en tu entorno (un hábito, una planta, un animal).
+
+## 2. Variables y sesgos: diseñar sin trampas
+
+Recuerdas de 3º los cuatro tipos de variable: independiente, dependiente,
+controladas y extrañas. En 4º toca nombrar con precisión **por qué** esas
+variables extrañas estropean un experimento: producen **sesgo**.
+
+::: {.callout-note title="Vocabulario"}
+**Sesgo**: cualquier factor del diseño de un experimento que empuja el
+resultado en una dirección concreta, de forma sistemática, sin que sea el
+efecto real que se está estudiando.
+:::
+
+| Tipo de sesgo | En qué consiste | Cómo se evita |
+|---|---|---|
+| **Sesgo de selección** | Los grupos que se comparan no son parecidos de partida | Asignación al azar a cada grupo |
+| **Sesgo del observador** | Quien mide interpreta a favor de lo que espera encontrar | Diseño ciego: quien mide no sabe qué grupo es cada uno |
+| **Sesgo de confirmación** | Se buscan (o se recuerdan) solo los datos que confirman la hipótesis | Registrar **todos** los datos, antes de saber si convienen o no |
+
+El sesgo del observador es más frecuente de lo que parece, incluso entre
+científicos con buena intención: si sabes qué maceta lleva el fertilizante
+nuevo, es fácil que la midas «con más ganas» de que haya crecido.
+
+### Ejemplo resuelto
+
+*Un grupo quiere comprobar si un suplemento vitamínico mejora el tiempo de
+reacción. Miden a 20 compañeros con el suplemento y a otros 20 sin él, y es
+el propio investigador quien cronometra y ya sabe quién ha tomado qué.*
+
+- **Variable independiente**: tomar o no el suplemento.
+- **Variable dependiente**: tiempo de reacción.
+- **Sesgo presente**: sesgo del observador. Quien cronometra sabe a qué
+  grupo pertenece cada persona, y eso puede alterar, sin darse cuenta, cómo
+  redondea o interpreta cada medida.
+- **Cómo corregirlo**: que cronometre alguien que no sepa quién tomó el
+  suplemento (diseño ciego), y anotar los tiempos antes de mirar a qué grupo
+  corresponden.
+
+### Ejemplo a medias
+
+*Un grupo compara dos abonos midiendo el crecimiento de tomateras. Colocan
+todas las macetas del abono A junto a la ventana y todas las del abono B en
+la zona más oscura del aula.*
+
+- Variable independiente: `________________`
+- Variable dependiente: `________________`
+- Sesgo presente: `________________` (pista: no es de los tres de la tabla, es una variable extraña sin controlar)
+- Cómo lo corregirías: `________________`
+
+### Ejercicios
+
+1. ● Define «sesgo» con tus propias palabras.
+2. ● ¿Qué tipo de sesgo evita un diseño ciego?
+3. ●● Un jurado de un concurso de ciencia sabe qué proyecto presenta cada centro y puntúa. ¿Qué sesgo podría aparecer y cómo se evitaría?
+4. ●●● Diseña un experimento sencillo (con tus propias variables) para comparar dos champús anticaspa, señalando dónde podría colarse cada uno de los tres sesgos de la tabla.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: escribe una hipótesis con predicción para «el jurado sabe qué
+proyecto presenta cada centro». ¿Qué predicción confirmaría que hay sesgo de
+selección o de observador en un concurso así?
+:::
+
+## 3. Control positivo y control negativo
+
+Aquí está el contenido nuevo más importante de 4º ESO, y el que le faltó al
+grupo del ajo. Un experimento bien diseñado no lleva uno, sino **dos**
+controles.
+
+| | Qué es | Para qué sirve | En el caso del ajo |
+|---|---|---|
+| **Control negativo** | Un grupo del que **se sabe** que no debería producir efecto | Comprobar que un resultado positivo no se debe a otra causa (contaminación, error de manejo) | Placa con solo agua: si aparecen bacterias, confirma que el método de siembra funciona |
+| **Control positivo** | Un grupo del que **se sabe** que sí debería producir efecto | Comprobar que el experimento es capaz de detectar el efecto cuando existe de verdad | Placa con lejía diluida: si mata las bacterias, confirma que el método es capaz de detectar un desinfectante eficaz |
+
+La clave está en lo que ocurre cuando el resultado del grupo experimental es
+«no pasó nada». Sin control positivo, esa frase tiene dos lecturas posibles
+y **no hay forma de saber cuál es la buena**:
+
+- El ajo de verdad no funciona.
+- El ajo podría funcionar, pero el experimento entero está mal montado (bacterias
+  resistentes a todo, placas contaminadas, concentración demasiado baja...) y
+  por eso tampoco detecta el desinfectante que sí funciona.
+
+Si el control positivo también sale «sin efecto», la segunda opción es la
+correcta, y el experimento no dice nada sobre el ajo: hay que repetirlo con
+otro diseño antes de sacar ninguna conclusión.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que un control negativo (el grupo «sin tratamiento») ya es «el
+control» del experimento, y que con eso basta.
+
+**El control negativo demuestra que el método no se inventa efectos que no
+existen. El control positivo demuestra que el método es capaz de detectar un
+efecto real cuando lo hay.** Hacen falta los dos, y responden a preguntas
+distintas: sin el negativo no sabes si el resultado es fiable; sin el
+positivo no sabes si el experimento es sensible.
+:::
+
+### Ejemplo resuelto
+
+*Un laboratorio valida un test rápido para detectar una infección. Analiza
+tres muestras: una de una persona sana, una de una persona con la infección
+confirmada por otra prueba, y la muestra del paciente que quiere diagnosticar.*
+
+- **Control negativo**: la muestra de la persona sana. Se espera que el test
+  dé negativo. Si diera positivo, el test estaría fallando (falso positivo) y
+  no se podría confiar en ningún resultado ese día.
+- **Control positivo**: la muestra de la persona con infección confirmada. Se
+  espera que el test dé positivo. Si diera negativo, el test no estaría
+  detectando la infección aunque exista (falso negativo), y tampoco se podría
+  confiar en el resultado del paciente.
+- Solo si **ambos controles salen como se esperaba**, el resultado de la
+  muestra del paciente (positivo o negativo) es interpretable con confianza.
+
+### Ejemplo a medias
+
+*Queréis comprobar si una crema solar casera hecha con aceite de coco
+protege la piel de un cultivo de bacterias fotosensibles frente a la luz
+ultravioleta. Diseñáis tres placas.*
+
+- Control negativo: placa expuesta a UV **sin ninguna crema**. Resultado
+  esperado: `________________`.
+- Control positivo: placa expuesta a UV con una **crema solar comercial de
+  fábrica**, de la que ya se sabe que protege. Resultado esperado:
+  `________________`.
+- Placa experimental: con la crema de aceite de coco.
+- Si la placa con aceite de coco muestra el mismo daño que el control
+  negativo, y el control positivo protegió como se esperaba, ¿qué puedes
+  concluir sobre el aceite de coco? `________________`
+
+### Ejercicios
+
+1. ● ¿Qué demuestra un control negativo? ¿Y un control positivo?
+2. ● En el ejemplo de la vacuna: si el control positivo no produce el efecto esperado, ¿se puede confiar en el resultado del grupo experimental?
+3. ●● Vuelve al gancho inicial («El ajo que no mató a nada»). Explica exactamente qué le faltó a ese experimento y por qué su conclusión no está justificada.
+4. ●●● Diseña los tres grupos (experimental, control positivo y control negativo) para comprobar si un ambientador natural de cáscaras de naranja repele mosquitos.
+
+## 4. Fuentes fiables en la era digital
+
+En 3º viste la jerarquía de fuentes (revisión sistemática, artículo revisado
+por pares, organismo oficial, divulgación, nota de prensa, redes). En 4º toca
+aplicar cuatro criterios concretos, exactamente los que pide el currículo,
+para evaluar **cualquier** fuente digital que encuentres buscando en internet.
+
+| Criterio | Pregunta que te haces | Señal de alarma |
+|---|---|---|
+| **Autoría** | ¿Quién lo firma? ¿Tiene formación en el tema? | Sin autor, o un autor sin relación con la ciencia |
+| **Propósito** | ¿Para qué se ha escrito: informar, vender, opinar? | Vende un producto relacionado con lo que afirma |
+| **Objetividad** | ¿Presenta varios puntos de vista o solo uno? | Lenguaje muy emocional, sin matices ni datos |
+| **Actualización** | ¿Cuándo se publicó o revisó por última vez? | Sin fecha, o una fecha de hace muchos años en un tema que cambia rápido |
+
+### 4.1 Buscar mejor, no solo más
+
+Dos hábitos de búsqueda marcan la diferencia:
+
+- **Usa buscadores académicos** (Google Académico y similares) cuando quieras
+  ir a la fuente original de un estudio, no solo a quien lo cuenta.
+- **Compara al menos dos fuentes independientes** antes de dar algo por
+  bueno. Si solo una web lo dice y las demás la copian entre sí, no cuenta
+  como confirmación.
+
+### Ejemplo resuelto
+
+*Buscas información sobre si un aditivo alimentario concreto es seguro y
+encuentras una web con este aspecto: sin nombre de autor visible, sin fecha,
+que recomienda un libro de pago del mismo tema al final del artículo.*
+
+Aplicando los cuatro criterios:
+
+- **Autoría**: falla. No hay forma de saber quién lo escribió ni su
+  formación.
+- **Propósito**: dudoso. Vender un libro relacionado sugiere un interés
+  comercial detrás del contenido.
+- **Objetividad**: hay que leerlo con lupa; si solo presenta riesgos sin citar
+  estudios, es sospechoso.
+- **Actualización**: falla. Sin fecha no se puede saber si la información
+  sigue vigente.
+
+Conclusión: esta fuente no es fiable por sí sola. Hay que buscar la postura
+de un organismo oficial (por ejemplo, la agencia de seguridad alimentaria
+correspondiente) antes de sacar conclusiones.
+
+### Ejemplo a medias
+
+*Encuentras un artículo firmado por una bióloga que trabaja en una
+universidad, publicado hace dos meses en la web de un museo de ciencias, que
+compara varios estudios sobre el tema y cita sus fuentes.*
+
+- Autoría: `________________`
+- Propósito: `________________`
+- Objetividad: `________________`
+- Actualización: `________________`
+- Conclusión sobre su fiabilidad: `________________`
+
+### Ejercicios
+
+1. ● Nombra los cuatro criterios que pide el currículo para evaluar una fuente digital.
+2. ● ¿Por qué la falta de fecha es una señal de alarma?
+3. ●● Explica por qué comparar solo dos webs que se citan entre sí no es una confirmación real.
+4. ●●● Elige una afirmación de salud o de medio ambiente que hayas visto circular últimamente y evalúala con la tabla de los cuatro criterios, citando dónde la encontraste.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: si una fuente afirma «un estudio demuestra que el producto X
+funciona» pero no incluye ningún control positivo ni negativo en su
+descripción, ¿qué deberías sospechar del rigor de ese estudio?
+:::
+
+## 5. Citar con respeto a la propiedad intelectual
+
+Todo lo que investigas, lo escribió o lo descubrió alguien antes que tú. La
+**propiedad intelectual** reconoce ese trabajo: usar las ideas de otra
+persona sin decir de dónde vienen, presentándolas como propias, se llama
+**plagio**, y es una falta grave tanto en un trabajo de clase como en un
+artículo científico real.
+
+::: {.callout-note title="Vocabulario"}
+- **Propiedad intelectual**: derecho de quien crea una obra (un texto, una
+  imagen, un estudio) a que se reconozca su autoría.
+- **Plagio**: presentar como propio el trabajo o las ideas de otra persona
+  sin citarla.
+- **Paráfrasis**: explicar una idea ajena con tus propias palabras, citando
+  siempre de dónde viene la idea.
+:::
+
+Parafrasear no libra de citar: aunque cambies las palabras, la **idea** sigue
+siendo de quien la tuvo primero. Citar no es un trámite burocrático, es lo
+que permite que cualquiera pueda comprobar de dónde sale una afirmación.
+
+### 5.1 Cómo se construye una cita
+
+Como mínimo necesitas cuatro datos, y para una página web, un quinto:
+
+1. Autoría (persona u organización).
+2. Título del trabajo.
+3. Dónde está publicado (revista, editorial, web).
+4. Fecha de publicación.
+5. Si es una web: fecha en la que **tú** la consultaste, porque el contenido
+   puede cambiar.
+
+Y una regla práctica: **cita la fuente que has leído tú**, no la que esa
+fuente cita a su vez. Si un artículo menciona un estudio que no has leído
+directamente, o buscas el estudio original o citas el artículo, nunca hagas
+como si hubieras leído el estudio.
+
+### Ejemplo resuelto
+
+*Has leído un artículo de divulgación de una universidad sobre el papel de
+las bacterias intestinales en la digestión, firmado por un equipo de
+investigación, publicado en marzo de 2024 en la web de esa universidad, y lo
+consultas el 15 de octubre de 2025.*
+
+Cita construida con los cinco datos:
+
+> Equipo de Microbiología, *Las bacterias intestinales y la digestión*,
+> Universidad [nombre], marzo de 2024. Consultado el 15 de octubre de 2025.
+
+Y si en tu informe usas una idea concreta de ese artículo con tus propias
+palabras, sigue haciendo falta la cita justo donde la usas, no solo al final
+del documento en una lista general.
+
+### Ejemplo a medias
+
+*Has consultado un informe de un organismo oficial de salud, sin autor
+individual (firma la propia institución), publicado en 2023, en su web
+oficial, y lo consultas hoy.*
+
+Completa la cita:
+
+> `________________` (autoría), *`________________`* (título que
+> inventes coherente con el tema), `________________` (dónde), 2023.
+> Consultado el `________________`.
+
+¿Qué dato de los cinco falta casi siempre cuando alguien copia y pega de
+internet sin citar? `________________`
+
+### Ejercicios
+
+1. ● Define «plagio» en una frase.
+2. ● ¿Basta con parafrasear una idea para no tener que citarla? Justifica.
+3. ●● Enumera los cinco datos mínimos de una cita de una página web.
+4. ●●● Elige una fuente que hayas usado para cualquier trabajo de este curso y escribe su cita completa siguiendo el modelo del apartado.
+
+## Resumen visual
+
+**De la pregunta al experimento**
+
+Pregunta de investigación → hipótesis (explica) → predicción (mide y compara,
+puede fallar)
+
+**Variables y sesgos**
+
+| Selección | Observador | Confirmación |
+|---|---|---|
+| Grupos no comparables | Quien mide interpreta a favor | Solo se cuentan los datos que convienen |
+
+Se evitan con azar, diseño ciego y registrar todos los datos.
+
+**Los dos controles**
+
+| Control negativo | Control positivo |
+|---|---|
+| No debería dar efecto | Debería dar efecto siempre |
+| Detecta falsos positivos | Detecta que el método no es ciego a los efectos reales |
+
+Sin los dos, un resultado «no pasó nada» no se puede interpretar.
+
+**Fuentes y citas**
+
+Autoría · propósito · objetividad · actualización — y citar siempre, aunque
+parafrasees, con autor, título, dónde, cuándo y, si es web, cuándo la
+consultaste tú.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una hipótesis útil explica y predice algo comprobable, capaz de fallar.
+2. Un buen diseño identifica sus variables y se protege del sesgo de selección, del observador y de confirmación.
+3. Un experimento necesita control negativo (descarta falsos positivos) **y** control positivo (demuestra que el método detecta el efecto si existe).
+4. Una fuente fiable se evalúa por autoría, propósito, objetividad y actualización.
+5. Citar respeta la propiedad intelectual; parafrasear sin citar sigue siendo plagio.
+:::
+
+## Autoevaluación
+
+1. Convierte en hipótesis con predicción: «las plantas de la clase que reciben más luz parecen más verdes».
+2. Nombra los tres tipos de sesgo vistos en el apartado 2 y cómo se evita cada uno.
+3. **Verdadero o falso, justificando:** «Con un control negativo ya tengo un experimento bien diseñado».
+4. Un test de embarazo casero incluye siempre una línea de control además de la línea de resultado. ¿Qué tipo de control es y qué demuestra si aparece?
+5. Explica con tus palabras por qué «no se observó ningún efecto» es una conclusión ambigua sin un control positivo.
+6. Ordena y explica los cuatro criterios para evaluar una fuente digital.
+7. **Encuentra el error.** Un compañero dice: «He copiado un párrafo de una web y he cambiado seis palabras, así que ya no es plagio». ¿Dónde falla?
+8. ¿Qué datos mínimos necesita una cita de una página web y por qué ese dato extra respecto a un libro?
+9. Un experimento sobre un nuevo abono no incluye control positivo, y el resultado es «no hubo diferencia de crecimiento». ¿Qué dos explicaciones son posibles?
+10. Explica qué es el sesgo de confirmación y propón una forma de evitarlo en un cuaderno de laboratorio.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Hipótesis: la cantidad de luz recibida aumenta la concentración de clorofila y por eso el color verde de las hojas. Predicción: al comparar plantas con distinta exposición a la luz, las que reciben más luz mostrarán, de media, un color de hoja más intenso, medible por ejemplo con una escala de verdes.
+
+2. **Selección**: grupos no comparables de partida; se evita con asignación al azar. **Observador**: quien mide interpreta a favor de lo esperado; se evita con diseño ciego. **Confirmación**: solo se registran los datos que convienen; se evita anotando todos los datos antes de mirar a qué grupo pertenecen.
+
+3. **Falso.** El control negativo solo demuestra que un resultado positivo no se debe a otra causa. Sin un control positivo no se sabe si el experimento es capaz de detectar el efecto cuando existe de verdad; hacen falta los dos.
+
+4. Es un **control positivo** integrado en la propia prueba: usa un reactivo que siempre debe reaccionar. Si esa línea aparece, demuestra que el test funciona y que un resultado negativo en la línea de resultado es fiable, no un fallo del propio test.
+
+5. Porque «no hubo efecto» puede significar que el tratamiento realmente no funciona, o que el experimento entero está mal montado y sería incapaz de detectar un efecto aunque existiera. Sin un control positivo que demuestre que el método sí detecta efectos reales, no se puede distinguir entre las dos.
+
+6. **Autoría** (quién lo firma y su formación), **propósito** (informar, vender u opinar), **objetividad** (varios puntos de vista frente a uno solo) y **actualización** (fecha de publicación o revisión).
+
+7. Sigue siendo **plagio**. Cambiar palabras sueltas sin citar la fuente es parafrasear sin reconocer la autoría: la idea sigue sin ser suya. Haría falta citar de dónde sale, se cambien las palabras o no.
+
+8. Autoría, título, dónde está publicado y fecha de publicación; y en una web, además, la **fecha de consulta**, porque el contenido de una página puede cambiar o desaparecer, a diferencia de un libro impreso.
+
+9. Que el abono realmente no tenga efecto, o que el experimento esté mal diseñado (dosis demasiado baja, plantas ya sanas de partida, medida poco sensible) y por eso no detectaría ningún abono, ni siquiera uno que funcionase.
+
+10. El sesgo de confirmación es la tendencia a fijarse solo en los datos que apoyan lo que ya esperabas y a pasar por alto los que no encajan. Se evita anotando en el cuaderno **todos** los resultados, incluidos los que no gustan, antes de decidir si la hipótesis se confirma o no.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Formular hipótesis con predicción | | | |
+| Identificar variables y sesgos | | | |
+| Justificar control positivo y negativo | | | |
+| Evaluar fuentes digitales | | | |
+| Citar respetando la propiedad intelectual | | | |
+:::
+
+## Para ampliar
+
+- **Oficina de Ciencia y Tecnología del Congreso (Oficina C)** — Servicio que traduce evidencia científica para los diputados; sus informes son un buen modelo de citación y de manejo de fuentes contrastadas. <https://www.oficinac.es/>
+- **Maldita Ciencia** — Verificación de bulos científicos en español, con las fuentes enlazadas en cada desmentido; útil para practicar el apartado 4 con casos reales. <https://maldita.es/malditaciencia/>
+- **FECYT — Fundación Española para la Ciencia y la Tecnología** — Recursos y guías sobre comunicación y divulgación científica rigurosa, incluida la citación de fuentes. <https://www.fecyt.es/>

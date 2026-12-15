@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las partículas en los tres estados de agregación</title>
+  <desc id="desc">Tres recuadros con el mismo número de partículas dibujadas como círculos. En el sólido forman una retícula regular, se tocan y solo vibran en su sitio. En el líquido se tocan también, pero están desordenadas y se deslizan unas sobre otras. En el gas hay muy pocas en el mismo espacio, muy separadas entre sí y con trayectorias largas en todas direcciones.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="vib" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <marker id="desl" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="130" y="32" class="tt" text-anchor="middle">Sólido</text>
+  <rect x="40" y="46" width="180" height="180" rx="6" class="caja"/>
+  <text x="130" y="252" class="pq" text-anchor="middle">muy juntas</text>
+  <text x="130" y="270" class="pq" text-anchor="middle">vibran en su sitio</text>
+  <text x="360" y="32" class="tt" text-anchor="middle">Líquido</text>
+  <rect x="270" y="46" width="180" height="180" rx="6" class="caja"/>
+  <text x="360" y="252" class="pq" text-anchor="middle">juntas</text>
+  <text x="360" y="270" class="pq" text-anchor="middle">se deslizan</text>
+  <text x="590" y="32" class="tt" text-anchor="middle">Gas</text>
+  <rect x="500" y="46" width="180" height="180" rx="6" class="caja"/>
+  <text x="590" y="252" class="pq" text-anchor="middle">muy separadas</text>
+  <text x="590" y="270" class="pq" text-anchor="middle">libres y rápidas</text>
+  <circle cx="67" cy="71" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="92" cy="71" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="71" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="142" cy="71" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="167" cy="71" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="192" cy="71" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="67" cy="96" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="92" cy="96" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="96" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="142" cy="96" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="167" cy="96" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="192" cy="96" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="67" cy="121" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="92" cy="121" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="121" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="142" cy="121" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="167" cy="121" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="192" cy="121" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="67" cy="146" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="92" cy="146" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="146" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="142" cy="146" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="167" cy="146" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="192" cy="146" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="67" cy="171" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="92" cy="171" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="171" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="142" cy="171" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="167" cy="171" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="192" cy="171" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="67" cy="196" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="92" cy="196" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="196" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="142" cy="196" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="167" cy="196" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="192" cy="196" r="12" fill="#3d6b8c" fill-opacity="0.85"/>
+  <circle cx="117" cy="146" r="12" fill="none" stroke="#c0563a" stroke-width="2.2"/>
+  <line x1="103" y1="146" x2="94" y2="146" stroke="#c0563a" stroke-width="1.5" marker-end="url(#vib)"/>
+  <line x1="131" y1="146" x2="140" y2="146" stroke="#c0563a" stroke-width="1.5" marker-end="url(#vib)"/>
+  <line x1="117" y1="132" x2="117" y2="123" stroke="#c0563a" stroke-width="1.5" marker-end="url(#vib)"/>
+  <line x1="117" y1="160" x2="117" y2="169" stroke="#c0563a" stroke-width="1.5" marker-end="url(#vib)"/>
+  <circle cx="295.9" cy="70.9" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="322.9" cy="70.4" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="347.2" cy="72.2" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="369.3" cy="73.0" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="394.2" cy="72.6" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="419.4" cy="70.5" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="309.0" cy="101.0" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="332.2" cy="97.3" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="360.3" cy="101.7" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="385.0" cy="98.4" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="412.4" cy="96.3" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="294.9" cy="122.7" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="320.9" cy="126.9" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="345.1" cy="125.5" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="372.8" cy="124.2" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="397.3" cy="122.4" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="419.4" cy="123.2" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="310.6" cy="150.6" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="333.4" cy="151.5" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="359.2" cy="149.8" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="386.3" cy="152.2" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="408.0" cy="151.4" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="434.7" cy="153.3" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="298.4" cy="175.7" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="324.9" cy="174.7" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="346.5" cy="178.5" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="369.9" cy="176.9" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="394.2" cy="178.0" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="423.6" cy="177.4" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="311.8" cy="201.9" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="335.7" cy="203.6" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="360.0" cy="202.7" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="386.5" cy="205.7" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="409.3" cy="204.0" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <circle cx="431.9" cy="204.2" r="12" fill="#4a90b8" fill-opacity="0.85"/>
+  <line x1="298" y1="208" x2="342" y2="186" stroke="#c0563a" stroke-width="1.8" marker-end="url(#desl)"/>
+  <line x1="392" y1="92" x2="432" y2="114" stroke="#c0563a" stroke-width="1.8" marker-end="url(#desl)"/>
+  <circle cx="584.3" cy="143.2" r="12" fill="#9fbdd1" stroke="#3d7ea6" stroke-width="1.4"/>
+  <line x1="584.2855464211782" y1="143.1726863296595" x2="597.2435690660827" y2="163.37391523124222" stroke="#c0563a" stroke-width="1.5" marker-end="url(#desl)"/>
+  <circle cx="613.2" cy="81.0" r="12" fill="#9fbdd1" stroke="#3d7ea6" stroke-width="1.4"/>
+  <line x1="613.2126179049487" y1="81.02564036438152" x2="592.0643966791998" y2="69.678713952935" stroke="#c0563a" stroke-width="1.5" marker-end="url(#desl)"/>
+  <circle cx="647.9" cy="191.8" r="12" fill="#9fbdd1" stroke="#3d7ea6" stroke-width="1.4"/>
+  <line x1="647.8632104958534" y1="191.770933735068" x2="637.8169139156665" y2="213.56707846350392" stroke="#c0563a" stroke-width="1.5" marker-end="url(#desl)"/>
+  <circle cx="548.9" cy="77.8" r="12" fill="#9fbdd1" stroke="#3d7ea6" stroke-width="1.4"/>
+  <line x1="548.8992914168196" y1="77.8000884339526" x2="562.3639277375892" y2="97.66723641118907" stroke="#c0563a" stroke-width="1.5" marker-end="url(#desl)"/>
+  <circle cx="542.0" cy="194.7" r="12" fill="#9fbdd1" stroke="#3d7ea6" stroke-width="1.4"/>
+  <line x1="542.0399302620659" y1="194.7162037012207" x2="550.053859359509" y2="217.3386911953305" stroke="#c0563a" stroke-width="1.5" marker-end="url(#desl)"/>
+  <circle cx="647.8" cy="130.3" r="12" fill="#9fbdd1" stroke="#3d7ea6" stroke-width="1.4"/>
+  <line x1="647.8443806988981" y1="130.2972805979963" x2="665.6511401495704" y2="114.20631052575109" stroke="#c0563a" stroke-width="1.5" marker-end="url(#desl)"/>
+</svg>

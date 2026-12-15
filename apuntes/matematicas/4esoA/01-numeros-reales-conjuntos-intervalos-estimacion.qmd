@@ -1,0 +1,285 @@
+---
+title: "Números reales: conjuntos, intervalos y estimación"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 1
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Realización de estimaciones en diversos contextos analizando y acotando
+  el error cometido. Identificación de los conjuntos numéricos como forma
+  de responder a diferentes necesidades. Orden en la recta numérica y
+  estudio de diferentes tipos de intervalos. Algunos números irracionales
+  en situaciones de la vida cotidiana: la proporción áurea.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+    donde: "Apartado 1: nombrar con precisión a qué conjunto numérico (N, Z, Q, I o R) pertenece un número es el vocabulario matemático de este apartado."
+  - codigo: "1.1"
+    texto: "Reformular problemas matemáticos de forma verbal y gráfica, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+    donde: "Apartado 2: convertir una medida imprecisa de la vida real en una estimación con un intervalo de error acotado es reformular el problema en términos matemáticos."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+    donde: "Apartado 3: comprobar si un rectángulo concreto cumple realmente la proporción áurea es verificar la corrección de una afirmación geométrica con un cálculo."
+objetivos:
+  - "Clasificar un número en el conjunto numérico más pequeño al que pertenece, dentro de la jerarquía N⊂Z⊂Q⊂R"
+  - "Realizar una estimación razonada de una cantidad, acotar el error cometido y expresar el resultado como un intervalo"
+  - "Calcular la razón áurea y reconocerla en un rectángulo áureo"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/01_Reales4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de números reales en 4º ESO A. Se comprobó que las operaciones con enteros/fracciones/decimales, las potencias, la notación científica, el redondeo, las cifras significativas, el error absoluto y relativo, los intervalos y los logaritmos ya se cubrieron en cursos anteriores (1º a 3º de ESO), por lo que este apunte se centra en tres contenidos poco desarrollados en cursos previos: la jerarquía formal de conjuntos numéricos, la estimación con acotación del error expresada como intervalo, y la proporción áurea. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Clasificar un número en el conjunto numérico más pequeño al que pertenece, dentro de la jerarquía N⊂Z⊂Q⊂R"
+    actividades: "Apartado 1 (Los conjuntos numéricos), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+  - objetivo: "Realizar una estimación razonada de una cantidad, acotar el error cometido y expresar el resultado como un intervalo"
+    actividades: "Apartado 2 (Estimación y acotación del error), ejemplo resuelto y ejercicios"
+    criterio: "1.1"
+  - objetivo: "Calcular la razón áurea y reconocerla en un rectángulo áureo"
+    actividades: "Apartado 3 (El número áureo), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+dua:
+  representacion: "La información va por más de un canal: texto, un diagrama de conjuntos anidados (N⊂Z⊂Q⊂R) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 1 reutiliza la fracción generatriz del tema 1 de 3º ESO para clasificar un decimal periódico, conectando un contenido ya dominado con la idea nueva de jerarquía de conjuntos."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Números racionales e irracionales, fracción generatriz, error absoluto y relativo, intervalos (tema 1, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** un número en el conjunto numérico más pequeño al que pertenece.
+2. **Estimar** una cantidad y acotar su error como un intervalo.
+3. **Calcular** la razón áurea y reconocerla en un rectángulo áureo.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 1 (3º ESO): calcula la fracción generatriz de $0{,}\overline{3}$.
+2. Del tema 1 (3º ESO): ¿qué es un número irracional?
+3. ¿Qué símbolo representa el conjunto de los números racionales?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $0{,}\overline{3}=\frac{3}{9}=\frac{1}{3}$.
+2. Un número irracional es aquel cuya expresión decimal tiene infinitas cifras sin ningún periodo que se repita.
+3. **Q**.
+
+Este tema no vuelve a explicar qué es un número racional o irracional:
+organiza esos conjuntos en una jerarquía y añade dos ideas nuevas, la
+estimación acotada y la proporción áurea.
+:::
+
+## Números que caben unos dentro de otros
+
+Todo número natural es también entero. Todo número entero es también
+racional. Y todo número racional es también real. Es como un juego de
+cajas chinas: cada conjunto numérico cabe dentro del siguiente, más
+grande. Este tema empieza organizando esa jerarquía, y la usa después para
+resolver dos problemas muy distintos: estimar con margen de error, y
+entender por qué un rectángulo puede resultar "más agradable" que otro.
+
+## 1. Los conjuntos numéricos
+
+Los números reales ($\mathbb{R}$) se organizan en conjuntos, cada uno
+contenido en el siguiente:
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$$
+
+- $\mathbb{N}$ (naturales): $1, 2, 3, \ldots$
+- $\mathbb{Z}$ (enteros): naturales, sus opuestos y el cero.
+- $\mathbb{Q}$ (racionales): toda fracción $\frac{a}{b}$ con $b\neq0$; incluye los decimales exactos y periódicos.
+- $\mathbb{R}$ (reales): racionales e irracionales ($\mathbb{I}$) juntos. Los irracionales tienen infinitas cifras decimales sin periodo.
+
+### Ejemplo resuelto
+
+*Clasifica en el conjunto numérico más pequeño posible: $-5$, $\frac{3}{4}$,
+$\sqrt{7}$, $2{,}5\overline{7}$ (decimal periódico) y $\pi$.*
+
+- $-5$: **entero** ($\mathbb{Z}$), no es natural por ser negativo.
+- $\frac{3}{4}$: **racional** ($\mathbb{Q}$), no es entero.
+- $\sqrt{7}$: **irracional**, porque 7 no es un cuadrado perfecto.
+- $2{,}5\overline{7}$: todo decimal periódico es **racional** (tiene fracción generatriz, tema 1 de 3º ESO).
+- $\pi$: **irracional**, su expresión decimal no tiene periodo.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que un decimal con muchas cifras es irracional. Un decimal
+periódico, por muchas cifras que muestre la calculadora antes de repetirse,
+siempre es racional: tiene una fracción generatriz exacta.
+:::
+
+### Ejercicios
+
+1. ● Clasifica en el conjunto numérico más pequeño posible: $-8$, $\frac{5}{2}$, $\sqrt{16}$.
+2. ● Clasifica: $\sqrt{10}$, $0{,}25$, $-\frac{3}{4}$.
+3. ●● Explica por qué $\sqrt{16}$ es un número natural, pero $\sqrt{17}$ es irracional.
+4. ●●● ¿Es cierto que todo número entero es también racional? ¿Y que todo número racional es real? Razona ambas respuestas.
+
+## 2. Estimación y acotación del error
+
+Cuando un dato no se conoce con exactitud, pero sí se sabe entre qué dos
+valores se encuentra, se puede **estimar** un resultado y **acotar el
+error**: dar un intervalo donde seguro que está el valor real, en lugar de
+un único número que podría estar mal.
+
+### Ejemplo resuelto
+
+*Un campo rectangular mide entre 48 y 52 metros de largo, y entre 18 y 22
+metros de ancho. Estima su área y acota el intervalo donde se encuentra su
+valor real.*
+
+$$\text{Área mínima} = 48\cdot18 = 864 \ \text{m}^2 \qquad\qquad \text{Área máxima} = 52\cdot22 = 1\,144 \ \text{m}^2$$
+
+$$\text{Estimación central} = 50\cdot20 = 1\,000 \ \text{m}^2$$
+
+El área real está en el intervalo $[864, 1\,144]$ m², y $1\,000$ m² es una
+estimación razonable dentro de ese rango.
+
+Ese intervalo $[864, 1\,144]$ es cerrado, porque incluye sus dos extremos.
+Pero no todos los intervalos son así: repasa los distintos tipos de
+notación (abierto, cerrado, semiabierto y semirrecta) antes de seguir.
+
+![Círculo relleno si el extremo se incluye, círculo vacío si no.](figuras/recta-real-intervalos.svg){#fig-recta-intervalos fig-alt="Una recta numérica horizontal graduada de menos seis a seis, con una flecha en cada extremo. Sobre ella, a distintas alturas y colores, se representan cuatro intervalos. El intervalo A, en azul, va de menos cuatro a menos uno con un círculo relleno en cada extremo: es el intervalo cerrado [−4, −1], que incluye ambos extremos. El intervalo B, en naranja, va de menos uno a dos con círculos vacíos en ambos extremos: es el intervalo abierto (−1, 2), que no incluye ninguno de los dos extremos. El intervalo C, en dorado, va de cero a cuatro con un círculo relleno en el cero y un círculo vacío en el cuatro: es el intervalo semiabierto [0, 4), que incluye el cero pero no el cuatro. El intervalo D, en azul con trazo discontinuo, empieza en el tres con un círculo relleno y continúa con una flecha hacia la derecha sin final: es la semirrecta [3, +∞), que incluye el tres y continúa indefinidamente."}
+
+::: {.callout-tip title="Recuerda"}
+Acotar el error no es "adivinar mejor": es dar un intervalo del que puedes
+estar seguro, a partir de los valores mínimo y máximo posibles de los
+datos de partida.
+:::
+
+### Ejercicios
+
+1. ● Un objeto mide entre 9 y 11 cm de largo. Da una estimación y el intervalo donde se encuentra su longitud real.
+2. ● Dos lados de un rectángulo miden entre 5 y 7 cm, y entre 3 y 5 cm. Estima el área y da el intervalo donde se encuentra.
+3. ●● Un coche recorre entre 480 y 520 km con un depósito de 40 litros. Estima el consumo en km/L y da un intervalo razonable.
+4. ●●● Explica por qué acotar el error mediante un intervalo es más honesto que dar solo un número estimado, cuando la medida exacta es imposible de obtener.
+
+### Ejemplo a medias
+
+*Un terreno mide entre 18 y 22 metros de largo, y entre 9 y 11 metros de
+ancho. Estima su área y da el intervalo donde se encuentra.*
+
+$$\text{Área mínima} = 18\cdot9 = \underline{\phantom{162}} \qquad\qquad \text{Área máxima} = 22\cdot11 = \underline{\phantom{242}}$$
+
+Intervalo: $[\underline{\phantom{162}}, \underline{\phantom{242}}]$ m².
+
+## 3. El número áureo
+
+Un segmento dividido en dos partes $a$ y $b$ (con $a>b$) está en
+**razón áurea** cuando:
+
+$$\frac{a}{b} = \frac{a+b}{a} = \varphi \approx 1{,}618$$
+
+Ese valor, llamado **número áureo** o **razón áurea**, es un número
+irracional:
+
+$$\varphi = \frac{1+\sqrt{5}}{2}$$
+
+Un **rectángulo áureo** es aquel cuyos lados están en esta proporción.
+Aparece en construcciones clásicas y en patrones de crecimiento de la
+naturaleza (como algunas espirales de conchas o de semillas).
+
+### Ejemplo resuelto
+
+*Calcula el valor aproximado de $\varphi$, sabiendo que $\sqrt{5}\approx2{,}236$.
+Comprueba si un rectángulo de 16,18 cm de largo y 10 cm de ancho es,
+aproximadamente, un rectángulo áureo.*
+
+$$\varphi = \frac{1+2{,}236}{2} = \frac{3{,}236}{2} = 1{,}618$$
+
+$$\frac{16{,}18}{10} = 1{,}618$$
+
+Como el cociente coincide con $\varphi$, el rectángulo **sí** es,
+aproximadamente, un rectángulo áureo.
+
+### Ejercicios
+
+1. ● Calcula el valor aproximado de $\varphi$ con dos decimales, sabiendo que $\sqrt{5}\approx2{,}236$.
+2. ● Un rectángulo mide 8,09 cm de largo y 5 cm de ancho. Comprueba si es, aproximadamente, un rectángulo áureo.
+3. ●● Un rectángulo áureo tiene 12 cm de ancho. Calcula su largo aproximado, sabiendo que $\varphi\approx1{,}618$.
+4. ●●● Busca e indica al menos un ejemplo real (en el arte, la arquitectura o la naturaleza) donde se haya señalado la presencia de la proporción áurea.
+
+## Resumen visual
+
+**Jerarquía de conjuntos numéricos**
+
+$$\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R} \qquad\qquad \mathbb{R} = \mathbb{Q} \cup \mathbb{I}$$
+
+**Estimación acotada**: usar los valores mínimo y máximo de los datos para dar un intervalo, no solo un número.
+
+**Número áureo**
+
+$$\varphi = \frac{1+\sqrt{5}}{2} \approx 1{,}618$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Los conjuntos numéricos forman una jerarquía: $\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}$.
+2. Todo decimal periódico es racional, tenga las cifras que tenga antes de repetirse.
+3. Estimar con acotación de error significa dar un intervalo, calculado a partir de los valores mínimo y máximo posibles.
+4. El número áureo, $\varphi=\frac{1+\sqrt{5}}{2}\approx1{,}618$, es la razón de un rectángulo áureo.
+5. Un rectángulo es áureo cuando el cociente entre su lado largo y su lado corto vale aproximadamente $\varphi$.
+:::
+
+## Autoevaluación
+
+1. Clasifica en el conjunto numérico más pequeño posible: $-12$, $\sqrt{9}$, $\frac{7}{3}$.
+2. Clasifica: $\sqrt{15}$, $0{,}\overline{6}$.
+3. Un depósito contiene entre 180 y 220 litros. Da una estimación y el intervalo donde se encuentra su capacidad real.
+4. Dos lados de un rectángulo miden entre 4 y 6 cm, y entre 8 y 10 cm. Estima el área y da el intervalo.
+5. Calcula $\varphi$ con dos decimales, sabiendo que $\sqrt{5}\approx2{,}236$.
+6. Un rectángulo mide 19,42 cm de largo y 12 cm de ancho. Comprueba si es, aproximadamente, un rectángulo áureo.
+7. Un rectángulo áureo tiene 6 cm de ancho. Calcula su largo aproximado ($\varphi\approx1{,}618$).
+8. **Verdadero o falso, justificando:** «Todo número racional es también un número real».
+9. **Encuentra el error.** Un alumno afirma que $3{,}14159265\ldots$ (con muchísimas cifras decimales que él no sabe si se repiten) es racional "porque tiene muchas cifras exactas". ¿Por qué ese razonamiento no es válido?
+10. Explica con tus palabras la diferencia entre dar un número estimado y dar un intervalo con el error acotado.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $-12$: entero. $\sqrt{9}=3$: natural. $\frac{7}{3}$: racional.
+
+2. $\sqrt{15}$: irracional (15 no es cuadrado perfecto). $0{,}\overline{6}=\frac{6}{9}=\frac{2}{3}$: racional.
+
+3. Estimación central: $200$ L. Intervalo: $[180,220]$ L.
+
+4. Área mínima: $4\cdot8=32$; área máxima: $6\cdot10=60$. Intervalo: $[32,60]$ cm².
+
+5. $\varphi=\frac{1+2{,}236}{2}=1{,}618$.
+
+6. $\frac{19{,}42}{12}\approx1{,}618$: **sí** es, aproximadamente, un rectángulo áureo.
+
+7. $6\cdot1{,}618=9{,}708\approx9{,}71$ cm.
+
+8. **Verdadero.** $\mathbb{Q}\subset\mathbb{R}$: todo racional es real, aunque no todo real sea racional.
+
+9. Que un número tenga muchas cifras decimales no dice nada sobre si es racional o irracional; lo decisivo es si esas cifras acaban repitiéndose en un periodo (racional) o no (irracional). Sin saber si se repite, no se puede afirmar que sea racional.
+
+10. Un número estimado es un único valor aproximado, sin garantía de cuánto puede fallar; un intervalo con el error acotado da un rango completo dentro del cual se tiene la certeza de que está el valor real, calculado a partir de los datos mínimo y máximo conocidos.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar números en conjuntos numéricos | | | |
+| Estimar y acotar el error como intervalo | | | |
+| Calcular la razón áurea | | | |
+:::
+
+## Para ampliar
+
+- **La proporción áurea — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre el rectángulo áureo y su presencia en el arte. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Clásica** — Para construir un rectángulo áureo paso a paso y comprobar su proporción. <https://www.geogebra.org/classic>

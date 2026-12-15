@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Ecuaciones con radicales, exponenciales y logarítmicas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/07-ecuaciones-radicales-exponenciales-logaritmicas.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/07-ecuaciones-radicales-exponenciales-logaritmicas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema movilizando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+ecuaciones de este cuaderno son distintas de las que aparecen resueltas en
+el apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`07-ecuaciones-radicales-exponenciales-logaritmicas-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Ecuaciones irracionales
+
+1. ● Resuelve $\sqrt{x+10}=6$.
+2. ● Resuelve $\sqrt{3x+4}=5$.
+3. ●● Resuelve $\sqrt{4x+1}=x-1$, sin descartar ninguna solución sin comprobarla antes.
+4. ●● Resuelve $\sqrt{2x-1}=x-2$, sin descartar ninguna solución sin comprobarla antes.
+5. ●●● Resuelve $\sqrt{x+9}-\sqrt{x-3}=2$ (conviene despejar uno de los dos radicales primero, elevar al cuadrado, y volver a elevar al cuadrado una segunda vez cuando aún quede algún radical suelto).
+6. ● Resuelve $\sqrt{x-11}=7$.
+7. ●●● En la ecuación $\sqrt{x+10}=6$ del ejercicio 1, el miembro de la derecha es la constante $6$, un número positivo. Razona si, en una ecuación de la forma $\sqrt{\text{algo}}=k$ con $k>0$ fijo, puede llegar a aparecer alguna solución extraña al elevar al cuadrado, y qué cambiaría si $k$ fuera negativo.
+
+## 2. Ecuaciones exponenciales
+
+1. ● Resuelve $2^{x}=64$ (expresa $64$ como potencia de $2$).
+2. ● Resuelve $2^{3x}=\dfrac{1}{8}$.
+3. ●● Resuelve $2^{x}=50$ usando logaritmos.
+4. ●●● Resuelve $3^{x+2}=5^{x}$ (aplica logaritmos a los dos miembros de la igualdad y aísla la incógnita a partir de ahí).
+5. ● Resuelve $5^{x}=125$.
+6. ●● Resuelve $3^{2x}=\dfrac{1}{9}$.
+7. ●●● Justifica por qué, al tomar logaritmos en ambos miembros de una ecuación exponencial, se obtiene siempre una ecuación con las mismas soluciones que la original (es decir, por qué ese paso no puede introducir ni eliminar ninguna).
+
+## 3. Ecuaciones logarítmicas
+
+1. ● Resuelve $\log(x)+\log(6)=\log(54)$.
+2. ● Resuelve $\log(x+2)-\log(5)=\log(2)$.
+3. ● Resuelve $\log(x)-\log(4)=\log(6)$.
+4. ●● Resuelve $3\log(x)=\log(1000)$, elevando al cubo el argumento del primer miembro.
+5. ●● Resuelve $2\log(x)=\log(144)$, quedándote solo con la solución que respete el dominio del logaritmo.
+6. ●●● Resuelve $\log(x+4)+\log(x)=\log(21)$ y descarta la solución que no sea admisible.
+7. ●●● Explica por qué, al combinar dos o más logaritmos en uno solo mediante sus propiedades, hay que comprobar el dominio en los logaritmos **originales** de partida, y no en el logaritmo combinado final que resulta de aplicar esas propiedades.
+
+## Reto final
+
+1. ●●● Retoma la solución $x=7$ de la ecuación $\sqrt{x+9}-\sqrt{x-3}=2$ del apartado 1 (ejercicio 5). Comprueba que, con ese valor, ninguno de los dos radicales de la ecuación original queda con un número negativo dentro, y explica por qué esa comprobación previa ya asegura que la solución tiene sentido antes incluso de verificar la igualdad completa.
+2. ●●● Retoma el valor de $x$ obtenido en el ejercicio 6 del apartado 2 ($3^{2x}=\frac{1}{9}$). Usando ese mismo valor, calcula $3^{x+1}$ sin recurrir a la calculadora.
+3. ●●● Retoma la ecuación $\log(x+4)+\log(x)=\log(21)$ del apartado 3 (ejercicio 6). Aunque $x=-7$ cumple algebraicamente la ecuación de segundo grado que resulta al quitar los logaritmos, explica por qué hay que descartarla, y cuál es la única solución que queda.
+4. ●●● Sintetiza los tres apartados: en las ecuaciones irracionales (apartado 1), las exponenciales (apartado 2) y las logarítmicas (apartado 3), identifica qué operación concreta de cada procedimiento es la que puede introducir una solución extraña, y qué comprobación específica de cada tipo permite detectarla y descartarla.

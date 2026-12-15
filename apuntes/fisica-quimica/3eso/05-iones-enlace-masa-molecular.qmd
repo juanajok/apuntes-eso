@@ -1,0 +1,546 @@
+---
+title: "Iones, enlace químico y masa molecular"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 5
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Átomos e iones. Masa atómica y masa molecular. Introducción al enlace químico.
+  Principales compuestos químicos: su formación y sus propiedades físicas y
+  químicas, así como la valoración de sus aplicaciones. Elementos y compuestos de
+  especial interés con aplicaciones industriales, tecnológicas y biomédicas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 6: explicar por qué la sal conduce disuelta y no en el salero, o por qué el cobre se estira y la sal se rompe, argumentando desde el tipo de enlace y no desde la memoria."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+    donde: "Apartado 7: el cálculo de masas moleculares, que es el paso previo imprescindible para la estequiometría del tema 7."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 2 y 4: escribir bien un ion (carga arriba a la derecha, número antes del signo) y deducir la fórmula de un compuesto iónico a partir de las cargas."
+objetivos:
+  - "Explicar cómo se forma un ion y escribirlo correctamente"
+  - "Aplicar la regla del octeto para predecir la carga de un ion"
+  - "Distinguir los enlaces iónico, covalente y metálico"
+  - "Deducir la fórmula de un compuesto iónico sencillo"
+  - "Relacionar el tipo de enlace con las propiedades de la sustancia"
+  - "Calcular la masa molecular de un compuesto"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Enlace3.pdf y 3-eso/Compuestos.pdf; 4-eso/Enlaces4.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_elementos_compuestos-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se presentan los tres tipos de enlace y sus propiedades. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso-3eso/elementos-compuestos/elementos-compuestos-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de la formación de iones. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Explicar cómo se forma un ion y escribirlo correctamente"
+    actividades: "Apartado 2 (Los iones), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Aplicar la regla del octeto para predecir la carga de un ion"
+    actividades: "Apartado 2 (Los iones), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Distinguir los enlaces iónico, covalente y metálico"
+    actividades: "Apartado 3 (El enlace iónico), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Deducir la fórmula de un compuesto iónico sencillo"
+    actividades: "Apartado 3 (El enlace iónico), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Relacionar el tipo de enlace con las propiedades de la sustancia"
+    actividades: "Apartado 6 (Enlace y propiedades), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Calcular la masa molecular de un compuesto"
+    actividades: "Apartado 7 (Masa atómica y masa molecular), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos venenos que se comen juntos\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Configuración por capas, grupos y regla del octeto (tema 4) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** cómo se forma un ion y escribirlo bien.
+2. **Predecir** la carga de un ion con la regla del octeto.
+3. **Distinguir** los tres tipos de enlace.
+4. **Deducir** la fórmula de un compuesto iónico.
+5. **Relacionar** enlace y propiedades.
+6. **Calcular** masas moleculares.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: escribe la configuración por capas del sodio (Z = 11) y del cloro (Z = 17).
+2. Del tema 4: ¿por qué los gases nobles no reaccionan casi con nada?
+3. Del tema 4: ¿tienden los metales a ganar o a perder electrones?
+4. La sal de cocina no conduce la electricidad, pero el agua salada sí. ¿Se te ocurre por qué?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Sodio: 2, 8, 1. Cloro: 2, 8, 7.
+2. Porque tienen la última capa completa: no ganan nada reaccionando.
+3. A **perderlos**.
+4. Al disolverse, los iones que estaban fijos en el cristal quedan libres para
+   moverse, y una carga en movimiento es una corriente. Todo el apartado 6 va de
+   esto.
+:::
+
+## Dos venenos que se comen juntos
+
+El **sodio** metálico es tan reactivo que hay que guardarlo bajo aceite: si toca
+agua, arde. El **cloro** es un gas amarillento que se usó como arma química en la
+Primera Guerra Mundial.
+
+Junta los dos y obtienes **sal de mesa**, que te comes todos los días.
+
+Esto no es una curiosidad: es la idea central de la química. **Un compuesto no
+hereda las propiedades de los elementos de los que salió**, porque al combinarse
+ha cambiado su estructura electrónica. El sodio de la sal
+no es sodio metálico: es un ion sodio, que ha perdido un electrón y con él toda
+su reactividad.
+
+Este tema explica qué pasa exactamente en ese momento.
+
+## 1. Por qué se unen los átomos
+
+Del tema 4 sabes que los gases nobles no reaccionan porque tienen la capa externa
+completa. De ahí sale el motor de toda la química:
+
+> **Regla del octeto.** Los átomos tienden a alcanzar ocho electrones en su capa
+> más externa —la configuración del gas noble más próximo— ganando, perdiendo o
+> compartiendo electrones.
+
+El helio y los átomos más ligeros se conforman con dos, porque su primera capa
+solo admite dos. Por eso el hidrógeno busca dos y no ocho.
+
+Conviene decirlo con precisión: el octeto es un **modelo con excepciones
+conocidas**, no una ley universal. Explica muy bien los compuestos de los
+elementos representativos que verás este curso, y hay casos —que se estudian más
+adelante— en los que no se cumple.
+
+Y hay tres maneras de conseguirlo, que son los tres tipos de enlace:
+
+| Quiénes se unen | Qué hacen | Enlace |
+|---|---|---|
+| Metal + no metal | Se **transfieren** electrones | **Iónico** |
+| No metal + no metal | Los **comparten** | **Covalente** |
+| Metal + metal | Los **sueltan a un fondo común** | **Metálico** |
+
+## 2. Los iones
+
+Un **ion** es lo que queda cuando un átomo gana o pierde electrones: deja de estar
+equilibrado y adquiere carga.
+
+| | Qué hizo | Carga | Nombre |
+|---|---|---|---|
+| **Catión** | **Perdió** electrones | Positiva | Na⁺, Mg²⁺, Al³⁺ |
+| **Anión** | **Ganó** electrones | Negativa | Cl⁻, O²⁻, S²⁻ |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que perder algo deja carga negativa.
+
+Es al revés, y hay una forma de no olvidarlo: **lo que se pierde es un electrón,
+que era negativo**. Si a un conjunto equilibrado le quitas una carga negativa, lo
+que queda es positivo.
+
+$$\text{Na} \ (11 \ p^+, \ 11 \ e^-) \ \longrightarrow \
+\text{Na}^+ \ (11 \ p^+, \ 10 \ e^-)$$
+
+Y fíjate en algo importante: **los protones no cambian nunca** en una reacción
+química. Sigue habiendo 11, así que sigue siendo sodio. Cambiar los protones sería
+cambiar de elemento, y eso no lo hace la química.
+:::
+
+### 2.1 Cómo se predice la carga
+
+Basta con mirar los electrones de valencia y preguntarse qué sale más barato:
+perder los pocos que sobran o ganar los pocos que faltan.
+
+| Átomo | Configuración | Le sale a cuenta | Ion |
+|---|---|---|---|
+| Na (Z = 11) | 2, 8, **1** | Perder 1 | Na⁺ |
+| Mg (Z = 12) | 2, 8, **2** | Perder 2 | Mg²⁺ |
+| Al (Z = 13) | 2, 8, **3** | Perder 3 | Al³⁺ |
+| O (Z = 8) | 2, **6** | Ganar 2 | O²⁻ |
+| Cl (Z = 17) | 2, 8, **7** | Ganar 1 | Cl⁻ |
+
+**La carga coincide con el grupo**, en la práctica: los del grupo 1 dan +1, los
+del 2 dan +2, los del 16 dan −2 y los del 17 dan −1.
+
+### 2.2 Cómo se escribe
+
+La carga va **arriba a la derecha**, con el número delante del signo:
+
+$$\text{Mg}^{2+} \quad \text{(correcto)}
+\qquad
+\text{Mg}^{+2} \quad \text{(incorrecto)}$$
+
+Y cuando la carga es 1 no se escribe el número: Na⁺, no Na¹⁺.
+
+::: {.callout-note title="Vocabulario"}
+- **Ion**: átomo con carga, por haber ganado o perdido electrones.
+- **Catión**: ion positivo.
+- **Anión**: ion negativo.
+- **Electrones de valencia**: los de la capa más externa; los únicos que participan.
+:::
+
+### Ejercicios
+
+1. ● Di si son cationes o aniones: K⁺, F⁻, Ca²⁺, S²⁻.
+2. ● ¿Cuántos electrones tiene el ion Ca²⁺ si el calcio tiene Z = 20?
+3. ●● Predice el ion que formarán: litio (Z = 3), azufre (Z = 16), aluminio (Z = 13).
+4. ●● Escribe correctamente el ion del bario, que pierde dos electrones.
+5. ●●● El ion Cl⁻ tiene la misma configuración electrónica que el argón. ¿Significa eso que es argón? Justifícalo.
+
+## 3. El enlace iónico
+
+Se forma entre un **metal** y un **no metal**: el metal cede electrones y el no
+metal los recoge. Los iones resultantes, de signo contrario, se atraen.
+
+$$\text{Na} \ (2,8,1) \ \longrightarrow \ \text{Na}^+ \ (2,8) \ + \ e^-$$
+$$\text{Cl} \ (2,8,7) \ + \ e^- \ \longrightarrow \ \text{Cl}^- \ (2,8,8)$$
+
+Los dos han alcanzado configuración de gas noble, y ahora se atraen con fuerza
+eléctrica.
+
+### 3.1 No hay moléculas: hay red
+
+Aquí está la idea que más cuesta y la que más importa. La atracción eléctrica no
+tiene dirección preferente: **cada ion atrae a todos los de signo contrario que
+tenga alrededor**. El resultado no son parejas sueltas, sino una **red cristalina**
+en la que cada Na⁺ está rodeado de seis Cl⁻ y viceversa, repitiéndose millones de
+veces.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir «una molécula de NaCl».
+
+**No existe.** En un grano de sal no hay parejas Na-Cl: hay una red gigante de
+iones alternados. La fórmula NaCl no cuenta átomos de una molécula, sino que
+indica la **proporción**: por cada sodio hay un cloro.
+
+Por eso a NaCl se le llama *fórmula empírica* o unidad fórmula, no fórmula
+molecular. Y por eso, estrictamente, lo que se calcula en el apartado 7 para la
+sal es una *masa fórmula*, aunque en la práctica se le llame masa molecular.
+:::
+
+### 3.2 Deducir la fórmula
+
+Un compuesto es **neutro en conjunto**, así que hay que combinar los iones en la
+proporción que anule las cargas.
+
+### Ejemplo resuelto
+
+*Deduce la fórmula del compuesto entre magnesio y cloro.*
+
+Los iones son Mg²⁺ y Cl⁻. Con un solo cloro no se compensa el +2, así que hacen
+falta dos:
+
+$$\text{Mg}^{2+} + 2 \ \text{Cl}^- \ \longrightarrow \ \text{MgCl}_2$$
+
+**Comprobación**: $(+2) + 2 \cdot (-1) = 0$. ✓
+
+### Ejemplo resuelto
+
+*Deduce la fórmula del compuesto entre aluminio y oxígeno.*
+
+Los iones son Al³⁺ y O²⁻. Hay que buscar cuántos de cada uno suman cero: con dos
+aluminios ($+6$) y tres oxígenos ($-6$) cuadra.
+
+$$\text{Al}_2\text{O}_3$$
+
+**Comprobación**: $2 \cdot (+3) + 3 \cdot (-2) = 6 - 6 = 0$. ✓
+
+### Ejemplo a medias
+
+*Deduce la fórmula del compuesto entre calcio y nitrógeno, sabiendo que forman
+Ca²⁺ y N³⁻.*
+
+Hay que buscar cuántos iones de cada uno hacen que las cargas sumen cero:
+
+$$\underline{\phantom{3}} \cdot (+2) + \underline{\phantom{2}} \cdot (-3) = 0
+\qquad\Longrightarrow\qquad
+\text{Ca}_{\underline{\phantom{3}}}\text{N}_{\underline{\phantom{2}}}$$
+
+Pista: busca el primer número que sea múltiplo de 2 y de 3 a la vez.
+
+El atajo habitual es **intercambiar las cargas** y ponerlas como subíndices, pero
+si lo haces sin entender de dónde sale acabarás escribiendo Mg₂Cl₂ en vez de
+MgCl₂. La comprobación de que las cargas suman cero nunca falla.
+
+### Ejercicios
+
+1. ● Deduce la fórmula del compuesto entre potasio (K⁺) y bromo (Br⁻).
+2. ●● Deduce la fórmula entre calcio (Ca²⁺) y oxígeno (O²⁻). Simplifica si hace falta.
+3. ●● Deduce la fórmula entre sodio y azufre (S²⁻).
+4. ●●● Deduce la fórmula entre aluminio y cloro, y comprueba que la suma de cargas es cero.
+
+## 4. El enlace covalente
+
+Entre **dos no metales** ninguno cede: los dos quieren ganar electrones. La
+solución es **compartir**.
+
+$$\text{H} \cdot \ + \ \cdot \text{H} \ \longrightarrow \ \text{H}:\text{H}$$
+
+Cada hidrógeno aporta uno y los dos cuentan el par compartido como suyo, así que
+los dos llegan a dos electrones.
+
+| Molécula | Pares compartidos | Se llama |
+|---|---|---|
+| H₂ | 1 | Enlace simple |
+| O₂ | 2 | Enlace doble |
+| N₂ | 3 | Enlace triple |
+
+Y cuantos más pares, más fuerte el enlace: por eso el nitrógeno del aire es tan
+poco reactivo. Su triple enlace cuesta muchísimo romper, y por eso las plantas no
+pueden usar directamente el 78 % de nitrógeno que tienen encima.
+
+### 4.1 Moléculas y redes covalentes
+
+El enlace covalente da dos cosas muy distintas:
+
+- **Sustancias moleculares**: grupos pequeños y bien definidos (H₂O, CO₂, CH₄).
+  Aquí **sí** existen las moléculas. Entre unas moléculas y otras las fuerzas son
+  débiles, y por eso son gases o líquidos.
+- **Redes covalentes**: todos los átomos enlazados en una red gigante, sin
+  moléculas. El **diamante** y el **cuarzo** (SiO₂) son así, y por eso son
+  durísimos y funden a temperaturas altísimas.
+
+Que el CO₂ sea un gas y el SiO₂ una piedra, teniendo fórmulas tan parecidas, se
+explica entero por esa diferencia.
+
+### Ejercicios
+
+1. ● ¿Qué tipo de enlace habrá entre dos átomos de flúor? ¿Y entre potasio y flúor?
+2. ●● ¿Cuántos pares comparte cada átomo en el N₂? ¿Y por qué eso lo hace tan inerte?
+3. ●● ¿Por qué el agua es líquida y el diamante sólido, si los dos son covalentes?
+4. ●●● Dibuja cómo comparte electrones el metano (CH₄) sabiendo que el carbono tiene 4 electrones de valencia.
+
+![El enlace iónico transfiere electrones por completo; el covalente los comparte.](figuras/enlace-ionico-covalente.svg){#fig-enlace-ionico-covalente fig-alt="Dos paneles. A la izquierda, el enlace iónico entre sodio y cloro: el sodio cede por completo un electrón al cloro, y quedan un ion sodio positivo y un ion cloro negativo que se atraen. A la derecha, el enlace covalente entre dos átomos de hidrógeno: ambos comparten un par de electrones a medio camino entre los dos núcleos, y los dos lo cuentan como propio."}
+
+## 5. El enlace metálico
+
+Entre **metales**, todos tienden a perder electrones y ninguno a ganarlos. Lo que
+ocurre es que los sueltan a un fondo común: quedan **cationes ordenados en una
+red bañada por una nube de electrones libres**.
+
+Esa nube explica de una vez tres propiedades que parecen no tener relación:
+
+- **Conducen la electricidad**: los electrones están libres para moverse.
+- **Conducen el calor**: y lo transportan esos mismos electrones.
+- **Son dúctiles y maleables**: al golpear, las capas de cationes se deslizan sin
+  romperse, porque la nube sigue manteniéndolas unidas.
+
+Compara con el cristal iónico: allí un golpe que desplace una capa enfrenta cargas
+del mismo signo, que se repelen, y el cristal **se parte**. Por eso el cobre se
+estira en hilos y la sal se rompe en granos.
+
+### Ejercicios
+
+1. ● Explica con la nube de electrones por qué los metales conducen la electricidad.
+2. ●● ¿Por qué un metal se puede laminar y un cristal de sal no?
+3. ●●● El mercurio es líquido a temperatura ambiente pese a ser metal. ¿Contradice eso el modelo?
+
+## 6. Enlace y propiedades
+
+| | **Iónico** | **Covalente molecular** | **Metálico** |
+|---|---|---|---|
+| Ejemplo | NaCl | H₂O, CO₂ | Cu, Fe |
+| Estado a 25 °C | Sólido | Gas o líquido | Sólido (salvo Hg) |
+| Punto de fusión | Alto | Bajo | Generalmente alto |
+| Dureza | Duro pero frágil | Blando | Dúctil y maleable |
+| Conduce sólido | **No** | No | **Sí** |
+| Conduce fundido o disuelto | **Sí** | No | Sí |
+| Soluble en agua | Sí | Depende | No |
+
+### 6.1 La fila que resuelve el hook del tema
+
+Fíjate en las dos filas de conducción del iónico: **no conduce sólido y sí
+disuelto**. La explicación es la del apartado 3.1.
+
+En el salero los iones están **encajados en la red** y no pueden moverse: hay
+cargas, pero quietas, y una carga quieta no es corriente. Al disolverse en agua,
+la red se deshace y **los iones quedan libres**: ahora sí hay cargas en
+movimiento.
+
+Esa es la razón, y no otra, de que no se toque un enchufe con las manos mojadas:
+el agua del grifo lleva sales disueltas, y por tanto iones libres.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 4: el sodio metálico reacciona violentamente con el agua y el ion Na⁺ de
+la sal no hace nada. Explica la diferencia usando la configuración electrónica de
+cada uno.
+:::
+
+### Ejercicios
+
+1. ● Una sustancia funde a 800 °C y conduce disuelta en agua. ¿Qué enlace tiene?
+2. ● Una sustancia es un gas a temperatura ambiente y no conduce. ¿Qué enlace tiene?
+3. ●● Explica por qué la sal conduce disuelta y no en el salero.
+4. ●●● Una sustancia funde a 1 700 °C, es durísima y no conduce ni fundida. ¿Qué tipo de enlace tiene? Piensa en el cuarzo.
+
+## 7. Masa atómica y masa molecular
+
+La **masa atómica** de un elemento es la que aparece en la tabla periódica, y se
+mide en **unidades de masa atómica (u)**. Se define tomando el átomo de carbono-12 como
+referencia y dividiendo su masa en doce partes iguales: cada una de esas partes
+es 1 u.
+
+La **masa molecular** de un compuesto es la suma de las masas atómicas de todos
+los átomos de su fórmula, **contando los subíndices**.
+
+### Ejemplo resuelto
+
+*Calcula la masa molecular del agua, H₂O.*
+
+$$2 \cdot 1 + 16 = 18 \ \text{u}$$
+
+### Ejemplo resuelto
+
+*Calcula la masa molecular del ácido sulfúrico, H₂SO₄.*
+
+$$\underbrace{2 \cdot 1}_{\text{H}} + \underbrace{32}_{\text{S}} +
+\underbrace{4 \cdot 16}_{\text{O}} = 2 + 32 + 64 = 98 \ \text{u}$$
+
+### Ejemplo resuelto
+
+*Calcula la masa molecular del hidróxido de calcio, Ca(OH)₂.*
+
+Aquí el paréntesis multiplica a **todo** lo que hay dentro: hay dos oxígenos y dos
+hidrógenos.
+
+$$40 + 2 \cdot (16 + 1) = 40 + 34 = 74 \ \text{u}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Ignorar el paréntesis o aplicarlo solo al último elemento.
+
+En Ca(OH)₂ hay **2 O y 2 H**, no 1 O y 2 H. El subíndice de fuera multiplica a
+todo el grupo, exactamente como en Matemáticas $3(x+2) = 3x + 6$ y no $3x+2$.
+:::
+
+Esta es la herramienta que hará falta en el tema 7: sin masas moleculares no hay
+cálculos estequiométricos.
+
+### Ejercicios
+
+Usa estas masas atómicas: H = 1, C = 12, N = 14, O = 16, Na = 23, S = 32,
+Cl = 35,5, Ca = 40.
+
+1. ● Calcula la masa molecular del CO₂.
+2. ● Calcula la masa molecular del NH₃.
+3. ●● Calcula la masa fórmula del NaCl.
+4. ●● Calcula la masa molecular del CaCO₃.
+5. ●●● Calcula la masa molecular de la glucosa, C₆H₁₂O₆.
+
+## Resumen visual
+
+**El motor**
+
+Todos los átomos van a por la capa completa del gas noble más cercano.
+
+**Los tres caminos**
+
+| Metal + no metal | Transferir | **Iónico** | Red de iones |
+|---|---|---|---|
+| No metal + no metal | Compartir | **Covalente** | Moléculas o red |
+| Metal + metal | Fondo común | **Metálico** | Cationes + nube |
+
+**Iones**
+
+$$\text{catión} = \text{perdió } e^- = \text{positivo}
+\qquad
+\text{anión} = \text{ganó } e^- = \text{negativo}$$
+
+Fórmula iónica: la proporción que hace **cargas totales cero**.
+
+**Propiedades**
+
+El iónico conduce disuelto y no sólido: los iones tienen que poder **moverse**.
+
+**Masa molecular**
+
+Suma de masas atómicas, contando subíndices y paréntesis.
+
+$$\text{H}_2\text{SO}_4 = 2 + 32 + 64 = 98 \ \text{u}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un compuesto no se parece a los elementos que lo forman: la sal no es sodio con cloro.
+2. Perder electrones da carga positiva, porque lo que se pierde era negativo.
+3. En un compuesto iónico no hay moléculas: la fórmula da una proporción, no un recuento.
+4. Cada propiedad de la tabla se deduce del enlace; ninguna hay que memorizarla suelta.
+5. Sin masas moleculares no hay estequiometría: este apartado se usa entero en el tema 7.
+:::
+
+## Autoevaluación
+
+1. Explica qué es la regla del octeto y por qué el hidrógeno es una excepción.
+2. Escribe el ion que forma el potasio (Z = 19) y justifica su carga.
+3. **Verdadero o falso, justificando:** «Al formar el ion Na⁺, el sodio pierde un protón».
+4. Predice el ion del oxígeno y el del calcio, y deduce la fórmula de su compuesto.
+5. Deduce la fórmula del compuesto entre aluminio y azufre (S²⁻).
+6. Di qué tipo de enlace tienen: KBr, O₂, Fe, SiO₂.
+7. **Encuentra el error.** Un alumno escribe «una molécula de cloruro de sodio». ¿Qué falla?
+8. Explica por qué el cobre se estira en hilos y un cristal de sal se rompe.
+9. Calcula la masa molecular del H₂SO₄ y la del Ca(OH)₂.
+10. Una sustancia desconocida funde a 1 200 °C, es frágil, no conduce sólida y sí disuelta en agua. ¿Qué enlace tiene? Justifica cada dato.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Los átomos tienden a tener ocho electrones en la capa externa, que es la configuración estable de los gases nobles. El hidrógeno es excepción porque su única capa solo admite dos: le basta con llegar a dos.
+
+2. El potasio es 2, 8, 8, 1. Le sale más barato perder ese electrón suelto que ganar siete, así que forma **K⁺**.
+
+3. **Falso.** Pierde un **electrón**. Los protones no cambian en una reacción química; si cambiaran, dejaría de ser sodio.
+
+4. O²⁻ y Ca²⁺. Las cargas se compensan una a una, así que la fórmula es **CaO**.
+
+5. Al³⁺ y S²⁻. Hacen falta dos aluminios ($+6$) y tres azufres ($-6$): **Al₂S₃**. Comprobación: $2(+3) + 3(-2) = 0$. ✓
+
+6. KBr: iónico (metal + no metal). O₂: covalente. Fe: metálico. SiO₂: covalente, pero de red, no molecular.
+
+7. No existen moléculas de cloruro de sodio. Es una **red cristalina** de iones Na⁺ y Cl⁻ alternados; la fórmula NaCl indica que hay uno de cada por cada posición, no que existan parejas sueltas.
+
+8. En el metal, la nube de electrones libres mantiene unidas las capas de cationes aunque se deslicen, así que se deforma. En el cristal iónico, deslizar una capa enfrenta iones del mismo signo, que se repelen, y el cristal se parte.
+
+9. H₂SO₄: $2 \cdot 1 + 32 + 4 \cdot 16 = 98$ u. Ca(OH)₂: $40 + 2 \cdot (16+1) = 74$ u.
+
+10. **Iónico.** El punto de fusión alto indica fuerzas intensas; la fragilidad descarta el metálico; no conducir sólida indica que las cargas están fijas en la red; y conducir disuelta demuestra que hay iones, que quedan libres al deshacerse la red.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Formar y escribir iones | | | |
+| Predecir la carga | | | |
+| Distinguir los tres enlaces | | | |
+| Deducir la fórmula iónica | | | |
+| Relacionar enlace y propiedades | | | |
+| Calcular masas moleculares | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Construye un átomo"** — PhET Interactive Simulations, Universidad de Colorado. En la pestaña de iones se ve cómo cambia la carga al quitar o poner electrones sin tocar los protones, que es el error frecuente del apartado 2. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/build-an-atom>
+- **Simulación "Azúcar y sales solubles"** — PhET, Universidad de Colorado. Muestra la red iónica deshaciéndose en agua y los iones quedando libres, y mide la conductividad: es exactamente el apartado 6.1. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/sugar-and-salt-solutions>

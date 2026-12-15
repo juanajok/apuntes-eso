@@ -1,0 +1,92 @@
+---
+title: "Solucionario — Los ecosistemas y el suelo"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/10-ecosistemas-suelo-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es un ecosistema
+
+1. **Biocenosis** (parte viva): las carpas, las ranas y las algas. **Biotopo** (parte no viva): el agua, las piedras y el barro.
+
+2. Tres cualesquiera: la **luz** solar (determina cuánto crece el césped y los árboles), la **temperatura** a lo largo del año y el **agua** de riego o de lluvia.
+
+3. Sí lo cumple. Hay **biocenosis** (las lagartijas), hay **biotopo** (la arena, el agua del plato, el calor de la lámpara) y hay **relaciones** entre ambos, porque las lagartijas dependen de esa temperatura y de ese agua para vivir. Que sea un espacio pequeño y fabricado por una persona no impide que reúna las tres partes que definen un ecosistema.
+
+4. Por ejemplo, un acuario de veinte litros con peces, plantas acuáticas y las bacterias que descomponen los restos de comida es un ecosistema tan válido como un lago enorme. Lo que lo convierte en ecosistema no es su tamaño, sino que sus tres partes —biocenosis, biotopo y relaciones— estén conectadas entre sí, y en un acuario lo están igual que en un océano.
+
+5. El factor abiótico que más limita la vida allí es la **luz**, porque no entra nada al no haber ninguna abertura. Sin luz no puede haber fotosíntesis, así que no puede haber plantas ni ningún otro productor: toda la vida de la cueva depende de materia orgánica que entra desde fuera, como el guano de los murciélagos que salen a cazar, no de organismos que fabriquen su propio alimento dentro.
+
+## Soluciones — 2. Relaciones entre seres vivos
+
+6. La manada de gacelas paciendo junta es una relación **intraespecífica** (de tipo gregario, igual que un banco de sardinas). El guepardo cazando a una gacela es una relación **interespecífica de depredación**.
+
+7. Es un **mutualismo**: el cangrejo obtiene protección gracias a los tentáculos urticantes de la anémona, y la anémona obtiene transporte a nuevas zonas con comida y se alimenta de los restos que deja el cangrejo. Los dos salen ganando.
+
+8. En el **mutualismo** los dos organismos se benefician, pero podrían sobrevivir por separado si tuvieran que hacerlo, aunque les cueste más. En la **simbiosis** la unión es tan estrecha que ninguno de los dos puede vivir sin el otro. Por ejemplo, un cangrejo ermitaño y la anémona que lleva sobre la concha son mutualismo, porque cada uno podría sobrevivir sin el otro; en cambio, un liquen no puede separarse en hongo y alga sueltos sin que ambos mueran, y por eso es simbiosis.
+
+9. Es una relación **intraespecífica**, del tipo **competencia**: dos individuos de la misma especie rivalizan por algo, en este caso por el dominio del gallinero.
+
+10. No es parasitismo porque el búfalo no sale perjudicado: no pierde nada que necesite, y de hecho se libra de unos parásitos que sí le hacían daño. El ave obtiene alimento y el búfalo obtiene una limpieza que le beneficia, así que los dos ganan: es un **mutualismo**, no un parasitismo.
+
+11. Hay dos relaciones distintas. Entre los renacuajos que compiten por el alimento hay una relación **intraespecífica de competencia**. Entre la culebra de agua y los renacuajos que se come hay una relación **interespecífica de depredación**.
+
+## Soluciones — 3. Ecosistemas terrestres y acuáticos
+
+12. El factor limitante principal en un arrecife de coral es la **luz**: los corales que forman el arrecife dependen de algas que viven dentro de ellos y necesitan luz para hacer la fotosíntesis, por eso los arrecifes solo se forman en aguas poco profundas y claras.
+
+13. Respuesta abierta. Terrestres, por ejemplo: un encinar y una dehesa. Acuáticos, por ejemplo: un estuario y un arrecife de coral. Cualquier ejemplo real y distinto de los del apunte es válido.
+
+14. Porque el agua del estanque sostiene el peso de la planta por todas partes, igual que le ocurre a las algas gigantes del mar. Al no tener que sujetarse contra la gravedad sin ayuda, el nenúfar no necesita fabricar un tejido rígido como la madera; le basta un tallo flexible, porque quien lo sostiene es el propio medio acuático.
+
+15. Se debe a que el **agua tarda mucho en cambiar de temperatura**, mientras que el aire y la arena del desierto cambian de temperatura muy deprisa. Por eso el mar apenas nota la diferencia entre el día y la noche, y el desierto, en cambio, se calienta mucho de día y se enfría mucho de noche.
+
+16. Tiene rasgos de los dos y conviene decirlo así, razonando con los factores de la tabla: quedaría dentro del bloque acuático mientras está inundada de agua salada (con salinidad y sostén parecidos a un ecosistema marino), pero al quedar casi seca se comporta más como un ecosistema terrestre, en el que el agua vuelve a ser el factor limitante. Los organismos que viven allí están adaptados precisamente a soportar ese cambio dos veces al día.
+
+## Soluciones — 4. Quién se come a quién
+
+17. El fitoplancton ocupa el nivel de **productor**: fabrica materia orgánica mediante fotosíntesis, igual que hacen las plantas en tierra.
+
+18. En esa cadena, el consumidor secundario es la **sardina**, porque se come al krill, que es el consumidor primario.
+
+19. Porque los restos de las plantas del huerto —hojas caídas, raíces muertas, cosechas no recogidas— se irían acumulando sin descomponerse, y los minerales que contienen quedarían atrapados en esa materia muerta en vez de volver a la tierra. Sin esos minerales disponibles, las plantas nuevas tendrían cada vez menos nutrientes para crecer.
+
+20. Respuesta abierta. Por ejemplo: `tomatera → pulgón → mariquita → gorrión`. Cualquier cadena de cuatro eslabones que empiece por un productor de huerto o jardín y respete el sentido de las flechas es válida.
+
+21. **Hacia abajo**: sin sapos que se los coman, los caracoles se multiplicarían y arrasarían las lechugas del huerto. **Hacia arriba**: la culebra se quedaría sin su alimento principal (los sapos) y su población disminuiría, o tendría que buscar otras presas. Además, si las lechugas desaparecen por el exceso de caracoles, el huerto entero se resiente, incluida la base de la cadena.
+
+22. Porque en cada paso de la cadena se pierde la mayor parte de la energía en forma de calor, y solo una pequeña parte pasa al siguiente nivel. Para que exista un consumidor terciario hace falta una enorme cantidad de productores en la base, capaces de sostener a los consumidores primarios, que a su vez sostienen a los secundarios, y así sucesivamente: cuanto más arriba en la cadena, menos energía disponible y, por tanto, menos individuos puede haber.
+
+## Soluciones — 5. Cómo nace un suelo
+
+23. Ese proceso se llama **edafogénesis**.
+
+24. Justo encima de la roca madre, apenas alterada, se espera encontrar el horizonte **C**, formado por fragmentos de esa roca todavía poco transformados.
+
+25. Primero el hielo, el calor y el agua irían fragmentando poco a poco la superficie de esa roca volcánica. Después llegarían organismos capaces de colonizar un terreno tan pobre, como líquenes y musgos, que al morir aportarían la primera materia orgánica, mezclándose con esos fragmentos minerales. Con el tiempo se instalarían plantas más grandes, animales y descomponedores, y el suelo iría ganando profundidad y fertilidad.
+
+26. Tres cualesquiera: **almacenar y filtrar el agua** de lluvia, **retener carbono** y frenar así el efecto invernadero, y **ser en sí mismo un ecosistema** donde vive una enorme cantidad de organismos.
+
+27. El terreno con 40 cm de horizonte A es previsiblemente **más antiguo y más fértil**, porque ese horizonte, el del humus, tarda mucho tiempo en formarse y acumularse; un horizonte A de solo 2 cm indica un suelo mucho más joven, en una etapa muy inicial de la edafogénesis, con mucha menos materia orgánica acumulada.
+
+## Soluciones — 6. El suelo es un recurso no renovable
+
+28. Porque lo que importa no es que la roca siga ahí, sino que formar de nuevo la capa fértil de suelo a partir de ella tarda del orden de siglos, mientras que un ser humano necesita ese suelo mucho antes. A escala del tiempo humano, una vez perdido, no se recupera.
+
+29. Dos cualesquiera: la **agricultura intensiva** (agota los nutrientes y compacta el terreno), el **sobrepastoreo** (el ganado arrasa la cubierta vegetal), los **incendios** (destruyen la materia orgánica), la **urbanización** (sella el suelo con asfalto) o la **contaminación** (lo hace inservible).
+
+30. Porque en una pendiente sin vegetación ni ninguna medida de protección, el agua de la tormenta baja en línea recta arrastrando consigo la tierra suelta del horizonte fértil; sin raíces que sujeten esa tierra ni obstáculos que frenen el agua, la erosión avanza mucho más rápido que en un terreno llano o protegido.
+
+31. Un suelo **degradado por sobrepastoreo** ha perdido calidad —menos materia orgánica, menos estructura— pero sigue siendo suelo, y con tiempo y buenas prácticas puede recuperar parte de su fertilidad. Un suelo **sellado bajo asfalto**, en cambio, deja de cumplir cualquier función: ya no filtra agua, no sostiene plantas ni alberga vida, y mientras siga cubierto no hay ninguna posibilidad de que se recupere.
+
+32. La **rotación de cultivos** evita agotar siempre los mismos nutrientes del suelo, porque cada cultivo consume y aporta cosas distintas; así el terreno no se empobrece tan deprisa como con un monocultivo repetido. **Arar siguiendo las curvas de nivel** hace que los surcos actúen como pequeños escalones que frenan el agua de lluvia, en vez de dejar que baje en línea recta pendiente abajo arrastrando la tierra; de esa forma se reduce mucho la erosión en las zonas con desnivel.
+
+## Soluciones — Reto final
+
+33. El **suelo** del lugar, formado durante siglos, quedaría sellado bajo asfalto y hormigón, y dejaría de cumplir sus funciones de sostener vida y filtrar agua. La **red trófica** del bosque se rompería al desaparecer la vegetación que la sostiene: los herbívoros que dependían de esas plantas y los depredadores que dependían de esos herbívoros perderían su hábitat. Y la **capacidad de absorber agua de lluvia** se reduciría drásticamente, porque el asfalto no deja que el agua se infiltre, así que en tormentas fuertes correría por la superficie en vez de recargar el terreno, aumentando el riesgo de inundación aguas abajo.
+
+34. Un plan razonable incluiría: repoblar la ladera con especies vegetales propias de la zona, no con las que crecen más rápido, para que sus raíces empiecen cuanto antes a sujetar la tierra suelta; retirar o reducir el ganado durante un tiempo para permitir que la cubierta vegetal se recupere sin ser arrasada de nuevo; y aprovechar una relación de mutualismo entre las raíces de esas plantas y ciertos hongos del suelo, que ayudan a las plantas jóvenes a absorber más agua y minerales y aceleran así su establecimiento y, con él, la recuperación de todo el suelo.

@@ -1,0 +1,88 @@
+---
+title: "Solucionario — La medida y el trabajo científico"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/01-medida-trabajo-cientifico-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Cómo trabaja la ciencia
+
+1. El orden correcto es: observación → hipótesis → experimentación → análisis → conclusión → comunicación. Primero se detecta el hecho que llama la atención, después se propone una explicación provisional, luego se pone a prueba, se ordenan los datos obtenidos, se decide si la explicación se sostiene y por último se comparte el resultado.
+
+2. El grupo experimental es aquel al que se le aplica el cambio que se quiere estudiar. El grupo de control es idéntico en todo lo demás, pero sin ese cambio, y sirve para comparar: si solo el grupo experimental muestra una diferencia, esa diferencia se puede atribuir con confianza a la variable estudiada.
+
+3. *"El zumo de limón elimina las manchas de tinta"* sí es una hipótesis científica: se puede aplicar zumo de limón sobre una mancha y comprobar si desaparece, comparando con una mancha igual sin tratar. *"Los duendes cambian de sitio los calcetines cuando nadie mira"* no lo es, porque no existe ninguna comprobación capaz de desmentirla: falten o no falten calcetines, siempre se puede decir que el duende actuó justo cuando nadie miraba.
+
+4. El grupo experimental es el pan guardado a temperatura ambiente, porque es el que recibe la condición que se quiere estudiar. El grupo de control es un pan idéntico —misma marca, mismo día de compra, misma bolsa— guardado en la nevera, de modo que la única diferencia entre ambos sea la temperatura de conservación.
+
+5. Un diseño posible: se preparan dos lotes idénticos de caramelos de menta, uno guardado en el congelador un rato antes de comerlo (grupo experimental) y otro a temperatura ambiente (grupo de control). Se cambia solo la temperatura inicial del caramelo; se mantiene igual el sabor, el tamaño, el momento del día y la persona que los prueba. Se mide, por ejemplo, el tiempo que la persona tarda en dejar de notar la sensación de frescor, o se pide que puntúe esa sensación en una escala del 1 al 5.
+
+## Soluciones — 2. Magnitudes y unidades
+
+6. La unidad SI de tiempo es el segundo, de símbolo **s**.
+
+7. `8 kg` (sin punto, sin «s» de plural), `15 s` (con espacio entre el número y el símbolo), `3 m` (el símbolo del metro va en minúscula), `40 cm` (sin punto final).
+
+8. No. El gramo es una unidad de uso corriente, pero la unidad SI de masa es el **kilogramo (kg)**.
+
+9. Se pasan todas a metros: 3 hm = 300 m; 500 dm = 50 m; 2 km = 2 000 m; 40 m = 40 m. Ordenadas de menor a mayor: **40 m, 500 dm, 3 hm, 2 km**.
+
+10. La aceleración sale de dividir una velocidad (m/s) entre un tiempo (s): $\dfrac{\text{m/s}}{\text{s}} = \dfrac{\text{m}}{\text{s}^2}$. El tiempo aparece dos veces porque la aceleración mide cuánto cambia la velocidad —que ya lleva un tiempo en su unidad— en cada segundo que pasa; por eso el segundo se repite en el denominador y queda al cuadrado.
+
+## Soluciones — 3. Cambiar de unidad sin equivocarse
+
+11. $7\ \text{km} = 7\,000$ m. $320\ \text{cm} = 3{,}2$ m. $95\ \text{mm} = 0{,}095$ m.
+
+12. $8\ \text{min} = 480$ s. $3\ \text{h} = 10\,800$ s.
+
+13. $54 : 3{,}6 = 15$ m/s.
+
+14. $12 \cdot 3{,}6 = 43{,}2$ km/h.
+
+15. En una hora suelta $5 \cdot 60 = 300$ L, así que en dos horas suelta $300 \cdot 2 = 600$ L. Pasado a m³: $600 : 1\,000 = 0{,}6$ m³.
+
+## Soluciones — 4. Los instrumentos y su precisión
+
+16. El **cronómetro**, porque mide tiempos cortos con la precisión necesaria.
+
+17. La **probeta**. El vaso solo lleva marcas orientativas, no sirve para una medida precisa.
+
+18. Longitud de un lápiz: **directa** (se lee con una regla). Velocidad media de un ciclista: **indirecta** (se calcula dividiendo la distancia recorrida entre el tiempo empleado). Masa de una manzana: **directa** (se lee en la balanza).
+
+19. No tiene sentido. La balanza solo aprecia gramos enteros, así que anotar diezmilésimas de gramo sería inventar una precisión que el instrumento no tiene. Lo correcto sería anotar 3 g, redondeando a la precisión real del aparato.
+
+20. Se apilan muchas láminas iguales —por ejemplo 100— y se mide con la regla el grosor total del taco, que ya es lo bastante grande para que la regla lo aprecie. Dividiendo ese grosor total entre el número de láminas se obtiene el grosor de una sola, aunque no se pueda medir directamente.
+
+## Soluciones — 5. El laboratorio
+
+21. La **probeta**.
+
+22. Que el producto es **peligroso para el medio ambiente**.
+
+23. Hay que mantenerlo alejado del mechero y de cualquier llama, porque el pictograma de la llama indica que es **inflamable** y podría prender con facilidad.
+
+24. Porque los vapores de muchos productos pueden ser tóxicos o irritantes, y respirarlos de golpe y de cerca puede hacer daño. Por eso se abanica el vapor hacia la nariz con la mano en vez de acercar la cara al frasco.
+
+25. El aceite usado va al bidón de residuos que corresponda, nunca al fregadero. El agua con azúcar disuelta no es un residuo peligroso, así que puede eliminarse por el desagüe con agua abundante. El termómetro roto no va a la papelera normal: los materiales de vidrio rotos —y en particular los que puedan llevar mercurio— tienen su propio contenedor específico.
+
+## Soluciones — 6. Contar el resultado: tablas y gráficas
+
+26. El **tiempo**, porque es la magnitud que se va controlando (cada minuto que pasa) mientras se observa el resultado, la temperatura, en el eje Y.
+
+27. La tabla sube de forma constante: cada 2 minutos la temperatura aumenta 8 ºC, es decir, 4 ºC por minuto. A los 3 minutos: $18 + 4 \cdot 3 = 30$ ºC.
+
+28. Porque a tiempo 0 el agua ya tenía una temperatura de partida, 18 ºC, y no 0 ºC. El punto (0, 0) no corresponde a ningún dato real de este experimento.
+
+29. Se podrían usar dos columnas: **tiempo (min)** y **distancia recorrida (cm o m)**, midiendo cada segundo o cada dos segundos, según lo rápido que se mueva el coche.
+
+## Soluciones — Reto final
+
+30. No es una hipótesis científica tal como está formulada. Decir que da "más energía, se note o no se note" hace que la afirmación no se pueda desmentir con ninguna medida: si no se nota diferencia, siempre se puede alegar que la energía extra está ahí de todos modos. Para convertirla en algo comprobable habría que expresarla como una medida concreta —por ejemplo, las kilocalorías que aporta cada 100 g de cada aceite— y comparar esos dos números.
+
+31. $4\,500\ \text{mm} = 4{,}5$ m. Para medir la longitud real de una habitación se usaría una **cinta métrica** (o un metro plegable), porque una regla de 1 mm de precisión es demasiado corta para abarcar varios metros de una sola vez, aunque su precisión sea parecida.
+
+32. Hipótesis: "una regla metálica se alarga al calentarla". Se toman dos reglas idénticas: una se calienta (por ejemplo, sumergiéndola en agua caliente) y actúa de grupo experimental; la otra se deja a temperatura ambiente y es el grupo de control. Para medir la longitud de cada una se usaría un **calibre**, que tiene una precisión de 0,1 mm, mayor que la de una regla normal. La tabla de datos llevaría dos columnas: **temperatura (ºC)** y **longitud (mm)**, una fila por cada regla o por cada momento de la medida.

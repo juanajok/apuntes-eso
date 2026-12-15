@@ -1,0 +1,327 @@
+---
+title: "Inecuaciones de primer grado con una y dos variables"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 6
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Inecuaciones de primer grado con una variable: representación sobre la
+  recta real. Inecuaciones de primer grado con dos variables: identificar,
+  tras la representación gráfica de una recta, qué condiciones de
+  desigualdad satisfacen cada una de las dos regiones en que queda dividido
+  el plano cartesiano por la misma.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    donde: "Apartado 1: según la inecuación tenga paréntesis, denominadores o ambos, hay que decidir en qué orden aplicar cada paso del procedimiento."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 2: expresar la solución de una inecuación como intervalo y representarla en la recta real."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 3: representar gráficamente una inecuación con dos variables como un semiplano, eligiendo la recta frontera y un punto de prueba como forma de representación."
+objetivos:
+  - "Resolver inecuaciones de primer grado con una incógnita, seleccionando la estrategia adecuada según tengan paréntesis, denominadores o ambos"
+  - "Expresar la solución de una inecuación de primer grado con una incógnita en notación de intervalo y representarla en la recta real"
+  - "Representar gráficamente una inecuación de primer grado con dos variables, determinando mediante un punto de prueba qué semiplano es la solución"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/04_Ec2grado4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las inecuaciones de primer grado en 4º ESO A. Se comprobó que ningún apunte de 1º a 3º de ESO trata inecuaciones (no aparecen en ningún tema anterior del proyecto), así que todo el contenido es nuevo este curso. El apartado 1.8 de este documento cubre el procedimiento de resolución de inecuaciones con una incógnita, que se ha adaptado con ejemplos y actividades propios. El documento no desarrolla en ningún apartado las inecuaciones de primer grado con dos variables (representación como semiplano), pese a que el contenido A.4 del currículo LOMLOE las exige de forma explícita, por lo que el apartado 3 de este apunte es de elaboración propia en su totalidad. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver inecuaciones de primer grado con una incógnita, seleccionando la estrategia adecuada según tengan paréntesis, denominadores o ambos"
+    actividades: "Apartado 1 (Inecuaciones de primer grado con una incógnita), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Expresar la solución de una inecuación de primer grado con una incógnita en notación de intervalo y representarla en la recta real"
+    actividades: "Apartado 2 (Solución como intervalo y en la recta real), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Representar gráficamente una inecuación de primer grado con dos variables, determinando mediante un punto de prueba qué semiplano es la solución"
+    actividades: "Apartado 3 (Inecuaciones con dos variables: semiplanos), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+dua:
+  representacion: "La misma idea de inecuación se presenta con tres representaciones progresivas: algebraica (apartado 1), en la recta real (apartado 2) y en el plano cartesiano (apartado 3); el resumen visual las conecta todas."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 conecta con situaciones cotidianas de restricción (presupuesto máximo, tiempo disponible), mostrando que las matemáticas describen límites y condiciones reales, no solo ecuaciones exactas."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Resolución de ecuaciones de primer grado (1º/2º ESO), notación de intervalos (tema 1, 3º ESO), rectas $y=mx+n$ (tema 7, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** inecuaciones de primer grado con una incógnita.
+2. **Expresar** la solución como intervalo y **representarla** en la recta real.
+3. **Representar** gráficamente una inecuación con dos variables como un semiplano.
+
+## ¿Qué necesitas recordar?
+
+1. Resuelve la ecuación $3(x-2)=x+4$.
+2. Escribe en notación de intervalo el conjunto de los números mayores que $-2$ y menores o iguales que $5$.
+3. Dada la recta $y=-2x+6$, calcula el punto donde corta al eje X y al eje Y.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $3x-6=x+4 \Rightarrow 2x=10 \Rightarrow x=5$.
+2. $(-2, 5]$.
+3. Corta al eje X en $(3,0)$ (haciendo $y=0$) y al eje Y en $(0,6)$ (haciendo $x=0$).
+
+Este tema reutiliza esas tres ideas: resolver una expresión algebraica, expresar un conjunto de números como intervalo, y dibujar una recta a partir de sus cortes con los ejes.
+:::
+
+## De la igualdad a la desigualdad
+
+Hasta ahora, cuando tenías una ecuación como $2x+3=9$, buscabas el único
+valor de $x$ que la cumplía: $x=3$. Pero muchas situaciones reales no piden
+un valor exacto, sino un límite: "puedes gastar como mucho 50 €", "necesitas
+al menos 8 horas de sueño", "la temperatura debe mantenerse por debajo de
+4 °C". Estas condiciones se escriben con inecuaciones, y su solución no es
+un único número, sino un conjunto de números, casi siempre infinito. Este
+tema aprende a resolverlas y a representarlas, primero con una incógnita y
+después con dos.
+
+## 1. Inecuaciones de primer grado con una incógnita
+
+::: {.callout-note title="Vocabulario"}
+Una **inecuación de primer grado con una incógnita** es una desigualdad del
+tipo $ax+b>c$, $ax+b\ge c$, $ax+b<c$ o $ax+b\le c$. Resolverla es hallar
+todos los valores de $x$ que la cumplen.
+:::
+
+Para resolver una inecuación se sigue un procedimiento parecido al de una
+ecuación:
+
+1. Quitar denominadores, si los hay, multiplicando ambos miembros por el m.c.m.
+2. Quitar paréntesis.
+3. Transponer los términos con $x$ a un miembro y los números al otro.
+4. Reducir términos semejantes.
+5. Despejar $x$.
+
+### Ejemplo resuelto
+
+*Resuelve $\dfrac{2x-1}{3} - 1 \ge \dfrac{x+4}{2}$.*
+
+Multiplico ambos miembros por $6$ (m.c.m. de $3$ y $2$):
+
+$$6\cdot\left(\frac{2x-1}{3}\right) - 6\cdot 1 \ge 6\cdot\left(\frac{x+4}{2}\right)$$
+
+$$2(2x-1) - 6 \ge 3(x+4)$$
+
+Quito paréntesis:
+
+$$4x - 2 - 6 \ge 3x + 12$$
+
+Transpongo y reduzco:
+
+$$4x - 3x \ge 12 + 8 \ \Rightarrow\ x \ge 20$$
+
+Compruebo el valor límite $x=20$: $\dfrac{2\cdot20-1}{3}-1=\dfrac{39}{3}-1=12$ y
+$\dfrac{20+4}{2}=12$; se cumple la igualdad, así que $x=20$ es el extremo de
+la solución.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Al multiplicar o dividir los dos miembros de una inecuación por un número
+**negativo**, el signo de la desigualdad se **invierte**. Por ejemplo, de
+$-2x < 8$ se pasa a $x > -4$ (el $<$ se convierte en $>$). Este paso no
+existe al resolver ecuaciones, y olvidarlo es el error más frecuente al
+resolver inecuaciones.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $3x-5>x+7$.
+2. ● Resuelve $-2x+6\le 10$ (recuerda invertir el signo al dividir entre un número negativo).
+3. ●● Resuelve $2(x-3)+5<3(x+1)$.
+4. ●●● Resuelve $\dfrac{x+3}{2} - \dfrac{2x-1}{4} \ge 1$.
+
+### Ejemplo a medias
+
+*Resuelve $5(x-1) \le 3x+7$.*
+
+Quito el paréntesis:
+
+$$5x - 5 \le 3x + 7$$
+
+Transpongo los términos con $x$ a la izquierda y los números a la derecha:
+
+$$5x - 3x \le 7 + \underline{\phantom{5}}$$
+
+Reduzco y despejo:
+
+$$2x \le \underline{\phantom{12}} \ \Rightarrow\ x \le \underline{\phantom{6}}$$
+
+## 2. Solución como intervalo y en la recta real
+
+La solución de una inecuación con una incógnita es, casi siempre, un
+conjunto infinito de números que se puede expresar como **intervalo** y
+representar en la **recta real**: un círculo relleno (o corchete cerrado)
+si el extremo se incluye ($\le$, $\ge$), y un círculo vacío (o paréntesis)
+si no se incluye ($<$, $>$).
+
+### Ejemplo resuelto
+
+*Expresa como intervalo y representa en la recta real la solución de
+$3x+2 > 5x - 8$.*
+
+Resuelvo la inecuación:
+
+$$3x - 5x > -8 - 2 \ \Rightarrow\ -2x > -10$$
+
+Divido entre $-2$ (número negativo: **invierto el signo**):
+
+$$x < 5$$
+
+La solución en notación de intervalo es $(-\infty, 5)$. En la recta real se
+representa con un círculo vacío en el $5$ y una flecha hacia la izquierda,
+porque el $5$ no se incluye y todos los números menores sí cumplen la
+inecuación.
+
+::: {.callout-tip title="Recuerda"}
+El paréntesis $($ o $)$ y el círculo vacío indican que el extremo **no** se
+incluye ($<$, $>$); el corchete $[$ o $]$ y el círculo relleno indican que
+el extremo **sí** se incluye ($\le$, $\ge$). El símbolo $\infty$ siempre
+lleva paréntesis, nunca corchete.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $4x-3\le 2x+9$ y expresa la solución como intervalo.
+2. ● Escribe una inecuación de primer grado cuya solución sea el intervalo $[4, +\infty)$.
+3. ●● Resuelve $2(x+1) > 3x - 4$ y describe cómo se representaría en la recta real.
+4. ●●● Calcula los valores de $x$ para los que existe $\sqrt{2x-6}$ (recuerda que el radicando de una raíz cuadrada no puede ser negativo) y expresa el resultado como intervalo.
+
+## 3. Inecuaciones con dos variables: semiplanos
+
+::: {.callout-note title="Vocabulario"}
+Una **inecuación de primer grado con dos variables** es una desigualdad
+del tipo $ax+by>c$ (o con $\ge$, $<$, $\le$). Su solución no es un conjunto
+de puntos de una recta, sino un **semiplano**: todos los puntos del plano
+que están a un lado de una recta frontera.
+:::
+
+Para representar la solución se siguen tres pasos:
+
+1. Se sustituye el signo de desigualdad por $=$ y se dibuja la **recta
+   frontera** $ax+by=c$ (a partir de sus cortes con los ejes, o pasándola
+   a la forma $y=mx+n$). La recta se dibuja **continua** si la desigualdad
+   es $\le$ o $\ge$ (los puntos de la recta forman parte de la solución), y
+   **discontinua** si es $<$ o $>$ (no forman parte).
+2. Se elige un **punto de prueba** que no esté sobre la recta, casi
+   siempre el origen $(0,0)$ si la recta no pasa por él.
+3. Se sustituyen las coordenadas del punto de prueba en la inecuación
+   original. Si se cumple, el semiplano solución es el que contiene ese
+   punto; si no se cumple, es el otro.
+
+### Ejemplo resuelto
+
+*Representa la solución de $2x+y\le 6$.*
+
+Recta frontera: $2x+y=6$. Corta al eje X en $(3,0)$ (con $y=0$) y al eje Y
+en $(0,6)$ (con $x=0$). Como la desigualdad es $\le$, la recta se dibuja
+continua.
+
+Punto de prueba: $(0,0)$, que no está sobre la recta. Sustituyo en la
+inecuación original:
+
+$$2\cdot0+0=0 \le 6 \quad \checkmark$$
+
+Se cumple, así que el semiplano solución es el que **contiene al origen**
+(el lado de la recta más cercano al $(0,0)$), incluyendo la propia recta.
+
+::: {.callout-tip title="Recuerda"}
+Si la recta frontera pasa por el origen, no puedes usar $(0,0)$ como punto
+de prueba (daría $0=0$, sin información). Elige otro punto que no esté
+sobre la recta, por ejemplo $(1,0)$ o $(0,1)$.
+:::
+
+### Ejercicios
+
+1. ● Halla los cortes con los ejes de la recta $x+y=4$ y decide si sería continua o discontinua para la inecuación $x+y<4$.
+2. ● Comprueba si el punto $(0,0)$ cumple la inecuación $3x-y>2$; según el resultado, indica de qué lado de la recta $3x-y=2$ está el semiplano solución.
+3. ●● Representa la solución de $x-2y\ge -4$ (calcula los cortes con los ejes y usa $(0,0)$ como punto de prueba).
+4. ●●● Un taller puede fabricar como mucho $x$ sillas e $y$ mesas al día, con la condición $2x+3y\le 60$. Comprueba si es posible fabricar $10$ sillas y $12$ mesas el mismo día, sustituyendo esos valores en la inecuación.
+
+A veces una situación real impone dos condiciones a la vez, y hay que
+combinar dos inecuaciones con dos variables: cada una recorta un
+semiplano, y la solución del **sistema** es la región donde ambos
+semiplanos se superponen.
+
+![La región donde se solapan los dos colores cumple ambas condiciones a la vez.](figuras/sistema-inecuaciones-dos-variables.svg){#fig-sistema-inecuaciones fig-alt="Un plano cartesiano con dos rectas frontera. La recta azul es x más y igual a 8, y su semiplano solución (x más y menor o igual que 8) es el que contiene el origen, sombreado en azul translúcido, ocupando la parte inferior izquierda del plano. La recta naranja es y igual a dos x menos diez, y su semiplano solución (y mayor o igual que dos x menos diez) también contiene el origen, sombreado en naranja translúcido, ocupando la parte superior izquierda. Ambas rectas se cortan en el punto (6, 2). La zona donde se superponen los dos sombreados, marcada con un contorno dorado grueso, es la solución del sistema formado por las dos inecuaciones a la vez: una región en forma de cuña que contiene el origen y se extiende sin límite hacia la izquierda."}
+
+## Resumen visual
+
+**Una incógnita**: quitar denominadores y paréntesis → transponer y reducir → despejar $x$ (invirtiendo el signo si se multiplica o divide por un negativo) → intervalo y recta real.
+
+**Dos variables**: sustituir la desigualdad por $=$ → dibujar la recta frontera (continua o discontinua) → probar un punto → sombrear el semiplano que la cumple.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Resolver una inecuación de primer grado sigue los mismos pasos que una ecuación, con una diferencia clave.
+2. Multiplicar o dividir por un número negativo invierte el signo de la desigualdad.
+3. La solución de una inecuación con una incógnita se expresa como intervalo: paréntesis/círculo vacío si no incluye el extremo, corchete/círculo relleno si lo incluye.
+4. Una inecuación con dos variables tiene por solución un semiplano, delimitado por una recta frontera.
+5. El punto de prueba (casi siempre el origen) indica qué semiplano cumple la desigualdad.
+:::
+
+## Autoevaluación
+
+1. Resuelve $5x-4>2x+8$.
+2. Resuelve $-3x+9\ge 0$ (recuerda invertir el signo al dividir entre un negativo).
+3. Resuelve $\dfrac{x-2}{3}+1<\dfrac{x}{2}$.
+4. Expresa como intervalo la solución de $4x+1\le 2x-5$.
+5. Escribe una inecuación cuya solución sea el intervalo $(-\infty, -3)$.
+6. Calcula los valores de $x$ para los que existe $\sqrt{5-x}$.
+7. Halla los cortes con los ejes de la recta $3x+2y=12$.
+8. Comprueba si el punto $(0,0)$ cumple la inecuación $x-y<-1$, e indica qué semiplano es la solución.
+9. **Verdadero o falso, justificando:** «Al resolver una inecuación, multiplicar los dos miembros por 3 nunca cambia el signo de la desigualdad».
+10. Explica con tus palabras la diferencia entre la solución de una ecuación de primer grado y la de una inecuación de primer grado.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $5x-2x>8+4 \Rightarrow 3x>12 \Rightarrow x>4$.
+
+2. $-3x\ge -9 \Rightarrow x\le 3$ (invierto el signo al dividir entre $-3$).
+
+3. Multiplico por 6: $2(x-2)+6<3x \Rightarrow 2x-4+6<3x \Rightarrow 2x+2<3x \Rightarrow 2<x \Rightarrow x>2$.
+
+4. $4x-2x\le -5-1 \Rightarrow 2x\le -6 \Rightarrow x\le -3$. Intervalo: $(-\infty,-3]$.
+
+5. Por ejemplo, $x+3<0$ (cualquier inecuación equivalente es válida).
+
+6. El radicando no puede ser negativo: $5-x\ge 0 \Rightarrow x\le 5$. Intervalo: $(-\infty,5]$.
+
+7. Con $y=0$: $x=4$, punto $(4,0)$. Con $x=0$: $y=6$, punto $(0,6)$.
+
+8. $0-0=0$, y $0<-1$ es **falso**. El semiplano solución es el que **no** contiene al origen.
+
+9. **Verdadero.** Multiplicar por un número positivo (como 3) mantiene el signo de la desigualdad; solo se invierte al multiplicar o dividir por un número negativo.
+
+10. La solución de una ecuación de primer grado es, en general, un único número. La solución de una inecuación de primer grado es, en general, un conjunto infinito de números (un intervalo, si tiene una incógnita, o un semiplano, si tiene dos).
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver inecuaciones con una incógnita | | | |
+| Expresar la solución como intervalo y en la recta real | | | |
+| Representar inecuaciones con dos variables como semiplano | | | |
+:::
+
+## Para ampliar
+
+- **Inecuaciones — Proyecto Descartes (RED Descartes)** — Escenas interactivas para practicar la resolución y representación de inecuaciones. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar inecuaciones con dos variables y comprobar el semiplano solución de forma dinámica. <https://www.geogebra.org/classic>

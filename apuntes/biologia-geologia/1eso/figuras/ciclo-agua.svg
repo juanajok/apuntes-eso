@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">El ciclo del agua</title>
+  <desc id="desc">Un paisaje con el mar a la derecha y tierra con relieve a la izquierda, y el Sol en la esquina superior. Del mar sube una flecha de evaporación hacia una nube; de un árbol sube otra de transpiración. En la nube el vapor se condensa. De la nube caen gotas de precipitación sobre la tierra. Ya en el suelo, una flecha horizontal muestra la escorrentía que devuelve el agua al mar y otra vertical la infiltración hacia el subsuelo. El motor de todo el recorrido es la energía del Sol.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d7ea6"/>
+  </marker>
+  <marker id="va" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">El ciclo del agua lo mueve el Sol</text>
+  <circle cx="86" cy="76" r="26" fill="#f0c419"/>
+  <line x1="117.0" y1="76.0" x2="126.0" y2="76.0" stroke="#f0c419" stroke-width="3"/>
+  <line x1="107.9" y1="97.9" x2="114.3" y2="104.3" stroke="#f0c419" stroke-width="3"/>
+  <line x1="86.0" y1="107.0" x2="86.0" y2="116.0" stroke="#f0c419" stroke-width="3"/>
+  <line x1="64.1" y1="97.9" x2="57.7" y2="104.3" stroke="#f0c419" stroke-width="3"/>
+  <line x1="55.0" y1="76.0" x2="46.0" y2="76.0" stroke="#f0c419" stroke-width="3"/>
+  <line x1="64.1" y1="54.1" x2="57.7" y2="47.7" stroke="#f0c419" stroke-width="3"/>
+  <line x1="86.0" y1="45.0" x2="86.0" y2="36.0" stroke="#f0c419" stroke-width="3"/>
+  <line x1="107.9" y1="54.1" x2="114.3" y2="47.7" stroke="#f0c419" stroke-width="3"/>
+  <rect x="430" y="300" width="250" height="70" fill="#cfe4f0"/>
+  <path d="M 40 370 L 40 300 L 150 230 L 250 280 L 430 300 L 430 370 Z" fill="#cbbf9e" />
+  <text x="560" y="340" class="et" text-anchor="middle">mar</text>
+  <text x="150" y="344" class="et" text-anchor="middle">tierra</text>
+  <g fill="#ffffff" stroke="#52606d" stroke-width="1.6"><ellipse cx="330" cy="120" rx="52" ry="30"/><ellipse cx="378" cy="128" rx="42" ry="24"/><ellipse cx="288" cy="132" rx="38" ry="22"/></g>
+  <text x="334" y="76" class="pq" text-anchor="middle">condensación</text>
+  <line x1="540" y1="294" x2="470" y2="166" stroke="#c0563a" stroke-width="2.2" marker-end="url(#va)"/>
+  <text x="556" y="240" class="pq" text-anchor="start">evaporación</text>
+  <line x1="150" y1="224" x2="250" y2="168" stroke="#c0563a" stroke-width="2.2" marker-end="url(#va)"/>
+  <text x="112" y="178" class="pq" text-anchor="middle">transpiración</text>
+  <path d="M 150 230 v -18" stroke="#5a4632" stroke-width="4"/>
+  <circle cx="150" cy="204" r="14" fill="#4f7a35"/>
+  <line x1="280" y1="158" x2="274" y2="196" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="300" y1="158" x2="294" y2="196" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="320" y1="158" x2="314" y2="196" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="340" y1="158" x2="334" y2="196" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="360" y1="158" x2="354" y2="196" stroke="#3d7ea6" stroke-width="2.4"/>
+  <text x="310" y="216" class="pq" text-anchor="middle">precipitación</text>
+  <line x1="250" y1="286" x2="424" y2="298" stroke="#3d7ea6" stroke-width="2.4" marker-end="url(#ag)"/>
+  <text x="340" y="278" class="pq" text-anchor="middle">escorrentía</text>
+  <line x1="200" y1="310" x2="200" y2="356" stroke="#3d7ea6" stroke-width="2.2" marker-end="url(#ag)"/>
+  <text x="258" y="346" class="pq" text-anchor="middle">infiltración</text>
+  <text x="40" y="392" class="pq" text-anchor="start">Al evaporarse, el agua deja atrás las sales. Por eso llueve agua dulce aunque venga del mar.</text>
+</svg>

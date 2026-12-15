@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Diagrama de árbol de un experimento compuesto</title>
+  <desc id="desc">Diagrama de árbol para el experimento de extraer dos bolas, con reposición, de una bolsa con tres bolas rojas y dos azules. En la primera extracción hay dos ramas desde el punto de inicio: una hacia arriba, roja, con probabilidad tres quintos, y otra hacia abajo, azul, con probabilidad dos quintos. Como la bola se devuelve a la bolsa, en la segunda extracción, desde cada uno de esos dos resultados, vuelven a salir las mismas dos ramas con las mismas probabilidades, tres quintos para roja y dos quintos para azul. En total hay cuatro resultados finales en el extremo derecho: roja-roja con probabilidad nueve veinticincoavos, roja-azul con probabilidad seis veinticincoavos, azul-roja con probabilidad seis veinticincoavos y azul-azul con probabilidad cuatro veinticincoavos. Las cuatro probabilidades finales suman exactamente uno.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="24" class="tt" text-anchor="middle">Dos extracciones con reposición: 3 bolas rojas y 2 azules</text>
+  <text x="260" y="46" class="pq" text-anchor="middle">1.ª extracción</text>
+  <text x="480" y="46" class="pq" text-anchor="middle">2.ª extracción</text>
+  <text x="640" y="46" class="pq" text-anchor="middle">Resultado</text>
+  <circle cx="50" cy="210" r="4" fill="#1f2933"/>
+  <line x1="50" y1="210" x2="260" y2="110" stroke="#3d7ea6" stroke-width="2.2"/>
+  <line x1="50" y1="210" x2="260" y2="310" stroke="#c0563a" stroke-width="2.2"/>
+  <text x="145" y="150" class="et" text-anchor="middle" fill="#3d7ea6">3/5</text>
+  <text x="145" y="285" class="et" text-anchor="middle" fill="#c0563a">2/5</text>
+  <circle cx="260" cy="110" r="4" fill="#3d7ea6"/>
+  <circle cx="260" cy="310" r="4" fill="#c0563a"/>
+  <text x="272" y="105" class="pq" text-anchor="middle">roja</text>
+  <text x="272" y="325" class="pq" text-anchor="middle">azul</text>
+  <line x1="260" y1="110" x2="480" y2="50" stroke="#3d7ea6" stroke-width="2.2"/>
+  <line x1="260" y1="110" x2="480" y2="170" stroke="#c0563a" stroke-width="2.2"/>
+  <text x="360" y="70" class="et" text-anchor="middle" fill="#3d7ea6">3/5</text>
+  <text x="360" y="150" class="et" text-anchor="middle" fill="#c0563a">2/5</text>
+  <circle cx="480" cy="50" r="4" fill="#3d7ea6"/>
+  <circle cx="480" cy="170" r="4" fill="#c0563a"/>
+  <line x1="260" y1="310" x2="480" y2="250" stroke="#3d7ea6" stroke-width="2.2"/>
+  <line x1="260" y1="310" x2="480" y2="370" stroke="#c0563a" stroke-width="2.2"/>
+  <text x="360" y="270" class="et" text-anchor="middle" fill="#3d7ea6">3/5</text>
+  <text x="360" y="350" class="et" text-anchor="middle" fill="#c0563a">2/5</text>
+  <circle cx="480" cy="250" r="4" fill="#3d7ea6"/>
+  <circle cx="480" cy="370" r="4" fill="#c0563a"/>
+  <line x1="480" y1="50" x2="560" y2="50" stroke="#7b8794" stroke-width="1.4"/>
+  <line x1="480" y1="170" x2="560" y2="170" stroke="#7b8794" stroke-width="1.4"/>
+  <line x1="480" y1="250" x2="560" y2="250" stroke="#7b8794" stroke-width="1.4"/>
+  <line x1="480" y1="370" x2="560" y2="370" stroke="#7b8794" stroke-width="1.4"/>
+  <text x="568" y="46" class="et" text-anchor="start">RR</text>
+  <text x="568" y="62" class="pq" text-anchor="start">P = 9/25</text>
+  <text x="568" y="166" class="et" text-anchor="start">RA</text>
+  <text x="568" y="182" class="pq" text-anchor="start">P = 6/25</text>
+  <text x="568" y="246" class="et" text-anchor="start">AR</text>
+  <text x="568" y="262" class="pq" text-anchor="start">P = 6/25</text>
+  <text x="568" y="366" class="et" text-anchor="start">AA</text>
+  <text x="568" y="382" class="pq" text-anchor="start">P = 4/25</text>
+  <text x="360" y="405" class="pq" text-anchor="middle">La suma de las cuatro probabilidades finales es 1: 9/25 + 6/25 + 6/25 + 4/25 = 25/25</text>
+</svg>

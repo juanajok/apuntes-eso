@@ -1,0 +1,80 @@
+---
+title: "Solucionario — El átomo y los elementos"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/05-atomo-elementos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La materia está hecha de átomos
+
+1. Un átomo es la partícula más pequeña en la que se puede dividir un elemento sin que deje de tener las propiedades de ese elemento.
+
+2. En griego significa algo así como "que no se puede dividir". Se pensaba que era la partícula más pequeña posible de la materia. Aunque después se descubrió que sí tiene partes por dentro (protones, neutrones y electrones), el nombre ya se había extendido y se quedó, aunque ya no describa la realidad con exactitud.
+
+3. Un modelo es una representación simplificada de algo que no se puede observar directamente, construida para explicar los resultados de los experimentos. Como nadie ha visto nunca un átomo por dentro, todo lo que sabemos de su estructura viene de modelos que encajan con lo que se observa.
+
+4. No, porque "ver" algo requiere que la luz rebote en ello y llegue a nuestros ojos, y un átomo es demasiado pequeño para eso incluso si cupiera dentro de un objeto grande. Lo que tenemos del átomo son deducciones a partir de experimentos, nunca una observación directa, por mucho que se reduzca la escala.
+
+5. Respuesta abierta; una posible: no hace falta cambiar el nombre. En ciencia es habitual conservar un nombre histórico aunque deje de ser exacto, siempre que todo el mundo entienda a qué se refiere; cambiarlo obligaría a rehacer todo el vocabulario relacionado sin ganar nada en comprensión.
+
+## Soluciones — 2. Dos modelos y un experimento
+
+6. La corteza, donde giran los electrones muy alejados del núcleo, ocupa casi todo el volumen del átomo.
+
+7. El **núcleo**, diminuto y macizo, donde está la carga positiva concentrada, y la **corteza**, prácticamente vacía, por donde se mueven los electrones.
+
+8. Con los datos que había en 1904, el modelo de Thomson explicaba todo lo que se conocía entonces: que la materia es neutra y que se pueden arrancar electrones. No era una tontería, era la mejor explicación posible con esa información. Solo dejó de servir cuando apareció un dato nuevo, el del experimento de la lámina de oro, que ese modelo no podía explicar.
+
+9. Confirma que la estructura "núcleo diminuto y macizo rodeado de un espacio enorme casi vacío" no es una peculiaridad del oro, sino una característica general de cómo están hechos los átomos de cualquier elemento.
+
+10. Apoyaría el modelo de **Thomson**. Si la carga positiva estuviera repartida de manera uniforme y blanda por todo el átomo, como proponía Thomson, ninguna partícula encontraría nunca algo lo bastante denso como para rebotar, sin importar el grosor de la lámina.
+
+## Soluciones — 3. Las tres partículas
+
+11. El **electrón**.
+
+12. Tiene **9** protones, porque el número atómico es, por definición, el número de protones.
+
+13. Protones: 9. Neutrones: $19 - 9 = 10$. Electrones: 9 (átomo neutro).
+
+14. Como el átomo es neutro, los protones son tantos como electrones: $Z = 14$. El número másico es protones más neutrones: $A = 14 + 14 = 28$.
+
+15. Protones: 30. Neutrones: $65 - 30 = 35$. Electrones: 30.
+
+16. No son del mismo elemento, porque tienen distinto número atómico ($Z = 17$ y $Z = 20$), y es $Z$ lo que decide de qué elemento se trata. El primero tiene $A = 17 + 20 = 37$; el segundo, $A = 20 + 20 = 40$.
+
+## Soluciones — 4. La tabla periódica
+
+17. Tiene **7** periodos.
+
+18. En la **zona derecha** de la tabla periódica.
+
+19. Es un **metal**, porque el grupo 1 está en la zona izquierda de la tabla. Se parecerá al **sodio**, que está en la misma columna (grupo 1).
+
+20. `k` debe escribirse **K** (mayúscula, y como es de una sola letra no lleva ninguna minúscula después). `AU` debe escribirse **Au** (primera letra mayúscula, segunda minúscula). `Mg` ya está bien escrito: mayúscula la primera letra, minúscula la segunda.
+
+21. No necesariamente. Lo que hace que dos elementos se parezcan mucho es estar en el **mismo grupo** (misma columna), no en el mismo periodo. Dos elementos del mismo periodo pueden ser muy distintos entre sí —uno metal y otro no metal, por ejemplo—, mientras que dos elementos del mismo grupo comparten muchas propiedades.
+
+## Soluciones — 5. Sustancias simples y compuestos
+
+22. Tiene **2** átomos, los dos de nitrógeno.
+
+23. $\text{Ag}$: **simple** (un solo elemento, plata). $\text{NH}_3$: **compuesto** (nitrógeno e hidrógeno). $\text{He}$: **simple** (un solo elemento, helio).
+
+24. Leyendo los subíndices: $\text{C}_6$ → 6 átomos de carbono; $\text{H}_{12}$ → 12 átomos de hidrógeno; $\text{O}_6$ → 6 átomos de oxígeno. En total, 24 átomos de tres elementos distintos.
+
+25. En el $\text{CO}_2$, el carbono y el oxígeno están **unidos químicamente** formando una sustancia nueva con propiedades propias, distintas de las del carbono o el oxígeno por separado; solo se puede descomponer con una reacción química. En una mezcla de carbono y oxígeno sueltos, cada uno conserva sus propiedades originales y se pueden separar por medios físicos, sin que haya ocurrido ninguna reacción entre ellos.
+
+26. Sí, los dos son **sustancias simples**, porque lo que decide si algo es sustancia simple o compuesto es cuántos elementos distintos forman sus moléculas, y tanto el diamante como el grafito están hechos solamente de átomos de carbono, un único elemento. Que tengan propiedades físicas tan distintas no lo contradice: la clasificación en simple o compuesto se basa en la composición (qué elementos hay), no en el aspecto ni en la dureza del material.
+
+## Soluciones — Reto final
+
+27. Como el átomo es neutro, tiene **17 electrones**, tantos como protones. Al estar en la zona derecha de la tabla (los elementos con $Z$ alto en ese rango son no metales), esperaríamos que fuera un **no metal**. En la molécula $\text{Cl}_2$ solo hay átomos de un mismo elemento, así que se trata de una **sustancia simple**.
+
+28. Que protones y neutrones pesen unas 2 000 veces más que un electrón significa que casi toda la masa del átomo está concentrada en el núcleo. Esto encaja con la conclusión de Rutherford: si el núcleo concentra casi toda la masa en un espacio diminuto, el resto del átomo —donde están los electrones, mucho más ligeros— puede ser en su mayor parte espacio vacío sin que falte masa por ningún sitio.
+
+29. $\text{O}_3$: **simple** (un solo elemento, oxígeno), 3 átomos en total. $\text{MgO}$: **compuesto** (magnesio y oxígeno), 2 átomos en total. $\text{He}$: **simple** (un solo elemento), 1 átomo en total.

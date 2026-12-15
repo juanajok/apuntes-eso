@@ -1,0 +1,86 @@
+---
+title: "Solucionario — La evolución y la hominización"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/07-evolucion-hominizacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Tres teorías sobre el cambio de las especies
+
+1. **Jean-Baptiste de Lamarck**, con su teoría de la herencia de los caracteres adquiridos.
+
+2. La **mutación** (que crea alelos nuevos) y la **recombinación genética** que se produce durante la reproducción sexual (que mezcla los alelos ya existentes en combinaciones distintas).
+
+3. **Explicación lamarckista**: el sedimento pardo obligaría a cada rana, individualmente, a modificar su pigmentación a lo largo de su vida como respuesta al entorno que la rodea, y ese ajuste conseguido durante su existencia se transmitiría después a su descendencia, generación tras generación. **Explicación neodarwinista**: entre las ranas fundadoras de la charca ya convivían distintos tonos de piel, unos más verdes y otros más apagados, simple fruto de mutaciones acumuladas con anterioridad. Al enturbiarse el agua, los depredadores localizaban con más facilidad a los individuos de verde intenso; las ranas de tonos apagados escapaban a esa presión con más frecuencia, dejando proporcionalmente más descendencia, hasta que su coloración terminó por predominar en la charca.
+
+4. No pasará a su descendencia por herencia biológica. El agarre reforzado es un rasgo **adquirido**: se ha construido durante la vida del escalador a base de práctica, sin que ningún cambio se haya producido en el ADN de sus células sexuales (óvulos o espermatozoides). Como vimos en el tema 4, solo una **mutación** en esas células concretas podría transmitirse a la descendencia; el desarrollo muscular por el uso no altera ese ADN, así que sus hijos partirán del genotipo que él tenía de nacimiento, no del físico que ha logrado con el entrenamiento.
+
+5. Es un error histórico porque Lamarck ya sostenía, décadas antes que Darwin, que las especies se transforman con el paso del tiempo; lo que separa a ambos autores no es si aceptaban o no ese cambio, sino el mecanismo con el que intentaban explicarlo. Lamarck lo atribuía al uso y desuso de los órganos durante la vida de cada individuo; Darwin lo atribuyó a que la naturaleza premia, con más descendencia, a quienes ya nacían mejor dotados para su entorno; y el neodarwinismo, en el siglo XX, cerró el círculo aportando la pieza genética —mutación y recombinación— que ni Lamarck ni el propio Darwin pudieron conocer en su tiempo.
+
+6. Respuesta abierta; se valorará que el ejemplo elegido sea real y esté bien documentado. Idea orientativa con el pez ciego de cueva como ejemplo: la hipótesis lamarckista atribuiría la reducción del ojo al desuso continuado del sentido de la vista en un entorno permanentemente oscuro, transmitiéndose ese deterioro progresivo de padres a hijos como si fuera un hábito heredable. La lectura neodarwinista, en cambio, partiría de que la población de partida ya presentaba variación en el desarrollo ocular por mutaciones previas; en total oscuridad, mantener un ojo complejo no aporta ninguna ventaja de supervivencia (y puede suponer incluso un gasto metabólico innecesario), de modo que los individuos con ojos reducidos no quedaban en desventaja frente al resto, y esa variante terminó por generalizarse con las generaciones, quizá reforzada además por la deriva genética propia de poblaciones cavernícolas pequeñas.
+
+## Soluciones — 2. Los mecanismos: selección natural y deriva genética
+
+7. La **selección natural**.
+
+8. Porque en un grupo reducido, un solo suceso fortuito —quiénes fundan una colonia, a quiénes respeta por azar una catástrofe— representa una fracción enorme del total de individuos, así que su huella en las frecuencias de alelos de la siguiente generación es muy visible. En una población de millones, ese mismo suceso afecta a un porcentaje insignificante del conjunto y las frecuencias generales apenas se inmutan.
+
+9. Conviene ir descartando opciones antes de concluir. Primero, la ventaja del rasgo: el propio enunciado deja claro que un pico más grueso no aporta ningún beneficio adicional dada la comida disponible en la isla, así que la selección natural queda fuera de la ecuación. Segundo, el tamaño de quienes iniciaron la colonia: apenas cuatro individuos, y que tres de ellos tuvieran el pico grueso fue cuestión de suerte, no de mérito adaptativo; con un grupo fundador tan reducido, ese azar inicial pesa muchísimo sobre las proporciones futuras. La conclusión es que se trata de **deriva genética**, y en concreto del caso particular conocido como **efecto fundador**.
+
+10. Ganará peso la **deriva genética**. Cuando una plaga arrasa al 90 % de una población sin distinguir entre unos individuos y otros, el reducido grupo que queda en pie conserva, más por casualidad que por mérito, las combinaciones de alelos que a él le tocaron; será esa herencia fortuita, y no ninguna ventaja adaptativa, la que marque el rumbo genético de las generaciones siguientes de caracoles.
+
+11. Es un caso de **selección natural**, no de deriva genética: a diferencia de las aves de pico grueso (donde el rasgo no daba ninguna ventaja), aquí el enunciado indica expresamente que el color pardo reduce la probabilidad de ser detectado por los depredadores en el nuevo entorno oscurecido por la ceniza. La diferencia clave es que en este caso el cambio ambiental favorece de forma directa a un fenotipo concreto, mientras que en el caso de las aves el resultado se debió únicamente a quién llegó por azar a fundar la población.
+
+12. Es más probable en la **población pequeña de la charca** (40 individuos). La deriva genética depende del azar en el muestreo de gametos de una generación a otra, y ese azar pesa mucho más cuando el número de individuos es bajo: un suceso que afecte a un puñado de ellos puede desviar de forma notable la frecuencia de un alelo. En una población de millones de individuos, el mismo tipo de suceso casual queda diluido y apenas se nota en las frecuencias globales.
+
+## Soluciones — 3. Las pruebas de la evolución: leer los datos
+
+13. **Paleontológica**, **anatómica**, **biogeográfica** y **biomolecular**.
+
+14. Un órgano homólogo es una estructura que dos o más especies comparten por tener un antepasado común, aunque la usen para funciones distintas. Ejemplo distinto de los del apunte: las extremidades delanteras de un caballo (para correr), las de una foca (aletas, para nadar) y los brazos de una persona (para manipular objetos) comparten el mismo esquema óseo básico heredado de un antepasado común, aunque su función actual sea muy diferente en cada caso.
+
+15. Es una **prueba paleontológica** (una serie de fósiles ordenados cronológicamente). Muestra un cambio gradual y progresivo a lo largo del tiempo —menos ala, más pata— dentro de una misma línea evolutiva, compatible con una adaptación paulatina a un modo de vida cada vez menos volador y más terrestre o acuático de tipo caminador.
+
+16. Es una **prueba biomolecular** (tabla de porcentaje de ADN compartido). El grado de parecido genético entre dos especies actuales funciona como un reloj: a menor tiempo transcurrido desde que sus linajes se separaron de un antepasado en común, mayor coincidencia en su ADN. Aplicando esa idea a la tabla, el lobo se separó de un antepasado compartido con el perro doméstico mucho más recientemente que con el coyote, y la separación con el zorro rojo es la más antigua de las tres. El orden de parentesco evolutivo, de más cercano a más lejano, es: perro doméstico, coyote, zorro rojo.
+
+17. Es una **prueba biogeográfica**. La distribución actual de esta familia de plantas, separada por miles de kilómetros de océano, se explica porque sus antepasados vivían en un único territorio cuando ambas regiones formaban parte del mismo continente; la posterior separación de las masas continentales aisló a las poblaciones, que evolucionaron después cada una por su lado sin perder el parentesco de origen.
+
+18. El alumno confunde "compartir ADN" en general (cierto para todos los seres vivos, ya que todos usamos el mismo código genético) con el **grado** de esa coincidencia, que es lo que realmente aporta información evolutiva. Las pruebas biomoleculares no se basan en que exista parecido genético sin más, sino en su **magnitud relativa** entre distintos pares de especies: a un linaje separado hace poco tiempo le corresponde un ADN muy parecido, mientras que a un linaje separado hace mucho tiempo le corresponde un parecido menor. Por eso un 98 % de coincidencia con una especie y un 85 % con otra no son cifras arbitrarias, sino un indicio real de cuál de las dos comparte con nosotros un antepasado más próximo en el tiempo.
+
+## Soluciones — 4. La hominización: el árbol de nuestra propia especie
+
+19. ***Australopithecus afarensis***, con un cerebro todavía pequeño según la tabla del apunte.
+
+20. El yacimiento de **Atapuerca** (Burgos).
+
+21. **Paso 1. Descarta por el cerebro pequeño**: el enunciado indica un cerebro claramente mayor que el de *Australopithecus afarensis*, así que se descarta esa especie. **Paso 2. Descarta por las herramientas**: las herramientas ya son "bastante elaboradas", no las piedras talladas simples asociadas a *Homo habilis*, lo que apunta a una especie posterior. **Paso 3. Compara con la datación**: unos 1,5 millones de años encaja mejor con ***Homo erectus***, la especie de la tabla asociada a una salida de África y a un desarrollo tecnológico y craneal ya notablemente mayor que el de *Homo habilis*. Las especies posteriores (*Homo neanderthalensis*, *Homo sapiens*) son demasiado recientes para esa datación.
+
+22. De más reciente a más antigua: *Homo sapiens*, *Homo neanderthalensis*, *Homo erectus*, *Homo habilis*, *Australopithecus afarensis*. Recorridas en este orden, se observa que el tamaño del cerebro **disminuye progresivamente** a medida que se retrocede en el tiempo, siendo especialmente notable la caída entre el género *Homo* y *Australopithecus*.
+
+23. No la contradice porque, según el neodarwinismo, distintos rasgos no tienen por qué evolucionar al mismo ritmo: la bipedestación pudo resultar ventajosa (por ejemplo, para desplazarse o liberar las manos) mucho antes de que existiera ninguna presión selectiva fuerte a favor de un cerebro más grande. Un fósil así no es "un humano incompleto", sino una especie perfectamente adaptada a su propio momento evolutivo, con una combinación de rasgos que hoy nos resulta parcial solo porque la comparamos con nosotros mismos.
+
+24. Porque la teoría de la evolución predice precisamente que el cambio entre especies es **gradual**, no un salto brusco de una forma a otra. Si *Homo habilis* y *Homo erectus* son especies relacionadas por descendencia con modificación, es razonable esperar que, en algún momento de la línea temporal entre ambas, existieran poblaciones con rasgos y dataciones intermedios. Encontrar un fósil así no desmonta el árbol evolutivo: lo confirma, porque rellena exactamente el tipo de hueco que la teoría anticipa.
+
+## Soluciones — 5. La ciencia en marcha: cómo se construye este conocimiento
+
+25. Por ejemplo: **paleontólogos**, **geólogos** y **genetistas** (también serían válidas otras mencionadas en el apunte, como los especialistas en modelado 3D e informática).
+
+26. Porque revisar el árbol con cada hallazgo es exactamente lo que se espera de un método científico que funciona bien: contrasta sus conclusiones con la evidencia disponible y las ajusta cuando aparecen datos nuevos. Lo que debería generar sospecha sería lo contrario: un campo de investigación activo, con nuevos fósiles y técnicas cada año, que nunca cambiara ni un solo dato.
+
+27. Este caso muestra que un hallazgo importante puede depender de la colaboración de personas con perfiles muy distintos y necesidades muy concretas (en este caso, un equipo capaz de acceder físicamente a un espacio reducido), y no del trabajo de una sola persona con todas las capacidades. Un yacimiento de difícil acceso como este solo se puede investigar con un equipo interdisciplinar y coordinado, lo que refuerza la idea de la investigación como labor colectiva.
+
+28. Una teoría científica se revisa cuando aparecen **datos nuevos** (un fósil, una técnica de análisis, un hallazgo) que la respaldan, la matizan o la contradicen en parte, y el cambio se justifica y se somete a la crítica de otros especialistas. Una opinión que cambia sin motivo no se apoya en ninguna evidencia nueva ni se somete a ninguna comprobación: cambia por capricho, no por contraste con la realidad.
+
+29. Respuesta abierta; se valorará que la noticia sea real y esté relacionada con la evolución humana (un fósil, un análisis genético, una revisión de dataciones), y que el alumno explique con sus palabras qué aportó de nuevo respecto a lo que ya se sabía antes del hallazgo.
+
+## Reto final
+
+30. El mecanismo más probable es la **deriva genética**: una variante sin ventaja conocida que aparece con frecuencia muy alta en una población aislada, y no en otras poblaciones de la misma especie, encaja con el efecto de un suceso azaroso (por ejemplo, un efecto fundador al colonizarse el lago, o un cuello de botella posterior) más que con la selección natural. El tipo de prueba que ha permitido detectar el dato es la **prueba biomolecular** (comparación de variantes genéticas entre poblaciones). Antes de descartar del todo una ventaja no evidente, convendría pedir más datos: por ejemplo, estudios de supervivencia y reproducción de los portadores de la variante en distintas condiciones ambientales del lago, o una comparación con el tamaño histórico de la población para confirmar si hubo un cuello de botella o un efecto fundador.
+
+31. Esta discrepancia pública es coherente con cómo se construye el conocimiento científico porque muestra que las conclusiones se someten a la crítica y al contraste de todo un equipo interdisciplinar, y que no existe una única autoridad cuya palabra cierre el debate sin más. Publicar abiertamente un desacuerdo sobre la datación, en vez de ocultarlo o forzar un consenso artificial, es precisamente lo que permite que otros investigadores aporten más pruebas (nuevas técnicas de datación, más fósiles, más contexto geológico) hasta que la evidencia disponible incline la balanza hacia una conclusión mejor fundamentada. Ocultar el desacuerdo, no mostrarlo, sería lo que debilitaría la credibilidad del método.
+
+32. Respuesta abierta. Idea orientativa: una teoría científica **superada**, como el lamarckismo, es aquella que en su momento explicaba los datos disponibles pero que, al contrastarla con evidencia posterior (la genética de Mendel y el descubrimiento del ADN), resultó incompatible con cómo funciona realmente la herencia, así que la comunidad científica dejó de aceptarla como explicación general. Una teoría en **revisión constante**, como el árbol actual de la hominización, sigue siendo la mejor explicación disponible con los datos de hoy, pero se ajusta —sin ser sustituida por completo— cada vez que aparece un fósil o una técnica nueva, porque su estructura básica (que existió un proceso evolutivo gradual desde antepasados comunes) sigue sin ser contradicha por ningún hallazgo.

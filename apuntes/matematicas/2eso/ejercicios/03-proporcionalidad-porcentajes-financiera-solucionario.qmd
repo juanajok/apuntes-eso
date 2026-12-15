@@ -1,0 +1,98 @@
+---
+title: "Solucionario — Proporcionalidad, porcentajes y educación financiera"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/03-proporcionalidad-porcentajes-financiera-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Repartos proporcionales
+
+1. $1+2+6=9$, $k=900:9=100$. Partes: $100, 200, 600$ (suman 900).
+
+2. $5+7=12$, $k=480:12=40$. Partes: $200$ y $280$ (suman 480).
+
+3. $3+5=8$, $k=800:8=100$. Partes: $300$ kg y $500$ kg (suman 800).
+
+4. $12+18+20+30=80$, $k=60\,000:80=750$. Reciben $9\,000$ €, $13\,500$ €,
+   $15\,000$ € y $22\,500$ € (suman $60\,000$ €).
+
+5. $6+7+8=21$, $k=1\,050:21=50$. Pagan $300$ €, $350$ € y $400$ €
+   (suman 1 050 €).
+
+6. $4+5+9=18$, $k=936:18=52$. Reciben $208$ kg, $260$ kg y $468$ kg
+   (suman 936 kg).
+
+7. $3+4+5=12$, $k=720:12=60$. Reciben $180$ €, $240$ € y $300$ €
+   (suman 720 €).
+
+8. Los inversos de 3, 4 y 6 son $\frac{1}{3}, \frac{1}{4}, \frac{1}{6}$, que
+   reducidos a común denominador (12) son $\frac{4}{12}, \frac{3}{12},
+   \frac{2}{12}$, es decir, la proporción $4:3:2$. Sumando: $4+3+2=9$,
+   $k=900:9=100$. El finalista más rápido (3 minutos) recibe
+   $4 \cdot 100 = 400$ €, el de 4 minutos recibe $300$ €, y el más lento (6
+   minutos) recibe $200$ €.
+
+## Soluciones — 2. El porcentaje equivalente a una cadena de variaciones
+
+9. El índice es $1{,}25$.
+
+10. El índice es $0{,}88$.
+
+11. $1{,}40 \cdot 0{,}60 = 0{,}84$: el precio queda un 16 % por debajo del
+    original, aunque las dos variaciones parezcan compensarse.
+
+12. $0{,}85 \cdot 0{,}85 = 0{,}7225$: las dos rebajas juntas equivalen a un
+    único descuento del $27{,}75$ %.
+
+13. $1{,}08 \cdot 1{,}05 = 1{,}134$: el precio final ha subido un total del
+    $13{,}4$ % respecto al precio de partida.
+
+14. $1{,}06^4 \approx 1{,}2625$: el ahorro ha crecido en total un
+    $26{,}2$ %.
+
+15. $0{,}65 \cdot 1{,}35 = 0{,}8775$: el sueldo queda en el $87{,}75$ % del
+    original, así que **no** se recupera; sigue faltando un $12{,}25$ %.
+
+## Soluciones — 3. Educación financiera: interés simple y decisiones de consumo
+
+16. $I = 1\,200 \cdot 0{,}03 \cdot 5 = 180$ €.
+
+17. $I = 750 \cdot 0{,}04 \cdot 2 = 60$ €; total $= 810$ €.
+
+18. $I = 950 \cdot 0{,}025 \cdot 3 = 71{,}25$ €; capital final $=
+    1\,021{,}25$ €.
+
+19. El recargo es $450 \cdot 0{,}06 = 27$ €, así que en total se pagan
+    $450+27=477$ €. Repartido en 9 cuotas iguales: $477:9=53$ € cada mes.
+
+20. $I = 500 \cdot 0{,}03 \cdot 6 = 90$ €: al cabo de los 6 años se tienen 90 €
+    más que si el dinero se hubiera dejado guardado sin generar nada.
+
+21. El dinero crece un 4 % nominal, pero los precios suben un 2 %: al
+    descontar esa subida general de precios, el capital termina con
+    aproximadamente un 2 % más de poder adquisitivo real, así que sí gana,
+    aunque menos de lo que el 4 % sugiere a primera vista.
+
+22. Con la primera oferta: $I = 2\,000 \cdot 0{,}03 \cdot 2 = 120$ €. La
+    segunda oferta entrega 130 € fijos, que es más que los 120 € de interés
+    de la primera, así que **conviene más la segunda oferta**.
+
+## Reto final
+
+23. Con $2+3+5=10$, $k=1\,000:10=100$, las partes son $200$, $300$ y $500$;
+    la menor es $200$. Aplicando $1{,}20 \cdot 0{,}80 = 0{,}96$: la parte
+    queda en $200 \cdot 0{,}96 = 192$, un $4$ % menos que su valor inicial.
+
+24. $2\,000 \cdot 1{,}15 \cdot 0{,}85 = 2\,000 \cdot 0{,}9775 = 1\,955$ €: el
+    capital termina por debajo del valor inicial. En cambio, con interés
+    simple del 3 % durante 2 años: $I = 2\,000 \cdot 0{,}03 \cdot 2 = 120$ €,
+    así que el capital final habría sido $2\,120$ €, muy por encima de los
+    $1\,955$ € que deja la subida y bajada consecutivas del 15 %.
+
+25. Con $2+3+4=9$, $k=1\,800:9=200$, las partes son $400$, $600$ y $800$; el
+    inversor mayoritario recibe $800$ €. Su interés simple al 5 % durante 3
+    años: $I = 800 \cdot 0{,}05 \cdot 3 = 120$ €.

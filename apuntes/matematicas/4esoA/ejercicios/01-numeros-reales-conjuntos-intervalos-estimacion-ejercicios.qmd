@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Números reales: conjuntos, intervalos y estimación"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/01-numeros-reales-conjuntos-intervalos-estimacion.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/01-numeros-reales-conjuntos-intervalos-estimacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+  - codigo: "1.1"
+    texto: "Reformular problemas matemáticos de forma verbal y gráfica, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`01-numeros-reales-conjuntos-intervalos-estimacion-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Los conjuntos numéricos
+
+1. ● Indica el conjunto numérico más pequeño al que pertenece cada uno de estos números: $-20$, $\frac{9}{5}$, $\sqrt{36}$.
+2. ● Clasifica: $\sqrt{50}$, $0{,}75$, $-\frac{7}{2}$.
+3. ● Indica si $-6$ pertenece a $\mathbb{N}$, a $\mathbb{Z}$ y a $\mathbb{Q}$, señalando en cuáles sí y en cuáles no.
+4. ●● Explica por qué $\sqrt{36}$ es un número entero, pero $\sqrt{40}$ es irracional.
+5. ●● Clasifica el número $1{,}4\overline{5}$, sabiendo que todo decimal periódico admite una fracción generatriz.
+6. ●●● ¿Es cierto que todo número natural es también real? ¿Y que todo número irracional es racional? Razona ambas respuestas.
+7. ●●● Da un ejemplo de un número racional que no sea entero, y otro de un número real que no sea racional.
+
+## 2. Estimación y acotación del error
+
+1. ● Una cuerda mide entre 14 y 16 m de largo. Obtén una estimación central y acota, mediante un intervalo, dónde se sitúa su longitud real.
+2. ● Un terreno rectangular tiene un lado que mide entre 30 y 34 m, y el otro entre 12 y 16 m. Obtén una estimación de su área y acota el intervalo en el que se sitúa ese valor.
+3. ● Un rectángulo mide entre 7 y 9 cm de largo, y entre 2 y 4 cm de ancho. Obtén una estimación de su perímetro y acota el intervalo correspondiente.
+4. ●● Un grifo llena un depósito de 60 litros en un tiempo de entre 4 y 6 minutos. Estima el caudal, en litros por minuto, y da un intervalo razonable.
+5. ●● Un edificio tiene entre 24 y 28 plantas, y cada planta mide entre 3 y 3,5 m de altura. Obtén una estimación de su altura total y acota el intervalo correspondiente.
+6. ●●● Compara dos mediciones del mismo objeto: una con un margen de error de ±2 unidades y otra con un margen de ±0,2 unidades. Explica qué le ocurre a la amplitud del intervalo final cuando el margen de error inicial se reduce, e ilústralo con un ejemplo numérico propio.
+7. ●●● Un depósito cúbico tiene una arista de entre 1,9 y 2,1 m. Obtén una estimación de su volumen y acota el intervalo correspondiente (recuerda que el volumen de un cubo es el lado elevado al cubo).
+
+## 3. El número áureo
+
+1. ● Calcula el valor aproximado de $\varphi$ con tres decimales, sabiendo que $\sqrt{5}\approx2{,}2360$.
+2. ● Un rectángulo mide 24,27 cm de largo y 15 cm de ancho. Determina si su forma corresponde, aproximadamente, a un rectángulo áureo.
+3. ●● Partiendo de un ancho de 20 cm para un rectángulo áureo, obtén el largo que le correspondería, usando $\varphi\approx1{,}618$.
+4. ●● Partiendo de un largo de 40 cm para un rectángulo áureo, obtén el ancho que le correspondería, usando $\varphi\approx1{,}618$.
+5. ●●● Un rectángulo mide 30 cm de largo y 19 cm de ancho. Determina si corresponde, aproximadamente, a un rectángulo áureo, y explica en qué se diferencia numéricamente de uno que sí lo fuera.
+6. ●●● A partir de $\varphi=\dfrac{1+\sqrt{5}}{2}$, y usando $\varphi\approx1{,}618$, comprueba que se cumple la propiedad $\varphi^2=\varphi+1$, trabajando con dos decimales.
+7. ●●● Busca, fuera de los ejemplos ya vistos, un caso real (arte, arquitectura o naturaleza) en el que se haya señalado la proporción áurea, y explica en qué consistiría esa relación en ese caso.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: un campo rectangular tiene un lado que mide entre 10 y 12 m, y el otro entre 4 y 6 m. Con las estimaciones centrales de ambos lados, calcula el área estimada, y clasifica ese resultado en el conjunto numérico más pequeño posible.
+2. ●●● Une lo aprendido en los apartados 2 y 3: un rectángulo tiene un lado que mide entre 24 y 26 cm, y el otro entre 14,45 y 16,45 cm. Con las estimaciones centrales de ambos lados, comprueba si el rectángulo resultante es, aproximadamente, un rectángulo áureo.
+3. ●●● Une lo aprendido en los apartados 1 y 3: obtén, redondeado a dos cifras decimales, el valor aproximado de $\varphi$, e indica a qué conjunto numérico pertenece, justificando tu respuesta.
+4. ●●● Une lo aprendido en los tres apartados: un terreno rectangular tiene un lado que mide entre 31,36 y 33,36 m, y el otro entre 19 y 21 m. Con las estimaciones centrales de ambos lados, calcula el área estimada y clasifícala en el conjunto numérico más pequeño posible; comprueba además si esas mismas estimaciones centrales de los lados forman, aproximadamente, un rectángulo áureo.

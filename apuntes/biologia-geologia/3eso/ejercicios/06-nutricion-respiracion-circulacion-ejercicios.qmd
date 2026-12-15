@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — La nutrición II: respiración, circulación y excreción"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/06-nutricion-respiracion-circulacion.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/06-nutricion-respiracion-circulacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante modelos y diagramas, utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e información proporcionados por el docente, el razonamiento lógico, el pensamiento computacional o recursos digitales."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`06-nutricion-respiracion-circulacion-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. El aparato respiratorio
+
+1. ● Ordena estos órganos según el recorrido del aire: bronquiolos, laringe, alvéolos, tráquea.
+2. ● ¿Qué órgano del aparato respiratorio contiene las cuerdas vocales?
+3. ●● Los alvéolos pulmonares suman una superficie mucho mayor que la piel de una persona, a pesar de ocupar mucho menos volumen dentro del tórax. Explica cómo consiguen esa gran superficie en tan poco espacio.
+4. ●● Un corredor de fondo respira por la boca durante toda una carrera para tomar más aire de golpe. Explica qué función de acondicionamiento del aire —filtrado, calentamiento o humedad— está perdiendo al hacerlo.
+5. ●●● Explica con tus palabras por qué decir «he respirado hondo» describe solo la ventilación pulmonar y no la respiración celular, indicando dónde ocurre cada uno de los dos procesos.
+6. ●●● Durante una reanimación, una persona practica el boca a boca a una víctima que no respira. Explica, a partir de la composición del aire espirado, por qué esa técnica puede aportarle oxígeno útil.
+
+## 2. El aparato circulatorio
+
+7. ● De los cuatro componentes de la sangre, ¿cuál se encarga de la coagulación?
+8. ● ¿En qué cavidad del corazón entra la sangre que vuelve de los pulmones ya oxigenada?
+9. ●● Explica para qué sirven las válvulas del corazón y qué le ocurriría al bombeo de sangre si, por una anomalía de nacimiento, careciera de ellas por completo.
+10. ●● Una persona tiene el nivel de hierro muy bajo en sangre. Explica por qué eso puede provocarle cansancio y falta de aire, relacionándolo con la hemoglobina.
+11. ●●● Un análisis muestra que los glóbulos rojos de una persona no tienen núcleo, a diferencia de casi todas las demás células del cuerpo. Explica qué ventaja les proporciona esa característica.
+12. ●●● ¿Por qué las arterias necesitan paredes gruesas y elásticas mientras que las venas pueden tener paredes mucho más finas?
+
+## 3. La doble circulación
+
+13. ● **Verdadero o falso, justificando:** «La circulación menor conecta el corazón con todo el cuerpo, y la circulación mayor conecta el corazón con los pulmones».
+14. ● Indica si cada uno de estos vasos lleva sangre oxigenada o sin oxigenar: vena cava, arteria aorta.
+15. ●● Un esquema de clase pinta la arteria pulmonar de color azul, igual que el resto de las venas, en vez de rojo. Explica si ese color tiene sentido pensando en qué tipo de sangre transporta ese vaso en concreto.
+16. ●● Un compañero cree que la sangre que circula por dentro de una vena es literalmente de color azulado. Corrígele explicando de qué color es en realidad la sangre y por qué, aun sin serlo, una vena da esa impresión de tono azul cuando se observa bajo la piel.
+17. ●●● Describe el recorrido completo de una molécula de dióxido de carbono desde que sale de una célula del brazo hasta que abandona el cuerpo por los pulmones, nombrando los vasos y las cavidades del corazón por los que va pasando.
+18. ●●● Explica, apoyándote en el esquema de la doble circulación, por qué la sangre que llega al pie a través de la arteria aorta lleva oxígeno, mientras que la que sale del pie hacia el corazón por las venas ya no lo lleva.
+
+## 4. El aparato excretor
+
+19. ● ¿Qué nombre recibe cada una de las aproximadamente un millón de estructuras filtradoras que hay en cada riñón?
+20. ● Un conducto estrecho lleva la orina desde cada riñón hasta la vejiga. ¿Cómo se llama esa estructura, y qué conducto usa después la orina para salir al exterior?
+21. ●● Un alumno afirma que la orina se forma «colando» la sangre de una sola vez. Corrígele explicando las dos etapas reales de la formación de la orina.
+22. ●● Explica por qué tiene sentido, para el control fino del organismo, que el riñón filtre una cantidad de líquido muchísimo mayor de la que finalmente expulsa como orina.
+23. ●●● Un análisis de orina de un paciente diabético mal controlado muestra presencia de glucosa. Relaciona ese resultado con la fase de reabsorción que has estudiado y explica por qué, en una persona sana, no debería aparecer glucosa en la orina.
+24. ●●● Explica, con un ejemplo propio distinto del de las heces, la diferencia entre excreción y egestión.
+
+## 5. Los cuatro aparatos, un solo trabajo
+
+25. ● ¿Qué aparato se encarga de retirar de la sangre el dióxido de carbono que producen las células?
+26. ● Nombra dos aparatos que colaboran para que un nutriente absorbido en el intestino llegue finalmente a una célula muscular.
+27. ●● Una excursionista almuerza un bocadillo a media mañana y, poco después, empieza a subir una cuesta pronunciada: nota que respira más deprisa y que el corazón le late con más fuerza. Explica qué aparatos están trabajando de forma coordinada en esa situación y qué aporta cada uno.
+28. ●● Compara el papel de los alvéolos pulmonares con el de las vellosidades intestinales: explica qué problema resuelven ambos de una forma parecida.
+29. ●●● A una persona con insuficiencia renal grave se le empiezan a acumular en la sangre sustancias de desecho que en condiciones normales expulsaría por la orina. Explica por qué ese problema, aunque se origine en un solo aparato, acaba afectando al funcionamiento general de las células de todo el cuerpo.
+30. ●●● Describe, paso a paso, qué le va ocurriendo a una molécula de glucosa desde que entra por la boca hasta que una célula del talón la utiliza para obtener energía, indicando qué aparato interviene en cada tramo del recorrido.

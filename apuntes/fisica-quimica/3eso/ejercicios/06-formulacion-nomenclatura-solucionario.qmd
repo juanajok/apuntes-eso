@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Formulación y nomenclatura"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/06-formulacion-nomenclatura-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La valencia
+
+1. Na: $+1$. Ba: $+2$. Br combinado con un metal: $-1$.
+
+2. Cobalto: $+2$ y $+3$. Platino: $+2$ y $+4$.
+
+3. $3(+2) + 2(-3) = 6 - 6 = 0$. ✓
+
+4. El bario pertenece al grupo 2, por lo que tiene dos electrones de más respecto a la configuración estable del gas noble anterior; le resulta mucho más favorable perder esos dos electrones que ganar los seis que necesitaría para completar la capa, así que siempre pierde exactamente esos dos y actúa con valencia $+2$.
+
+## Soluciones — 2. Sustancias simples e iones
+
+5. $\text{Ba}^{2+}$, $\text{I}^-$, $\text{Sr}^{2+}$.
+
+6. $\text{Ba}^{2+}$: ion bario. $\text{Br}^-$: ion bromuro. $\text{Al}^{3+}$: ion aluminio.
+
+7. $\text{Sn}^{2+}$: ion estaño(II). $\text{Sn}^{4+}$: ion estaño(IV). Hace falta el paréntesis porque el estaño tiene dos valencias posibles y sin el número no se sabría de cuál se habla; el bario, en cambio, solo tiene una valencia posible, así que especificarla no añadiría ninguna información.
+
+8. Porque el bromo es uno de los siete elementos que no aparecen sueltos en la naturaleza y forman moléculas de dos átomos, mientras que el cobalto es un metal, y los metales se formulan directamente con su símbolo porque no tienen esa tendencia a agruparse en pares.
+
+## Soluciones — 3. Cómo se escribe una fórmula binaria
+
+9. Bario y oxígeno: valencias $+2$ y $-2$, se simplifica y queda $\text{BaO}$. Sodio y azufre: valencias $+1$ y $-2$, queda $\text{Na}_2\text{S}$.
+
+10. Aluminio y nitrógeno: valencias $+3$ y $-3$, se simplifica y queda $\text{AlN}$. Estaño (valencia 4) y cloro: valencias $+4$ y $-1$, queda $\text{SnCl}_4$.
+
+11. Valencias $+3$ y $-2$: se intercambian dando $\text{Co}_2\text{O}_3$; el 2 y el 3 no comparten ningún factor aparte de la unidad, así que la fórmula queda ya en su forma más reducida.
+
+12. Valencias $+4$ y $-1$: se intercambian dando $\text{PtBr}_4$. No admite ninguna simplificación porque 4 y 1 no tienen ningún divisor común mayor que 1.
+
+## Soluciones — 4. Las dos nomenclaturas de hoy
+
+13. $\text{SO}_3$: trióxido de azufre. $\text{N}_2\text{O}_3$: trióxido de dinitrógeno.
+
+14. $\text{BaO}$: óxido de bario. $\text{CoO}$: óxido de cobalto(II).
+
+15. $\text{Co}_2\text{O}_3$: sistemática, trióxido de dicobalto; Stock, óxido de cobalto(III). $\text{PtO}_2$: sistemática, dióxido de platino; Stock, óxido de platino(IV).
+
+16. El platino tiene dos valencias posibles ($+2$ y $+4$), así que hace falta el número romano para saber de cuál se trata; el bario solo tiene una valencia posible ($+2$), por lo que el número romano no aportaría ninguna información y se omite.
+
+## Soluciones — 5. Óxidos e hidruros
+
+17. $\text{Li}_2\text{O}$: óxido de litio. $\text{SrO}$: óxido de estroncio. $\text{AlH}_3$: hidruro de aluminio.
+
+18. Óxido de bario: $\text{BaO}$. Hidruro de magnesio: $\text{MgH}_2$.
+
+19. $\text{CoO}$: sistemática, óxido de cobalto; Stock, óxido de cobalto(II). $\text{Co}_2\text{O}_3$: sistemática, trióxido de dicobalto; Stock, óxido de cobalto(III).
+
+20. Pentóxido de dinitrógeno: $\text{N}_2\text{O}_5$. Ácido yodhídrico: $\text{HI}$.
+
+21. Porque, mientras permanece como gas, el $\text{HI}$ conserva sus moléculas intactas y no libera iones capaces de dar carácter ácido a la sustancia; esa liberación de iones ocurre únicamente cuando entra en contacto con el agua y se disgrega en ella, momento en el que empieza a comportarse como un ácido de verdad. Por eso el nombre «ácido yodhídrico» queda reservado para la disolución acuosa, mientras que al compuesto en su forma gaseosa se le llama yoduro de hidrógeno.
+
+## Soluciones — 6. Sales binarias
+
+22. $\text{KBr}$: bromuro de potasio. $\text{BaS}$: sulfuro de bario.
+
+23. Fluoruro de sodio: $\text{NaF}$. Yoduro de calcio: $\text{CaI}_2$.
+
+24. $\text{AlCl}_3$: sistemática, tricloruro de aluminio; Stock, cloruro de aluminio (sin número romano porque el aluminio solo tiene una valencia). $\text{CoS}$: sistemática, sulfuro de cobalto; Stock, sulfuro de cobalto(II).
+
+25. Cloruro de platino(II): $\text{PtCl}_2$. Sulfuro de cobalto(III): $\text{Co}_2\text{S}_3$.
+
+26. Valencias del estroncio ($+2$) y del nitrógeno ($-3$): se intercambian dando $\text{Sr}_3\text{N}_2$, que no se simplifica porque 3 y 2 no tienen divisor común. Por sistemática es dinitruro de triestroncio; por Stock, al tener el estroncio una sola valencia, simplemente nitruro de estroncio.
+
+## Soluciones — 7. Cómo se automatiza esto
+
+27. Respuesta abierta. Un plan razonable dedicaría unos diez minutos diarios a repasar tarjetas con la fórmula por un lado y el nombre por otro, intentando recordar la respuesta antes de mirarla; cada dos o tres días se separarían las valencias que se fallan repetidamente en un montón aparte, dedicando más tiempo a repasar ese montón pequeño que al resto, que ya se domina.
+
+28. Es probable que funcione peor porque el aprendizaje de la formulación no se consolida entendiendo o leyendo el material una sola vez, sino repitiéndolo en sesiones cortas separadas en el tiempo, ya que la memoria se refuerza precisamente durante el descanso entre una sesión y la siguiente; una única sesión larga la noche anterior no permite ese proceso de consolidación repartido, por lo que el aprendizaje resulta más frágil y se olvida con más facilidad.
+
+## Reto final
+
+29. $2(+3) + 3(-2) = 6 - 6 = 0$. ✓ A partir de las valencias $+3$ del aluminio y $-2$ del azufre, se intercambian sin el signo como subíndices: el 3 del aluminio pasa a subíndice del azufre y el 2 del azufre pasa a subíndice del aluminio, dando $\text{Al}_2\text{S}_3$; como 2 y 3 no tienen ningún divisor común, la fórmula ya queda simplificada al máximo.
+
+30. $\text{HgO}$: por sistemática, óxido de mercurio; por Stock, óxido de mercurio(II). En este caso sí hace falta el número romano porque el mercurio, igual que el cobre, tiene dos valencias posibles ($+1$ y $+2$), así que sin especificar cuál se está usando no quedaría claro si se habla de $\text{HgO}$ (mercurio con valencia 2) o de otro compuesto formado con la valencia $+1$.

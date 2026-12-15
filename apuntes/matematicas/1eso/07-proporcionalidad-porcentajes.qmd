@@ -1,0 +1,519 @@
+---
+title: "Proporcionalidad, porcentajes y consumo"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 7
+sesiones_estimadas: 14
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Razones y proporciones: comprensión y representación de relaciones
+  cuantitativas. Identificación de magnitudes directamente proporcionales.
+  Porcentajes: compresión y utilización en la resolución de problemas sencillos
+  de la vida cotidiana relativos tanto al aumento como a la disminución
+  porcentual. Situaciones de proporcionalidad directa e inversa en diferentes
+  contextos: análisis y desarrollo de métodos para la resolución de diversos
+  problemas (aumentos y disminuciones porcentuales, rebajas y subidas de
+  precios, impuestos, escalas, cambio de divisas, velocidad y tiempo, etc.).
+  Métodos para la toma de decisiones de consumo responsable atendiendo a las
+  relaciones calidad-precio y valor-precio en contextos cotidianos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar enunciados de problemas matemáticos sencillos organizando los datos dados, estableciendo las relaciones básicas y directas entre ellos y analizando las preguntas formuladas."
+    donde: "Apartado 3: antes de aplicar ninguna regla hay que decidir si las magnitudes son directa o inversamente proporcionales, o si no son proporcionales en absoluto. Eso se decide leyendo el enunciado, no calculando."
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+    donde: "Apartados 5 y 6: rebajas, IVA, escalas, divisas y precio por unidad. Cada uno es la misma herramienta aplicada a un contexto distinto."
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema sencillo usando las estrategias adecuadas."
+    donde: "Apartado 4: el índice de variación permite encadenar aumentos y descuentos, que es donde el cálculo directo se vuelve inmanejable."
+objetivos:
+  - "Reconocer si dos magnitudes son proporcionales y de qué tipo"
+  - "Resolver problemas de proporcionalidad directa e inversa"
+  - "Calcular porcentajes, aumentos y disminuciones"
+  - "Aplicar la proporcionalidad a rebajas, impuestos, escalas y divisas"
+  - "Comparar ofertas y tomar decisiones de consumo con criterio"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 07 Proporcionalidad.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "REA de matemáticas de 1º ESO sobre proporcionalidad y porcentajes"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque por situaciones de consumo. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Reconocer si dos magnitudes son proporcionales y de qué tipo"
+    actividades: "Apartado 1 (Razón y proporción), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Resolver problemas de proporcionalidad directa e inversa"
+    actividades: "Apartado 2 (Proporcionalidad directa), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular porcentajes, aumentos y disminuciones"
+    actividades: "Apartado 4 (Porcentajes), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Aplicar la proporcionalidad a rebajas, impuestos, escalas y divisas"
+    actividades: "Apartado 5 (Cuatro contextos donde se usa), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Comparar ofertas y tomar decisiones de consumo con criterio"
+    actividades: "Apartado 6 (Decidir bien: consumo responsable), ejercicios de esa sección"
+    criterio: "1.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una rebaja que no lo era tanto\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 14 |
+| **Se da por sabido** | Fracciones (tema 5); decimales y redondeo (tema 6) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Reconocer** si dos magnitudes son proporcionales y de qué tipo.
+2. **Resolver** problemas de proporcionalidad directa e inversa.
+3. **Calcular** porcentajes, aumentos y disminuciones.
+4. **Aplicar** todo esto a rebajas, impuestos, escalas y divisas.
+5. **Comparar** ofertas y decidir con criterio.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5: calcula $\frac{3}{4}$ de 200.
+2. Del tema 6: pasa $\frac{1}{4}$ a decimal.
+3. Si 1 kg de naranjas cuesta 2 €, ¿cuánto cuestan 3 kg?
+4. Si 2 personas pintan una habitación en 6 horas, ¿4 personas tardarán más o menos?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $200 : 4 = 50$ y $50 \cdot 3 = 150$.
+2. $\frac{1}{4} = 0{,}25$.
+3. $3 \cdot 2 = 6$ €. Al triplicar la cantidad, se triplica el precio.
+4. **Menos.** Y ahí está la diferencia con la pregunta anterior: hay dos
+   comportamientos distintos, y confundirlos es el error central del tema.
+:::
+
+## Una rebaja que no lo era tanto
+
+Una chaqueta cuesta 100 €. La tienda la sube un 20 % en temporada alta y, cuando
+llegan las rebajas, la baja un 20 %.
+
+Parece que vuelve a costar 100 €. Sube veinte, baja veinte.
+
+$$100 \xrightarrow{\ +20\,\%\ } 120 \xrightarrow{\ -20\,\%\ } 96$$
+
+**Cuesta 96 €.** Y no es un truco de la tienda: es que el 20 % que sube se
+calcula sobre 100 y el que baja se calcula sobre 120, que no es lo mismo. Un
+porcentaje siempre es un porcentaje **de algo**, igual que una fracción siempre
+era una fracción **de algo**.
+
+Este tema va de eso: de las tres o cuatro operaciones que más se usan fuera de
+clase, y de las trampas que tienen.
+
+## 1. Razón y proporción
+
+Una **razón** entre dos números es su cociente. Se escribe $\frac{a}{b}$ o
+$a : b$ y se lee «a es a b».
+
+*Ejemplo:* en una clase hay 12 chicas y 18 chicos. La razón entre chicas y
+chicos es
+
+$$\frac{12}{18} = \frac{2}{3}$$
+
+que se lee «2 es a 3»: por cada 2 chicas hay 3 chicos.
+
+Una **proporción** es una igualdad entre dos razones:
+
+$$\frac{a}{b} = \frac{c}{d}$$
+
+Y se cumple, como ya sabes del tema 5, cuando $a \cdot d = b \cdot c$. Esa
+multiplicación en cruz es la herramienta que resolverá casi todo el tema.
+
+::: {.callout-note title="Vocabulario"}
+- **Razón**: cociente entre dos cantidades.
+- **Proporción**: igualdad entre dos razones.
+- **Constante de proporcionalidad**: el número fijo por el que se pasa de una magnitud a la otra.
+:::
+
+### Ejercicios
+
+1. ● En un aparcamiento hay 20 coches y 5 motos. Escribe la razón y simplifícala.
+2. ● Comprueba si $\frac{4}{6}$ y $\frac{10}{15}$ forman proporción.
+3. ●● Halla el número que falta: $\frac{3}{5} = \frac{x}{20}$.
+4. ●●● Una receta lleva 2 huevos por cada 300 g de harina. Escribe la razón y di cuántos huevos hacen falta para 900 g.
+
+## 2. Proporcionalidad directa
+
+Dos magnitudes guardan **proporcionalidad directa** si, al multiplicar una de
+ellas por un número, la otra queda multiplicada por ese mismo número.
+
+| Kilos de naranjas | 1 | 2 | 3 | 5 |
+|---|---|---|---|---|
+| Precio (€) | 2 | 4 | 6 | 10 |
+
+El doble de kilos cuesta el doble; el triple, el triple. Y el cociente entre
+cada par siempre da lo mismo:
+
+$$\frac{2}{1} = \frac{4}{2} = \frac{6}{3} = \frac{10}{5} = 2$$
+
+Ese 2 es la **constante de proporcionalidad**: aquí, el precio de un kilo.
+
+### 2.1 Dos formas de resolverlo
+
+**Reducción a la unidad.** Se calcula cuánto vale una unidad y se multiplica.
+Es la que más se entiende y la que menos se olvida.
+
+**Regla de tres directa.** Se plantea la proporción y se despeja en cruz.
+
+### Ejemplo resuelto
+
+*3 kg de manzanas cuestan 7,50 €. ¿Cuánto cuestan 5 kg?*
+
+**Por reducción a la unidad:**
+
+$$7{,}50 : 3 = 2{,}50 \ \text{€/kg}
+\qquad
+5 \cdot 2{,}50 = 12{,}50 \ \text{€}$$
+
+**Por regla de tres:**
+
+$$\frac{3 \ \text{kg}}{7{,}50 \ \text{€}} = \frac{5 \ \text{kg}}{x}
+\qquad\Longrightarrow\qquad
+x = \frac{5 \cdot 7{,}50}{3} = 12{,}50 \ \text{€}$$
+
+Mismo resultado. Usa la que prefieras, pero **estima antes**: 5 kg son algo menos
+del doble de 3 kg, así que el precio tiene que rondar los 12-13 €. Encaja.
+
+### Ejercicios
+
+1. ● Completa la tabla si son directamente proporcionales: 2 → 10, 5 → ?, 8 → ?
+2. ● 4 bolígrafos cuestan 3 €. ¿Cuánto cuestan 10?
+3. ●● Un coche recorre 180 km con 12 L. ¿Cuántos litros necesita para 300 km?
+4. ●● En un mapa, 2 cm equivalen a 5 km. ¿A cuántos km equivalen 7 cm?
+5. ●●● Con 6 kg de harina se hacen 8 barras de pan. ¿Cuánta harina hace falta para 20 barras?
+
+## 3. Proporcionalidad inversa (y lo que no es proporcional)
+
+Dos magnitudes son **inversamente proporcionales** cuando al multiplicar una por
+un número, la otra queda **dividida** por ese número.
+
+| Obreros | 2 | 3 | 4 | 6 |
+|---|---|---|---|---|
+| Días que tardan | 24 | 16 | 12 | 8 |
+
+Aquí lo que se mantiene constante no es el cociente, sino el **producto**:
+
+$$2 \cdot 24 = 3 \cdot 16 = 4 \cdot 12 = 6 \cdot 8 = 48$$
+
+Ese 48 son los «días de trabajo de una persona» que cuesta la obra, y no cambia
+por mucha gente que se ponga.
+
+### Ejemplo resuelto
+
+*4 obreros tardan 12 días en una obra. ¿Cuánto tardarían 6?*
+
+El producto se conserva:
+
+$$4 \cdot 12 = 48 \qquad\Longrightarrow\qquad 6 \cdot x = 48
+\qquad\Longrightarrow\qquad x = \frac{48}{6} = 8 \ \text{días}$$
+
+Comprobación de sentido: más obreros, menos días. 8 es menos que 12. Correcto.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Suponer que **todo** es proporcional.
+
+Muchísimas relaciones cotidianas no lo son, y aplicarles una regla de tres da
+disparates:
+
+- Si un futbolista mete 2 goles en un partido, no mete 20 en diez partidos.
+- Si 1 mujer tarda 9 meses en gestar un bebé, 9 mujeres no tardan 1 mes.
+- Si tardas 20 minutos en llegar al instituto andando, ir con un amigo no tarda
+  10.
+
+**Antes de calcular hay que decidir de qué tipo es la relación**, y a veces la
+respuesta es «de ninguno». La regla de tres no piensa por ti: solo ejecuta lo
+que le pongas.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: la fase de comprobar preguntaba si la respuesta tiene sentido.
+Aplícalo aquí: si al meter más obreros te salen más días, no busques el fallo en
+la cuenta. Búscalo en haber usado la relación directa donde tocaba la inversa.
+:::
+
+### Ejercicios
+
+1. ● Completa si son inversamente proporcionales: 2 → 30, 5 → ?, 6 → ?
+2. ●● 5 grifos llenan un depósito en 12 horas. ¿Cuánto tardarían 3 grifos?
+3. ●● Un depósito de comida da para 20 días con 8 personas. ¿Para cuántos días da con 10?
+4. ●●● Clasifica en directa, inversa o ninguna: (a) kilos de patatas y precio; (b) velocidad y tiempo de un mismo trayecto; (c) edad de una persona y su altura.
+
+### Ejemplo a medias
+
+*Seis grifos llenan un depósito en 10 horas. ¿Cuánto tardarían 4 grifos?*
+
+Primero decido el tipo de relación: más grifos, `______` tiempo, así que es
+proporcionalidad `____________`.
+
+En la inversa lo que se conserva es el `______________`:
+
+$$6 \cdot 10 = \underline{\phantom{60}}
+\qquad\Longrightarrow\qquad
+4 \cdot x = \underline{\phantom{60}}
+\qquad\Longrightarrow\qquad
+x = \underline{\phantom{15}} \ \text{horas}$$
+
+Comprobación de sentido: ¿te ha salido más o menos de 10 horas? ¿Es lo que
+esperabas?
+
+## 4. Porcentajes
+
+Un **porcentaje** o **tanto por ciento** es una fracción de denominador 100:
+
+$$15\ \% = \frac{15}{100} = 0{,}15$$
+
+Ahí están juntos los dos temas anteriores: el porcentaje es una fracción (tema 5)
+y su decimal (tema 6). Por eso calcular el 15 % de algo es exactamente calcular
+**la fracción de una cantidad**:
+
+$$15\ \% \ \text{de} \ 240 = \frac{15}{100} \cdot 240 = 0{,}15 \cdot 240 = 36$$
+
+### 4.1 Aumentos y disminuciones: el índice de variación
+
+Cuando un precio sube o baja un porcentaje, se puede hacer en dos pasos
+(calcular la parte y sumarla o restarla) o en uno solo, multiplicando por el
+**índice de variación**:
+
+| | Índice | Ejemplo |
+|---|---|---|
+| **Aumento** del $p$ % | $1 + \frac{p}{100}$ | Subir un 21 % → $\cdot\, 1{,}21$ |
+| **Disminución** del $p$ % | $1 - \frac{p}{100}$ | Bajar un 30 % → $\cdot\, 0{,}70$ |
+
+El truco del índice es entender qué queda: si bajas un 30 %, **te queda el
+70 %**. Y si subes un 21 %, tienes el 100 % más un 21 %, o sea el 121 %.
+
+Su ventaja aparece cuando hay que **encadenar** variaciones: basta con
+multiplicar los índices.
+
+### Ejemplo resuelto
+
+*Una chaqueta de 100 € sube un 20 % y luego baja un 20 %. ¿Cuánto cuesta?*
+
+$$100 \cdot 1{,}20 \cdot 0{,}80 = 96 \ \text{€}$$
+
+No vuelve a 100 €, y ahora se ve por qué sin necesidad de contar la historia:
+
+$$1{,}20 \cdot 0{,}80 = 0{,}96 \neq 1$$
+
+Los dos índices no son inversos, así que no se cancelan.
+
+### Ejemplo resuelto
+
+*Un producto cuesta 80 € sin IVA. Con un IVA del 21 %, ¿cuánto se paga?*
+
+$$80 \cdot 1{,}21 = 96{,}80 \ \text{€}$$
+
+O en dos pasos, si lo prefieres: el 21 % de 80 son $0{,}21 \cdot 80 = 16{,}80$, y
+$80 + 16{,}80 = 96{,}80$ €.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar porcentajes que se aplican uno detrás de otro.
+
+Un descuento del 40 % y luego un 10 % adicional **no** es un 50 %:
+
+$$100 \cdot 0{,}60 \cdot 0{,}90 = 54 \ \text{€}$$
+
+Con un 50 % pagarías 50 €. Pagas 54, porque el segundo 10 % se calcula sobre los
+60 € que quedaban, no sobre los 100 iniciales.
+
+Los porcentajes solo se suman si se aplican **sobre la misma cantidad**.
+:::
+
+### Ejercicios
+
+1. ● Calcula el 25 % de 120.
+2. ● Calcula el 10 % de 45 y el 5 % de 45.
+3. ●● Un jersey de 40 € tiene un 15 % de descuento. ¿Cuánto se paga?
+4. ●● Un salario de 1 200 € sube un 3 %. ¿Cuál es el nuevo salario?
+5. ●●● Un abrigo baja un 25 % y después un 20 % más. ¿Qué descuento total supone? No es el 45 %.
+
+## 5. Cuatro contextos donde se usa
+
+Son los que nombra el currículo, y los cuatro son la misma matemática.
+
+### 5.1 Escalas
+
+Una escala **1 : 50 000** significa que 1 cm en el mapa son 50 000 cm en la
+realidad.
+
+*Ejemplo:* dos pueblos están a 3 cm en ese mapa.
+
+$$3 \cdot 50\,000 = 150\,000 \ \text{cm} = 1\,500 \ \text{m} = 1{,}5 \ \text{km}$$
+
+### 5.2 Cambio de divisas
+
+*Ejemplo:* si 1 € equivale a 1,08 dólares, ¿cuántos dólares son 250 €?
+
+$$250 \cdot 1{,}08 = 270 \ \text{\$}$$
+
+### 5.3 Velocidad y tiempo
+
+*Ejemplo:* un tren va a 90 km/h. ¿Cuánto recorre en 2 h y media?
+
+$$90 \cdot 2{,}5 = 225 \ \text{km}$$
+
+Ojo con las unidades: 2 h y media son **2,5 h**, no 2,30 h.
+
+### 5.4 Impuestos
+
+Ya lo has visto con el IVA: es un aumento porcentual, y el índice lo resuelve.
+
+::: {.callout-tip title="Recuerda"}
+Los cuatro contextos anteriores son **el mismo problema**: hay una constante de
+proporcionalidad —el precio del kilo, la escala, el tipo de cambio, la
+velocidad, el tipo de IVA— y multiplicar o dividir por ella.
+
+Si te aprendes cuatro reglas distintas tendrás que recordar cuatro. Si entiendes
+que es una, con la constante cambiada, te basta con leer bien el enunciado.
+:::
+
+### Ejercicios
+
+1. ● En un mapa 1 : 25 000, ¿cuántos metros son 4 cm?
+2. ●● Si 1 € = 0,86 libras, ¿cuántos euros son 172 libras?
+3. ●● Una bicicleta va a 18 km/h. ¿Cuánto tarda en recorrer 27 km?
+4. ●●● Un ordenador cuesta 450 € con IVA del 21 % ya incluido. ¿Cuánto costaba sin IVA? Piensa qué operación deshace la multiplicación por 1,21.
+
+## 6. Decidir bien: consumo responsable
+
+El currículo pide comparar **calidad-precio** y **valor-precio**. La herramienta
+matemática es sencilla: reducir todo a **la misma unidad**.
+
+### Ejemplo resuelto
+
+*Un zumo de 1,5 L cuesta 2,10 € y otro de 2 L cuesta 2,70 €. ¿Cuál sale más
+barato?*
+
+No se pueden comparar directamente porque no son la misma cantidad. Calculo el
+precio del litro en cada uno:
+
+$$2{,}10 : 1{,}5 = 1{,}40 \ \text{€/L}
+\qquad
+2{,}70 : 2 = 1{,}35 \ \text{€/L}$$
+
+Sale más barato el de 2 L, aunque su etiqueta muestre un número mayor.
+
+Este cálculo tiene nombre en las tiendas: **precio por unidad de medida**, y por
+ley suele aparecer en letra pequeña en la etiqueta. Ahora sabes de dónde sale.
+
+### 6.1 Y el precio no lo es todo
+
+«Calidad-precio» y «valor-precio» no son cantidades que se calculen. Si el zumo
+más barato caduca antes de que te lo puedas beber, o si no te lo vas a terminar,
+el más caro sale mejor. La matemática te da el dato; la decisión sigue siendo
+tuya.
+
+### Ejercicios
+
+1. ● Un paquete de 500 g de arroz cuesta 1,20 €. ¿Cuánto cuesta el kilo?
+2. ●● Compara: 6 yogures por 2,40 € frente a 4 yogures por 1,72 €.
+3. ●● Una oferta es «3 × 2» en un producto de 5 €. ¿Qué descuento porcentual supone en realidad?
+4. ●●● Una oferta es «segunda unidad al 50 %». ¿Qué descuento supone sobre el total? ¿Y si solo necesitas una unidad?
+
+## Resumen visual
+
+**Proporcionalidad**
+
+| | Se conserva | Al doble de una… | Se resuelve |
+|---|---|---|---|
+| **Directa** | El cociente | el doble de la otra | Reducción a la unidad o regla de tres |
+| **Inversa** | El producto | la mitad de la otra | $a \cdot b = \text{constante}$ |
+| **Ninguna** | — | — | No se aplica ninguna regla |
+
+**Porcentajes**
+
+$$p\ \% \ \text{de} \ N = \frac{p}{100} \cdot N$$
+
+| Subir un $p$ % | $\cdot \left(1 + \tfrac{p}{100}\right)$ | Subir 21 % → $\cdot\,1{,}21$ |
+|---|---|---|
+| Bajar un $p$ % | $\cdot \left(1 - \tfrac{p}{100}\right)$ | Bajar 30 % → $\cdot\,0{,}70$ |
+
+Y para encadenar, **se multiplican los índices**, nunca se suman los
+porcentajes:
+
+$$1{,}20 \cdot 0{,}80 = 0{,}96 \neq 1$$
+
+**Comparar ofertas**
+
+Reducir a la misma unidad: €/kg, €/L, €/unidad.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Antes de calcular, decide el tipo de relación: directa, inversa o ninguna.
+2. En la directa se conserva el cociente; en la inversa, el producto.
+3. Un porcentaje es una fracción de 100, y siempre es un porcentaje **de algo**.
+4. Los porcentajes encadenados se multiplican por su índice, no se suman.
+5. Para comparar ofertas, todo a la misma unidad.
+:::
+
+## Autoevaluación
+
+1. Escribe y simplifica la razón entre 25 y 40.
+2. Halla el término que falta: $\frac{7}{4} = \frac{35}{x}$.
+3. Clasifica en directa, inversa o ninguna: (a) litros de gasolina y precio; (b) número de pintores y horas para pintar una pared; (c) altura de una persona y su nota de matemáticas.
+4. 7 kg de peras cuestan 10,50 €. ¿Cuánto cuestan 4 kg?
+5. 3 máquinas envasan un pedido en 8 horas. ¿Cuánto tardan 4 máquinas?
+6. Calcula el 35 % de 180.
+7. **Verdadero o falso, justificando:** «Subir un precio un 50 % y luego bajarlo un 50 % lo deja igual».
+8. Una consola de 300 € tiene un 15 % de descuento. ¿Cuánto se paga?
+9. **Encuentra el error.** Un alumno resuelve: «5 obreros tardan 10 días; luego 10 obreros tardan 20 días». ¿Dónde falla?
+10. Un champú de 400 mL cuesta 3,20 € y otro de 750 mL cuesta 5,70 €. ¿Cuál conviene?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\frac{25}{40} = \frac{5}{8}$, es decir «5 es a 8».
+
+2. En cruz: $7x = 4 \cdot 35 = 140$, luego $x = 20$.
+
+3. (a) **Directa**: más litros, proporcionalmente más precio. (b) **Inversa**: más pintores, menos horas. (c) **Ninguna**: no hay relación entre esas dos magnitudes.
+
+4. Reducción a la unidad: $10{,}50 : 7 = 1{,}50$ €/kg, y $4 \cdot 1{,}50 = 6$ €.
+
+5. Es inversa: $3 \cdot 8 = 24$, luego $x = 24 : 4 = 6$ horas.
+
+6. $0{,}35 \cdot 180 = 63$.
+
+7. **Falso.** $100 \cdot 1{,}50 \cdot 0{,}50 = 75$ €. El 50 % que baja se calcula sobre 150, no sobre 100. Los índices $1{,}50$ y $0{,}50$ no son inversos.
+
+8. $300 \cdot 0{,}85 = 255$ €.
+
+9. Ha aplicado proporcionalidad **directa** a una situación **inversa**. Con más obreros la obra dura menos, no más. Lo correcto: $5 \cdot 10 = 50$, luego $50 : 10 = 5$ días.
+
+10. $3{,}20 : 0{,}4 = 8$ €/L y $5{,}70 : 0{,}75 = 7{,}60$ €/L. Sale mejor el de 750 mL. (Aunque si no lo vas a gastar, la respuesta práctica puede ser otra.)
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir directa, inversa y ninguna | | | |
+| Resolver proporcionalidad directa | | | |
+| Resolver proporcionalidad inversa | | | |
+| Calcular porcentajes | | | |
+| Aumentos y descuentos encadenados | | | |
+| Comparar ofertas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Proporciones: juego"** — PhET Interactive Simulations, Universidad de Colorado. Trabaja la constante de proporcionalidad de forma visual. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/proportion-playground>
+- **Simulación "Compras unitarias"** — PhET, Universidad de Colorado. Compara precios por unidad, que es justo el apartado 6. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/unit-rates>

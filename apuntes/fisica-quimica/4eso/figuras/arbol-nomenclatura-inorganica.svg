@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">De metales y no metales a óxidos, hidróxidos, oxoácidos y sales</title>
+  <desc id="desc">Un diagrama de flujo con dos caminos que empiezan separados y convergen al final. El camino superior parte de «metal más oxígeno», que da un óxido metálico, y con agua se convierte en un hidróxido. El camino inferior parte de «no metal más oxígeno», que da un óxido no metálico, y con agua se convierte en un oxoácido. Una flecha final conecta el oxoácido con una caja de «sal ternaria», etiquetada «más metal, menos H+», mostrando que la sal se forma cuando el oxoácido cede un hidrógeno y lo ocupa un metal procedente del primer camino.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="nom" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#52606d"/>
+  </marker>
+  <rect x="20" y="40" width="150" height="50" rx="5" class="caja"/>
+  <text x="95.0" y="61.0" class="et" text-anchor="middle">Metal + O₂</text>
+  <text x="95.0" y="80.0" class="pq" text-anchor="middle">óxido metálico</text>
+  <rect x="20" y="190" width="150" height="50" rx="5" class="caja"/>
+  <text x="95.0" y="211.0" class="et" text-anchor="middle">No metal + O₂</text>
+  <text x="95.0" y="230.0" class="pq" text-anchor="middle">óxido no metálico</text>
+  <rect x="290" y="40" width="150" height="50" rx="5" class="caja"/>
+  <text x="365.0" y="61.0" class="et" text-anchor="middle">Hidróxido</text>
+  <text x="365.0" y="80.0" class="pq" text-anchor="middle">óxido metálico + H₂O</text>
+  <rect x="290" y="190" width="150" height="50" rx="5" class="caja"/>
+  <text x="365.0" y="211.0" class="et" text-anchor="middle">Oxoácido</text>
+  <text x="365.0" y="230.0" class="pq" text-anchor="middle">óxido no metálico + H₂O</text>
+  <rect x="560" y="115" width="150" height="50" rx="5" class="caja"/>
+  <text x="635.0" y="136.0" class="et" text-anchor="middle">Sal ternaria</text>
+  <text x="635.0" y="155.0" class="pq" text-anchor="middle">oxoácido − H⁺ + metal</text>
+  <line x1="170" y1="65" x2="288" y2="65" stroke="#52606d" stroke-width="2" marker-end="url(#nom)"/>
+  <line x1="170" y1="215" x2="288" y2="215" stroke="#52606d" stroke-width="2" marker-end="url(#nom)"/>
+  <line x1="440" y1="215" x2="558" y2="150" stroke="#52606d" stroke-width="2" marker-end="url(#nom)"/>
+  <text x="500" y="175" class="pq" text-anchor="middle">+ metal, − H⁺</text>
+  <text x="20" y="285" class="pq" text-anchor="start">Dos caminos paralelos —metal y no metal— que solo se cruzan al</text>
+  <text x="20" y="303" class="pq" text-anchor="start">final, cuando el oxoácido cede un H⁺ y lo sustituye un metal.</text>
+</svg>

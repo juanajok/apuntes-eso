@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Proporcionalidad compuesta y porcentajes encadenados"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/03-proporcionalidad-compuesta-porcentajes-encadenados.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/03-proporcionalidad-compuesta-porcentajes-encadenados-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar los enunciados de problemas matemáticos con variedad de datos y preguntas encadenadas, organizando y estableciendo las relaciones entre los datos dados y aquellos que se deben obtener, categorizando y comprendiendo las diferentes preguntas formuladas y estableciendo una secuencia adecuada para la resolución completa del problema."
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`03-proporcionalidad-compuesta-porcentajes-encadenados-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Reconocer las relaciones
+
+1. ● En «10 costureras cosen un lote de camisas en 8 días», ¿las costureras son directa o inversamente proporcionales a los días?
+2. ● En «7 impresoras imprimen los folletos en 3 horas», ¿las impresoras son directa o inversamente proporcionales al tiempo?
+3. ●● Una furgoneta reparte paquetes a velocidad constante. Si aumenta la distancia a recorrer, ¿el tiempo de reparto es directa o inversamente proporcional a la distancia?
+4. ●● En «12 albañiles levantan un muro en menos días que 6 albañiles», ¿qué pasaría con el número de días si, a la vez, la jornada laboral pasara de 5 a 8 horas diarias? Indica el sentido de esa relación (directa o inversa) y razónalo.
+5. ●●● Compara estas dos relaciones: «más grifos abiertos, menos tiempo para llenar un depósito» y «más horas de riego, más agua consumida». Explica con tus palabras por qué una es inversa y la otra directa.
+
+## 2. Regla de tres compuesta
+
+6. ● 6 albañiles construyen un muro de 40 m en 5 días. ¿Cuántos días tardarán 8 albañiles en construir un muro de 60 m?
+7. ● 10 impresoras imprimen 4000 folletos en 3 horas. ¿Cuántos folletos imprimirán 6 impresoras en 5 horas?
+8. ●● 5 costureras cosen 30 camisas en 4 días trabajando 6 horas diarias. ¿Cuántos días tardarán 8 costureras en coser 72 camisas trabajando 8 horas diarias?
+9. ●●● Un grupo de 12 grifos iguales tarda 9 horas en llenar un depósito. Ahora imagina que 4 de esos grifos dejan de funcionar y que, a la vez, el nuevo depósito que hay que llenar tiene el triple de capacidad: ¿cuánto tiempo hará falta?
+10. ●●● Una cooperativa agrícola necesita 15 trabajadores para recolectar 6 hectáreas en 4 días. Si dispone de 20 trabajadores pero debe recolectar 10 hectáreas, ¿cuántos días necesitará?
+
+## 3. Cadenas de porcentajes
+
+11. ● Una bicicleta cuesta 300 € sin impuestos. Primero se le resta un 15 % en concepto de descuento, y a ese importe ya rebajado se le suma después el 21 % del IVA. ¿Cuál es el precio que se paga en caja?
+12. ● Un electrodoméstico de 250 € recibe primero el IVA del 21 % y, sobre ese importe, un descuento del 30 %. Halla el precio resultante.
+13. ●● Un artículo se paga hoy a 90,75 €, tras haberle aplicado ya un 25 % de descuento seguido del 21 % de IVA. Averigua cuánto costaba antes de esas dos variaciones.
+14. ●●● Un plan de ahorro remunera con un interés que multiplica el capital por 1,05 cada año, pero las comisiones de mantenimiento descuentan un 3 % adicional cada año sobre ese mismo capital ya revalorizado. Halla el índice anual combinado y determina si el ahorro neto crece o decrece de un año a otro.
+15. ●●● Un terreno se revaloriza un 8 % en un año, pero los gastos de gestión inmobiliaria consumen un 2 % del valor ya revalorizado. Calcula el índice combinado sobre el valor final del terreno.
+
+## 4. Comparar ofertas
+
+16. ● Compara un descuento único del 35 % con dos descuentos seguidos del 20 % y del 10 %. ¿Cuál conviene más?
+17. ● Sobre un precio se aplica primero un 15 % de rebaja y, sobre lo que queda, otro 25 % adicional. ¿A qué único porcentaje de descuento equivale encadenar los dos?
+18. ●● Una tienda anuncia «50 % de descuento» y otra «30 % + 25 % adicional». Calcula el índice de cada oferta y decide cuál es mejor.
+19. ●●● Una entidad de crédito aplica un recargo anual del 5 % de forma simple sobre lo prestado. Otra entidad recarga un 2,5 % en el primer semestre y un 2,3 % en el segundo, calculando ambos porcentajes siempre sobre el capital inicial (sin acumular). Para un préstamo de 3 000 €, ¿qué entidad resulta más cara al cabo de un año?
+20. ●●● Dos gimnasios ofrecen matrícula con descuento: el gimnasio X aplica un 45 % de descuento directo; el gimnasio Y encadena un 25 % de rebaja con otro 20 % más, calculado sobre lo que queda tras el primero. Decide cuál de los dos resulta más barato.
+
+## Reto final
+
+21. ●●● Une lo aprendido en los apartados 1 y 2: en «9 grúas descargan un barco en 6 horas», identifica si las grúas son directa o inversamente proporcionales al tiempo, y calcula cuántas horas tardarían 6 grúas en descargar un barco con el doble de mercancía.
+22. ●●● Une lo aprendido en los apartados 2 y 3: 6 operarios envasan 400 cajas en 5 horas. Si se contratan 8 operarios y el precio de la hora de cada uno sube un 10 % respecto al anterior, calcula tanto las horas que tardarán los 8 operarios en envasar 640 cajas como el índice de subida del precio por hora.
+23. ●●● Une lo aprendido en los apartados 3 y 4: calcula el índice final de una cadena de descuentos del 20 % y el 15 % aplicados sucesivamente, y compáralo con el índice de un descuento único del 32 % para decidir cuál conviene más.
+24. ●●● Une lo aprendido en los apartados 1 y 4: explica por qué, al comparar dos ofertas con descuentos encadenados, no basta con sumar los porcentajes, relacionándolo con la idea de proporcionalidad directa e inversa vista en el apartado 1.
+25. ●●● Une lo aprendido en los apartados 2 y 4: 4 embotelladoras llenan 2000 botellas en 5 horas. Una segunda planta, con 6 embotelladoras, ofrece un precio un 12 % más barato por botella. Calcula las horas que tardarían las 6 embotelladoras en llenar 3600 botellas.

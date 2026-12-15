@@ -1,0 +1,92 @@
+---
+title: "Solucionario — La energía"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/09-energia-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es la energía
+
+1. Significa que allí donde algo cambia —se mueve, se calienta, se transforma— es que hay energía actuando, aunque no se pueda ver directamente. Por ejemplo, cuando un imán atrae un clavo y lo pone en movimiento, ese cambio de velocidad del clavo es la señal de que la energía del imán ha actuado sobre él.
+
+2. En el **julio (J)**.
+
+3. $4$ kJ $= 4\,000$ J. $0{,}5$ kJ $= 500$ J. $250$ kJ $= 250\,000$ J.
+
+4. En la pared no se produce ningún cambio: no se mueve, no se deforma, así que no se le ha entregado energía útil. En la persona sí hay cambios: se cansa y su cuerpo se calienta, señal de que en ella sí ha estado actuando la energía, aunque no haya servido para mover nada.
+
+## Soluciones — 2. Los tipos de energía
+
+5. **Potencial gravitatoria**, porque está en alto y todavía no ha empezado a caer.
+
+6. **Química**, porque es un alimento capaz de liberar energía al ser digerido.
+
+7. De menor a mayor: goma sin estirar (prácticamente nula) < goma estirada un poco < goma estirada al máximo. Cuanto más deformada está, más energía potencial elástica almacena.
+
+8. El que llega a **10 m/s**, porque con la misma masa, cuanto mayor es la velocidad, mayor es la energía cinética.
+
+9. Por estar caliente tiene energía **térmica**. Si además se levanta y se sostiene en alto, tiene también energía **potencial gravitatoria**, al mismo tiempo que la térmica.
+
+## Soluciones — 3. La energía se transforma
+
+10. La transforma en energía **térmica**, que es la que tuesta el pan.
+
+11. Al dar cuerda se almacena energía **potencial elástica** en el muelle. Al soltarse, esa energía se convierte en **cinética** en los engranajes, y cuando suena la alarma, parte de esa energía cinética se transforma en **sonora**.
+
+$$\text{elástica} \rightarrow \text{cinética} \rightarrow \text{sonora}$$
+
+12. La energía **luminosa** del sol llega al captador y se transforma en **térmica**, que calienta el agua que después sale por el grifo.
+
+$$\text{luminosa} \rightarrow \text{térmica}$$
+
+13. Al estirar la goma con la piedra dentro se almacena energía **potencial elástica**. Al soltar, esa energía se transforma en **cinética**, que es la que lleva la piedra volando por el aire.
+
+$$\text{potencial elástica} \rightarrow \text{cinética}$$
+
+14. La energía **eléctrica** del motor se transforma en **cinética** para subir a los pasajeros, y mientras suben esa energía se va convirtiendo en **potencial gravitatoria**. La energía almacenada es máxima en el punto más alto de la noria, justo antes de empezar a bajar, momento en el que la potencial gravitatoria se convierte de nuevo en cinética.
+
+## Soluciones — 4. Ni se crea ni se destruye
+
+15. La energía no se crea ni se destruye nunca: únicamente cambia de una forma a otra, y la cantidad total que hay al final de cualquier proceso es la misma que había al principio.
+
+16. Se han degradado $4\,000 - 3\,200 = 800$ J. Esa energía habrá aparecido sobre todo en forma de **calor**, generado por el rozamiento del motor y por el calentamiento de los cables al pasar la corriente.
+
+17. Porque al funcionar, una parte de la energía eléctrica que recibe la batidora no se transforma en movimiento útil de las cuchillas, sino que se **degrada en forma de calor** dentro del propio motor, y ese calor se acumula y se nota al tacto.
+
+18. La energía cinética no desaparece: se **transforma**, sobre todo en **calor**, debido al rozamiento entre las pastillas del freno y el disco (y algo de sonido, si el frenazo chirría). Por eso el disco de freno se nota caliente después de frenar fuerte.
+
+19. Porque, aunque la energía total del universo se conserve, en cada uso la energía útil que las personas consumen se **degrada** en calor disperso que ya no sirve para nada práctico. Las centrales no crean energía de la nada: transforman otra energía (química, del viento, del agua...) en eléctrica, para reponer justamente la que se va degradando cada vez que usamos un aparato.
+
+## Soluciones — 5. Potencia y factura: el kilovatio hora
+
+20. La potencia representa cuánta energía transforma un aparato en cada segundo. Su unidad en el Sistema Internacional es el **vatio (W)**.
+
+21. $3\,000$ W $= 3$ kW. $250$ W $= 0{,}25$ kW. $75$ W $= 0{,}075$ kW.
+
+22. $1\,800$ W $= 1{,}8$ kW. Los 10 minutos son $10/60 = 1/6$ de hora. Entonces $E = 1{,}8 \cdot (1/6) = 0{,}3$ kWh.
+
+23. $200$ W $= 0{,}2$ kW. En 5 horas: $E = 0{,}2 \cdot 5 = 1$ kWh. Coste: $1 \cdot 0{,}18 = 0{,}18$ €.
+
+24. Con incandescentes: $6 \cdot 60 = 360$ W $= 0{,}36$ kW; en 3 h consumen $0{,}36 \cdot 3 = 1{,}08$ kWh al día. Con LED: $6 \cdot 9 = 54$ W $= 0{,}054$ kW; en 3 h consumen $0{,}054 \cdot 3 = 0{,}162$ kWh al día. El ahorro diario es $1{,}08 - 0{,}162 = 0{,}918$ kWh. En un mes de 30 días: $0{,}918 \cdot 30 = 27{,}54$ kWh, que a $0{,}20$ €/kWh suponen $27{,}54 \cdot 0{,}20 = 5{,}508$ €, unos 5,51 € al mes.
+
+## Soluciones — 6. De dónde sale la energía
+
+25. **Renovables**: geotérmica y biomasa. **No renovables**: gas natural y uranio.
+
+26. Porque, igual que el petróleo y el gas natural, el carbón procede de restos de seres vivos enterrados hace millones de años y transformados muy lentamente. Como tardó tantísimo tiempo en formarse y se está consumiendo mucho más rápido de lo que se repone, se agota a escala humana y por eso se clasifica como no renovable.
+
+27. La central hidroeléctrica con embalse puede producir electricidad **cuando se necesite**, abriendo o cerrando el paso del agua a voluntad, incluso de noche o sin viento. Una instalación solar solo genera mientras hay luz del sol, así que su producción depende de la hora del día y de si está nublado.
+
+28. Usar menos el coche particular reduce el consumo de gasolina o diésel, que son combustibles fósiles no renovables y limitados. Al depender menos de ellos, se reduce tanto su agotamiento como las emisiones asociadas a quemarlos, así que una medida de tráfico local acaba teniendo un efecto directo sobre el uso de fuentes de energía no renovables.
+
+## Soluciones — Reto final
+
+29. El calentador solar usa energía **luminosa** procedente del Sol, una fuente **renovable**; la resistencia eléctrica usa la energía **eléctrica** de la red, que en España procede de una mezcla de fuentes, algunas renovables y otras no. A largo plazo, el calentador solar resulta más ventajoso porque aprovecha una fuente que no se agota y no depende de quemar combustibles fósiles.
+
+30. El molino tradicional transforma la energía **cinética** del viento directamente en **cinética** de las aspas, que mueve las piedras de moler mediante engranajes: cinética → cinética (mecánica). El aerogenerador moderno transforma esa misma energía cinética del viento en **cinética** de las aspas y después, mediante un generador, en energía **eléctrica**. La diferencia está en la última transformación: el molino se queda en movimiento mecánico útil, mientras que el aerogenerador produce electricidad que puede transportarse y usarse en cualquier otro sitio.
+
+31. $150$ W $= 0{,}15$ kW. Al día: $E = 0{,}15 \cdot 8 = 1{,}2$ kWh. Al mes (30 días): $1{,}2 \cdot 30 = 36$ kWh, que a $0{,}16$ €/kWh cuestan $36 \cdot 0{,}16 = 5{,}76$ €. El frigorífico desprende calor por detrás porque, para sacar energía térmica del interior y enfriarlo, su motor transforma energía eléctrica en un proceso que **degrada** una parte en forma de calor, y ese calor sobrante se expulsa precisamente por la parte trasera del aparato.

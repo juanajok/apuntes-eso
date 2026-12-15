@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Un triángulo cualquiera: lados y ángulos opuestos</title>
+  <desc id="desc">Un triángulo escaleno, sin ningún ángulo recto, con sus tres vértices marcados A, B y C. El lado que une B con C, opuesto al vértice A, está etiquetado con la letra minúscula a. El lado que une A con C, opuesto al vértice B, está etiquetado con la letra minúscula b. El lado que une A con B, opuesto al vértice C, está etiquetado con la letra minúscula c. En cada vértice se ha dibujado un pequeño arco que señala el ángulo interior, rotulado con la letra del vértice y un acento circunflejo: Â, B̂ y Ĉ. Esta es la disposición estándar sobre la que se aplican el teorema del seno y el teorema del coseno: cada lado minúsculo es siempre el opuesto al ángulo de su misma letra en mayúscula.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="320" y="28" class="tt" text-anchor="middle">Triángulo cualquiera: lados y ángulos opuestos</text>
+  <polygon points="150,320 480,320 340,90" fill="#ffffff" stroke="#1f2933" stroke-width="2.4"/>
+  <!-- arcos de angulo -->
+  <path d="M175,320 Q172.6,309.35 165.9,300.7" fill="none" stroke="#c0563a" stroke-width="2"/>
+  <path d="M455,320 Q458.2,307.75 467,298.65" fill="none" stroke="#3d7ea6" stroke-width="2"/>
+  <path d="M324.1,109.3 Q338.2,114.95 353,111.35" fill="none" stroke="#c99a2e" stroke-width="2"/>
+  <!-- etiquetas de angulo -->
+  <text x="188" y="298" class="et" text-anchor="middle" fill="#c0563a">Â</text>
+  <text x="440" y="298" class="et" text-anchor="middle" fill="#3d7ea6">B̂</text>
+  <text x="338" y="138" class="et" text-anchor="middle" fill="#c99a2e">Ĉ</text>
+  <!-- vertices -->
+  <circle cx="150" cy="320" r="4.5" fill="#1f2933"/>
+  <circle cx="480" cy="320" r="4.5" fill="#1f2933"/>
+  <circle cx="340" cy="90" r="4.5" fill="#1f2933"/>
+  <text x="128" y="338" class="tt" text-anchor="middle">A</text>
+  <text x="502" y="338" class="tt" text-anchor="middle">B</text>
+  <text x="340" y="72" class="tt" text-anchor="middle">C</text>
+  <!-- etiquetas de lado -->
+  <text x="432" y="212" class="et" text-anchor="middle" fill="#1f2933">a</text>
+  <text x="220" y="212" class="et" text-anchor="middle" fill="#1f2933">b</text>
+  <text x="315" y="345" class="et" text-anchor="middle" fill="#1f2933">c</text>
+  <text x="320" y="380" class="pq" text-anchor="middle">El lado a es opuesto al ángulo A; el lado b, al ángulo B; el lado c, al ángulo C.</text>
+</svg>

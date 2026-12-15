@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Región solución de un sistema de inecuaciones con dos variables</title>
+  <desc id="desc">Un plano cartesiano con cuadrícula muestra el sistema formado por las inecuaciones x más y menor o igual que seis, x mayor o igual que cero, e y mayor o igual que cero. La recta frontera x más y igual a seis, en color teja, pasa por los puntos (seis, cero) y (cero, seis). El eje vertical, resaltado en azul entre el cero y el seis, es la frontera de x mayor o igual que cero. El eje horizontal, resaltado en dorado entre el cero y el seis, es la frontera de y mayor o igual que cero. La región donde se cumplen las tres condiciones a la vez —la intersección de los tres semiplanos— es el triángulo de vértices (cero, cero), (seis, cero) y (cero, seis), sombreado en azul claro, incluidos sus tres lados.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejeflecha3" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="320" y="26" class="tt" text-anchor="middle">Sistema x + y ≤ 6,  x ≥ 0,  y ≥ 0</text>
+  <!-- cuadricula -->
+  <g stroke="#e4e7eb" stroke-width="1">
+    <line x1="126" y1="25" x2="126" y2="380"/>
+    <line x1="164" y1="25" x2="164" y2="380"/>
+    <line x1="202" y1="25" x2="202" y2="380"/>
+    <line x1="240" y1="25" x2="240" y2="380"/>
+    <line x1="278" y1="25" x2="278" y2="380"/>
+    <line x1="316" y1="25" x2="316" y2="380"/>
+    <line x1="354" y1="25" x2="354" y2="380"/>
+    <line x1="392" y1="25" x2="392" y2="380"/>
+    <line x1="50" y1="304" x2="403" y2="304"/>
+    <line x1="50" y1="266" x2="403" y2="266"/>
+    <line x1="50" y1="228" x2="403" y2="228"/>
+    <line x1="50" y1="190" x2="403" y2="190"/>
+    <line x1="50" y1="152" x2="403" y2="152"/>
+    <line x1="50" y1="114" x2="403" y2="114"/>
+    <line x1="50" y1="76" x2="403" y2="76"/>
+    <line x1="50" y1="38" x2="403" y2="38"/>
+  </g>
+  <!-- region solucion -->
+  <path d="M 88 342 L 316 342 L 88 114 Z" fill="#3d7ea6" fill-opacity="0.28"/>
+  <!-- ejes -->
+  <line x1="50" y1="342" x2="410" y2="342" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejeflecha3)"/>
+  <line x1="88" y1="380" x2="88" y2="20" stroke="#1f2933" stroke-width="1.8" marker-end="url(#ejeflecha3)"/>
+  <text x="418" y="347" class="et" text-anchor="start">X</text>
+  <text x="88" y="12" class="et" text-anchor="middle">Y</text>
+  <text x="79" y="358" class="num" text-anchor="end">O</text>
+  <!-- fronteras resaltadas de x>=0 e y>=0 -->
+  <line x1="88" y1="342" x2="88" y2="114" stroke="#3d7ea6" stroke-width="4"/>
+  <line x1="88" y1="342" x2="316" y2="342" stroke="#c99a2e" stroke-width="4"/>
+  <!-- recta frontera x+y=6 -->
+  <line x1="316" y1="342" x2="88" y2="114" stroke="#c0563a" stroke-width="2.8"/>
+  <text x="235" y="212" class="pq" text-anchor="middle" fill="#c0563a">x + y = 6</text>
+  <text x="60" y="230" class="pq" text-anchor="end" fill="#3d7ea6">x ≥ 0</text>
+  <text x="200" y="360" class="pq" text-anchor="middle" fill="#c99a2e">y ≥ 0</text>
+  <!-- vertices -->
+  <circle cx="88" cy="342" r="5" fill="#1f2933"/>
+  <text x="78" y="360" class="num" text-anchor="end">(0, 0)</text>
+  <circle cx="316" cy="342" r="5" fill="#1f2933"/>
+  <text x="316" y="360" class="num" text-anchor="middle">(6, 0)</text>
+  <circle cx="88" cy="114" r="5" fill="#1f2933"/>
+  <text x="70" y="110" class="num" text-anchor="end">(0, 6)</text>
+  <text x="320" y="400" class="pq" text-anchor="middle">Región sombreada: intersección de los tres semiplanos (incluidos los bordes).</text>
+</svg>

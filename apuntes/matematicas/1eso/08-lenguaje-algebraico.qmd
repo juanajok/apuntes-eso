@@ -1,0 +1,480 @@
+---
+title: "El lenguaje algebraico"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 8
+sesiones_estimadas: 12
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Patrones, pautas y regularidades: observación y determinación de la regla de
+  formación en casos sencillos. Modelización de situaciones sencillas de la vida
+  cotidiana usando representaciones matemáticas y el lenguaje algebraico.
+  Comprensión de la importancia del lenguaje algebraico para generalizar
+  propiedades y simbolizar relaciones. Variable: comprensión del concepto en sus
+  diferentes naturalezas. Comprensión e iniciación al lenguaje algebraico;
+  obtención de valores numéricos en expresiones algebraicas sencillas para
+  diferentes valores de sus parámetros.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 1: los patrones de cerillas y de mesas. El alumnado propone una regla a partir de los primeros casos y la comprueba con uno que no ha visto, que es el ciclo completo de conjeturar y validar."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 3: traducir un enunciado a una expresión con letras es exactamente construir una representación matemática de la situación."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartados 2 y 3: los convenios de escritura (por qué se escribe 3x y no 3·x) y las actividades de traducir en los dos sentidos, del castellano al álgebra y del álgebra al castellano."
+objetivos:
+  - "Descubrir la regla de formación de un patrón y expresarla con letras"
+  - "Distinguir qué representa una letra en cada contexto"
+  - "Traducir enunciados al lenguaje algebraico y al revés"
+  - "Calcular el valor numérico de una expresión"
+  - "Reducir términos semejantes y operar con expresiones sencillas"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 08 Algebra.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de iniciación al álgebra de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introduce la variable a partir de patrones. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Descubrir la regla de formación de un patrón y expresarla con letras"
+    actividades: "Apartado 1 (Patrones y regla de formación), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Distinguir qué representa una letra en cada contexto"
+    actividades: "Apartado 2 (La variable: qué es esa letra), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Traducir enunciados al lenguaje algebraico y al revés"
+    actividades: "Apartado 3 (Traducir al lenguaje algebraico), ejercicios de esa sección"
+    criterio: "7.1, 8.1"
+  - objetivo: "Calcular el valor numérico de una expresión"
+    actividades: "Apartado 4 (Expresiones algebraicas y valor numérico), ejercicios de esa sección"
+    criterio: "8.1" # inferido, no citado en `donde`
+  - objetivo: "Reducir términos semejantes y operar con expresiones sencillas"
+    actividades: "Apartado 5 (Términos semejantes), ejercicios de esa sección"
+    criterio: "8.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Cerillas que no piensas contar\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 12 |
+| **Se da por sabido** | Jerarquía de operaciones (tema 1); potencias (tema 3); enteros (tema 4) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Descubrir** la regla de un patrón y escribirla con letras.
+2. **Distinguir** qué representa una letra en cada caso.
+3. **Traducir** enunciados al lenguaje algebraico y al revés.
+4. **Calcular** el valor numérico de una expresión.
+5. **Reducir** términos semejantes y operar con expresiones sencillas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 1: calcula $3 \cdot 4 + 5$ y $3 \cdot (4 + 5)$. ¿Por qué no dan lo mismo?
+2. Del tema 3: ¿qué significa $5^2$?
+3. Del tema 4: calcula $-3 \cdot (-2)$.
+4. Si un bolígrafo cuesta 2 € y compro varios, ¿cómo calculo el total?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $3 \cdot 4 + 5 = 17$ y $3 \cdot (4+5) = 27$. El paréntesis obliga a sumar
+   primero: cambia el orden de las operaciones y por tanto el resultado.
+2. $5^2 = 5 \cdot 5 = 25$. **No** es $5 \cdot 2$.
+3. $-3 \cdot (-2) = 6$.
+4. Multiplicando 2 por el número de bolígrafos. Y como no sabes cuántos son,
+   acabas de escribir tu primera expresión algebraica sin darte cuenta.
+:::
+
+## Cerillas que no piensas contar
+
+Con cerillas se pueden construir cuadrados pegados en fila:
+
+```
+  1 cuadrado        2 cuadrados        3 cuadrados
+
+   ┌─┐               ┌─┬─┐              ┌─┬─┬─┐
+   └─┘               └─┴─┘              └─┴─┴─┘
+
+  4 cerillas        7 cerillas         10 cerillas
+```
+
+¿Y para **100 cuadrados**?
+
+Se pueden dibujar y contar, con paciencia. O se puede mirar cómo crece la figura:
+el primer cuadrado gasta 4 cerillas y **cada cuadrado nuevo añade 3**, porque
+comparte un lado con el anterior. Entonces para $n$ cuadrados:
+
+$$3n + 1$$
+
+Comprueba: para $n=3$ da $3 \cdot 3 + 1 = 10$, que es lo que habíamos contado. Y
+para 100 cuadrados, 301 cerillas, sin dibujar ni una.
+
+![Cada cuadrado nuevo comparte un lado con el anterior, y por eso solo añade tres.](figuras/patron-cerillas.svg){#fig-cerillas fig-alt="Tres construcciones hechas con cerillas, cada una con un cuadrado más que la anterior. La primera es un cuadrado suelto y necesita cuatro cerillas. La segunda son dos cuadrados pegados que comparten un lado, y necesita siete. La tercera son tres cuadrados en fila y necesita diez. Al pegarse, cada cuadrado nuevo aprovecha el lado vertical del anterior y solo añade tres cerillas: la de arriba, la de abajo y la de la derecha. Por eso el total para n cuadrados es tres por n más uno."}
+
+**Eso es el álgebra**: no una asignatura nueva llena de letras, sino la forma de
+decir de una vez lo que valdría para todos los casos.
+
+## 1. Patrones y regla de formación
+
+Encontrar la regla de un patrón se hace casi siempre igual:
+
+1. **Cuenta** los primeros casos y ponlos en una tabla.
+2. **Mira la diferencia** entre uno y el siguiente: eso te da lo que multiplica.
+3. **Ajusta** el término independiente probando con el primer caso.
+4. **Comprueba** con un caso que no hayas usado para construirla.
+
+El paso 4 no es un adorno: una regla que solo funciona con los casos que usaste
+para inventarla no vale de nada.
+
+### Ejemplo resuelto
+
+*En un restaurante ponen mesas cuadradas en fila. En una mesa suelta se sientan
+4 personas; al juntar dos, caben 6; al juntar tres, 8. ¿Cuántas caben en $n$
+mesas?*
+
+| Mesas | 1 | 2 | 3 |
+|---|---|---|---|
+| Personas | 4 | 6 | 8 |
+
+**Diferencia**: cada mesa nueva añade 2 personas (gana dos lados y pierde uno de
+cada lado pegado). Así que la regla lleva $2n$.
+
+**Ajuste**: para $n=1$, $2 \cdot 1 = 2$, pero caben 4. Faltan 2:
+
+$$2n + 2$$
+
+**Comprobación** con un caso nuevo: para $n=5$ predice $2 \cdot 5 + 2 = 12$
+personas. Dibujando cinco mesas se cuentan 12. La regla funciona.
+
+::: {.callout-note title="Vocabulario"}
+- **Patrón**: sucesión que sigue una regla.
+- **Regla de formación**: la expresión que da cualquier término a partir de su posición.
+- **Generalizar**: pasar de unos pocos casos a la regla que vale para todos.
+:::
+
+### Ejercicios
+
+1. ● Continúa y describe con palabras: 3, 6, 9, 12, …
+2. ● Continúa y describe con palabras: 1, 4, 9, 16, …
+3. ●● Escribe la regla de formación de: 5, 7, 9, 11, …
+4. ●● Escribe la regla de formación de: 2, 5, 8, 11, …
+5. ●●● Con cerillas se hacen triángulos pegados en fila: 3, 5, 7, … Halla la regla y comprueba con el cuarto caso.
+
+## 2. La variable: qué es esa letra
+
+Una **letra** representa un número que puede cambiar o que no conocemos. Según
+el contexto hace tres papeles distintos, y conviene distinguirlos:
+
+| Papel | Qué significa la letra | Ejemplo |
+|---|---|---|
+| **Generalización** | Cualquier número, todos a la vez | $a + b = b + a$ |
+| **Variable** | Un número que varía | $3n+1$ cerillas para $n$ cuadrados |
+| **Incógnita** | Un número concreto que hay que averiguar | $x + 5 = 12$ |
+
+El tercero es el del tema siguiente. Los dos primeros son los de este.
+
+### 2.1 Los convenios de escritura
+
+El álgebra tiene reglas de escritura que hay que conocer, porque si no se leen
+mal las expresiones:
+
+| Se escribe | Significa | No significa |
+|---|---|---|
+| $3x$ | $3 \cdot x$ | El número 3 seguido de x |
+| $xy$ | $x \cdot y$ | Nada de dos cifras |
+| $x^2$ | $x \cdot x$ | $2 \cdot x$ |
+| $\dfrac{x}{2}$ | $x : 2$ | — |
+| $x$ | $1 \cdot x$ | — |
+
+El signo de multiplicar se omite **solo entre letras o entre número y letra**.
+Entre dos números no se puede: $3 \cdot 4$ no se escribe $34$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir $x^2$ con $2x$, o $a+a$ con $a^2$.
+
+Compruébalo dando un valor. Con $x=5$:
+
+$$x^2 = 5 \cdot 5 = 25 \qquad\text{pero}\qquad 2x = 2 \cdot 5 = 10$$
+
+Y con $a=3$:
+
+$$a + a = 6 \qquad\text{pero}\qquad a^2 = 9$$
+
+Cuando dudes de una igualdad con letras, **prueba con un número**. Si falla para
+uno solo, la igualdad es falsa. Es la comprobación más barata que existe.
+:::
+
+### Ejercicios
+
+1. ● Escribe correctamente: «cinco por a», «b por c», «a al cuadrado».
+2. ● ¿Son iguales $x^2$ y $2x$? Comprueba con $x = 3$ y con $x = 2$.
+3. ●● ¿Qué papel hace la letra en cada caso: generalización, variable o incógnita? (a) $a \cdot 0 = 0$; (b) $2n+2$ personas en $n$ mesas; (c) $x - 3 = 10$.
+4. ●●● $x = 2$ hace que $x^2 = 2x$ sea cierta. ¿Significa eso que son la misma expresión? Explícalo.
+
+## 3. Traducir al lenguaje algebraico
+
+Esta es la habilidad que más se usa, y la que decide si sabrás plantear los
+problemas del tema 9.
+
+| En castellano | En álgebra |
+|---|---|
+| Un número cualquiera | $x$ |
+| Su doble | $2x$ |
+| Su mitad | $\dfrac{x}{2}$ |
+| Su cuadrado | $x^2$ |
+| Su siguiente | $x + 1$ |
+| Su anterior | $x - 1$ |
+| Aumentado en 5 | $x + 5$ |
+| Disminuido en 3 | $x - 3$ |
+| El doble, más 3 | $2x + 3$ |
+| El doble de (ese número más 3) | $2(x+3)$ |
+
+Las dos últimas filas son distintas, y el paréntesis es lo único que las
+distingue. Comprueba con $x=10$: la primera da 23 y la segunda 26.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar el paréntesis cuando la operación afecta a todo.
+
+«El triple de la suma de un número y 4» es
+
+$$3(x+4) \qquad\text{y no}\qquad 3x + 4$$
+
+Con $x = 2$: la primera da $3 \cdot 6 = 18$ y la segunda $6+4=10$. Nada que ver.
+
+Truco de lectura: si el enunciado dice **«de la suma»**, **«de la diferencia»**
+o **«del resultado de»**, hay paréntesis.
+:::
+
+### 3.1 Y en el otro sentido
+
+Saber leer una expresión en voz alta es tan importante como escribirla. La
+expresión $\frac{x}{2} - 1$ se lee «la mitad de un número, menos uno».
+
+### Ejercicios
+
+1. ● Traduce: «el triple de un número».
+2. ● Traduce: «un número menos su mitad».
+3. ●● Traduce: «el doble de la suma de un número y 7».
+4. ●● Traduce a palabras: $5x - 2$ y $5(x-2)$.
+5. ●●● Un rectángulo tiene base $x$ y altura 3 cm más que la base. Escribe su perímetro y su área.
+
+## 4. Expresiones algebraicas y valor numérico
+
+Una **expresión algebraica** combina números, letras y operaciones. Sus partes:
+
+$$\underbrace{-3}_{\text{coeficiente}} \ \underbrace{x^2}_{\text{parte literal}}
+\qquad \text{este conjunto es un } \textbf{término}$$
+
+Y el **valor numérico** es lo que sale al sustituir las letras por números.
+
+### Ejemplo resuelto
+
+*Calcula el valor numérico de $2x^2 - 3x + 5$ para $x = 2$ y para $x = -1$.*
+
+**Para $x = 2$:**
+
+$$2 \cdot 2^2 - 3 \cdot 2 + 5 = 2 \cdot 4 - 6 + 5 = 8 - 6 + 5 = 7$$
+
+**Para $x = -1$:**
+
+$$2 \cdot (-1)^2 - 3 \cdot (-1) + 5 = 2 \cdot 1 + 3 + 5 = 10$$
+
+Fíjate en dos cosas del segundo caso, las dos del tema 4: $(-1)^2 = 1$ porque el
+exponente es par, y $-3 \cdot (-1) = +3$ por la regla de los signos.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 4: sustituye $x = -2$ en $x^2$ y en $-x^2$. Los resultados son
+distintos. Explica por qué usando lo que sabes sobre dónde actúa el signo menos.
+:::
+
+### Ejercicios
+
+1. ● Halla el valor numérico de $3x + 1$ para $x = 4$.
+2. ● Halla el valor numérico de $x^2 - 5$ para $x = 3$.
+3. ●● Halla el valor numérico de $2x - 7$ para $x = -3$.
+4. ●● Halla el valor numérico de $x^2 + 2x$ para $x = -4$.
+5. ●●● La expresión de las cerillas era $3n+1$. ¿Cuántas cerillas hacen falta para 47 cuadrados? ¿Y cuántos cuadrados salen con 100 cerillas?
+
+### Ejemplo a medias
+
+*Halla el valor numérico de $3x^2 - 2x + 1$ para $x = -2$.*
+
+$$3 \cdot (\underline{\phantom{-2}})^2 - 2 \cdot (\underline{\phantom{-2}}) + 1$$
+
+Cuidado con los dos signos. El cuadrado de un número negativo es
+`____________`, y menos por menos da `____________`:
+
+$$3 \cdot \underline{\phantom{4}} + \underline{\phantom{4}} + 1
+= \underline{\phantom{17}}$$
+
+## 5. Términos semejantes
+
+Dos términos son **semejantes** si tienen **exactamente la misma parte
+literal**. Solo esos se pueden sumar o restar entre sí.
+
+$$5x \ \text{y} \ 3x \ \text{son semejantes} \qquad
+5x \ \text{y} \ 3y \ \text{no} \qquad
+5x \ \text{y} \ 3x^2 \ \text{tampoco}$$
+
+Para reducir se suman los coeficientes y **la parte literal no se toca**:
+
+$$5x + 3x = 8x$$
+
+Es la misma idea que las fracciones del tema 5: cinco equis más tres equis son
+ocho equis, igual que cinco séptimos más tres séptimos eran ocho séptimos. Los
+nombres no se suman.
+
+### Ejemplo resuelto
+
+*Reduce $5x + 3y - 2x + y$.*
+
+Agrupo los semejantes:
+
+$$(5x - 2x) + (3y + y) = 3x + 4y$$
+
+Y ahí se queda: $3x$ y $4y$ no son semejantes, así que no se pueden juntar más.
+Una expresión reducida no tiene por qué acabar en un solo término.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar términos que no son semejantes:
+
+$$3x + 2y \neq 5xy \qquad\qquad x + x^2 \neq x^3$$
+
+Comprueba el primero con $x=1$, $y=1$: la izquierda vale 5 y la derecha también.
+¡Coincide! Prueba ahora con $x=2$, $y=3$: la izquierda vale 12 y la derecha 30.
+
+Ahí está la lección: **un solo caso no demuestra nada, pero un solo
+contraejemplo lo tumba todo.**
+:::
+
+### 5.1 Quitar paréntesis
+
+- Si delante hay un $+$ o nada, el paréntesis se quita tal cual: $3x + (2x - 1) = 5x - 1$.
+- Si delante hay un $-$, **todos los signos de dentro cambian**: $3x - (2x - 1) = 3x - 2x + 1 = x + 1$.
+- Si delante hay un número, multiplica a **todo** lo de dentro: $3(x+2) = 3x + 6$.
+
+### Ejemplo resuelto
+
+*Reduce $2(3x - 1) + 4x$.*
+
+$$2(3x-1) + 4x = 6x - 2 + 4x = 10x - 2$$
+
+Comprobación con $x = 1$: la original da $2 \cdot 2 + 4 = 8$ y la reducida
+$10 - 2 = 8$. Coinciden, que es lo que tiene que pasar si la reducción está bien.
+
+### Ejercicios
+
+1. ● Reduce: $7a - 3a$.
+2. ● Reduce: $4x + 2y - x$.
+3. ●● Reduce: $5a + 3b - 2a - 5b$.
+4. ●● Quita paréntesis y reduce: $4x - (x - 3)$.
+5. ●●● Quita paréntesis y reduce: $3(2x + 1) - 2(x - 4)$.
+
+## Resumen visual
+
+**Para qué sirve**
+
+Para decir de una vez lo que vale para todos los casos:
+
+$$\text{4, 7, 10, 13…} \quad\longrightarrow\quad 3n+1$$
+
+**Cómo se escribe**
+
+| $3x$ | $3 \cdot x$ |
+|---|---|
+| $x^2$ | $x \cdot x$, **nunca** $2x$ |
+| $2x+3$ | El doble de un número, más 3 |
+| $2(x+3)$ | El doble **de la suma** |
+
+**Valor numérico**
+
+Sustituir la letra y operar con la jerarquía de siempre.
+
+**Términos semejantes**
+
+Misma parte literal → se suman los coeficientes.
+
+$$5x + 3x = 8x \qquad\qquad 3x + 2y \ \text{se queda así}$$
+
+**La comprobación universal**
+
+Ante cualquier duda con letras, **dale un valor**. Un contraejemplo tumba una
+igualdad; un caso que salga bien no la demuestra.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El álgebra no complica la aritmética: la resume para todos los casos a la vez.
+2. Una letra puede ser generalización, variable o incógnita según el contexto.
+3. $x^2$ y $2x$ no son lo mismo, y $2x+3$ y $2(x+3)$ tampoco.
+4. Solo se suman los términos con la misma parte literal.
+5. Para dudar de una igualdad, sustituye por un número y mira si se cumple.
+:::
+
+## Autoevaluación
+
+1. Escribe la regla de formación de: 4, 7, 10, 13, …
+2. Traduce al lenguaje algebraico: «un número más su triple».
+3. Traduce al lenguaje algebraico: «la mitad de la suma de un número y 6».
+4. Traduce a palabras: $4(x - 1)$.
+5. **Verdadero o falso, justificando:** «$a + a = a^2$».
+6. Halla el valor numérico de $3x^2 - x$ para $x = 2$.
+7. Halla el valor numérico de $5 - 2x$ para $x = -3$.
+8. **Encuentra el error.** Un alumno escribe: $4x + 3y = 7xy$. ¿Dónde falla? Demuéstralo con un contraejemplo.
+9. Reduce: $6a - 2b + a + 5b$.
+10. Quita paréntesis y reduce: $5(x + 2) - 3(x - 1)$. Comprueba tu resultado con $x = 1$.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Aumenta de 3 en 3 y el primero es 4, luego es $3n+1$. Comprobación con el cuarto: $3 \cdot 4 + 1 = 13$. ✓
+
+2. $x + 3x$, que reducido es $4x$.
+
+3. $\dfrac{x+6}{2}$. El paréntesis es imprescindible: la mitad es de la suma entera.
+
+4. «El cuádruple de la diferencia entre un número y 1», o «cuatro veces un número menos uno».
+
+5. **Falso.** $a+a = 2a$, y $a^2 = a \cdot a$. Contraejemplo con $a = 3$: $3+3=6$ pero $3^2 = 9$. (Solo coinciden en $a=0$ y $a=2$, que es casualidad, no identidad.)
+
+6. $3 \cdot 2^2 - 2 = 3 \cdot 4 - 2 = 10$.
+
+7. $5 - 2 \cdot (-3) = 5 + 6 = 11$.
+
+8. Ha sumado términos que no son semejantes: la parte literal de uno es $x$ y la del otro $y$. Contraejemplo con $x=1$, $y=2$: la izquierda da $4+6=10$ y la derecha $7 \cdot 2 = 14$. La expresión $4x+3y$ ya está reducida.
+
+9. $(6a + a) + (-2b + 5b) = 7a + 3b$.
+
+10. $5x + 10 - 3x + 3 = 2x + 13$. Comprobación con $x=1$: la original da $5 \cdot 3 - 3 \cdot 0 = 15$ y la reducida $2 + 13 = 15$. ✓
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Hallar la regla de un patrón | | | |
+| Distinguir qué es una letra | | | |
+| Traducir enunciados | | | |
+| Calcular el valor numérico | | | |
+| Reducir términos semejantes | | | |
+| Quitar paréntesis | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Construye una ecuación"** — PhET Interactive Simulations, Universidad de Colorado. Permite manipular expresiones con balanzas antes de pasar a las ecuaciones del tema 9. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/equality-explorer>
+- **Iniciación al álgebra — Proyecto Descartes (RED Descartes)** — Escenas interactivas de patrones, traducción y valor numérico con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

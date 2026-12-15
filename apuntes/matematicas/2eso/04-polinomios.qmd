@@ -1,0 +1,383 @@
+---
+title: "Polinomios"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 4
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Monomio, binomio y polinomio. Conceptos de grado, coeficiente y término
+  independiente. Valor numérico de una expresión algebraica para diversos
+  valores de sus variables. Operaciones sencillas con polinomios: suma,
+  resta y multiplicación. Factor común. Igualdades notables.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 5: las igualdades notables no se dan hechas, se comprueban primero con números y se demuestran después multiplicando, siguiendo el mismo ciclo de conjeturar y validar del tema 8 de 1º ESO."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+    donde: "Apartado 3: multiplicar dos binomios se representa como el área de un rectángulo dividido en cuatro partes, una representación geométrica de una operación algebraica."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 1: nombrar con precisión monomio, binomio, polinomio, grado, coeficiente y término independiente."
+objetivos:
+  - "Identificar monomios, binomios y polinomios, y su grado, coeficiente y término independiente"
+  - "Sumar y restar polinomios reduciendo términos semejantes"
+  - "Multiplicar polinomios, incluida la multiplicación de dos binomios"
+  - "Extraer factor común en una expresión"
+  - "Aplicar las igualdades notables para desarrollar y para factorizar casos sencillos"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_10_algebra.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance habitual del bloque de álgebra en 2º de ESO. El índice de esa fuente no incluye factor común ni igualdades notables, por lo que ambos apartados de este tema son contenido añadido de elaboración propia para cubrir el saber básico D.2 del decreto. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Identificar monomios, binomios y polinomios, y su grado, coeficiente y término independiente"
+    actividades: "Apartado 1 (Monomios, binomios y polinomios), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Sumar y restar polinomios reduciendo términos semejantes"
+    actividades: "Apartado 2 (Suma y resta de polinomios), ejercicios de esa sección"
+    criterio: "8.1" # inferido, no citado en `donde`
+  - objetivo: "Multiplicar polinomios, incluida la multiplicación de dos binomios"
+    actividades: "Apartado 3 (Multiplicación de polinomios), ejemplo resuelto con el modelo de área"
+    criterio: "7.1"
+  - objetivo: "Extraer factor común en una expresión"
+    actividades: "Apartado 4 (Factor común), ejercicios de esa sección"
+    criterio: "7.1" # inferido, no citado en `donde`
+  - objetivo: "Aplicar las igualdades notables para desarrollar y para factorizar casos sencillos"
+    actividades: "Apartado 5 (Igualdades notables), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas (grado/coeficiente, modelo de área) y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho retoma los términos semejantes del tema 8 de 1º ESO y los presenta como la puerta de entrada a polinomios enteros, para que lo nuevo se apoye en algo ya dominado."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Lenguaje algebraico, valor numérico, términos semejantes y quitar paréntesis (tema 8, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** monomios, binomios y polinomios, y su grado, coeficiente y término independiente.
+2. **Sumar y restar** polinomios reduciendo términos semejantes.
+3. **Multiplicar** polinomios, incluida la multiplicación de dos binomios.
+4. **Extraer** factor común en una expresión.
+5. **Aplicar** las igualdades notables para desarrollar y para factorizar.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 8 (1º ESO): reduce $5x + 3y - 2x + y$.
+2. Quita paréntesis y reduce: $3(2x-1) + 4x$.
+3. ¿Cuánto vale $2 \cdot 5^2$?
+4. Calcula el valor numérico de $x^2 - 3x$ para $x = 4$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $(5x-2x)+(3y+y) = 3x+4y$.
+2. $6x-3+4x = 10x-3$.
+3. $2 \cdot 25 = 50$.
+4. $4^2 - 3 \cdot 4 = 16-12 = 4$.
+
+Si te ha salido bien la 1 y la 2, ya sabes operar con polinomios: hoy solo
+cambia el nombre y aparece la multiplicación.
+:::
+
+## De un término a muchos
+
+En el tema 8 de 1º ESO aprendiste a reducir expresiones como $5x + 3y - 2x +
+y$. Esa expresión, con varios términos sumados, tiene nombre propio:
+**polinomio**.
+
+Este tema retoma exactamente eso —sumar, restar, y ahora también
+multiplicar— pero con expresiones más largas, y añade dos herramientas
+nuevas que reaparecerán en el tema siguiente para resolver ecuaciones: el
+**factor común** y las **igualdades notables**.
+
+## 1. Monomios, binomios y polinomios
+
+Un **monomio** es un único término: un número (el **coeficiente**)
+multiplicado por una parte literal con exponente natural.
+
+$$\underbrace{-5}_{\text{coeficiente}}\ \underbrace{x^3}_{\text{parte literal}}$$
+
+El **grado** de un monomio es el exponente de su parte literal. Al sumar
+varios monomios no semejantes obtenemos un **polinomio**:
+
+| Cuántos términos | Nombre |
+|---|---|
+| 1 | Monomio |
+| 2 | Binomio |
+| 3 | Trinomio |
+| 4 o más | Polinomio (en general) |
+
+En un polinomio, el **grado** es el mayor grado de sus monomios, y el
+**término independiente** es el que no lleva parte literal (su grado es 0).
+
+### Ejemplo resuelto
+
+*Indica el grado, el término independiente y los coeficientes de*
+$3x^3 - 5x^2 + 2x - 7$.
+
+- **Grado**: 3 (el mayor exponente que aparece).
+- **Término independiente**: $-7$.
+- **Coeficientes**, en orden: $3, -5, 2, -7$.
+
+::: {.callout-note title="Vocabulario"}
+- **Polinomio ordenado**: sus términos están de mayor a menor grado.
+- **Polinomio completo**: no falta ningún grado intermedio.
+:::
+
+### Ejercicios
+
+1. ● Indica el grado y el término independiente de $4x^2 - 3x + 6$.
+2. ● Clasifica como monomio, binomio o polinomio: $5x^3$; $2x-1$; $x^2+3x-5$.
+3. ●● Ordena de mayor a menor grado: $3x - 2x^3 + 5 - x^2$.
+4. ●● Escribe un polinomio de grado 4 con término independiente 0.
+
+## 2. Suma y resta de polinomios
+
+Se aplica exactamente la regla de los términos semejantes del tema 8 de 1º
+ESO: se agrupan y se suman los coeficientes de los monomios con la misma
+parte literal.
+
+### Ejemplo resuelto
+
+*Calcula* $(3x^2 - 2x + 5) + (x^2 + 4x - 1)$ *y* $(3x^2 - 2x + 5) - (x^2 + 4x - 1)$.
+
+**Suma** (se agrupan los semejantes):
+
+$$(3x^2+x^2) + (-2x+4x) + (5-1) = 4x^2 + 2x + 4$$
+
+**Resta** (cambian de signo todos los términos del segundo paréntesis, como en
+el tema 8 de 1º ESO):
+
+$$3x^2-2x+5 -x^2-4x+1 = (3x^2-x^2)+(-2x-4x)+(5+1) = 2x^2-6x+6$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Cambiar el signo solo del primer término al restar un polinomio. En
+$(3x^2-2x+5) - (x^2+4x-1)$, el signo menos afecta a **los tres** términos del
+segundo paréntesis, no solo al primero.
+:::
+
+### Ejercicios
+
+1. ● Suma: $(2x^2+3x-1) + (x^2 -5x +4)$.
+2. ● Resta: $(5x^2 - x + 2) - (3x^2 + 4x - 6)$.
+3. ●● Calcula: $(x^3 -2x^2+x) - (x^3 + x^2 -3x + 5)$.
+4. ●● Dado $P(x)=3x^2-5$ y $Q(x)=x^2+2x-1$, calcula $P(x)+Q(x)$ y $P(x)-Q(x)$.
+
+### Ejemplo a medias
+
+*Calcula* $(4x^2+x-3) - (2x^2 -3x+5)$.
+
+$$4x^2+x-3 \;\underline{\phantom{-}}\;2x^2\;\underline{\phantom{+}}\;3x\;\underline{\phantom{-}}\;5$$
+
+$$(4x^2-2x^2) + (x\underline{\phantom{+}}3x) + (-3-5) = \underline{\phantom{2x^2+4x-8}}$$
+
+## 3. Multiplicación de polinomios
+
+### 3.1 Monomio por polinomio
+
+Se multiplica el monomio por cada término, aplicando las propiedades de las
+potencias del tema 2:
+
+$$3x \cdot (2x^2 - x + 4) = 6x^3 - 3x^2 + 12x$$
+
+### 3.2 Binomio por binomio
+
+Cada término del primer binomio multiplica a cada término del segundo. Se
+puede visualizar como el área de un rectángulo:
+
+*Calcula* $(x+3)(x+5)$.
+
+| $\times$ | $x$ | $+5$ |
+|---|---|---|
+| $x$ | $x^2$ | $5x$ |
+| $+3$ | $3x$ | $15$ |
+
+Sumando las cuatro partes del rectángulo:
+
+$$(x+3)(x+5) = x^2 + 5x + 3x + 15 = x^2 + 8x + 15$$
+
+::: {.callout-tip title="Recuerda"}
+El modelo de área es el mismo que usarías para calcular $(10+3)(10+5)$ a
+mano: $10\cdot10 + 10\cdot5 + 3\cdot10 + 3\cdot5 = 100+50+30+15=195$. Compruébalo:
+$13 \cdot 15 = 195$. Multiplicar binomios es esa misma idea, con $x$ en vez de 10.
+:::
+
+### Ejercicios
+
+1. ● Multiplica: $4x \cdot (3x^2 - 2x +1)$.
+2. ● Multiplica: $-2x^2 \cdot (x-5)$.
+3. ●● Multiplica: $(x+2)(x+7)$.
+4. ●● Multiplica: $(x-3)(x+6)$.
+5. ●●● Multiplica: $(2x+1)(3x-4)$.
+
+## 4. Factor común
+
+Extraer **factor común** es el proceso inverso de multiplicar un monomio por
+un polinomio: se busca el mayor factor que se repite en todos los términos y
+se «saca fuera».
+
+### Ejemplo resuelto
+
+*Extrae factor común en* $6x^3 - 9x^2 + 3x$.
+
+El mayor factor común de $6x^3$, $9x^2$ y $3x$ es $3x$:
+
+$$6x^3 - 9x^2 + 3x = 3x(2x^2 - 3x + 1)$$
+
+Comprobación (multiplicando de nuevo): $3x \cdot 2x^2=6x^3$,
+$3x \cdot(-3x)=-9x^2$, $3x \cdot 1=3x$. ✓
+
+### Ejercicios
+
+1. ● Extrae factor común: $5x^2+10x$.
+2. ● Extrae factor común: $3x^3-6x^2$.
+3. ●● Extrae factor común: $8x^3+4x^2-12x$.
+4. ●● Comprueba, multiplicando, que $2x(3x-5)=6x^2-10x$.
+5. ●●● Extrae factor común y comprueba: $x^4-x^3+x^2$.
+
+### Ejemplo a medias
+
+*Extrae factor común en* $4x^2 + 8x$.
+
+$$4x^2+8x = \underline{\phantom{4x}}\,(x + \underline{\phantom{2}})$$
+
+## 5. Igualdades notables
+
+Hay tres productos de binomios que aparecen tan a menudo que merece la pena
+reconocerlos sin tener que multiplicar cada vez:
+
+$$(a+b)^2 = a^2+2ab+b^2 \qquad (a-b)^2 = a^2-2ab+b^2 \qquad (a+b)(a-b) = a^2-b^2$$
+
+No hay que memorizarlas sin más: se **comprueban** con números y se
+**demuestran** multiplicando, como el resto de propiedades de este curso.
+
+*Comprobación numérica de la primera, con $a=3$, $b=2$:*
+
+$$(3+2)^2 = 5^2 = 25 \qquad\qquad 3^2+2\cdot3\cdot2+2^2 = 9+12+4=25$$
+
+*Demostración multiplicando (apartado 3):*
+
+$$(a+b)^2 = (a+b)(a+b) = a^2+ab+ab+b^2 = a^2+2ab+b^2$$
+
+### Ejemplo resuelto
+
+*Desarrolla* $(x+4)^2$ *y* $(x+5)(x-5)$ *usando las igualdades notables.*
+
+$$(x+4)^2 = x^2 + 2\cdot x\cdot4 + 4^2 = x^2+8x+16$$
+
+$$(x+5)(x-5) = x^2 - 5^2 = x^2-25$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Escribir $(a+b)^2 = a^2+b^2$, olvidando el término $2ab$ del medio.
+Compruébalo con $a=2,\,b=3$: $(2+3)^2=25$, pero $2^2+3^2=13$. No coinciden:
+falta el $2 \cdot 2 \cdot 3 = 12$ que completa $13+12=25$.
+:::
+
+### Ejercicios
+
+1. ● Desarrolla: $(x+2)^2$.
+2. ● Desarrolla: $(x-6)^2$.
+3. ●● Desarrolla: $(x+7)(x-7)$.
+4. ●● Comprueba numéricamente (con $a=4$, $b=1$) que $(a-b)^2 = a^2-2ab+b^2$.
+5. ●●● Usa una igualdad notable «al revés» para escribir $x^2-16$ como producto de dos factores.
+
+### Ejemplo a medias
+
+*Desarrolla* $(x-3)^2$.
+
+$$(x-3)^2 = x^2 - 2\cdot x\cdot\underline{\phantom{3}} + \underline{\phantom{3}}^2 = x^2 - \underline{\phantom{6x}} + \underline{\phantom{9}}$$
+
+## Resumen visual
+
+**Vocabulario**
+
+$$\underbrace{-5}_{\text{coeficiente}}\underbrace{x^3}_{\text{parte literal}} \qquad
+\text{monomio} \to \text{binomio} \to \text{polinomio}$$
+
+**Operar**
+
+| Sumar/restar | Agrupar términos semejantes |
+|---|---|
+| Multiplicar monomio × polinomio | Distribuir a cada término |
+| Multiplicar binomio × binomio | Modelo de área: 4 productos |
+| Factor común | El proceso inverso a distribuir |
+
+**Igualdades notables**
+
+$$(a+b)^2 = a^2+2ab+b^2 \qquad (a-b)^2 = a^2-2ab+b^2 \qquad (a+b)(a-b) = a^2-b^2$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un polinomio es una suma de monomios; su grado es el mayor exponente que aparece.
+2. Sumar y restar polinomios es agrupar términos semejantes, con cuidado al cambiar los signos en una resta.
+3. Multiplicar dos binomios se puede ver como el área de un rectángulo dividido en cuatro partes.
+4. Extraer factor común deshace una multiplicación por un monomio.
+5. Las tres igualdades notables se comprueban con números y se demuestran multiplicando: no hay que memorizarlas a ciegas.
+:::
+
+## Autoevaluación
+
+1. Indica el grado y el término independiente de $5x^3 - 2x + 8$.
+2. Suma: $(x^2-4x+2) + (3x^2+x-6)$.
+3. Resta: $(2x^2+5x-1) - (x^2-3x+4)$.
+4. Multiplica: $5x \cdot (2x^2-x+3)$.
+5. Multiplica: $(x+4)(x-2)$.
+6. Extrae factor común: $6x^3+9x^2$.
+7. Desarrolla: $(x-8)^2$.
+8. Desarrolla: $(x+9)(x-9)$.
+9. **Verdadero o falso, justificando:** «$(a+b)^2 = a^2+b^2$».
+10. **Encuentra el error.** Un alumno calcula $(x+2)(x+3) = x^2+6$. ¿Dónde falla? Corrígelo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Grado 3; término independiente 8.
+
+2. $4x^2-3x-4$.
+
+3. $x^2+8x-5$.
+
+4. $10x^3-5x^2+15x$.
+
+5. $x^2+2x-8$.
+
+6. $3x^2(2x+3)$.
+
+7. $x^2-16x+64$.
+
+8. $x^2-81$.
+
+9. **Falso.** Falta el término $2ab$: $(a+b)^2=a^2+2ab+b^2$. Contraejemplo con $a=1,b=1$: $(1+1)^2=4$, pero $1^2+1^2=2$.
+
+10. Ha olvidado los términos cruzados. $(x+2)(x+3) = x^2+3x+2x+6 = x^2+5x+6$, no $x^2+6$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Identificar grado y término independiente | | | |
+| Sumar y restar polinomios | | | |
+| Multiplicar polinomios | | | |
+| Extraer factor común | | | |
+| Aplicar igualdades notables | | | |
+:::
+
+## Para ampliar
+
+- **Polinomios — Proyecto Descartes (RED Descartes)** — Escenas interactivas de operaciones con polinomios y factorización, con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Simulación "Multiplicar con áreas" — PhET Interactive Simulations, Universidad de Colorado** — Modelo visual de la multiplicación de binomios del apartado 3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/area-model-algebra>

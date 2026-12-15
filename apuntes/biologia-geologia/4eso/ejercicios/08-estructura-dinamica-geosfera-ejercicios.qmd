@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — La estructura y dinámica de la geosfera"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/08-estructura-dinamica-geosfera.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/08-estructura-dinamica-geosfera-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante el diseño y la realización de modelos y diagramas y utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+casos sísmicos y las cifras de este cuaderno son distintos de los que
+aparecen resueltos en el apunte. Las soluciones desarrolladas están en un
+fichero aparte: `08-estructura-dinamica-geosfera-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Cómo «vemos» el interior de la Tierra sin cavar
+
+1. ● Compara cómo se desplaza el material del subsuelo al paso de una onda P y al paso de una onda S.
+2. ● Justifica por qué ni los líquidos ni los gases pueden transmitir una onda S.
+3. ●● Una red de sismógrafos instalada junto a un volcán detecta que, a partir de unos 5 km de profundidad, las ondas S dejan de registrarse en las estaciones más alejadas, mientras que las ondas P siguen llegando, aunque con trayectorias desviadas. ¿Qué puede deducirse sobre el estado del material a esa profundidad? Desarrolla el razonamiento paso a paso.
+4. ●● Un vulcanólogo defiende que su equipo "ha visto" la cámara magmática bajo el volcán gracias a este tipo de estudios. Valora si esa forma de expresarlo es precisa o si convendría matizarla, relacionándolo con cómo se obtiene realmente este tipo de información.
+5. ●●● En una estación sismológica ficticia se registra un terremoto: primero llegan unas vibraciones que comprimen y expanden el terreno en la dirección de propagación, y unos minutos después, otras que lo desplazan de lado a lado. Identifica cuál de los dos tipos de onda llega antes y propón una explicación de por qué no llegan a la vez, aunque se originen en el mismo instante.
+6. ●●● Investiga qué distancia aproximada hay entre la superficie terrestre y el límite del núcleo interno sólido, y compárala con la profundidad de la excavación más profunda lograda por el ser humano.
+
+## 2. Dos formas de mirar la geosfera
+
+7. ● Cita las tres capas de la geosfera cuando el criterio de división es la composición del material.
+8. ● Cita las cinco capas de la geosfera cuando el criterio de división es el comportamiento mecánico.
+9. ●● Un mapa conceptual agrupa "corteza + parte superior del manto" bajo una única etiqueta y la describe como "rígida y capaz de fracturarse". Indica de qué capa mecánica se trata y explica por qué no coincide exactamente con ninguna capa de la división por composición.
+10. ●●● Un estudiante razona así: "si el núcleo externo es líquido y el interno es sólido, el interno debería estar más frío, porque los sólidos siempre están más fríos que los líquidos". Rebate esta idea explicando qué otro factor, además de la temperatura, determina el estado de una capa profunda.
+11. ●●● Diseña un esquema propio (descríbelo con palabras, no hace falta dibujarlo) que muestre a la vez las dos formas de dividir la geosfera, alineadas por profundidad, señalando en qué punto coinciden sus límites y en qué punto no.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Antes de seguir, repasa qué diferencia hay entre astenosfera y mesosfera (apartado 2): ambas forman parte del manto, pero solo una permite el desplazamiento de las placas.
+:::
+
+## 3. La teoría de la tectónica de placas
+
+12. ● ¿Qué obstáculo impidió que la propuesta inicial de Wegener fuera aceptada por la comunidad científica de su época?
+13. ● Explica con tus palabras qué es una placa litosférica.
+14. ●● Un atlas antiguo muestra que ciertas formaciones rocosas idénticas, con la misma edad y composición, aparecen hoy en la costa este de Sudamérica y en la costa oeste de África. Relaciona esta observación con el tipo de pistas que usó Wegener para plantear su hipótesis.
+15. ●● Explica por qué una placa litosférica puede "flotar" y desplazarse sobre la astenosfera, pero no podría hacerlo si estuviera apoyada directamente sobre la mesosfera.
+16. ●●● Investiga (o razona a partir de lo aprendido) qué papel juegan las corrientes de material caliente que ascienden y descienden en el manto para explicar por qué las placas se mueven, y no permanecen quietas indefinidamente.
+
+## 4. Tres tipos de bordes de placa
+
+17. ● Describe, con tus palabras, qué ocurre entre dos placas en un borde divergente.
+18. ● Describe, con tus palabras, qué ocurre entre dos placas en un borde transformante.
+19. ●● En una región, dos placas se aproximan lentamente una hacia otra. Una de ellas, oceánica y más densa, comienza a hundirse bajo la otra. Nombra el tipo de borde, el proceso geológico que se produce en la zona de contacto y una estructura de relieve que cabría esperar encontrar allí.
+20. ●● Un alumno afirma: "en un borde transformante no pasa nada especial, porque las placas no chocan ni se separan". Corrige esta idea explicando qué fenómeno geológico sí es característico de este tipo de borde.
+21. ●●● Dos placas continentales, de densidad parecida, llevan millones de años acercándose. Ninguna de las dos puede hundirse bajo la otra con facilidad. Predice qué tipo de relieve terminará formándose en la zona de contacto y pon un ejemplo real que encaje con esta descripción.
+22. ●●● Explica por qué en un borde divergente oceánico se genera litosfera nueva de forma continua, y qué le ocurriría a la superficie total del planeta si ese proceso no se compensara en algún otro lugar.
+
+## 5. Por qué tiembla y hay volcanes justo ahí
+
+23. ● Nombra la franja del océano Pacífico donde se concentra buena parte de la actividad sísmica y volcánica mundial.
+24. ●● Un país situado justo en el interior de una placa, lejos de cualquier borde, registra muy pocos terremotos de magnitud relevante a lo largo de su historia. Explica esta observación relacionándola con el origen de la energía sísmica y volcánica.
+25. ●●● Un equipo de geólogos descubre una zona con actividad volcánica intensa en pleno interior de una placa, a miles de kilómetros del borde más cercano. Plantea al menos dos preguntas de investigación que te parezcan razonables ante un hallazgo así, sin necesidad de responderlas.
+
+## Reto final
+
+26. ●●● Une lo aprendido en los apartados 1 y 2: si una futura misión espacial detectara que, en un planeta desconocido, las ondas generadas por un impacto meteorítico dejan de propagarse como ondas S a partir de cierta profundidad, pero siguen propagándose como ondas P, ¿qué conclusión podrías extraer sobre la estructura interna de ese planeta, aplicando el mismo razonamiento que se usa para la Tierra?
+27. ●●● Une lo aprendido en los apartados 3, 4 y 5: explica por qué la teoría de la tectónica de placas no solo describe cómo se mueven los continentes, sino que además permite predecir dónde es más probable que ocurran terremotos y erupciones volcánicas en el futuro, y qué tipo de borde de placa asociarías a un país con muchos volcanes activos pero relativamente pocos terremotos de gran magnitud, frente a otro con muchos terremotos pero apenas actividad volcánica.

@@ -1,0 +1,481 @@
+---
+title: "Introducción a la química orgánica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 8
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Introducción a la nomenclatura de los compuestos orgánicos: denominación
+  de compuestos orgánicos monofuncionales a partir de las normas de la
+  IUPAC como base para entender la gran variedad de compuestos del entorno
+  basados en el carbono. Grupos funcionales principales. Nomenclatura de
+  alcanos, alquenos y alquinos. Compuestos orgánicos de interés industrial
+  y biológico.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartados 1 y 5: explicar por qué el carbono forma tantos compuestos distintos y relacionar compuestos orgánicos de uso cotidiano con su estructura y su origen industrial o biológico."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 2, 3 y 4: la nomenclatura IUPAC de alcanos, alquenos, alquinos y el reconocimiento de los grupos funcionales principales."
+objetivos:
+  - "Explicar por qué el carbono forma tantos compuestos distintos"
+  - "Formular y nombrar alcanos lineales sencillos"
+  - "Formular y nombrar alquenos y alquinos sencillos indicando la posición del enlace múltiple"
+  - "Identificar el grupo funcional principal de un compuesto orgánico sencillo"
+  - "Relacionar compuestos orgánicos de uso cotidiano con su estructura o su grupo funcional"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/Organica1.pdf y 4-eso/Organica2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales de la introducción a la química orgánica en 4º ESO (hidrocarburos, grupos funcionales) y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Explicar por qué el carbono forma tantos compuestos distintos"
+    actividades: "Apartado 1 (El carbono: un elemento con superpoderes), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Formular y nombrar alcanos lineales sencillos"
+    actividades: "Apartado 2 (Los hidrocarburos saturados: alcanos), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Formular y nombrar alquenos y alquinos sencillos indicando la posición del enlace múltiple"
+    actividades: "Apartado 3 (Los hidrocarburos insaturados: alquenos y alquinos), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Identificar el grupo funcional principal de un compuesto orgánico sencillo"
+    actividades: "Apartado 4 (Los grupos funcionales: cuando entran otros elementos), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Relacionar compuestos orgánicos de uso cotidiano con su estructura o su grupo funcional"
+    actividades: "Apartado 5 (Compuestos orgánicos de interés industrial y biológico), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, fórmulas semidesarrolladas, tablas de prefijos y grupos funcionales, y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un elemento con superpoderes\") ancla el tema en objetos reconocibles del entorno del alumnado antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Enlace covalente y estructura de Lewis sencilla (3º y 4º ESO, temas de enlace) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** por qué el carbono forma tantos compuestos.
+2. **Formular** y **nombrar** alcanos lineales.
+3. **Formular** y **nombrar** alquenos y alquinos.
+4. **Identificar** el grupo funcional de un compuesto orgánico.
+5. **Relacionar** compuestos cotidianos con su estructura.
+
+## ¿Qué necesitas recordar?
+
+1. ¿Cuántos electrones de valencia tiene el carbono (Z = 6, configuración 2, 4)?
+2. ¿Qué tipo de enlace forman dos no metales entre sí?
+3. En un enlace covalente doble, ¿cuántos pares de electrones se comparten?
+4. Piensa en tres objetos de tu entorno hechos de plástico. ¿Sabes de qué materia prima se fabrican?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. **Cuatro.**
+2. **Covalente**, porque ninguno de los dos cede electrones al otro.
+3. **Dos pares**, uno más que en un enlace simple.
+4. La mayoría de los plásticos comunes se fabrican a partir del **petróleo**,
+   una mezcla de hidrocarburos. Al final de este tema entenderás por qué el
+   petróleo puede convertirse en tantísimas cosas distintas.
+:::
+
+## Un elemento con superpoderes
+
+Mira a tu alrededor: la camiseta que llevas, la funda del móvil, el
+azúcar del café, tu propio cuerpo. Casi todo lo que ves comparte un mismo
+elemento: el **carbono**.
+
+No es casualidad. De los más de veinte millones de compuestos químicos
+conocidos, la inmensa mayoría contienen carbono, y el resto de la tabla
+periódica —casi cien elementos— apenas reúne el resto entre todos.
+
+¿Qué tiene el carbono que no tenga, por ejemplo, el silicio, su vecino de
+grupo? Que se une a **otros átomos de carbono** con una fuerza que ningún
+otro elemento iguala, formando cadenas de miles de eslabones que pueden
+ramificarse o cerrarse en anillos.
+
+Ese comportamiento se llama **catenación**, y es la base de la química
+orgánica. Este tema te da las primeras herramientas para nombrar sus
+compuestos.
+
+## 1. El carbono: un elemento con superpoderes
+
+El carbono tiene **cuatro electrones de valencia** y le faltan cuatro para
+completar el octeto. La solución, como ya sabes del enlace covalente, es
+compartir: el carbono forma siempre **cuatro enlaces covalentes**, ni uno
+más ni uno menos.
+
+Esos cuatro enlaces pueden ir a parar a hidrógenos, a otros elementos, o
+—esta es la clave— a **otros átomos de carbono**. Y ahí no hay límite
+práctico: un carbono puede enlazarse con otro, que se enlaza con otro, que
+se enlaza con otro...
+
+### 1.1 Tres formas de escribir la misma molécula
+
+Dibujar cada átomo y cada enlace de una cadena larga es lento, así que en
+química orgánica se usan formas abreviadas.
+
+| Tipo de fórmula | Cómo es | Ejemplo (propano) |
+|---|---|---|
+| Molecular | Solo cuenta átomos | C₃H₈ |
+| Semidesarrollada | Agrupa cada carbono con sus hidrógenos | CH₃-CH₂-CH₃ |
+| Desarrollada | Dibuja cada enlace por separado | Todos los átomos y líneas |
+
+En este tema usarás sobre todo la fórmula **semidesarrollada**, porque deja
+ver de un vistazo cómo está organizada la cadena sin tener que dibujar cada
+enlace.
+
+::: {.callout-note title="Vocabulario"}
+- **Hidrocarburo**: compuesto formado únicamente por carbono e hidrógeno.
+- **Cadena carbonada**: secuencia de átomos de carbono unidos entre sí.
+- **Catenación**: capacidad de un elemento de encadenarse consigo mismo; el carbono la tiene al máximo nivel.
+- **Grupo funcional**: átomo o grupo de átomos, distinto de C y H, que da a la molécula un comportamiento característico.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántos enlaces forma siempre un átomo de carbono neutro?
+2. ● Explica con tus palabras qué significa que el carbono se «catena».
+3. ●● El silicio también tiene cuatro electrones de valencia, pero no forma cadenas tan largas como el carbono. ¿Contradice eso lo explicado en el apartado?
+4. ●●● Busca en casa (o recuerda) tres materiales hechos de un compuesto de carbono y anota de qué crees que están fabricados.
+
+## 2. Los hidrocarburos saturados: alcanos
+
+Los hidrocarburos más sencillos son los **alcanos**: cadenas de carbono
+unidas solo por **enlaces simples**, con tantos hidrógenos como permite
+cada carbono. Se llaman **saturados** porque no les cabe ni un hidrógeno
+más.
+
+> Fórmula general de un alcano lineal: $\text{C}_n\text{H}_{2n+2}$
+
+El nombre se construye con un **prefijo** que indica el número de carbonos
+y la terminación **-ano**.
+
+| Carbonos | Prefijo | Nombre | Fórmula |
+|---|---|---|---|
+| 1 | met- | metano | CH₄ |
+| 2 | et- | etano | CH₃-CH₃ |
+| 3 | prop- | propano | CH₃-CH₂-CH₃ |
+| 4 | but- | butano | CH₃-CH₂-CH₂-CH₃ |
+| 5 | pent- | pentano | CH₃-(CH₂)₃-CH₃ |
+| 6 | hex- | hexano | CH₃-(CH₂)₄-CH₃ |
+
+### Ejemplo resuelto
+
+*Escribe la fórmula molecular y semidesarrollada del pentano.*
+
+Con la fórmula general, para $n = 5$: $\text{C}_5\text{H}_{12}$.
+
+Desarrollando la cadena, cada carbono interior lleva dos hidrógenos y los
+de los extremos, tres:
+
+$$\text{CH}_3\text{-CH}_2\text{-CH}_2\text{-CH}_2\text{-CH}_3$$
+
+### Ejemplo resuelto
+
+*Nombra el hidrocarburo CH₃-CH(CH₃)-CH₃.*
+
+La cadena principal más larga tiene tres carbonos (propano), y hay un grupo
+metilo (-CH₃) colgando del carbono central. Se nombra indicando su
+posición:
+
+$$\text{2-metilpropano}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Contar mal los hidrógenos de los extremos de la cadena.
+
+Un carbono en el **extremo** de una cadena solo tiene un vecino de carbono,
+así que le sobran electrones para **tres** hidrógenos (-CH₃). Un carbono
+**interior** tiene dos vecinos de carbono, así que solo le caben **dos**
+hidrógenos (-CH₂-). Confundir estos dos casos es el error más habitual al
+desarrollar una cadena de memoria.
+:::
+
+### Ejemplo a medias
+
+*Escribe la fórmula molecular y semidesarrollada del hexano.*
+
+Con la fórmula general, para $n = \underline{\phantom{6}}$:
+$$\text{C}_{\underline{\phantom{6}}}\text{H}_{\underline{\phantom{14}}}$$
+
+Fórmula semidesarrollada, con cuatro carbonos interiores entre los dos
+extremos:
+
+$$\text{CH}_3\text{-}\underline{\phantom{(\text{CH}_2)_4}}\text{-CH}_3$$
+
+### Ejercicios
+
+1. ● Escribe la fórmula molecular del butano y del propano.
+2. ● Nombra el alcano de fórmula CH₃-CH₂-CH₂-CH₂-CH₃.
+3. ●● Escribe la fórmula semidesarrollada del heptano (7 carbonos).
+4. ●● Nombra el hidrocarburo CH₃-CH(CH₃)-CH₂-CH₃.
+5. ●●● El gas butano de una bombona y el gas natural (metano) se usan como combustibles domésticos. Escribe la reacción ajustada de combustión completa del metano con oxígeno, dando CO₂ y H₂O.
+
+## 3. Los hidrocarburos insaturados: alquenos y alquinos
+
+Cuando a una cadena de carbono le sobran electrones sin compartir, puede
+formar un **enlace doble** o **triple** en vez de dos o tres enlaces
+simples. Esos hidrocarburos se llaman **insaturados**, porque sí que les
+cabrían más hidrógenos si el enlace múltiple se rompiera.
+
+| Tipo | Enlace | Terminación | Fórmula general |
+|---|---|---|---|
+| Alqueno | Uno doble | -eno | $\text{C}_n\text{H}_{2n}$ |
+| Alquino | Uno triple | -ino | $\text{C}_n\text{H}_{2n-2}$ |
+
+Cuando la cadena tiene cuatro carbonos o más, el enlace doble o triple
+puede estar en distintas posiciones, así que hay que indicarlo con un
+número (el **localizador**) delante del nombre, contando desde el extremo
+que dé el número más bajo.
+
+### Ejemplo resuelto
+
+*Nombra el hidrocarburo CH₂=CH-CH₂-CH₃.*
+
+Cuatro carbonos con un doble enlace: es un buteno. El doble enlace empieza
+en el primer carbono, así que el localizador es 1:
+
+$$\text{but-1-eno}$$
+
+### Ejemplo resuelto
+
+*Escribe la fórmula semidesarrollada del but-2-ino.*
+
+Cuatro carbonos, con el triple enlace empezando en el carbono 2:
+
+$$\text{CH}_3\text{-C}{\equiv}\text{C-CH}_3$$
+
+::: {.callout-tip title="Recuerda"}
+El propeno (CH₂=CH-CH₃) y el propino no necesitan localizador: con solo
+tres carbonos, el enlace múltiple solo puede empezar en un sitio sin romper
+la cadena. El localizador solo hace falta cuando puede haber ambigüedad.
+:::
+
+### Ejemplo a medias
+
+*Nombra el hidrocarburo CH₃-CH=CH-CH₂-CH₃.*
+
+Cuenta los carbonos de la cadena: hay
+$\underline{\phantom{5}}$, así que la raíz es **pent-**.
+
+El enlace es $\underline{\phantom{\text{doble}}}$, así que la terminación
+es **-eno**.
+
+El doble enlace empieza en el carbono número
+$\underline{\phantom{2}}$ contando desde el extremo más cercano:
+
+$$\text{pent-}\underline{\phantom{2}}\text{-eno}$$
+
+### Ejercicios
+
+1. ● Escribe la fórmula molecular del eteno (2 carbonos, un doble enlace).
+2. ● Escribe la fórmula molecular del propino.
+3. ●● Nombra el hidrocarburo CH₂=CH-CH₂-CH₃.
+4. ●● Escribe la fórmula semidesarrollada del but-1-ino.
+5. ●●● El eteno (o etileno) es la materia prima del plástico más común, el polietileno. Escribe su fórmula semidesarrollada y explica, sin entrar en detalles técnicos, por qué un hidrocarburo con solo dos carbonos puede dar lugar a una cadena de plástico kilométrica.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: explica por qué el propano (C₃H₈) es un hidrocarburo
+saturado y el propeno (C₃H₆) no, aunque los dos tengan tres carbonos.
+:::
+
+## 4. Los grupos funcionales: cuando entran otros elementos
+
+Un hidrocarburo puro es solo carbono e hidrógeno. En cuanto se sustituye un
+hidrógeno por otro átomo o grupo de átomos —casi siempre con oxígeno o
+nitrógeno—, la molécula gana un comportamiento nuevo y característico: el
+**grupo funcional**.
+
+| Grupo funcional | Fórmula | Familia | Ejemplo |
+|---|---|---|---|
+| Hidroxilo | -OH | Alcohol | CH₃-CH₂-OH (etanol) |
+| Carbonilo | -CO- | Aldehído o cetona | CH₃-CHO (etanal) |
+| Carboxilo | -COOH | Ácido carboxílico | CH₃-COOH (ácido acético) |
+| Amino | -NH₂ | Amina | CH₃-NH₂ (metilamina) |
+
+Fíjate en que todos estos grupos comparten algo con los hidróxidos y los
+oxoácidos del tema anterior: son un pequeño conjunto de átomos que se
+comporta como una unidad y que marca el nombre de toda la molécula.
+
+![Los cuatro grupos funcionales de la unidad, comparados en paralelo.](figuras/grupos-funcionales.svg){#fig-grupos-funcionales fig-alt="Cuatro recuadros en fila, cada uno con la fórmula abreviada de un grupo funcional unido a R, que representa el resto de la cadena de carbono. De izquierda a derecha: R-OH, el grupo hidroxilo, de los alcoholes; R-CO-R prima, el grupo carbonilo, de aldehídos y cetonas; R-COOH, el grupo carboxilo, de los ácidos carboxílicos; y R-NH2, el grupo amino, de las aminas. La comparación deja ver que los cuatro comparten la misma cadena de carbono y solo cambia el pequeño grupo de átomos añadido al final."}
+
+### Ejemplo resuelto
+
+*Identifica el grupo funcional de la molécula CH₃-CH₂-CH₂-OH y nómbrala.*
+
+La cadena tiene tres carbonos (prop-) y un grupo -OH en el extremo: es un
+**alcohol**. Se nombra con la terminación **-ol**:
+
+$$\text{propan-1-ol}$$
+
+### Ejemplo resuelto
+
+*Identifica el grupo funcional de la molécula CH₃-COOH.*
+
+El grupo -COOH es el **carboxilo**: es un **ácido carboxílico**. Con dos
+carbonos en la cadena (contando el del grupo funcional), es el
+**ácido etanoico**, más conocido por su nombre tradicional: ácido acético,
+el del vinagre.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el alcohol con el ácido carboxílico solo porque los dos llevan
+oxígeno e hidrógeno.
+
+El alcohol tiene un único grupo **-OH** colgando de la cadena. El ácido
+carboxílico tiene el grupo **-COOH**, que incluye un carbono con un doble
+enlace a oxígeno y, además, un -OH. No es el mismo grupo con más átomos:
+es una combinación distinta, con una reactividad completamente distinta
+(por algo uno es un simple alcohol y el otro es ácido).
+:::
+
+### Ejemplo a medias
+
+*Identifica el grupo funcional de CH₃-CH₂-CHO y nombra su familia.*
+
+Localiza el grupo con el oxígeno unido por doble enlace al carbono, en el
+extremo de la cadena: es el grupo
+$\underline{\phantom{\text{carbonilo}}}$.
+
+Como está en un carbono de **extremo** de cadena, la familia es la de los
+$\underline{\phantom{\text{aldehídos}}}$.
+
+### Ejercicios
+
+1. ● ¿Qué grupo funcional tiene la molécula CH₃-CH₂-OH?
+2. ● ¿Qué grupo funcional tiene la molécula CH₃-COOH?
+3. ●● Identifica la familia de CH₃-NH₂ y explica en qué se diferencia de un hidrocarburo puro.
+4. ●● El etanol (CH₃-CH₂-OH) y el ácido acético (CH₃-COOH) tienen fórmulas parecidas. Compara sus grupos funcionales y explica por qué no son la misma sustancia.
+5. ●●● Busca qué grupo funcional tiene la molécula de la glucosa (contiene varios grupos -OH y un grupo carbonilo) y explica por qué se la considera una molécula con más de un grupo funcional, a diferencia de los compuestos monofuncionales de este tema.
+
+## 5. Compuestos orgánicos de interés industrial y biológico
+
+Todo lo que has visto hasta ahora no es un ejercicio abstracto: son piezas
+que reconocerás en la industria, en el supermercado y en tu propio cuerpo.
+
+- **Metano y butano**: los hidrocarburos más simples son el gas natural de
+  las cocinas y el gas de las bombonas, ambos usados como combustible por
+  la energía que liberan al arder.
+- **Eteno**: el punto de partida de gran parte de los plásticos, entre
+  ellos el polietileno de las bolsas y los envases.
+- **Etanol**: el alcohol de las bebidas fermentadas, pero también un
+  combustible renovable (biocombustible) cuando se obtiene de cultivos.
+- **Ácido acético**: el componente activo del vinagre, resultado de que
+  ciertas bacterias oxiden el etanol del vino.
+- **Glucosa y ácidos grasos**: moléculas orgánicas con varios grupos
+  funcionales que tu cuerpo usa como combustible biológico, del mismo modo
+  que un motor usa gasolina.
+
+Lo que tienen en común todos estos ejemplos es que su comportamiento —si
+arden bien, si son dulces, si huelen a vinagre, si sirven para fabricar un
+envase— se explica **enteramente** por la cadena de carbono y el grupo
+funcional que llevan, exactamente las dos ideas que has trabajado en este
+tema.
+
+### Ejercicios
+
+1. ● Cita dos hidrocarburos que se usen como combustible y di de qué familia son.
+2. ●● Explica por qué el etanol puede servir tanto para hacer una bebida como para mover un motor.
+3. ●● Relaciona el ácido acético del vinagre con el grupo funcional que estudiaste en el apartado 4.
+4. ●●● Investiga (o razona a partir de lo aprendido) por qué el polietileno, hecho solo de carbono e hidrógeno, es tan resistente a degradarse en el medio ambiente en comparación con una molécula biológica como la glucosa.
+
+## Resumen visual
+
+**Por qué el carbono es especial**
+
+Cuatro enlaces siempre, y capacidad de encadenarse consigo mismo
+(catenación) casi sin límite.
+
+**Los hidrocarburos**
+
+| Tipo | Enlace | Terminación | Fórmula general |
+|---|---|---|---|
+| Alcano | Simple | -ano | $\text{C}_n\text{H}_{2n+2}$ |
+| Alqueno | Doble | -eno | $\text{C}_n\text{H}_{2n}$ |
+| Alquino | Triple | -ino | $\text{C}_n\text{H}_{2n-2}$ |
+
+**Los grupos funcionales principales**
+
+| -OH | Alcohol |
+|---|---|
+| -CO- | Aldehído / cetona |
+| -COOH | Ácido carboxílico |
+| -NH₂ | Amina |
+
+**La idea de fondo**
+
+$$\text{cadena de carbono} + \text{grupo funcional} \ \longrightarrow \
+\text{propiedades de la molécula}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El carbono forma siempre cuatro enlaces y se encadena consigo mismo casi sin límite: por eso hay millones de compuestos orgánicos.
+2. Alcanos, alquenos y alquinos se distinguen por tener enlaces simples, dobles o triples entre carbonos, y se nombran con -ano, -eno o -ino.
+3. Con cuatro carbonos o más, el enlace múltiple necesita un localizador que indique su posición.
+4. Un grupo funcional es un átomo o grupo de átomos que da a la molécula su comportamiento característico: -OH es alcohol, -COOH es ácido.
+5. La misma lógica de cadena + grupo funcional explica desde el gas de la cocina hasta el azúcar de tu sangre.
+:::
+
+## Autoevaluación
+
+1. ¿Cuántos enlaces forma siempre un átomo de carbono?
+2. Escribe la fórmula molecular del hexano.
+3. Nombra el hidrocarburo CH₃-CH₂-CH₃.
+4. **Verdadero o falso, justificando:** «Un alqueno tiene la misma fórmula general que un alcano».
+5. Nombra el hidrocarburo CH₂=CH-CH₂-CH₃.
+6. ¿Qué grupo funcional tiene un compuesto con la terminación -ol?
+7. Identifica el grupo funcional y la familia de CH₃-CH₂-COOH.
+8. **Encuentra el error.** Un alumno dice que el metano y el metanol son la misma sustancia porque los dos empiezan por «met-». ¿Qué falla?
+9. Cita un compuesto orgánico de interés industrial y otro de interés biológico, explicados en el apartado 5.
+10. Explica con tus palabras qué es la catenación y por qué la tiene el carbono y no, por ejemplo, el oxígeno.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Cuatro**, siempre, porque tiene cuatro electrones de valencia y le faltan cuatro para completar el octeto.
+
+2. C₆H₁₄.
+
+3. **Propano.**
+
+4. **Falso.** El alcano sigue $\text{C}_n\text{H}_{2n+2}$ y el alqueno, $\text{C}_n\text{H}_{2n}$: para el mismo número de carbonos, el alqueno tiene dos hidrógenos menos, porque el doble enlace ocupa el lugar de dos hidrógenos.
+
+5. **But-1-eno.**
+
+6. El grupo **hidroxilo, -OH**, propio de los alcoholes.
+
+7. El grupo **carboxilo, -COOH**: es un **ácido carboxílico** (ácido propanoico).
+
+8. El metano (CH₄) es un hidrocarburo sin grupo funcional. El metanol (CH₃-OH) tiene un grupo -OH, es un alcohol, y su comportamiento químico es completamente distinto: el metano es un gas combustible y el metanol es un líquido tóxico. Compartir la raíz del nombre solo indica que los dos tienen un carbono, no que sean la misma sustancia.
+
+9. Por ejemplo, el eteno como materia prima de los plásticos (industrial) y la glucosa como combustible del metabolismo (biológico). Cualquier otro par razonado del apartado 5 es válido.
+
+10. La catenación es la capacidad de un elemento de formar enlaces consigo mismo, encadenándose. El carbono la tiene al máximo porque sus enlaces C-C son muy estables y direccionales; el oxígeno, en cambio, apenas forma cadenas largas porque sus pares de electrones libres hacen que esos enlaces sean mucho menos estables.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar la catenación del carbono | | | |
+| Formular y nombrar alcanos | | | |
+| Formular y nombrar alquenos y alquinos | | | |
+| Identificar grupos funcionales | | | |
+| Relacionar compuestos con su uso | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Constructor de moléculas"** — PhET Interactive Simulations, Universidad de Colorado. Permite construir hidrocarburos sencillos y ver su forma tridimensional, útil para visualizar las cadenas del apartado 2 y 3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/build-a-molecule>
+- **Química del carbono. Hidrocarburos** — Luis Ignacio García González, IES La Magdalena (Avilés), FisQuiWeb. Material de referencia sobre nomenclatura de hidrocarburos y grupos funcionales para 4º ESO. Licencia CC BY-NC-SA 2.5 España. <https://fisquiweb.es/>

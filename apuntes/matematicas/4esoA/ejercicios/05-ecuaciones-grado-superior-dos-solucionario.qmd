@@ -1,0 +1,128 @@
+---
+title: "Solucionario — Ecuaciones de grado superior a dos"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/05-ecuaciones-grado-superior-dos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ecuaciones de grado 3 y 4
+
+1. $x^2(x^2-5x-6)=x^2(x-6)(x+1)=0$. Soluciones: $x=0$ (doble), $x=6$, $x=-1$.
+
+2. $P(2)=8+4-20+8=0$: es raíz. Ruffini con $a=2$ da cociente
+   $x^2+3x-4=(x-1)(x+4)$. Soluciones: $x=2,1,-4$.
+
+3. Con $t=x^2$: $t^2-29t+100=0\Rightarrow t=25$ o $t=4$. Soluciones:
+   $x=\pm5,\pm2$.
+
+4. $P(4)=64-48-40+24=0$: es raíz. Ruffini con $a=4$ da cociente
+   $x^2+x-6=(x-2)(x+3)$. Soluciones: $x=4,2,-3$.
+
+5. $x^2(x^2-6x+8)=x^2(x-2)(x-4)=0$. Soluciones: $x=0$ (doble), $x=2$, $x=4$.
+
+6. $P(-2)=-8+38-30=0$: es raíz. Como no hay término en $x^2$, el dividendo
+   es $x^3+0x^2-19x-30$. Ruffini con $a=-2$ da cociente
+   $x^2-2x-15=(x-5)(x+3)$. Soluciones: $x=-2,5,-3$.
+
+7. El producto de las tres raíces conocidas es $(-1)\cdot(-2)\cdot5=10$.
+   Como el producto de las cuatro debe coincidir con el término
+   independiente, $20$: la raíz que falta es $20:10=2$.
+
+## Soluciones — 2. Problemas con ecuaciones de grado superior a dos
+
+1. El volumen es (lado por ancho por alto, tras recortar):
+   $x\cdot(24-2x)\cdot(18-2x)=640$; desarrollando,
+   $4x^3-84x^2+432x=640$, es decir $4x^3-84x^2+432x-640=0$, que dividido
+   entre 4 da $x^3-21x^2+108x-160=0$.
+
+2. $4^3-21\cdot4^2+108\cdot4-160=64-336+432-160=0$: la igualdad se
+   cumple.
+
+3. Ruffini con $a=4$ da cociente $x^2-17x+40=(x-5)(x-8)$. Las tres
+   soluciones son $x=4,5,8$.
+
+4. El intervalo válido es $0<x<9$: los tres valores, $4$, $5$ y $8$,
+   están dentro de él, así que **las tres** son físicamente aceptables
+   como lado del cuadrado recortado.
+
+5. El volumen es $x(x-2)(x-1)=60$; desarrollando,
+   $x^3-3x^2+2x=60$, es decir $x^3-3x^2+2x-60=0$.
+
+6. $5^3-3\cdot5^2+2\cdot5-60=125-75+10-60=0$: es raíz. Ruffini con $a=5$
+   da cociente $x^2+2x+12$, cuyo discriminante es $2^2-4\cdot1\cdot12=
+   4-48=-44<0$: no aporta soluciones reales. La única solución real de
+   la ecuación es $x=5$.
+
+7. La condición es $x>2$, y $5>2$: la solución $x=5$ sí cumple esa
+   condición, así que es la arista válida del depósito.
+
+## Soluciones — 3. Variantes de una ecuación
+
+1. $(-2)^3-4(-2)^2-7(-2)+10=-8-16+14+10=0$; $1^3-4\cdot1^2-7\cdot1+10=
+   1-4-7+10=0$; $5^3-4\cdot5^2-7\cdot5+10=125-100-35+10=0$. Las tres
+   comprobaciones dan cero: las tres son soluciones.
+
+2. $x(x^2-4x-7)=0$. Una solución es $x=0$. El discriminante de
+   $x^2-4x-7$ es $(-4)^2-4\cdot1\cdot(-7)=16+28=44>0$, así que aporta dos
+   soluciones reales más (irracionales): $x=2\pm\sqrt{11}$. En total, la
+   ecuación resultante **sigue teniendo tres** soluciones reales.
+
+3. $1^3-9\cdot1^2-7\cdot1+10=1-9-7+10=-5\neq0$: al cambiar el
+   coeficiente, $x=1$ **deja de ser** una raíz válida de la nueva
+   ecuación.
+
+4. En el ejercicio 2, al quitar el término independiente, la ecuación
+   conserva sus tres soluciones reales (aunque dos dejan de ser
+   números enteros), a diferencia del ejemplo resuelto del apartado,
+   donde esa misma operación reducía las soluciones reales de tres a
+   una sola.
+
+5. $2^3-12\cdot2^2+41\cdot2-42=8-48+82-42=0$;
+   $3^3-12\cdot3^2+41\cdot3-42=27-108+123-42=0$;
+   $7^3-12\cdot7^2+41\cdot7-42=343-588+287-42=0$. Las tres
+   comprobaciones dan cero.
+
+6. $x(x^2-12x+41)=0$. Una solución es $x=0$. El discriminante de
+   $x^2-12x+41$ es $(-12)^2-4\cdot1\cdot41=144-164=-20<0$: no aporta
+   soluciones reales. A diferencia del ejercicio 2 de este apartado, aquí
+   **sí** se pierden soluciones reales, porque en este caso el
+   discriminante del cociente de segundo grado es negativo.
+
+7. Que se mantengan las tres soluciones reales o se reduzcan a una sola
+   depende del signo del discriminante del cociente de segundo grado que
+   queda tras sacar el factor común $x$: si ese discriminante es
+   positivo (ejercicio 2 de este apartado), la parte cuadrática aporta
+   dos soluciones reales más; si es negativo (ejercicio 6), esa parte no
+   aporta ninguna, y solo queda $x=0$.
+
+## Reto final
+
+1. $2^3-12\cdot2^2+41\cdot2-42=8-48+82-42=0$: $x=2$ es raíz. Ruffini con
+   $a=2$ da cociente $x^2-10x+21=(x-3)(x-7)$, así que la factorización
+   completa es $(x-2)(x-3)(x-7)$: coincide con la obtenida en el
+   apartado 3.
+
+2. $x(x^2-21x+108)=0$. El discriminante de $x^2-21x+108$ es
+   $(-21)^2-4\cdot1\cdot108=441-432=9>0$, con raíz cuadrada exacta 3:
+   $x=\dfrac{21\pm3}{2}$, es decir $x=12$ o $x=9$. La ecuación resultante
+   tiene **tres** soluciones reales: $x=0,9,12$.
+
+3. En una lámina de dimensiones $a$ por $b$ a la que se le recorta en
+   cada esquina un cuadrado de lado $x$, el volumen de la caja resultante
+   es $x\cdot(a-2x)\cdot(b-2x)$: un producto de tres factores, cada uno
+   de grado 1 en $x$, así que, al desarrollarlo, el término de mayor
+   grado es $x^3$ y aparecen también términos en $x^2$ y en $x$, pero
+   nunca en $x^4$. Una ecuación bicuadrada, en cambio, es de grado 4 y
+   solo tiene términos en $x^4$, $x^2$ y el independiente: no puede
+   surgir de ese modelo de volumen.
+
+4. Como mucho, una ecuación de grado 5 tiene **5** soluciones reales. No
+   siempre se alcanza ese máximo: al ser de grado impar, garantiza al
+   menos una solución real, pero las demás pueden ser complejas (y, como
+   las soluciones complejas de una ecuación con coeficientes reales
+   aparecen siempre por pares), el número total de soluciones reales de
+   una ecuación de grado 5 solo puede ser 1, 3 o 5.

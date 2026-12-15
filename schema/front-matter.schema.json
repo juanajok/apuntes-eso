@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://apuntes-ciencias-eso/schema/front-matter.schema.json",
+  "title": "Front matter de un apunte",
+  "description": "Contrato formal del front matter YAML de cada .qmd del proyecto. scripts/validar.py comprueba la parte de esto que se puede comprobar sin una librería YAML (ver su docstring); este fichero es la referencia legible de la que se deriva ese código, y sirve para validar el front matter con herramientas externas (p. ej. `check-jsonschema` sobre el YAML ya parseado) si en algún momento se quiere automatizar en CI. No es él quien ejecuta la validación del proyecto hoy.",
+  "type": "object",
+  "required": [
+    "title", "asignatura", "curso", "tema", "sesiones_estimadas", "modo",
+    "licencia", "saberes_basicos", "curriculo", "criterios_evaluacion",
+    "objetivos", "fuentes", "trazabilidad", "dua"
+  ],
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "asignatura": {
+      "type": "string",
+      "enum": ["Física y Química", "Biología y Geología", "Matemáticas"]
+    },
+    "curso": { "type": "string", "pattern": "^[1-4]º ESO$" },
+    "tema": { "type": "integer", "minimum": 1 },
+    "sesiones_estimadas": { "type": "integer", "minimum": 1 },
+    "modo": {
+      "type": "string",
+      "enum": ["original", "derivado"],
+      "description": "original: texto de elaboración propia (ver APUNTES.md, 'Uso de fuentes'). derivado: adaptación de UNA fuente aprobada en fuentes/FUENTES.md, cuya licencia se hereda."
+    },
+    "licencia": {
+      "type": "string",
+      "enum": ["CC BY-SA 4.0", "CC BY-NC-SA 4.0", "CC BY 4.0"]
+    },
+    "sentido_cientifico": {
+      "type": "string",
+      "description": "Solo Física y Química: bloque del Decreto 65/2022 (La medida, La materia, El cambio, La interacción, La energía)."
+    },
+    "sentido_matematico": {
+      "type": "string",
+      "description": "Solo Matemáticas: sentido del Decreto 65/2022 (numérico, de la medida, espacial, algebraico, estocástico)."
+    },
+    "saberes_basicos": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Copia literal (o resumen fiel) del bloque de saberes básicos del decreto que cubre este tema."
+    },
+    "curriculo": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Referencia al decreto y puntero al .md correspondiente en curriculo/."
+    },
+    "criterios_evaluacion": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["codigo", "texto", "donde"],
+        "properties": {
+          "codigo": {
+            "type": "string",
+            "pattern": "^\\d+\\.\\d+$",
+            "description": "Código del criterio tal como aparece en el decreto, p. ej. '1.2'."
+          },
+          "texto": { "type": "string", "minLength": 1 },
+          "donde": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Debe citar explícitamente el/los apartado(s) numerados del cuerpo donde se trabaja ('Apartado 3 y apartado 7: ...'). trazabilidad[].criterio se deriva de aquí."
+          }
+        }
+      }
+    },
+    "objetivos": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Empieza por un verbo observable (nunca 'conocer', 'entender', 'saber', 'comprender', 'aprender', 'asimilar', 'familiarizarse')."
+      }
+    },
+    "fuentes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "documento", "autoria", "uso"],
+        "properties": {
+          "id": { "type": "string" },
+          "documento": { "type": "string" },
+          "autoria": { "type": "string" },
+          "uso": {
+            "type": "string",
+            "description": "Qué se consultó de la fuente. En modo original NUNCA describe texto reproducido, solo consulta de alcance/orden/dificultad (ver APUNTES.md)."
+          }
+        }
+      }
+    },
+    "trazabilidad": {
+      "type": "array",
+      "description": "Cierra el ciclo objetivo -> dónde se trabaja -> qué criterio de evaluación sirve. Añadido en 2026 sobre los 61 apuntes existentes (ver scripts/aplicar_enriquecimiento.py); a partir de ahora es obligatorio en apuntes nuevos y scripts/validar.py lo exige.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["objetivo", "actividades", "criterio"],
+        "properties": {
+          "objetivo": {
+            "type": "string",
+            "description": "Debe coincidir literalmente con una entrada de `objetivos`."
+          },
+          "actividades": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Apartado(s) numerado(s) del cuerpo donde se trabaja el objetivo, con su título entre paréntesis."
+          },
+          "criterio": {
+            "type": "string",
+            "pattern": "^(\\d+\\.\\d+)(,\\s*\\d+\\.\\d+)*$",
+            "description": "Código(s) de `criterios_evaluacion` que este objetivo sirve. Puede llevar un comentario YAML '# inferido, no citado en `donde`' cuando el apartado no aparece citado literalmente en ningún `donde` y se ha asignado el criterio general de la unidad."
+          }
+        }
+      }
+    },
+    "dua": {
+      "type": "object",
+      "description": "Documenta, con lenguaje llano y sin inventar capacidades que el apunte no tiene, qué elementos de las pautas DUA (CAST) están efectivamente presentes en ESTE apunte. No es una promesa de formatos alternativos que no existen (audio, braille, LSE): documenta lo que APUNTES.md ya exige de forma estructural (resumen visual + tabla + texto, andamiaje graduado en tres niveles, gancho contextual).",
+      "required": ["representacion", "accion_expresion", "implicacion"],
+      "properties": {
+        "representacion": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Principio 'múltiples formas de representación': por qué canal(es) además del texto se ofrece la información."
+        },
+        "accion_expresion": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Principio 'múltiples formas de acción y expresión': cómo puede demostrar el alumnado lo aprendido a distintos niveles (●/●●/●●●, andamiaje ejemplo resuelto -> a medias -> ejercicios)."
+        },
+        "implicacion": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Principio 'múltiples formas de implicación': qué sostiene el interés y la relevancia percibida (normalmente, el gancho inicial)."
+        }
+      }
+    }
+  }
+}

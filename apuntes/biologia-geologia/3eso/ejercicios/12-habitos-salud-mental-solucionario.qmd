@@ -1,0 +1,82 @@
+---
+title: "Solucionario — Hábitos saludables y salud mental"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/12-habitos-salud-mental-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El sueño
+
+1. Por ejemplo: mientras se duerme, el cerebro reorganiza y fija los conocimientos adquiridos durante el día, y el cuerpo libera la hormona encargada del crecimiento. (También serían válidas: las defensas del organismo se restablecen, o el cerebro elimina sustancias de desecho que se han ido acumulando mientras se estaba despierto).
+
+2. Entre ocho y nueve horas, aproximadamente.
+
+3. No es simplemente cuestión de proponérselo: en esta etapa de la vida, el propio cuerpo retrasa por sí solo el momento en que aparece la sensación de sueño, sin que la persona pueda decidirlo por voluntad. Es un cambio fisiológico característico de esta edad, y por eso el cuerpo tiende a estar preparado para dormirse más tarde de lo que le pide un horario escolar madrugador, aunque la persona quiera acostarse antes.
+
+4. Porque la luz que emiten las pantallas es interpretada por el cerebro como si todavía fuera de día, lo que retrasa todavía más la aparición de la señal natural de sueño. A ese retraso biológico se suma, además, el propio tiempo que se dedica a mirar la pantalla en lugar de dormir.
+
+5. Dormir poco entre semana y compensarlo durmiendo mucho el fin de semana no soluciona el problema porque los procesos que ocurren durante el sueño —como la consolidación de lo aprendido cada día— tienen lugar noche a noche, y lo que no ha ocurrido una noche concreta no se recupera del todo durmiendo más otro día. Además, dormir hasta muy tarde el fin de semana desplaza el ritmo interno del sueño, de modo que el domingo por la noche cuesta más conciliarlo y el lunes se empieza la semana con un déficit todavía mayor.
+
+## Soluciones — 2. Alimentación y actividad física
+
+6. Por ejemplo: una alimentación variada es recomendable porque ningún alimento aporta por sí solo todos los nutrientes necesarios; y una alimentación con abundantes vegetales aporta fibra, vitaminas y minerales, y la fibra además regula la velocidad de absorción de otros nutrientes.
+
+7. Se recomienda, de manera aproximada, unos sesenta minutos cada día practicando algún tipo de movimiento de intensidad media o alta.
+
+8. Porque el ejercicio físico actúa también sobre el sistema nervioso: se ha comprobado que mejora el estado de ánimo, reduce la ansiedad de forma medible y favorece tanto el sueño como la memoria, además de sus efectos conocidos sobre el corazón, los pulmones y los huesos.
+
+9. Sí, a pesar de entrenar con regularidad. Ser sedentario no equivale a no practicar deporte, sino a permanecer sentado durante tramos largos y continuados; alguien puede cumplir perfectamente con sus sesiones semanales de entrenamiento y, aun así, pasar la inmensa mayoría de las horas del día inmóvil frente al escritorio o la pantalla, sin que esas sesiones puntuales compensen ese patrón general.
+
+10. Porque comer mientras se presta atención a una pantalla distrae de las propias sensaciones corporales, entre ellas la sensación de saciedad, que es la señal que indica que ya se ha comido suficiente. Al no prestar atención a esa señal, resulta más fácil seguir comiendo más allá del punto en el que el cuerpo ya estaba satisfecho.
+
+## Soluciones — 3. Postura y pantallas
+
+11. Por ejemplo: mantener la espalda apoyada en el respaldo y los pies en el suelo, y colocar la pantalla a la altura de los ojos.
+
+12. Porque al inclinar la cabeza hacia abajo para mirar el móvil, el peso efectivo que debe soportar el cuello aumenta considerablemente, y mantener esa postura durante mucho tiempo y de forma repetida acaba pasando factura a la columna. Subir el aparato a la altura de los ojos evita esa inclinación y reduce esa carga sobre el cuello.
+
+13. Porque lo verdaderamente problemático no es mirar una pantalla en sí, sino lo que ese tiempo deja de dedicarse a otras actividades necesarias, como dormir, moverse físicamente o relacionarse cara a cara con otras personas.
+
+14. Porque muchas aplicaciones están diseñadas deliberadamente para maximizar el tiempo que se pasa usándolas, mediante recompensas variables y contenido que no tiene un final natural. Cuesta dejarlas no solo por una cuestión de voluntad personal, sino porque están pensadas precisamente para que resulte difícil abandonarlas.
+
+15. Por ejemplo: activar en el propio dispositivo un modo de luz cálida a partir de una hora determinada de la tarde, ya que reduce el tipo de luz que más retrasa la señal natural de sueño; y dejar el móvil cargando fuera de la habitación durante la noche, de modo que la última decisión sobre usarlo o no se tome antes de entrar en el dormitorio y no ya tumbado en la cama.
+
+## Soluciones — 4. El estrés
+
+16. Principalmente la adrenalina y el cortisol.
+
+17. El estrés adaptativo es de corta duración, aparece ante una situación puntual y tiene un efecto positivo: activa al organismo, ayuda a concentrarse y puede mejorar el rendimiento. El estrés crónico, en cambio, se mantiene sostenido en el tiempo y no cumple ninguna función útil, sino que agota al organismo y acaba teniendo consecuencias negativas.
+
+18. Por ejemplo: problemas de sueño y dificultad para concentrarse. (También serían válidas: molestias digestivas, defensas bajas o estado de ánimo bajo).
+
+19. Es un estrés adaptativo, porque se trata de una situación puntual y de corta duración —el examen del día siguiente— que activa al organismo y ayuda a concentrarse en la preparación, sin mantenerse de forma sostenida en el tiempo.
+
+20. Evitar hablar del problema no hace que este desaparezca: la dificultad con la asignatura sigue existiendo exactamente igual, y a eso se añade que, al no abordarla, puede ir creciendo la sensación de no ser capaz de solucionarla. A la larga, esa evitación puede alimentar el propio malestar en lugar de reducirlo.
+
+## Soluciones — 5. Cuando algo deja de ser normal
+
+21. Los trastornos de la conducta alimentaria, las adicciones —a sustancias o a comportamientos— y los trastornos del sueño.
+
+22. Por ejemplo: que la situación se mantenga en el tiempo durante semanas, y que afecte a la vida diaria, como los estudios o las amistades. (También serían válidas: que escape al control de la persona, o que se oculte activamente).
+
+23. El hecho de que ese chico dedique esfuerzo activo a disimular que ha dejado de ver a sus amigos sugiere que él mismo percibe que ese cambio no es normal o no sería bien recibido por su familia, lo que indica que el problema ya tiene cierta entidad aunque, precisamente por ese disimulo, resulte invisible desde fuera.
+
+24. Debería contárselo a un adulto de confianza, como un familiar o el departamento de orientación. Contarlo no es traicionar a la amiga: guardar en secreto algo que le puede estar afectando gravemente a su salud no protege a esa persona, sino que la deja sola frente a un problema que necesita ayuda profesional para resolverse, y compartirlo con un adulto es la forma de conseguir esa ayuda.
+
+25. Es un error porque los trastornos de la conducta alimentaria son problemas de salud, con causas complejas, y no una simple cuestión de carácter o de esfuerzo personal. Considerarlo una falta de voluntad tiene, además, la consecuencia añadida de generar vergüenza o culpa en quien lo sufre, lo que puede hacer que tarde más en pedir ayuda o que ni siquiera se atreva a hacerlo, precisamente cuando pedir ayuda cuanto antes es lo que mejor funciona.
+
+## Soluciones — 6. Los hábitos también son colectivos
+
+26. Por ejemplo, subir por las escaleras en lugar de usar el ascensor: supone actividad física para la persona y, además, un menor consumo de energía eléctrica.
+
+27. No depende únicamente de la persona. Hace falta, por ejemplo, que exista una acera o un carril bici seguro por el que circular, y que la distancia y la seguridad del trayecto lo hagan razonable; si esas condiciones no existen, la posibilidad de elegir ese hábito se reduce mucho, por mucha voluntad que tenga la persona.
+
+28. Porque cuando el entorno no ofrece las condiciones necesarias para adoptar un hábito saludable —por ejemplo, si no hay ninguna opción de transporte seguro distinta del coche, o si la comida saludable es mucho más cara que la que no lo es—, exigir ese hábito únicamente a la voluntad individual ignora las dificultades reales que esa persona tiene para cambiarlo por sí sola.
+
+29. Al existir un trayecto seguro, es más probable que alumnos que antes iban en coche o autobús decidan ir andando o en bicicleta, lo que aumentaría su actividad física diaria de forma casi automática, sin necesidad de un esfuerzo añadido de voluntad; la decisión colectiva estaría facilitando un hábito que antes resultaba más difícil de mantener.
+
+30. Por ejemplo, llevar la comida de casa en un recipiente reutilizable en lugar de comprar productos envasados individualmente: el beneficio personal es comer algo más ajustado a las propias necesidades nutricionales, y el beneficio colectivo es generar menos residuos de envases de un solo uso.

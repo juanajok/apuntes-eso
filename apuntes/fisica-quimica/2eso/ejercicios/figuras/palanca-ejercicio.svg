@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Palanca con una fuerza conocida y una resistencia por calcular</title>
+  <desc id="desc">Una palanca apoyada en un punto de giro. A 90 centímetros del apoyo, en un extremo, se aplica una fuerza de 60 newtons hacia abajo. En el otro extremo, a 30 centímetros del apoyo, hay una resistencia desconocida que se representa con una flecha y un signo de interrogación, para que se calcule su valor máximo aplicando la ley de la palanca.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="fpal" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <marker id="fres" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#4a7fb5"/>
+  </marker>
+  <text x="360" y="30" class="tt" text-anchor="middle">¿Qué resistencia puedes vencer?</text>
+  <rect x="90" y="164" width="540" height="12" rx="3" fill="#7b8794" fill-opacity="0.5" stroke="#52606d" stroke-width="1.6"/>
+  <path d="M 470 178 l -16 24 h 32 z" fill="#52606d"/>
+  <text x="470" y="148" class="pq" text-anchor="middle">apoyo</text>
+  <line x1="120" y1="124" x2="120" y2="158" stroke="#c0563a" stroke-width="3" marker-end="url(#fpal)"/>
+  <text x="120" y="114" class="et" text-anchor="middle">F = 60 N</text>
+  <line x1="590" y1="158" x2="590" y2="124" stroke="#4a7fb5" stroke-width="3" marker-end="url(#fres)"/>
+  <text x="590" y="114" class="et" text-anchor="middle">R = ?</text>
+  <path d="M 120 192 H 470" stroke="#3d7ea6" stroke-width="1.6"/>
+  <path d="M 120 188 v 8 M 470 188 v 8" stroke="#3d7ea6" stroke-width="1.6"/>
+  <text x="295.0" y="186" class="pq" text-anchor="middle">90 cm</text>
+  <path d="M 470 222 H 590" stroke="#3d7ea6" stroke-width="1.6"/>
+  <path d="M 470 218 v 8 M 590 218 v 8" stroke="#3d7ea6" stroke-width="1.6"/>
+  <text x="530.0" y="216" class="pq" text-anchor="middle">30 cm</text>
+  <text x="60" y="232" class="pq" text-anchor="start">Aplicas 60 N a 90 cm del apoyo. Calcula la resistencia máxima</text>
+  <text x="60" y="250" class="pq" text-anchor="start">que puedes vencer si está a 30 cm, al otro lado.</text>
+</svg>

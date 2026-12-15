@@ -1,0 +1,291 @@
+---
+title: "Estadística bidimensional y regresión lineal"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 12
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Estrategias de recogida y organización de datos de situaciones de la
+  vida cotidiana que involucren una variable bidimensional.
+  Interpretación de la relación entre dos variables, valorando
+  gráficamente con herramientas tecnológicas la pertinencia de realizar
+  una regresión lineal. Ajuste lineal con herramientas tecnológicas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Reformular problemas matemáticos de forma verbal y gráfica, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+    donde: "Apartado 1: describir con palabras la tendencia que muestra un diagrama de dispersión es reformular gráficamente la relación entre dos variables."
+  - codigo: "2.2"
+    texto: "Seleccionar las soluciones óptimas de un problema valorando tanto la corrección matemática como sus implicaciones desde diferentes perspectivas."
+    donde: "Apartado 2: decidir si una predicción obtenida con la recta de regresión es fiable (interpolación) o arriesgada (extrapolación) exige valorar la predicción más allá de su corrección aritmética."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+    donde: "Apartado 3: interpretar y comunicar, con terminología apropiada, qué indica el signo y el valor del coeficiente de correlación en un contexto real."
+objetivos:
+  - "Representar e interpretar un diagrama de dispersión (nube de puntos), reconociendo si la relación entre dos variables parece positiva, negativa o nula"
+  - "Utilizar la ecuación de la recta de regresión para predecir un valor, distinguiendo entre interpolación (fiable) y extrapolación (arriesgada)"
+  - "Interpretar el coeficiente de correlación de dos variables, reconociendo su signo y la fuerza de la relación"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/09_Probabilidad4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de los datos bidimensionales (apartado 2: diagrama de dispersión, recta de regresión y correlación) en 4º ESO A. Se comprobó que las tablas, gráficos, parámetros de centralización y dispersión de una variable ya se cubrieron en 2º y 3º de ESO, por lo que este apunte se centra exclusivamente en la estadística bidimensional, genuinamente nueva. La propia fuente advierte de que la fórmula para calcular a mano la recta de regresión y el coeficiente de correlación \"es complicada y está fuera del alcance de este curso\", y recomienda obtenerlas con la hoja de cálculo; este apunte sigue ese mismo criterio: no se calculan a mano, se interpretan los resultados que daría la tecnología. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Representar e interpretar un diagrama de dispersión (nube de puntos), reconociendo si la relación entre dos variables parece positiva, negativa o nula"
+    actividades: "Apartado 1 (Diagrama de dispersión), ejemplo resuelto y ejercicios"
+    criterio: "1.1"
+  - objetivo: "Utilizar la ecuación de la recta de regresión para predecir un valor, distinguiendo entre interpolación (fiable) y extrapolación (arriesgada)"
+    actividades: "Apartado 2 (Recta de regresión y predicción), ejemplo resuelto y ejercicios"
+    criterio: "2.2"
+  - objetivo: "Interpretar el coeficiente de correlación de dos variables, reconociendo su signo y la fuerza de la relación"
+    actividades: "Apartado 3 (Coeficiente de correlación), ejemplo resuelto y ejercicios"
+    criterio: "8.2"
+dua:
+  representacion: "La misma pareja de variables (horas de estudio y nota) se sigue a lo largo de los tres apartados, primero como nube de puntos, después como recta de regresión y por último como coeficiente de correlación, para que la conexión entre las tres ideas sea explícita."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "Los ejemplos usan contextos variados y reconocibles (precio de un piso, ventas de bufandas, crecimiento de un árbol), mostrando que la estadística bidimensional aparece en decisiones económicas y cotidianas, no solo en el aula."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | E · Estadística |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Tablas, gráficos, medidas de centralización y dispersión de una variable (tema 11, 2º ESO; tema 12, 3º ESO); pendiente y ecuación de una recta $y=mx+n$ (tema 7, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Representar e interpretar** un diagrama de dispersión.
+2. **Utilizar** la recta de regresión para hacer predicciones fiables.
+3. **Interpretar** el coeficiente de correlación de dos variables.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula la media de estos datos: $3, 5, 7, 9$ (tema 11, 2º ESO).
+2. Calcula $y$ si $y=2x+1$ y $x=4$ (tema 7, 2º ESO).
+3. ¿Qué significa que la pendiente de una recta sea negativa?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\dfrac{3+5+7+9}{4}=\dfrac{24}{4}=6$.
+2. $y=2\cdot4+1=9$.
+3. Que la recta decrece: baja de izquierda a derecha.
+
+Hasta ahora has estudiado **una** variable a la vez (notas, alturas...).
+Este tema estudia **dos** variables juntas, para ver si están
+relacionadas.
+:::
+
+## ¿Están relacionadas dos variables?
+
+Hasta ahora has estudiado variables estadísticas una por una: la nota de
+un examen, la altura de un grupo de personas. Pero muchas preguntas
+interesantes comparan **dos** variables a la vez: ¿las personas que
+estudian más sacan mejores notas? ¿Cuánto más? ¿Se puede predecir el
+precio de un piso a partir de su superficie? Este tema aprende a
+representar, predecir e interpretar la relación entre dos variables.
+
+## 1. Diagrama de dispersión
+
+::: {.callout-note title="Vocabulario"}
+Un **diagrama de dispersión** (o **nube de puntos**) representa cada
+pareja de datos $(x,y)$ como un punto en el plano cartesiano. Sirve para
+ver, de un vistazo, si dos variables parecen estar relacionadas.
+:::
+
+### Ejemplo resuelto
+
+*Un grupo de estudiantes registró sus horas de estudio semanales ($x$) y
+su nota en el examen ($y$):*
+
+| Horas de estudio ($x$) | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Nota ($y$) | 3 | 4 | 5 | 6 | 7 | 9 |
+
+*Describe la tendencia del diagrama de dispersión de estos datos.*
+
+Al representar cada pareja como un punto, se observa que, a medida que
+aumentan las horas de estudio, la nota también tiende a aumentar: los
+puntos forman una nube que **sube** de izquierda a derecha. Se dice que
+la relación entre las dos variables es **positiva**.
+
+::: {.callout-tip title="Recuerda"}
+Una relación es **positiva** si, al aumentar $x$, tiende a aumentar $y$
+(la nube sube); es **negativa** si, al aumentar $x$, tiende a disminuir
+$y$ (la nube baja); es **nula** si no hay ninguna tendencia clara (la
+nube no sube ni baja).
+:::
+
+### Ejercicios
+
+1. ● Con la tabla horas de sueño ($x$): $4,5,6,7,8$; horas de concentración en clase ($y$): $2,3,5,6,8$, indica si la relación parece positiva, negativa o nula.
+2. ● Con la tabla temperatura exterior en °C ($x$): $5,10,15,20,25$; ventas de bufandas ($y$): $80,60,45,30,10$, indica si la relación parece positiva, negativa o nula.
+3. ●● Con la tabla número de zapato ($x$): $38,40,42,44$; nota media en Lengua ($y$): $7,6,8,7$, indica si la relación parece positiva, negativa o nula, y explica por qué en este caso no cabría esperar una relación de causa-efecto, aunque los datos muestren algún patrón.
+4. ●●● Propón dos variables de la vida cotidiana que creas que tendrían relación positiva, y otras dos que creas que tendrían relación negativa. Justifica tu elección.
+
+## 2. Recta de regresión y predicción
+
+::: {.callout-note title="Vocabulario"}
+La **recta de regresión** es la recta que mejor se ajusta a una nube de
+puntos. Su fórmula exacta se calcula con la calculadora o una hoja de
+cálculo; en este tema se usa la ecuación ya calculada para hacer
+**predicciones**: sustituir un valor de $x$ y obtener el $y$ esperado.
+:::
+
+### Ejemplo resuelto
+
+*La recta de regresión de la nota ($y$) en función de las horas de
+estudio ($x$), calculada con una hoja de cálculo a partir de los datos
+del apartado 1, es $y=1{,}2x+2$. Predice la nota de quien estudia 3
+horas, y la de quien estudia 12 horas. ¿Son ambas predicciones igual de
+fiables?*
+
+Para $x=3$ (dentro del rango de datos observado, entre 1 y 6 horas):
+
+$$y=1{,}2\cdot3+2=3{,}6+2=5{,}6$$
+
+Esta predicción es una **interpolación**: está dentro del rango de datos
+observado, así que es razonablemente fiable.
+
+Para $x=12$ (muy por encima del rango observado):
+
+$$y=1{,}2\cdot12+2=14{,}4+2=16{,}4$$
+
+Esta predicción es una **extrapolación** muy alejada del rango de datos
+($1$ a $6$ horas), y además no tiene sentido: las notas van de $0$ a
+$10$, así que $16{,}4$ no puede ser una nota real. Esta predicción **no
+es fiable**.
+
+![La zona azul es donde hay datos reales; la naranja, donde solo se extrapola.](figuras/diagrama-dispersion-recta-regresion.svg){#fig-diagrama-dispersion fig-alt="Un diagrama de dispersión con seis puntos que muestran una tendencia claramente creciente: las parejas (1,3), (2,4), (3,5), (4,6), (5,7) y (6,9), donde el eje X son las horas de estudio semanales y el eje Y es la nota del examen. Sobre la nube se ha dibujado, en dorado, la recta de regresión y = 1,2x + 2. El fondo está dividido en dos zonas: una azul clara, entre x=1 y x=6, con los datos observados, etiquetada 'datos observados (interpolación)'; y una naranja clara, fuera de ese rango, etiquetada 'extrapolación'. Dentro de la zona azul se marca la predicción para tres horas de estudio (nota 5,6), muy cercana al dato real, como predicción fiable. En la zona naranja se marca la predicción para doce horas de estudio (nota 16,4), muy alejada del rango observado, como predicción no fiable."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar la recta de regresión para predecir muy lejos del rango de datos
+observado (**extrapolar**) con la misma confianza que para predecir
+dentro de ese rango (**interpolar**). Cuanto más lejos del rango
+original, menos fiable es la predicción.
+:::
+
+### Ejercicios
+
+1. ● La recta de regresión del gasto mensual en electricidad ($y$, en €) en función de los grados bajo cero de la temperatura media ($x$) es $y=8x+40$. Predice el gasto para $x=5$.
+2. ● Con la misma recta, predice el gasto para $x=0$.
+3. ●● Los datos de la recta anterior se obtuvieron con temperaturas entre $x=0$ y $x=10$. ¿Es fiable usarla para predecir el gasto con $x=25$? Razona tu respuesta.
+4. ●●● La recta de regresión de la altura de un árbol ($y$, en metros) en función de su edad ($x$, en años) es $y=0{,}4x+1$, calculada con árboles de entre 2 y 15 años. Predice la altura a los 8 años y a los 60 años. ¿Cuál de las dos predicciones es más fiable? ¿Tiene sentido la otra?
+
+### Ejemplo a medias
+
+*La recta de regresión de las ventas semanales ($y$, en unidades) en
+función del precio en euros ($x$) es $y=-2x+50$. Predice las ventas para
+un precio de $15$ €.*
+
+$$y=-2\cdot\underline{\phantom{15}}+50=\underline{\phantom{-30}}+50=\underline{\phantom{20}}$$
+
+## 3. Coeficiente de correlación
+
+::: {.callout-note title="Vocabulario"}
+El **coeficiente de correlación** ($r$) mide, con un número entre $-1$ y
+$1$, si la relación entre dos variables es fuerte y en qué sentido:
+
+- $r=1$: correlación perfecta positiva. $r=-1$: correlación perfecta negativa.
+- $r=0$: correlación nula (no hay relación lineal).
+- Cuanto más cerca de $1$ o de $-1$, más **fuerte** es la relación; cuanto más cerca de $0$, más **débil**.
+:::
+
+### Ejemplo resuelto
+
+*El coeficiente de correlación entre las horas de estudio y la nota del
+grupo del apartado 1 es $r=0{,}92$. Interpreta este valor.*
+
+Como $r=0{,}92$ es positivo y está muy cerca de $1$, la relación es
+**positiva y fuerte**: cuantas más horas de estudio, mayor tiende a ser
+la nota, y los puntos de la nube están bastante cerca de la recta de
+regresión.
+
+::: {.callout-tip title="Recuerda"}
+Un coeficiente de correlación alto **no** demuestra que una variable sea
+la causa de la otra. Por ejemplo, las ventas de helados y los ahogamientos
+en piscinas están correlacionados positivamente, pero ninguno causa el
+otro: ambos aumentan en verano por una tercera variable, la temperatura.
+:::
+
+### Ejercicios
+
+1. ● El coeficiente de correlación entre la altura y el peso de un grupo de personas es $r=0{,}87$. Interpreta el valor.
+2. ● El coeficiente de correlación entre el número de zapato y la nota en Lengua de un grupo de estudiantes es $r=0{,}04$. Interpreta el valor.
+3. ●● El coeficiente de correlación entre la temperatura exterior y las ventas de bufandas es $r=-0{,}91$. Interpreta el signo y la fuerza de la relación.
+4. ●●● Explica por qué un coeficiente de correlación cercano a $0$ no significa necesariamente que las dos variables no tengan ninguna relación, sino que no tienen una relación **lineal** fuerte (pista: piensa en una relación en forma de parábola, como las del tema 8 de este curso).
+
+## Resumen visual
+
+**Diagrama de dispersión**: cada pareja de datos, un punto → la nube sube (positiva), baja (negativa) o no muestra tendencia (nula).
+
+**Recta de regresión**: se calcula con tecnología → sirve para predecir → interpolar (dentro del rango) es fiable, extrapolar (muy fuera) es arriesgado.
+
+**Coeficiente de correlación**: número entre $-1$ y $1$ → el signo indica el sentido, la cercanía a $\pm1$ indica la fuerza.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Un diagrama de dispersión representa cada pareja de datos como un punto, para ver si dos variables están relacionadas.
+2. La relación puede ser positiva (la nube sube), negativa (baja) o nula (sin tendencia clara).
+3. La recta de regresión, calculada con tecnología, sirve para predecir; interpolar es más fiable que extrapolar.
+4. El coeficiente de correlación $r$ va de $-1$ a $1$: su signo indica el sentido y su cercanía a los extremos, la fuerza de la relación.
+5. Una correlación alta no implica que una variable cause la otra.
+:::
+
+## Autoevaluación
+
+1. Con la tabla horas de ejercicio semanal ($x$): $0,2,4,6,8$; horas de sueño ($y$): $6, 6{,}5, 7, 7{,}5, 8{,}5$, indica si la relación parece positiva, negativa o nula.
+2. La recta de regresión del precio de un piso ($y$, en miles de €) en función de su superficie ($x$, en m²) es $y=1{,}5x+20$. Predice el precio de un piso de $80$ m².
+3. Con la misma recta, predice el precio de un piso de $500$ m². ¿Es fiable esta predicción si los datos originales eran de pisos de entre $40$ y $120$ m²?
+4. El coeficiente de correlación entre la superficie y el precio de los pisos es $r=0{,}95$. Interpreta el valor.
+5. El coeficiente de correlación entre el color del coche y su consumo de combustible es $r=0{,}02$. Interpreta el valor.
+6. El coeficiente de correlación entre la velocidad del viento y la sensación térmica es $r=-0{,}78$. Interpreta el signo y la fuerza de la relación.
+7. Indica si esperarías que la relación entre "horas viendo la televisión" y "nota media" fuera positiva, negativa o nula, y justifica tu respuesta.
+8. **Verdadero o falso, justificando:** «Un coeficiente de correlación de $r=0{,}99$ significa que aumentar $x$ siempre provoca que aumente $y$ (relación de causa-efecto)».
+9. **Encuentra el error.** Un alumno tiene una recta de regresión calculada con datos de temperaturas entre $10°C$ y $30°C$, y la usa para predecir un valor a $80°C$, diciendo que "la recta vale para cualquier temperatura". ¿Qué falla en su razonamiento?
+10. Explica con tus palabras la diferencia entre interpolar y extrapolar con una recta de regresión, y por qué una es más fiable que la otra.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Positiva: a más horas de ejercicio, más horas de sueño.
+
+2. $y=1{,}5\cdot80+20=120+20=140$ (miles de €).
+
+3. $y=1{,}5\cdot500+20=750+20=770$ (miles de €), pero **no es fiable**: $500$ m² está muy fuera del rango de datos observado ($40$ a $120$ m²), es una extrapolación extrema.
+
+4. $r=0{,}95$: relación positiva y fuerte entre la superficie y el precio.
+
+5. $r=0{,}02$: relación prácticamente nula; el color del coche no parece influir en el consumo.
+
+6. $r=-0{,}78$: relación negativa y bastante fuerte; a más velocidad del viento, menor sensación térmica.
+
+7. Cabría esperar una relación **negativa**: más horas de televisión suelen implicar menos tiempo de estudio, y por tanto notas más bajas (aunque no es una ley matemática exacta).
+
+8. **Falso.** Un coeficiente de correlación alto indica una relación estadística fuerte, pero no demuestra causalidad: puede haber una tercera variable detrás, o ser una coincidencia.
+
+9. Falla en aplicar la recta fuera del rango de datos con el que se calculó ($10°C$ a $30°C$). A $80°C$ es una extrapolación extrema, y no hay garantía de que la relación siga siendo lineal (ni siquiera de que tenga sentido físico) tan lejos de los datos observados.
+
+10. Interpolar es predecir un valor de $y$ para una $x$ que está **dentro** del rango de datos observado; extrapolar es predecir para una $x$ que está **fuera** de ese rango. Interpolar es más fiable porque la recta se ajustó precisamente a los datos de ese rango; fuera de él, no hay garantía de que la relación siga siendo la misma.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Interpretar un diagrama de dispersión | | | |
+| Predecir con la recta de regresión (interpolar/extrapolar) | | | |
+| Interpretar el coeficiente de correlación | | | |
+:::
+
+## Para ampliar
+
+- **Estadística bidimensional — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre nubes de puntos, regresión y correlación. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora de probabilidad y estadística** — Para introducir datos bidimensionales y obtener la recta de regresión y el coeficiente de correlación automáticamente. <https://www.geogebra.org/classic>

@@ -1,0 +1,585 @@
+---
+title: "Tipos de reacciones y velocidad de reacción"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 10
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "El cambio"
+saberes_basicos: >
+  Descripción cualitativa de reacciones químicas de interés: reacciones de
+  combustión, neutralización y procesos electroquímicos sencillos, valorando
+  las implicaciones que tienen en la tecnología, la sociedad o el
+  medioambiente. Tipos de reacciones químicas. Factores que influyen en la
+  velocidad de las reacciones químicas: comprensión de cómo ocurre la
+  reordenación de los átomos aplicando modelos como la teoría de colisiones y
+  realización de predicciones en los procesos químicos cotidianos más
+  importantes. Aproximación al concepto de velocidad de reacción química.
+  Introducción a la energía en las reacciones químicas. Mecanismo de las
+  reacciones químicas. Factores que influyen en la velocidad de una reacción
+  química.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 1 y apartado 5: explicar con rigor los distintos tipos de reacciones químicas y su relevancia tecnológica, social y ambiental, apoyándose en tablas, diagramas y ejemplos cotidianos."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas más importantes para validar hipótesis de manera informada y coherente con el conocimiento científico existente, diseñando los procedimientos experimentales o deductivos necesarios para resolverlas y analizando los resultados críticamente."
+    donde: "Apartados 3 y 4: aplicar la teoría de colisiones para explicar el mecanismo de una reacción y predecir, con procedimientos experimentales sencillos, el efecto de cada factor sobre la velocidad, analizando el resultado con sentido crítico."
+objetivos:
+  - "Clasificar una reacción química según su tipo (síntesis, descomposición, combustión, neutralización u oxidación-reducción)"
+  - "Diferenciar una reacción exotérmica de una endotérmica a partir de su diagrama de energía"
+  - "Explicar el mecanismo de una reacción con el modelo de colisiones y la energía de activación"
+  - "Predecir el efecto de la temperatura, la concentración, la superficie de contacto y un catalizador sobre la velocidad de una reacción"
+  - "Valorar la relevancia tecnológica, social o ambiental de una reacción química de interés cotidiano"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/ReacQui3.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales de los tipos de reacciones y de los factores de la velocidad en 4º ESO, y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: fisiquimicamente
+    documento: "4eso/reacciones-quimicas/reacciones-quimicas-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta de la clasificación visual de los tipos de reacciones y de los factores de la velocidad. No se ha reproducido ningún texto ni imagen."
+  - id: edia
+    documento: "fisica_quimica/reacciones_quimicas_ods"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de las reacciones ácido-base, de precipitación y redox como ejemplos de interés social y ambiental. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Clasificar una reacción química según su tipo (síntesis, descomposición, combustión, neutralización u oxidación-reducción)"
+    actividades: "Apartado 1 (Tipos de reacciones químicas), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Diferenciar una reacción exotérmica de una endotérmica a partir de su diagrama de energía"
+    actividades: "Apartado 2 (La energía en las reacciones), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar el mecanismo de una reacción con el modelo de colisiones y la energía de activación"
+    actividades: "Apartado 3 (El mecanismo de una reacción), ejercicios de esa sección"
+    criterio: "2.3"
+  - objetivo: "Predecir el efecto de la temperatura, la concentración, la superficie de contacto y un catalizador sobre la velocidad de una reacción"
+    actividades: "Apartado 4 (La velocidad de reacción y sus factores), ejercicios de esa sección"
+    criterio: "2.3"
+  - objetivo: "Valorar la relevancia tecnológica, social o ambiental de una reacción química de interés cotidiano"
+    actividades: "Apartado 5 (Reacciones con impacto), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas, un diagrama de energía en ASCII y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un antiácido y un cohete de fiesta\") ancla el tema en dos reacciones reconocibles y muy distintas antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · El cambio |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Ajuste de ecuaciones químicas (tema 9); modelo de colisiones y factores de la velocidad, de forma cualitativa (FyQ 3º ESO); qué es un ácido y una base (FyQ 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** una reacción química según su tipo.
+2. **Diferenciar** una reacción exotérmica de una endotérmica.
+3. **Explicar** el mecanismo de una reacción con el modelo de colisiones.
+4. **Predecir** el efecto de cada factor sobre la velocidad de una reacción.
+5. **Valorar** la relevancia de una reacción de interés cotidiano.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 9: ¿qué significa que una ecuación química esté ajustada?
+2. De 3º ESO: ¿qué son los reactivos y qué son los productos de una reacción?
+3. De 3º ESO: ¿qué hace un catalizador?
+4. De 3º ESO: nombra un ácido y una base que tengas en casa.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Que hay el **mismo número de átomos** de cada elemento a los dos lados de
+   la flecha: no se crean ni se destruyen átomos.
+2. Los **reactivos** son las sustancias de partida; los **productos**, las que
+   se obtienen al final.
+3. **Acelera** la reacción rebajando la energía necesaria para que ocurra, y
+   no se consume en el proceso.
+4. El vinagre (ácido acético) y la lejía o el amoniaco son bases habituales.
+   Si mezclaste alguna vez vinagre y bicarbonato, ya has hecho una reacción de
+   este tema sin saberlo: va en el apartado 1.
+:::
+
+## Un antiácido y un cohete de fiesta
+
+Trágate un antiácido efervescente y tarda **minutos** en calmar el ardor de
+estómago. Enciende un cohete de fiesta y libera toda su energía en una
+**fracción de segundo**.
+
+Las dos cosas son reacciones químicas. Y sin embargo, para describirlas del
+todo, hacen falta dos preguntas distintas: **de qué tipo** es cada una, y
+**por qué una es lenta y la otra es rapidísima**. La primera pregunta la
+resuelve una clasificación; la segunda, un modelo. Este tema desarrolla las
+dos, porque no son la misma cosa: ya lo verás en el apartado 2, una reacción
+puede ser muy energética y aun así muy lenta.
+
+## 1. Tipos de reacciones químicas
+
+Con cientos de miles de reacciones conocidas, clasificarlas por **qué les pasa
+a los átomos** permite reconocer el patrón detrás de reacciones que a simple
+vista no se parecen en nada.
+
+### 1.1 Síntesis y descomposición
+
+En una **reacción de síntesis** (o de combinación), dos o más sustancias
+sencillas se unen para formar una más compleja:
+
+$$A + B \longrightarrow AB$$
+
+*Ejemplo:* el hierro expuesto al aire húmedo se combina con el oxígeno y
+forma óxido de hierro. Una manzana pelada que se pone parda es, en el fondo,
+una síntesis de compuestos oxidados a partir de sustancias de la fruta y el
+oxígeno del aire.
+
+En una **reacción de descomposición** ocurre lo contrario: una sustancia se
+rompe en otras más sencillas.
+
+$$AB \longrightarrow A + B$$
+
+*Ejemplo:* el agua oxigenada (peróxido de hidrógeno) se descompone en agua y
+oxígeno con el tiempo, o de golpe si le añades una gota de sangre —la
+catalasa de los glóbulos rojos actúa como catalizador—.
+
+### 1.2 Combustión
+
+Una **combustión** es la reacción de una sustancia (el combustible) con
+oxígeno, que desprende energía en forma de calor y, casi siempre, luz.
+
+| | Combustión completa | Combustión incompleta |
+|---|---|---|
+| **Condición** | Oxígeno suficiente | Oxígeno escaso |
+| **Productos** | CO₂ y H₂O | CO (tóxico), hollín (carbono) y H₂O |
+| **Ejemplo** | Llama azul de una cocina de gas bien regulada | Llama amarilla y humeante, estufa mal ventilada |
+
+La distinción no es un detalle técnico: el CO es un gas incoloro e inodoro
+que impide a la sangre transportar oxígeno, y es la causa de intoxicaciones
+domésticas graves cuando un aparato de combustión no ventila bien.
+
+### 1.3 Neutralización ácido-base
+
+Cuando un ácido reacciona con una base, ambos se **neutralizan** y se
+obtienen una sal y agua:
+
+$$\text{ácido} + \text{base} \longrightarrow \text{sal} + \text{agua}$$
+
+*Ejemplo:* un antiácido efervescente contiene bicarbonato (una base suave)
+que neutraliza el exceso de ácido clorhídrico del estómago. El mismo
+principio se usa para tratar suelos agrícolas demasiado ácidos, añadiendo cal.
+
+### 1.4 Oxidación-reducción: procesos electroquímicos sencillos
+
+En una reacción de **oxidación-reducción** (o redox) hay una transferencia de
+electrones entre dos sustancias: una los **pierde** (se oxida) y otra los
+**gana** (se reduce). Ninguna de las dos ocurre sola.
+
+*Ejemplo cotidiano:* el hierro de un clavo oxidándose es una reacción redox
+con el oxígeno del aire, lenta y espontánea. *Ejemplo tecnológico:* dentro de
+una **pila**, esa transferencia de electrones se obliga a pasar por un
+circuito externo antes de completarse, y ese flujo de electrones **es** la
+corriente eléctrica que enciende tu mando a distancia.
+
+::: {.callout-note title="Vocabulario"}
+- **Reacción de síntesis**: varias sustancias sencillas se combinan en una más compleja.
+- **Reacción de descomposición**: una sustancia se rompe en otras más sencillas.
+- **Combustión**: reacción con oxígeno que desprende calor y luz.
+- **Neutralización**: reacción entre un ácido y una base que da sal y agua.
+- **Reacción redox**: transferencia de electrones entre dos sustancias.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica esta reacción y justifica: el magnesio arde con una llama muy
+blanca y brillante formando óxido de magnesio, $2\,\text{Mg} + \text{O}_2
+\longrightarrow 2\,\text{MgO}$.*
+
+**Clasificación**: es a la vez una **combustión** (reacciona con oxígeno,
+desprende calor y luz intensa) y una **síntesis** (dos sustancias sencillas,
+magnesio y oxígeno, se combinan en una sola, el óxido de magnesio).
+
+**Lo importante de este ejemplo**: las categorías no son cajas cerradas ni
+excluyentes. Una misma reacción puede encajar en más de un tipo a la vez,
+porque cada clasificación mira un aspecto distinto —qué le pasa a los
+átomos, o con qué reacciona—. Preguntar «¿de qué tipo es?» a veces tiene más
+de una respuesta correcta.
+
+### Ejemplo a medias
+
+*Clasifica y justifica: el bicarbonato sódico sólido, al calentarlo, se
+descompone en carbonato sódico, agua y dióxido de carbono.*
+
+**Clasificación**: es una reacción de `______________`, porque una única
+sustancia de partida se rompe en `______` sustancias más sencillas.
+
+**No es** una combustión, porque no interviene `______________`.
+
+Y una pregunta de control: si además desprendiera mucho calor al calentarla,
+¿dejaría de ser una descomposición? Repasa el apartado 1.1 antes de
+responder.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que **si una reacción desprende mucha energía, tiene que ser rápida**
+(y al revés, que una reacción lenta apenas libera energía).
+
+No hay ninguna relación necesaria entre las dos cosas. La oxidación de un
+clavo es exotérmica —desprende energía— y sin embargo tarda meses. La
+combustión de un cohete de fiesta también es exotérmica y tarda una fracción
+de segundo. **Cuánta** energía desprende una reacción y **a qué velocidad**
+lo hace son dos preguntas distintas, y el apartado 4 explica por qué.
+:::
+
+### Ejercicios
+
+1. ● Clasifica: quemar madera, oxidarse una bicicleta abandonada, fabricar amoniaco a partir de nitrógeno e hidrógeno, tomar un antiácido.
+2. ● ¿Qué gas tóxico se forma en una combustión incompleta y por qué es peligroso?
+3. ●● Explica por qué la reacción entre vinagre y bicarbonato es a la vez una neutralización y una reacción que produce gas.
+4. ●● ¿Qué distingue a una reacción redox de una neutralización?
+5. ●●● Una pila gastada ya no enciende una linterna. ¿Qué le ha pasado, en términos de la reacción redox que ocurre dentro?
+
+## 2. La energía en las reacciones
+
+Toda reacción química implica romper enlaces de los reactivos y formar
+enlaces nuevos en los productos, y eso siempre cuesta o libera energía.
+
+- Una reacción **exotérmica** desprende energía al entorno, casi siempre como
+  calor: los productos quedan con menos energía que los reactivos.
+- Una reacción **endotérmica** absorbe energía del entorno: los productos
+  quedan con más energía que los reactivos.
+
+### 2.1 El diagrama de energía
+
+```
+  Energía
+    │            ╭──╮   ← energía de activación (Ea)
+    │           ╱    ╲
+    │  reactivos       ╲
+    │ ──────●           ╲
+    │                     ╲
+    │                       ●────── productos
+    │                              (exotérmica: por debajo)
+    └───────────────────────────────  avance de la reacción
+```
+
+La **energía de activación** ($E_a$) es la que hay que aportar como mínimo
+para que la reacción arranque, aunque después libere mucha más de la que ha
+costado. Es como empujar una piedra por encima de un pequeño montículo antes
+de que ruede cuesta abajo sola: el esfuerzo inicial no cambia lo lejos que
+acabará cayendo la piedra.
+
+En una reacción **endotérmica** ocurre lo simétrico: los productos quedan por
+encima de los reactivos, y el balance final es que el sistema ha absorbido
+energía del entorno.
+
+::: {.callout-tip title="Recuerda"}
+El **signo** del balance de energía (exotérmica o endotérmica) depende de
+dónde acaban los productos respecto a los reactivos. La **altura de la
+subida** hasta el pico, es decir, la energía de activación, es otra cosa
+completamente distinta y determina la velocidad, no si sube o baja el
+balance final.
+:::
+
+### Ejemplo resuelto
+
+*Al mezclar agua con nitrato amónico en una bolsa de frío instantáneo, la
+bolsa se enfría notablemente. ¿La reacción es exotérmica o endotérmica?*
+
+Si la bolsa se **enfría**, es porque está **absorbiendo** calor de tu mano y
+del entorno para que la reacción ocurra. Eso es la firma de una reacción
+**endotérmica**: los productos quedan con más energía que los reactivos, y
+esa energía de más ha salido de alrededor, que por eso se enfría.
+
+### Ejemplo a medias
+
+*Una barra de hierro al rojo vivo se enfría lentamente al aire mientras se
+oxida (herrumbre). Decide si la formación de óxido es exotérmica o
+endotérmica, y justifica con el diagrama.*
+
+Como el proceso de oxidación **libera** calor de forma constante mientras
+avanza, los productos quedan con `______` energía que los reactivos: es una
+reacción `______________`.
+
+En el diagrama de energía, dibuja el nivel de los productos `______` (por
+encima / por debajo) del nivel de los reactivos.
+
+### Ejercicios
+
+1. ● Clasifica en exotérmica o endotérmica: quemar gas butano, la fotosíntesis, encender una bengala.
+2. ●● ¿Qué le pasa a la temperatura del entorno en una reacción endotérmica? ¿Y en una exotérmica?
+3. ●● Dibuja, con el esquema del apartado 2.1, el diagrama de una reacción endotérmica con una energía de activación pequeña.
+4. ●●● ¿Puede una reacción ser exotérmica y tener una energía de activación muy alta a la vez? Explícalo con el diagrama.
+
+## 3. El mecanismo de una reacción
+
+### 3.1 El modelo de colisiones
+
+Para que dos partículas reaccionen, tienen que **chocar**. Pero no basta con
+eso: hace falta que el choque tenga **energía suficiente** —al menos la
+energía de activación del apartado 2— y que las partículas queden
+**orientadas** de forma que la parte reactiva de una encuentre a la de la
+otra.
+
+$$\text{choque} + \text{energía suficiente} + \text{orientación adecuada} = \text{choque eficaz}$$
+
+Solo los choques eficaces producen reacción. La inmensa mayoría de los
+choques entre partículas de un gas o un líquido no lo son: por eso, aunque
+las partículas chocan miles de millones de veces por segundo, muchas
+reacciones tardan minutos, horas o años.
+
+### 3.2 El mecanismo: el camino que sigue la reacción
+
+El **mecanismo de una reacción** es la secuencia de pasos por los que los
+reactivos se transforman de verdad en productos. Una ecuación química
+ajustada, como $2\,\text{H}_2 + \text{O}_2 \longrightarrow 2\,\text{H}_2\text{O}$,
+describe el balance final, pero casi nunca describe lo que ocurre paso a
+paso: en muchas reacciones, los reactivos no se convierten en productos en un
+único choque múltiple, sino a través de varias etapas intermedias, cada una
+con su propio pico de energía.
+
+En el instante justo del choque eficaz, mientras los enlaces viejos se están
+rompiendo y los nuevos se están formando a la vez, la mezcla de átomos pasa
+por un estado inestable llamado **complejo activado**, que corresponde
+exactamente al **pico** del diagrama de energía del apartado 2.1. Dura una
+fracción de segundo: no es ni reactivo ni producto, es el paso intermedio.
+
+::: {.callout-note title="Vocabulario"}
+- **Choque eficaz**: el que tiene energía y orientación suficientes para dar lugar a la reacción.
+- **Mecanismo de reacción**: la secuencia de pasos reales por la que los reactivos se transforman en productos.
+- **Complejo activado**: el estado inestable en el pico del diagrama de energía, a medio camino entre reactivos y productos.
+:::
+
+### Ejercicios
+
+1. ● Enumera las tres condiciones de un choque eficaz.
+2. ●● ¿Por qué no todos los choques entre partículas producen reacción?
+3. ●● Explica con tus palabras qué es el complejo activado y en qué momento del diagrama de energía aparece.
+4. ●●● Dos gases mezclados a temperatura ambiente no reaccionan, pero con una chispa arden de golpe. Explícalo con el modelo de colisiones y el diagrama de energía a la vez.
+
+## 4. La velocidad de reacción y sus factores
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: en el diagrama de energía, ¿qué representa la altura del
+pico respecto a los reactivos? Esa magnitud es la clave de todo lo que viene
+ahora.
+:::
+
+La **velocidad de una reacción** es una medida de la rapidez con la que se
+consumen los reactivos o se forman los productos. Aumenta cuanto **más
+choques eficaces** ocurren cada segundo, así que cualquier cosa que aumente
+el número de choques eficaces acelera la reacción.
+
+### 4.1 Temperatura
+
+Al subir la temperatura, las partículas se mueven más deprisa: **chocan más
+veces** por segundo y, sobre todo, cada choque lleva **más energía**, de modo
+que una fracción mucho mayor supera la energía de activación. Los dos
+efectos suman en la misma dirección.
+
+### 4.2 Concentración
+
+Con más partículas de reactivo en el mismo volumen, los encuentros entre
+ellas son más frecuentes. Por eso una combustión avanza más deprisa si se
+aviva soplando aire —más oxígeno disponible— que en aire quieto.
+
+### 4.3 Superficie de contacto
+
+Cuando interviene un sólido, la reacción solo ocurre en su superficie
+expuesta. Un comprimido efervescente entero tarda más en reaccionar que el
+mismo comprimido triturado, porque triturarlo multiplica la superficie de
+contacto sin cambiar la masa.
+
+### 4.4 Catalizadores
+
+Un **catalizador** abre un camino alternativo con una **energía de
+activación menor**, sin cambiar el balance de energía entre reactivos y
+productos. Acelera la reacción y **no se consume**: al final del proceso
+sigue disponible, con la misma masa que al principio.
+
+| Factor | Efecto sobre la velocidad |
+|---|---|
+| ↑ Temperatura | Más choques y más energéticos |
+| ↑ Concentración | Encuentros más frecuentes |
+| ↑ Superficie de contacto | Más zona disponible para reaccionar |
+| Catalizador | Rebaja la energía de activación |
+
+### Ejemplo resuelto
+
+*Dos comprimidos antiácidos idénticos se echan en agua: uno entero en agua a
+20 °C, otro triturado en agua a 20 °C. Predice cuál reacciona antes y
+justifica con el modelo.*
+
+**Predicción**: el **triturado** reacciona antes.
+
+**Justificación**: al triturarlo, la misma masa de comprimido queda repartida
+en muchísimos más fragmentos, así que la **superficie de contacto** con el
+agua es mucho mayor. Como la reacción solo ocurre donde el sólido toca el
+agua, hay más zona disponible para que se produzcan choques eficaces por
+segundo, y el gas se desprende más deprisa.
+
+### Ejemplo a medias
+
+*El mismo comprimido entero, ahora en agua a 40 °C en vez de a 20 °C.
+Completa el razonamiento.*
+
+**Predicción**: reaccionará `______` que en agua fría.
+
+**Justificación**: al subir la temperatura, las partículas se mueven
+`______________`, así que chocan `______` veces por segundo, y además cada
+choque lleva `______` energía, con lo que una fracción mayor supera la
+`______________________`.
+
+### Ejercicios
+
+1. ● ¿Por qué se guarda la fruta cortada en la nevera para que tarde más en oxidarse?
+2. ● ¿Por qué el serrín arde más deprisa que un tronco entero?
+3. ●● Explica por qué un catalizador no aparece en la ecuación química ajustada como reactivo ni como producto.
+4. ●● Diseña un experimento que compare la velocidad de la reacción entre un antiácido y agua a dos temperaturas distintas, indicando qué mantienes fijo.
+5. ●●● En un motor de combustión, el catalizador del tubo de escape actúa a la temperatura de funcionamiento del motor, pero apenas funciona en frío. ¿Qué factor de este apartado explica esa diferencia?
+
+## 5. Reacciones con impacto: tecnología, sociedad y medioambiente
+
+El criterio de este tema pide valorar reacciones «de especial interés» por su
+peso tecnológico, social o ambiental. Cuatro ejemplos, cada uno ligado a un
+tipo del apartado 1.
+
+### 5.1 Pilas y baterías: redox al servicio de la tecnología
+
+Toda pila o batería funciona gracias a una reacción redox controlada: los
+electrones que se transfieren se obligan a pasar por un circuito externo, y
+ese flujo es la corriente eléctrica que usa el aparato. Cuando los reactivos
+se agotan, la pila «se gasta»: la reacción ha llegado a los productos y ya no
+queda potencial químico que aprovechar.
+
+El otro lado de la moneda es ambiental: las pilas contienen metales pesados
+que contaminan el suelo y el agua si se tiran con la basura normal, y por eso
+existen contenedores específicos de recogida.
+
+### 5.2 Protección contra la oxidación
+
+La oxidación del hierro (apartado 1.4) cuesta miles de millones de euros al
+año en piezas, estructuras y vehículos que hay que reponer. La tecnología
+responde de dos formas: **galvanizar** (recubrir el hierro con una capa de
+cinc que se oxida en su lugar) o simplemente **pintar**, para que el oxígeno
+del aire no llegue a tocar el metal.
+
+### 5.3 Neutralización aplicada
+
+Además del antiácido del apartado 1.3, la neutralización se usa para tratar
+aguas residuales ácidas antes de verterlas a un río, y en agricultura, para
+corregir con cal los suelos que se han vuelto demasiado ácidos y ya no
+sostienen ciertos cultivos.
+
+### 5.4 Combustión y su coste ambiental
+
+La combustión (apartado 1.2) es la base de buena parte del transporte y la
+generación de electricidad del planeta, y también la principal fuente de
+CO₂ de origen humano.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+De FyQ 3º ESO: el CO₂ liberado en las combustiones es uno de los
+responsables del aumento del efecto invernadero. Con lo que sabes ahora del
+apartado 1.2, explica por qué una combustión incompleta añade además otro
+problema distinto al del CO₂.
+:::
+
+### Ejercicios
+
+1. ● Explica, con tus palabras, por qué una pila «se gasta».
+2. ●● ¿Por qué se recogen las pilas usadas por separado del resto de la basura?
+3. ●● Compara galvanizar y pintar como formas de proteger el hierro: ¿qué tienen en común?
+4. ●●● Busca qué tipo de neutralización se usa en una depuradora de aguas residuales de tu zona y qué sustancia se emplea para el ajuste del pH.
+
+## Resumen visual
+
+**Cinco tipos de reacción**
+
+| Síntesis | $A + B \to AB$ |
+|---|---|
+| Descomposición | $AB \to A + B$ |
+| Combustión | + O₂, desprende calor y luz |
+| Neutralización | ácido + base → sal + agua |
+| Redox | transferencia de electrones |
+
+**El diagrama de energía**
+
+$$\text{exotérmica: productos por debajo} \qquad \text{endotérmica: productos por encima}$$
+
+La **energía de activación** es la altura del pico, no el balance final: son
+dos preguntas distintas.
+
+**El modelo de colisiones**
+
+$$\text{choque} + \text{energía suficiente} + \text{orientación} = \text{choque eficaz}$$
+
+**Los factores de la velocidad**
+
+| Temperatura ↑ | Concentración ↑ | Superficie ↑ | Catalizador |
+|---|---|---|---|
+| Más choques, más energéticos | Encuentros más frecuentes | Más zona de contacto | Rebaja la $E_a$, no se consume |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una reacción puede pertenecer a más de un tipo a la vez: síntesis, descomposición, combustión, neutralización y redox miran aspectos distintos.
+2. Cuánta energía libera una reacción y a qué velocidad lo hace son dos preguntas independientes.
+3. Solo los choques con energía y orientación suficientes —los choques eficaces— producen reacción.
+4. Un catalizador rebaja la energía de activación y no se consume: cambia el cuándo, no el balance de energía.
+5. Los cuatro factores de la velocidad se resumen en una idea: todo lo que aumenta los choques eficaces por segundo acelera la reacción.
+:::
+
+## Autoevaluación
+
+1. Clasifica: encender una cerilla, un clavo oxidándose, mezclar vinagre y bicarbonato.
+2. Explica por qué una misma reacción puede ser a la vez una síntesis y una combustión.
+3. **Verdadero o falso, justificando:** «Toda reacción exotérmica es rápida».
+4. Dibuja el diagrama de energía de una reacción endotérmica y señala en él la energía de activación.
+5. ¿Qué es el complejo activado y en qué parte del diagrama de energía aparece?
+6. Explica con el modelo de colisiones por qué subir la temperatura acelera una reacción por dos motivos a la vez.
+7. **Encuentra el error.** Un alumno dice que un catalizador hace que se obtenga más cantidad de producto porque «acelera mucho la reacción». ¿Dónde falla?
+8. ¿Por qué el serrín arde con más facilidad que un tronco del mismo peso?
+9. Explica, en términos de reacción redox, cómo produce electricidad una pila.
+10. ¿Por qué se pintan o galvanizan las estructuras de hierro?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Encender una cerilla: **combustión**. Un clavo oxidándose: **redox** (y también de síntesis, si se mira el óxido formado). Mezclar vinagre y bicarbonato: **neutralización** (y desprende un gas, CO₂).
+
+2. Porque las clasificaciones miran aspectos distintos de la misma reacción: «síntesis» se fija en que varias sustancias sencillas se combinan en una, y «combustión» se fija en que el reactivo que se oxida reacciona con oxígeno desprendiendo calor y luz. Una reacción puede cumplir las dos condiciones a la vez, como el magnesio ardiendo.
+
+3. **Falso.** La energía que libera una reacción (su carácter exotérmico) y la velocidad a la que ocurre son independientes. La oxidación de un clavo es exotérmica y lentísima; la combustión de un cohete es exotérmica y casi instantánea.
+
+4. En una endotérmica, el nivel de los productos queda **por encima** del de los reactivos; la energía de activación es la altura del pico medida desde el nivel de los reactivos.
+
+5. Es el estado inestable de la mezcla de átomos en el instante del choque eficaz, mientras se rompen enlaces viejos y se forman nuevos a la vez. Corresponde al **pico** del diagrama de energía.
+
+6. Porque las partículas se mueven más deprisa —chocan **más veces** por segundo— y además cada choque lleva **más energía**, así que una fracción mayor supera la energía de activación. Los dos efectos suman.
+
+7. Falla en confundir velocidad con cantidad. Un catalizador cambia **cuándo** se obtiene el producto, no **cuánto**: la cantidad final de producto es la misma con o sin catalizador, porque no altera el balance de energía entre reactivos y productos, solo rebaja el pico intermedio.
+
+8. Porque, para la misma masa, el serrín tiene mucha más **superficie de contacto** expuesta al aire que un tronco entero, y la combustión solo ocurre donde el combustible toca el oxígeno.
+
+9. La reacción redox transfiere electrones de una sustancia a otra, y dentro de la pila ese flujo de electrones se obliga a pasar por un circuito externo antes de completar la reacción; ese flujo de electrones por el circuito es la corriente eléctrica.
+
+10. Para que el oxígeno del aire no llegue a tocar el metal directamente (pintura) o para que se oxide antes una capa de cinc sacrificable (galvanizado), evitando así la oxidación del hierro y el coste de reponer piezas y estructuras.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar tipos de reacción | | | |
+| Diferenciar exotérmica y endotérmica | | | |
+| Explicar el mecanismo con el modelo de colisiones | | | |
+| Predecir el efecto de cada factor en la velocidad | | | |
+| Valorar el impacto de una reacción cotidiana | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Reacciones y velocidades"** — PhET Interactive Simulations, Universidad de Colorado. Permite cambiar temperatura y concentración y observar el número de choques eficaces por segundo: es el apartado 4 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/reactions-and-rates>
+- **Simulación "Escala de pH"** — PhET, Universidad de Colorado. Mide el pH de sustancias cotidianas y ayuda a visualizar qué ocurre en una neutralización ácido-base del apartado 1.3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/ph-scale>

@@ -1,0 +1,82 @@
+---
+title: "Solucionario — La función de relación: sistema nervioso y sentidos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/07-funcion-relacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El esquema que lo explica todo
+
+1. Estímulo → receptor → centro de coordinación → efector → respuesta.
+
+2. Los efectores posibles son los **músculos**, que responden con un movimiento, y las **glándulas**, que responden liberando una sustancia. Por ejemplo, un músculo puede provocar que dobles el brazo, y una glándula puede provocar que te salga saliva.
+
+3. El estímulo es la sensación de hambre; el receptor son las terminaciones nerviosas que detectan ese estado en el propio cuerpo; el centro de coordinación es el encéfalo, que interpreta la señal y decide actuar; el efector son los músculos del brazo y la mano que se mueven hacia el frutero; la respuesta es coger la pieza de fruta.
+
+4. El estímulo es la llegada del dueño (su olor, su voz o su imagen); el receptor es el órgano del perro que lo detecta (olfato, oído o vista, según el caso); el centro de coordinación es el encéfalo del perro, que reconoce la situación; el efector son los músculos de la cola; la respuesta es el movimiento de la cola.
+
+5. Ese aparato no lleva a cabo una función de relación biológica porque no hay en él ningún ser vivo implicado: no existe un organismo que perciba el estímulo con receptores propios ni un centro de coordinación capaz de interpretar la situación y decidir, solo un mecanismo automático programado para reaccionar siempre igual ante una misma señal. La función de relación es un proceso propio de los seres vivos, no cualquier secuencia de detección y reacción.
+
+## Soluciones — 2. Los receptores: los sentidos
+
+6. El **oído**, concretamente el oído interno.
+
+7. Las **papilas gustativas** de la lengua, que detectan sustancias químicas disueltas en la saliva.
+
+8. El sentido del equilibrio se localiza en el oído interno, junto al del oído propiamente dicho. Por eso, cuando una infección afecta a esa zona, no solo puede alterarse la audición, sino también el equilibrio, y la persona nota mareo o inestabilidad al caminar.
+
+9. Por ejemplo: alguien puede notar que una superficie está siendo presionada con fuerza sin que eso le produzca ningún dolor, y en otra ocasión sentir dolor por un pinchazo sin notar apenas presión. Eso ocurre porque la piel dispone de receptores distintos y especializados para la presión, para la temperatura y para el dolor, y cada uno puede activarse de forma independiente de los demás; por eso no se puede hablar de un único sentido del tacto.
+
+10. Ese desacuerdo no demuestra que a una de las dos personas «le falle la vista»: los ojos de ambas pueden estar captando exactamente la misma luz, pero el cerebro de cada una interpreta esa información apoyándose en el contexto, la iluminación que supone y su experiencia previa, y esas interpretaciones pueden diferir. Por eso «haberlo visto con los propios ojos» no es una prueba fiable en ciencia: lo que se percibe conscientemente ya ha pasado por un proceso de interpretación que puede variar de una persona a otra, así que hacen falta instrumentos de medida objetivos y la repetición del experimento.
+
+## Soluciones — 3. El sistema nervioso
+
+11. Las **dendritas** reciben la señal; el **axón** la transmite hacia la siguiente célula.
+
+12. **Falso.** El impulso nervioso viaja siempre en el mismo sentido dentro de la neurona: entra por las dendritas, pasa por el cuerpo celular y sale por el axón. Nunca circula en sentido contrario.
+
+13. En la sinapsis, la neurona emisora vierte al pequeño hueco que la separa de la siguiente unas moléculas mensajeras, los neurotransmisores, capaces de activar a esa segunda neurona al llegar a ella. Muchos fármacos y otras sustancias actúan justo en ese punto porque ahí es donde se puede imitar, bloquear o intensificar la comunicación entre neuronas, lo que permite alterar procesos como el ánimo, el dolor o el nivel de alerta.
+
+14. El cerebelo se ocupa de coordinar los movimientos y mantener el equilibrio, así que una lesión leve en él provoca torpeza motora, pero la persona sigue consciente, sigue respirando y su corazón sigue latiendo con normalidad. El bulbo raquídeo, en cambio, controla funciones que no se pueden interrumpir, como el latido del corazón y la respiración; una lesión ahí, aunque sea de la misma gravedad aparente, puede ser incompatible con la vida porque afecta a procesos completamente imprescindibles.
+
+15. Primero, cuando se registra la actividad cerebral con equipos de imagen, se ve trabajo en absolutamente todas las zonas del encéfalo en algún momento de la jornada; ninguna aparece apagada de forma permanente. Segundo, el cerebro es un órgano que consume una parte muy elevada de la energía del cuerpo; si un 90 % no sirviera para nada, la evolución no habría mantenido ese gasto energético tan alto durante generaciones. Además, esta idea encaja con el patrón típico de un bulo: resulta halagador (sugiere un potencial oculto enorme) y suele ir asociado a quienes venden productos o métodos para «desbloquear» ese supuesto potencial.
+
+## Soluciones — 4. Actos voluntarios y actos reflejos
+
+16. Decide la **médula espinal**.
+
+17. Voluntarios: firmar un examen, saludar con la mano. Reflejos: toser al atragantarte, apartar el pie al pisar algo afilado.
+
+18. Receptor → neurona sensitiva → médula espinal → neurona motora → músculo.
+
+19. En el acto reflejo, la señal no sube hasta el cerebro para ser procesada: entra por la médula espinal y desde allí se envía directamente la orden al músculo. En el acto voluntario, en cambio, la información tiene que recorrer un trayecto mucho más largo hasta el cerebro, ser interpretada allí y volver de nuevo hasta el músculo con la orden. Al evitar ese trayecto de ida y vuelta, el reflejo gana un tiempo precioso.
+
+20. El reflejo rotuliano depende de que la médula espinal reciba correctamente la señal del receptor y envíe la orden adecuada a la neurona motora sin intervención del cerebro. Si al golpear el tendón la pierna se extiende con normalidad, indica que ese circuito reflejo funciona correctamente; si la respuesta falta o es anormal, puede ser un indicio de que existe algún problema en ese recorrido nervioso, por lo que resulta una prueba sencilla y útil para explorar el estado general del sistema nervioso.
+
+## Soluciones — 5. El otro sistema de coordinación: el endocrino
+
+21. Viaja disuelta en la **sangre**.
+
+22. La **insulina** (o el **glucagón**), producida por el **páncreas**.
+
+23. Por ejemplo: el sistema nervioso emplea señales eléctricas mientras que el endocrino se vale de sustancias químicas, las hormonas; y el efecto de un impulso nervioso se agota casi al instante, mientras que el de una hormona puede prolongarse durante bastante tiempo.
+
+24. Aunque la hormona llega por la sangre a todas las células del cuerpo, solo pueden responder a ella aquellas que poseen el receptor específico para esa hormona concreta. Las células que carecen de ese receptor reciben igualmente la hormona, pero no tienen forma de detectarla ni de reaccionar ante ella.
+
+25. El respingo brusco e inmediato es un acto reflejo, controlado por el sistema nervioso, que actúa en milisegundos sin necesidad de que la persona lo decida. La sensación de corazón acelerado y manos húmedas que se mantiene varios minutos corresponde al sistema endocrino: glándulas como las suprarrenales liberan hormonas a la sangre, que tardan más en actuar pero cuyo efecto se prolonga bastante más allá del instante del susto.
+
+## Soluciones — 6. Cuidar el sistema nervioso
+
+26. **Consolida** lo aprendido durante el día: reorganiza y fija la información que se ha ido estudiando.
+
+27. Por ejemplo: usar casco al montar en bicicleta o patinete, y utilizar el cinturón de seguridad en el coche.
+
+28. Actúan en la **sinapsis**, el espacio de comunicación entre dos neuronas, donde interfieren con los neurotransmisores: pueden imitar su efecto, bloquearlo o alterar la cantidad que se libera, alterando así el funcionamiento normal de esa comunicación.
+
+29. Porque el cerebro de una persona de 14 años todavía está en pleno proceso de maduración, y las zonas encargadas del control de impulsos y de la planificación son precisamente las últimas en completarse, ya pasados los veinte años. El alcohol altera la comunicación entre neuronas precisamente cuando ese circuito de control todavía no ha terminado de formarse, por lo que su efecto resulta más dañino que en el cerebro ya maduro de un adulto.
+
+30. Mirar el móvil hasta tarde expone a la alumna a una luz que atrasa el aviso interno que anuncia que toca dormir, de modo que le cuesta más conciliar el sueño a una hora razonable. Además, mientras se duerme, el sistema nervioso consolida lo que se ha estudiado durante el día; si duerme poco, ese proceso no llega a completarse del todo, y por eso al día siguiente le cuesta más concentrarse en clase.

@@ -1,0 +1,462 @@
+---
+title: "Los seres vivos y su clasificación"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 7
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Seres vivos"
+saberes_basicos: >
+  Los seres vivos: diferenciación y clasificación en los principales reinos:
+  arqueas, bacterias, protoctista, fungi, vegetal y animal. Descripción de las
+  funciones comunes a todos los seres vivos, diferenciando entre nutrición
+  autótrofa y heterótrofa. Aplicación de criterios de clasificación.
+  Estrategias de reconocimiento de las especies más comunes del entorno (guías,
+  claves dicotómicas, herramientas digitales, visu).
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Transmitir de forma comprensible información relacionada con los contenidos de la materia de Biología y Geología, utilizando la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    donde: "Apartado 5: nombrar una especie con su nombre científico y escribirlo con las convenciones correctas, que es el formato con el que la biología se comunica en todo el mundo."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+    donde: "Apartado 6: usar una clave dicotómica para identificar un ser vivo desconocido a partir de sus características observables."
+objetivos:
+  - "Describir las tres funciones vitales en los seres vivos"
+  - "Distinguir nutrición autótrofa de heterótrofa y poner ejemplos de cada una"
+  - "Nombrar los cinco reinos y sus rasgos distintivos"
+  - "Asignar un ser vivo a su reino usando criterios razonados"
+  - "Manejar una clave dicotómica y escribir correctamente un nombre científico"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_07_Clasificacion_SSVV.pdf y cn/Temas_1/1_Tema_06_Los_SSVV_diversidad.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_clasificacion"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque con que se plantea la clasificación como tarea de indagación. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Describir las tres funciones vitales en los seres vivos"
+    actividades: "Apartado 1 (Qué hacen todos los seres vivos), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Distinguir nutrición autótrofa de heterótrofa y poner ejemplos de cada una"
+    actividades: "Apartado 1 (Qué hacen todos los seres vivos), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Nombrar los cinco reinos y sus rasgos distintivos"
+    actividades: "Apartado 3 (Los cinco reinos), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Asignar un ser vivo a su reino usando criterios razonados"
+    actividades: "Apartado 4 (Ni todo encaja siempre), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Manejar una clave dicotómica y escribir correctamente un nombre científico"
+    actividades: "Apartado 6 (Identificar con una clave), ejercicios de esa sección"
+    criterio: "4.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un millón ochocientas mil maneras de estar vivo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | D · Seres vivos |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Célula procariota y eucariota, animal y vegetal (tema 6); las funciones vitales (tema 6) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** las tres funciones vitales en los seres vivos.
+2. **Distinguir** nutrición autótrofa de heterótrofa con ejemplos.
+3. **Nombrar** los cinco reinos y sus rasgos distintivos.
+4. **Asignar** un ser vivo a su reino con criterios razonados.
+5. **Manejar** una clave dicotómica y escribir bien un nombre científico.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 6: ¿cuáles son las tres funciones vitales?
+2. Del tema 6: ¿qué diferencia hay entre célula procariota y eucariota?
+3. Del tema 6: ¿qué orgánulo permite a las plantas fabricar su alimento?
+4. Del tema 3: ¿qué es una clave dicotómica?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. **Nutrición**, **relación** y **reproducción**.
+2. La procariota no tiene núcleo; la eucariota sí.
+3. El **cloroplasto**.
+4. Una serie de preguntas de dos salidas que te lleva paso a paso hasta el nombre.
+
+Las cuatro se usan en este tema. La 2 es, de hecho, el primer corte de la
+clasificación.
+:::
+
+## Un millón ochocientas mil maneras de estar vivo
+
+Se han descrito y nombrado alrededor de **1 800 000 especies**. Y los biólogos
+calculan que eso es apenas una parte: quedan muchísimas por describir, sobre todo
+insectos, hongos y organismos microscópicos.
+
+Ante semejante cantidad, hay dos opciones. Una es aprenderse los bichos de uno en
+uno, que es imposible. La otra es **agruparlos por lo que tienen en común** y
+aprenderse los grupos.
+
+Eso es clasificar, y no es un juego de ordenar cajones: es la única manera de que
+la biología sea manejable.
+
+**¿Con qué criterio se agrupa? ¿Por el tamaño, por el color, por dónde viven?**
+
+## 1. Qué hacen todos los seres vivos
+
+Por distintos que sean una ballena, un roble y una bacteria, los tres realizan
+las mismas tres funciones que viste en el tema 6.
+
+### 1.1 Nutrición
+
+Obtener materia y energía para vivir. Y aquí está la primera gran división del
+mundo vivo:
+
+| | Autótrofa | Heterótrofa |
+|---|---|---|
+| **Qué significa** | Se alimenta a sí mismo | Se alimenta de otros |
+| **De dónde saca la materia** | De sustancias inorgánicas sencillas | De materia orgánica ya fabricada |
+| **Cómo** | Fotosíntesis, con luz del sol | Ingiriendo o absorbiendo otros seres vivos |
+| **Quién** | Plantas, algas, algunas bacterias | Animales, hongos, la mayoría de bacterias |
+
+La **fotosíntesis** es el proceso clave del planeta, y se resume así:
+
+$$\text{dióxido de carbono} + \text{agua} + \text{luz}
+\longrightarrow \text{materia orgánica} + \text{oxígeno}$$
+
+Fíjate en lo que significa: **toda la materia orgánica de la Tierra la fabrican
+los autótrofos**. El bocadillo que te comes procede, con más o menos pasos, de una
+planta que capturó luz. Y el oxígeno que respiras también sale de ahí.
+
+### 1.2 Relación y reproducción
+
+- **Relación**: captar cambios del medio y responder. Los animales suelen
+  responder moviéndose; las plantas también responden, solo que despacio —un
+  girasol sigue al sol, una raíz crece hacia el agua—.
+- **Reproducción**: originar descendientes. Puede ser **sexual**, con dos
+  progenitores y descendencia variada, o **asexual**, con uno solo y
+  descendencia idéntica.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que las plantas «no se relacionan» porque no se mueven de sitio.
+
+Sí lo hacen, y de muchas formas: crecen hacia la luz, cierran sus hojas al
+anochecer, abren las flores cuando toca y hasta emiten sustancias químicas
+cuando un insecto las está comiendo, avisando a las plantas vecinas.
+
+Lo que no hacen es **desplazarse**, que no es lo mismo que no responder.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué tipo de nutrición tiene un roble? ¿Y un perro?
+2. ● Escribe con palabras la ecuación de la fotosíntesis.
+3. ●● ¿De dónde procede, en último término, la comida de un león? Sigue la cadena hacia atrás.
+4. ●● Pon dos ejemplos de que una planta se relaciona con el medio.
+5. ●●● Una seta no tiene cloroplastos ni se mueve. ¿Es autótrofa o heterótrofa? ¿Cómo consigue su alimento?
+
+## 2. Cómo se clasifica
+
+Clasificar bien no es agrupar por lo que se parece a simple vista. Un delfín y un
+tiburón se parecen mucho y están en grupos muy distintos; un murciélago y una
+ballena no se parecen en nada y están en el mismo.
+
+El criterio científico es el **parentesco**: se agrupan los que comparten
+antepasado. Y los rasgos que se usan para deducirlo son sobre todo:
+
+| Criterio | Qué separa |
+|---|---|
+| **Tipo de célula** | Procariota o eucariota |
+| **Número de células** | Unicelular o pluricelular |
+| **Tipo de nutrición** | Autótrofa o heterótrofa |
+| **Presencia de pared celular** | La tienen plantas, hongos y bacterias |
+
+Con esas cuatro preguntas se llega a los cinco reinos.
+
+::: {.callout-note title="Vocabulario"}
+- **Taxonomía**: la ciencia que clasifica los seres vivos.
+- **Especie**: conjunto de individuos que pueden reproducirse entre sí y tener descendencia fértil.
+- **Reino**: cada uno de los grandes grupos en que se divide el mundo vivo.
+:::
+
+### Ejercicios
+
+1. ● Nombra dos criterios que se usan para clasificar seres vivos.
+2. ●● ¿Por qué un delfín no está en el mismo grupo que un tiburón, si se parecen tanto?
+3. ●● ¿Qué es una especie?
+4. ●●● El caballo y el burro se cruzan y nace una mula, que es estéril. ¿Son la misma especie? Justifícalo con la definición.
+
+## 3. Los cinco reinos
+
+| Reino | Célula | Nº de células | Nutrición | Ejemplos |
+|---|---|---|---|---|
+| **Moneras** (bacterias y arqueas) | Procariota | Unicelular | Casi todas heterótrofas | Bacteria del yogur, *Escherichia coli* |
+| **Protoctistas** | Eucariota | Unicelular o sencillas | Las dos | Ameba, paramecio, algas |
+| **Hongos** | Eucariota | Uni o pluricelular | Heterótrofa, por absorción | Seta, moho, levadura |
+| **Plantas** | Eucariota | Pluricelular | **Autótrofa** | Musgo, helecho, pino, encina |
+| **Animales** | Eucariota | Pluricelular | Heterótrofa, por ingestión | Lombriz, abeja, rana, humano |
+
+Fíjate en cómo se van separando, en cascada:
+
+1. **¿Tiene núcleo?** No → **moneras**. Sí → sigue.
+2. **¿Es pluricelular con tejidos?** No → **protoctistas**. Sí → sigue.
+3. **¿Fabrica su alimento?** Sí → **plantas**. No → sigue.
+4. **¿Absorbe el alimento o lo ingiere?** Absorbe → **hongos**. Ingiere →
+   **animales**.
+
+Nota curricular: el decreto de Madrid separa **arqueas** y **bacterias** en dos
+grupos distintos, porque aunque las dos sean procariotas son muy diferentes por
+dentro. Las arqueas viven a menudo en ambientes extremos —aguas hirviendo,
+salinas, fondos ácidos— donde nada más sobrevive.
+
+### 3.1 Los hongos no son plantas
+
+Es el error clásico, y viene de que las setas están quietas y salen del suelo.
+Pero un hongo:
+
+- **No tiene cloroplastos** y no hace fotosíntesis.
+- **Se alimenta absorbiendo** materia orgánica de lo que le rodea, vivo o muerto.
+- **Su pared celular es de quitina**, la misma sustancia del caparazón de los
+  insectos, no de celulosa.
+
+Genéticamente, los hongos están **más cerca de los animales que de las plantas**.
+
+::: {.callout-tip title="Recuerda"}
+La seta que ves no es el hongo entero: es solo su estructura reproductora, como
+una manzana en un manzano. El hongo de verdad es una red de filamentos que se
+extiende bajo tierra, a veces durante hectáreas.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica en su reino: una levadura, un helecho, una ameba y una lombriz.*
+
+Aplicamos la cascada de preguntas a cada uno:
+
+- **Levadura**: eucariota, unicelular, heterótrofa por absorción y con pared de
+  quitina → **hongos**. Que sea unicelular no la saca del reino.
+- **Helecho**: eucariota, pluricelular, autótrofa → **plantas**.
+- **Ameba**: eucariota, unicelular, sin tejidos → **protoctistas**.
+- **Lombriz**: eucariota, pluricelular, heterótrofa por ingestión → **animales**.
+
+### Ejercicios
+
+1. ● ¿Qué reino agrupa a los seres procariotas?
+2. ● ¿A qué reino pertenece una seta? ¿Y un alga?
+3. ●● Explica tres razones por las que un hongo no es una planta.
+4. ●● ¿Qué son las arqueas y dónde suelen vivir?
+5. ●●● Una levadura es unicelular y una seta es pluricelular, y las dos son hongos. ¿Qué tienen en común que las agrupa?
+
+### Ejemplo a medias
+
+*Un ser vivo es pluricelular, sus células tienen núcleo y pared, y fabrica su
+propio alimento con la luz. ¿A qué reino pertenece?*
+
+- ¿Unicelular o pluricelular? `________________` → descarta moneras y protoctistas.
+- ¿Tiene núcleo? `______` → descarta el reino `______________`.
+- ¿Se alimenta por sí mismo o de otros? `________________`
+
+Solo queda un reino compatible con las tres respuestas: el de las
+`________________`.
+
+Fíjate en que has usado **tres** caracteres, no uno. Con uno solo casi nunca
+basta.
+
+## 4. Ni todo encaja siempre
+
+Conviene decirlo: la clasificación en cinco reinos es un **modelo**, como el del
+interior de la Tierra del tema 2. Es útil y es lo que se estudia, pero la
+naturaleza no se dejó clasificar del todo.
+
+Casos incómodos:
+
+- **Los protoctistas** son en realidad un cajón de sastre: agrupa a los eucariotas
+  que no encajan en los otros tres. Ahí caben desde una ameba microscópica hasta
+  un alga de varios metros.
+- **Los virus** no están en ningún reino. Como viste en el tema 6, no se
+  consideran seres vivos.
+- **Los líquenes** son dos seres vivos a la vez —un hongo y un alga viviendo
+  juntos— y no son ni una cosa ni la otra.
+
+Que un modelo tenga excepciones no lo invalida. Solo recuerda que es una
+herramienta nuestra, no una ley de la naturaleza.
+
+### Ejercicios
+
+1. ● ¿A qué reino pertenecen los virus?
+2. ●● ¿Por qué se dice que los protoctistas son un «cajón de sastre»?
+3. ●●● Un liquen resiste en rocas desnudas donde no crece nada. Explica qué aporta cada uno de sus dos socios.
+
+## 5. Cómo se nombra una especie
+
+Un mismo animal recibe nombres distintos en cada idioma y hasta en cada
+provincia. Para entenderse, la biología usa desde el siglo XVIII un sistema
+propuesto por **Carl von Linné**: la **nomenclatura binomial**.
+
+Cada especie recibe **dos palabras en latín**:
+
+$$\underbrace{\textit{Canis}}_{\text{género}}\
+\underbrace{\textit{lupus}}_{\text{especie}}$$
+
+Y hay tres reglas de escritura que se piden siempre:
+
+1. El **género** con mayúscula inicial.
+2. La **especie** con minúscula.
+3. Las dos en **cursiva** (o subrayadas si se escribe a mano).
+
+| Nombre común | Nombre científico |
+|---|---|
+| Lobo | *Canis lupus* |
+| Perro | *Canis lupus familiaris* |
+| Encina | *Quercus ilex* |
+| Ser humano | *Homo sapiens* |
+
+La ventaja es enorme: *Quercus ilex* significa lo mismo en Madrid, en Tokio y en
+un artículo de hace cien años. «Encina», no necesariamente.
+
+### Ejercicios
+
+1. ● ¿Cuántas palabras tiene un nombre científico?
+2. ● Escribe correctamente: canis lupus, HOMO SAPIENS, Quercus Ilex.
+3. ●● ¿Por qué se usa el latín y no el inglés o el español?
+4. ●●● El lobo es *Canis lupus* y el perro *Canis lupus familiaris*. ¿Qué te dice eso de su parentesco?
+
+## 6. Identificar con una clave
+
+Ya usaste una clave dicotómica con los minerales en el tema 3. Funciona igual con
+los seres vivos: preguntas de dos salidas, cada una basada en algo **observable**.
+
+Prueba con esta, para cinco animales del entorno:
+
+| Paso | Pregunta | Sí | No |
+|---|---|---|---|
+| 1 | ¿Tiene esqueleto interno con columna vertebral? | Ir al 2 | Ir al 4 |
+| 2 | ¿Tiene el cuerpo cubierto de plumas? | **Ave** | Ir al 3 |
+| 3 | ¿Tiene pelo y mama de su madre? | **Mamífero** | **Pez, anfibio o reptil** |
+| 4 | ¿Tiene el cuerpo dividido en tres partes y seis patas? | **Insecto** | **Otro invertebrado** |
+
+Y una advertencia práctica: las claves solo funcionan si las preguntas se
+contestan **mirando**, no recordando. Si no ves si tiene columna vertebral,
+busca otra pista externa: plumas, pelo, escamas, patas.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: aplica la cascada de cuatro preguntas a un moho del pan. ¿En qué
+reino acaba? Comprueba que llegas ahí sin usar el aspecto, solo los criterios.
+:::
+
+### Ejemplo resuelto
+
+*Encuentras en el patio un animal pequeño, sin columna vertebral, con el cuerpo
+en tres partes y seis patas. ¿Qué es?*
+
+Vamos por la clave:
+
+- Paso 1: ¿columna vertebral? **No** → al paso 4.
+- Paso 4: ¿tres partes y seis patas? **Sí** → **insecto**.
+
+Dos preguntas y resuelto. Fíjate en que no ha hecho falta saber de qué insecto se
+trata: la clave te sitúa en el grupo, y a partir de ahí puedes usar una guía más
+detallada.
+
+### Ejercicios
+
+1. ● Usa la clave: animal con columna vertebral y plumas. ¿Qué es?
+2. ●● Usa la clave: animal sin columna vertebral, con ocho patas. ¿Adónde llega? ¿Qué te falta?
+3. ●● ¿Por qué las preguntas de una clave tienen que ser observables?
+4. ●●● Escribe una clave dicotómica de tres pasos para distinguir un pino, un musgo y un helecho. Busca antes qué los diferencia.
+
+## Resumen visual
+
+**Las dos nutriciones**
+
+| Autótrofa | Heterótrofa |
+|---|---|
+| Fabrica su materia orgánica | La toma ya fabricada |
+| Plantas, algas, algunas bacterias | Animales, hongos, la mayoría de bacterias |
+
+$$\text{CO}_2 + \text{agua} + \text{luz} \longrightarrow
+\text{materia orgánica} + \text{oxígeno}$$
+
+**La cascada de los cinco reinos**
+
+1. ¿Núcleo? No → **moneras**
+2. ¿Pluricelular con tejidos? No → **protoctistas**
+3. ¿Fabrica su alimento? Sí → **plantas**
+4. ¿Absorbe o ingiere? Absorbe → **hongos** · Ingiere → **animales**
+
+**El nombre científico**
+
+*Género especie* — género en mayúscula, especie en minúscula, los dos en
+cursiva. *Quercus ilex*.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todos los seres vivos se nutren, se relacionan y se reproducen.
+2. Los autótrofos fabrican su materia orgánica con luz; de ellos depende toda la comida del planeta.
+3. Los cinco reinos se separan por tipo de célula, número de células y tipo de nutrición.
+4. Los hongos no son plantas: no hacen fotosíntesis, absorben el alimento y su pared es de quitina.
+5. Cada especie tiene un nombre científico de dos palabras en latín, igual en todo el mundo.
+:::
+
+## Autoevaluación
+
+1. Nombra las tres funciones vitales y explica brevemente cada una.
+2. Explica la diferencia entre nutrición autótrofa y heterótrofa, con un ejemplo de cada una.
+3. **Verdadero o falso, justificando:** «Las plantas no realizan la función de relación porque no se mueven».
+4. Escribe la ecuación de la fotosíntesis con palabras y di por qué es tan importante.
+5. Nombra los cinco reinos e indica el tipo de célula de cada uno.
+6. Clasifica en su reino: bacteria, ameba, champiñón, musgo, caracol.
+7. **Encuentra el error.** Un alumno escribe: «Las setas son plantas que no tienen clorofila». ¿Cuántos fallos hay en esa frase?
+8. Escribe correctamente el nombre científico del lobo y explica las tres reglas que has aplicado.
+9. Usa la clave del apartado 6: animal con columna vertebral, con pelo, que mama. ¿Qué es?
+10. Explica por qué la clasificación en cinco reinos es un modelo y pon un caso que no encaje bien.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Nutrición**: tomar materia y energía y transformarlas. **Relación**: captar lo que ocurre alrededor y responder. **Reproducción**: originar nuevos individuos parecidos.
+
+2. La **autótrofa** fabrica su propia materia orgánica a partir de sustancias inorgánicas y luz —una encina—. La **heterótrofa** la toma ya fabricada comiendo o absorbiendo a otros seres vivos —un conejo—.
+
+3. **Falso.** Las plantas se relacionan constantemente: crecen hacia la luz, sus raíces crecen hacia el agua, cierran las hojas al anochecer y emiten sustancias químicas cuando las atacan. Lo que no hacen es desplazarse, que es otra cosa.
+
+4. Dióxido de carbono + agua + luz → materia orgánica + oxígeno. Es importante porque toda la materia orgánica del planeta procede de ella, y porque produce el oxígeno que respiramos.
+
+5. Moneras (procariota), protoctistas (eucariota), hongos (eucariota), plantas (eucariota) y animales (eucariota).
+
+6. Bacteria → **moneras**. Ameba → **protoctistas**. Champiñón → **hongos**. Musgo → **plantas**. Caracol → **animales**.
+
+7. Hay **dos** fallos. Primero, las setas no son plantas: pertenecen al reino de los hongos. Y segundo, el problema no es solo que les falte clorofila: se alimentan por absorción de materia orgánica y su pared celular es de quitina, no de celulosa. De hecho están más emparentadas con los animales que con las plantas.
+
+8. *Canis lupus*. Género con mayúscula inicial, especie en minúscula y las dos palabras en cursiva —o subrayadas, si se escribe a mano—.
+
+9. Un **mamífero**.
+
+10. Es un modelo porque es una herramienta que hemos construido para ordenar la diversidad, no una división que exista en la naturaleza. Un caso que encaja mal: los **protoctistas**, que agrupan a todos los eucariotas que no caben en los otros reinos, desde una ameba hasta un alga de varios metros. También los líquenes, que son dos organismos a la vez, o los virus, que no están en ningún reino.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Describir las funciones vitales | | | |
+| Distinguir autótrofo de heterótrofo | | | |
+| Nombrar los cinco reinos | | | |
+| Asignar un ser vivo a su reino | | | |
+| Escribir un nombre científico | | | |
+| Usar una clave dicotómica | | | |
+:::
+
+## Para ampliar
+
+- **Proyecto EDIA: "Investigando la clasificación"** — CeDeC, INTEF. Secuencia de trabajo por proyectos sobre la clasificación de los seres vivos en 1º ESO. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>
+- **GBIF España — Infraestructura Mundial de Información en Biodiversidad** — Base de datos pública con millones de registros de especies y su distribución real. Permite comprobar qué especies se han citado cerca de donde vives. <https://www.gbif.es/>

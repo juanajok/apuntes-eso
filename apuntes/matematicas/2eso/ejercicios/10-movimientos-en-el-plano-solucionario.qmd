@@ -1,0 +1,101 @@
+---
+title: "Solucionario — Movimientos en el plano"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/10-movimientos-en-el-plano-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Traslaciones
+
+1. $P'(2+5, \ 6-3) = (7,3)$.
+
+2. $Q'(-3+4, \ 7+0) = (1,7)$.
+
+3. $A'(1-2, \ 1+3)=(-1,4)$, $B'(4-2, \ 1+3)=(2,4)$, $C'(1-2, \ 5+3)=(-1,8)$.
+
+4. Si $R+(-3,6)=(2,-1)$, entonces $R=(2-(-3), \ -1-6)=(5,-7)$.
+
+## Soluciones — 2. Giros
+
+5. $S'(-6,2)$: la fórmula $(x,y)\to(-x,-y)$ lleva $(6,-2)$ hasta $(-6,2)$.
+
+6. $T'(-3,-4)$, ya que $(x,y)\to(-y,x)$ transforma $(-4,3)$ en $(-3,-4)$.
+
+7. $U'(-1,-5)$: aplicando $(x,y)\to(y,-x)$ al punto $(5,-1)$ se obtiene $(-1,-5)$.
+
+8. Primer giro de 90°: $V(-2,6) \to (-6,-2)$. Segundo giro de 90° sobre ese
+   resultado: $(-6,-2) \to (2,-6)$. Giro de 180° directo sobre $V$:
+   $(-2,6) \to (2,-6)$. Los dos caminos llegan al mismo punto $(2,-6)$.
+
+## Soluciones — 3. Simetría axial
+
+9. $W'(7,4)$ (cambia el signo de la $y$).
+
+10. $X'(5,3)$ (cambia el signo de la $x$).
+
+11. Con la recta $x=3$: $Y'=(2\cdot3-6, \ 2)=(0,2)$.
+
+12. Un heptágono regular tiene **7** ejes de simetría (tantos como lados).
+
+## Soluciones — 4. Simetría central
+
+13. $Z'(3,-8)$.
+
+14. $M' = (2\cdot3-7, \ 2\cdot4-1) = (-1,7)$.
+
+15. $N' = (2\cdot(-1)-(-6), \ 2\cdot5-2) = (4,8)$.
+
+16. Giro de 180° respecto al origen: $K(8,-5) \to (-8,5)$. Simétrico
+    central respecto al origen: $(-8,5)$ también. Los dos resultados
+    **sí coinciden**: girar 180° alrededor del origen y hallar el
+    simétrico central en el origen dan siempre el mismo punto final.
+
+## Soluciones — 5. Ejes de simetría de figuras y cuerpos
+
+17. Un rectángulo no cuadrado tiene **2** ejes de simetría: los dos que
+    unen los puntos medios de lados opuestos (las diagonales no valen,
+    porque no dividen el rectángulo en dos mitades simétricas).
+
+18. Un decágono regular tiene **10** ejes de simetría.
+
+19. El número de ejes de simetría de un polígono regular coincide siempre
+    con su número de lados: un eneágono regular, con 9 lados, tendría 9
+    ejes.
+
+20. Una elipse tiene **2** ejes de simetría (el eje mayor y el eje menor),
+    frente a los infinitos de un círculo. La diferencia es que el círculo
+    tiene el mismo radio en todas las direcciones, mientras que la elipse
+    tiene dos longitudes distintas (semieje mayor y semieje menor), así
+    que solo esos dos ejes concretos producen una reflexión que deja la
+    figura igual.
+
+21. El cubo tiene más planos de simetría. Un ortoedro que no sea cubo solo
+    tiene 3 planos de simetría (uno paralelo a cada par de caras
+    distintas), porque sus tres dimensiones son diferentes y no admite
+    planos diagonales de simetría. El cubo, al tener las tres dimensiones
+    iguales, añade también los planos diagonales, hasta llegar a 9 en
+    total.
+
+## Reto final
+
+22. Traslación: $A(3,-1) \to (3+2, \ -1+5) = (5,4)$. Giro de 90°
+    antihorario sobre ese punto: $(5,4) \to (-4,5)$. Coordenadas finales:
+    $(-4,5)$.
+
+23. Reflejo de $B(4,3)$ respecto al eje Y: $(-4,3)$. Simétrico de $B$
+    respecto al origen: $(-4,-3)$. **No coinciden**: la reflexión respecto
+    al eje Y solo cambia el signo de la $x$, mientras que la simetría
+    central respecto al origen cambia el signo de las dos coordenadas.
+
+24. Giro de 180° de $C(5,-3)$ respecto al origen: $(-5,3)$. Simétrico
+    central de $C$ respecto al origen: $(-5,3)$ también. **Sí coinciden**,
+    por la misma razón que en el ejercicio 16: ambas transformaciones son
+    idénticas cuando el centro es el origen.
+
+25. Traslación: $D(-2,4) \to (-2+6, \ 4-1) = (4,3)$. Reflexión de ese
+    punto respecto al eje X: $(4,-3)$. Coordenadas del resultado final:
+    $(4,-3)$.

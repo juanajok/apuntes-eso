@@ -1,0 +1,474 @@
+---
+title: "Figuras planas"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 11
+sesiones_estimadas: 12
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Triángulos. Clasificación y propiedades métricas básicas. Cuadriláteros.
+  Clasificación y propiedades. Diagonales, apotema y simetrías en polígonos
+  regulares. Circunferencia, círculo, arco y sector circular. Figuras
+  geométricas planas: descripción y clasificación en función de sus propiedades
+  o características. Construcción de figuras geométricas con herramientas
+  manipulativas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartados 2 y 4: la suma de los ángulos de un triángulo y la fórmula del número de diagonales se descubren midiendo y contando casos, se enuncian como conjetura y se justifican después."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Todo el tema: nombrar con precisión (rombo y romboide no son lo mismo, círculo y circunferencia tampoco) y describir una figura por sus propiedades hasta que sea identificable sin verla."
+objetivos:
+  - "Reconocer y medir los tipos de ángulos y sus relaciones"
+  - "Clasificar triángulos por sus lados y por sus ángulos"
+  - "Clasificar cuadriláteros según sus propiedades"
+  - "Calcular diagonales, ángulos y ejes de simetría de polígonos regulares"
+  - "Distinguir los elementos de la circunferencia y el círculo"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 10 Geometria.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de geometría plana de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de la secuencia de clasificación de cuadriláteros. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Reconocer y medir los tipos de ángulos y sus relaciones"
+    actividades: "Apartado 1 (Ángulos), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Clasificar triángulos por sus lados y por sus ángulos"
+    actividades: "Apartado 2 (Triángulos), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Clasificar cuadriláteros según sus propiedades"
+    actividades: "Apartado 3 (Cuadriláteros), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular diagonales, ángulos y ejes de simetría de polígonos regulares"
+    actividades: "Apartado 4 (Polígonos regulares), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Distinguir los elementos de la circunferencia y el círculo"
+    actividades: "Apartado 5 (Circunferencia y círculo), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Por qué las tapas de alcantarilla son redondas\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | B · Medida y geometría · C · Geometría en el plano |
+| **Sesiones** | 12 |
+| **Se da por sabido** | Ángulos en grados (tema 10); ecuaciones sencillas (tema 9) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Reconocer** y medir los tipos de ángulos.
+2. **Clasificar** triángulos por lados y por ángulos.
+3. **Clasificar** cuadriláteros por sus propiedades.
+4. **Calcular** diagonales, ángulos y simetrías de polígonos regulares.
+5. **Distinguir** los elementos de la circunferencia y el círculo.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 10: ¿cuántos minutos tiene un grado?
+2. Del tema 9: resuelve $x + 50 + 60 = 180$.
+3. ¿Cuánto mide el ángulo de una esquina de un folio?
+4. ¿Se puede construir un triángulo con lados de 3, 4 y 8 cm?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Sesenta minutos: $1° = 60'$.
+2. $x = 70$.
+3. **90°**, un ángulo recto.
+4. **No**, y en el apartado 2 verás por qué: con 3 y 4 no llegas a cubrir 8.
+   Si has dicho que sí, coge una regla e inténtalo antes de leer.
+:::
+
+## Por qué las tapas de alcantarilla son redondas
+
+Hay tapas cuadradas, hexagonales y triangulares, pero las redondas son las más
+comunes en todo el mundo. Y hay una razón geométrica:
+
+**una tapa circular no se puede caer por su propio agujero.**
+
+Una tapa cuadrada sí: si la pones en diagonal, la diagonal del cuadrado es más
+larga que su lado, así que cabe por el hueco y se cuela. Una circular no tiene
+diagonal más larga que otra: **todas sus cuerdas máximas miden lo mismo**, el
+diámetro.
+
+Eso es geometría resolviendo un problema real, y es de lo que va este tema: las
+figuras no son dibujos bonitos, son objetos con propiedades que se pueden usar.
+
+## 1. Ángulos
+
+Un **ángulo** es la región del plano entre dos semirrectas con origen común. Se
+mide en grados con el transportador.
+
+| Tipo | Mide |
+|---|---|
+| **Agudo** | Menos de 90° |
+| **Recto** | Exactamente 90° |
+| **Obtuso** | Entre 90° y 180° |
+| **Llano** | Exactamente 180° |
+| **Completo** | 360° |
+
+### 1.1 Relaciones entre ángulos
+
+| Se llaman | Cuando suman | Ejemplo |
+|---|---|---|
+| **Complementarios** | 90° | 35° y 55° |
+| **Suplementarios** | 180° | 110° y 70° |
+
+Y dos ángulos **opuestos por el vértice** —los que se forman al cruzarse dos
+rectas— siempre son **iguales**.
+
+::: {.callout-note title="Vocabulario"}
+- **Vértice**: el punto donde se juntan los dos lados del ángulo.
+- **Complementarios**: suman un recto.
+- **Suplementarios**: suman un llano.
+- **Bisectriz**: la semirrecta que divide un ángulo en dos iguales.
+:::
+
+### Ejercicios
+
+1. ● Clasifica: 45°, 90°, 120°, 180°.
+2. ● Halla el complementario de 25° y el suplementario de 140°.
+3. ●● Un ángulo mide el doble que su complementario. ¿Cuánto mide? Plantea una ecuación.
+4. ●●● Dos rectas se cortan formando un ángulo de 65°. Halla los otros tres.
+
+## 2. Triángulos
+
+### 2.1 Doble clasificación
+
+| Por sus **lados** | | Por sus **ángulos** | |
+|---|---|---|---|
+| **Equilátero** | Tres lados iguales | **Acutángulo** | Los tres agudos |
+| **Isósceles** | Dos lados iguales | **Rectángulo** | Uno recto |
+| **Escaleno** | Tres lados distintos | **Obtusángulo** | Uno obtuso |
+
+Las dos clasificaciones son **independientes**: un triángulo puede ser isósceles
+y rectángulo a la vez.
+
+### 2.2 Conjetura: la suma de los ángulos
+
+Dibuja tres triángulos muy distintos, mide sus ángulos con el transportador y
+suma. Te saldrá siempre lo mismo, salvo el error de medida.
+
+$$\hat{A} + \hat{B} + \hat{C} = 180°$$
+
+Y esto no es una casualidad de tus tres dibujos. Hay una comprobación manual que
+lo hace evidente: **recorta un triángulo de papel, arranca las tres esquinas y
+júntalas por el vértice**. Forman una línea recta, es decir, un ángulo llano.
+
+### Ejemplo resuelto
+
+*Dos ángulos de un triángulo miden 50° y 60°. ¿Cuánto mide el tercero?*
+
+$$x + 50 + 60 = 180 \qquad\Longrightarrow\qquad x = 70°$$
+
+Es el tema 9 aplicado: geometría que acaba en una ecuación.
+
+### 2.3 La desigualdad triangular
+
+**Ningún lado puede llegar a medir tanto como los otros dos juntos.** Si lo hace,
+los lados no consiguen cerrarse.
+
+$$3 + 4 = 7 < 8$$
+
+```
+   ┌──── 3 ────┐   ┌──── 4 ────┐
+   ●───────────●   ●───────────●     no se tocan
+
+   ●───────────────────────────●
+   └──────────── 8 ────────────┘
+```
+
+Con lados de 3, 4 y 8 no hay triángulo posible.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que tres longitudes cualesquiera forman un triángulo.
+
+La comprobación es rápida: **suma los dos menores y compáralos con el mayor**.
+Si la suma no supera al mayor, no hay triángulo.
+
+- 3, 4, 8 → $3+4 = 7 < 8$: **no**.
+- 5, 6, 10 → $5+6 = 11 > 10$: **sí**.
+- 2, 3, 5 → $2+3 = 5$, justo igual: **no**. Sale un segmento aplastado, no un triángulo.
+:::
+
+### Ejercicios
+
+1. ● Clasifica por lados y por ángulos un triángulo con ángulos de 90°, 45° y 45°.
+2. ● Dos ángulos miden 35° y 85°. Halla el tercero.
+3. ●● ¿Puede un triángulo tener dos ángulos rectos? Justifícalo con la suma.
+4. ●● ¿Forman triángulo los lados 7, 9 y 15? ¿Y 4, 5 y 12?
+5. ●●● En un triángulo isósceles el ángulo desigual mide 40°. Halla los otros dos.
+
+### Ejemplo a medias
+
+*En un triángulo isósceles, cada uno de los dos ángulos iguales mide 65°. Halla
+el tercero.*
+
+Los tres ángulos suman `______`°, y dos de ellos son iguales:
+
+$$65 + 65 + x = \underline{\phantom{180}}
+\qquad\Longrightarrow\qquad
+x = \underline{\phantom{50}}°$$
+
+Clasifícalo ahora por sus ángulos: ¿es acutángulo, rectángulo u obtusángulo?
+
+## 3. Cuadriláteros
+
+Un **cuadrilátero** es un polígono de cuatro lados. Sus ángulos suman **360°**,
+porque cualquier cuadrilátero se parte en dos triángulos con una diagonal:
+
+$$2 \cdot 180 = 360°$$
+
+### 3.1 La clasificación
+
+| Grupo | Característica | Ejemplos |
+|---|---|---|
+| **Paralelogramos** | Lados paralelos dos a dos | Cuadrado, rectángulo, rombo, romboide |
+| **Trapecios** | Solo un par de lados paralelos | Trapecio rectángulo, isósceles, escaleno |
+| **Trapezoides** | Ningún par paralelo | — |
+
+Y dentro de los paralelogramos:
+
+| | Lados | Ángulos |
+|---|---|---|
+| **Cuadrado** | Los cuatro iguales | Los cuatro rectos |
+| **Rectángulo** | Iguales dos a dos | Los cuatro rectos |
+| **Rombo** | Los cuatro iguales | Iguales dos a dos |
+| **Romboide** | Iguales dos a dos | Iguales dos a dos |
+
+![El cuadrado no es una figura aparte: es la que cumple a la vez las dos condiciones.](figuras/familia-cuadrilateros.svg){#fig-cuadrilateros fig-alt="Un esquema en forma de árbol. Arriba, la casilla de los cuadriláteros, los polígonos de cuatro lados. De ella salen tres ramas según cuántos pares de lados paralelos tengan: los trapezoides, que no tienen ninguno; los trapecios, que tienen un par; y los paralelogramos, que tienen dos pares. De la casilla de los paralelogramos bajan a su vez dos ramas: el rectángulo, definido por tener los cuatro ángulos rectos, y el rombo, definido por tener los cuatro lados iguales. Y de esas dos casillas, de las dos a la vez, baja una sola: la del cuadrado."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir «rombo» a lo que es un **romboide**, o pensar que un cuadrado no es un
+rectángulo.
+
+Un **cuadrado sí es un rectángulo** (tiene los cuatro ángulos rectos) y también
+**es un rombo** (tiene los cuatro lados iguales). Es el caso más especial de los
+dos: cumple todo lo que ellos piden y algo más.
+
+Que un nombre sea más específico no lo saca de la familia general. Igual que un
+gato es un mamífero.
+:::
+
+### Ejercicios
+
+1. ● Nombra cuatro objetos del aula con forma de rectángulo.
+2. ● ¿Cuánto suman los ángulos de un cuadrilátero? ¿Por qué?
+3. ●● Tres ángulos de un cuadrilátero miden 80°, 95° y 110°. Halla el cuarto.
+4. ●● ¿Es verdad que todo cuadrado es un rombo? ¿Y que todo rombo es un cuadrado?
+5. ●●● Dibuja un trapecio rectángulo y explica qué lo distingue de un trapecio isósceles.
+
+## 4. Polígonos regulares
+
+Un polígono es **regular** cuando tiene **todos los lados iguales y todos los
+ángulos iguales**. Hacen falta las dos condiciones: un rombo tiene los lados
+iguales y no es regular.
+
+### 4.1 Sus elementos
+
+- **Centro**: el punto que equidista de todos los vértices.
+- **Radio**: del centro a un vértice.
+- **Apotema**: del centro al **punto medio de un lado**, perpendicular a él.
+- **Diagonal**: segmento que une dos vértices no consecutivos.
+
+### 4.2 Conjetura: cuántas diagonales tiene
+
+Cuenta las diagonales de un cuadrado, un pentágono y un hexágono:
+
+| Lados $n$ | 4 | 5 | 6 |
+|---|---|---|---|
+| Diagonales | 2 | 5 | 9 |
+
+Cuesta ver el patrón contando. Se ve mejor razonando: de **cada** vértice salen
+diagonales a todos los demás **menos a él mismo y a sus dos vecinos**, o sea a
+$n - 3$. Con $n$ vértices salen $n(n-3)$, pero así **cada diagonal se cuenta dos
+veces**, una por cada extremo. Por tanto:
+
+$$D = \frac{n(n-3)}{2}$$
+
+**Comprueba** con la tabla: para $n = 6$ da $\frac{6 \cdot 3}{2} = 9$. ✓ Y
+predice para un decágono $\frac{10 \cdot 7}{2} = 35$, que ya no te apetece
+contar a mano.
+
+### 4.3 Ángulos
+
+$$\text{Suma de los ángulos interiores} = (n-2) \cdot 180°$$
+
+porque el polígono se parte en $n-2$ triángulos desde un vértice. Y como en un
+regular todos son iguales:
+
+$$\text{Cada ángulo interior} = \frac{(n-2) \cdot 180°}{n}
+\qquad\qquad
+\text{Ángulo central} = \frac{360°}{n}$$
+
+*Ejemplo:* en un hexágono regular, cada ángulo interior mide
+$\frac{4 \cdot 180}{6} = 120°$ y el central $\frac{360}{6} = 60°$.
+
+### 4.4 Simetrías
+
+Un polígono regular de $n$ lados tiene **$n$ ejes de simetría**. En los de lados
+pares pasan por vértices opuestos y por puntos medios de lados opuestos; en los
+impares, de cada vértice al punto medio del lado de enfrente.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: comprueba que la fórmula $(n-2) \cdot 180$ da 180° para el
+triángulo. Si no lo diera, la fórmula estaría mal. Explica por qué esa
+comprobación tiene valor.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántos ejes de simetría tiene un pentágono regular?
+2. ●● ¿Cuántas diagonales tiene un octógono?
+3. ●● ¿Cuánto mide cada ángulo interior de un pentágono regular?
+4. ●● ¿Cuánto mide el ángulo central de un octógono regular?
+5. ●●● ¿Existe un polígono regular cuyo ángulo interior mida 100°? Plantea la ecuación y explica el resultado.
+
+## 5. Circunferencia y círculo
+
+**No son lo mismo**, y esta es la distinción de vocabulario que más se cae en los
+exámenes:
+
+- La **circunferencia** es la **línea**: los puntos que están a la misma
+  distancia del centro.
+- El **círculo** es la **superficie** que esa línea encierra.
+
+Una circunferencia se puede recorrer con el dedo; un círculo se puede pintar.
+
+### 5.1 Elementos
+
+| Elemento | Qué es |
+|---|---|
+| **Centro** | El punto del que equidistan todos los de la circunferencia |
+| **Radio** | Del centro a la circunferencia |
+| **Diámetro** | Cuerda que pasa por el centro. Mide $2r$ |
+| **Cuerda** | Segmento que une dos puntos de la circunferencia |
+| **Arco** | Trozo de la circunferencia |
+| **Sector circular** | Porción de círculo entre dos radios |
+| **Tangente** | Recta que la toca en un solo punto |
+
+El diámetro es la cuerda más larga que se puede trazar, y ahí vuelve la tapa de
+alcantarilla del principio: **todos los diámetros miden lo mismo**, y por eso la
+tapa no encuentra ninguna dirección por la que colarse.
+
+![A la izquierda solo hay línea; a la derecha hay superficie. Por eso una se mide en cm y la otra en cm².](figuras/elementos-circunferencia.svg){#fig-circunferencia fig-alt="A la izquierda, una circunferencia dibujada solo como línea, sin relleno, con su centro marcado por un punto. Desde el centro sale un radio inclinado hacia arriba a la derecha, y un diámetro la atraviesa horizontalmente de lado a lado pasando por el centro. Más abajo, una cuerda une dos puntos de la circunferencia sin pasar por el centro, y se ve que es más corta que el diámetro. A la derecha, un círculo relleno, es decir la superficie que la circunferencia encierra, con una porción de un cuarto coloreada de forma distinta para señalar el sector circular."}
+
+### Ejercicios
+
+1. ● Explica con tus palabras la diferencia entre circunferencia y círculo.
+2. ● Si el radio mide 7 cm, ¿cuánto mide el diámetro?
+3. ●● Si el diámetro mide 18 cm, ¿cuánto mide el radio?
+4. ●● Dibuja una circunferencia y señala un radio, una cuerda, un diámetro y un arco.
+5. ●●● ¿Puede una cuerda ser más larga que el diámetro? Justifícalo.
+
+## Resumen visual
+
+**Ángulos**
+
+| Agudo | Recto | Obtuso | Llano |
+|---|---|---|---|
+| < 90° | 90° | 90°-180° | 180° |
+
+Complementarios suman 90°; suplementarios, 180°.
+
+**Triángulos**
+
+$$\hat{A} + \hat{B} + \hat{C} = 180°$$
+
+Y solo existen si **ningún lado alcanza la longitud de los otros dos juntos**.
+
+**Cuadriláteros**
+
+$$\text{Suman } 360° \ \text{porque se parten en dos triángulos}$$
+
+Paralelogramos (cuadrado, rectángulo, rombo, romboide) · trapecios · trapezoides.
+
+**Polígonos regulares**
+
+$$D = \frac{n(n-3)}{2} \qquad
+\text{interior} = \frac{(n-2) \cdot 180°}{n} \qquad
+\text{central} = \frac{360°}{n}$$
+
+Y $n$ ejes de simetría.
+
+**Circunferencia vs. círculo**
+
+La línea vs. la superficie. Diámetro $= 2 \cdot$ radio.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Los ángulos de un triángulo suman 180°, y los de un cuadrilátero 360°.
+2. Tres longitudes forman triángulo solo si la suma de las dos menores supera a la mayor.
+3. Un cuadrado es a la vez rectángulo y rombo: es el caso más especial de ambos.
+4. En un polígono regular todo depende de $n$: diagonales, ángulos y ejes.
+5. La circunferencia es la línea; el círculo, lo de dentro.
+:::
+
+## Autoevaluación
+
+1. Clasifica: 15°, 90°, 155°, 180°.
+2. Halla el complementario de 62° y el suplementario de 62°.
+3. Un triángulo tiene ángulos de 30° y 110°. Halla el tercero y clasifícalo por sus ángulos.
+4. **Verdadero o falso, justificando:** «Un triángulo puede tener un ángulo recto y otro obtuso».
+5. ¿Forman triángulo los lados 6, 8 y 15? Justifícalo.
+6. Tres ángulos de un cuadrilátero miden 70°, 100° y 115°. Halla el cuarto.
+7. **Verdadero o falso, justificando:** «Todo rectángulo es un cuadrado».
+8. ¿Cuántas diagonales tiene un polígono de 12 lados?
+9. **Encuentra el error.** Un alumno dice: «el círculo es la línea curva y la circunferencia es lo de dentro». Corrígelo.
+10. ¿Cuánto mide cada ángulo interior de un octógono regular?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. 15° agudo, 90° recto, 155° obtuso, 180° llano.
+
+2. Complementario: $90 - 62 = 28°$. Suplementario: $180 - 62 = 118°$.
+
+3. $180 - 30 - 110 = 40°$. Tiene un ángulo de 110°, mayor que 90°, así que es **obtusángulo**.
+
+4. **Falso.** Solo con el recto y el obtuso ya se pasa de 180°, y aún faltaría el tercero. Un triángulo no puede tener dos ángulos que sumen 180° o más.
+
+5. $6 + 8 = 14 < 15$. **No** forman triángulo: los dos lados menores no llegan a cubrir el mayor.
+
+6. $360 - 70 - 100 - 115 = 75°$.
+
+7. **Falso**, y va justo al revés: todo **cuadrado** es un rectángulo, porque cumple lo que se le pide (cuatro ángulos rectos) y además tiene los lados iguales. Pero un rectángulo de 3 × 5 no es cuadrado.
+
+8. $D = \frac{12 \cdot 9}{2} = 54$.
+
+9. Los tiene cambiados. La **circunferencia** es la línea curva y el **círculo** es la superficie que encierra. Regla práctica: la circunferencia se dibuja con el compás; el círculo se colorea.
+
+10. $\frac{(8-2) \cdot 180}{8} = \frac{1\,080}{8} = 135°$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Tipos y relaciones de ángulos | | | |
+| Clasificar triángulos | | | |
+| Desigualdad triangular | | | |
+| Clasificar cuadriláteros | | | |
+| Polígonos regulares | | | |
+| Circunferencia y círculo | | | |
+:::
+
+## Para ampliar
+
+- **GeoGebra Geometría** — Herramienta libre para construir figuras y comprobar las conjeturas de los apartados 2 y 4 arrastrando los vértices. Es la manera más rápida de convencerse de que los 180° no dependen del triángulo. <https://www.geogebra.org/geometry>
+- **Geometría plana — Proyecto Descartes (RED Descartes)** — Escenas interactivas de clasificación de triángulos y cuadriláteros. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

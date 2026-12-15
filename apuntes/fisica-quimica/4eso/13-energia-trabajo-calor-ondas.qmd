@@ -1,0 +1,620 @@
+---
+title: "Energía, trabajo, calor y ondas"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 13
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La energía"
+saberes_basicos: >
+  La energía: formulación y comprobación de hipótesis sobre las distintas
+  formas y aplicaciones de la energía, a partir de sus propiedades y del
+  principio de conservación, como base para la experimentación y la
+  resolución de problemas relacionados con la energía mecánica en
+  situaciones cotidianas. Energía cinética y energía potencial. Energía
+  mecánica. Conservación de la energía mecánica. Transferencias de energía:
+  el trabajo y el calor como formas de transferencia de energía entre
+  sistemas relacionados con las fuerzas o la diferencia de temperatura. El
+  trabajo y la energía mecánica. Potencia. Efecto del calor sobre los
+  cuerpos. Transformación entre calor y trabajo. Reconocimiento del
+  transporte de energía mediante ondas mecánicas y electromagnéticas. La luz
+  y el sonido como ondas que transfieren energía. Utilización de la energía
+  del Sol como fuente de energía limpia y renovable. La energía en nuestro
+  mundo: estimación de la energía consumida en la vida cotidiana mediante la
+  búsqueda de información contrastada, la experimentación y el razonamiento
+  científico, comprendiendo la importancia de la energía en la sociedad.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 4 (el efecto del calor sobre los cuerpos y la transformación entre calor y trabajo) y apartado 5 (las ondas mecánicas y electromagnéticas como transporte de energía), con diagramas como soporte."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 1, 2 y 3: los problemas numéricos de energía cinética y potencial, conservación de la energía mecánica, trabajo y potencia, con las unidades del SI."
+  - codigo: "1.3"
+    texto: "Reconocer y describir situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución."
+    donde: "Apartado 6: estimar el consumo energético de una situación cotidiana con datos propios y valorar el papel de la energía solar como fuente renovable."
+objetivos:
+  - "Calcular la energía cinética y la energía potencial gravitatoria de un cuerpo"
+  - "Aplicar el principio de conservación de la energía mecánica a situaciones sin rozamiento"
+  - "Calcular el trabajo realizado por una fuerza y la potencia desarrollada"
+  - "Explicar el efecto del calor sobre los cuerpos y su relación con el trabajo"
+  - "Diferenciar ondas mecánicas y electromagnéticas como formas de transporte de energía"
+  - "Estimar el consumo energético de una situación cotidiana y valorar el papel de las energías renovables"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/Energia1.pdf, 4-eso/Energia2.pdf, 4-eso/Ondas.pdf y 4-eso/CalorTemperatura.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales de la energía mecánica, el trabajo, el calor y las ondas en 4º ESO, y del nivel de exigencia de los problemas. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: fisiquimicamente
+    documento: "4eso/energia-trabajo-calor/energia-trabajo-calor-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de la relación entre trabajo, calor y energía mecánica. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Calcular la energía cinética y la energía potencial gravitatoria de un cuerpo"
+    actividades: "Apartado 1 (Energía cinética y energía potencial), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Aplicar el principio de conservación de la energía mecánica a situaciones sin rozamiento"
+    actividades: "Apartado 2 (La energía mecánica y su conservación), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular el trabajo realizado por una fuerza y la potencia desarrollada"
+    actividades: "Apartado 3 (El trabajo y la potencia), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Explicar el efecto del calor sobre los cuerpos y su relación con el trabajo"
+    actividades: "Apartado 4 (El calor), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Diferenciar ondas mecánicas y electromagnéticas como formas de transporte de energía"
+    actividades: "Apartado 5 (Las ondas), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Estimar el consumo energético de una situación cotidiana y valorar el papel de las energías renovables"
+    actividades: "Apartado 6 (La energía en nuestro mundo), ejercicios de esa sección"
+    criterio: "1.3"
+dua:
+  representacion: "La información va por más de un canal: texto, diagramas de energía y de ondas en ASCII, tablas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Por qué empujar una pared no es trabajo, aunque te deje agotado\") ancla el tema en una contradicción entre la intuición cotidiana y la física, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | E · La energía |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Formas de energía y su conservación (FyQ 2º y 3º ESO); las fuerzas y la ley de Hooke (FyQ 3º ESO); calor, temperatura y cambios de estado (FyQ 2º ESO); componer y sumar fuerzas (tema 12) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** la energía cinética y la potencial de un cuerpo.
+2. **Aplicar** la conservación de la energía mecánica.
+3. **Calcular** el trabajo y la potencia.
+4. **Explicar** el efecto del calor sobre los cuerpos.
+5. **Diferenciar** ondas mecánicas y electromagnéticas.
+6. **Estimar** el consumo energético de una situación cotidiana.
+
+## ¿Qué necesitas recordar?
+
+1. De 2º/3º ESO: ¿qué dice el principio de conservación de la energía?
+2. De 3º ESO: ¿en qué unidad se mide la energía en el SI?
+3. De 2º ESO: ¿qué diferencia hay entre calor y temperatura?
+4. Del tema 12: ¿cuál es la fórmula del peso de un cuerpo?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La cantidad total de energía de un sistema aislado permanece **constante**:
+   lo único que cambia es la forma que adopta esa energía.
+2. El **julio (J)**.
+3. La **temperatura** mide la agitación media de las partículas; el
+   **calor** es la energía que se transfiere entre dos cuerpos a distinta
+   temperatura. No son lo mismo, aunque el lenguaje cotidiano los confunda.
+4. $P = m \cdot g$. La vas a necesitar en el apartado 1 para la energía
+   potencial.
+:::
+
+## Por qué empujar una pared no es trabajo, aunque te deje agotado
+
+Empuja una pared de hormigón con todas tus fuerzas durante un minuto. Sudas,
+te tiemblan los brazos, te cansas de verdad. Y sin embargo, para la física,
+**no has realizado ningún trabajo**.
+
+No es una broma ni una trampa del lenguaje: es que la palabra «trabajo» en
+física significa algo mucho más preciso que «esfuerzo», y ese significado
+preciso es la puerta de entrada a todo este tema. Vas a ver cómo se
+relacionan la energía, el trabajo y el calor —tres formas de la misma
+moneda— y cómo hasta la luz que te llega del Sol y el sonido de tu música
+favorita son, en el fondo, energía viajando de un sitio a otro.
+
+## 1. Energía cinética y energía potencial
+
+### 1.1 Energía cinética
+
+Todo cuerpo en movimiento tiene **energía cinética**, asociada a su
+velocidad:
+
+$$E_c = \frac{1}{2} \, m \, v^2$$
+
+con $m$ en kg y $v$ en m/s, para obtener $E_c$ en julios (J).
+
+Fíjate en que la velocidad está **al cuadrado**: si duplicas la velocidad de
+un coche, su energía cinética no se duplica, se **cuadriplica**. Es la razón
+por la que una colisión a 100 km/h es muchísimo más que el doble de grave que
+una a 50 km/h.
+
+### 1.2 Energía potencial gravitatoria
+
+Un cuerpo situado a una altura $h$ sobre un nivel de referencia tiene
+**energía potencial gravitatoria**, la energía «almacenada» por su posición:
+
+$$E_p = m \, g \, h$$
+
+con $g \approx 9{,}8$ m/s² y $h$ medida desde el punto que elijas como
+referencia (el suelo, la mesa, el fondo de un pozo…).
+
+::: {.callout-tip title="Recuerda"}
+La energía potencial depende de **dónde pongas el cero**. Un libro sobre una
+mesa tiene $E_p$ distinta de cero si mides desde el suelo, y $E_p = 0$ si
+mides desde la propia mesa. No es una contradicción: lo que importa en los
+problemas no es el valor absoluto, sino la **diferencia** de energía
+potencial entre dos puntos, y esa diferencia no cambia aunque cambies la
+referencia.
+:::
+
+### Ejemplo resuelto
+
+*Un patinador de 60 kg va a 5 m/s. Calcula su energía cinética.*
+
+$$E_c = \frac{1}{2} \cdot 60 \cdot 5^2 = \frac{1}{2} \cdot 60 \cdot 25 =
+750 \ \text{J}$$
+
+### Ejemplo a medias
+
+*Una maceta de 2 kg está en una repisa a 4 m de altura sobre la acera.
+Calcula su energía potencial respecto a la acera.*
+
+$$E_p = m \cdot g \cdot h = 2 \cdot 9{,}8 \cdot \underline{\phantom{4}} =
+\underline{\phantom{78{,}4}} \ \text{J}$$
+
+Y una pregunta de control: si en vez de medir desde la acera midieras desde
+la propia repisa, ¿cuánto valdría $E_p$? `______` J.
+
+### Ejercicios
+
+1. ● Calcula la energía cinética de un ciclista de 70 kg que va a 8 m/s.
+2. ● Calcula la energía potencial de una piedra de 3 kg a 10 m de altura.
+3. ●● Si la velocidad de un cuerpo se **triplica**, ¿por cuánto se multiplica su energía cinética?
+4. ●●● Dos objetos, de 4 kg y 8 kg, tienen la misma energía cinética. ¿Cuál va más rápido? Justifícalo con la fórmula.
+
+## 2. La energía mecánica y su conservación
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: la energía cinética depende de la velocidad, y la
+potencial, de la altura. En este apartado se suman las dos.
+:::
+
+La **energía mecánica** de un cuerpo es la suma de su energía cinética y su
+energía potencial:
+
+$$E_m = E_c + E_p$$
+
+Si sobre el cuerpo **no actúa el rozamiento** (ni ninguna fuerza que le robe
+energía), la energía mecánica se **conserva**: no cambia de valor, aunque
+$E_c$ y $E_p$ vayan intercambiándose entre sí.
+
+### 2.1 El ejemplo que lo aclara todo: un objeto que cae
+
+Cuando sueltas un objeto desde una altura, su $E_p$ inicial se va
+convirtiendo en $E_c$ a medida que cae y gana velocidad, hasta que justo
+antes de tocar el suelo (donde $h = 0$, así que $E_p = 0$) toda la energía es
+cinética:
+
+$$E_{m,\text{inicial}} = E_{m,\text{final}} \quad \Rightarrow \quad
+m \, g \, h = \frac{1}{2} \, m \, v^2$$
+
+### Ejemplo resuelto
+
+*Se deja caer una pelota de 0,5 kg desde 8 m de altura, sin rozamiento con el
+aire. Calcula su velocidad justo antes de llegar al suelo.*
+
+Toda la energía potencial inicial se convierte en cinética final:
+
+$$m \, g \, h = \frac{1}{2} \, m \, v^2$$
+
+La masa se simplifica a los dos lados:
+
+$$g \, h = \frac{1}{2} v^2 \quad \Rightarrow \quad v^2 = 2 \, g \, h =
+2 \cdot 9{,}8 \cdot 8 = 156{,}8$$
+
+$$v = \sqrt{156{,}8} = 12{,}5 \ \text{m/s}$$
+
+**Comprobación**: es el mismo resultado que darían las ecuaciones de caída
+libre del tema anterior. Son dos caminos distintos —energía o cinemática—
+para la misma física.
+
+### Ejemplo a medias
+
+*Un péndulo se suelta desde un punto 0,2 m más alto que el punto más bajo de
+su recorrido. Calcula la velocidad en el punto más bajo, despreciando el
+rozamiento.*
+
+$$v^2 = 2 \, g \, h = 2 \cdot 9{,}8 \cdot 0{,}2 = \underline{\phantom{3{,}92}}$$
+
+$$v = \sqrt{\underline{\phantom{3{,}92}}} = \underline{\phantom{1{,}98}} \
+\text{m/s}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aplicar la conservación de la energía mecánica **aunque haya rozamiento**.
+
+La ecuación $E_{m,\text{inicial}} = E_{m,\text{final}}$ solo vale si no hay
+fuerzas que disipen energía en forma de calor, como el rozamiento o la
+resistencia del aire. Si un tobogán tiene rozamiento, parte de la energía
+potencial inicial no se convierte en cinética: se convierte en calor, y la
+energía mecánica **disminuye**. La energía total sigue conservándose (nada
+se pierde de verdad), pero deja de estar toda en forma **mecánica**.
+:::
+
+### Ejercicios
+
+1. ● Un objeto de 1 kg se deja caer desde 5 m. Calcula su velocidad al llegar al suelo, sin rozamiento.
+2. ●● Una bola de 0,3 kg tiene $E_c = 6$ J en el punto más bajo de una rampa sin rozamiento. Calcula desde qué altura se soltó.
+3. ●● Un esquiador de 65 kg parte del reposo en lo alto de una pista de 20 m de desnivel. Calcula su velocidad al final, sin rozamiento.
+4. ●●● Si en el ejercicio anterior el esquiador llega en realidad a menos velocidad de la calculada, ¿qué le ha pasado a la energía que falta?
+
+## 3. El trabajo y la potencia
+
+### 3.1 Qué es el trabajo, en física
+
+Retomando el gancho inicial: el **trabajo** que realiza una fuerza es la
+energía que transfiere al desplazar un cuerpo **en la dirección de la
+fuerza**:
+
+$$W = F \cdot d \cdot \cos(\theta)$$
+
+donde $d$ es el desplazamiento y $\theta$ el ángulo entre la fuerza y el
+desplazamiento. Su unidad SI es también el **julio (J)**: el trabajo es
+energía transferida, así que comparte unidad con ella.
+
+Empujar una pared que no se mueve tiene $d = 0$, así que $W = 0$, por mucha
+fuerza que hagas. Y llevar una maleta en horizontal, sosteniéndola sin
+levantarla ni bajarla, tampoco hace trabajo sobre ella en el sentido
+vertical, porque el peso (vertical) es perpendicular al desplazamiento
+(horizontal): $\cos(90°) = 0$.
+
+### 3.2 El teorema del trabajo y la energía
+
+Cuando una fuerza realiza trabajo sobre un cuerpo libre de moverse, ese
+trabajo se convierte en un cambio de su energía cinética:
+
+$$W = \Delta E_c = E_{c,\text{final}} - E_{c,\text{inicial}}$$
+
+Es la conexión formal entre el apartado 1 y este: el trabajo es, literalmente,
+la energía que se transfiere.
+
+### 3.3 La potencia
+
+La **potencia** mide la rapidez con la que se realiza un trabajo (o se
+transforma energía):
+
+$$P = \frac{W}{t}$$
+
+Su unidad SI es el **vatio (W)**: 1 W = 1 J/s. Dos motores pueden realizar el
+mismo trabajo total, pero el más potente lo hace en menos tiempo.
+
+### Ejemplo resuelto
+
+*Un obrero empuja una carretilla con una fuerza de 80 N en la dirección del
+desplazamiento, a lo largo de 12 m, en 20 s. Calcula el trabajo realizado y
+la potencia desarrollada.*
+
+Como la fuerza va en la misma dirección que el desplazamiento, $\theta = 0°$
+y $\cos(0°) = 1$:
+
+$$W = F \cdot d = 80 \cdot 12 = 960 \ \text{J}$$
+
+$$P = \frac{W}{t} = \frac{960}{20} = 48 \ \text{W}$$
+
+### Ejemplo a medias
+
+*Una grúa levanta una carga de 500 N una altura de 6 m en 10 s. Calcula el
+trabajo y la potencia.*
+
+Como la fuerza (hacia arriba) va en la misma dirección que el desplazamiento
+(hacia arriba):
+
+$$W = F \cdot d = 500 \cdot \underline{\phantom{6}} =
+\underline{\phantom{3\,000}} \ \text{J}$$
+
+$$P = \frac{W}{t} = \frac{\underline{\phantom{3\,000}}}{10} =
+\underline{\phantom{300}} \ \text{W}$$
+
+### Ejercicios
+
+1. ● Calcula el trabajo realizado al arrastrar una caja con 50 N a lo largo de 8 m, en la dirección del movimiento.
+2. ● ¿Cuánto trabajo realiza la gravedad sobre un satélite que orbita a velocidad constante alrededor de la Tierra? Piensa en el ángulo entre la fuerza y el desplazamiento.
+3. ●● Un motor realiza 4 000 J de trabajo en 8 s. Calcula su potencia.
+4. ●●● Dos grúas levantan la misma carga a la misma altura, pero una tarda la mitad de tiempo que la otra. ¿Cuál desarrolla más potencia, y cuántas veces más?
+
+## 4. El calor
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+De 2º ESO: el calor y la temperatura no son lo mismo. Este apartado
+desarrolla esa idea con precisión.
+:::
+
+### 4.1 El efecto del calor sobre los cuerpos
+
+Cuando un cuerpo recibe calor, puede ocurrir una de dos cosas: que **suba su
+temperatura**, o que **cambie de estado** (fundirse, evaporarse) sin que la
+temperatura cambie mientras dura el cambio. La cantidad de calor necesaria
+para subir la temperatura depende de la masa, del material y de cuántos
+grados quieras subirla:
+
+$$Q = m \cdot c \cdot \Delta T$$
+
+donde $c$ es el **calor específico** del material (cuánta energía hace falta
+para subir 1 °C cada kg de esa sustancia) y $\Delta T$ es el incremento de
+temperatura.
+
+### 4.2 Transformación entre calor y trabajo
+
+El calor y el trabajo son las dos formas en que la energía se transfiere
+entre sistemas: el trabajo, asociado a una fuerza que desplaza algo; el
+calor, asociado a una diferencia de temperatura. Un motor térmico —el de un
+coche de combustión, por ejemplo— convierte parte del calor liberado al
+quemar combustible en trabajo mecánico útil.
+
+Pero esa conversión nunca es completa: parte del calor se escapa sin
+convertirse en trabajo aprovechable, exactamente como el **rendimiento**
+menor del 100 % del tema de energía de 3º ESO. Ningún motor térmico
+transforma en trabajo todo el calor que recibe.
+
+::: {.callout-note title="Vocabulario"}
+- **Calor**: energía que se transfiere entre dos cuerpos a distinta temperatura.
+- **Calor específico**: energía necesaria para subir 1 °C la temperatura de 1 kg de una sustancia.
+- **Motor térmico**: dispositivo que transforma parcialmente calor en trabajo.
+:::
+
+### Ejemplo resuelto
+
+*Calcula el calor necesario para elevar 2 kg de agua ($c = 4\,180$
+J/(kg·°C)) de 20 °C a 80 °C.*
+
+$$\Delta T = 80 - 20 = 60 \ °\text{C}$$
+
+$$Q = m \cdot c \cdot \Delta T = 2 \cdot 4\,180 \cdot 60 = 501\,600 \ \text{J}
+\approx 502 \ \text{kJ}$$
+
+### Ejemplo a medias
+
+*Calcula el calor necesario para elevar 0,5 kg de un aceite con
+$c = 2\,000$ J/(kg·°C) de 15 °C a 65 °C.*
+
+$$\Delta T = 65 - 15 = \underline{\phantom{50}} \ °\text{C}$$
+
+$$Q = 0{,}5 \cdot 2\,000 \cdot \underline{\phantom{50}} =
+\underline{\phantom{50\,000}} \ \text{J}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir **calor** con **temperatura**, y decir cosas como «este cuerpo
+tiene mucho calor».
+
+Ningún cuerpo «tiene» calor almacenado: el calor es energía **en tránsito**,
+que solo existe mientras se transfiere de un cuerpo más caliente a otro más
+frío. Lo que un cuerpo sí tiene, en todo momento, es una **temperatura**. Es
+la misma distinción que ya viste con el trabajo: ninguno de los dos es algo
+que un cuerpo posea, sino energía que se transfiere de una forma concreta.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre calor y temperatura?
+2. ●● Calcula el calor necesario para elevar 1 kg de agua de 10 °C a 100 °C, con $c = 4\,180$ J/(kg·°C).
+3. ●● ¿Por qué ningún motor térmico convierte el 100 % del calor recibido en trabajo?
+4. ●●● Dos objetos, uno de agua y otro de hierro ($c$ mucho menor), reciben la misma cantidad de calor. ¿Cuál sube más su temperatura? Justifícalo con la fórmula.
+
+## 5. Las ondas
+
+Una **onda** transporta **energía** de un punto a otro sin que la materia
+del medio viaje con ella: las partículas del medio oscilan en su sitio, pero
+la energía sí avanza.
+
+### 5.1 Magnitudes de una onda
+
+```
+   amplitud
+      │  ╭─╮        ╭─╮
+      │ ╱   ╲       ╱   ╲
+──────┼╱─────╲─────╱─────╲──── (posición de equilibrio)
+      │        ╲   ╱       ╲
+      │         ╰─╯
+      └── longitud de onda (λ) ──┘
+```
+
+- **Amplitud**: la máxima separación respecto a la posición de equilibrio.
+- **Longitud de onda** ($\lambda$): la distancia entre dos puntos que
+  vibran exactamente igual (dos crestas consecutivas, por ejemplo).
+- **Periodo** ($T$) y **frecuencia** ($f$): igual que en el MCU del tema
+  anterior, el tiempo de una oscilación completa y su inversa.
+
+$$v = \lambda \cdot f = \frac{\lambda}{T}$$
+
+### 5.2 Ondas mecánicas y ondas electromagnéticas
+
+| | Ondas mecánicas | Ondas electromagnéticas |
+|---|---|---|
+| **Necesitan medio material** | **Sí** | **No**, se propagan también en el vacío |
+| **Ejemplos** | Sonido, ondas en el agua, ondas sísmicas | Luz, ondas de radio, rayos X, microondas |
+| **Velocidad en el vacío** | No se propagan | $c \approx 3 \times 10^8$ m/s |
+
+El **sonido** es una onda mecánica: por eso no se oye ninguna explosión en el
+espacio exterior, donde no hay aire que vibre. La **luz** es una onda
+electromagnética: por eso la luz del Sol sí llega hasta la Tierra
+atravesando el vacío del espacio, y con ella, su energía.
+
+::: {.callout-tip title="Recuerda"}
+Que una onda transporte energía sin transportar materia es la idea que une
+todo el apartado. El agua de una ola no viaja kilómetros hasta la playa: cada
+partícula de agua sube y baja en su sitio, y lo que avanza es la
+perturbación, con su energía. Lo mismo le pasa al sonido de un altavoz o a
+la luz de una bombilla.
+:::
+
+### Ejemplo resuelto
+
+*Una onda sonora tiene una frecuencia de 440 Hz (la nota «la») y se propaga
+en el aire a 340 m/s. Calcula su longitud de onda.*
+
+$$v = \lambda \cdot f \quad \Rightarrow \quad \lambda = \frac{v}{f} =
+\frac{340}{440} = 0{,}77 \ \text{m}$$
+
+### Ejemplo a medias
+
+*Una emisora de radio emite a una frecuencia de 100 MHz ($100 \times 10^6$
+Hz). Calcula su longitud de onda, sabiendo que las ondas de radio viajan a
+$c = 3 \times 10^8$ m/s.*
+
+$$\lambda = \frac{c}{f} = \frac{3 \times 10^8}{100 \times 10^6} =
+\underline{\phantom{3}} \ \text{m}$$
+
+### Ejercicios
+
+1. ● Clasifica en onda mecánica u onda electromagnética: el sonido de un timbre, la luz de un móvil, las ondas de un terremoto.
+2. ● ¿Por qué no se oye ningún sonido en el vacío del espacio?
+3. ●● Una onda tiene $\lambda = 2$ m y $f = 5$ Hz. Calcula su velocidad de propagación.
+4. ●●● Explica por qué ves el relámpago de una tormenta antes de oír el trueno, aunque ambos se produzcan a la vez.
+
+## 6. La energía en nuestro mundo
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema de energía de 3º ESO: $E = P \cdot t$, y el kWh es una unidad de
+energía, no de potencia. La vas a usar ahora mismo para estimar un consumo.
+:::
+
+Estimar cuánta energía se consume en una situación cotidiana, con datos
+propios y fuentes contrastadas, es lo que pide este último apartado.
+
+### 6.1 Estimar antes de mirar la etiqueta
+
+Antes de buscar el dato exacto de un aparato, merece la pena **estimar**: un
+secador de pelo, ¿gastará más o menos que una bombilla? ¿Más o menos que un
+frigorífico en un día entero? Comparar órdenes de magnitud, aunque el número
+exacto se desconozca, es una destreza científica en sí misma.
+
+### 6.2 El Sol como fuente de energía limpia y renovable
+
+La energía que llega del Sol es luz —una onda electromagnética del apartado
+5— y se puede aprovechar de dos formas principales: convirtiéndola
+directamente en electricidad (paneles fotovoltaicos) o usándola para
+calentar un fluido (paneles térmicos, para agua caliente sanitaria). Es
+**renovable** porque el Sol seguirá brillando en una escala de tiempo mucho
+mayor que cualquier previsión humana, y es **limpia** en el sentido de que no
+emite gases de combustión al generar electricidad.
+
+Su límite principal no es la cantidad de energía disponible —el Sol envía a
+la Tierra, en una hora, más energía de la que la humanidad entera consume en
+un año—, sino que **no está disponible a demanda**: solo llega cuando hay
+sol, y hace falta almacenarla o combinarla con otras fuentes para las horas
+sin luz.
+
+### Ejercicios
+
+1. ● Ordena de mayor a menor consumo estimado (sin buscar el dato): una nevera durante un día, una tostada de dos minutos, un móvil cargando una hora.
+2. ●● Busca la potencia de un electrodoméstico de tu casa en su etiqueta y estima su consumo semanal en kWh.
+3. ●● ¿Por qué se dice que la energía solar es renovable pero no siempre está «disponible a demanda»?
+4. ●●● Diseña una comparación con datos propios entre el consumo de tu vivienda con bombillas incandescentes y con LED, usando $E = P \cdot t$.
+
+## Resumen visual
+
+**Energía mecánica**
+
+$$E_c = \frac{1}{2} m v^2 \qquad E_p = m g h \qquad E_m = E_c + E_p$$
+
+Sin rozamiento, $E_m$ **se conserva**: $E_c$ y $E_p$ se intercambian.
+
+**Trabajo y potencia**
+
+$$W = F \cdot d \cdot \cos(\theta) = \Delta E_c \qquad P = \frac{W}{t}$$
+
+Sin desplazamiento, o con fuerza perpendicular al desplazamiento, $W = 0$.
+
+**Calor**
+
+$$Q = m \cdot c \cdot \Delta T$$
+
+El calor es energía **en tránsito**; la temperatura, un estado del cuerpo.
+
+**Ondas**
+
+$$v = \lambda \cdot f$$
+
+| Mecánicas | Necesitan medio | Sonido |
+|---|---|---|
+| Electromagnéticas | Se propagan en el vacío | Luz |
+
+Transportan energía, no materia.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Duplicar la velocidad cuadriplica la energía cinética: va al cuadrado.
+2. Sin rozamiento, la energía mecánica se conserva; con rozamiento, parte se convierte en calor.
+3. Trabajo es fuerza por desplazamiento en la misma dirección: sin desplazamiento no hay trabajo, por mucho esfuerzo que sientas.
+4. El calor no se «tiene»: es energía que se transfiere mientras hay diferencia de temperatura.
+5. Una onda transporta energía sin transportar materia, y puede necesitar un medio (mecánica) o no (electromagnética).
+:::
+
+## Autoevaluación
+
+1. Calcula la energía cinética de un coche de 900 kg que va a 20 m/s.
+2. Calcula la energía potencial de una caja de 15 kg a 3 m de altura.
+3. Un objeto se deja caer desde 10 m sin rozamiento. Calcula su velocidad al llegar al suelo usando conservación de energía.
+4. **Verdadero o falso, justificando:** «Sostener una maleta quieta en el aire durante un minuto es hacer trabajo sobre ella».
+5. Un motor realiza 6 000 J de trabajo en 15 s. Calcula su potencia.
+6. Calcula el calor necesario para elevar 3 kg de agua 40 °C, con $c = 4\,180$ J/(kg·°C).
+7. **Encuentra el error.** Un alumno dice que un objeto caliente «tiene mucho calor almacenado». ¿Dónde falla?
+8. Una onda tiene $f = 50$ Hz y se propaga a 200 m/s. Calcula su longitud de onda.
+9. ¿Por qué el sonido no se propaga en el vacío y la luz sí?
+10. Explica por qué la energía solar, siendo abundante, no siempre está disponible cuando se necesita.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $E_c = \frac{1}{2} \cdot 900 \cdot 20^2 = \frac{1}{2} \cdot 900 \cdot 400 = 180\,000$ J.
+
+2. $E_p = 15 \cdot 9{,}8 \cdot 3 = 441$ J.
+
+3. $v^2 = 2 \cdot 9{,}8 \cdot 10 = 196 \Rightarrow v = 14$ m/s.
+
+4. **Falso.** Aunque cueste esfuerzo muscular, no hay desplazamiento en la dirección de la fuerza (la maleta no sube ni baja), así que $d = 0$ y $W = 0$. El esfuerzo cotidiano y el trabajo físico no son lo mismo.
+
+5. $P = \dfrac{6\,000}{15} = 400$ W.
+
+6. $Q = 3 \cdot 4\,180 \cdot 40 = 501\,600$ J.
+
+7. Falla en tratar el calor como algo que un cuerpo posee. Lo que el cuerpo tiene es **temperatura**; el calor solo existe como energía en tránsito mientras se transfiere a otro cuerpo más frío.
+
+8. $\lambda = \dfrac{v}{f} = \dfrac{200}{50} = 4$ m.
+
+9. Porque el sonido es una onda **mecánica** y necesita un medio material que vibre (como el aire), mientras que la luz es una onda **electromagnética** y se propaga también en el vacío.
+
+10. Porque solo llega cuando hay sol: de noche o con cielo muy nublado no hay generación, así que hace falta almacenarla o combinarla con otras fuentes para cubrir esas horas.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Energía cinética y potencial | | | |
+| Conservación de la energía mecánica | | | |
+| Trabajo y potencia | | | |
+| Efecto del calor | | | |
+| Ondas mecánicas y electromagnéticas | | | |
+| Estimar un consumo energético | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Skate Park: Conservación de la energía"** — PhET Interactive Simulations, Universidad de Colorado. Muestra en tiempo real cómo se intercambian energía cinética y potencial en una rampa: es el apartado 2 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/energy-skate-park>
+- **Simulación "Ondas en una cuerda"** — PhET, Universidad de Colorado. Permite variar amplitud y frecuencia de una onda mecánica y observar su propagación: es el apartado 5 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/wave-on-a-string>

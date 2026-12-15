@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Las reacciones químicas, el mol y las leyes ponderales"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/07-reacciones-quimicas-mol-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una reacción química
+
+1. Congelar zumo: físico. Oxidarse una llave: químico. Rallar queso: físico. Arder una vela: químico.
+
+2. Reactivo: $\text{Ag}_2\text{O}$. Productos: $\text{Ag}$ y $\text{O}_2$.
+
+3. Es un cambio físico: al triturar la tiza con un martillo solo se rompe en trozos cada vez más pequeños, pero cada uno de esos trozos sigue siendo la misma sustancia (carbonato de calcio) que antes; no ha aparecido ninguna sustancia nueva.
+
+4. Las dos señales son el desprendimiento de burbujas de un gas y que la mezcla se caliente por sí sola, sin ninguna fuente de calor externa. Ambas apuntan a un cambio químico porque delatan que se están formando sustancias nuevas, con propiedades distintas a las de los líquidos originales, y eso es precisamente lo que no ocurre en un simple cambio físico.
+
+## Soluciones — 2. Las dos leyes ponderales
+
+5. $6 + 4 = 10$ g. ✓ Se cumple la ley de Lavoisier.
+
+6. $18 + 24 = 42$ g.
+
+7. La proporción es 7 g de Fe por cada 4 g de S. Para 21 g de Fe (que son $3 \times 7$): $3 \times 4 = 12$ g de azufre.
+
+8. Para que reaccionen sin sobras, 20 g de Fe necesitarían $20 \cdot \frac{4}{7} \approx 11{,}43$ g de S; como hay 20 g de S disponibles, el azufre está en exceso y el hierro es el reactivo limitante. Reaccionan los 20 g de Fe con esos 11,43 g de S, y sobran $20 - 11{,}43 \approx 8{,}57$ g de azufre sin combinar.
+
+9. No se contradice la ley de Lavoisier: al calentarse, el carbonato de calcio se descompone liberando dióxido de carbono en forma de gas, que escapa del recipiente por estar abierto. La masa que parece perderse no ha desaparecido, sino que se ha marchado con ese gas hacia la atmósfera; si se pesara el sistema completo, incluyendo el gas escapado, la masa total seguiría siendo la misma que al principio.
+
+## Soluciones — 3. Ajustar una ecuación química
+
+10. $4 \ \text{K} + \text{O}_2 \rightarrow 2 \ \text{K}_2\text{O}$.
+
+11. $3 \ \text{Mg} + \text{N}_2 \rightarrow \text{Mg}_3\text{N}_2$.
+
+12. $2 \ \text{Al} + 3 \ \text{Cl}_2 \rightarrow 2 \ \text{AlCl}_3$.
+
+13. $4 \ \text{P} + 5 \ \text{O}_2 \rightarrow 2 \ \text{P}_2\text{O}_5$.
+
+14. $2 \ \text{Fe}_2\text{O}_3 + 3 \ \text{C} \rightarrow 4 \ \text{Fe} + 3 \ \text{CO}_2$. (Recuento: Fe, 4 y 4; O, 6 y 6; C, 3 y 3.)
+
+## Soluciones — 4. El mol
+
+15. $\text{MgO}$: $24 + 16 = 40$ g/mol. $\text{KCl}$: $39 + 35{,}5 = 74{,}5$ g/mol.
+
+16. La masa molar del $\text{NaOH}$ es $23 + 16 + 1 = 40$ g/mol, así que $n = \frac{80}{40} = 2$ mol.
+
+17. La masa molar del $\text{NH}_3$ es $14 + 3 \cdot 1 = 17$ g/mol, así que $m = 2 \cdot 17 = 34$ g.
+
+18. $N = 0{,}1 \cdot 6{,}022 \cdot 10^{23} = 6{,}022 \cdot 10^{22}$ moléculas.
+
+19. La masa molar del cloro molecular ($\text{Cl}_2 = 2 \cdot 35{,}5$) es 71 g/mol y la del dióxido de carbono es 44 g/mol, así que pesa más un mol de cloro. Sin embargo, ambos son un mol de sustancia, así que los dos tienen exactamente el mismo número de partículas: $6{,}022 \cdot 10^{23}$.
+
+## Soluciones — 5. Qué dice realmente una ecuación ajustada
+
+20. Reaccionan en proporción 3 mol de magnesio por cada 1 mol de nitrógeno (3:1).
+
+21. Porque para pasar de moles a gramos hay que multiplicar cada sustancia por su propia masa molar, que es distinta en cada caso: el magnesio tiene masa molar 24 g/mol y el nitrógeno molecular 28 g/mol. Al aplicar esos factores, $3 \cdot 24 = 72$ g de magnesio reaccionan con $1 \cdot 28 = 28$ g de nitrógeno, una proporción de 18:7 en gramos, distinta de la proporción 3:1 en moles.
+
+22. Se equivoca porque los coeficientes de una ecuación ajustada dan una proporción en moles, no en gramos. Para saber la proporción real en masa hay que multiplicar cada coeficiente por la masa molar de esa sustancia: $2$ mol de Mg pesan $2 \cdot 24 = 48$ g, y $1$ mol de $\text{O}_2$ pesa $1 \cdot 32 = 32$ g, así que en realidad reaccionan 48 g de magnesio por cada 32 g de oxígeno, no 2 g por 1 g.
+
+## Soluciones — 6. Cálculos estequiométricos
+
+23. Los coeficientes de S y $\text{Al}_2\text{S}_3$ son 3 y 1, así que $3$ mol de S dan $\frac{3}{3} = 1$ mol de $\text{Al}_2\text{S}_3$.
+
+24. La masa molar del $\text{Al}_2\text{S}_3$ es $2 \cdot 27 + 3 \cdot 32 = 54 + 96 = 150$ g/mol, así que $m = 1 \cdot 150 = 150$ g.
+
+25. La masa molar del S es 32 g/mol, así que $n = \frac{16}{32} = 0{,}5$ mol de S, que dan (proporción 1:1) $0{,}5$ mol de $\text{SO}_2$. La masa molar del $\text{SO}_2$ es $32 + 2 \cdot 16 = 64$ g/mol, así que $m = 0{,}5 \cdot 64 = 32$ g.
+
+26. La masa molar del $\text{MgCO}_3$ es $24 + 12 + 3 \cdot 16 = 84$ g/mol, así que $n = \frac{42}{84} = 0{,}5$ mol. Los coeficientes de $\text{MgCO}_3$ y $\text{CO}_2$ son 1 y 1, así que salen $0{,}5$ mol de $\text{CO}_2$, es decir $m = 0{,}5 \cdot 44 = 22$ g. **Comprobación por Lavoisier**: también se forman $0{,}5$ mol de $\text{MgO}$ (proporción 1:1), o sea $0{,}5 \cdot 40 = 20$ g; sumando productos, $20 + 22 = 42$ g, la misma masa que los 42 g de reactivo. ✓
+
+## Reto final
+
+27. Como cada mol de magnesio pesa 24 g, $n = \frac{36}{24} = 1{,}5$ mol de Mg. Los coeficientes de Mg y $\text{Mg}_3\text{N}_2$ son 3 y 1, así que salen $\frac{1{,}5}{3} = 0{,}5$ mol de nitruro de magnesio. Su masa molar es $3 \cdot 24 + 2 \cdot 14 = 100$ g/mol, así que $m = 0{,}5 \cdot 100 = 50$ g. **Comprobación por Lavoisier**: los coeficientes de Mg y $\text{N}_2$ son 3 y 1, así que se han consumido $\frac{1{,}5}{3} = 0{,}5$ mol de $\text{N}_2$, es decir $0{,}5 \cdot 28 = 14$ g; sumando reactivos, $36 + 14 = 50$ g, exactamente la masa del producto obtenido. ✓
+
+28. Como la proporción es 7 g de Fe por cada 4 g de S, para 12 g de S hacen falta $12 \cdot \frac{7}{4} = 21$ g de Fe. Con una masa molar del hierro de 56 g/mol, eso equivale a $n = \frac{21}{56} = 0{,}375$ mol de Fe.

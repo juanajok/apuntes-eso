@@ -1,0 +1,120 @@
+---
+title: "Solucionario — Probabilidad"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/12-probabilidad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Fenómenos deterministas y aleatorios
+
+1. **Determinista**: en las mismas condiciones de presión, el hielo se
+   funde siempre a la misma temperatura, sin margen para la sorpresa.
+
+2. **Aleatorio**: no hay forma de predecir con certeza cuántos mensajes
+   llegarán mañana.
+
+3. Respuesta abierta: por ejemplo, «la hora a la que sale el sol mañana»
+   (determinista, se puede calcular con exactitud) y «el número de
+   coches que pasarán por mi calle en la próxima hora» (aleatorio, varía
+   cada vez).
+
+4. Es en gran parte aleatorio, aunque no del todo: la habilidad de cada
+   jugador influye mucho, pero factores como un despiste, un fallo de
+   cálculo bajo presión o una jugada inesperada del rival introducen
+   elementos que no se pueden predecir con certeza antes de la partida.
+
+## Soluciones — 2. El espacio muestral
+
+5. $E=\{\text{Cara, Cruz}\}$.
+
+6. $E=\{\text{Blanca, Negra, Roja}\}$.
+
+7. Con una tabla de doble entrada (una fila y una columna por cada valor
+   del 1 al 6 de cada dado) se obtienen $6\times6=36$ resultados en
+   total, todos igual de probables.
+
+8. Hay $6\times2=12$ resultados posibles en total, combinando cada una de
+   las 6 caras del dado con cada una de las 2 bolas de la bolsa.
+
+9. $E$ contiene todas las combinaciones de cara/cruz en las cuatro
+   monedas: hay $2^4=16$ resultados en total.
+
+## Soluciones — 3. Sucesos: seguro, imposible y contrario
+
+10. Sacar una carta de algún palo es un suceso seguro: $P=1$ (las 40
+    cartas pertenecen todas a algún palo). Sacar un 12 es imposible en
+    una baraja española: $P=0$.
+
+11. $P(\bar{B}) = 1-0{,}7=0{,}3$.
+
+12. Hay $5+3=8$ bolas en total: $P(\text{verde})=\dfrac{5}{8}$,
+    $P(\text{no verde})=1-\dfrac{5}{8}=\dfrac{3}{8}$.
+
+13. $1-0{,}2=0{,}8$, es decir, un 80 % de probabilidad de salir puntual.
+
+## Soluciones — 4. Laplace en experimentos compuestos
+
+14. El espacio muestral de lanzar dos monedas tiene 4 resultados
+    igualmente probables (CC, CX, XC, XX), y solo uno es «las dos
+    cruces»: $P=\dfrac{1}{4}$.
+
+15. $P(\text{ninguna cruz})=P(CC)=\dfrac{1}{4}$. Por el suceso contrario:
+    $P(\text{al menos una cruz})=1-\dfrac{1}{4}=\dfrac{3}{4}$.
+
+16. $P(\text{número impar})=\dfrac{3}{6}=\dfrac{1}{2}$ y
+    $P(\text{cruz})=\dfrac{1}{2}$. Como son independientes:
+    $P(\text{número impar y cruz})=\dfrac{1}{2}\cdot\dfrac{1}{2}=\dfrac{1}{4}$.
+
+17. El espacio muestral de dos dados tiene 36 resultados. Suman 3 los
+    pares $(1,2)$ y $(2,1)$: 2 casos favorables.
+    $P(\text{suma}=3)=\dfrac{2}{36}=\dfrac{1}{18}$.
+
+18. La suma es menor que 4 si vale 2 o 3. Suman 2: $(1,1)$; suman 3:
+    $(1,2)$ y $(2,1)$. En total, 3 casos favorables sobre 36:
+    $P=\dfrac{3}{36}=\dfrac{1}{12}$.
+
+## Soluciones — 5. Frecuencia relativa y la ley de los grandes números
+
+19. $h=\dfrac{189}{400}=0{,}4725$.
+
+20. Laplace exige que se pueda contar de antemano cuántos resultados
+    posibles hay y que todos sean igual de probables, algo que aquí no
+    ocurre: la avería de un aparato concreto no tiene «casos favorables y
+    posibles» que se puedan enumerar así. En su lugar, habría que
+    recurrir a datos históricos (cuántos tostadores similares se
+    estropean en un año) para estimar una frecuencia relativa.
+
+21. $h=\dfrac{12}{50}=0{,}24$. Sí se aleja bastante de
+    $\dfrac{1}{6}\approx0{,}167$: con pocas repeticiones (50 lanzamientos,
+    frente a los 600 del ejemplo resuelto), es normal que la frecuencia
+    relativa se desvíe más de la probabilidad teórica, porque la ley de
+    los grandes números solo garantiza el acercamiento cuando el número
+    de repeticiones es grande.
+
+22. Cuantas más veces se repite un experimento, más fiable es su
+    frecuencia relativa como estimación de la probabilidad teórica: con
+    pocas repeticiones el azar puede desviar bastante el resultado, pero
+    con muchísimas repeticiones esas desviaciones tienden a compensarse y
+    la frecuencia relativa se estabiliza cerca del valor teórico.
+
+## Reto final
+
+23. El espacio muestral de lanzar dos dados tiene 36 resultados
+    igualmente probables. Suman 5 los pares $(1,4)$, $(2,3)$, $(3,2)$ y
+    $(4,1)$: 4 casos favorables. $P(\text{suma}=5)=\dfrac{4}{36}=\dfrac{1}{9}$.
+
+24. De los 4 resultados posibles al lanzar dos monedas, solo XX no tiene
+    ninguna cara, así que $P(\text{ninguna cara})=\dfrac{1}{4}$. El suceso
+    contrario, «al menos una cara», tiene probabilidad
+    $1-\dfrac{1}{4}=\dfrac{3}{4}$.
+
+25. Respuesta abierta: por ejemplo, una chincheta que se lanza y puede
+    caer «de punta» o «de lado», sin que ambos resultados sean igual de
+    probables por la forma del objeto. Para estimar $P(\text{de punta})$,
+    habría que lanzarla muchas veces y calcular la frecuencia relativa
+    $h=\dfrac{\text{veces que cae de punta}}{\text{veces que se lanza}}$,
+    en lugar de aplicar Laplace, que exige resultados equiprobables.

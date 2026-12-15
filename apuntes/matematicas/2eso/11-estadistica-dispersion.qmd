@@ -1,0 +1,353 @@
+---
+title: "Estadística: tablas, gráficos y dispersión"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 11
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido estocástico"
+saberes_basicos: >
+  Profundización en el análisis e interpretación de tablas y gráficos
+  estadísticos. Tablas de frecuencias (absoluta, relativa y acumulada).
+  Diagrama de barras y de sectores, polígonos de frecuencias. Medidas de
+  localización: centralización y dispersión, su interpretación y cálculo.
+  Media, mediana, moda, rango o recorrido, desviación típica. Comparación de
+  dos conjuntos de datos atendiendo a las medidas de localización y
+  dispersión.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar y analizar detenidamente enunciados de problemas matemáticos de diversa índole organizando los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+    donde: "Apartado 1: construir la tabla completa (frecuencia absoluta, acumulada, relativa y relativa acumulada) es organizar los datos en bruto antes de poder interpretarlos."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema, su aplicación en situaciones de la vida cotidiana, y su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+    donde: "Apartado 5: comparar dos grupos con la misma media pero distinta desviación típica exige valorar qué dice cada medida sobre la situación real, no solo calcularlas."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartados 3 y 4: nombrar con precisión mediana, moda, rango y desviación típica, sin confundir una medida de centralización con una de dispersión."
+objetivos:
+  - "Elaborar tablas de frecuencias absolutas, relativas y acumuladas"
+  - "Elegir y construir el gráfico adecuado, incluido el polígono de frecuencias"
+  - "Calcular la media, la mediana y la moda de un conjunto de datos"
+  - "Calcular el rango y la desviación típica de un conjunto de datos"
+  - "Comparar dos conjuntos de datos atendiendo a su centro y a su dispersión"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_12_Estadistica.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance habitual de la estadística en 2º de ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Elaborar tablas de frecuencias absolutas, relativas y acumuladas"
+    actividades: "Apartado 1 (Tablas de frecuencias completas), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Elegir y construir el gráfico adecuado, incluido el polígono de frecuencias"
+    actividades: "Apartado 2 (Gráficos: barras, sectores y polígono de frecuencias), ejercicios de esa sección"
+    criterio: "8.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular la media, la mediana y la moda de un conjunto de datos"
+    actividades: "Apartado 3 (Medidas de centralización), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+  - objetivo: "Calcular el rango y la desviación típica de un conjunto de datos"
+    actividades: "Apartado 4 (Medidas de dispersión), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+  - objetivo: "Comparar dos conjuntos de datos atendiendo a su centro y a su dispersión"
+    actividades: "Apartado 5 (Comparar dos conjuntos de datos), ejemplo resuelto y ejercicios"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de frecuencias y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho retoma la lección del tema 14 de 1º ESO (dar solo la media puede ser engañoso) y la completa con una herramienta nueva, la desviación típica, para que el alumnado vea el porqué antes de la técnica."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | E · Estadística |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Tablas de frecuencias, gráficos, media, moda y rango (tema 14, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Elaborar** tablas de frecuencias absolutas, relativas y acumuladas.
+2. **Elegir y construir** el gráfico adecuado, incluido el polígono de frecuencias.
+3. **Calcular** la media, la mediana y la moda.
+4. **Calcular** el rango y la desviación típica.
+5. **Comparar** dos conjuntos de datos por su centro y su dispersión.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 14 (1º ESO): calcula la media de 4, 6, 8.
+2. ¿Cuál es la moda de: 2, 3, 3, 3, 5?
+3. ¿Cuál es el rango de: 10, 15, 22, 30?
+4. Si dos grupos tienen la misma media, ¿significa eso que se parecen en todo?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\dfrac{4+6+8}{3}=6$.
+2. La moda es **3** (el valor más repetido).
+3. $30-10=20$.
+4. **No necesariamente.** Este tema explica con qué herramienta se detecta la diferencia que la media no muestra.
+:::
+
+## Dos clases con la misma nota media
+
+Dos clases hacen el mismo examen y las dos sacan una nota media de 6.
+
+En la primera, casi todos sacaron entre 5 y 7: un grupo homogéneo, sin
+grandes sorpresas. En la segunda, la mitad sacó menos de un 3 y la otra mitad
+más de un 9: un grupo partido en dos, con la misma media y una realidad
+completamente distinta.
+
+La media, sola, no distingue estos dos casos. Hace falta una segunda medida
+que diga **cuánto se alejan los datos del centro**, y ese número tiene
+nombre: la **desviación típica**. Este tema la construye, junto con el resto
+de herramientas para leer un conjunto de datos con más precisión que en
+1º ESO.
+
+## 1. Tablas de frecuencias completas
+
+Además de la frecuencia absoluta $f_i$ (cuántas veces aparece un valor), se
+añaden tres columnas:
+
+| Columna | Qué es |
+|---|---|
+| Frecuencia absoluta acumulada $F_i$ | Cuántos valores hay **hasta ese dato**, incluido |
+| Frecuencia relativa $h_i$ | $f_i / n$ (la proporción sobre el total) |
+| Frecuencia relativa acumulada $H_i$ | $F_i / n$ |
+
+### Ejemplo resuelto
+
+*Las notas de 10 alumnos son: 4, 5, 5, 6, 6, 6, 7, 7, 8, 9. Construye la
+tabla de frecuencias completa.*
+
+| $x_i$ | $f_i$ | $F_i$ | $h_i$ | $H_i$ |
+|---|---|---|---|---|
+| 4 | 1 | 1 | 0,1 | 0,1 |
+| 5 | 2 | 3 | 0,2 | 0,3 |
+| 6 | 3 | 6 | 0,3 | 0,6 |
+| 7 | 2 | 8 | 0,2 | 0,8 |
+| 8 | 1 | 9 | 0,1 | 0,9 |
+| 9 | 1 | 10 | 0,1 | 1 |
+
+$H_i$ siempre termina en 1: el 100 % de los datos está por debajo o igual
+que el valor máximo.
+
+### Ejercicios
+
+1. ● Datos: 2, 3, 3, 4, 4, 4, 5, 5. Halla la tabla de frecuencias absolutas y relativas.
+2. ● Con los mismos datos del ejercicio 1, halla la frecuencia acumulada de cada valor.
+3. ●● Con los datos del ejemplo resuelto, ¿qué porcentaje de alumnos sacó 6 o menos? (Usa $H_i$.)
+4. ●● Explica con tus propias palabras la diferencia entre frecuencia absoluta y frecuencia relativa.
+
+## 2. Gráficos: barras, sectores y polígono de frecuencias
+
+- **Diagrama de barras**: para variables cuantitativas discretas, como las
+  notas del ejemplo.
+- **Diagrama de sectores**: reparte el círculo (360°) proporcionalmente a
+  cada frecuencia relativa: $\text{ángulo} = h_i \cdot 360°$.
+- **Polígono de frecuencias**: se unen con segmentos los puntos más altos de
+  las barras. Ayuda a ver de un vistazo la tendencia general de los datos.
+
+### Ejercicios
+
+1. ● Calcula el ángulo del sector correspondiente a una frecuencia relativa de 0,25.
+2. ● Calcula el ángulo correspondiente a $h_i=0{,}4$.
+3. ●● Con los datos de la tabla del apartado 1, calcula el ángulo del sector para el valor 6 ($h_i=0{,}3$).
+4. ●● Explica cuándo conviene un diagrama de sectores y cuándo uno de barras.
+
+## 3. Medidas de centralización: media, mediana y moda
+
+La **media** ya la conoces. La **mediana** es el valor que queda **en el
+centro** al ordenar todos los datos de menor a mayor: si hay un número par de
+datos, se promedian los dos centrales.
+
+### Ejemplo resuelto
+
+*Con las notas 4, 5, 5, 6, 6, 6, 7, 7, 8, 9 (ya ordenadas, $n=10$), calcula
+media, mediana y moda.*
+
+**Media**: $\dfrac{4+5+5+6+6+6+7+7+8+9}{10} = \dfrac{63}{10} = 6{,}3$.
+
+**Mediana**: como $n=10$ es par, se promedian el 5.º y el 6.º dato (ambos
+valen 6): $\dfrac{6+6}{2}=6$.
+
+**Moda**: el valor 6, que se repite 3 veces (más que cualquier otro).
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Buscar la mediana sin **ordenar antes** los datos. La mediana depende de la
+posición en la lista ordenada, no en el orden en que se recogieron los datos.
+:::
+
+### Ejercicios
+
+1. ● Datos: 3, 4, 4, 5, 6, 6, 6, 7. Halla la media, la mediana y la moda.
+2. ● Datos: 2, 2, 3, 5, 8. Halla la mediana.
+3. ●● Compara la media y la mediana de: 1, 2, 3, 4, 50. ¿Cuál representa mejor al grupo? ¿Por qué?
+4. ●● Explica por qué la mediana no cambia si cambias el 50 del ejercicio anterior por 500, pero la media sí cambia mucho.
+
+## 4. Medidas de dispersión: rango y desviación típica
+
+El **rango** ($\text{máximo}-\text{mínimo}$) ya lo conoces. La **desviación
+típica** ($\sigma$) mide, en promedio, cuánto se aleja cada dato de la
+media:
+
+$$\sigma = \sqrt{\frac{\sum f_i (x_i-\bar{x})^2}{n}}$$
+
+Cuanto **mayor** es $\sigma$, más dispersos (menos homogéneos) están los
+datos; si $\sigma=0$, todos los datos son iguales a la media.
+
+### Ejemplo resuelto
+
+*Calcula la desviación típica de: 2, 4, 4, 6.*
+
+**Media**: $\dfrac{2+4+4+6}{4}=\dfrac{16}{4}=4$.
+
+**Desviaciones al cuadrado**: $(2-4)^2=4$; $(4-4)^2=0$ (dos veces); $(6-4)^2=4$.
+
+$$\sigma = \sqrt{\frac{4+0+0+4}{4}} = \sqrt{\frac{8}{4}} = \sqrt{2} \approx 1{,}41$$
+
+### Ejercicios
+
+1. ● Calcula el rango de: 3, 7, 9, 12, 20.
+2. ● Datos: 1, 3, 5, 7. Halla la media y la desviación típica.
+3. ●● Datos: 5, 5, 5, 5. Halla la media y la desviación típica. ¿Qué significa que salga 0?
+4. ●● Dos grupos tienen la misma media (6). El grupo A tiene $\sigma=0{,}5$ y el grupo B tiene $\sigma=3$. ¿Cuál tiene los datos más dispersos?
+
+### Ejemplo a medias
+
+*Calcula la desviación típica de: 1, 1, 4, 6.*
+
+**Media**: $\dfrac{1+1+4+6}{4} = \underline{\phantom{3}}$
+
+**Desviaciones al cuadrado**: $(1-3)^2=\underline{\phantom{4}}$ (dos veces);
+$(4-3)^2=\underline{\phantom{1}}$; $(6-3)^2=\underline{\phantom{9}}$
+
+$$\sigma = \sqrt{\frac{\underline{\phantom{4}}+\underline{\phantom{4}}+\underline{\phantom{1}}+\underline{\phantom{9}}}{4}} = \sqrt{\underline{\phantom{4{,}5}}} \approx \underline{\phantom{2{,}12}}$$
+
+Hay otra forma, muy visual, de mostrar la dispersión de un conjunto de datos:
+el **diagrama de caja y bigotes**. Ordenados los datos de menor a mayor, se
+señalan cinco valores: el mínimo, el máximo, la mediana y los **cuartiles**
+$Q_1$ y $Q_3$ (los valores que dejan por debajo, respectivamente, el 25 % y
+el 75 % de los datos). La caja va de $Q_1$ a $Q_3$ y contiene el 50 % central
+de los datos; los segmentos que salen de la caja, los **bigotes**, llegan
+hasta el mínimo y el máximo.
+
+![Un diagrama de caja y bigotes, con el mínimo, Q1, la mediana, Q3 y el máximo señalados sobre la misma línea.](figuras/diagrama-caja-bigotes.svg){#fig-caja-bigotes fig-alt="Un diagrama de caja y bigotes horizontal. De izquierda a derecha: el mínimo (2), el primer cuartil Q1 (5), la mediana (7), el tercer cuartil Q3 (9) y el máximo (12). Entre Q1 y Q3 hay una caja rectangular, con una línea vertical marcando la mediana dentro de ella. A cada lado de la caja sale un segmento horizontal, el bigote, que llega hasta el mínimo por la izquierda y hasta el máximo por la derecha."}
+
+## 5. Comparar dos conjuntos de datos
+
+Comparar bien dos conjuntos exige dar **dos** números: uno de centralización
+(media o mediana) y uno de dispersión (rango o desviación típica). Dar solo
+el primero, como advertía el tema 14 de 1º ESO, puede ocultar diferencias
+importantes.
+
+### Ejemplo resuelto
+
+*Clase A: 5, 5, 6, 6, 6, 7, 7. Clase B: 2, 3, 6, 6, 6, 9, 10. Compáralas.*
+
+**Medias**: las dos suman 42 entre 7 datos, así que $\bar{x}_A=\bar{x}_B=6$.
+
+**Desviación típica de A** (desviaciones: $-1,-1,0,0,0,1,1$):
+
+$$\sigma_A = \sqrt{\frac{1+1+0+0+0+1+1}{7}} = \sqrt{\frac{4}{7}} \approx 0{,}76$$
+
+**Desviación típica de B** (desviaciones: $-4,-3,0,0,0,3,4$):
+
+$$\sigma_B = \sqrt{\frac{16+9+0+0+0+9+16}{7}} = \sqrt{\frac{50}{7}} \approx 2{,}67$$
+
+**Conclusión**: misma media, pero la clase B está mucho más dispersa
+($\sigma_B$ es más de tres veces $\sigma_A$): sus notas van de extremo a
+extremo, mientras que las de A están agrupadas alrededor del 6.
+
+### Ejercicios
+
+1. ● Dos grupos tienen media 10. El grupo C tiene rango 2 y el grupo D tiene rango 8. ¿Cuál es más homogéneo?
+2. ●● Grupo E: 8, 9, 10, 11, 12. Grupo F: 2, 6, 10, 14, 18. Calcula la media y el rango de ambos y compáralos.
+3. ●● Con los datos del ejercicio 2, calcula la desviación típica de ambos grupos y confirma la conclusión del rango.
+4. ●●● Explica por qué, al comparar el rendimiento de dos clases en un examen, no basta con decir «las dos tienen la misma nota media». ¿Qué información añade la desviación típica que la media no da?
+
+## Resumen visual
+
+**Tabla completa**
+
+$$f_i \quad F_i=\text{acumulada} \quad h_i=f_i/n \quad H_i=F_i/n$$
+
+**Centralización**
+
+| Media | Suma de datos entre $n$ |
+|---|---|
+| Mediana | Valor central al ordenar (o media de los dos centrales) |
+| Moda | Valor más repetido |
+
+**Dispersión**
+
+$$\text{Rango} = \text{máx}-\text{mín} \qquad\qquad
+\sigma = \sqrt{\frac{\sum f_i(x_i-\bar{x})^2}{n}}$$
+
+**Comparar**: siempre centro **y** dispersión juntos, nunca uno solo.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una tabla de frecuencias completa tiene cuatro columnas: absoluta, acumulada, relativa y relativa acumulada.
+2. La mediana es el valor central al ordenar los datos, y no se ve afectada por un dato extremo tanto como la media.
+3. La desviación típica mide cuánto se alejan, en promedio, los datos de la media.
+4. Cuanto mayor es la desviación típica, menos homogéneo es el conjunto de datos.
+5. Comparar dos conjuntos exige dar centro y dispersión a la vez: la misma media puede esconder situaciones muy distintas.
+:::
+
+## Autoevaluación
+
+1. Datos: 3, 3, 5, 5, 5, 8. Construye la tabla de frecuencias absolutas, relativas y acumuladas.
+2. Calcula el ángulo de sector correspondiente a $h_i=0{,}5$.
+3. Retoma los datos del ejercicio 1 y obtén su media, su mediana y su moda.
+4. Con los datos del ejercicio 1, calcula el rango y la desviación típica.
+5. Dos grupos tienen media 8. El grupo P tiene $\sigma=1$ y el grupo Q tiene $\sigma=4$. ¿Cuál es más homogéneo?
+6. **Verdadero o falso, justificando:** «Si dos conjuntos de datos tienen la misma media, son igual de dispersos».
+7. **Encuentra el error.** Un alumno calcula la mediana de 7, 2, 5, 9, 3 tomando el valor central de la lista **sin ordenarla** (el 5). ¿Qué falla? Da la mediana correcta.
+8. Calcula la desviación típica de: 3, 3, 3, 3.
+9. Compara la media y la mediana de: 2, 3, 4, 5, 40. ¿Cuál representa mejor al grupo?
+10. Explica, con un ejemplo propio, una situación en la que dar solo la media pueda ser engañoso.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $n=6$. $x_i=3$: $f_i=2$, $F_i=2$, $h_i=0{,}333$, $H_i=0{,}333$. $x_i=5$: $f_i=3$, $F_i=5$, $h_i=0{,}5$, $H_i=0{,}833$. $x_i=8$: $f_i=1$, $F_i=6$, $h_i=0{,}167$, $H_i=1$.
+
+2. $0{,}5 \cdot 360° = 180°$.
+
+3. Media: $\dfrac{3+3+5+5+5+8}{6}=\dfrac{29}{6}\approx4{,}83$. Mediana (ordenados: 3,3,5,5,5,8; datos centrales 3.º y 4.º, ambos 5): $5$. Moda: $5$.
+
+4. Rango: $8-3=5$. Desviaciones al cuadrado respecto a $4{,}83$: aproximando, $\sigma \approx 1{,}68$ (calculadora).
+
+5. El grupo **P** (menor $\sigma$, más homogéneo).
+
+6. **Falso.** La media no dice nada sobre la dispersión; dos conjuntos con la misma media pueden tener desviaciones típicas muy distintas.
+
+7. Ha tomado el valor central sin ordenar. Ordenados: 2, 3, 5, 7, 9. El valor central es el **5**, que coincide por casualidad en este caso, pero el método (ordenar antes) sigue siendo obligatorio para que funcione siempre.
+
+8. Todos los datos son iguales a la media (3), así que $\sigma=0$.
+
+9. Media: $\dfrac{2+3+4+5+40}{5}=\dfrac{54}{5}=10{,}8$. Mediana: $4$. La mediana representa mejor al grupo, porque la media está distorsionada por el 40.
+
+10. Respuesta abierta: por ejemplo, dos equipos de baloncesto con la misma media de puntos por partido, pero uno muy irregular (algunos partidos con muchos puntos y otros con muy pocos) y otro muy constante.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Construir una tabla de frecuencias completa | | | |
+| Elegir y construir el gráfico adecuado | | | |
+| Calcular media, mediana y moda | | | |
+| Calcular rango y desviación típica | | | |
+| Comparar dos conjuntos de datos | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Estimación de la media"** — PhET Interactive Simulations, Universidad de Colorado. Ayuda a visualizar la relación entre datos, media y dispersión. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/plinko-probability>
+- **Estadística — Proyecto Descartes (RED Descartes)** — Escenas interactivas de tablas, gráficos y medidas estadísticas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

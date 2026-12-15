@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Magnitudes y unidades de medida"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/10-magnitudes-unidades.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/10-magnitudes-unidades-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`10-magnitudes-unidades-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Qué es una magnitud
+
+1. ● Di cuáles de estas son magnitudes: la longitud de un lápiz, la elegancia de un vestido, la masa de una mochila.
+2. ● Nombra tres magnitudes que se midan al practicar un deporte.
+3. ●● ¿Por qué «tarda 20» no es una medida completa? ¿Qué le falta?
+4. ●●● El número de asignaturas que cursas este año, ¿es una magnitud medible o algo que simplemente se cuenta? Justifica tu respuesta con un argumento propio.
+
+## 2. El Sistema Internacional
+
+5. ● Escribe el símbolo de: hectómetro, decigramo, mililitro.
+6. ● Corrige lo que esté mal escrito: `10 Kgs`, `8mts.`, `4l`.
+7. ●● ¿Cuántos miligramos tiene un gramo? ¿Y cuántos centigramos tiene un gramo?
+8. ●●● ¿Por qué el símbolo del kilogramo se escribe con k minúscula y no con mayúscula? Relaciónalo con lo que significa la M mayúscula en el SI.
+
+## 3. Cambiar de unidad
+
+9. ● Pasa a metros: 4,7 dam; 620 cm.
+10. ● Pasa a gramos: 1,25 kg; 5 400 mg.
+11. ●● Pasa a cm²: 3 m²; 0,8 dm².
+12. ●● Pasa a litros: 2 m³; 3 600 cm³.
+13. ●●● Un polideportivo municipal ocupa una parcela de 8 hectáreas. Recuerda que cada hectárea equivale a 10 000 m², y averigua la superficie de la parcela expresada primero en metros cuadrados y después en kilómetros cuadrados.
+
+## 4. Tiempo y ángulos: el sistema sexagesimal
+
+14. ● Pasa a minutos: 4 h 20 min.
+15. ● Pasa a segundos: 7 min 15 s.
+16. ●● Suma: 3 h 50 min + 2 h 45 min.
+17. ●● Pasa 2 h 24 min a horas en forma decimal.
+18. ●●● Una sesión de cine empieza a las 18:30 y dura 1 h 55 min. ¿A qué hora termina?
+
+## 5. Estimar: la defensa contra el disparate
+
+19. ● Estima la longitud de tu brazo en cm y luego mídelo con una regla o cinta métrica. ¿Cuánto te has desviado?
+20. ●● Estima cuántas baldosas hay entre la puerta de tu habitación y tu cama, y calcula la distancia aproximada sabiendo el tamaño de una baldosa.
+21. ●● ¿Es razonable que una sandía pese 4 kg? ¿Y que pese 4 g?
+
+## Reto final
+
+22. ●●● Une lo aprendido en los apartados 3 y 4: un grifo llena un depósito de 2 m × 1 m × 0,5 m en 40 minutos. ¿Cuántos litros salen del grifo por minuto?
+23. ●●● Une lo aprendido en los apartados 2 y 5: alguien mide la altura de una puerta y anota «210 kg». Indica qué ha fallado y qué unidad sería razonable en su lugar.
+24. ●●● Une lo aprendido en los apartados 1 y 3: clasifica en magnitud o no magnitud: (a) la temperatura de una habitación; (b) el puesto de llegada en una carrera; (c) el volumen de una caja. Para las que sean magnitudes de longitud o volumen, indica en qué unidad del SI se miden.
+25. ●●● Convierte 0,75 m³ a litros, explicando cada paso del puente entre volumen y capacidad.

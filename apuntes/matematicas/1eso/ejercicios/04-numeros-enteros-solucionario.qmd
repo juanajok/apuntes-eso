@@ -1,0 +1,130 @@
+---
+title: "Solucionario — Los números enteros"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/04-numeros-enteros-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Para qué hacen falta
+
+1. $-5$ y $-3$.
+
+2. $-60$ y $+15$.
+
+3. Respuesta abierta: por ejemplo, el marcador de goles a favor y en contra
+   en un partido, o los metros por encima y por debajo del nivel de un río
+   respecto a su cauce habitual.
+
+4. Entre la planta $-1$ y la planta $+1$ solo hay **una** planta de
+   diferencia de altura, no dos, porque no existe ninguna planta 0 que
+   contar en medio. Es la misma situación que con los años: del año 1 a. C.
+   al año 1 d. C. pasa exactamente un año, no dos, porque tampoco existe un
+   año 0.
+
+## Soluciones — 2. La recta numérica
+
+5. $-6 < -1 < 0 < 3$.
+
+6. $|-20| = 20$, $|15| = 15$, $|-3| = 3$.
+
+7. $-9$ y $9$.
+
+8. El opuesto de $-8$ es $8$; el de $12$ es $-12$; el de $0$ es $0$.
+
+9. Sí, en un único caso: el propio 0, porque es el único número que está a
+   distancia cero de sí mismo y no tiene un "otro lado" distinto donde
+   colocar su opuesto.
+
+## Soluciones — 3. Sumar y restar
+
+10. $(-9) + (-3) = -12$. $(-9) + 3 = -6$.
+
+11. $6 - 11 = -5$. $(-6) - 11 = -17$.
+
+12. $(-7) - (-10) = (-7) + 10 = 3$.
+
+13. $15 + (-6) - 8 + 2 = 9 - 8 + 2 = 1 + 2 = 3$.
+
+14. En la recta, sumar un número negativo se traduce en moverse hacia la
+    izquierda. Moverse hacia la izquierda siempre lleva a una posición con
+    un valor más pequeño que el de partida, así que el resultado queda por
+    debajo del número al que se le suma.
+
+## Soluciones — 4. Multiplicar y dividir: la regla de los signos
+
+15. $(-8) \cdot 5 = -40$. $(-8) \cdot (-5) = 40$. $(-45) : (-9) = 5$.
+
+16. $(-3) \cdot 4 \cdot (-2) = (-12) \cdot (-2) = 24$.
+
+17. Con tres factores negativos el producto es **negativo**, porque queda
+    uno sin emparejar. Con seis factores negativos el producto es
+    **positivo**, porque los seis se agrupan en tres parejas y cada pareja
+    aporta un signo positivo.
+
+18. Partiendo de $(-5) \cdot (-1) = 5$ y bajando el segundo factor de uno en
+    uno, cada vez que ese factor disminuye una unidad el resultado aumenta
+    5 unidades: $(-5) \cdot 0 = 0$, y siguiendo el mismo patrón,
+    $(-5) \cdot (-1) = 5$, $(-5) \cdot (-2) = 10$. Ese patrón obliga a que
+    $(-5) \cdot (-2)$ valga 10, sin que quepa otra continuación posible.
+
+## Soluciones — 5. Potencias de enteros
+
+19. $(-4)^2 = 16$. $(-4)^3 = -64$.
+
+20. $(-6)^2 = 36$, porque la base es $-6$. $-6^2 = -36$, porque el signo
+    menos queda fuera y se aplica solo al final, sobre el resultado de
+    $6^2$.
+
+21. $(-9)^8$ tiene exponente par, así que su signo es **positivo**.
+    $(-9)^9$ tiene exponente impar, así que su signo es **negativo**, el
+    mismo que el de la base.
+
+22. Con exponente impar, los factores negativos se agrupan en parejas que
+    dan positivo, pero siempre queda uno suelto sin pareja; ese factor
+    suelto es negativo y determina el signo final de todo el producto, así
+    que el resultado no puede dejar de ser negativo.
+
+## Soluciones — 6. Problemas con enteros
+
+23. $-8 + 13 = 5$. Marca **5 ºC**.
+
+24. $-4 + 9 = 5$. Quedo en la planta **5**.
+
+25. $200 - 4 \cdot 35 = 200 - 140 = 60$. El saldo final es **60 €**.
+
+26. $-22 + 14 = -8$. El cubo queda a **8 m de profundidad**.
+
+27. $1341 - 1323 = 18$. Como ambas fechas son antes de Cristo, los años se
+    cuentan hacia atrás, así que la diferencia entre ellas sigue siendo de
+    **18 años** de vida.
+
+## Soluciones — 7. Jerarquía con enteros
+
+28. $8 + (-5) \cdot 3 = 8 + (-15) = -7$.
+
+29. $(-6) \cdot 2 - (-9) = -12 + 9 = -3$.
+
+30. $20 - [4 + (-7)] = 20 - [-3] = 20 + 3 = 23$.
+
+31. $(-4)^2 - 3 \cdot (-5) = 16 + 15 = 31$.
+
+32. $-3^2 + (-3)^3 - (-5) = -9 + (-27) + 5 = -36 + 5 = -31$.
+
+## Reto final
+
+33. Primero la multiplicación: $4 \cdot (-3) = -12$. Después, convirtiendo
+    la resta final en suma del opuesto: $(-6) + (-12) - (-10) = (-6) +
+    (-12) + 10 = -18 + 10 = -8$.
+
+34. Primero las potencias: $(-3)^3 = -27$ y $(-4)^2 = 16$. Después la
+    multiplicación: $2 \cdot 16 = 32$. Y por último la resta:
+    $-27 - 32 = -59$.
+
+35. Tomando la altitud sobre el nivel del mar como positiva: parte de
+    $+9\,000$ m, desciende 2 500 m ($-2\,500$) y luego sube 1 800 m
+    ($+1\,800$): $9\,000 - 2\,500 + 1\,800 = 6\,500 + 1\,800 = 8\,300$ m de
+    altitud final.

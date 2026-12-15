@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Teorema de la altura y del cateto en un triángulo rectángulo</title>
+  <desc id="desc">Un triángulo rectángulo con el ángulo recto en el vértice superior. Desde ese vértice se traza la altura sobre la hipotenusa, que llega perpendicularmente a un punto de la hipotenusa y la divide en dos segmentos: uno de longitud m, junto al extremo izquierdo, y otro de longitud n, junto al extremo derecho. La propia altura se etiqueta con la letra h. Los dos catetos del triángulo, que van del vértice superior a cada extremo de la hipotenusa, están etiquetados b (el de la izquierda) y c (el de la derecha). Pequeños cuadrados marcan el ángulo recto en el vértice superior y el ángulo recto que forma la altura con la hipotenusa. Con los valores del ejemplo resuelto del apunte, m mide 9 cm, n mide 16 cm, h mide 12 cm, b mide 15 cm, c mide 20 cm y la hipotenusa completa, a, mide 25 cm.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="320" y="28" class="tt" text-anchor="middle">Altura sobre la hipotenusa</text>
+  <polygon points="100,320 208,176 400,320" fill="#ffffff" stroke="#1f2933" stroke-width="2.4"/>
+  <line x1="208" y1="176" x2="208" y2="320" stroke="#3d7ea6" stroke-width="2.4"/>
+  <!-- angulos rectos -->
+  <path d="M202,184 L210,190 L216,182" fill="none" stroke="#1f2933" stroke-width="1.4"/>
+  <path d="M198,320 L198,310 L208,310" fill="none" stroke="#1f2933" stroke-width="1.4"/>
+  <!-- vertices -->
+  <circle cx="100" cy="320" r="4.5" fill="#1f2933"/>
+  <circle cx="400" cy="320" r="4.5" fill="#1f2933"/>
+  <circle cx="208" cy="176" r="4.5" fill="#1f2933"/>
+  <circle cx="208" cy="320" r="4.5" fill="#1f2933"/>
+  <!-- etiquetas de segmentos de la hipotenusa -->
+  <text x="154" y="342" class="et" text-anchor="middle">m</text>
+  <text x="304" y="342" class="et" text-anchor="middle">n</text>
+  <text x="250" y="365" class="pq" text-anchor="middle">a = m + n</text>
+  <!-- etiqueta de la altura -->
+  <text x="222" y="252" class="et" text-anchor="start" fill="#3d7ea6">h</text>
+  <!-- etiquetas de los catetos -->
+  <text x="133" y="240" class="et" text-anchor="middle">b</text>
+  <text x="322" y="240" class="et" text-anchor="middle">c</text>
+  <text x="320" y="390" class="pq" text-anchor="middle">h² = m·n     b² = a·m     c² = a·n</text>
+</svg>

@@ -1,0 +1,464 @@
+---
+title: "Cambios físicos y cambios químicos"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 6
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "El cambio"
+saberes_basicos: >
+  Cambios físicos y químicos de los sistemas materiales. Introducción a las
+  reacciones químicas: reactivos y productos. Conservación de la masa.
+  Interpretación macroscópica de las reacciones químicas y su relación con el
+  medio ambiente, la tecnología y la sociedad.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Apartado 1: una vela que arde, un clavo que se oxida y un hielo que se derrite se clasifican con los términos «cambio físico» y «cambio químico» en lugar de con «se estropea» o «se gasta»."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Apartado 4: el experimento de la vela dentro del recipiente cerrado, que es el que decide si la masa se conserva o no."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 4: las tablas de masas de reactivos y productos, y la comprobación numérica de que la suma cuadra."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+    donde: "Apartado 5: la combustión y el CO₂, la lluvia ácida y el papel de la química tanto en causar el problema como en resolverlo."
+objetivos:
+  - "Distinguir un cambio físico de un cambio químico e indicar en qué te has fijado"
+  - "Reconocer las señales que delatan que ha ocurrido una reacción química"
+  - "Identificar reactivos y productos en una reacción descrita con palabras o con símbolos"
+  - "Aplicar la conservación de la masa para calcular la masa de un reactivo o un producto"
+  - "Explicar un problema ambiental relacionado con una reacción química y una medida para reducirlo"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/ReacQui2.pdf y 2-eso/ReacQuiPractica.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: mareaverde
+    documento: "cn/Temas_2/T5_2ESO_Sistemas materiales_vToreno_2.0.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del orden en que se presentan los cambios y del tipo de ejemplos cotidianos que se emplean. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir un cambio físico de un cambio químico e indicar en qué te has fijado"
+    actividades: "Apartado 1 (Dos maneras de cambiar), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Reconocer las señales que delatan que ha ocurrido una reacción química"
+    actividades: "Apartado 2 (Cómo se nota que ha habido una reacción), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Identificar reactivos y productos en una reacción descrita con palabras o con símbolos"
+    actividades: "Apartado 3 (Cómo se escribe una reacción), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Aplicar la conservación de la masa para calcular la masa de un reactivo o un producto"
+    actividades: "Apartado 4 (La masa se conserva), ejercicios de esa sección"
+    criterio: "2.2, 3.1"
+  - objetivo: "Explicar un problema ambiental relacionado con una reacción química y una medida para reducirlo"
+    actividades: "Apartado 5 (La química, el entorno y nosotros), ejercicios de esa sección"
+    criterio: "6.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una vela que pesa menos\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | El cambio |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Cambios de estado (tema 2); mezcla y sustancia pura (tema 4); átomos, moléculas y fórmulas (tema 5) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** un cambio físico de un cambio químico y decir en qué te has fijado.
+2. **Reconocer** las señales que delatan una reacción química.
+3. **Identificar** reactivos y productos en una reacción.
+4. **Aplicar** la conservación de la masa para calcular una masa que falta.
+5. **Explicar** un problema ambiental ligado a una reacción química y una medida para reducirlo.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿qué cambio de estado ocurre cuando el hielo se funde?
+2. Del tema 5: ¿qué diferencia hay entre una sustancia simple y un compuesto?
+3. Del tema 5: ¿cuántos átomos de cada elemento hay en $\text{CO}_2$?
+4. Calcula $56 + 32$ y $80 - 48$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La **fusión**: pasa de sólido a líquido.
+2. La simple tiene un solo elemento; el compuesto, dos o más unidos químicamente.
+3. Un átomo de carbono y dos de oxígeno.
+4. $56 + 32 = 88$ y $80 - 48 = 32$. Van a salir estas sumas en el apartado 4.
+
+Si has dudado en la 1, ten presente que la fusión va a ser el ejemplo clave de
+cambio **físico** en este tema.
+:::
+
+## Una vela que pesa menos
+
+Pones una vela encendida sobre una balanza y la dejas arder diez minutos. Al
+volver, la balanza marca menos.
+
+La conclusión parece evidente: al arder, la materia se destruye. Algo de la vela
+ha desaparecido.
+
+Pero si repites lo mismo metiendo la vela dentro de un frasco **bien cerrado**,
+la balanza marca **exactamente lo mismo** que al principio.
+
+**Misma vela, mismo fuego, y dos resultados distintos. ¿Qué está pasando?**
+
+## 1. Dos maneras de cambiar
+
+La materia cambia constantemente, pero no todos los cambios son de la misma
+clase. La pregunta que lo decide es: **¿sigue siendo la misma sustancia?**
+
+### 1.1 Cambio físico
+
+Cambia el aspecto, la forma o el estado, pero **la sustancia sigue siendo la
+misma**.
+
+El hielo que se funde sigue siendo agua. Un folio que se arruga sigue siendo
+papel. El azúcar que se disuelve sigue siendo azúcar, y de hecho lo puedes
+recuperar evaporando el agua, como viste en el tema 4.
+
+Casi todos los cambios físicos se pueden **deshacer** con facilidad.
+
+### 1.2 Cambio químico
+
+Desaparecen unas sustancias y **aparecen otras distintas**, con propiedades
+distintas. A un cambio químico se le llama también **reacción química**.
+
+Cuando el hierro se oxida, lo que queda no es hierro: es óxido de hierro, que es
+naranja, se deshace en polvo y no conduce la electricidad igual. Cuando arde la
+madera, lo que queda no es madera.
+
+Un cambio químico no se deshace arrugando el papel al revés. Hace falta otra
+reacción química.
+
+| | Cambio físico | Cambio químico |
+|---|---|---|
+| **¿Sigue siendo la misma sustancia?** | Sí | No |
+| **¿Cambian sus propiedades?** | No | Sí |
+| **¿Se deshace fácilmente?** | Normalmente sí | Normalmente no |
+| **Ejemplos** | Fundir, evaporar, romper, disolver | Arder, oxidarse, fermentar, digerir |
+
+::: {.callout-note title="Vocabulario"}
+- **Cambio físico**: la sustancia no cambia, solo su aspecto o su estado.
+- **Cambio químico** (o **reacción química**): unas sustancias se transforman en otras distintas.
+- **Reactivos**: las sustancias que había antes.
+- **Productos**: las sustancias que hay después.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica: (a) el agua hierve en un cazo; (b) una manzana cortada se pone
+marrón.*
+
+**(a)** El agua pasa a vapor. Cambia el estado, pero el vapor de agua sigue
+siendo agua: si lo enfrías vuelve a ser líquida. Es un **cambio físico**.
+
+**(b)** La parte marrón ya no sabe ni huele igual que la manzana blanca, y por
+mucho que esperes no vuelve. Ha aparecido una sustancia nueva: es un **cambio
+químico**.
+
+### Ejercicios
+
+1. ● Clasifica: derretir mantequilla, quemar papel, cortar un tomate.
+2. ● ¿Cómo se llaman las sustancias que hay antes de una reacción? ¿Y las que hay después?
+3. ●● Al disolver sal en agua, ¿es un cambio físico o químico? Justifícalo diciendo si puedes recuperar la sal.
+4. ●●● Un alumno dice que hervir agua es un cambio químico "porque el agua desaparece". Explícale dónde está su fallo.
+
+## 2. Cómo se nota que ha habido una reacción
+
+A veces la reacción es evidente —algo arde— y a veces no tanto. Hay cinco
+señales que la delatan:
+
+| Señal | Ejemplo |
+|---|---|
+| **Cambio de color** que no se va | El hierro que se vuelve naranja |
+| **Aparición de un gas** (burbujas) | Bicarbonato con vinagre |
+| **Aparición de un sólido** en un líquido claro | Un poso blanco al mezclar dos disoluciones |
+| **Desprendimiento o absorción de calor** | Una cerilla que se enciende |
+| **Emisión de luz** | La llama de la vela |
+
+Una sola señal no siempre basta. El agua hirviendo hace burbujas y no es una
+reacción: es vapor de agua, la misma sustancia. La prueba definitiva sigue
+siendo la misma pregunta: **¿lo que hay ahora es otra sustancia?**
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar por hecho que "si hay burbujas, hay reacción química".
+
+Las burbujas del agua hirviendo son **vapor de agua**: la misma sustancia, solo
+que en otro estado. Cambio físico.
+
+Las burbujas del bicarbonato con vinagre son **dióxido de carbono**, un gas que
+antes no existía. Cambio químico.
+
+Lo que hay que preguntarse no es si sale gas, sino **qué gas es**.
+:::
+
+### Ejercicios
+
+1. ● Nombra tres señales de que ha ocurrido una reacción química.
+2. ●● Echas una pastilla efervescente en agua y salen burbujas. ¿Es cambio físico o químico? ¿Cómo lo comprobarías?
+3. ●● ¿Por qué las burbujas del agua hirviendo no indican una reacción química?
+4. ●●● Mezclas dos líquidos transparentes y el vaso se calienta solo. ¿Qué ha pasado? ¿Qué señal has usado?
+
+## 3. Cómo se escribe una reacción
+
+Una reacción se escribe con una **ecuación química**: los reactivos a la
+izquierda, una flecha, y los productos a la derecha. La flecha se lee "se
+transforma en" o "da lugar a".
+
+$$\underbrace{\text{Fe} + \text{S}}_{\text{reactivos}}
+\longrightarrow
+\underbrace{\text{FeS}}_{\text{producto}}$$
+
+En palabras: el hierro reacciona con el azufre y da sulfuro de hierro.
+
+Fíjate en que los reactivos **desaparecen** y los productos **aparecen**. En la
+mezcla de hierro y azufre podías separar las limaduras con un imán, como viste
+en el tema 4. En el sulfuro de hierro ya no: el imán no se lleva nada, porque
+ese hierro ya no está suelto.
+
+### 3.1 Qué pasa con los átomos
+
+Aquí está la idea que sostiene todo el tema: en una reacción química los átomos
+**no se crean ni se destruyen**, solo se **reorganizan**. Se rompen unas uniones
+y se forman otras, pero los mismos átomos que entran son los que salen.
+
+Piénsalo como las piezas de un juego de construcción: puedes deshacer un coche y
+montar un avión con las mismas piezas. No aparecen piezas nuevas ni se
+evaporan las viejas.
+
+![Arriba, un cambio físico: las moléculas son las mismas y solo cambia cómo están colocadas. Abajo, uno químico: los átomos son los mismos, pero forman moléculas distintas.](figuras/cambio-fisico-quimico.svg){#fig-cambios-materia fig-alt="Arriba, un cambio físico: ocho moléculas iguales muy juntas y ordenadas que representan el hielo, y a la derecha las mismas ocho moléculas desordenadas y algo más separadas, que representan el agua líquida. Ninguna molécula ha cambiado. Abajo, un cambio químico: a la izquierda cuatro moléculas de dos átomos de un tipo y cuatro de dos átomos de otro; a la derecha, ocho moléculas nuevas con un átomo de cada tipo. Los átomos siguen siendo dieciséis."}
+
+Cuenta los átomos de la fila de abajo de la @fig-cambios-materia: dieciséis
+antes y dieciséis después. Ahí tienes dibujada la ley del apartado siguiente.
+
+De aquí sale, directamente, lo del apartado siguiente.
+
+### Ejercicios
+
+1. ● En $\text{C} + \text{O}_2 \longrightarrow \text{CO}_2$, ¿cuáles son los reactivos y cuál el producto?
+2. ● ¿Qué significa la flecha de una ecuación química?
+3. ●● Escribe con símbolos: "el hidrógeno reacciona con el oxígeno y da agua".
+4. ●●● En una reacción entran 10 átomos de carbono. ¿Cuántos átomos de carbono saldrán? Explica por qué.
+
+## 4. La masa se conserva
+
+Como los átomos son los mismos antes y después, **la masa total no cambia**. Es
+la **ley de conservación de la masa**, y la estableció Lavoisier a finales del
+siglo XVIII pesando con mucho cuidado.
+
+$$\text{masa de los reactivos} = \text{masa de los productos}$$
+
+### Ejemplo resuelto
+
+*Calentamos 56 g de hierro con 32 g de azufre y reaccionan por completo. ¿Qué
+masa de sulfuro de hierro se obtiene?*
+
+Los reactivos son el hierro y el azufre, así que sumamos:
+
+$$56\ \text{g} + 32\ \text{g} = 88\ \text{g}$$
+
+Se obtienen **88 g** de sulfuro de hierro. No hay que hacer nada más: la masa que
+entra es la que sale.
+
+### Ejemplo resuelto
+
+*Al quemar magnesio se obtienen 80 g de óxido de magnesio. Si habíamos partido
+de 48 g de magnesio, ¿cuánto oxígeno del aire ha reaccionado?*
+
+Aquí la incógnita es un reactivo, así que despejamos:
+
+$$48\ \text{g} + m_{\text{oxígeno}} = 80\ \text{g}$$
+$$m_{\text{oxígeno}} = 80 - 48 = 32\ \text{g}$$
+
+Han reaccionado **32 g de oxígeno**. Fíjate en un detalle importante: el sólido
+que queda **pesa más** que el magnesio inicial, porque se ha incorporado oxígeno
+del aire.
+
+### 4.1 Vuelta a la vela
+
+Ya puedes contestar a lo del principio.
+
+Cuando la vela arde al aire libre, la cera reacciona con el oxígeno y produce
+**dióxido de carbono y vapor de agua**, que son gases y se escapan. La balanza
+solo pesa lo que queda en el plato, y por eso marca menos.
+
+En el frasco cerrado esos gases no pueden irse a ninguna parte. Siguen dentro, y
+la balanza los sigue pesando. Por eso el resultado no cambia.
+
+La materia no se destruyó nunca. Simplemente se fue volando.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: la cera fundida que resbala por la vela, ¿es un cambio físico o
+químico? ¿Y el humo que sale de la llama? Cuidado, porque las dos cosas pasan a
+la vez en la misma vela.
+:::
+
+::: {.callout-tip title="Recuerda"}
+Cuando en un problema parezca que "falta" o "sobra" masa, busca un **gas**. Casi
+siempre es un gas que entra del aire o que se escapa sin que lo veas.
+:::
+
+### Ejercicios
+
+1. ● Se hacen reaccionar 12 g de carbono con 32 g de oxígeno. ¿Qué masa de dióxido de carbono se obtiene?
+2. ●● De la reacción anterior se obtienen 44 g de $\text{CO}_2$. Comprueba con esos números que la masa se ha conservado.
+3. ●● Al quemar 4 g de hidrógeno se obtienen 36 g de agua. ¿Cuánto oxígeno ha reaccionado?
+4. ●● Un clavo de hierro pesa 20 g. Lo dejas a la intemperie un año y pesa 21 g. ¿Se ha roto la ley de conservación de la masa? Explícalo.
+5. ●●● Diseña una manera de comprobar en el laboratorio que la masa se conserva al mezclar bicarbonato y vinagre. Di qué material necesitas y por qué.
+
+### Ejemplo a medias
+
+*Una cinta de magnesio pesa 2,4 g. Se quema al aire y el polvo blanco que queda
+pesa 4,0 g. ¿Se ha creado materia?*
+
+$$\text{magnesio} + \text{oxígeno} \ \longrightarrow \ \text{óxido de magnesio}$$
+
+Por la ley de conservación, la masa de los productos es igual a la de los
+reactivos:
+
+$$2{,}4 + m_{\text{oxígeno}} = \underline{\phantom{4{,}0}}
+\qquad\Longrightarrow\qquad
+m_{\text{oxígeno}} = \underline{\phantom{1{,}6}} \ \text{g}$$
+
+Así que no se ha creado nada: esos gramos de más venían del `____________` del
+aire, que no se veía pero pesaba.
+
+## 5. La química, el entorno y nosotros
+
+Las reacciones químicas no ocurren solo en el laboratorio: están en el motor de
+un coche, en tu estómago y en la atmósfera. Y algunas tienen consecuencias que
+nos afectan a todos.
+
+### 5.1 Las combustiones
+
+Una **combustión** es la reacción de una sustancia con el oxígeno, con
+desprendimiento de calor y normalmente de luz. Es la reacción de la que depende
+casi toda la energía que usamos: gasolina, gas natural, carbón.
+
+$$\text{combustible} + \text{oxígeno} \longrightarrow
+\text{dióxido de carbono} + \text{agua} + \text{energía}$$
+
+El problema es ese dióxido de carbono. Es un gas de efecto invernadero: retiene
+calor en la atmósfera, y llevamos décadas produciéndolo más deprisa de lo que el
+planeta lo retira. De ahí el cambio climático.
+
+### 5.2 Otros dos ejemplos
+
+- **Lluvia ácida.** Al quemar combustibles con azufre se forman gases que, al
+  reaccionar con el agua de las nubes, producen ácidos. Esa lluvia daña bosques,
+  cultivos y también la piedra de los edificios antiguos. Se combate quitando el
+  azufre del combustible antes de quemarlo.
+- **La corrosión.** El óxido estropea cada año una fracción enorme del acero
+  fabricado. Pintar, engrasar o galvanizar son maneras de impedir que el oxígeno
+  llegue al metal.
+
+### 5.3 La química también resuelve
+
+Sería injusto quedarse solo en lo malo. La misma química que produce el
+problema aporta las soluciones: los catalizadores de los coches, que convierten
+gases tóxicos en otros que no lo son; los fertilizantes, que multiplicaron las
+cosechas; los medicamentos; los materiales de las placas solares.
+
+La pregunta útil no es si la química es buena o mala, sino **qué reacciones
+elegimos poner en marcha y quién paga sus consecuencias**.
+
+### Ejercicios
+
+1. ● ¿Qué gas se necesita siempre para que haya una combustión?
+2. ● Nombra los dos productos habituales de una combustión completa.
+3. ●● Explica por qué el CO₂ de las combustiones se relaciona con el cambio climático.
+4. ●● ¿Por qué se pintan las verjas de hierro? Relaciónalo con una reacción química.
+5. ●●● Elige un problema ambiental de este apartado y propón dos medidas, una individual y otra colectiva, para reducirlo.
+
+## Resumen visual
+
+**La pregunta que lo decide todo**
+
+¿La sustancia que hay ahora es la misma que había antes?
+
+- **Sí** → cambio **físico**. Fundir, evaporar, disolver, romper.
+- **No** → cambio **químico**. Arder, oxidarse, fermentar.
+
+**Cinco señales de reacción química**
+
+Cambio de color · Gas nuevo · Sólido que aparece · Calor · Luz
+
+**La ecuación y la ley**
+
+$$\text{reactivos} \longrightarrow \text{productos}$$
+$$\text{masa de los reactivos} = \text{masa de los productos}$$
+
+Porque los átomos no se crean ni se destruyen: solo se reorganizan.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En un cambio físico la sustancia sigue siendo la misma; en uno químico aparecen sustancias nuevas.
+2. Las señales de reacción son color, gas, sólido, calor y luz — pero la prueba real es si la sustancia ha cambiado.
+3. Los reactivos están antes de la flecha y los productos después.
+4. La masa se conserva porque los átomos son los mismos: si parece que falta, busca un gas.
+5. Las combustiones producen el CO₂ que calienta la atmósfera, y la propia química aporta parte de la solución.
+:::
+
+## Autoevaluación
+
+1. Explica en qué te fijas para decidir si un cambio es físico o químico.
+2. Clasifica: fundir hielo, freír un huevo, romper un vaso, oxidarse una llave.
+3. **Verdadero o falso, justificando:** *"Si salen burbujas, siempre hay una reacción química"*.
+4. En $\text{Zn} + \text{S} \longrightarrow \text{ZnS}$, señala reactivos y producto.
+5. Se hacen reaccionar 65 g de cinc con 32 g de azufre. ¿Qué masa de producto se obtiene?
+6. Al descomponer 36 g de agua se obtienen 4 g de hidrógeno. ¿Cuánto oxígeno se ha obtenido?
+7. **Encuentra el error.** Un alumno escribe: *"Al quemarse, la vela pierde masa porque la materia se destruye"*. ¿Dónde falla y cómo lo demostrarías?
+8. ¿Por qué un clavo oxidado pesa más que el mismo clavo antes de oxidarse?
+9. Escribe la ecuación en palabras de la combustión del metano, sabiendo que da dióxido de carbono y agua.
+10. **Empareja** cada problema con su causa: lluvia ácida · efecto invernadero · corrosión → CO₂ de las combustiones · azufre del combustible · oxígeno y humedad sobre el hierro.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. En si la sustancia que hay al final es la misma que había al principio. Si lo es, el cambio es **físico**; si han aparecido sustancias distintas, con propiedades distintas, es **químico**.
+
+2. Fundir hielo: **físico**. Freír un huevo: **químico** (la clara pasa a ser otra cosa y no vuelve). Romper un vaso: **físico**. Oxidarse una llave: **químico**.
+
+3. **Falso.** Las burbujas del agua hirviendo son vapor de agua, la misma sustancia en otro estado: cambio físico. Hay reacción química solo si el gas que sale es una sustancia nueva, como el CO₂ del bicarbonato con vinagre.
+
+4. Reactivos: el cinc ($\text{Zn}$) y el azufre ($\text{S}$). Producto: el sulfuro de cinc ($\text{ZnS}$).
+
+5. $65 + 32 = 97$ g de sulfuro de cinc.
+
+6. $36 - 4 = 32$ g de oxígeno.
+
+7. La materia no se destruye. Lo que ocurre es que los productos de la combustión —dióxido de carbono y vapor de agua— son **gases** y se escapan, y la balanza deja de pesarlos. Se demuestra repitiendo el experimento en un recipiente cerrado: entonces la masa no cambia.
+
+8. Porque al oxidarse incorpora **oxígeno del aire**. El óxido de hierro contiene los átomos de hierro que ya había más los de oxígeno que se han unido a ellos, así que pesa más.
+
+9. Metano + oxígeno → dióxido de carbono + agua (+ energía).
+
+10. Lluvia ácida → azufre del combustible. Efecto invernadero → CO₂ de las combustiones. Corrosión → oxígeno y humedad sobre el hierro.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir cambio físico y químico | | | |
+| Reconocer las señales de reacción | | | |
+| Identificar reactivos y productos | | | |
+| Aplicar la conservación de la masa | | | |
+| Relacionar una reacción con su efecto ambiental | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Reactivos, productos y sobrantes"** — PhET Interactive Simulations, Universidad de Colorado. Permite ver qué queda cuando los reactivos no están en la proporción justa. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/reactants-products-and-leftovers>
+- **Simulación "Efecto invernadero"** — PhET, Universidad de Colorado. Muestra cómo cambia la temperatura de la atmósfera según la concentración de gases. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/greenhouse-effect>

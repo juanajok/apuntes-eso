@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — El lenguaje algebraico"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/08-lenguaje-algebraico.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/08-lenguaje-algebraico-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras y patrones de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`08-lenguaje-algebraico-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Patrones y regla de formación
+
+1. ● Continúa la sucesión y describe con palabras cómo se forma: 4, 8, 12, 16, …
+2. ● Continúa la sucesión y describe con palabras cómo se forma: 2, 6, 10, 14, …
+3. ●● Escribe la regla de formación de: 3, 5, 7, 9, …
+4. ●● Escribe la regla de formación de: 4, 9, 14, 19, …
+5. ●●● Con cerillas se hacen pentágonos pegados en fila, compartiendo un lado cada uno con el anterior: 5, 9, 13, … Halla la regla de formación y comprueba con el quinto caso.
+
+## 2. La variable: qué es esa letra
+
+6. ● Escribe correctamente: «siete por m», «p por q», «b al cuadrado».
+7. ● ¿Son iguales $y^2$ y $2y$? Comprueba con $y = 4$ y con $y = 2$.
+8. ●● Indica, para cada apartado, si la letra actúa como generalización, como variable o como incógnita: (a) $a \cdot 1 = a$; (b) $4n+1$ cerillas para $n$ pentágonos; (c) $y + 7 = 15$.
+9. ●●● Para $y = 0$, tanto $y^2$ como $2y$ valen 0. ¿Significa eso que las dos expresiones son iguales para cualquier valor de $y$? Compruébalo con otro número y explica tu conclusión.
+
+## 3. Traducir al lenguaje algebraico
+
+10. ● Traduce: «el cuádruple de un número».
+11. ● Traduce: «un número más su tercera parte».
+12. ●● Traduce: «el triple de la diferencia entre un número y 4».
+13. ●● Traduce a palabras: $3x + 5$ y $3(x+5)$.
+14. ●●● Un rectángulo tiene base $y$ y altura 4 cm menos que la base. Escribe una expresión para su perímetro y otra para su área.
+
+## 4. Expresiones algebraicas y valor numérico
+
+15. ● Halla el valor numérico de $5x - 2$ para $x = 3$.
+16. ● Halla el valor numérico de $x^2 + 4$ para $x = 5$.
+17. ●● Halla el valor numérico de $3x + 8$ para $x = -2$.
+18. ●● Halla el valor numérico de $x^2 - 3x$ para $x = -3$.
+19. ●●● La regla de los pentágonos del apartado 1 era $4n+1$. ¿Cuántas cerillas hacen falta para 60 pentágonos? ¿Y cuántos pentágonos completos se pueden formar con 89 cerillas?
+
+## 5. Términos semejantes
+
+20. ● Reduce: $9m - 4m$.
+21. ● Reduce: $5x + 3y - 2y$.
+22. ●● Reduce: $7a + 2b - 3a - 6b$.
+23. ●● Quita el paréntesis y reduce: $6x - (2x - 5)$.
+24. ●●● Quita los paréntesis y reduce: $4(3x - 2) - 3(x + 1)$.
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 4: la regla de un patrón de hexágonos pegados en fila es $5n+1$. Calcula cuántas cerillas hacen falta para construir 30 hexágonos en fila.
+26. ●●● Une lo aprendido en los apartados 3 y 5: traduce al lenguaje algebraico «el doble de un número, más el triple de ese mismo número» y reduce la expresión que obtengas.
+27. ●●● Une lo aprendido en los apartados 2 y 4: en la expresión $3n - 2$, indica qué papel desempeña la letra $n$ y calcula su valor numérico para $n = 6$.

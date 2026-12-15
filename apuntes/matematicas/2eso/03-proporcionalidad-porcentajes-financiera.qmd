@@ -1,0 +1,337 @@
+---
+title: "Proporcionalidad, porcentajes y educación financiera"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 3
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Desarrollo y análisis de métodos para resolver problemas en situaciones de
+  proporcionalidad directa e inversa, incluidos los repartos directamente
+  proporcionales. Análisis de situaciones en las que intervienen diferentes
+  porcentajes y obtención del porcentaje equivalente. Evaluación de los
+  métodos más adecuados para la toma de decisiones de consumo responsable
+  atendiendo a las relaciones calidad-precio y valor-precio en contextos
+  cotidianos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar y analizar detenidamente enunciados de problemas matemáticos de diversa índole organizando los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+    donde: "Apartado 1: antes de repartir una cantidad hay que decidir a qué números es proporcional el reparto, y si la proporción es directa o inversa."
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+    donde: "Apartados 1, 2 y 3: repartos proporcionales, porcentaje equivalente a una cadena de variaciones e interés simple son las herramientas de cálculo del tema."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema, su aplicación en situaciones de la vida cotidiana, y su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+    donde: "Apartado 3: comparar un interés con la inflación, o valorar una financiación a plazos frente al pago al contado, exige juzgar la solución en su contexto, no solo calcularla."
+objetivos:
+  - "Repartir una cantidad en partes proporcionales a unos números dados"
+  - "Calcular el índice de variación de una cadena de variaciones porcentuales y su porcentaje equivalente único"
+  - "Aplicar la proporcionalidad directa e inversa a repartos y a la resolución de problemas cotidianos"
+  - "Calcular el interés simple generado por un capital"
+  - "Evaluar decisiones de consumo y ahorro comparando alternativas con criterios cuantitativos"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_09_Proporciones.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance habitual de proporcionalidad y porcentajes en 2º de ESO; se comprobó que ese capítulo repasa razón, proporción directa/inversa, regla de tres y escalas ya vistos en 1º ESO, por lo que este apunte centra su contenido nuevo en repartos proporcionales, porcentaje equivalente encadenado e interés simple, que no aparecen en esa fuente. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Repartir una cantidad en partes proporcionales a unos números dados"
+    actividades: "Apartado 1 (Repartos proporcionales), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Calcular el índice de variación de una cadena de variaciones porcentuales y su porcentaje equivalente único"
+    actividades: "Apartado 2 (El porcentaje equivalente a una cadena de variaciones), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Aplicar la proporcionalidad directa e inversa a repartos y a la resolución de problemas cotidianos"
+    actividades: "Apartado 1, ejercicio ●●● de repartos inversamente proporcionales"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular el interés simple generado por un capital"
+    actividades: "Apartado 3 (Educación financiera: interés simple), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Evaluar decisiones de consumo y ahorro comparando alternativas con criterios cuantitativos"
+    actividades: "Apartado 3, ejercicios de comparación de financiación y ejercicio ●●● de interés frente a inflación"
+    criterio: "2.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho parte de un reparto de premios entre socios, una situación reconocible que hace evidente por qué repartir a partes iguales no siempre es lo justo."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Proporcionalidad directa e inversa, porcentajes, regla de tres, escalas (tema 7, 1º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Repartir** una cantidad en partes proporcionales a unos números dados.
+2. **Calcular** el índice de variación de una cadena de variaciones porcentuales y su porcentaje equivalente.
+3. **Aplicar** la proporcionalidad directa e inversa a repartos y problemas cotidianos.
+4. **Calcular** el interés simple generado por un capital.
+5. **Evaluar** decisiones de consumo y ahorro comparando alternativas.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 7 (1º ESO): 3 kg de manzanas cuestan 7,50 €. ¿Cuánto cuestan 5 kg?
+2. ¿Qué índice multiplica un precio que sube un 21 %?
+3. ¿Qué índice multiplica un precio que baja un 30 %?
+4. Si 4 obreros tardan 12 días en una obra, ¿tardarán más o menos 6 obreros?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $7{,}50 : 3 = 2{,}50$ €/kg, y $5 \cdot 2{,}50 = 12{,}50$ €.
+2. $1{,}21$.
+3. $0{,}70$.
+4. **Menos**: es proporcionalidad inversa.
+
+Si las cuatro te han salido, este tema no repite nada de eso: lo da por sabido
+y construye encima.
+:::
+
+## Un reparto que no es a partes iguales
+
+Tres amigas montan un pequeño negocio de manualidades. Ana pone 200 €, Bea
+pone 300 € y Carla pone 400 €. Al cabo del año ganan 900 € de beneficio.
+
+¿Cómo lo reparten? Repartir 300 € a cada una parece justo a primera vista,
+pero Carla puso el doble que Ana, y a Ana ese reparto le parecería razonable
+solo si las tres hubieran puesto lo mismo.
+
+Lo justo es repartir el beneficio **en la misma proporción** en la que cada
+una invirtió. Eso no es una regla de tres de las que ya conoces: es un reparto
+proporcional, y es la primera herramienta nueva de este tema.
+
+## 1. Repartos proporcionales
+
+Repartir una cantidad en partes **directamente proporcionales** a unos
+números dados es encontrar una constante $k$ tal que cada parte sea ese
+número multiplicado por $k$, y que la suma de todas las partes dé el total.
+
+$$\text{Total} = k \cdot (n_1 + n_2 + \ldots) \qquad\Longrightarrow\qquad
+k = \frac{\text{Total}}{n_1 + n_2 + \ldots}$$
+
+### Ejemplo resuelto
+
+*Tres socios crean una empresa aportando 3 000 €, 5 000 € y 7 000 €. El primer
+año ganan 3 000 € de beneficio. Repártelo en proporción a lo aportado.*
+
+Simplifico la proporción $3\,000 : 5\,000 : 7\,000$ dividiendo entre 1 000:
+
+$$3 : 5 : 7$$
+
+Sumo las partes: $3+5+7=15$. Calculo la constante:
+
+$$k = \frac{3\,000}{15} = 200$$
+
+Y multiplico cada número por $k$:
+
+$$3 \cdot 200 = 600 \qquad 5 \cdot 200 = 1\,000 \qquad 7 \cdot 200 = 1\,400$$
+
+Comprobación: $600+1\,000+1\,400 = 3\,000$. ✓
+
+::: {.callout-tip title="Recuerda"}
+El paso que nunca hay que saltarse es la **comprobación**: las partes deben
+sumar exactamente el total repartido. Si no suman, hay un error en $k$.
+:::
+
+### Ejercicios
+
+1. ● Reparte 600 € en partes proporcionales a 1, 2 y 3.
+2. ● Reparte 500 kg de fruta entre dos agricultores en proporción 2 : 3.
+3. ●● Tres hermanos heredan 45 000 € repartidos en proporción a sus edades: 10, 15 y 20 años. Calcula cuánto recibe cada uno.
+4. ●●● En una carrera, el premio de 1 300 € se reparte en partes **inversamente proporcionales** al tiempo que tardó cada corredor: 2, 3 y 4 minutos (menos tiempo, más premio). Pista: usa como proporción los inversos $\frac{1}{2}, \frac{1}{3}, \frac{1}{4}$ reducidos a común denominador.
+
+### Ejemplo a medias
+
+*Reparte 840 € en partes proporcionales a 2, 3 y 5.*
+
+$$2+3+5 = \underline{\phantom{10}} \qquad k = \frac{840}{\underline{\phantom{10}}} = \underline{\phantom{84}}$$
+
+$$2 \cdot \underline{\phantom{84}} = \underline{\phantom{168}} \qquad
+3 \cdot \underline{\phantom{84}} = \underline{\phantom{252}} \qquad
+5 \cdot \underline{\phantom{84}} = \underline{\phantom{420}}$$
+
+Comprueba que las tres partes suman 840.
+
+## 2. El porcentaje equivalente a una cadena de variaciones
+
+Del tema 7 de 1º ESO recuerdas el **índice de variación**: subir un $p$ % es
+multiplicar por $1+\frac{p}{100}$, y bajar un $p$ % es multiplicar por
+$1-\frac{p}{100}$. Cuando se encadenan varias variaciones, los índices se
+multiplican.
+
+Lo nuevo aquí es el paso inverso: dado el índice total de una cadena, obtener
+**el porcentaje único equivalente** a todas esas variaciones juntas.
+
+$$\text{Índice total} = 1 + \frac{p_{\text{equivalente}}}{100}
+\qquad\Longrightarrow\qquad
+p_{\text{equivalente}} = (\text{Índice total} - 1) \cdot 100$$
+
+Si el índice total sale menor que 1, el porcentaje equivalente es una
+**disminución**; si sale mayor que 1, es un **aumento**.
+
+### Ejemplo resuelto
+
+*Un sueldo sube un 10 % un año y baja un 10 % al año siguiente. Calcula el
+índice total y el porcentaje de variación equivalente.*
+
+$$1{,}10 \cdot 0{,}90 = 0{,}99$$
+
+Como el índice es menor que 1, es una disminución:
+
+$$p_{\text{equivalente}} = (0{,}99 - 1) \cdot 100 = -1 \Rightarrow \textbf{una bajada del 1 \%}$$
+
+Aunque subida y bajada tengan «el mismo número», no se cancelan: el resultado
+neto es una pérdida del 1 %, no quedarse igual.
+
+### Ejercicios
+
+1. ● Calcula el índice de variación de una subida del 15 %.
+2. ● Calcula el índice de variación de una bajada del 8 %.
+3. ●● Un precio sube un 30 % y luego baja un 30 %. Calcula el índice total y el porcentaje de variación equivalente.
+4. ●● Un artículo baja un 10 % dos rebajas seguidas. Calcula el índice total y el descuento único equivalente.
+5. ●●● Un capital sube un 5 % cada año durante 3 años. Calcula el índice total tras los 3 años y el porcentaje de aumento equivalente, redondeado a una cifra decimal. Pista: usa las propiedades de las potencias del tema 2.
+
+### Ejemplo a medias
+
+*Un precio baja un 20 % y luego sube un 20 %. Calcula el índice total y el porcentaje equivalente.*
+
+$$0{,}80 \cdot 1{,}20 = \underline{\phantom{0{,}96}}$$
+
+Como el índice es `______` que 1, es una `____________` del
+$\underline{\phantom{4}}$ %.
+
+## 3. Educación financiera: interés simple y decisiones de consumo
+
+El **interés simple** es la cantidad que genera un capital $C$ al invertirlo
+a un tipo de interés anual $r$ (en tanto por uno) durante un tiempo $t$ (en
+años):
+
+$$I = C \cdot r \cdot t \qquad\qquad \text{Capital final} = C + I = C \cdot (1 + r \cdot t)$$
+
+Es proporcionalidad directa por partida doble: el interés es directamente
+proporcional al capital y también al tiempo.
+
+::: {.callout-note title="Vocabulario"}
+- **Capital**: la cantidad de dinero inicial.
+- **Tipo de interés**: el porcentaje que se aplica, normalmente por año.
+- **Interés**: lo que se gana (o se paga) además del capital.
+:::
+
+### Ejemplo resuelto
+
+*Depositas 500 € en una cuenta con un interés simple del 2 % anual. ¿Cuánto
+interés generas en 3 años? ¿Cuánto dinero tienes en total?*
+
+$$I = 500 \cdot 0{,}02 \cdot 3 = 30 \ \text{€}$$
+
+$$\text{Total} = 500 + 30 = 530 \ \text{€}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar que $r$ va **en tanto por uno**, no en tanto por ciento, dentro de la
+fórmula. Un 2 % es $r=0{,}02$, no $r=2$. Si usaras $r=2$ obtendrías un interés
+cien veces mayor, un disparate fácil de detectar estimando antes de calcular.
+:::
+
+### Ejercicios
+
+1. ● Calcula el interés simple de 1 000 € al 4 % anual durante 2 años.
+2. ● ¿Cuánto dinero tendrás en total si depositas 600 € al 5 % anual durante 1 año?
+3. ●● Una tienda financia una compra de 300 € en 6 meses con un recargo total del 8 %. ¿Cuánto se paga en total? Si se reparte en cuotas mensuales iguales, ¿cuánto es cada cuota? (Pista: apartado 1 de este tema, reparto en partes iguales.)
+4. ●● Compara: depositar 400 € al 2 % anual durante 5 años frente a guardarlo sin generar interés. ¿Qué diferencia hay al final?
+5. ●●● Un banco ofrece un interés del 3 % anual simple, y ese año la inflación (la subida general de precios) es del 5 %. Explica, razonando con los porcentajes, si el dinero depositado gana o pierde poder de compra real.
+
+### Ejemplo a medias
+
+*Depositas 800 € al 3 % anual durante 2 años. ¿Cuánto interés generas?*
+
+$$I = 800 \cdot 0{,}\underline{\phantom{03}} \cdot \underline{\phantom{2}} = \underline{\phantom{48}} \ \text{€}$$
+
+## Resumen visual
+
+**Repartos proporcionales**
+
+$$k = \frac{\text{Total}}{\text{suma de las partes}} \qquad \text{cada parte} = n_i \cdot k$$
+
+Comprobación obligatoria: las partes deben sumar el total.
+
+**Porcentaje equivalente**
+
+$$p_{\text{equivalente}} = (\text{índice total} - 1) \cdot 100$$
+
+Los índices de una cadena se multiplican; el porcentaje neto sale de ese
+producto, no de sumar los porcentajes.
+
+**Interés simple**
+
+$$I = C \cdot r \cdot t \qquad \text{(} r \text{ en tanto por uno, } t \text{ en años)}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Repartir en proporción es encontrar la constante $k$ = total ÷ suma de las partes, y comprobar que las partes suman el total.
+2. Los índices de variación encadenados se multiplican, nunca se suman los porcentajes.
+3. El porcentaje equivalente de una cadena sale de restar 1 al índice total y multiplicar por 100.
+4. El interés simple es $C \cdot r \cdot t$, con $r$ siempre en tanto por uno.
+5. Una decisión financiera se evalúa comparando alternativas con números, no solo mirando el porcentaje que más llama la atención.
+:::
+
+## Autoevaluación
+
+1. Reparte 720 € en partes proporcionales a 1, 2 y 3.
+2. Reparte 630 kg entre dos socios en proporción 4 : 5.
+3. Un precio sube un 25 % y luego baja un 25 %. Calcula el índice total y el porcentaje equivalente.
+4. Un artículo sube un 10 % dos veces seguidas. Calcula el índice total y el aumento equivalente único.
+5. Calcula el interés simple de 900 € al 3 % anual durante 4 años.
+6. ¿Cuánto dinero total tendrás si depositas 1 200 € al 2,5 % anual durante 2 años?
+7. **Verdadero o falso, justificando:** «Subir un precio un 20 % y bajarlo después un 20 % lo deja igual que estaba».
+8. **Encuentra el error.** Un alumno reparte 500 € en proporción 2:3 y obtiene 250 y 250. ¿Dónde falla?
+9. Un capital sube un 4 % cada año durante 2 años. Calcula el índice total y el porcentaje de aumento equivalente.
+10. Un banco ofrece un 2 % de interés simple anual y la inflación de ese año es del 2 %. ¿El dinero gana, pierde o mantiene su poder de compra real? Justifícalo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $1+2+3=6$, $k=720:6=120$. Partes: $120, 240, 360$ (suman 720).
+
+2. $4+5=9$, $k=630:9=70$. Partes: $280$ y $350$ (suman 630).
+
+3. $1{,}25 \cdot 0{,}75 = 0{,}9375$. Es una bajada equivalente del $6{,}25$ %.
+
+4. $1{,}10 \cdot 1{,}10 = 1{,}21$. Es una subida equivalente del 21 %.
+
+5. $I = 900 \cdot 0{,}03 \cdot 4 = 108$ €.
+
+6. $I = 1\,200 \cdot 0{,}025 \cdot 2 = 60$ €; total $= 1\,260$ €.
+
+7. **Falso.** $1{,}20 \cdot 0{,}80 = 0{,}96$: queda un 4 % por debajo del precio original, no igual.
+
+8. Ha repartido a partes iguales en lugar de en proporción 2:3. Lo correcto: $2+3=5$, $k=500:5=100$, partes $200$ y $300$.
+
+9. $1{,}04 \cdot 1{,}04 = 1{,}0816$. Aumento equivalente del $8{,}16$ %.
+
+10. **Mantiene** (aproximadamente) su poder de compra: el dinero crece un 2 % pero los precios también suben un 2 %, así que compra prácticamente lo mismo que antes, ni más ni menos.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Repartir en partes proporcionales | | | |
+| Calcular el porcentaje equivalente a una cadena | | | |
+| Aplicar proporcionalidad directa e inversa | | | |
+| Calcular el interés simple | | | |
+| Evaluar decisiones de consumo y ahorro | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Proporciones: juego"** — PhET Interactive Simulations, Universidad de Colorado. Refuerza la constante de proporcionalidad, la base de los repartos del apartado 1. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/proportion-playground>
+- **Porcentajes y proporcionalidad — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>

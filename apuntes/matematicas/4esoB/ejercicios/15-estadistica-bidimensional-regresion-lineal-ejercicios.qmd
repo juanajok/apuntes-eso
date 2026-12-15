@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Estadística bidimensional y regresión lineal"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 15
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/15-estadistica-bidimensional-regresion-lineal.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/15-estadistica-bidimensional-regresion-lineal-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Reformular de forma verbal y gráfica problemas matemáticos, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+  - codigo: "2.2"
+    texto: "Justificar las soluciones óptimas de un problema desde diferentes perspectivas."
+  - codigo: "8.2"
+    texto: "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+datos y contextos de este cuaderno son distintos de los que aparecen
+resueltos en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`15-estadistica-bidimensional-regresion-lineal-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Diagrama de dispersión
+
+1. ● Estos son los datos de un heladero (horas de sol al día, docenas de helados vendidas): $(2,10)$, $(4,25)$, $(6,40)$, $(8,55)$. ¿Qué tendencia dibujaría su nube de puntos?
+2. ● Un conductor anota (velocidad media en km/h, tiempo en llegar al destino en minutos): $(40,90)$, $(60,60)$, $(80,45)$, $(100,36)$. ¿Qué tendencia dibujaría su nube de puntos?
+3. ●● Propón tu propio ejemplo de dos variables con correlación nula (distinto de cualquiera visto en el apunte) y explica por qué no esperarías relación entre ellas.
+4. ●●● Una correlación positiva y una negativa se diferencian en el sentido en que varía una variable cuando cambia la otra. Ilustra esa diferencia con dos ejemplos propios, uno de cada tipo, distintos de los ya usados en este apartado.
+5. ● Con los datos (edad de un árbol en años, diámetro de su tronco en cm): $(5,12)$, $(10,20)$, $(15,28)$, $(20,36)$. Describe la tendencia.
+6. ●● A partir del diagrama de dispersión del árbol (ejercicio anterior), explica cómo distinguirías a simple vista, sin calcular nada, si la correlación es fuerte o débil.
+7. ●●● Una nube de puntos tiene forma de "U" (como la parábola $y=x^2$). Explica por qué su diagrama de dispersión podría no mostrar ninguna tendencia lineal clara, aunque las dos variables sí guarden una relación evidente entre sí.
+
+## 2. Recta de regresión: interpolación y extrapolación
+
+1. ● Un concierto sigue la recta $y=-12x+620$ (asistentes según el precio $x$ de la entrada en €, con datos observados entre $10$ y $30$ €). Calcula la asistencia prevista para un precio de $20$ €, indicando si se trata de interpolación o de extrapolación.
+2. ● Usando esa misma recta, obtén la asistencia prevista para un precio de $25$ €, e indica de qué tipo de predicción se trata.
+3. ●● Aplicando la misma recta a un precio de $60$ €, calcula la asistencia que predeciría. ¿Confías en este resultado? Justifica tu respuesta.
+4. ●●● Un resultado de extrapolación puede no tener sentido en la realidad (como una asistencia negativa), mientras que uno de interpolación casi siempre sí lo tiene. Argumenta a qué se debe esa diferencia de fiabilidad entre ambos tipos de predicción.
+5. ● Con la recta $y=-12x+620$, calcula la asistencia prevista para un precio de $15$ €.
+6. ●● Con los mismos datos observados entre $10$ y $30$ €, clasifica como interpolación o extrapolación una predicción hecha para un precio de $40$ €, razonando tu respuesta.
+7. ●●● Aunque una predicción esté dentro del rango observado (interpolación), puede seguir siendo poco fiable. Explica de qué otro factor, además del rango de $x$, depende la fiabilidad de una predicción por interpolación.
+
+## 3. Coeficiente de correlación
+
+1. ● Interpreta un coeficiente de correlación $r=0{,}88$.
+2. ● Interpreta un coeficiente de correlación $r=-0{,}2$.
+3. ●● Interpreta un coeficiente de correlación $r=0{,}99$.
+4. ●●● Una variable $y$ depende de otra $x$ mediante la relación $y=|x|$, y aun así su coeficiente de correlación lineal sale muy cercano a $0$. ¿Cómo es posible, si claramente existe una relación entre ambas variables?
+5. ● Interpreta un coeficiente de correlación $r=-0{,}5$.
+6. ●● El diagrama del apartado 1 (ejercicio 2, velocidad y tiempo) mostraba una tendencia claramente negativa. ¿Qué signo esperarías para su coeficiente de correlación? Explica tu razonamiento.
+7. ●●● Dos conjuntos de datos tienen coeficientes de correlación $r=0{,}95$ y $r=-0{,}95$ respectivamente. Explica qué tienen en común ambas situaciones y en qué se diferencian gráficamente sus nubes de puntos.
+
+## Reto final
+
+1. ●●● Retoma los datos del árbol del apartado 1 (ejercicio 5: edad y diámetro del tronco). Si tuvieras que ajustarles una recta de regresión, ¿esperarías que su pendiente fuera positiva o negativa? Justifica tu respuesta apoyándote en la tendencia ya descrita.
+2. ●●● Retoma la recta del concierto del apartado 2 (ejercicio 3: predicción para $60$ €, resultado imposible). Explica cómo se relaciona ese resultado sin sentido con la idea de extrapolación que trabajaste en ese mismo ejercicio.
+3. ●●● Retoma el ejercicio 2 del apartado 1 (velocidad y tiempo) y el ejercicio 6 del apartado 3 (signo esperado del coeficiente de correlación). Si además de conocerse el signo se supiera que $r=-0{,}98$, ¿qué añadiría ese dato concreto a la descripción cualitativa que ya habías hecho de la tendencia?
+4. ●●● Sintetiza los tres apartados: explica cómo se complementan el diagrama de dispersión (apartado 1), la recta de regresión (apartado 2) y el coeficiente de correlación (apartado 3) a la hora de decidir si merece la pena usar esa recta para hacer predicciones.

@@ -1,0 +1,280 @@
+---
+title: "Los teoremas del seno y del coseno"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 9
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido de la medida"
+saberes_basicos: >
+  Relaciones métricas en los triángulos. Teorema del seno y del coseno.
+  Resolución de triángulos cualesquiera.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema movilizando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 1: obtener, con el teorema del seno, todos los ángulos y lados que faltan para resolver completamente un triángulo, usando la calculadora para las razones inversas."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+    donde: "Apartado 2: investigar y comprobar la conjetura de que el teorema del coseno se convierte en el teorema de Pitágoras cuando el ángulo es de 90°."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 3: representar con un triángulo rotulado los datos de un problema de distancias inaccesibles antes de decidir qué teorema aplicar."
+objetivos:
+  - "Resolver un triángulo cualquiera aplicando el teorema del seno cuando se conocen dos ángulos y un lado, o dos lados y el ángulo opuesto a uno de ellos"
+  - "Resolver un triángulo cualquiera aplicando el teorema del coseno cuando se conocen los tres lados, o dos lados y el ángulo comprendido"
+  - "Elegir el teorema adecuado (seno o coseno) según los datos disponibles y resolver problemas de distancias inaccesibles"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/08_Trigonometria.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance del teorema del seno y del teorema del coseno (apartados 4.1 y 4.2 de la fuente) en 4º ESO B. La fuente indica explícitamente que el caso ambiguo del teorema del seno (dos soluciones o ninguna al conocer dos lados y el ángulo opuesto a uno de ellos) se amplía el curso siguiente, por lo que este apunte lo menciona pero elige siempre datos que dan una única solución. Contenido, ejemplos y actividades de este apunte son de elaboración propia, con valores numéricos distintos a los de la fuente."
+trazabilidad:
+  - objetivo: "Resolver un triángulo cualquiera aplicando el teorema del seno cuando se conocen dos ángulos y un lado, o dos lados y el ángulo opuesto a uno de ellos"
+    actividades: "Apartado 1 (Teorema del seno), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+  - objetivo: "Resolver un triángulo cualquiera aplicando el teorema del coseno cuando se conocen los tres lados, o dos lados y el ángulo comprendido"
+    actividades: "Apartado 2 (Teorema del coseno), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Elegir el teorema adecuado (seno o coseno) según los datos disponibles y resolver problemas de distancias inaccesibles"
+    actividades: "Apartado 3 (Elegir el teorema adecuado), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+dua:
+  representacion: "Cada teorema se presenta con su fórmula, la lista de los datos que hacen falta para aplicarlo y un ejemplo resuelto paso a paso, para que el criterio de elección (apartado 3) se apoye en información ya organizada de la misma forma en los dos apartados anteriores."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 3 usa problemas de distancias inaccesibles (ríos, orillas, senderos), mostrando que estos teoremas resuelven situaciones reales de medición que no se pueden abordar con una cinta métrica."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | B · Medida y geometría |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Teorema de Pitágoras; razones trigonométricas de un ángulo agudo; suma de los ángulos de un triángulo (tema 8 de este curso y cursos anteriores) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** un triángulo cualquiera con el teorema del seno.
+2. **Resolver** un triángulo cualquiera con el teorema del coseno.
+3. **Elegir** el teorema adecuado y aplicarlo a problemas reales.
+
+## ¿Qué necesitas recordar?
+
+1. Enuncia el teorema de Pitágoras.
+2. ¿Cuánto suman los ángulos de un triángulo cualquiera?
+3. Calcula $\sin40^{\circ}$ y $\cos40^{\circ}$ con la calculadora (redondea a 4 decimales).
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En todo triángulo rectángulo se verifica $a^2=b^2+c^2$, siendo $a$ la medida de la hipotenusa y $b$, $c$ las medidas de los dos catetos.
+2. $180^{\circ}$.
+3. $\sin40^{\circ}\approx0{,}6428$; $\cos40^{\circ}\approx0{,}7660$.
+
+El teorema de Pitágoras solo funciona en triángulos rectángulos. Este tema
+presenta dos teoremas que funcionan en **cualquier** triángulo, tenga o no
+un ángulo recto.
+:::
+
+## Triángulos sin ángulo recto
+
+Las razones trigonométricas que conoces (seno, coseno, tangente de un
+triángulo rectángulo) no sirven directamente si el triángulo no tiene
+ningún ángulo recto. Para resolver esos triángulos —encontrar todos sus
+lados y ángulos a partir de algunos datos— se usan el **teorema del
+seno** y el **teorema del coseno**.
+
+![Cada lado minúsculo es siempre el opuesto al ángulo de su misma letra en mayúscula.](figuras/triangulo-cualquiera-seno-coseno.svg){#fig-triangulo-seno-coseno fig-alt="Un triángulo escaleno, sin ángulo recto, con vértices A, B y C. El lado BC, opuesto a A, está etiquetado a; el lado AC, opuesto a B, está etiquetado b; el lado AB, opuesto a C, está etiquetado c. Un pequeño arco en cada vértice señala el ángulo interior correspondiente, Â, B̂ y Ĉ, la disposición estándar sobre la que se aplican el teorema del seno y del coseno."}
+
+## 1. Teorema del seno
+
+::: {.callout-note title="Vocabulario"}
+En cualquier triángulo de lados $a$, $b$, $c$ y ángulos opuestos
+$\hat{A}$, $\hat{B}$, $\hat{C}$, se cumple:
+
+$$\frac{a}{\sin\hat{A}}=\frac{b}{\sin\hat{B}}=\frac{c}{\sin\hat{C}}$$
+
+Se puede aplicar cuando se conocen **dos ángulos y un lado**, o **dos
+lados y el ángulo opuesto a uno de ellos** (este segundo caso puede tener
+más de una solución; el próximo curso estudiarás cuándo ocurre).
+:::
+
+### Ejemplo resuelto
+
+*Resuelve el triángulo con $\hat{B}=40^{\circ}$, $a=6$ cm, $b=8$ cm.*
+
+Con el teorema del seno:
+
+$$\frac{a}{\sin\hat{A}}=\frac{b}{\sin\hat{B}} \Rightarrow \sin\hat{A}=\frac{a\cdot\sin\hat{B}}{b}=\frac{6\cdot\sin40^{\circ}}{8}=\frac{6\cdot0{,}6428}{8}\approx0{,}4821$$
+
+$$\hat{A}=\arcsin(0{,}4821)\approx28{,}8^{\circ}$$
+
+$$\hat{C}=180^{\circ}-(40^{\circ}+28{,}8^{\circ})=111{,}2^{\circ}$$
+
+Para el lado $c$:
+
+$$c=\frac{b\cdot\sin\hat{C}}{\sin\hat{B}}=\frac{8\cdot\sin111{,}2^{\circ}}{\sin40^{\circ}}\approx\frac{8\cdot0{,}9325}{0{,}6428}\approx11{,}6\text{ cm}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Emparejar mal cada lado con su ángulo opuesto: en la fracción
+$a/\sin\hat{A}$, el lado $a$ y el ángulo $\hat{A}$ tienen que ser
+**opuestos** en el triángulo. Escribir, por ejemplo, $a/\sin\hat{B}$ lleva
+a un resultado incorrecto.
+:::
+
+### Ejercicios
+
+1. ● Resuelve el triángulo con $\hat{A}=50^{\circ}$, $\hat{B}=70^{\circ}$, $a=10$ cm (halla $\hat{C}$, $b$ y $c$).
+2. ● Un triángulo tiene $\hat{B}=35^{\circ}$, $\hat{C}=95^{\circ}$ y $c=12$ cm. Calcula $\hat{A}$, $a$ y $b$.
+3. ●● Resuelve el triángulo con $\hat{A}=30^{\circ}$, $a=9$ cm, $b=5$ cm.
+4. ●●● Explica, usando el teorema del seno, por qué en cualquier triángulo el lado mayor se opone siempre al ángulo mayor.
+
+### Ejemplo a medias
+
+*Un triángulo tiene $\hat{C}=50^{\circ}$, $b=7$ cm, $c=9$ cm. Calcula $\hat{B}$.*
+
+$$\sin\hat{B}=\frac{b\cdot\sin\hat{C}}{c}=\frac{7\cdot\sin50^{\circ}}{9}=\frac{7\cdot0{,}766}{9}\approx\underline{\phantom{0,596}}$$
+
+$$\hat{B}=\arcsin(0{,}596)\approx\underline{\phantom{36,6^{\circ}}}$$
+
+## 2. Teorema del coseno
+
+::: {.callout-note title="Vocabulario"}
+En cualquier triángulo se cumple:
+
+$$a^2=b^2+c^2-2bc\cos\hat{A} \qquad b^2=a^2+c^2-2ac\cos\hat{B} \qquad c^2=a^2+b^2-2ab\cos\hat{C}$$
+
+Se puede aplicar cuando se conocen **los tres lados** (para hallar un
+ángulo), o **dos lados y el ángulo que forman** (para hallar el tercer
+lado).
+:::
+
+### Ejemplo resuelto
+
+*Resuelve el triángulo con $\hat{A}=60^{\circ}$, $b=8$ cm, $c=5$ cm.*
+
+$$a^2=b^2+c^2-2bc\cos\hat{A}=8^2+5^2-2\cdot8\cdot5\cdot\cos60^{\circ}=64+25-80\cdot0{,}5=89-40=49 \Rightarrow a=7\text{ cm}$$
+
+Para $\hat{B}$, aplico de nuevo el teorema del coseno (así evito
+ambigüedades):
+
+$$\cos\hat{B}=\frac{a^2+c^2-b^2}{2ac}=\frac{49+25-64}{2\cdot7\cdot5}=\frac{10}{70}\approx0{,}1429 \Rightarrow \hat{B}\approx81{,}8^{\circ}$$
+
+$$\hat{C}=180^{\circ}-60^{\circ}-81{,}8^{\circ}=38{,}2^{\circ}$$
+
+::: {.callout-tip title="Recuerda"}
+Cuando $\hat{A}=90^{\circ}$, $\cos\hat{A}=0$ y el teorema del coseno se
+convierte en $a^2=b^2+c^2$: el **teorema de Pitágoras** es un caso
+particular del teorema del coseno.
+:::
+
+### Ejercicios
+
+1. ● Un triángulo tiene lados $a=6$ cm, $b=7$ cm, $c=4$ cm. Calcula el ángulo $\hat{A}$.
+2. ● Calcula el lado $a$ de un triángulo con $b=10$ cm, $c=6$ cm y $\hat{A}=45^{\circ}$.
+3. ●● Un triángulo tiene lados $a=8$ cm, $b=5$ cm, $c=7$ cm. Calcula sus tres ángulos y comprueba que suman $180^{\circ}$.
+4. ●●● Demuestra que, cuando $\hat{A}=90^{\circ}$, el teorema del coseno se convierte en el teorema de Pitágoras.
+
+## 3. Elegir el teorema adecuado
+
+::: {.callout-note title="Vocabulario"}
+Antes de resolver un problema, **dibuja un triángulo con los datos
+conocidos**: eso ayuda a decidir qué teorema aplicar. Regla práctica: si
+conoces dos ángulos y un lado (o dos lados y el ángulo opuesto a uno de
+ellos), usa el teorema del **seno**; si conoces los tres lados, o dos
+lados y el ángulo que forman, usa el teorema del **coseno**.
+:::
+
+### Ejemplo resuelto
+
+*Desde dos puntos $A$ y $B$ de una misma orilla de un río, separados
+$50$ m, se observa un poste $C$ en la otra orilla. El ángulo en $A$
+entre $AB$ y $AC$ es $65^{\circ}$, y el ángulo en $B$ entre $BA$ y $BC$
+es $72^{\circ}$. Calcula la distancia $AC$.*
+
+Dibujo el triángulo $ABC$: conozco dos ángulos ($65^{\circ}$ y
+$72^{\circ}$) y el lado $AB=50$ m entre ellos, así que uso el **teorema
+del seno**.
+
+$$\hat{C}=180^{\circ}-65^{\circ}-72^{\circ}=43^{\circ}$$
+
+$$\frac{AC}{\sin\hat{B}}=\frac{AB}{\sin\hat{C}} \Rightarrow AC=\frac{AB\cdot\sin\hat{B}}{\sin\hat{C}}=\frac{50\cdot\sin72^{\circ}}{\sin43^{\circ}}\approx\frac{50\cdot0{,}9511}{0{,}6820}\approx69{,}7\text{ m}$$
+
+### Ejercicios
+
+1. ● Un topógrafo mide, desde dos puntos $A$ y $B$ separados $80$ m, los ángulos a un vértice $C$: en $A$ el ángulo es $55^{\circ}$, en $B$ es $60^{\circ}$. Calcula la distancia $BC$.
+2. ● Dos senderos parten de un mismo punto formando un ángulo de $48^{\circ}$. Uno mide $120$ m y el otro $150$ m. ¿Qué distancia separa los extremos de los senderos?
+3. ●● Un triángulo tiene $\hat{A}=40^{\circ}$, $\hat{B}=75^{\circ}$ y $a=9$ cm. Calcula su perímetro.
+4. ●●● Explica qué datos de un triángulo necesitas conocer para decidir si aplicar el teorema del seno o el del coseno, y pon un ejemplo de cada caso.
+
+## Resumen visual
+
+**Teorema del seno**: $\dfrac{a}{\sin\hat{A}}=\dfrac{b}{\sin\hat{B}}=\dfrac{c}{\sin\hat{C}}$. Se usa con dos ángulos y un lado, o dos lados y el ángulo opuesto a uno de ellos.
+
+**Teorema del coseno**: $a^2=b^2+c^2-2bc\cos\hat{A}$ (y análogas). Se usa con los tres lados, o dos lados y el ángulo comprendido.
+
+**Elección**: dibuja el triángulo con los datos conocidos antes de decidir qué teorema aplicar.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El teorema del seno relaciona cada lado con el seno de su ángulo opuesto: $a/\sin\hat{A}=b/\sin\hat{B}=c/\sin\hat{C}$.
+2. Se usa el teorema del seno con dos ángulos y un lado, o dos lados y el ángulo opuesto a uno de ellos.
+3. El teorema del coseno generaliza el teorema de Pitágoras a cualquier triángulo: $a^2=b^2+c^2-2bc\cos\hat{A}$.
+4. Se usa el teorema del coseno con los tres lados, o dos lados y el ángulo que forman.
+5. Antes de resolver, dibuja el triángulo con los datos conocidos para decidir qué teorema conviene.
+:::
+
+## Autoevaluación
+
+1. Resuelve el triángulo con $\hat{A}=45^{\circ}$, $\hat{B}=65^{\circ}$, $a=8$ cm (halla $\hat{C}$, $b$ y $c$).
+2. Un triángulo tiene lados $a=5$ cm, $b=6$ cm, $c=8$ cm. Calcula el ángulo $\hat{C}$ (el opuesto al lado mayor).
+3. Calcula el lado $a$ de un triángulo con $b=12$ cm, $c=9$ cm, $\hat{A}=110^{\circ}$.
+4. Explica en qué situación (qué datos conoces) debes usar el teorema del coseno en vez del teorema del seno.
+5. En un triángulo, $\hat{A}=50^{\circ}$, $\hat{B}=100^{\circ}$, $c=10$ cm. Calcula el lado $b$.
+6. **Verdadero o falso, justificando:** «El teorema del coseno solo se puede aplicar a triángulos rectángulos».
+7. Un triángulo tiene lados $a=7$ cm, $b=9$ cm, $c=5$ cm. Calcula su ángulo mayor (el opuesto al lado mayor, $b$).
+8. Desde dos puntos $A$ y $B$ de una orilla, separados $60$ m, se observa un árbol $C$ en la otra orilla, con ángulo en $A$ de $50^{\circ}$ y en $B$ de $70^{\circ}$. Calcula la distancia $AC$.
+9. **Encuentra el error.** Un alumno intenta resolver un triángulo con $a=3$, $b=4$, $c=9$, calcula $\cos\hat{A}=\dfrac{b^2+c^2-a^2}{2bc}$ y obtiene un valor mayor que $1$. No sabe qué significa. ¿Qué está pasando?
+10. Explica con tus palabras por qué el teorema del coseno es una generalización del teorema de Pitágoras.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\hat{C}=180^{\circ}-45^{\circ}-65^{\circ}=70^{\circ}$. $b=\dfrac{a\sin\hat{B}}{\sin\hat{A}}=\dfrac{8\cdot\sin65^{\circ}}{\sin45^{\circ}}\approx\dfrac{8\cdot0{,}9063}{0{,}7071}\approx10{,}25$ cm. $c=\dfrac{a\sin\hat{C}}{\sin\hat{A}}=\dfrac{8\cdot\sin70^{\circ}}{\sin45^{\circ}}\approx\dfrac{8\cdot0{,}9397}{0{,}7071}\approx10{,}63$ cm.
+
+2. $\cos\hat{C}=\dfrac{a^2+b^2-c^2}{2ab}=\dfrac{25+36-64}{2\cdot5\cdot6}=\dfrac{-3}{60}=-0{,}05 \Rightarrow \hat{C}=\arccos(-0{,}05)\approx92{,}9^{\circ}$.
+
+3. $a^2=12^2+9^2-2\cdot12\cdot9\cdot\cos110^{\circ}=144+81-216\cdot(-0{,}342)=225+73{,}9=298{,}9 \Rightarrow a\approx17{,}29$ cm.
+
+4. Se usa el teorema del coseno cuando se conocen los tres lados del triángulo, o dos lados y el ángulo que forman (el ángulo comprendido entre ellos); en esos casos el teorema del seno no se puede aplicar directamente porque no relaciona ningún lado con un ángulo opuesto conocido.
+
+5. $\hat{C}=180^{\circ}-50^{\circ}-100^{\circ}=30^{\circ}$. $b=\dfrac{c\sin\hat{B}}{\sin\hat{C}}=\dfrac{10\cdot\sin100^{\circ}}{\sin30^{\circ}}\approx\dfrac{10\cdot0{,}9848}{0{,}5}\approx19{,}70$ cm.
+
+6. **Falso.** El teorema del coseno es válido para cualquier triángulo (acutángulo, rectángulo u obtusángulo); en el caso particular de un triángulo rectángulo, se reduce al teorema de Pitágoras.
+
+7. $\cos\hat{B}=\dfrac{a^2+c^2-b^2}{2ac}=\dfrac{49+25-81}{2\cdot7\cdot5}=\dfrac{-7}{70}=-0{,}1 \Rightarrow \hat{B}=\arccos(-0{,}1)\approx95{,}7^{\circ}$.
+
+8. $\hat{C}=180^{\circ}-50^{\circ}-70^{\circ}=60^{\circ}$. $AC=\dfrac{AB\cdot\sin\hat{B}}{\sin\hat{C}}=\dfrac{60\cdot\sin70^{\circ}}{\sin60^{\circ}}\approx\dfrac{60\cdot0{,}9397}{0{,}8660}\approx65{,}1$ m.
+
+9. Los lados $a=3$, $b=4$, $c=9$ no pueden formar un triángulo, porque no cumplen la desigualdad triangular: la suma de los dos lados más cortos ($3+4=7$) es menor que el lado más largo ($9$). Como el coseno de un ángulo siempre está entre $-1$ y $1$, obtener un valor mayor que $1$ es la señal de que los datos de partida no corresponden a ningún triángulo real.
+
+10. El teorema del coseno, $a^2=b^2+c^2-2bc\cos\hat{A}$, incluye un término de corrección, $-2bc\cos\hat{A}$, que depende del ángulo $\hat{A}$. Cuando $\hat{A}=90^{\circ}$, $\cos\hat{A}=0$ y ese término desaparece, quedando $a^2=b^2+c^2$, que es exactamente el teorema de Pitágoras. Para cualquier otro ángulo, el término de corrección ajusta la relación entre los lados según cuánto se aleje el triángulo de ser rectángulo.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver un triángulo con el teorema del seno | | | |
+| Resolver un triángulo con el teorema del coseno | | | |
+| Elegir el teorema adecuado en un problema | | | |
+:::
+
+## Para ampliar
+
+- **Teorema del seno y del coseno — Proyecto Descartes (RED Descartes)** — Escenas interactivas para manipular triángulos y comprobar ambos teoremas. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra: Resolución de triángulos** — Applets para resolver triángulos con distintos datos conocidos y comparar el resultado. <https://www.geogebra.org/m/resolucion-triangulos>

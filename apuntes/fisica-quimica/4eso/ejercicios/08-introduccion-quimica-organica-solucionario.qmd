@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Introducción a la química orgánica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/08-introduccion-quimica-organica-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El carbono: un elemento con superpoderes
+
+1. El carbono cuenta con cuatro electrones en su última capa, así que necesita cuatro más para llegar a los ocho del octeto estable; comparte cuatro pares de electrones con otros átomos para conseguirlo, sin cederlos ni ganarlos del todo.
+
+2. La fórmula molecular solo cuenta cuántos átomos de cada elemento hay en total, sin decir cómo están unidos entre sí. La semidesarrollada agrupa cada carbono con los hidrógenos que lleva pegados y muestra el orden de la cadena, así que da mucha más información sobre la estructura real de la molécula.
+
+3. Aunque el nitrógeno tenga electrones de sobra, sus enlaces N–N son mucho menos estables que los enlaces C–C: el nitrógeno tiene pares de electrones sin compartir que se repelen entre átomos vecinos, lo que debilita la cadena y le impide crecer más allá de unos pocos átomos, muy lejos de las cadenas de miles de carbonos que forma el carbono.
+
+4. Respuesta abierta; por ejemplo, una cuchara de metal está hecha de átomos metálicos unidos por enlace metálico, sin ninguna cadena de carbono detrás: su comportamiento (dureza, conductividad, brillo) viene del mar de electrones compartido entre los átomos metálicos, algo completamente distinto de la estructura de cadenas y grupos funcionales que explica el comportamiento de un plástico.
+
+## Soluciones — 2. Los hidrocarburos saturados: alcanos
+
+5. Con la fórmula general $\text{C}_n\text{H}_{2n+2}$: para $n=8$, $\text{C}_8\text{H}_{18}$ (octano); para $n=9$, $\text{C}_9\text{H}_{20}$ (nonano).
+
+6. Nueve carbonos en cadena simple, sin ramificaciones: **nonano**.
+
+7. Usando la notación abreviada con paréntesis para los seis carbonos interiores: $\text{CH}_3\text{-(CH}_2)_6\text{-CH}_3$.
+
+8. La cadena principal más larga tiene cinco carbonos (pentano), con un grupo metilo colgando del carbono central. Como la cadena es simétrica, da igual desde qué extremo se cuente: el metilo siempre queda en la posición 3. Nombre: **3-metilpentano**.
+
+9. $$\text{C}_3\text{H}_8 + 5\ \text{O}_2 \ \longrightarrow \ 3\ \text{CO}_2 + 4\ \text{H}_2\text{O}$$
+
+## Soluciones — 3. Los hidrocarburos insaturados: alquenos y alquinos
+
+10. Con la fórmula general de un alqueno, $\text{C}_n\text{H}_{2n}$, para $n=3$: $\text{C}_3\text{H}_6$.
+
+11. Con la fórmula general de un alquino, $\text{C}_n\text{H}_{2n-2}$, para $n=2$: $\text{C}_2\text{H}_2$.
+
+12. Seis carbonos con un doble enlace. Contando desde la izquierda, el doble enlace empieza en el carbono 2; contando desde la derecha, empezaría en el 4. Como se elige el número más bajo: **hex-2-eno**.
+
+13. Cinco carbonos con el triple enlace empezando en el extremo:
+
+$$\text{HC}{\equiv}\text{C-CH}_2\text{-CH}_2\text{-CH}_3$$
+
+14. $$\text{CH}_3\text{-CH}_2\text{-CH=CH-CH}_2\text{-CH}_3$$
+
+Al tener tres carbonos exactamente a cada lado del doble enlace, la cadena es simétrica respecto a ese enlace: contar desde la izquierda o desde la derecha da siempre la posición 3, así que no hay ambigüedad posible en el localizador.
+
+## Soluciones — 4. Los grupos funcionales: cuando entran otros elementos
+
+15. El grupo **hidroxilo, -OH**, propio de un alcohol (butan-1-ol).
+
+16. El grupo **carboxilo, -COOH**, propio de un ácido carboxílico (ácido butanoico).
+
+17. Es una **amina**, por el grupo -NH₂. Se diferencia de un hidrocarburo puro en que incorpora nitrógeno, un elemento distinto del carbono y el hidrógeno, que le da un comportamiento químico propio (más parecido al del amoniaco) que un hidrocarburo no tiene.
+
+18. El grupo carbonilo está unido a dos carbonos de la cadena (uno a cada lado), no a uno solo como en un extremo: se trata de una **cetona** (en este caso, la propanona o acetona).
+
+19. El ácido butanoico lleva el grupo -COOH y el butan-1-ol lleva el grupo -OH: son grupos funcionales distintos, con distinta reactividad (uno es ácido, el otro no), así que aunque el número de carbonos sea parecido, pertenecen a familias distintas —ácido carboxílico frente a alcohol— y tienen propiedades muy diferentes.
+
+## Soluciones — 5. Compuestos orgánicos de interés industrial y biológico
+
+20. Respuesta abierta; por ejemplo, el butano (hidrocarburo, alcano, de las bombonas domésticas) y el etanol (alcohol, usado como biocombustible).
+
+21. El grupo -OH del metanol lo hace muy soluble y capaz de mezclarse con muchas otras sustancias, lo que explica su utilidad como disolvente y como aditivo de combustibles; pero ese mismo grupo funcional hace que el cuerpo lo transforme, al metabolizarlo, en sustancias muy dañinas para el organismo, de ahí su toxicidad si se ingiere.
+
+22. El ácido cítrico, igual que el ácido acético, lleva grupos -COOH (el carboxilo) en su molécula: ese grupo funcional compartido es lo que da a ambos su carácter ácido y los sitúa en la misma familia, la de los ácidos carboxílicos, aunque el resto de su cadena carbonada sea distinto.
+
+23. Las grasas y los aceites tienen varios grupos funcionales que el organismo reconoce y puede romper mediante reacciones químicas específicas, liberando energía de forma controlada. El butano, al ser solo carbono e hidrógeno sin ningún grupo funcional, no ofrece a las enzimas del cuerpo ningún punto de ataque químico: por eso el organismo no puede aprovecharlo ni almacenarlo como reserva energética, a diferencia de lo que ocurre con las grasas.
+
+## Reto final
+
+24. Contando los siete carbonos, la raíz es **hept-**. El doble enlace, contando desde la izquierda, empieza en el carbono 3; contando desde la derecha, empezaría en el 4. Se elige el número más bajo: **hept-3-eno**.
+
+25. Considerando solo el enlace doble, la cadena tiene tres carbonos con el doble enlace en el único lugar posible: es un **propeno**, que no necesita localizador porque con tres carbonos no hay otra posición posible para el doble enlace. Aparte de eso, la molécula lleva un grupo **hidroxilo, -OH**, en el otro extremo de la cadena: es un **alcohol**.

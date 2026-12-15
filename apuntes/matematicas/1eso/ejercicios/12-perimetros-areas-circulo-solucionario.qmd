@@ -1,0 +1,118 @@
+---
+title: "Solucionario — Perímetros, áreas y el círculo"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/12-perimetros-areas-circulo-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Perímetro
+
+1. $4 \cdot 11 = 44$ cm.
+
+2. $2 \cdot 15 + 2 \cdot 7 = 44$ m de valla.
+
+3. $8 \cdot 4 = 32$ cm.
+
+4. Llamando $x$ a la altura: $2 \cdot 13 + 2x = 40 \Rightarrow 26 + 2x = 40
+   \Rightarrow 2x = 14 \Rightarrow x = 7$ cm.
+
+## Soluciones — 2. Área: qué significa
+
+5. $9 \cdot 6 = 54$ cuadraditos de 1 cm de lado.
+
+6. $8 \cdot 8 = 64$ cm².
+
+7. $54 : 9 = 6$ m.
+
+8. Por ejemplo, uno de $4 \times 6$ (perímetro $2\cdot4+2\cdot6=20$ cm) y
+   otro de $2 \times 12$ (perímetro $2\cdot2+2\cdot12=28$ cm). Los dos
+   ocupan 24 cm², pero necesitan cantidades distintas de contorno: cuanto
+   más alargado es el rectángulo, mayor es su perímetro para la misma
+   superficie.
+
+## Soluciones — 3. De dónde salen las demás fórmulas
+
+9. $\dfrac{12 \cdot 5}{2} = 30$ cm².
+
+10. $\dfrac{14 \cdot 10}{2} = 70$ cm².
+
+11. $\dfrac{(11+7) \cdot 8}{2} = \dfrac{144}{2} = 72$ cm².
+
+12. $\dfrac{30 \cdot 2}{10} = 6$ cm.
+
+13. Suma de los lados: $6 \cdot 5 = 30$ cm. Superficie:
+    $\dfrac{30 \cdot 4{,}3}{2} = \dfrac{129}{2} = 64{,}5$ cm².
+
+## Soluciones — 4. El número π
+
+14. Respuesta abierta: el cociente entre el contorno y el diámetro de
+    cualquier objeto redondo real medido con cuidado se acerca a 3,14.
+
+15. Porque toda medida con una cinta o una regla tiene un margen de error
+    (la vista, el grosor de la cinta, dónde exactamente se pone el cero),
+    y ese pequeño error se traslada al resultado de la división. Además,
+    π tiene infinitas cifras decimales que nunca se repiten, así que
+    ningún número con una cantidad finita de decimales puede coincidir con
+    su valor exacto, por muy precisa que sea la medición.
+
+## Soluciones — 5. Circunferencia y círculo
+
+16. $2 \cdot 3{,}14 \cdot 9 = 56{,}52$ cm.
+
+17. $3{,}14 \cdot 7^2 = 3{,}14 \cdot 49 = 153{,}86$ cm².
+
+18. Con diámetro 16 cm, el radio es 8 cm: contorno
+    $2 \cdot 3{,}14 \cdot 8 = 50{,}24$ cm, y superficie
+    $3{,}14 \cdot 8^2 = 200{,}96$ cm².
+
+19. $3{,}14 \cdot 9^2 \cdot \dfrac{120}{360} = 254{,}34 \cdot \dfrac{1}{3} =
+    84{,}78$ cm².
+
+20. El radio de la plataforma es 2 m, así que cada vuelta recorre
+    $2 \cdot 3{,}14 \cdot 2 = 12{,}56$ m. En 50 vueltas:
+    $12{,}56 \cdot 50 = 628$ m.
+
+## Soluciones — 6. Figuras compuestas
+
+21. Superficie del cuadrado: $8 \cdot 8 = 64$ cm². Superficie del
+    triángulo: $\dfrac{8 \cdot 5}{2} = 20$ cm². En total:
+    $64 + 20 = 84$ cm².
+
+22. $12 \cdot 12 - 3{,}14 \cdot 3^2 = 144 - 28{,}26 = 115{,}74$ cm².
+
+23. $3{,}14 \cdot 9^2 - 3{,}14 \cdot 6^2 = 254{,}34 - 113{,}04 = 141{,}3$
+    cm².
+
+24. El radio del remate semicircular es la mitad del ancho, 45 cm. Área
+    del rectángulo: $90 \cdot 200 = 18\,000$ cm². Área del semicírculo:
+    $\dfrac{3{,}14 \cdot 45^2}{2} = \dfrac{6\,358{,}5}{2} = 3\,179{,}25$
+    cm². Área total: $18\,000 + 3\,179{,}25 = 21\,179{,}25$ cm². Para el
+    contorno se suman los dos lados largos y el lado corto de abajo
+    ($200+200+90=490$ cm) más el arco semicircular
+    ($3{,}14 \cdot 45 = 141{,}3$ cm), sin contar el lado recto de arriba
+    porque ha sido sustituido por el arco: $490 + 141{,}3 = 631{,}3$ cm.
+
+## Reto final
+
+25. Cada lado del rombo mide $52 : 4 = 13$ cm. Las diagonales se cortan
+    perpendicularmente por la mitad, así que cada lado es la hipotenusa de
+    un triángulo rectángulo cuyos catetos son las dos semidiagonales: una
+    semidiagonal es $24 : 2 = 12$ cm, y buscamos la otra, $x$, tal que
+    $12^2 + x^2 = 13^2 \Rightarrow 144 + x^2 = 169 \Rightarrow x^2 = 25
+    \Rightarrow x = 5$ cm. La diagonal completa mide $2 \cdot 5 = 10$ cm.
+    La superficie del rombo es $\dfrac{24 \cdot 10}{2} = 120$ cm².
+
+26. Superficie del rectángulo: $12 \cdot 4 = 48$ cm². Superficie del
+    semicírculo: $\dfrac{3{,}14 \cdot 6^2}{2} = \dfrac{113{,}04}{2} =
+    56{,}52$ cm². Superficie total: $48 + 56{,}52 = 104{,}52$ cm².
+
+27. Área con radio 10: $3{,}14 \cdot 10^2 = 314$ cm². Área con radio 5:
+    $3{,}14 \cdot 5^2 = 78{,}5$ cm². El cociente es $314 : 78{,}5 = 4$: el
+    área es **cuatro veces mayor**, no el doble. Esto ocurre porque el
+    radio está elevado al cuadrado en la fórmula, así que al duplicar el
+    radio el factor que multiplica a π se multiplica por $2^2 = 4$, no
+    por 2.

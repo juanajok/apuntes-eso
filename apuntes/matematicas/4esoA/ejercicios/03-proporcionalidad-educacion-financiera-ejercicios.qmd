@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Proporcionalidad y educación financiera: tasas y números índice"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/03-proporcionalidad-educacion-financiera.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/03-proporcionalidad-educacion-financiera-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+  - codigo: "6.3"
+    texto: "Valorar la aportación de las matemáticas al progreso de la humanidad y su contribución en la superación de los retos que demanda la sociedad actual."
+  - codigo: "2.2"
+    texto: "Seleccionar las soluciones óptimas de un problema valorando tanto la corrección matemática como sus implicaciones desde diferentes perspectivas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`03-proporcionalidad-educacion-financiera-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. Tasas
+
+1. ● En una población de 150 000 habitantes se registraron 900 nacimientos a lo largo de un año; obtén, por cada mil habitantes, su tasa de natalidad.
+2. ● De una población activa de 4 000 000 de personas, 320 000 están desempleadas; obtén la tasa de paro correspondiente.
+3. ● Expresa una tasa del 2,4 % en tanto por mil.
+4. ●● Un país con una población activa de 9 000 000 de personas presenta una tasa de paro del 12 %; obtén cuántas personas están desempleadas.
+5. ●● Una zona de 250 000 habitantes presenta una tasa de mortalidad de 6‰; obtén el número de fallecimientos registrados ese año.
+6. ●●● Dos ciudades tienen tasas de criminalidad de 8‰ y del 3 % respectivamente. Exprésalas con la misma base y determina cuál de las dos es, en realidad, mayor.
+7. ●●● Compara una tasa de abandono escolar del 9‰ en una comunidad con una del 4 % en otra, expresándolas con la misma base, y decide cuál de las dos registra un abandono mayor.
+
+## 2. TIN y TAE
+
+1. ● Aplicando $C_f=C(1+r\cdot n)$, obtén el capital final de un depósito de 8 000 € colocado al 2 % de interés nominal anual (TIN) durante 5 años.
+2. ● Con esa misma fórmula, obtén cuánto habría que devolver por un préstamo de 3 000 € al 5 % TIN, amortizado en 3 años.
+3. ●● Al colocar un capital de 5 000 € al 8 % anual (TIN), con capitalización semestral en vez de anual, obtén el montante que se alcanza al cabo de un año, junto con el TAE equivalente.
+4. ●● Un capital de 6 000 € rinde un 12 % anual (TIN), pero se capitaliza trimestralmente (cuatro veces al año); obtén el montante que se alcanza al cabo de un año.
+5. ●● Con un TIN del 3 % capitalizado mensualmente (doce veces al año), obtén el montante que alcanzaría un depósito de 10 000 € al cabo de un año.
+6. ●●● Se comparan dos ofertas: la Oferta A da un 5 % TIN con capitalización semestral; la Oferta B da un 5,1 % TIN sin ninguna capitalización adicional (una sola vez al año). Obtén el TAE de la Oferta A y decide cuál de las dos ofertas conviene más a quien va a depositar el dinero.
+7. ●●● Sin repetir la explicación del apunte, argumenta con tus propias palabras por qué, manteniendo el mismo TIN, cuantas más veces se capitalice el interés a lo largo del año, mayor será la diferencia entre el TAE resultante y ese TIN.
+
+## 3. Números índice y el IPC
+
+1. ● Un producto que costaba 40 € pasa a costar 46 €; a partir de esos dos precios, obtén el número índice correspondiente y la variación porcentual que representa.
+2. ● Si un índice bursátil evoluciona de 8 200 a 8 405 puntos, obtén qué variación porcentual representa ese cambio.
+3. ●● Entre dos meses consecutivos, el IPC sube primero un 0,5 % y después un 0,2 %; obtén la variación acumulada de ese periodo de dos meses.
+4. ●● Suponiendo que un producto que hoy vale 350 € suba de precio al mismo ritmo que un IPC anual acumulado del 2,8 %, obtén su precio dentro de un año.
+5. ●● Un índice de producción industrial pasa de 100 a 97 puntos; obtén la variación porcentual que representa ese descenso.
+6. ●●● Un índice bursátil sube un 3 % un mes y baja un 1 % al mes siguiente (recuerda que bajar un 1 % equivale a multiplicar por 0,99); obtén la variación acumulada de esos dos meses.
+7. ●●● A lo largo de un año, el IPC sube un 2 % en el primer semestre y baja un 0,5 % en el segundo (sobre el índice ya acumulado); obtén la variación acumulada de todo el año.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: en un banco, la tasa de reclamaciones es del 5‰. Ese mismo banco ofrece un depósito de 4 000 € al 6 % TIN con capitalización semestral. Expresa la tasa de reclamaciones en tanto por ciento, y calcula por separado el montante del depósito tras un año junto con su TAE equivalente.
+2. ●●● Une lo aprendido en los apartados 2 y 3: un depósito de 2 000 € al 5 % TIN con capitalización semestral genera un montante al cabo de un año. Calcula ese montante y exprésalo como número índice respecto al capital inicial (es decir, cuántas veces mayor es el montante final que el capital de partida).
+3. ●●● Une lo aprendido en los apartados 1 y 3: la variación de precio de un producto en un mes ha sido del 4‰ (una unidad poco habitual para expresar variaciones de precio, pero utilízala igualmente). Exprésala como número índice de ese mes y como variación porcentual.
+4. ●●● Une lo aprendido en los tres apartados: un banco ofrece un depósito de 6 000 € al 5 % TIN con capitalización semestral, reservado a clientes cuya tasa de impagos sea inferior al 3‰. Calcula el montante del depósito tras un año, su TAE equivalente, y exprésalo también como número índice respecto al capital inicial.

@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Ecuaciones con fracciones algebraicas y exponenciales"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoA/07-ecuaciones-fracciones-algebraicas-exponenciales.qmd"
+solucionario: "apuntes/matematicas/4esoA/ejercicios/07-ecuaciones-fracciones-algebraicas-exponenciales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema activando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+ecuaciones de este cuaderno son distintas de las que aparecen resueltas en
+el apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`07-ecuaciones-fracciones-algebraicas-exponenciales-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Ecuaciones racionales
+
+1. ● Resuelve $\dfrac{x}{5}+3=\dfrac{4x}{5}$.
+2. ● Resuelve $\dfrac{4}{x}=\dfrac{2}{5}$.
+3. ●● Resuelve $\dfrac{5}{x}-\dfrac{1}{3}=\dfrac{2}{x}$.
+4. ●●● La ecuación $\dfrac{x+4}{3}=\dfrac{x+2}{x}$ se convierte, tras multiplicar en cruz y reorganizar los términos, en una ecuación de segundo grado; encuéntrala y resuélvela.
+5. ● Resuelve $\dfrac{3}{x}+\dfrac{1}{4}=\dfrac{1}{x}$.
+6. ●● Resuelve $\dfrac{2}{x}+\dfrac{1}{5}=\dfrac{3}{x}$.
+7. ●●● Igual que en el ejercicio 4, la ecuación $\dfrac{x}{4}=\dfrac{x+3}{x}$ esconde una ecuación de segundo grado; despéjala y resuélvela.
+
+## 2. La solución extraña
+
+1. ● Resuelve $\dfrac{3}{x-4}=\dfrac{6}{x-4}-1$; después, verifica que el valor obtenido no anula ningún denominador.
+2. ● Resuelve $\dfrac{x+5}{x-2}=\dfrac{7}{x-2}$; después, verifica que el valor obtenido no anula ningún denominador.
+3. ●● Resuelve $\dfrac{4x}{x+3}=\dfrac{4}{x+3}+3$ y decide, comprobándolo en la ecuación original, si el resultado es una solución válida.
+4. ●●● Multiplica en cruz la ecuación $\dfrac{x+2}{x-1}=\dfrac{x+5}{x+2}$ y averigua si tiene alguna solución.
+5. ● Resuelve $\dfrac{5}{x-1}=\dfrac{10}{x-1}-1$ y decide, comprobándolo en la ecuación original, si el resultado es una solución válida.
+6. ●● En la ecuación $\dfrac{x}{x-5}-1=\dfrac{5}{x-5}$, simplifica el primer miembro y describe qué ocurre con el conjunto de soluciones.
+7. ●●● Comparando los ejercicios 2, 4 y 6 de este apartado, explica con tus propias palabras la diferencia entre una ecuación racional con una solución extraña, una sin ninguna solución, y una con infinitas soluciones.
+
+## 3. Ecuaciones exponenciales
+
+1. ● Resuelve $2^x=64$.
+2. ● Resuelve $3^{x-1}=81$.
+3. ●● Resuelve $5^{3x}=\dfrac{1}{25}$.
+4. ●●● La ecuación $8^{x+2}=32^x$ se resuelve pasando ambos miembros a base 2; hazlo y despeja $x$.
+5. ● Resuelve $2^{x-3}=32$.
+6. ●● Resuelve $3^{4x}=\dfrac{1}{3}$.
+7. ●●● Lleva ambos miembros de $4^{x+1}=8^{x-1}$ a la misma base y despeja $x$.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 3: resuelve la ecuación racional $\dfrac{4}{x}+1=\dfrac{6}{x}$, y comprueba que el valor de $x$ obtenido cumple también $5^x=25$.
+2. ●●● Une lo aprendido en los apartados 2 y 3: intenta resolver $\dfrac{x}{x-4}=\dfrac{4}{x-4}+2$; si la solución resulta extraña, explica por qué no tendría sentido usarla después como exponente de una ecuación exponencial.
+3. ●●● Une lo aprendido en los apartados 1 y 2: sin resolver ninguna ecuación nueva, explica qué comprobación adicional hay que hacer al final de un ejercicio del apartado 2 que no hace falta hacer al final de uno del apartado 1.
+4. ●●● Une lo aprendido en los tres apartados: resuelve la ecuación racional $\dfrac{6}{x}-1=\dfrac{1}{x}$ y, tomando el valor de $x$ que obtengas como exponente, calcula $2^x$.

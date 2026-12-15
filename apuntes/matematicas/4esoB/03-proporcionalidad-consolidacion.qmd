@@ -1,0 +1,355 @@
+---
+title: "Proporcionalidad: consolidación"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 3
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Situaciones de proporcionalidad directa e inversa en diferentes
+  contextos: desarrollo y análisis de métodos para la resolución de
+  problemas. Consolidación de estrategias y métodos de resolución de
+  problemas relacionados con aumentos y disminuciones porcentuales,
+  intereses y tasas en contextos financieros, valorando críticamente los
+  resultados obtenidos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "2.2"
+    texto: "Justificar las soluciones óptimas de un problema desde diferentes perspectivas."
+    donde: "Apartado 1: al mezclar dos componentes de distinto precio, justificar la proporción elegida exige valorar tanto el coste como la cantidad final deseada."
+  - codigo: "6.3"
+    texto: "Valorar la aportación de las matemáticas al progreso de la humanidad y su contribución a la superación de los retos que demanda la sociedad actual."
+    donde: "Apartado 2: la ley y los quilates de una aleación son una aplicación de la proporcionalidad a un oficio real, la joyería y la metalurgia."
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+    donde: "Apartado 3: decidir si una situación es de proporcionalidad directa o inversa antes de resolverla es seleccionar la estrategia adecuada al problema."
+  - codigo: "2.2"
+    texto: "Justificar las soluciones óptimas de un problema desde diferentes perspectivas."
+    donde: "Apartado 4: comparar dos préstamos o dos descuentos sucesivos y justificar cuál es realmente mejor, sin fiarse del porcentaje que suena más grande."
+objetivos:
+  - "Calcular el precio o la concentración de una mezcla de dos componentes mediante la media ponderada, y plantear el sistema para hallar las cantidades que dan una mezcla objetivo"
+  - "Calcular la ley y los quilates de una aleación, aplicando la proporción entre metal puro y peso total"
+  - "Decidir si una situación de proporcionalidad es directa o inversa antes de resolverla, seleccionando la estrategia adecuada"
+  - "Comparar críticamente ofertas financieras (descuentos sucesivos, intereses) y valorar cuál es realmente más ventajosa"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/06_proporciones_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de la proporcionalidad en 4º ESO B. Se comprobó que la proporcionalidad simple y compuesta, los porcentajes encadenados, las escalas, los repartos proporcionales y el interés simple/compuesto ya se cubrieron en profundidad en 2º y 3º de ESO, por lo que este apunte se centra en el contenido genuinamente nuevo de esta fuente: las mezclas (apartado 3.3, sin la parte de aleaciones) y las aleaciones con ley y quilates (apartado 3.3). El apartado 3 (elegir entre proporcionalidad directa e inversa) es una consolidación de elaboración propia, sin fuente específica, pensada para practicar la decisión previa a resolver, que es el foco de este tema según la tabla de reparto («consolidación»). Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: decreto65-2022
+    documento: "BOCM-20220726-2.PDF, anexo II, Matemáticas B, 4º ESO, bloque A.6"
+    autoria: "Comunidad de Madrid (texto legal)"
+    uso: "el apartado 4 (educación financiera) cubre el bloque A.6 del Decreto 65/2022 («consolidación» de porcentajes, intereses y tasas en contextos financieros, valorando críticamente los resultados), que no tenía tema asignado en ningún tema de 4º ESO B. Como los cálculos de interés simple/compuesto ya se cubrieron en 2º y 3º de ESO (ver nota de la fuente Marea Verde arriba), este apartado no repite esas fórmulas: se centra en la parte propiamente «de 4º» y explícitamente pedida por el decreto, «valorar críticamente los resultados», con descuentos sucesivos y comparación de ofertas. No procede de Marea Verde ni de ninguna otra fuente didáctica externa; contenido, ejemplos y actividades de elaboración propia."
+trazabilidad:
+  - objetivo: "Calcular el precio o la concentración de una mezcla de dos componentes mediante la media ponderada, y plantear el sistema para hallar las cantidades que dan una mezcla objetivo"
+    actividades: "Apartado 1 (Mezclas), ejemplo resuelto y ejercicios"
+    criterio: "2.2"
+  - objetivo: "Calcular la ley y los quilates de una aleación, aplicando la proporción entre metal puro y peso total"
+    actividades: "Apartado 2 (Aleaciones: ley y quilates), ejemplo resuelto y ejercicios"
+    criterio: "6.3"
+  - objetivo: "Decidir si una situación de proporcionalidad es directa o inversa antes de resolverla, seleccionando la estrategia adecuada"
+    actividades: "Apartado 3 (Directa o inversa: decide antes de resolver), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Comparar críticamente ofertas financieras (descuentos sucesivos, intereses) y valorar cuál es realmente más ventajosa"
+    actividades: "Apartado 4 (Educación financiera: comparar antes de decidir), ejemplo resuelto y ejercicios"
+    criterio: "2.2"
+dua:
+  representacion: "Cada apartado parte de un contexto reconocible (comprar café, valorar una joya, llenar un depósito), con la fórmula siempre acompañada de su significado en palabras."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 2 conecta las matemáticas con un oficio artesanal (la joyería), mostrando que la proporcionalidad no es solo un ejercicio escolar sino una herramienta usada fuera del aula desde hace siglos."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Proporcionalidad directa e inversa, proporcionalidad compuesta, repartos proporcionales (temas 3, 2º y 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** el precio o la concentración de una mezcla.
+2. **Calcular** la ley y los quilates de una aleación.
+3. **Decidir** si una situación es de proporcionalidad directa o inversa.
+4. **Comparar** ofertas financieras y valorar cuál es realmente más ventajosa.
+
+## ¿Qué necesitas recordar?
+
+1. Si $x$ e $y$ son directamente proporcionales e $y=12$ cuando $x=4$, ¿cuánto vale $y$ cuando $x=10$?
+2. Si $x$ e $y$ son inversamente proporcionales y $x\cdot y=24$, ¿cuánto vale $y$ cuando $x=6$?
+3. Calcula el $15\%$ de $80$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $\dfrac{y}{x}=\dfrac{12}{4}=3$, así que $y=3\cdot10=30$.
+2. $y=\dfrac{24}{6}=4$.
+3. $80\cdot0{,}15=12$.
+
+Este tema aplica esas ideas ya conocidas a dos contextos nuevos —mezclas
+y aleaciones— y practica decidir cuál de las dos proporcionalidades
+corresponde a cada problema.
+:::
+
+## La misma herramienta, contextos nuevos
+
+Ya sabes resolver problemas de proporcionalidad directa e inversa, y
+repartos proporcionales. Este tema no añade fórmulas nuevas: aplica lo
+que ya sabes a dos contextos que quizá no habías visto —mezclar
+productos de distinto precio, y valorar aleaciones de metales
+preciosos— y practica el paso que más se suele olvidar: decidir **antes**
+de resolver si la relación es directa o inversa.
+
+## 1. Mezclas
+
+::: {.callout-note title="Vocabulario"}
+Al mezclar dos cantidades $c_1$ y $c_2$ de un producto con valores (precio,
+concentración...) $v_1$ y $v_2$, el valor de la mezcla es la **media
+ponderada**:
+
+$$v_{\text{mezcla}} = \frac{c_1v_1+c_2v_2}{c_1+c_2}$$
+:::
+
+### Ejemplo resuelto
+
+*Se mezclan 3 kg de café de 8 €/kg con 2 kg de café de 13 €/kg. Calcula
+el precio de la mezcla.*
+
+$$v_{\text{mezcla}} = \frac{3\cdot8+2\cdot13}{3+2} = \frac{24+26}{5} = \frac{50}{5} = 10 \text{ €/kg}$$
+
+*Ahora al revés: se quieren mezclar café de 7 €/kg y café de 12 €/kg para
+obtener 10 kg de mezcla a 9 €/kg. ¿Cuántos kg de cada tipo hay que
+mezclar?*
+
+Llamo $x$ a los kg de café de 7 €/kg, e $y$ a los de 12 €/kg. Planteo el
+sistema:
+
+$$x+y=10 \qquad\qquad 7x+12y=90$$
+
+De la primera ecuación, $y=10-x$. Sustituyo en la segunda:
+
+$$7x+12(10-x)=90 \Rightarrow 7x+120-12x=90 \Rightarrow -5x=-30 \Rightarrow x=6$$
+
+Con $x=6$, $y=10-6=4$. Compruebo: $6\cdot7+4\cdot12=42+48=90$. ✓
+
+::: {.callout-tip title="Recuerda"}
+El precio de cualquier mezcla siempre está **entre** el precio más barato
+y el más caro de sus ingredientes: nunca puede ser menor que el más
+barato ni mayor que el más caro.
+:::
+
+### Ejercicios
+
+1. ● Se mezclan 4 kg de café de 6 €/kg con 6 kg de café de 11 €/kg. Calcula el precio de la mezcla.
+2. ● Se mezclan 2 L de zumo puro (100% de concentración) con 3 L de agua (0%). Calcula la concentración de la mezcla.
+3. ●● Se quieren mezclar arroz de 2 €/kg y arroz de 4 €/kg para obtener 12 kg de mezcla a 3 €/kg. ¿Cuántos kg de cada tipo hay que mezclar?
+4. ●●● Explica, usando la fórmula de la media ponderada, por qué el precio de una mezcla nunca puede ser menor que el precio del ingrediente más barato.
+
+### Ejemplo a medias
+
+*Se mezclan 5 kg de arroz de 2 €/kg con 3 kg de arroz de 4 €/kg. Calcula
+el precio de la mezcla.*
+
+$$v_{\text{mezcla}} = \frac{5\cdot2+3\cdot4}{5+3} = \frac{10+\underline{\phantom{12}}}{\underline{\phantom{8}}} = \underline{\phantom{2{,}75}} \text{ €/kg}$$
+
+## 2. Aleaciones: ley y quilates
+
+::: {.callout-note title="Vocabulario"}
+La **ley** de una aleación es la proporción entre el peso del metal puro
+y el peso total: $\text{Ley}=\dfrac{\text{peso metal puro}}{\text{peso total}}$.
+Un **quilate** es $\dfrac{1}{24}$ del peso total; una joya de $24$
+quilates es de oro puro.
+:::
+
+### Ejemplo resuelto
+
+*Una joya de plata pesa 60 g y contiene 42 g de plata pura. Calcula su
+ley. Después, calcula cuántos gramos de oro puro contiene una joya de
+oro de 18 quilates que pesa 40 g.*
+
+$$\text{Ley} = \frac{42}{60} = 0{,}7$$
+
+Como cada quilate es $\frac{1}{24}$ del peso total, 18 quilates son
+$\frac{18}{24}$ del peso:
+
+$$\text{Peso de oro puro} = 40\cdot\frac{18}{24} = 30 \text{ g}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir la ley (un número entre 0 y 1, o un porcentaje) con los
+quilates (un número entero entre 0 y 24). Se relacionan así:
+$\text{quilates}=\text{Ley}\times24$.
+:::
+
+### Ejercicios
+
+1. ● Una joya de plata pesa 80 g y contiene 68 g de plata pura. Calcula su ley.
+2. ● Una joya de oro de 20 quilates pesa 30 g. Calcula cuántos gramos de oro puro contiene.
+3. ●● Una joya pesa 50 g y tiene ley $0{,}75$. Calcula cuántos gramos de metal puro contiene.
+4. ●●● Una joya de oro pesa 45 g y contiene $33{,}75$ g de oro puro. Calcula su ley y sus quilates (quilates $=$ ley $\times$ 24).
+
+## 3. Directa o inversa: decide antes de resolver
+
+::: {.callout-note title="Vocabulario"}
+En una proporcionalidad **directa**, el cociente $y/x$ es constante: si
+$x$ aumenta, $y$ aumenta en la misma proporción. En una **inversa**, el
+producto $x\cdot y$ es constante: si $x$ aumenta, $y$ disminuye en la
+misma proporción.
+:::
+
+### Ejemplo resuelto
+
+*a) Si 5 obreros hacen un muro en 12 días, ¿cuántos días tardarán 3
+obreros? b) Si 5 kg de naranjas cuestan 6 €, ¿cuánto cuestan 8 kg?*
+
+a) Menos obreros tardan **más** días: proporcionalidad **inversa**.
+
+$$5\cdot12=3\cdot x \Rightarrow x=\frac{60}{3}=20 \text{ días}$$
+
+b) Más kg cuestan **más** dinero, en la misma proporción: proporcionalidad **directa**.
+
+$$\frac{5}{6}=\frac{8}{x} \Rightarrow x=\frac{6\cdot8}{5}=9{,}6 \text{ €}$$
+
+::: {.callout-tip title="Recuerda"}
+Antes de plantear la proporción, pregúntate: si una magnitud aumenta,
+¿la otra aumenta también (directa) o disminuye (inversa)? Esa pregunta
+decide qué fórmula usar.
+:::
+
+### Ejercicios
+
+1. ● Decide si es directa o inversa: "cuantas más personas se reparten un premio, menos toca a cada una".
+2. ● Decide si es directa o inversa: "cuantas más horas trabajo, más cobro".
+3. ●● Un depósito se llena en 6 horas con 2 grifos abiertos. Decide el tipo de proporcionalidad y calcula cuánto tardará con 3 grifos.
+4. ●●● Un coche recorre 240 km con 20 L de gasolina. Decide qué tipo de proporcionalidad relaciona los km recorridos con los litros consumidos, y calcula cuántos litros necesita para recorrer 360 km.
+
+## 4. Educación financiera: comparar antes de decidir
+
+Ya sabes calcular un porcentaje, un aumento o una disminución. La
+consolidación de 4º ESO no añade fórmulas: enseña a **desconfiar de la
+intuición** cuando los porcentajes se encadenan o se comparan, porque en
+finanzas eso es justo donde más gente se equivoca.
+
+::: {.callout-note title="Vocabulario"}
+Un **descuento sucesivo** ("rebaja del $20\%$ y luego otro $10\%$
+adicional") no se suma directamente: cada porcentaje se aplica sobre el
+precio que queda **después** del anterior, no sobre el precio original.
+:::
+
+### Ejemplo resuelto
+
+*Una tienda anuncia "$20\%$ de descuento, y esta semana un $10\%$
+adicional" sobre un artículo de 100 €. ¿Cuál es el descuento total?
+¿Es lo mismo que un $30\%$ de una vez?*
+
+Aplico los descuentos uno tras otro, no sumados:
+
+$$100 \cdot (1-0{,}20) = 80 \qquad\qquad 80 \cdot (1-0{,}10) = 72$$
+
+El precio final es $72$ €: un descuento total del $28\%$, **no** del
+$30\%$. Comparando: un $30\%$ de descuento directo dejaría el artículo
+en $100\cdot0{,}70=70$ €, que es más barato que los $72$ € de los dos
+descuentos sucesivos.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar los porcentajes de descuentos sucesivos ($20\%+10\%=30\%$). Un
+$20\%$ y luego un $10\%$ **nunca** equivalen a un $30\%$ de una sola vez:
+equivalen a menos, porque el segundo descuento se aplica sobre una
+cantidad ya reducida.
+:::
+
+### Ejercicios
+
+1. ● Un artículo de 200 € tiene un descuento del $10\%$ y luego otro del
+   $10\%$ adicional. Calcula el precio final y el descuento total real.
+2. ● ¿Es lo mismo un aumento del $50\%$ seguido de una disminución del
+   $50\%$ que quedarse igual? Compruébalo con un precio de 100 €.
+3. ●● Un banco ofrece un depósito al $5\%$ de interés simple anual, y otro
+   al $4{,}8\%$ de interés compuesto anual. Para un capital de $1\,000$ €
+   a 2 años, ¿cuál da más beneficio? (Interés simple: $C\cdot i\cdot t$;
+   interés compuesto: $C(1+i)^t-C$).
+4. ●●● Una nómina de $1\,500$ € brutos tiene una retención del $15\%$
+   de IRPF y una cotización a la Seguridad Social del $6{,}4\%$ (ambas se
+   calculan sobre el bruto, no una sobre la otra). Calcula el salario
+   neto.
+
+## Resumen visual
+
+**Mezclas**: $v_{\text{mezcla}}=\dfrac{c_1v_1+c_2v_2}{c_1+c_2}$; el resultado siempre está entre el valor más bajo y el más alto.
+
+**Aleaciones**: Ley $=\dfrac{\text{metal puro}}{\text{peso total}}$; quilates $=$ Ley $\times24$.
+
+**Directa o inversa**: si al aumentar $x$ aumenta $y$, es directa ($y/x$ constante); si disminuye, es inversa ($x\cdot y$ constante).
+
+**Descuentos sucesivos**: se aplican uno tras otro sobre lo que queda, no se suman.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El precio de una mezcla es la media ponderada de sus componentes, y siempre está entre el más barato y el más caro.
+2. La ley de una aleación es la proporción de metal puro; los quilates son esa proporción medida en veinticuatroavos.
+3. Antes de resolver un problema de proporcionalidad, hay que decidir si es directa (suben o bajan juntas) o inversa (una sube cuando la otra baja).
+4. Los descuentos o aumentos sucesivos no se suman: cada uno se aplica sobre la cantidad que queda tras el anterior.
+5. Comparar ofertas financieras exige calcular el resultado real, no fiarse del porcentaje que suena más grande.
+:::
+
+## Autoevaluación
+
+1. Se mezclan 6 kg de frutos secos de 4 €/kg con 4 kg de 9 €/kg. Calcula el precio de la mezcla.
+2. Se quieren mezclar dos tés, uno de 3 €/kg y otro de 8 €/kg, para obtener 5 kg de mezcla a 5 €/kg. ¿Cuántos kg de cada tipo hay que usar?
+3. Una joya de oro pesa 25 g y contiene 20 g de oro puro. Calcula su ley.
+4. Una joya de oro de 21 quilates pesa 36 g. Calcula cuántos gramos de oro puro contiene.
+5. Decide si es directa o inversa: "cuantos más grifos abro, menos tiempo tardo en llenar un depósito".
+6. Decide si es directa o inversa: "cuantas más páginas tiene un libro, más tiempo tardo en leerlo".
+7. Si 4 pintores tardan 15 días en pintar una casa, ¿cuántos días tardarán 6 pintores?
+8. **Verdadero o falso, justificando:** «El precio de una mezcla de dos productos siempre es la media aritmética simple de los dos precios, sin importar las cantidades».
+9. **Encuentra el error.** Un alumno calcula que una joya de oro de 12 quilates que pesa 50 g contiene $50\times12=600$ g de oro puro. ¿Qué falla en su cálculo?
+10. Explica con tus palabras qué pregunta te tienes que hacer para decidir si un problema es de proporcionalidad directa o inversa.
+11. Un artículo de 150 € tiene un descuento del $15\%$ y luego otro del $5\%$ adicional. Calcula el precio final. ¿Es lo mismo que un descuento único del $20\%$?
+12. **Verdadero o falso, justificando:** «Dos descuentos sucesivos del $10\%$ equivalen a un descuento único del $20\%$».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $v=\dfrac{6\cdot4+4\cdot9}{6+4}=\dfrac{24+36}{10}=\dfrac{60}{10}=6$ €/kg.
+
+2. $x+y=5$, $3x+8y=25$. De la primera, $y=5-x$. Sustituyendo: $3x+8(5-x)=25 \Rightarrow 3x+40-8x=25 \Rightarrow -5x=-15 \Rightarrow x=3$, $y=2$: 3 kg del té de 3 €/kg y 2 kg del de 8 €/kg.
+
+3. $\text{Ley}=\dfrac{20}{25}=0{,}8$.
+
+4. $36\times\dfrac{21}{24}=31{,}5$ g.
+
+5. Inversa: más grifos, menos tiempo.
+
+6. Directa: más páginas, más tiempo.
+
+7. $4\cdot15=6\cdot x \Rightarrow x=\dfrac{60}{6}=10$ días.
+
+8. **Falso.** Es la media **ponderada** por las cantidades de cada ingrediente, no la media simple; solo coincide con la media simple si las cantidades mezcladas son iguales.
+
+9. Le falta dividir entre 24: los quilates son una fracción de 24, no un porcentaje directo. El cálculo correcto es $50\times\dfrac{12}{24}=25$ g de oro puro.
+
+10. Hay que preguntarse: si una de las dos magnitudes aumenta, ¿la otra aumenta también (proporcionalidad directa) o disminuye (proporcionalidad inversa)? La respuesta a esa pregunta decide qué fórmula aplicar antes de resolver el problema.
+
+11. $150\cdot(1-0{,}15)=127{,}5$; $127{,}5\cdot(1-0{,}05)=121{,}125$ €. El descuento total real es del $19{,}25\%$, no del $20\%$: no es lo mismo.
+
+12. **Falso.** $100\cdot(1-0{,}10)=90$; $90\cdot(1-0{,}10)=81$. El descuento total real es del $19\%$, no del $20\%$: el segundo $10\%$ se aplica sobre una cantidad ya reducida.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular el precio o la concentración de una mezcla | | | |
+| Calcular la ley y los quilates de una aleación | | | |
+| Decidir entre proporcionalidad directa e inversa | | | |
+| Comparar ofertas financieras críticamente | | | |
+:::
+
+## Para ampliar
+
+- **Proporcionalidad — Proyecto Descartes (RED Descartes)** — Escenas interactivas sobre mezclas y repartos proporcionales. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora** — Para comprobar sistemas de ecuaciones de mezclas y verificar resultados. <https://www.geogebra.org/classic>

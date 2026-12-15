@@ -1,0 +1,74 @@
+---
+title: "Solucionario — El origen del universo y el sistema solar"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/11-origen-universo-sistema-solar-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El origen del universo: el Big Bang
+
+1. La totalidad de lo que hoy constituye el universo —espacio, tiempo y materia— comprimida en un único estado de densidad y temperatura extremas.
+
+2. El alejamiento progresivo de unas galaxias respecto a otras, un movimiento que es precisamente lo que provoca que su luz nos llegue desplazada hacia el rojo.
+
+3. Es incorrecta la idea de que el Big Bang fue una bola de fuego estallando dentro de un espacio que ya existía de antemano. En realidad, no había ningún espacio previo esperando a ser ocupado: fue el propio espacio el que comenzó a expandirse en aquel instante, llevándose consigo toda la materia, sin que exista un lugar concreto que actuara como centro de esa expansión.
+
+4. Esta observación corresponde a la evidencia de la expansión del universo: cuanto más lejos está una galaxia, más deprisa se aleja. Retrocediendo mentalmente en el tiempo a partir de este patrón, se llega a la conclusión de que todo el contenido del universo tuvo que estar junto en algún momento muy remoto, lo que respalda la idea de un origen común y compacto.
+
+## Soluciones — 2. Medir lo inmenso: unidad astronómica y año luz
+
+5. El año luz.
+
+6. El año luz mide una distancia: es el espacio que recorre la luz durante un año, no una duración.
+
+7. Como una unidad astronómica equivale a unos 150 millones de km, 5,2 unidades astronómicas equivalen aproximadamente a 5,2 × 150 millones = 780 millones de km.
+
+8. La luz que llega hoy de Vela Azul salió de esa estrella hace 6,5 años, puesto que un año luz equivale, precisamente, al trecho que la luz avanza en un año. Esto significa que lo que se observaría hoy no muestra el estado actual de la estrella, sino cómo era hace 6,5 años; su aspecto en este mismo momento es, sencillamente, desconocido hasta que llegue luz más reciente.
+
+## Soluciones — 3. El sistema solar: qué hay y cómo se formó
+
+9. Los cometas.
+
+10. Un ejemplo válido es la Luna. No se clasifica como planeta porque orbita alrededor de un planeta (la Tierra) y no directamente alrededor del Sol, que es justamente lo que distingue a un satélite de un planeta.
+
+11. Se trata de un satélite, porque el criterio de clasificación no es el tamaño ni la composición, sino a qué cuerpo orbita: al girar alrededor de Neptuno y no directamente alrededor del Sol, encaja en la categoría de satélite, con independencia de que esté formado por hielo.
+
+12. Al principio, la nube de gas y polvo se fragmentó en muchísimas partículas y cuerpos pequeños que giraban en el disco. A medida que esos cuerpos chocaban entre sí y se iban uniendo por acreción, fueron formando objetos cada vez mayores, que a su vez atraían y capturaban más material a su alrededor. Con el paso de millones de años, ese proceso de unión progresiva redujo el número total de cuerpos, concentrando la mayor parte de la masa en unos pocos objetos grandes: los planetas actuales.
+
+## Soluciones — 4. Dos familias de planetas
+
+13. Urano pertenece a la familia de los gigantes gaseosos. Según la tabla, se encuentra entre los planetas más alejados del Sol y, como el resto de esa familia, carece de una superficie sólida definida, a diferencia de los planetas rocosos.
+
+14. Dos cualesquiera: los gigantes gaseosos son mucho más grandes que los rocosos; los gigantes gaseosos tienen numerosos satélites y a menudo anillos, mientras que los rocosos tienen pocos satélites o ninguno.
+
+15. Cerca del Sol, las temperaturas eran demasiado altas durante la formación del sistema solar para que se acumularan gases ligeros como el hidrógeno o el helio, que tienden a dispersarse con el calor; solo los materiales rocosos y metálicos, con puntos de fusión mucho más altos, pudieron condensarse y permanecer estables en esa zona, dando lugar a cuerpos pequeños y sólidos.
+
+16. Este hallazgo resultaría llamativo, porque no encaja con el patrón observado en el propio sistema solar, donde los planetas gaseosos se sitúan lejos de su estrella. Una posible explicación es que ese planeta gaseoso no se formara en la posición donde se le observa ahora, sino más lejos de su estrella, y que después migrara hacia una órbita más cercana por interacciones gravitatorias con otros cuerpos del sistema.
+
+## Soluciones — 5. ¿Qué hizo habitable a la Tierra?
+
+17. Tres cualesquiera: distancia adecuada al Sol (zona de habitabilidad), tamaño y gravedad suficientes para retener la atmósfera, atmósfera protectora, campo magnético, actividad geológica interna, presencia de agua líquida.
+
+18. El campo magnético desvía las partículas cargadas del viento estelar, evitando que erosionen y arrastren la atmósfera del planeta hacia el espacio con el paso del tiempo.
+
+19. Estaría en riesgo la condición del campo magnético protector. El campo magnético de un planeta se genera, en gran parte, por el movimiento de un núcleo metálico en su interior; si ese planeta carece de núcleo metálico en movimiento (además de girar muy despacio, lo que dificulta aún más generar ese movimiento interno), es probable que no desarrolle un campo magnético fuerte, dejando su atmósfera expuesta a la erosión del viento estelar con el tiempo.
+
+20. Al estar mucho más cerca de su estrella que la zona de habitabilidad, ese planeta recibiría una cantidad de energía mucho mayor de la que corresponde a una temperatura moderada; además, una atmósfera muy densa de dióxido de carbono retiene con fuerza el calor mediante el efecto invernadero, atrapando esa energía extra en vez de dejarla escapar. La combinación de ambos factores —exceso de radiación recibida y una atmósfera que la retiene con eficacia— explicaría una temperatura superficial extremadamente alta.
+
+## Soluciones — 6. Analizar un planeta con datos
+
+21. La distancia a su estrella (para saber si está en la zona de habitabilidad) y su tamaño (para saber si su gravedad basta para retener una atmósfera).
+
+22. Respuesta orientativa: un tamaño similar al de la Tierra únicamente sugiere que la gravedad podría ser suficiente para retener una atmósfera, pero no informa sobre otros factores igual de necesarios, como la composición de esa atmósfera, la existencia de un campo magnético protector o la presencia real de agua líquida. Afirmar que un planeta es habitable exige reunir evidencia sobre varias de estas condiciones a la vez, no solo sobre el tamaño.
+
+23. Con los datos disponibles, este exoplaneta cumple dos de las condiciones necesarias para la habitabilidad: se encuentra en la zona de habitabilidad de su estrella, lo que permitiría la existencia de agua líquida en superficie, y su tamaño ligeramente mayor que el de la Tierra sugiere una gravedad probablemente suficiente para retener una atmósfera. Sin embargo, no se dispone todavía de información sobre su campo magnético ni sobre su actividad geológica interna, dos factores igualmente decisivos para proteger y mantener esa atmósfera a largo plazo. Por tanto, la conclusión rigurosa es que se trata de un candidato interesante a ser habitable, pero no puede afirmarse que lo sea con los datos actuales.
+
+## Reto final
+
+24. Ambos datos son coherentes entre sí: según la teoría nebular, a una distancia tan grande del Sol (30 unidades astronómicas, muy por encima de las 5,2 de Júpiter) las temperaturas durante la formación del sistema fueron lo bastante bajas para que se acumularan grandes cantidades de gas e hielo, dando lugar a un planeta grande y gaseoso, sin superficie sólida definida. La lejanía explicaría también por qué la luz de la estrella tarda varias horas en llegar: a mayor distancia expresada en unidades astronómicas, mayor es también el tiempo que tarda la luz en recorrer ese trayecto.
+
+25. Con los datos disponibles se puede afirmar que este exoplaneta reúne tres de las condiciones favorables para la habitabilidad: se sitúa en la franja de distancia a su estrella que permite agua líquida, tiene un tamaño similar a la Tierra (gravedad probablemente suficiente) y presenta una atmósfera con gases parecidos a los terrestres. No se puede afirmar, sin embargo, si posee un campo magnético capaz de proteger esa atmósfera de la erosión del viento estelar a largo plazo, ya que no hay datos sobre su núcleo ni sobre su rotación. Antes de considerarlo un buen candidato a ser habitable, sería imprescindible obtener información sobre su campo magnético o, en su defecto, sobre indicios de actividad geológica interna que sugieran un núcleo activo.

@@ -1,0 +1,277 @@
+---
+title: "Inecuaciones y sistemas de inecuaciones"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 6
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Inecuaciones de primer y segundo grado: interpretación gráfica de las
+  soluciones. Sistemas de inecuaciones sencillos con una y dos variables:
+  interpretación gráfica según corresponda sobre la recta o el plano.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Analizar y seleccionar diferentes herramientas y estrategias elaboradas para resolver un mismo problema valorando su eficiencia."
+    donde: "Apartado 1: elegir el procedimiento adecuado (transponer términos, o hallar raíces y estudiar el signo) según la inecuación sea de primer o de segundo grado."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 2: representar la solución de un sistema de inecuaciones con una variable como la intersección de dos intervalos en la recta real."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 3: representar gráficamente la solución de un sistema de inecuaciones con dos variables como la intersección de varios semiplanos."
+objetivos:
+  - "Resolver inecuaciones de primer y segundo grado con una incógnita, estudiando el signo de la expresión"
+  - "Resolver sistemas de inecuaciones con una incógnita, hallando la intersección de las soluciones"
+  - "Representar gráficamente la solución de un sistema de inecuaciones con dos variables como la intersección de varios semiplanos"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/05_Inecuaciones_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las inecuaciones y sistemas de inecuaciones en 4º ESO B. Se comprobó que ningún apunte de 1º a 3º de ESO trata inecuaciones, así que todo el contenido de este tema es nuevo. A diferencia de la opción A (que solo llega a inecuaciones de primer grado y a inecuaciones sueltas con dos variables), este apunte incluye además las inecuaciones de segundo grado y los sistemas de inecuaciones, tanto con una variable (intersección de intervalos en la recta) como con dos (intersección de semiplanos en el plano), contenido exclusivo de la opción B. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver inecuaciones de primer y segundo grado con una incógnita, estudiando el signo de la expresión"
+    actividades: "Apartado 1 (Inecuaciones de primer y segundo grado), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Resolver sistemas de inecuaciones con una incógnita, hallando la intersección de las soluciones"
+    actividades: "Apartado 2 (Sistemas de inecuaciones con una variable), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Representar gráficamente la solución de un sistema de inecuaciones con dos variables como la intersección de varios semiplanos"
+    actividades: "Apartado 3 (Sistemas de inecuaciones con dos variables), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+dua:
+  representacion: "La misma progresión de una variable a dos variables, y de una inecuación a un sistema, se repite en los tres apartados, para que la estructura del tema ayude a anticipar cada paso nuevo."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 usa un contexto de producción de un taller (sillas y mesas con restricciones), mostrando que los sistemas de inecuaciones describen límites reales de recursos, no solo ejercicios abstractos."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Ecuaciones de segundo grado y factorización (tema 5, 2º ESO); notación de intervalos (tema 1, 3º ESO); rectas $y=mx+n$ (tema 7, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** inecuaciones de primer y segundo grado.
+2. **Resolver** sistemas de inecuaciones con una incógnita.
+3. **Representar** sistemas de inecuaciones con dos variables como semiplanos.
+
+## ¿Qué necesitas recordar?
+
+1. Resuelve $x^2-x-6=0$ (tema 5, 2º ESO).
+2. Escribe en notación de intervalo los números mayores que $-3$ y menores o iguales que $5$.
+3. Calcula los cortes con los ejes de la recta $x+y=6$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x=3$ o $x=-2$.
+2. $(-3,5]$.
+3. Con $x=0$: $(0,6)$. Con $y=0$: $(6,0)$.
+
+Este tema usa esas tres ideas: las raíces de una ecuación de segundo
+grado, la notación de intervalos, y la representación de una recta, para
+resolver inecuaciones y sistemas cada vez más completos.
+:::
+
+## De una inecuación a un sistema
+
+En un tema anterior de este bloque ya resolviste ecuaciones de grado
+superior a dos y sistemas no lineales. Ahora toca lo mismo con
+desigualdades: inecuaciones de primer y **segundo** grado, sistemas de
+inecuaciones con una variable, y sistemas con **dos** variables, cuya
+solución ya no es un punto ni un intervalo, sino una región del plano.
+
+## 1. Inecuaciones de primer y segundo grado
+
+::: {.callout-note title="Vocabulario"}
+Una inecuación de **primer grado** se resuelve transponiendo términos,
+como una ecuación. Una inecuación de **segundo grado** se resuelve
+hallando las raíces de la ecuación asociada y estudiando el **signo** de
+la expresión en cada intervalo que dejan esas raíces.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $x^2-x-6>0$.*
+
+Resuelvo la ecuación asociada: $x^2-x-6=0 \Rightarrow (x-3)(x+2)=0
+\Rightarrow x=3$ o $x=-2$. Estas raíces dividen la recta en tres
+intervalos: $(-\infty,-2)$, $(-2,3)$ y $(3,+\infty)$.
+
+Como el coeficiente principal es positivo, la parábola es convexa
+(forma de $\cup$): es **negativa entre las raíces** y **positiva fuera**
+de ellas. Compruebo con $x=0$ (entre las raíces): $0-0-6=-6<0$. ✓
+
+Como busco dónde es **positiva** ($>0$), la solución es:
+
+$$x\in(-\infty,-2)\cup(3,+\infty)$$
+
+::: {.callout-tip title="Recuerda"}
+Si el coeficiente principal es positivo, la parábola es negativa entre
+sus raíces y positiva fuera; si es negativo, al revés. Comprobar con un
+valor de prueba en cada intervalo evita errores de signo.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $x^2-9\le0$.
+2. ● Resuelve $x^2-4x>0$.
+3. ●● Resuelve $-x^2+9\ge0$ (el coeficiente principal es negativo).
+4. ●●● Resuelve $x^2-2x+1>0$ (¿qué ocurre al tener una raíz doble?).
+
+### Ejemplo a medias
+
+*Resuelve $x^2-5x+6<0$.*
+
+Raíces de la ecuación asociada: $(x-2)(x-3)=0 \Rightarrow x=2$ o $x=3$.
+
+Como el coeficiente principal es positivo, la expresión es negativa
+**entre** las raíces:
+
+$$x\in(\underline{\phantom{2}},\underline{\phantom{3}})$$
+
+## 2. Sistemas de inecuaciones con una variable
+
+::: {.callout-note title="Vocabulario"}
+Un **sistema de inecuaciones con una variable** se resuelve resolviendo
+cada inecuación por separado y hallando la **intersección** de sus
+soluciones.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve el sistema $\begin{cases}2x-4\ge0\\x-5<0\end{cases}$.*
+
+De la primera: $2x\ge4 \Rightarrow x\ge2 \Rightarrow [2,+\infty)$.
+
+De la segunda: $x<5 \Rightarrow (-\infty,5)$.
+
+La solución del sistema es la intersección de ambos intervalos:
+
+$$[2,+\infty)\cap(-\infty,5) = [2,5)$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar como solución la **unión** de los intervalos en vez de su
+**intersección**. En un sistema, ambas condiciones deben cumplirse **a
+la vez**, así que la solución es siempre la parte común a los dos
+intervalos.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $\begin{cases}x+3>0\\x-6\le0\end{cases}$.
+2. ● Resuelve $\begin{cases}3x\ge-9\\2x<8\end{cases}$.
+3. ●● Resuelve $\begin{cases}x^2-4\le0\\x>-1\end{cases}$ (combina una inecuación de segundo grado con una de primer grado).
+4. ●●● Escribe un sistema de inecuaciones con una variable cuya solución sea el intervalo $(0,4]$.
+
+## 3. Sistemas de inecuaciones con dos variables
+
+::: {.callout-note title="Vocabulario"}
+La solución de un **sistema de inecuaciones con dos variables** es la
+**intersección de los semiplanos** solución de cada inecuación: la
+región del plano donde se cumplen todas a la vez.
+:::
+
+### Ejemplo resuelto
+
+*Representa la solución del sistema
+$\begin{cases}x+y\le6\\x\ge0\\y\ge0\end{cases}$.*
+
+La primera inecuación tiene como recta frontera $x+y=6$, con cortes en
+$(6,0)$ y $(0,6)$; el punto de prueba $(0,0)$ cumple $0\le6$, así que su
+semiplano contiene el origen. Las otras dos, $x\ge0$ e $y\ge0$,
+delimitan el **primer cuadrante** (incluidos los ejes).
+
+La región solución es la **intersección** de los tres semiplanos: el
+triángulo de vértices $(0,0)$, $(6,0)$ y $(0,6)$, incluidos sus bordes.
+
+::: {.callout-tip title="Recuerda"}
+Cuantas más inecuaciones tenga el sistema, más semiplanos hay que
+cruzar: la región solución final es siempre la parte común a **todos**
+ellos, nunca la de uno solo.
+:::
+
+![El triángulo sombreado es, a la vez, la solución del sistema y la intersección de tres semiplanos.](figuras/sistema-inecuaciones-b.svg){#fig-sistema-inecuaciones-b fig-alt="Un plano cartesiano con cuadrícula muestra el sistema x+y≤6, x≥0, y≥0. La recta frontera x+y=6, en color teja, pasa por (6,0) y (0,6). El eje vertical, resaltado en azul entre 0 y 6, es la frontera de x≥0; el eje horizontal, resaltado en dorado entre 0 y 6, es la frontera de y≥0. La región donde se cumplen las tres condiciones a la vez es el triángulo de vértices (0,0), (6,0) y (0,6), sombreado en azul claro."}
+
+### Ejercicios
+
+1. ● Comprueba si el punto $(1,1)$ cumple las tres inecuaciones del sistema del ejemplo.
+2. ● Comprueba si el punto $(5,5)$ cumple las tres inecuaciones del sistema del ejemplo.
+3. ●● Describe la solución del sistema $\begin{cases}x-y\ge-2\\x\le4\end{cases}$ (calcula los cortes de la recta frontera de cada inecuación con los ejes).
+4. ●●● Un taller fabrica sillas ($x$) y mesas ($y$) con las restricciones $2x+3y\le60$, $x\ge0$, $y\ge0$. Comprueba si es posible fabricar 15 sillas y 8 mesas.
+
+## Resumen visual
+
+**Inecuaciones de 1º y 2º grado**: primer grado, transponer términos; segundo grado, hallar raíces y estudiar el signo en cada intervalo.
+
+**Sistemas con una variable**: resolver cada inecuación por separado → intersección de los intervalos.
+
+**Sistemas con dos variables**: resolver cada inecuación como un semiplano → intersección de los semiplanos.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una inecuación de segundo grado se resuelve hallando las raíces y estudiando el signo en cada intervalo.
+2. Si el coeficiente principal es positivo, la expresión es negativa entre las raíces y positiva fuera.
+3. La solución de un sistema de inecuaciones con una variable es la intersección de los intervalos, no su unión.
+4. La solución de un sistema con dos variables es la intersección de varios semiplanos.
+5. Cuantas más condiciones tenga el sistema, más se reduce la región solución final.
+:::
+
+## Autoevaluación
+
+1. Resuelve $x^2-16\ge0$.
+2. Resuelve $x^2-3x<0$.
+3. Resuelve $-x^2+4\le0$.
+4. Resuelve el sistema $\begin{cases}x-2>0\\x+1\le8\end{cases}$.
+5. Resuelve el sistema $\begin{cases}2x+6\ge0\\x^2-9<0\end{cases}$.
+6. Comprueba si el punto $(2,3)$ cumple el sistema $\begin{cases}x+y\le8\\x\ge0\\y\ge0\end{cases}$.
+7. Comprueba si el punto $(6,4)$ cumple el sistema del ejercicio 6.
+8. **Verdadero o falso, justificando:** «La solución de un sistema de dos inecuaciones con una variable es siempre la unión de los dos intervalos».
+9. **Encuentra el error.** Un alumno resuelve $x^2-4x-5>0$, halla las raíces $x=5$ y $x=-1$, y da como solución el intervalo $(-1,5)$ (entre las raíces), sin comprobar el signo del coeficiente principal. ¿Qué falla en su razonamiento?
+10. Explica con tus palabras la diferencia entre representar la solución de una inecuación con una variable y la de una inecuación con dos variables.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Raíces $x=\pm4$. Coeficiente positivo: positiva fuera de las raíces. Como es $\ge0$: $(-\infty,-4]\cup[4,+\infty)$.
+
+2. $x(x-3)<0$: raíces $0$ y $3$. Coeficiente positivo: negativa entre las raíces. Solución: $(0,3)$.
+
+3. $-x^2+4\le0 \Leftrightarrow x^2-4\ge0$ (multiplicando por $-1$ e invirtiendo el signo). Raíces $\pm2$: positiva fuera. Solución: $(-\infty,-2]\cup[2,+\infty)$.
+
+4. $x>2$; $x\le7$. Intersección: $(2,7]$.
+
+5. $x\ge-3$; de $x^2-9<0$, raíces $\pm3$, negativa entre ellas: $(-3,3)$. Intersección: $(-3,3)$.
+
+6. $2+3=5\le8$ ✓; $x=2\ge0$ ✓; $y=3\ge0$ ✓. Cumple las tres: el punto pertenece a la región.
+
+7. $6+4=10\le8$? No. No cumple la primera inecuación: el punto no pertenece a la región.
+
+8. **Falso.** Es la **intersección**, no la unión: ambas condiciones deben cumplirse a la vez.
+
+9. Le falta comprobar el signo del coeficiente principal. Como es positivo, la expresión es positiva **fuera** de las raíces, no entre ellas: la solución correcta es $(-\infty,-1)\cup(5,+\infty)$, no $(-1,5)$.
+
+10. La solución de una inecuación con una variable es un subconjunto de la recta real (un intervalo o una unión de intervalos). La solución de una inecuación con dos variables es un subconjunto del plano (un semiplano), delimitado por una recta frontera.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver inecuaciones de primer y segundo grado | | | |
+| Resolver sistemas de inecuaciones con una variable | | | |
+| Representar sistemas de inecuaciones con dos variables | | | |
+:::
+
+## Para ampliar
+
+- **Inecuaciones y sistemas — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar sistemas de inecuaciones con dos variables y comprobar la región solución. <https://www.geogebra.org/classic>

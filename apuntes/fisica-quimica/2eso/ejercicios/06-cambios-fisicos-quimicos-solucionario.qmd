@@ -1,0 +1,74 @@
+---
+title: "Solucionario — Cambios físicos y cambios químicos"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/06-cambios-fisicos-quimicos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Dos maneras de cambiar
+
+1. Congelarse el agua: **cambio físico** (sigue siendo agua, ahora sólida). Quemarse el papel: **cambio químico** (aparecen sustancias nuevas, como cenizas y humo, que no son papel). Estirarse el elástico: **cambio físico** (sigue siendo la misma goma, solo cambia su forma).
+
+2. También se llama **reacción química**.
+
+3. Es un **cambio físico**. La tiza sigue siendo la misma sustancia, solo que repartida en trozos diminutos; de hecho, si se pudiera compactar de nuevo el polvo, volvería a comportarse como tiza, porque no ha aparecido ninguna sustancia distinta.
+
+4. No, no se puede deshacer fácilmente: no existe una manera sencilla de devolver el vino a zumo de uva. Por eso es un **cambio químico**: han aparecido sustancias nuevas (entre ellas, el alcohol) que no estaban en el zumo original.
+
+5. Se equivoca porque cascar el huevo solo cambia el recipiente y la forma en que están colocadas la clara y la yema, pero las dos siguen siendo exactamente las mismas sustancias que había dentro de la cáscara. No ha aparecido nada nuevo ni han cambiado sus propiedades, así que es un **cambio físico**, por mucho que el aspecto general —huevo entero frente a huevo cascado en un bol— sea muy distinto.
+
+## Soluciones — 2. Cómo se nota que ha habido una reacción
+
+6. Por ejemplo, un **cambio de color que no desaparece** y la **aparición de un gas** en forma de burbujas.
+
+7. Es la señal de **aparición de un sólido en un líquido claro**.
+
+8. No necesariamente. Hay que fijarse en qué gas es exactamente el que sale: si son burbujas del propio gas disuelto en el agua con gas, es la misma sustancia liberándose, un **cambio físico**; solo sería una reacción química si el gas que aparece fuera una sustancia distinta de las que había antes.
+
+9. Sí puede ser una reacción química: el **desprendimiento o absorción de calor** es una de las cinco señales explicadas en el apartado, y que el recipiente se enfríe indica que la reacción está absorbiendo calor del entorno, aunque no se vea ni gas ni cambio de color.
+
+## Soluciones — 3. Cómo se escribe una reacción
+
+10. Los **reactivos** son el cinc ($\text{Zn}$) y el azufre ($\text{S}$); el **producto** es el sulfuro de cinc ($\text{ZnS}$).
+
+11. Significa que los mismos átomos que había en los reactivos son los que aparecen en los productos, solo que unidos de otra manera: se rompen unas uniones entre átomos y se forman otras distintas, pero ningún átomo se crea de la nada ni desaparece.
+
+12. $\text{Zn} + \text{O}_2 \longrightarrow \text{ZnO}$.
+
+13. Habrá también **8 átomos de oxígeno** entre los productos, porque en una reacción química los átomos ni se crean ni se destruyen, solo se reorganizan formando sustancias nuevas.
+
+## Soluciones — 4. La masa se conserva
+
+14. Se obtienen $24 + 16 = 40$ g de óxido de magnesio.
+
+15. La masa de los reactivos es $24 + 16 = 40$ g, y la masa del producto obtenido es $40$ g. Coinciden, así que la masa se ha conservado.
+
+16. $100 - 40 = 60$ g de gas.
+
+17. No se ha incumplido la ley de conservación de la masa. Lo que ha ocurrido es que el hierro de la plancha ha reaccionado con el oxígeno del aire (y la humedad) para formar óxido, y ese óxido incorpora átomos de oxígeno que antes no estaban en la plancha. Por eso el conjunto pesa más: los 12 g de más vienen de fuera, del oxígeno del aire, no de materia creada de la nada.
+
+18. Se necesitaría un recipiente cerrado, por ejemplo un matraz con un tapón bien ajustado o con un globo estirado sobre la boca para recoger el gas sin que se escape. Antes de mezclar los dos líquidos habría que pesar el conjunto (recipiente, líquidos y tapón) en una balanza; después de mezclarlos y esperar a que termine de salir el gas, se volvería a pesar el conjunto sin destaparlo. Si la masa se conserva, las dos pesadas deberían coincidir, porque el gas producido seguiría dentro del recipiente cerrado.
+
+## Soluciones — 5. La química, el entorno y nosotros
+
+19. El **dióxido de carbono**.
+
+20. Por ejemplo, la **lluvia ácida**.
+
+21. La pintura forma una capa que impide que el oxígeno y la humedad del aire lleguen a tocar el hierro. Como la oxidación es una reacción química entre el hierro y el oxígeno, si el oxígeno no puede llegar hasta el metal, la reacción no se produce y la barandilla no se oxida.
+
+22. Porque las mismas reacciones químicas que están detrás de los problemas ambientales pueden diseñarse para reducirlos: por ejemplo, los catalizadores de los coches son dispositivos que provocan una reacción química que convierte gases tóxicos de los que salen del motor en otros gases que no lo son.
+
+23. Respuesta abierta. Por ejemplo, para el cambio climático ligado a las combustiones: a nivel individual, usar más la bicicleta o el transporte público en vez del coche; a nivel colectivo, que las administraciones inviertan en energías que no requieran quemar combustibles fósiles.
+
+## Soluciones — Reto final
+
+24. La masa de los reactivos es la del combustible más la del oxígeno que reacciona, y tiene que ser igual a la masa de los productos: $22 + 27 = 49$ g de productos. Como el combustible aporta 18 g, el oxígeno que ha reaccionado es $49 - 18 = 31$ g.
+
+25. Derretirse el helado: **cambio físico** (sigue siendo la misma sustancia, solo cambia de estado). Oxidarse la bicicleta con la lluvia: **cambio químico**; reactivos: el hierro de la bicicleta y el oxígeno (con la humedad); producto: el óxido de hierro. Romperse el plato: **cambio físico** (sigue siendo la misma loza, solo en trozos).
+
+26. El criterio correcto no es si hace falta fuego, sino si la sustancia que hay al final sigue siendo la misma que había al principio. En la fermentación de la leche para hacer yogur aparecen sustancias nuevas con propiedades distintas —de hecho no se puede volver a convertir el yogur en la leche original—, así que es un **cambio químico**, aunque no intervenga ninguna llama.

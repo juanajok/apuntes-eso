@@ -1,0 +1,335 @@
+---
+title: "Ecuaciones y sistemas"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 7
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Ecuaciones: transformación de ecuaciones en otras equivalentes;
+  resolución de ecuaciones de grado superior a dos sencillas. Sistemas de
+  ecuaciones: resolución de sistemas mediante métodos algebraicos y
+  clasificación según su número de soluciones. Modelización de situaciones
+  problematizadas mediante ecuaciones y sistemas.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+    donde: "Apartado 1: factorizar con Ruffini o hacer un cambio de variable son dos estrategias distintas para el mismo tipo de problema, y elegir la adecuada según la ecuación es parte de la herramienta."
+  - codigo: "2.1"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+    donde: "Apartados 2 y 4: la suma y el producto de las raíces permiten comprobar una solución sin resolver de nuevo la ecuación, y clasificar un sistema exige valorar cuántas soluciones tiene, no solo calcularlas."
+  - codigo: "1.3"
+    texto: "Obtener y analizar las soluciones matemáticas de un problema con cuestiones encadenadas activando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 3: un sistema con una ecuación de segundo grado exige despejar, sustituir y resolver una ecuación de segundo grado en el orden adecuado."
+objetivos:
+  - "Resolver ecuaciones de grado superior a dos factorizando con Ruffini o mediante un cambio de variable, como en las ecuaciones bicuadradas"
+  - "Calcular la suma y el producto de las raíces de una ecuación de segundo grado sin resolverla, y usarlas para comprobar soluciones o construir ecuaciones"
+  - "Resolver sistemas formados por una ecuación lineal y una de segundo grado mediante sustitución"
+  - "Clasificar un sistema de dos ecuaciones lineales según su número de soluciones"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/05 Ec 2 grado 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia de ecuaciones y sistemas en 3º de ESO; se comprobó que gran parte de ese capítulo (ecuaciones de primer y segundo grado completas e incompletas, el discriminante, y los sistemas lineales por sustitución, igualación y reducción) ya se cubrió en 2º de ESO (temas 5 y 6), por lo que este apunte se centra en el contenido genuinamente nuevo: ecuaciones de grado superior a dos, suma y producto de raíces, sistemas con una ecuación de segundo grado y la clasificación de sistemas lineales. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver ecuaciones de grado superior a dos factorizando con Ruffini o mediante un cambio de variable, como en las ecuaciones bicuadradas"
+    actividades: "Apartado 1 (Ecuaciones de grado superior a dos), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Calcular la suma y el producto de las raíces de una ecuación de segundo grado sin resolverla, y usarlas para comprobar soluciones o construir ecuaciones"
+    actividades: "Apartado 2 (Suma y producto de las raíces), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+  - objetivo: "Resolver sistemas formados por una ecuación lineal y una de segundo grado mediante sustitución"
+    actividades: "Apartado 3 (Sistemas con una ecuación de segundo grado), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+  - objetivo: "Clasificar un sistema de dos ecuaciones lineales según su número de soluciones"
+    actividades: "Apartado 4 (Clasificación de sistemas lineales), ejemplo resuelto y ejercicios"
+    criterio: "2.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, ejemplos con comprobación numérica explícita y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 1 reutiliza el polinomio $x^3+2x^2-x-2$ ya factorizado en el tema anterior, para que el alumnado reconozca la misma herramienta (Ruffini) aplicada ahora a resolver una ecuación."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Ecuaciones de 2º grado completas e incompletas, discriminante (tema 5, 2º ESO); sistemas por sustitución, igualación y reducción (tema 6, 2º ESO); regla de Ruffini y factorización (tema 6, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** ecuaciones de grado superior a dos.
+2. **Calcular** la suma y el producto de las raíces de una ecuación de segundo grado.
+3. **Resolver** sistemas con una ecuación de segundo grado.
+4. **Clasificar** un sistema de dos ecuaciones lineales según su número de soluciones.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 5 (2º ESO): resuelve $x^2-5x+6=0$ con la fórmula general.
+2. Del tema 6 (3º ESO): factoriza $x^3+2x^2-x-2$.
+3. Del tema 6 (2º ESO): resuelve el sistema $x+y=5$, $x-y=1$ por reducción.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x=\frac{5\pm\sqrt{25-24}}{2}=\frac{5\pm1}{2}$, así que $x=3$ o $x=2$.
+2. $x^3+2x^2-x-2 = (x+2)(x-1)(x+1)$.
+3. Sumando: $2x=6 \Rightarrow x=3$; sustituyendo: $y=2$.
+
+Si las tres te han salido, ya tienes todo lo necesario: este tema no repite
+ninguna de esas técnicas, las combina con ideas nuevas.
+:::
+
+## Más allá del grado dos
+
+Ya sabes resolver cualquier ecuación de segundo grado. Pero, ¿qué pasa con
+$x^3+2x^2-x-2=0$? No hay fórmula general sencilla para el grado 3. Sin
+embargo, en el tema anterior aprendiste a **factorizar** ese mismo
+polinomio con Ruffini. Si un producto de factores es cero, alguno de los
+factores tiene que ser cero: esa idea, aplicada a una factorización, es la
+llave para resolver ecuaciones de grado superior a dos.
+
+## 1. Ecuaciones de grado superior a dos
+
+Si se puede factorizar completamente el polinomio de una ecuación
+$P(x)=0$, cada factor de grado 1 (o de grado 2 sin más raíces reales) da
+una o más soluciones, porque un producto es cero si alguno de sus factores
+lo es.
+
+En las **ecuaciones bicuadradas**, de la forma $ax^4+bx^2+c=0$, se hace el
+cambio de variable $t=x^2$, se resuelve la ecuación de segundo grado en
+$t$, y por cada valor positivo de $t$ se deshace el cambio con
+$x=\pm\sqrt{t}$.
+
+### Ejemplo resuelto
+
+*Resuelve $x^3+2x^2-x-2=0$ usando la factorización del tema anterior.
+Resuelve también la ecuación bicuadrada $x^4-5x^2+4=0$.*
+
+Como $x^3+2x^2-x-2=(x+2)(x-1)(x+1)$, la ecuación queda:
+
+$$(x+2)(x-1)(x+1)=0 \Rightarrow x=-2,\ x=1,\ x=-1$$
+
+Para la bicuadrada, sustituyo $t=x^2$:
+
+$$t^2-5t+4=0 \Rightarrow t=\frac{5\pm\sqrt{25-16}}{2}=\frac{5\pm3}{2} \Rightarrow t=4 \text{ o } t=1$$
+
+Deshago el cambio:
+
+$$t=4 \Rightarrow x=\pm2 \qquad\qquad t=1 \Rightarrow x=\pm1$$
+
+Cuatro soluciones: $x=2,-2,1,-1$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar el doble signo al deshacer el cambio $t=x^2$. Si $t=4$, no solo
+$x=2$ es solución: también lo es $x=-2$, porque $(-2)^2=4$ también.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $x^3-4x=0$ (pista: saca factor común, no hace falta Ruffini).
+2. ● Resuelve la ecuación bicuadrada $x^4-13x^2+36=0$.
+3. ●● Resuelve $x^3-x^2-4x+4=0$ (recuerda su factorización del tema anterior: $(x-1)(x-2)(x+2)$).
+4. ●●● Resuelve la ecuación bicuadrada $x^4-1=0$. ¿Por qué tiene solo dos soluciones reales y no cuatro?
+
+## 2. Suma y producto de las raíces
+
+Si $x_1$ y $x_2$ son las soluciones de $ax^2+bx+c=0$, se cumple:
+
+$$x_1+x_2 = -\frac{b}{a} \qquad\qquad x_1\cdot x_2 = \frac{c}{a}$$
+
+Esto permite comprobar unas soluciones sin resolver de nuevo la ecuación, o
+construir una ecuación a partir de sus soluciones conocidas.
+
+### Ejemplo resuelto
+
+*Comprueba, sin resolver de nuevo, que $x=3$ y $x=4$ son las soluciones de
+$x^2-7x+12=0$. Después, construye la ecuación de segundo grado cuyas
+soluciones son 2 y $-5$.*
+
+$$x_1+x_2 = 3+4 = 7 = -\frac{-7}{1} \ ✓ \qquad\qquad x_1\cdot x_2 = 3\cdot4 = 12 = \frac{12}{1} \ ✓$$
+
+Para construir la ecuación con soluciones 2 y $-5$:
+
+$$\text{suma} = 2+(-5) = -3 \qquad\qquad \text{producto} = 2\cdot(-5) = -10$$
+
+$$x^2-(\text{suma})x+(\text{producto}) = 0 \Rightarrow x^2+3x-10=0$$
+
+Compruebo factorizando: $(x-2)(x+5) = x^2+3x-10$. ✓
+
+### Ejercicios
+
+1. ● Sin resolver la ecuación, calcula la suma y el producto de las raíces de $x^2-9x+20=0$.
+2. ● Comprueba que $x=4$ y $x=5$ son las soluciones de $x^2-9x+20=0$ usando la suma y el producto.
+3. ●● Construye la ecuación de segundo grado cuyas soluciones son 3 y 7.
+4. ●●● Una ecuación $x^2+bx+c=0$ tiene como soluciones $x=-2$ y $x=6$. Calcula $b$ y $c$.
+
+### Ejemplo a medias
+
+*Construye la ecuación de segundo grado cuyas soluciones son $-1$ y $6$.*
+
+$$\text{suma} = -1+6 = \underline{\phantom{5}} \qquad\qquad \text{producto} = -1\cdot6 = \underline{\phantom{-6}}$$
+
+$$x^2-\underline{\phantom{5}}\,x+(\underline{\phantom{-6}})=0$$
+
+## 3. Sistemas con una ecuación de segundo grado
+
+Cuando un sistema tiene una ecuación lineal y otra de segundo grado, se
+despeja una variable en la ecuación lineal y se sustituye en la de segundo
+grado, igual que en el método de sustitución que ya conoces, pero ahora la
+ecuación resultante es de segundo grado y puede dar **dos** pares de
+soluciones.
+
+### Ejemplo resuelto
+
+*Resuelve el sistema $y=x+1$, $x^2+y^2=25$.*
+
+Sustituyo $y=x+1$ en la segunda ecuación:
+
+$$x^2+(x+1)^2=25 \Rightarrow x^2+x^2+2x+1=25 \Rightarrow 2x^2+2x-24=0 \Rightarrow x^2+x-12=0$$
+
+$$x=\frac{-1\pm\sqrt{1+48}}{2}=\frac{-1\pm7}{2} \Rightarrow x=3 \text{ o } x=-4$$
+
+Sustituyo cada valor en $y=x+1$:
+
+$$x=3 \Rightarrow y=4 \qquad\qquad x=-4 \Rightarrow y=-3$$
+
+Dos soluciones: $(3,4)$ y $(-4,-3)$. Compruebo: $3^2+4^2=9+16=25$ ✓;
+$(-4)^2+(-3)^2=16+9=25$ ✓.
+
+::: {.callout-tip title="Recuerda"}
+Un sistema con una ecuación de segundo grado puede tener **dos**
+soluciones (dos pares de valores), no una sola: no olvides calcular la
+segunda variable para cada uno de los dos valores que salgan.
+:::
+
+### Ejercicios
+
+1. ● Resuelve el sistema $y=x-1$, $x^2+y^2=13$.
+2. ● Resuelve el sistema $y=2x$, $x^2+y=15$.
+3. ●● Resuelve el sistema $x+y=7$, $xy=12$ (pista: son la suma y el producto de dos números; plantea la ecuación de segundo grado del apartado 2).
+4. ●●● Resuelve el sistema $y=x^2$, $y=2x+3$.
+
+## 4. Clasificación de sistemas lineales
+
+Un sistema de dos ecuaciones lineales con dos incógnitas puede ser:
+
+- **Compatible determinado (SCD)**: una única solución (las rectas se cortan en un punto).
+- **Compatible indeterminado (SCI)**: infinitas soluciones (las rectas son la misma).
+- **Incompatible (SI)**: ninguna solución (las rectas son paralelas y distintas).
+
+Para clasificarlo sin resolverlo, se comparan los coeficientes de
+$a_1x+b_1y=c_1$ y $a_2x+b_2y=c_2$:
+
+$$\frac{a_1}{a_2} \neq \frac{b_1}{b_2} \Rightarrow \text{SCD} \qquad\qquad
+\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2} \Rightarrow \text{SCI} \qquad\qquad
+\frac{a_1}{a_2} = \frac{b_1}{b_2} \neq \frac{c_1}{c_2} \Rightarrow \text{SI}$$
+
+### Ejemplo resuelto
+
+*Clasifica los sistemas: a) $2x+y=5$, $4x+2y=7$; b) $x+y=3$, $2x+2y=6$;
+c) $x+y=5$, $x-y=1$.*
+
+a) $\frac{2}{4}=\frac{1}{2}=0{,}5$, pero $\frac{5}{7}\approx0{,}71\neq0{,}5$: **incompatible** (rectas paralelas).
+
+b) $\frac{1}{2}=\frac{1}{2}=\frac{3}{6}=0{,}5$ en los tres casos: **compatible indeterminado** (la misma recta).
+
+c) $\frac{1}{1}=1$ y $\frac{1}{-1}=-1$, distintos: **compatible determinado**. Resolviendo: $x=3$, $y=2$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Concluir que dos ecuaciones «distintas» dan siempre un sistema compatible
+determinado. El apartado b) tiene ecuaciones con aspecto distinto ($x+y=3$
+y $2x+2y=6$), pero la segunda es la primera multiplicada por 2: son la
+misma recta, y el sistema tiene infinitas soluciones.
+:::
+
+### Ejercicios
+
+1. ● Clasifica el sistema $x+2y=4$, $2x+4y=9$ sin resolverlo.
+2. ● Clasifica el sistema $3x-y=2$, $6x-2y=4$ sin resolverlo.
+3. ●● Clasifica el sistema $x+y=10$, $x-y=2$ y, si es compatible determinado, resuélvelo.
+4. ●●● Encuentra el valor de $k$ para que el sistema $2x+3y=5$, $4x+ky=10$ sea compatible indeterminado.
+
+## Resumen visual
+
+**Ecuaciones de grado superior a dos**: factorizar (Ruffini) o cambio de variable $t=x^2$ (bicuadradas).
+
+**Suma y producto de raíces**
+
+$$x_1+x_2=-\frac{b}{a} \qquad\qquad x_1\cdot x_2=\frac{c}{a}$$
+
+**Sistema con una ecuación de segundo grado**: sustituir y resolver; puede dar dos soluciones.
+
+**Clasificación de sistemas lineales**
+
+$$\frac{a_1}{a_2}\neq\frac{b_1}{b_2}\to \text{SCD} \qquad
+\frac{a_1}{a_2}=\frac{b_1}{b_2}=\frac{c_1}{c_2}\to \text{SCI} \qquad
+\frac{a_1}{a_2}=\frac{b_1}{b_2}\neq\frac{c_1}{c_2}\to \text{SI}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una ecuación de grado superior a dos se resuelve factorizando o, si es bicuadrada, con el cambio $t=x^2$.
+2. En una ecuación de segundo grado, $x_1+x_2=-b/a$ y $x_1\cdot x_2=c/a$.
+3. Un sistema con una ecuación de segundo grado puede tener dos pares de soluciones.
+4. Comparando los coeficientes se sabe si un sistema lineal es SCD, SCI o SI sin resolverlo.
+5. Dos ecuaciones con aspecto distinto pueden ser, en realidad, la misma recta multiplicada por un número.
+:::
+
+## Autoevaluación
+
+1. Resuelve $x^3-9x=0$.
+2. Resuelve la ecuación bicuadrada $x^4-10x^2+9=0$.
+3. Sin resolver la ecuación, calcula la suma y el producto de las raíces de $x^2-8x+15=0$.
+4. Construye la ecuación de segundo grado cuyas soluciones son $-3$ y $4$.
+5. Resuelve el sistema $y=x+2$, $x^2+y^2=20$.
+6. Resuelve el sistema $x+y=8$, $xy=15$.
+7. Clasifica el sistema $x+3y=6$, $2x+6y=12$ sin resolverlo.
+8. Clasifica el sistema $x+3y=6$, $2x+6y=7$ sin resolverlo.
+9. **Verdadero o falso, justificando:** «Un sistema de dos ecuaciones lineales con aspecto distinto siempre tiene una única solución».
+10. **Encuentra el error.** Un alumno resuelve $x^4-16=0$ haciendo $t=x^2$, obtiene $t=4$ y $t=-4$, y concluye que las soluciones son $x=\pm2$ y $x=\pm4$. ¿Dónde falla?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $x(x^2-9)=0 \Rightarrow x=0,\ x=3,\ x=-3$.
+
+2. $t^2-10t+9=0 \Rightarrow t=9$ o $t=1 \Rightarrow x=\pm3,\ x=\pm1$.
+
+3. Suma $=8$, producto $=15$.
+
+4. Suma $=-3+4=1$; producto $=-3\cdot4=-12$; ecuación: $x^2-x-12=0$.
+
+5. Sustituyendo: $x^2+(x+2)^2=20 \Rightarrow 2x^2+4x-16=0 \Rightarrow x^2+2x-8=0 \Rightarrow x=2$ o $x=-4$. Soluciones: $(2,4)$ y $(-4,-2)$.
+
+6. Los números son las raíces de $t^2-8t+15=0 \Rightarrow t=3$ o $t=5$. Soluciones: $(3,5)$ y $(5,3)$.
+
+7. $\frac{1}{2}=\frac{3}{6}=\frac{6}{12}=0{,}5$ en los tres casos: **compatible indeterminado**.
+
+8. $\frac{1}{2}=\frac{3}{6}=0{,}5$, pero $\frac{6}{7}\neq0{,}5$: **incompatible**.
+
+9. **Falso.** Dos ecuaciones pueden parecer distintas y ser la misma recta multiplicada por un número (sistema compatible indeterminado) o rectas paralelas sin solución (incompatible).
+
+10. $t=x^2$ nunca puede ser negativo, porque es un cuadrado. $t=-4$ no da ninguna solución real; solo $t=4$ es válido, y de ahí $x=\pm2$. Las únicas soluciones reales son $x=2$ y $x=-2$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver ecuaciones de grado superior a dos | | | |
+| Calcular suma y producto de las raíces | | | |
+| Resolver sistemas con una ecuación de segundo grado | | | |
+| Clasificar un sistema lineal | | | |
+:::
+
+## Para ampliar
+
+- **Sistemas de ecuaciones — Proyecto Descartes (RED Descartes)** — Escenas interactivas que representan gráficamente los tres tipos de sistemas lineales. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Clásica** — Para representar y comprobar las soluciones de sistemas con una ecuación de segundo grado. <https://www.geogebra.org/classic>

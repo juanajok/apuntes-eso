@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las razones trigonométricas en un triángulo rectángulo 3-4-5</title>
+  <desc id="desc">Un triángulo rectángulo con vértices A, B y C. El ángulo recto está en C, marcado con un pequeño cuadrado, y el ángulo agudo alfa está en A, marcado con un arco. El lado AC, horizontal en la base, mide 4 unidades y es el cateto adyacente al ángulo alfa. El lado CB, vertical a la derecha, mide 3 unidades y es el cateto opuesto al ángulo alfa. El lado AB, la hipotenusa, une A con B en diagonal y mide 5 unidades, el más largo de los tres. A la derecha del triángulo aparecen escritas las tres razones trigonométricas del ángulo alfa: el seno es el cateto opuesto entre la hipotenusa, tres quintos, cero coma seis; el coseno es el cateto adyacente entre la hipotenusa, cuatro quintos, cero coma ocho; y la tangente es el cateto opuesto entre el cateto adyacente, tres cuartos, cero coma setenta y cinco.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="350" y="26" class="tt" text-anchor="middle">Triángulo rectángulo 3-4-5 y las razones del ángulo α</text>
+  <polygon points="100,320 340,140 340,320" fill="#ffffff" stroke="#1f2933" stroke-width="2.4"/>
+  <polyline points="322,320 322,302 340,302" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+  <path d="M 140,320 A 40,40 0 0,0 132,296" fill="none" stroke="#c99a2e" stroke-width="2"/>
+  <text x="148" y="306" class="et" text-anchor="start" fill="#c99a2e">α</text>
+  <text x="88" y="336" class="et" text-anchor="end">A</text>
+  <text x="340" y="124" class="et" text-anchor="middle">B</text>
+  <text x="354" y="336" class="et" text-anchor="start">C</text>
+  <text x="220" y="346" class="pq" text-anchor="middle">cateto adyacente = 4</text>
+  <text x="366" y="234" class="pq" text-anchor="start">cateto opuesto = 3</text>
+  <text x="185" y="212" class="pq" text-anchor="middle" fill="#3d7ea6">hipotenusa = 5</text>
+  <rect x="420" y="150" width="250" height="190" rx="8" class="caja"/>
+  <text x="545" y="178" class="et" text-anchor="middle">Razones de α</text>
+  <text x="440" y="212" class="pq" text-anchor="start">sen α = opuesto / hipotenusa</text>
+  <text x="440" y="230" class="et" text-anchor="start" fill="#3d7ea6">= 3/5 = 0,6</text>
+  <text x="440" y="260" class="pq" text-anchor="start">cos α = adyacente / hipotenusa</text>
+  <text x="440" y="278" class="et" text-anchor="start" fill="#c0563a">= 4/5 = 0,8</text>
+  <text x="440" y="308" class="pq" text-anchor="start">tan α = opuesto / adyacente</text>
+  <text x="440" y="326" class="et" text-anchor="start" fill="#c99a2e">= 3/4 = 0,75</text>
+</svg>

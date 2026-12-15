@@ -1,0 +1,649 @@
+---
+title: "Fuerzas, gravitación y presión en fluidos"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 12
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La interacción"
+saberes_basicos: >
+  La fuerza como agente de cambios en los cuerpos: principio fundamental de la
+  física que se aplica a otros campos como el diseño, el deporte o la
+  ingeniería. Carácter vectorial de las fuerzas: uso del álgebra vectorial
+  básica para la realización gráfica y numérica de operaciones con fuerzas y
+  su aplicación a la resolución de problemas relacionados con sistemas
+  sometidos a conjuntos de fuerzas, valorando su importancia en situaciones
+  cotidianas. Naturaleza vectorial de las fuerzas. Principales fuerzas del
+  entorno cotidiano: reconocimiento del peso, la normal, el rozamiento, la
+  tensión o el empuje, y su uso en la explicación de fenómenos físicos en
+  distintos escenarios. Fuerzas que actúan sobre los cuerpos. Cálculo de la
+  resultante de las fuerzas que actúan sobre un cuerpo en diferentes
+  situaciones. Ley de la gravitación universal: atracción entre los cuerpos
+  que componen el universo. Concepto de peso. Fuerzas y presión en los
+  fluidos: efectos de las fuerzas y la presión sobre los líquidos y los
+  gases, estudiando los principios fundamentales que las describen. Concepto
+  de presión. Presión hidrostática. Presión atmosférica. Principio de
+  Arquímedes y principio de Pascal. Física de la atmósfera.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 3 (las fuerzas del entorno cotidiano explicadas en situaciones reales) y apartado 7 (por qué flota un barco de acero y por qué se hunde una moneda), con diagramas de fuerzas como soporte."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 4, 5 y 6: los problemas numéricos de gravitación universal, presión hidrostática, presión atmosférica y principio de Pascal, con las unidades del SI y comprobando el sentido del resultado."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 1 y 2: representar fuerzas como vectores y sumarlas gráficamente y por componentes, con las herramientas trigonométricas básicas y las unidades correctas."
+objetivos:
+  - "Representar y sumar fuerzas gráficamente y por componentes"
+  - "Calcular la resultante de las principales fuerzas del entorno cotidiano (peso, normal, rozamiento, tensión, empuje)"
+  - "Aplicar la ley de la gravitación universal para calcular la fuerza de atracción entre dos cuerpos"
+  - "Calcular la presión hidrostática y la presión atmosférica en un punto"
+  - "Aplicar el principio de Pascal a una prensa hidráulica"
+  - "Aplicar el principio de Arquímedes para determinar si un cuerpo flota"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/Dinamica.pdf, 4-eso/Gravedad.pdf y 4-eso/Presion.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales de la composición vectorial de fuerzas, la gravitación universal y la presión en fluidos en 4º ESO, y del nivel de exigencia de los problemas. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: fisiquimicamente
+    documento: "4eso/fuerzas/fuerzas-poster.pdf y 4eso/fluidos/fluidos-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de la composición de fuerzas y de los principios de Arquímedes y Pascal. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Representar y sumar fuerzas gráficamente y por componentes"
+    actividades: "Apartados 1 y 2 (Las fuerzas son vectores; Sumar fuerzas), ejercicios de esas secciones"
+    criterio: "3.2"
+  - objetivo: "Calcular la resultante de las principales fuerzas del entorno cotidiano (peso, normal, rozamiento, tensión, empuje)"
+    actividades: "Apartado 3 (Las fuerzas del entorno cotidiano), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Aplicar la ley de la gravitación universal para calcular la fuerza de atracción entre dos cuerpos"
+    actividades: "Apartado 4 (La ley de la gravitación universal), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Calcular la presión hidrostática y la presión atmosférica en un punto"
+    actividades: "Apartado 5 (La presión y la presión hidrostática) y apartado 6 (La presión atmosférica), ejercicios de esas secciones"
+    criterio: "1.2"
+  - objetivo: "Aplicar el principio de Pascal a una prensa hidráulica"
+    actividades: "Apartado 6.2 (El principio de Pascal), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Aplicar el principio de Arquímedes para determinar si un cuerpo flota"
+    actividades: "Apartado 7 (El principio de Arquímedes), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, diagramas de vectores y de presión en ASCII, tablas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Diez toneladas de aire sobre tus hombros, y no las notas\") ancla el tema en una fuerza invisible que actúa sobre el propio cuerpo del alumnado, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | D · La interacción |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Las tres leyes de Newton, masa y peso (FyQ 3º ESO); resultante de fuerzas en la misma dirección (FyQ 3º ESO); seno y coseno de un ángulo (Matemáticas) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Representar** y sumar fuerzas gráficamente y por componentes.
+2. **Calcular** la resultante de las fuerzas del entorno cotidiano.
+3. **Aplicar** la ley de la gravitación universal.
+4. **Calcular** la presión hidrostática y la atmosférica.
+5. **Aplicar** el principio de Pascal.
+6. **Aplicar** el principio de Arquímedes.
+
+## ¿Qué necesitas recordar?
+
+1. De 3º ESO: enuncia la primera ley de Newton.
+2. De 3º ESO: ¿cuál es la diferencia entre masa y peso?
+3. De 3º ESO: si dos fuerzas de 40 N y 25 N actúan en la misma dirección y sentidos opuestos, ¿cuál es la resultante?
+4. De Matemáticas: en un triángulo rectángulo de hipotenusa 10 y ángulo de 30°, ¿cuánto vale el cateto opuesto?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Un cuerpo mantiene su estado de reposo o de movimiento rectilíneo uniforme
+   mientras la fuerza resultante sobre él sea cero.
+2. La masa es la cantidad de materia (kg) y no cambia de planeta; el peso es
+   la fuerza con que un astro la atrae (N) y sí cambia.
+3. $40 - 25 = 15$ N, en el sentido de la mayor.
+4. $10 \cdot \sin(30°) = 5$. Esta es exactamente la herramienta que vas a
+   usar en el apartado 2 para sumar fuerzas que no van en la misma dirección.
+:::
+
+## Diez toneladas de aire sobre tus hombros, y no las notas
+
+Ahora mismo, el aire que tienes encima empuja tu cuerpo con una fuerza total
+del orden de **diez toneladas**. No te aplasta porque tus fluidos internos
+empujan hacia fuera con la misma fuerza, en equilibrio perfecto: es la
+**presión atmosférica**, y es tan constante en tu vida que ni la notas.
+
+Esa fuerza invisible es solo una de las muchas que actúan sobre ti a la vez:
+la gravedad te atrae hacia el centro de la Tierra, el suelo te empuja hacia
+arriba para que no lo atravieses, y si estás en una piscina, el agua te
+empuja hacia la superficie. Este tema trata de todas ellas: cómo sumarlas
+cuando no van en la misma dirección, de dónde sale la gravedad, y qué es
+exactamente la presión que sienten los líquidos y los gases.
+
+## 1. Las fuerzas son vectores
+
+Ya sabes de 3º ESO que una fuerza se mide en newtons y que tiene dirección y
+sentido. En este tema vas a tratarla formalmente como lo que es: un
+**vector**, representable por una flecha y descomponible en dos partes
+perpendiculares.
+
+### 1.1 Componentes de una fuerza
+
+Cualquier fuerza $\vec{F}$ que forme un ángulo $\theta$ con la horizontal se
+puede descomponer en una componente horizontal y otra vertical:
+
+$$F_x = F \cdot \cos(\theta) \qquad F_y = F \cdot \sin(\theta)$$
+
+```
+        F_y
+         ┌───●  F
+         │  ╱
+         │ ╱
+         │╱ θ
+         └──────── F_x
+```
+
+Y al revés, si conoces las dos componentes, el módulo de la fuerza se
+recupera con Pitágoras:
+
+$$F = \sqrt{F_x^2 + F_y^2}$$
+
+### Ejemplo resuelto
+
+*Una fuerza de 50 N forma un ángulo de 37° con la horizontal. Calcula sus
+componentes horizontal y vertical.*
+
+$$F_x = 50 \cdot \cos(37°) = 50 \cdot 0{,}80 = 40 \ \text{N}$$
+$$F_y = 50 \cdot \sin(37°) = 50 \cdot 0{,}60 = 30 \ \text{N}$$
+
+**Comprobación con Pitágoras**: $\sqrt{40^2 + 30^2} = \sqrt{1\,600 + 900} =
+\sqrt{2\,500} = 50$ N. Coincide con el dato de partida.
+
+### Ejemplo a medias
+
+*Una cuerda tira de un trineo con 80 N formando 60° con el suelo. Calcula sus
+componentes.*
+
+$$F_x = 80 \cdot \cos(60°) = 80 \cdot 0{,}5 = \underline{\phantom{40}} \ \text{N}$$
+
+$$F_y = 80 \cdot \sin(60°) = 80 \cdot 0{,}87 = \underline{\phantom{69{,}6}} \ \text{N}$$
+
+Comprueba con Pitágoras que el módulo sale, aproximadamente, `______` N.
+
+::: {.callout-note title="Vocabulario"}
+- **Vector**: magnitud con módulo, dirección y sentido, representable por una flecha.
+- **Componentes de un vector**: sus dos proyecciones perpendiculares, horizontal y vertical.
+- **Resultante**: el vector único equivalente a la suma de varios vectores.
+:::
+
+### Ejercicios
+
+1. ● Calcula las componentes de una fuerza de 100 N que forma 0° con la horizontal (es decir, totalmente horizontal).
+2. ● Calcula las componentes de una fuerza de 20 N que forma 90° con la horizontal (totalmente vertical).
+3. ●● Una fuerza de 60 N forma un ángulo de 45° con la horizontal. Calcula sus dos componentes.
+4. ●●● Una fuerza tiene componentes $F_x = 30$ N y $F_y = 40$ N. Calcula su módulo.
+
+## 2. Sumar fuerzas
+
+### 2.1 El método gráfico
+
+Cuando varias fuerzas no van en la misma dirección, se suman colocando cada
+vector a continuación del anterior (método del polígono): la resultante es
+la flecha que va desde el origen del primero hasta el final del último.
+
+```
+       F2
+        ↗
+       ╱
+  F1  ╱
+ ───→●
+      resultante: origen de F1 a final de F2
+```
+
+### 2.2 El método por componentes
+
+Es el método más preciso y el que se usa para calcular, no solo para
+dibujar: se suman por separado todas las componentes $x$ y todas las
+componentes $y$, y después se recompone el módulo con Pitágoras.
+
+$$R_x = F_{1x} + F_{2x} + \dots \qquad R_y = F_{1y} + F_{2y} + \dots \qquad
+R = \sqrt{R_x^2 + R_y^2}$$
+
+### Ejemplo resuelto
+
+*Dos fuerzas actúan sobre un cuerpo: $F_1 = 40$ N horizontal, y $F_2 = 30$ N
+vertical hacia arriba. Calcula la resultante.*
+
+Como ya están cada una en un solo eje: $R_x = 40$ N, $R_y = 30$ N.
+
+$$R = \sqrt{40^2 + 30^2} = \sqrt{2\,500} = 50 \ \text{N}$$
+
+**Comprobación de sentido**: la resultante siempre es mayor o igual que la
+mayor de las dos fuerzas por separado y menor que su suma directa (a menos
+que vayan en la misma dirección); $50$ está entre $40$ y $70$, así que es
+razonable.
+
+### Ejemplo a medias
+
+*Sobre un cuerpo actúan $F_1 = 9$ N horizontal y $F_2 = 12$ N vertical.
+Calcula la resultante.*
+
+$$R_x = \underline{\phantom{9}} \ \text{N} \qquad R_y =
+\underline{\phantom{12}} \ \text{N}$$
+
+$$R = \sqrt{9^2 + 12^2} = \sqrt{81 + 144} = \sqrt{225} =
+\underline{\phantom{15}} \ \text{N}$$
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 10 de 3º ESO: si las dos fuerzas de este ejemplo fueran en la
+**misma** dirección y sentido, ¿cuál sería la resultante? Compara ese
+resultado con el que acabas de calcular y explica por qué es distinto.
+:::
+
+### Ejercicios
+
+1. ● Suma gráficamente dos fuerzas perpendiculares de 30 N y 40 N.
+2. ●● Calcula la resultante de las fuerzas del ejercicio anterior por componentes.
+3. ●● Sobre un cuerpo actúan $F_1 = 6$ N horizontal y $F_2 = 8$ N vertical. Calcula el módulo de la resultante.
+4. ●●● Una fuerza de 100 N forma 30° con la horizontal y otra de 50 N es totalmente horizontal, en el mismo sentido. Calcula la resultante por componentes.
+
+## 3. Las fuerzas del entorno cotidiano
+
+Cinco fuerzas explican la mayoría de las situaciones cotidianas:
+
+| Fuerza | Qué es | Dirección |
+|---|---|---|
+| **Peso** ($P$) | Atracción de la Tierra sobre un cuerpo | Vertical, hacia abajo |
+| **Normal** ($N$) | Reacción de una superficie que impide que el cuerpo la atraviese | Perpendicular a la superficie |
+| **Rozamiento** ($F_r$) | Se opone al deslizamiento entre dos superficies en contacto | Paralela a la superficie, contraria al movimiento |
+| **Tensión** ($T$) | La que transmite una cuerda o un cable tenso | A lo largo de la cuerda |
+| **Empuje** ($E$) | La que un fluido ejerce sobre un cuerpo sumergido | Vertical, hacia arriba (se estudia en el apartado 7) |
+
+### 3.1 Un cuerpo en reposo sobre una mesa
+
+Un libro quieto sobre una mesa tiene el peso hacia abajo y la normal hacia
+arriba. Como no se mueve, la resultante es cero:
+
+$$N = P$$
+
+### 3.2 Un cuerpo arrastrado con rozamiento
+
+Si tiras de una caja por el suelo, el rozamiento se opone a tu tirón. Para
+que la caja empiece a moverse, tu fuerza tiene que **superar** al rozamiento
+máximo; una vez en movimiento, la resultante determina si acelera, frena o
+va a velocidad constante.
+
+### Ejemplo resuelto
+
+*Una caja de 200 N de peso está en reposo sobre el suelo. Calcula la fuerza
+normal que ejerce el suelo sobre ella.*
+
+Como la caja no se mueve verticalmente, la normal y el peso se equilibran:
+
+$$N = P = 200 \ \text{N}$$
+
+**Comprobación de sentido**: la normal siempre reacciona para impedir que el
+cuerpo atraviese la superficie; si no hubiera otra fuerza vertical, tiene que
+igualar exactamente al peso.
+
+### Ejemplo a medias
+
+*Sobre una caja de 150 N apoyada en el suelo, alguien empuja hacia abajo con
+una fuerza adicional de 40 N. Calcula la nueva normal.*
+
+Ahora el suelo tiene que sostener el peso **y** el empujón adicional:
+
+$$N = 150 + \underline{\phantom{40}} = \underline{\phantom{190}} \ \text{N}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que la normal **siempre** vale lo mismo que el peso.
+
+Solo ocurre así cuando esas son las **únicas** fuerzas verticales. En cuanto
+alguien empuja hacia abajo o tira hacia arriba, la normal cambia para
+compensar la resultante vertical, como en el ejemplo a medias. La normal no
+es una propiedad fija del cuerpo: es lo que hace falta para que no atraviese
+la superficie, sea lo que sea lo demás que esté pasando.
+:::
+
+### Ejercicios
+
+1. ● Nombra la fuerza que impide que te hundas al estar de pie en el suelo.
+2. ● ¿Qué fuerza transmite una cuerda que sostiene un columpio?
+3. ●● Una maleta de 100 N está en el suelo de un ascensor parado. Calcula la normal.
+4. ●●● Un bloque de 80 N está en reposo sobre una mesa mientras alguien tira de él hacia arriba con una cuerda con 20 N. Calcula la normal.
+
+## 4. La ley de la gravitación universal
+
+Newton descubrió que la misma fuerza que hace caer una manzana mantiene a la
+Luna en órbita: **dos cuerpos cualesquiera se atraen**, y esa atracción se
+puede calcular.
+
+$$F = G \cdot \frac{m_1 \cdot m_2}{r^2}$$
+
+donde $m_1$ y $m_2$ son las masas de los dos cuerpos (en kg), $r$ es la
+distancia entre sus centros (en m), y $G$ es la **constante de gravitación
+universal**:
+
+$$G = 6{,}67 \times 10^{-11} \ \text{N} \cdot \text{m}^2/\text{kg}^2$$
+
+El valor de $G$ es diminuto, y por eso la atracción entre dos objetos
+cotidianos —tú y este libro— es completamente inapreciable. Solo se nota
+cuando al menos una de las masas es enorme, como un planeta.
+
+### Ejemplo resuelto
+
+*Calcula la fuerza de atracción entre dos personas de 70 kg situadas a 1 m de
+distancia.*
+
+$$F = 6{,}67 \times 10^{-11} \cdot \frac{70 \cdot 70}{1^2} =
+6{,}67 \times 10^{-11} \cdot 4\,900 = 3{,}27 \times 10^{-7} \ \text{N}$$
+
+**Interpretación**: es una fuerza equivalente al peso de una mota de polvo.
+Existe, pero es imposible de notar sin instrumentos de laboratorio muy
+precisos.
+
+### Ejemplo a medias
+
+*La masa de la Tierra es $5{,}97 \times 10^{24}$ kg y su radio, $6{,}37
+\times 10^6$ m. Calcula el peso de una persona de 70 kg en la superficie
+usando la ley de gravitación (en vez de $P = m \cdot g$).*
+
+$$F = 6{,}67 \times 10^{-11} \cdot \frac{5{,}97 \times 10^{24} \cdot 70}
+{(6{,}37 \times 10^6)^2} = \underline{\phantom{686}} \ \text{N}$$
+
+Compara este resultado con $P = m \cdot g = 70 \cdot 9{,}8$ N. ¿Coinciden
+aproximadamente?
+
+::: {.callout-tip title="Recuerda"}
+$P = m \cdot g$, la fórmula que ya conoces de 3º ESO, **no es una ley
+distinta**: es la ley de gravitación universal aplicada al caso concreto de
+un objeto en la superficie de la Tierra, donde $m_1$ es la masa del planeta y
+$r$ es su radio. El apartado anterior lo acaba de comprobar con números.
+:::
+
+### Ejercicios
+
+1. ● Escribe la fórmula de la ley de gravitación universal e identifica cada símbolo.
+2. ●● Si se **duplica** la distancia entre dos cuerpos, ¿qué le pasa a la fuerza de atracción? Justifícalo con la fórmula.
+3. ●● Calcula la fuerza de atracción entre la Tierra ($5{,}97 \times 10^{24}$ kg) y la Luna ($7{,}35 \times 10^{22}$ kg), separadas $3{,}84 \times 10^8$ m.
+4. ●●● Si te alejas de la Tierra hasta el triple de tu distancia actual al centro, ¿tu peso se divide entre 3? Justifícalo.
+
+## 5. La presión y la presión hidrostática
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: la fuerza normal actúa sobre una superficie de contacto.
+Este apartado formaliza esa idea con una magnitud nueva: la presión.
+:::
+
+La **presión** es la fuerza que actúa perpendicularmente sobre cada unidad de
+superficie:
+
+$$P = \frac{F}{S}$$
+
+Su unidad SI es el **pascal** (Pa), equivalente a N/m². Por eso una misma
+fuerza duele más con un tacón fino que con una zapatilla ancha: la fuerza es
+igual, pero la superficie sobre la que se reparte es mucho menor, así que la
+presión es mucho mayor.
+
+### 5.1 La presión hidrostática
+
+Dentro de un líquido en reposo, la presión aumenta con la profundidad, porque
+hay más columna de líquido encima empujando:
+
+$$P_{\text{hid}} = \rho \cdot g \cdot h$$
+
+donde $\rho$ es la densidad del líquido (kg/m³), $g \approx 9{,}8$ m/s², y
+$h$ la profundidad (m).
+
+### Ejemplo resuelto
+
+*Calcula la presión hidrostática a 5 m de profundidad en agua dulce
+($\rho = 1\,000$ kg/m³).*
+
+$$P_{\text{hid}} = 1\,000 \cdot 9{,}8 \cdot 5 = 49\,000 \ \text{Pa} =
+49 \ \text{kPa}$$
+
+### Ejemplo a medias
+
+*Calcula la presión hidrostática a 10 m de profundidad en agua de mar
+($\rho = 1\,025$ kg/m³).*
+
+$$P_{\text{hid}} = 1\,025 \cdot 9{,}8 \cdot 10 = \underline{\phantom{100\,450}}
+\ \text{Pa}$$
+
+¿Es mayor o menor que a la misma profundidad en agua dulce? `______`
+
+::: {.callout-note title="Vocabulario"}
+- **Presión**: fuerza por unidad de superficie, $P = F/S$; su unidad SI es el pascal (Pa).
+- **Presión hidrostática**: la que ejerce un líquido en reposo debido a su propio peso, $P = \rho g h$.
+:::
+
+### Ejercicios
+
+1. ● Calcula la presión que ejerce una fuerza de 200 N sobre una superficie de 4 m².
+2. ● ¿Por qué un cuchillo afilado corta mejor que uno romo con la misma fuerza?
+3. ●● Calcula la presión hidrostática a 20 m de profundidad en agua dulce.
+4. ●●● Un submarino soporta una presión hidrostática de 2 MPa. ¿A qué profundidad aproximada se encuentra en agua de mar?
+
+## 6. La presión atmosférica y el principio de Pascal
+
+### 6.1 La atmósfera también pesa
+
+El aire tiene masa, y la columna de atmósfera sobre cualquier punto ejerce
+una presión, la **presión atmosférica**, que a nivel del mar vale
+aproximadamente:
+
+$$P_{\text{atm}} \approx 101\,325 \ \text{Pa} \approx 1 \ \text{atm}$$
+
+Disminuye con la altura, porque a más altitud queda menos columna de aire
+encima: por eso los aviones presurizan la cabina y los alpinistas de gran
+altitud necesitan oxígeno adicional.
+
+### 6.2 El principio de Pascal
+
+> La presión aplicada a un punto de un fluido encerrado se transmite **por
+> igual** a todos los puntos del fluido.
+
+Este principio es la base de la **prensa hidráulica**: aplicando poca fuerza
+en un émbolo pequeño se obtiene una fuerza mucho mayor en un émbolo grande,
+porque la presión —no la fuerza— es la que se conserva:
+
+$$\frac{F_1}{S_1} = \frac{F_2}{S_2}$$
+
+### Ejemplo resuelto
+
+*En una prensa hidráulica, el émbolo pequeño tiene 5 cm² y se aplican 20 N.
+El émbolo grande tiene 100 cm². Calcula la fuerza que se obtiene en él.*
+
+$$\frac{20}{5} = \frac{F_2}{100} \quad \Rightarrow \quad
+F_2 = \frac{20 \cdot 100}{5} = 400 \ \text{N}$$
+
+**Interpretación**: con solo 20 N se levanta el equivalente a 400 N, veinte
+veces más. Es el mismo principio de «cambiar fuerza por distancia» que las
+máquinas simples de 3º ESO: el émbolo pequeño tendrá que recorrer un
+trayecto mucho más largo que el grande.
+
+### Ejemplo a medias
+
+*Una prensa hidráulica tiene un émbolo pequeño de 8 cm² sobre el que se
+aplican 40 N, y un émbolo grande de 200 cm². Calcula la fuerza obtenida.*
+
+$$\frac{40}{8} = \frac{F_2}{200} \quad \Rightarrow \quad
+F_2 = \frac{40 \cdot \underline{\phantom{200}}}{8} =
+\underline{\phantom{1\,000}} \ \text{N}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que una prensa hidráulica **crea** fuerza de la nada.
+
+No la crea: **la multiplica a costa de la distancia**, exactamente igual que
+la palanca de 3º ESO. Lo que se conserva es la presión en los dos émbolos,
+no la fuerza; y el émbolo pequeño recorre un trayecto mucho más largo que el
+grande para el mismo volumen de líquido desplazado.
+:::
+
+### Ejercicios
+
+1. ● ¿Por qué disminuye la presión atmosférica al subir una montaña?
+2. ● Enuncia el principio de Pascal con tus palabras.
+3. ●● En una prensa hidráulica, el émbolo pequeño mide 4 cm² y el grande, 80 cm². Si se aplican 15 N en el pequeño, ¿qué fuerza se obtiene en el grande?
+4. ●●● ¿Por qué al abrir una lata de refresco con gas, la presión se escapa de golpe con un silbido? Relaciónalo con el apartado 6.1.
+
+## 7. El principio de Arquímedes
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: el empuje es una de las cinco fuerzas cotidianas. Este
+apartado explica de dónde sale y cómo calcularlo.
+:::
+
+> Todo cuerpo sumergido en un fluido experimenta un **empuje** hacia arriba
+> igual al peso del fluido que desaloja.
+
+$$E = \rho_{\text{fluido}} \cdot g \cdot V_{\text{sumergido}}$$
+
+Un cuerpo **flota** si el empuje puede igualar a su peso antes de quedar
+completamente sumergido; se **hunde** si, incluso sumergido del todo, el
+empuje no llega a igualar el peso.
+
+| Comparación | Qué ocurre |
+|---|---|
+| $E > P$ (a igual volumen) | El cuerpo **flota**, emergiendo parcialmente |
+| $E = P$ | El cuerpo queda en **equilibrio**, suspendido |
+| $E < P$ (incluso sumergido del todo) | El cuerpo **se hunde** |
+
+![Los tres desenlaces posibles al comparar empuje y peso.](figuras/empuje-arquimedes-casos.svg){#fig-empuje-arquimedes-casos fig-alt="Tres cubetas con agua, cada una con un cuerpo sumergido y dos flechas: el empuje, hacia arriba, y el peso, hacia abajo. En el primer panel, «flota», el empuje es mayor que el peso, se dibuja más largo, y el cuerpo asoma sobre la superficie. En el segundo, «equilibrio», el empuje y el peso son iguales, las dos flechas miden lo mismo, y el cuerpo queda suspendido en mitad del agua sin tocar el fondo. En el tercero, «se hunde», el peso es mayor que el empuje, se dibuja más largo, y el cuerpo, sumergido del todo, descansa en el fondo de la cubeta."}
+
+### Ejemplo resuelto
+
+*Un objeto de 2 000 cm³ y 15 N de peso se sumerge por completo en agua
+($\rho = 1\,000$ kg/m³). Calcula el empuje y decide si flota o se hunde.*
+
+Al SI: $2\,000 \ \text{cm}^3 = 0{,}002 \ \text{m}^3$.
+
+$$E = 1\,000 \cdot 9{,}8 \cdot 0{,}002 = 19{,}6 \ \text{N}$$
+
+Como $E = 19{,}6$ N es **mayor** que el peso, $P = 15$ N, el objeto
+**flota**: el empuje disponible al sumergirlo del todo ya supera a su peso,
+así que en realidad no llega a hundirse entero.
+
+### Ejemplo a medias
+
+*Un objeto de 500 cm³ pesa 6 N. Calcula el empuje al sumergirlo por completo
+en agua y decide si flota o se hunde.*
+
+$$E = 1\,000 \cdot 9{,}8 \cdot 0{,}0005 = \underline{\phantom{4{,}9}} \ \text{N}$$
+
+Como el empuje es `______` (mayor/menor) que el peso de 6 N, el objeto
+`______________` (flota/se hunde).
+
+::: {.callout-tip title="Recuerda"}
+Un barco de acero flota aunque el acero sea más denso que el agua, porque su
+**forma hueca** hace que desaloje un volumen de agua enorme comparado con su
+peso: lo que importa no es el material, sino cuánto empuje genera el volumen
+completo del casco. Por eso la misma cantidad de acero, hecha una bola
+maciza, se hunde.
+:::
+
+### Ejercicios
+
+1. ● Enuncia el principio de Arquímedes con tus palabras.
+2. ●● Un objeto de 300 cm³ pesa 2 N. Calcula el empuje al sumergirlo del todo en agua y di si flota.
+3. ●● ¿Por qué flota más fácilmente en el mar que en una piscina de agua dulce?
+4. ●●● Explica, con el principio de Arquímedes, por qué un submarino puede sumergirse o subir a voluntad cambiando el agua de sus tanques de lastre.
+
+## Resumen visual
+
+**Vectores**
+
+$$F_x = F \cos(\theta) \qquad F_y = F \sin(\theta) \qquad F = \sqrt{F_x^2 + F_y^2}$$
+
+**Cinco fuerzas cotidianas**
+
+| Peso | Normal | Rozamiento | Tensión | Empuje |
+|---|---|---|---|---|
+| Hacia el centro de la Tierra | Perpendicular a la superficie | Contraria al deslizamiento | A lo largo de la cuerda | Hacia arriba, en un fluido |
+
+**Gravitación**
+
+$$F = G \cdot \frac{m_1 \cdot m_2}{r^2} \qquad G = 6{,}67 \times 10^{-11} \ \text{N} \cdot \text{m}^2/\text{kg}^2$$
+
+**Presión**
+
+$$P = \frac{F}{S} \qquad P_{\text{hid}} = \rho \, g \, h \qquad
+P_{\text{atm}} \approx 101\,325 \ \text{Pa}$$
+
+**Pascal**: $\dfrac{F_1}{S_1} = \dfrac{F_2}{S_2}$ — multiplica fuerza a costa de distancia.
+
+**Arquímedes**: $E = \rho_{\text{fluido}} \, g \, V_{\text{sumergido}}$ — flota si $E$ llega a igualar el peso.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una fuerza que no va en el eje de las demás se suma por componentes, no restando ni sumando directamente.
+2. La normal no es fija: es la que hace falta para que el cuerpo no atraviese la superficie.
+3. $P = mg$ es un caso particular de la ley de gravitación universal, no una ley aparte.
+4. La presión hidrostática crece con la profundidad; la atmosférica, con la columna de aire encima.
+5. Ni la prensa hidráulica ni Arquímedes crean fuerza de la nada: reparten presión o desalojan fluido, siempre con un balance que cuadra.
+:::
+
+## Autoevaluación
+
+1. Calcula las componentes de una fuerza de 40 N que forma 30° con la horizontal.
+2. Calcula la resultante de dos fuerzas perpendiculares de 9 N y 12 N.
+3. Una caja de 300 N está en reposo sobre el suelo sin nada más actuando. Calcula la normal.
+4. **Verdadero o falso, justificando:** «La fuerza normal siempre es igual al peso del cuerpo».
+5. Calcula la fuerza de atracción gravitatoria entre dos masas de 1 000 kg separadas 2 m.
+6. Calcula la presión hidrostática a 8 m de profundidad en agua dulce.
+7. En una prensa hidráulica, el émbolo pequeño mide 5 cm² y el grande 150 cm². Si se aplican 10 N, calcula la fuerza obtenida.
+8. Un objeto de 400 cm³ pesa 3 N. Calcula el empuje al sumergirlo del todo en agua y di si flota.
+9. **Encuentra el error.** Un alumno dice que un submarino de acero no puede flotar nunca porque el acero es más denso que el agua. ¿Dónde falla?
+10. Explica por qué la presión atmosférica disminuye al subir en avión.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $F_x = 40 \cos(30°) = 34{,}6$ N. $F_y = 40 \sin(30°) = 20$ N.
+
+2. $R = \sqrt{9^2 + 12^2} = \sqrt{81 + 144} = \sqrt{225} = 15$ N.
+
+3. $N = P = 300$ N.
+
+4. **Falso.** Solo coincide cuando el peso y la normal son las únicas fuerzas verticales. Si hay otra fuerza vertical (alguien empuja o tira), la normal cambia para que la resultante vertical siga siendo cero (si el cuerpo no acelera verticalmente).
+
+5. $F = 6{,}67 \times 10^{-11} \cdot \dfrac{1\,000 \cdot 1\,000}{2^2} = 6{,}67 \times 10^{-11} \cdot \dfrac{10^6}{4} \approx 1{,}67 \times 10^{-5}$ N.
+
+6. $P_{\text{hid}} = 1\,000 \cdot 9{,}8 \cdot 8 = 78\,400$ Pa.
+
+7. $\dfrac{10}{5} = \dfrac{F_2}{150} \Rightarrow F_2 = \dfrac{10 \cdot 150}{5} = 300$ N.
+
+8. $E = 1\,000 \cdot 9{,}8 \cdot 0{,}0004 = 3{,}92$ N. Como $3{,}92 > 3$, el objeto **flota**.
+
+9. Falla en que lo que importa no es la densidad del material aislado, sino la densidad **media** de todo el casco hueco, que incluye el aire de dentro. Un submarino puede ajustar esa densidad media llenando o vaciando de agua sus tanques de lastre, y así flotar o sumergirse a voluntad.
+
+10. Porque a mayor altitud queda menos columna de aire encima de ese punto, así que hay menos peso de aire empujando y la presión atmosférica es menor.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Componentes y suma de vectores | | | |
+| Fuerzas del entorno cotidiano | | | |
+| Ley de gravitación universal | | | |
+| Presión hidrostática y atmosférica | | | |
+| Principio de Pascal | | | |
+| Principio de Arquímedes | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Fuerza de gravedad"** — PhET Interactive Simulations, Universidad de Colorado. Muestra cómo cambia la atracción al variar masas y distancia: es el apartado 4 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/gravity-force-lab>
+- **Simulación "Bajo presión"** — PhET, Universidad de Colorado. Permite variar la profundidad y la densidad del líquido y leer la presión resultante: útil para comprobar los cálculos del apartado 5. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/under-pressure>
+- **Simulación "Flotabilidad"** — PhET, Universidad de Colorado. Compara objetos de distinta densidad y forma en varios fluidos: es el apartado 7 en directo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/buoyancy>

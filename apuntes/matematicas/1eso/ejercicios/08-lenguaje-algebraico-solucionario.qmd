@@ -1,0 +1,98 @@
+---
+title: "Solucionario — El lenguaje algebraico"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/08-lenguaje-algebraico-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Patrones y regla de formación
+
+1. Los términos siguientes son 20 y 24: cada uno suma 4 al anterior, y todos
+   son múltiplos de 4. Regla: $4n$.
+
+2. Los términos siguientes son 18 y 22: se avanza de 4 en 4 empezando en 2.
+   Regla: $4n - 2$.
+
+3. Cada término supera al anterior en 2, y el primero es 3, así que la
+   regla es $2n + 1$.
+
+4. Cada término supera al anterior en 5, y el primero es 4, así que la
+   regla es $5n - 1$.
+
+5. Cada pentágono nuevo comparte un lado con el anterior y solo aporta 4
+   cerillas nuevas, mientras que el primero necesita 5: la regla es
+   $4n + 1$. Comprobación con el quinto caso: $4 \cdot 5 + 1 = 21$.
+
+## Soluciones — 2. La variable: qué es esa letra
+
+6. $7m$, $pq$, $b^2$.
+
+7. Con $y = 4$: $y^2 = 16$ y $2y = 8$, distintos. Con $y = 2$: $y^2 = 4$ y
+   $2y = 4$, coinciden por casualidad. En general **no** son iguales.
+
+8. (a) **Generalización**: la igualdad vale para cualquier número que pongas
+   en el lugar de $a$. (b) **Variable**: $n$ recorre distintos valores según
+   cuántos pentágonos se construyan. (c) **Incógnita**: hay un único valor
+   de $y$ que hace cierta la igualdad, y hay que encontrarlo.
+
+9. No. Que dos expresiones coincidan para un valor concreto no las
+   convierte en la misma expresión. Con $y = 3$: $y^2 = 9$ y $2y = 6$, ya no
+   coinciden. Solo se igualan en los valores concretos $y=0$ e $y=2$, no
+   para cualquier $y$.
+
+## Soluciones — 3. Traducir al lenguaje algebraico
+
+10. $4x$.
+
+11. $x + \dfrac{x}{3}$.
+
+12. $3(x - 4)$.
+
+13. $3x + 5$ se lee «el triple de un número, aumentado en 5». $3(x+5)$ se
+    lee «el triple del resultado de sumarle 5 a un número».
+
+14. La altura mide $y - 4$. Perímetro: $2 \cdot [y + (y-4)] = 4y - 8$. Área:
+    $y \cdot (y - 4) = y^2 - 4y$.
+
+## Soluciones — 4. Expresiones algebraicas y valor numérico
+
+15. $5 \cdot 3 - 2 = 13$.
+
+16. $5^2 + 4 = 29$.
+
+17. $3 \cdot (-2) + 8 = -6 + 8 = 2$.
+
+18. $(-3)^2 - 3 \cdot (-3) = 9 + 9 = 18$.
+
+19. Para 60 pentágonos: $4 \cdot 60 + 1 = 241$ cerillas. Para saber cuántos
+    pentágonos completos salen con 89 cerillas, se plantea
+    $4n + 1 = 89$, de donde $n = 22$: se forman exactamente 22 pentágonos,
+    sin que sobre ni falte ninguna cerilla.
+
+## Soluciones — 5. Términos semejantes
+
+20. $9m - 4m = 5m$.
+
+21. $5x + 3y - 2y = 5x + y$.
+
+22. $(7a - 3a) + (2b - 6b) = 4a - 4b$.
+
+23. $6x - (2x - 5) = 6x - 2x + 5 = 4x + 5$.
+
+24. $4(3x-2) - 3(x+1) = 12x - 8 - 3x - 3 = 9x - 11$.
+
+## Reto final
+
+25. $5 \cdot 30 + 1 = 151$ cerillas.
+
+26. «El doble de un número» es $2x$, y «el triple de ese mismo número» es
+    $3x$. Juntando ambas partes con la suma que indica el enunciado:
+    $2x + 3x = 5x$.
+
+27. En $3n - 2$ la letra $n$ hace de **variable**: la expresión sirve para
+    cualquier valor que le demos, sin que estemos buscando uno concreto.
+    Para $n = 6$: $3 \cdot 6 - 2 = 16$.

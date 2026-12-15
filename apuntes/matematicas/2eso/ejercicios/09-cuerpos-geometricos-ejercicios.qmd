@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — Cuerpos geométricos: áreas y volúmenes"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/2eso/09-cuerpos-geometricos.qmd"
+solucionario: "apuntes/matematicas/2eso/ejercicios/09-cuerpos-geometricos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+  - codigo: "3.2"
+    texto: "Plantear variantes de un problema dado modificando alguno de sus datos o alguna condición del problema."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`09-cuerpos-geometricos-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Poliedros: elementos y clasificación
+
+1. ● ¿Cuántas caras, aristas y vértices tiene un ortoedro?
+2. ● Un balón de fútbol, ¿es un poliedro? ¿Y una tienda de campaña con forma piramidal?
+3. ●● Compara, con tus propias palabras, en qué se parecen y en qué se diferencian un prisma y un cilindro.
+4. ●● Una pirámide de base hexagonal: indica su número de caras laterales y, sumando el ápice, su número total de vértices.
+
+## 2. Prismas: cubos y ortoedros
+
+5. ● Obtén el volumen de un ortoedro que mide 3 × 4 × 7 cm.
+6. ● ¿Cuánto mide la superficie total de un cubo de arista 6 cm?
+7. ●● Un prisma recto de base cuadrada mide 6 cm de lado y 11 cm de altura. Halla su volumen y su superficie total.
+8. ●● Una piscina con forma de ortoedro mide 4 m × 3 m × 1,5 m. ¿Cuántos litros de agua contiene llena hasta el borde?
+9. ●●● Un prisma de base cuadrada tiene un volumen de 90 cm³. Imagina que triplicas la altura dejando la base igual: halla el volumen resultante. Ahora, partiendo del prisma original, triplica en su lugar el lado de la base sin tocar la altura: ¿qué volumen sale esta vez? ¿Cuál de las dos estrategias multiplica más el volumen, y por qué crees que ocurre eso?
+
+## 3. Pirámides
+
+10. ● Una pirámide de base cuadrada mide 9 cm de lado y 7 cm de altura. Halla su volumen.
+11. ● Una pirámide de base cuadrada tiene 7 cm de lado y 9 cm de apotema lateral. ¿Cuánto mide su área lateral?
+12. ●● Una pirámide de base cuadrada mide 16 cm de lado, 6 cm de altura y 10 cm de apotema lateral. Calcula su superficie total y su volumen.
+13. ●● Un prisma y una pirámide comparten base (24 cm²) y altura (9 cm). Obtén el volumen de cada figura y comprueba la relación de un tercio entre ambos.
+
+## 4. Cilindro y cono
+
+14. ● Un cilindro tiene 7 cm de radio y 5 cm de altura. Calcula su volumen (usa $\pi \approx 3{,}14$).
+15. ● ¿Cuánto mide el área lateral de un cilindro de radio 5 cm y altura 8 cm?
+16. ●● Determina la generatriz de un cono de radio 9 cm y altura 12 cm, junto con su volumen.
+17. ●● Calcula la superficie total de un cono de radio 8 cm y altura 6 cm (obtén antes la generatriz).
+18. ●●● Un cilindro y un cono comparten radio (4 cm) y altura (12 cm). Obtén ambos volúmenes y verifica de nuevo la relación de un tercio.
+
+## 5. La esfera
+
+19. ● Obtén la superficie y el volumen de una esfera de radio 4 cm.
+20. ● Determina la superficie y el volumen de una esfera de radio 9 cm.
+21. ●● Una esfera de radio 7 cm cabe justo dentro de un cilindro con el mismo radio y altura igual al diámetro. Calcula el volumen de la esfera y el del cilindro, y comprueba que se cumple la relación de dos tercios.
+22. ●● ¿Cuánto mide la superficie de una esfera de radio 12 cm?
+23. ●●● El radio de una esfera se triplica. ¿Por qué factor queda multiplicado su volumen? Relaciona la respuesta con la razón de semejanza $k^3$ vista en el tema anterior.
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 3 y 4: un cono y una pirámide de base cuadrada tienen la misma altura (10 cm) y la misma área de base (25 cm² cada una). Obtén el volumen de cada figura con su fórmula correspondiente y comprueba que ambos resultados coinciden.
+25. ●●● Une lo aprendido en los apartados 2 y 5: un cubo de arista 6 cm y una esfera de radio 3 cm tienen volúmenes distintos. Calcula ambos y determina cuál es mayor.
+26. ●●● Une lo aprendido en los apartados 4 y 5: obtén el volumen de una esfera de radio 8 cm y el de un cilindro de radio 8 cm y altura 16 cm, y confirma una vez más la relación de dos tercios de Arquímedes.

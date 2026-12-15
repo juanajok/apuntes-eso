@@ -1,0 +1,556 @@
+---
+title: "La electricidad"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 11
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La energía"
+saberes_basicos: >
+  Naturaleza eléctrica de la materia. Carga eléctrica y electrización.
+  Conductores y aislantes. La corriente continua y el circuito eléctrico.
+  Magnitudes eléctricas fundamentales: intensidad, voltaje y resistencia, y sus
+  unidades. Relación entre ellas. Conexión en serie y en paralelo. Obtención de
+  energía eléctrica a partir de distintas fuentes.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Apartado 1: el calambre al bajar del coche y el pelo que se levanta con el jersey se explican con «carga eléctrica» y «electrización por frotamiento»."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 4: leer un esquema de circuito con sus símbolos normalizados y traducirlo a los valores de intensidad, voltaje y resistencia."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+    donde: "Apartado 4: el amperímetro se conecta en serie y el voltímetro en paralelo, y el apartado 6 recoge las normas de seguridad con la corriente."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+    donde: "Apartado 6: de dónde sale la electricidad que llega al enchufe y qué diferencia hay entre generarla con gas o con viento."
+objetivos:
+  - "Explicar la electrización por frotamiento a partir del movimiento de electrones"
+  - "Identificar los cuatro elementos de un circuito y dibujarlo con símbolos normalizados"
+  - "Definir intensidad, voltaje y resistencia con sus unidades e instrumentos de medida"
+  - "Aplicar la relación entre voltaje, intensidad y resistencia para calcular la magnitud que falta"
+  - "Distinguir una conexión en serie de una en paralelo y predecir qué ocurre al fundirse una lámpara"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/FuerzasMasasCargas.pdf y 2-eso/Magnetismo.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance con que se introduce la carga eléctrica en 2º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_2eso_Energia_Medio_ambiente-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se presenta la obtención de energía eléctrica a partir de distintas fuentes. No se ha reproducido ningún texto."
+  - id: mareaverde
+    documento: "cn/Temas_2/T8_2ESO_Energia_v1.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del nivel de los ejercicios de circuitos y del orden de presentación. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Explicar la electrización por frotamiento a partir del movimiento de electrones"
+    actividades: "Apartado 1 (La materia es eléctrica), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Identificar los cuatro elementos de un circuito y dibujarlo con símbolos normalizados"
+    actividades: "Apartado 3 (El circuito eléctrico), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+  - objetivo: "Definir intensidad, voltaje y resistencia con sus unidades e instrumentos de medida"
+    actividades: "Apartado 4 (Las tres magnitudes), ejercicios de esa sección"
+    criterio: "3.1, 3.2"
+  - objetivo: "Aplicar la relación entre voltaje, intensidad y resistencia para calcular la magnitud que falta"
+    actividades: "Apartado 4 (Las tres magnitudes), ejercicios de esa sección"
+    criterio: "3.1, 3.2"
+  - objetivo: "Distinguir una conexión en serie de una en paralelo y predecir qué ocurre al fundirse una lámpara"
+    actividades: "Apartado 5 (Serie y paralelo), ejercicios de esa sección"
+    criterio: "3.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El calambre al bajar del coche\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La energía |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Multiplicar y dividir con decimales; el átomo y sus partículas (tema 5); energía y potencia (tema 9); conductores y aislantes del calor (tema 10) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** la electrización por frotamiento a partir del movimiento de electrones.
+2. **Identificar** los elementos de un circuito y dibujarlo con símbolos normalizados.
+3. **Definir** intensidad, voltaje y resistencia, con sus unidades e instrumentos.
+4. **Aplicar** la relación entre las tres para calcular la que falta.
+5. **Distinguir** serie de paralelo y predecir qué pasa al fundirse una lámpara.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $4{,}5 : 9$ y $12 : 2$.
+2. Del tema 5: ¿qué partícula del átomo tiene carga negativa y dónde está?
+3. Del tema 8: si dos cargas son del mismo signo, ¿se atraen o se repelen?
+4. Del tema 9: ¿cómo se calcula la energía en kWh a partir de la potencia?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $4{,}5 : 9 = 0{,}5$ y $12 : 2 = 6$.
+2. El **electrón**, y está en la **corteza**, lejos del núcleo.
+3. Se **repelen**. Las de signo contrario se atraen.
+4. Multiplicando la potencia en kW por el tiempo en horas.
+
+La 2 es la clave de todo el tema: si el electrón está en la corteza y no en el
+núcleo, es la partícula que se puede mover de un átomo a otro.
+:::
+
+## El calambre al bajar del coche
+
+Bajas del coche, tocas la puerta y te da un chispazo.
+
+No hay ninguna batería conectada a la carrocería ni nada enchufado. El coche está
+parado y apagado. Y sin embargo salta una chispa perfectamente visible.
+
+**¿De dónde ha salido esa electricidad?**
+
+La respuesta es que estaba dentro de ti todo el rato, y también dentro del
+asiento y del coche. Toda la materia es eléctrica: lo que ha cambiado no es que
+haya aparecido carga, sino **dónde está**.
+
+## 1. La materia es eléctrica
+
+Del tema 5 recuerdas que el átomo tiene protones positivos en el núcleo y
+electrones negativos en la corteza, y que en un átomo neutro hay tantos de unos
+como de otros.
+
+Por eso los objetos normales no dan calambre: **están neutros**, con las cargas
+compensadas.
+
+Pero los electrones de la corteza están lejos del núcleo y, en algunos
+materiales, **se pueden arrancar**. Los protones no: están encerrados en el
+núcleo y de ahí no los mueve nadie.
+
+De aquí sale toda la electricidad estática:
+
+- Un cuerpo que **pierde** electrones se queda con **carga positiva**.
+- Un cuerpo que **gana** electrones se queda con **carga negativa**.
+
+### 1.1 Electrizar por frotamiento
+
+Al frotar dos materiales distintos, uno arranca electrones al otro. Los dos
+quedan cargados, y con signos contrarios: lo que uno pierde es exactamente lo que
+el otro gana.
+
+Eso es lo del coche. Al deslizarte por el asiento, la ropa y la tapicería se
+frotan y tú te cargas. Cuando tocas el metal del coche, las cargas se reordenan
+de golpe y esa descarga es la chispa.
+
+::: {.callout-note title="Vocabulario"}
+- **Carga eléctrica**: propiedad de la materia que hace que unos cuerpos se atraigan y otros se repelan. Puede ser positiva o negativa.
+- **Electrizar**: dejar un cuerpo con carga, quitándole o dándole electrones.
+- **Culombio (C)**: unidad de carga eléctrica en el SI.
+:::
+
+Y la regla, la misma del tema 8:
+
+- Cargas **del mismo signo** → se **repelen**.
+- Cargas **de signo contrario** → se **atraen**.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que un cuerpo se carga positivamente "porque ha ganado protones".
+
+**Los protones no se mueven.** Están en el núcleo, sujetos con muchísima fuerza.
+Lo único que va de un lado a otro son los **electrones**.
+
+Un cuerpo positivo lo es porque ha **perdido** electrones y le sobran protones de
+los que ya tenía. No porque hayan llegado protones nuevos de ninguna parte.
+:::
+
+### Ejemplo resuelto
+
+*Frotas un bolígrafo de plástico con un jersey de lana y luego atrae trocitos de
+papel. Explica qué ha pasado.*
+
+Al frotar, el bolígrafo ha **arrancado electrones** a la lana. El bolígrafo queda
+con carga negativa y el jersey con carga positiva.
+
+Al acercar el bolígrafo al papel, sus cargas negativas repelen a los electrones
+del papel, que se apartan hacia el lado opuesto. La cara del papel que mira al
+bolígrafo queda entonces con carga positiva, y positivo con negativo se atraen.
+
+Por eso el papelito salta, aunque el papel entero siga siendo neutro.
+
+### Ejercicios
+
+1. ● ¿Qué partícula se mueve al electrizar un cuerpo por frotamiento?
+2. ● Un cuerpo pierde electrones. ¿Con qué carga se queda?
+3. ●● Dos globos frotados con el mismo jersey se acercan. ¿Se atraen o se repelen? ¿Por qué?
+4. ●● ¿Por qué en invierno saltan más chispazos que en verano? Pista: piensa en el aire seco.
+5. ●●● Si al frotar dos cuerpos uno se carga con $-5$ unidades, ¿qué carga tendrá el otro? Justifícalo.
+
+## 2. La corriente eléctrica
+
+Una chispa dura un instante. Para que sirva de algo, lo que hace falta es que los
+electrones se muevan **de forma continua** por un camino cerrado. Eso es la
+**corriente eléctrica**.
+
+Para que haya corriente hacen falta dos cosas:
+
+- Un material por el que los electrones puedan circular: un **conductor**.
+- Algo que los empuje sin parar: un **generador** (pila, batería, alternador).
+
+### 2.1 Conductores y aislantes
+
+| | Conductores | Aislantes |
+|---|---|---|
+| **Dejan pasar la corriente** | Sí | No |
+| **Por qué** | Tienen electrones libres que pueden moverse | Sus electrones están sujetos |
+| **Ejemplos** | Cobre, aluminio, hierro, grafito, agua salada | Plástico, madera seca, vidrio, goma, aire |
+
+Fíjate en que la lista se parece mucho a la del tema 10, la de los conductores
+del calor. No es casualidad: en los metales son **los mismos electrones libres**
+los que transportan las dos cosas.
+
+Un cable de casa lo muestra a la vez: cobre por dentro para conducir, plástico
+por fuera para aislar.
+
+### 2.2 Corriente continua
+
+En la **corriente continua (CC)** los electrones circulan siempre en el mismo
+sentido. Es la de las pilas, las baterías y los cargadores.
+
+En la **corriente alterna (CA)**, que es la del enchufe de casa, el sentido
+cambia muchas veces por segundo. En este tema trabajaremos con corriente
+continua, que es la de los circuitos que montarás en el laboratorio.
+
+### Ejercicios
+
+1. ● ¿Qué es la corriente eléctrica?
+2. ● Clasifica en conductor o aislante: cobre, goma, aluminio, vidrio.
+3. ●● ¿Por qué los cables llevan cobre por dentro y plástico por fuera?
+4. ●●● El agua destilada casi no conduce, pero el agua del mar sí. Relaciónalo con lo que aprendiste sobre disoluciones en el tema 4.
+
+## 3. El circuito eléctrico
+
+Un **circuito** es un camino **cerrado** por el que circula la corriente. Si se
+abre en cualquier punto, la corriente se para en todo el circuito a la vez.
+
+Tiene cuatro tipos de elementos:
+
+| Elemento | Para qué sirve | Ejemplos |
+|---|---|---|
+| **Generador** | Empuja los electrones | Pila, batería |
+| **Conductores** | Llevan la corriente | Cables |
+| **Receptores** | Transforman la energía eléctrica en otra | Lámpara, motor, timbre |
+| **Elementos de control** | Abren y cierran el paso | Interruptor, pulsador |
+
+Y aquí vuelve el tema 9: **un receptor no gasta electricidad, la transforma**. La
+lámpara la convierte en luz y calor; el motor, en movimiento; el timbre, en
+sonido.
+
+### 3.1 Los símbolos
+
+Los circuitos no se dibujan como son, sino con **símbolos normalizados**, iguales
+en todo el mundo:
+
+| Elemento | Símbolo |
+|---|---|
+| Pila | Dos rayas paralelas, una larga (+) y otra corta (−) |
+| Lámpara | Un círculo con una cruz dentro |
+| Interruptor | Una línea que se levanta y deja hueco |
+| Resistencia | Un rectángulo |
+| Motor | Un círculo con una M |
+| Amperímetro | Un círculo con una A |
+| Voltímetro | Un círculo con una V |
+
+Los cables se dibujan como líneas rectas, con ángulos de 90º y sin cruzarse si se
+puede evitar. Un esquema limpio se lee de un vistazo; uno enmarañado, no.
+
+### Ejercicios
+
+1. ● Nombra los cuatro tipos de elementos de un circuito.
+2. ● ¿Qué le pasa a la corriente si abres el interruptor?
+3. ●● ¿En qué transforma la energía eléctrica cada uno: una lámpara, un motor, un timbre?
+4. ●●● Dibuja el esquema de un circuito con una pila, un interruptor y dos lámparas, usando los símbolos.
+
+## 4. Las tres magnitudes
+
+Para describir lo que pasa en un circuito hacen falta tres números.
+
+| Magnitud | Qué mide | Unidad | Se mide con | Cómo se conecta |
+|---|---|---|---|---|
+| **Intensidad** ($I$) | Cuántos electrones pasan por segundo | Amperio (A) | Amperímetro | **En serie**, intercalado en el circuito |
+| **Voltaje** ($V$) | La fuerza con que el generador empuja | Voltio (V) | Voltímetro | **En paralelo**, tocando los dos extremos |
+| **Resistencia** ($R$) | La dificultad que opone un material al paso | Ohmio ($\Omega$) | Óhmetro | Con el circuito desconectado |
+
+Una comparación que ayuda, siempre que no se estire demasiado: si la corriente
+fuera agua por una tubería, la **intensidad** sería el caudal que pasa, el
+**voltaje** sería la presión de la bomba y la **resistencia** sería lo estrecha
+que es la tubería.
+
+### 4.1 Cómo se relacionan
+
+Las tres van juntas: si aumentas el voltaje pasa más corriente, y si aumentas la
+resistencia pasa menos.
+
+$$V = I \cdot R$$
+
+Y despejando salen las otras dos:
+
+$$I = \frac{V}{R} \qquad\qquad R = \frac{V}{I}$$
+
+### Ejemplo resuelto
+
+*Una lámpara de 9 $\Omega$ se conecta a una pila de 4,5 V. ¿Qué intensidad
+circula?*
+
+Nos dan voltaje y resistencia y piden intensidad, así que despejamos $I$:
+
+$$I = \frac{V}{R} = \frac{4{,}5\ \text{V}}{9\ \Omega} = 0{,}5\ \text{A}$$
+
+Circulan **0,5 amperios**. Fíjate en que las unidades encajan solas: voltios
+entre ohmios dan amperios.
+
+### Ejemplo resuelto
+
+*Por un motor conectado a 12 V pasan 2 A. ¿Cuál es su resistencia?*
+
+$$R = \frac{V}{I} = \frac{12\ \text{V}}{2\ \text{A}} = 6\ \Omega$$
+
+### Ejemplo a medias
+
+*Una resistencia de 20 $\Omega$ se conecta a 10 V.*
+
+$$I = \frac{10}{20} = \underline{\phantom{0{,}5}}\ \text{A}$$
+
+::: {.callout-tip title="Recuerda"}
+El amperímetro va **en serie** porque tiene que contar los electrones que pasan:
+la corriente debe atravesarlo.
+
+El voltímetro va **en paralelo** porque mide la diferencia entre dos puntos: hay
+que ponerlo a un lado y a otro de lo que quieras medir.
+
+Conectar un amperímetro en paralelo con la pila es la manera más rápida de
+estropearlo, porque le haría pasar toda la corriente sin resistencia.
+:::
+
+### Ejercicios
+
+1. ● ¿En qué unidad se mide la intensidad? ¿Y el voltaje?
+2. ● ¿Cómo se conecta un amperímetro?
+3. ●● Calcula la intensidad si $V = 6$ V y $R = 3\ \Omega$.
+4. ●● Calcula la resistencia si $V = 220$ V y $I = 1$ A.
+5. ●● Calcula el voltaje si $I = 0{,}2$ A y $R = 50\ \Omega$.
+6. ●●● Si conectas la misma lámpara a una pila de 4,5 V y luego a una de 9 V, ¿en cuál lucirá más? Justifícalo con la fórmula.
+
+## 5. Serie y paralelo
+
+Cuando hay más de un receptor, se pueden conectar de dos maneras, y no se
+comportan igual.
+
+### 5.1 En serie
+
+Los receptores van **uno detrás de otro**, formando un solo camino.
+
+- Por todos pasa **la misma intensidad**.
+- El voltaje de la pila **se reparte** entre ellos.
+- La resistencia total es la **suma**: $R_T = R_1 + R_2$.
+- **Si uno se funde, se apagan todos**, porque el camino se corta.
+
+### 5.2 En paralelo
+
+Cada receptor tiene **su propio camino** entre los mismos dos puntos.
+
+- Todos reciben **el mismo voltaje**, el de la pila.
+- La intensidad **se reparte** entre las ramas.
+- **Si uno se funde, los demás siguen funcionando**, porque su camino no se ha
+  tocado.
+
+### 5.3 Por qué tu casa está en paralelo
+
+Piensa en lo que pasaría si las luces de casa estuvieran en serie: al fundirse
+una bombilla se apagaría la casa entera, y además cada lámpara nueva que
+añadieras dejaría a las demás con menos voltaje y peor luz.
+
+En paralelo, cada aparato recibe los mismos 230 V y funciona con independencia
+de los otros. Por eso puedes apagar la cocina sin quedarte a oscuras en el
+salón.
+
+![La lámpara tachada es la que se ha fundido. En serie corta el único camino que hay; en paralelo solo corta el suyo.](figuras/serie-paralelo.svg){#fig-serie-paralelo fig-alt="A la izquierda, un circuito en serie: una pila y dos lámparas una detrás de otra en un único camino cerrado. La primera está fundida, marcada con un aspa roja, y al cortarse el único camino ninguna de las dos luce. A la derecha, un circuito en paralelo: la misma pila y las mismas dos lámparas, cada una en su propia rama. La primera también está fundida, pero la segunda sigue encendida porque su rama continúa cerrada."}
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 4: en un circuito en serie con dos lámparas iguales conectadas a una
+pila de 9 V, ¿qué voltaje le corresponde a cada una? ¿Y si la conexión fuera en
+paralelo?
+:::
+
+### Ejemplo resuelto
+
+*Dos resistencias de 10 $\Omega$ en serie se conectan a una pila de 20 V.
+Calcula la intensidad.*
+
+Primero la resistencia total, que en serie es la suma:
+
+$$R_T = 10 + 10 = 20\ \Omega$$
+
+Y ahora la intensidad:
+
+$$I = \frac{V}{R_T} = \frac{20}{20} = 1\ \text{A}$$
+
+Ese 1 A pasa por las dos resistencias, porque en serie la intensidad es la misma
+en todo el circuito.
+
+### Ejercicios
+
+1. ● En serie, ¿qué magnitud es igual en todos los receptores?
+2. ● En paralelo, ¿qué magnitud es igual en todos los receptores?
+3. ●● Se funde una lámpara de una guirnalda y se apagan todas. ¿Cómo estaban conectadas?
+4. ●● Tres resistencias de 5 $\Omega$ en serie a 30 V. Calcula la resistencia total y la intensidad.
+5. ●●● Explica por qué los enchufes de una casa se conectan en paralelo y no en serie, dando dos razones distintas.
+
+## 6. De dónde viene y cómo no matarse
+
+### 6.1 Del generador al enchufe
+
+La electricidad no se saca de ningún sitio: **se produce transformando otra
+energía**, como viste en el tema 9. Casi todas las centrales hacen lo mismo —girar
+un generador— y solo cambia qué lo mueve:
+
+| Central | Qué mueve el generador | ¿Renovable? |
+|---|---|---|
+| Hidroeléctrica | Agua que cae | Sí |
+| Eólica | Viento | Sí |
+| Térmica de gas o carbón | Vapor de agua calentado quemando combustible | No |
+| Nuclear | Vapor calentado por la fisión del uranio | No |
+| Fotovoltaica | (No hay generador: la luz produce corriente directamente) | Sí |
+
+La placa fotovoltaica es la excepción interesante: convierte la luz en corriente
+sin ninguna pieza que gire.
+
+### 6.2 Potencia y consumo
+
+Aquí se juntan este tema y el 9. La potencia de un aparato eléctrico sale de dos
+de las magnitudes del apartado 4:
+
+$$P = V \cdot I$$
+
+Y con esa potencia ya sabes calcular el consumo en kWh y lo que cuesta.
+
+*Ejemplo:* un aparato conectado a 230 V por el que pasan 2 A tiene una potencia
+de $230 \cdot 2 = 460$ W. En 3 horas consume $0{,}46 \cdot 3 = 1{,}38$ kWh.
+
+### 6.3 Seguridad
+
+La corriente es peligrosa porque el cuerpo humano es conductor: los líquidos que
+tenemos dentro llevan sales disueltas.
+
+Cuatro reglas que no se negocian:
+
+1. Nada de manipular enchufes ni aparatos conectados. Se desenchufa primero.
+2. **Nunca con las manos mojadas**, y nunca aparatos eléctricos cerca de la
+   bañera. El agua con sales conduce muy bien.
+3. Si alguien está recibiendo una descarga, **no se le toca**: se corta primero
+   la corriente en el cuadro.
+4. En el laboratorio se monta el circuito entero **antes** de conectar la pila, y
+   se desconecta al terminar.
+
+### Ejercicios
+
+1. ● ¿Qué mueve el generador en una central eólica?
+2. ●● Calcula la potencia de un aparato de 230 V por el que pasan 0,5 A.
+3. ●● ¿Por qué es peligroso usar un secador con las manos mojadas?
+4. ●●● Compara una central de gas y un parque eólico: qué energía transforma cada uno, cuál emite CO₂ y qué inconveniente tiene el segundo.
+
+## Resumen visual
+
+**La carga**
+
+Solo se mueven los **electrones**. Quien los pierde queda **positivo**; quien los
+gana, **negativo**. Igual signo se repele; distinto signo se atrae.
+
+**El circuito**
+
+Generador + conductores + receptor + control, siempre en camino **cerrado**.
+
+**Las tres magnitudes**
+
+| | Intensidad $I$ | Voltaje $V$ | Resistencia $R$ |
+|---|---|---|---|
+| **Unidad** | amperio (A) | voltio (V) | ohmio ($\Omega$) |
+| **Instrumento** | Amperímetro | Voltímetro | Óhmetro |
+| **Se conecta** | En serie | En paralelo | Sin corriente |
+
+$$V = I \cdot R \qquad I = \frac{V}{R} \qquad R = \frac{V}{I}
+\qquad\qquad P = V \cdot I$$
+
+**Serie frente a paralelo**
+
+| | Serie | Paralelo |
+|---|---|---|
+| **Igual en todos** | La intensidad | El voltaje |
+| **Se reparte** | El voltaje | La intensidad |
+| **Si uno se funde** | Se apagan todos | Los demás siguen |
+| **Dónde se usa** | Guirnaldas antiguas | Las casas |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Toda la materia es eléctrica; electrizar es mover electrones, nunca protones.
+2. La corriente es el movimiento continuo de electrones por un circuito cerrado.
+3. Intensidad en amperios, voltaje en voltios y resistencia en ohmios, relacionados por $V = I \cdot R$.
+4. El amperímetro va en serie y el voltímetro en paralelo.
+5. En serie se apaga todo si falla uno; en paralelo no, y por eso las casas van en paralelo.
+:::
+
+## Autoevaluación
+
+1. Explica qué le ocurre a los electrones cuando frotas un globo con un jersey.
+2. **Verdadero o falso, justificando:** *"Un cuerpo se carga positivamente porque gana protones"*.
+3. Nombra los cuatro tipos de elementos de un circuito y di para qué sirve cada uno.
+4. Di la unidad y el instrumento de medida de la intensidad, el voltaje y la resistencia.
+5. Calcula la intensidad que circula por una resistencia de 4 $\Omega$ conectada a 12 V.
+6. Una bombilla conectada a 230 V deja pasar 0,2 A. Calcula su resistencia.
+7. **Encuentra el error.** Un alumno conecta el amperímetro en paralelo con la pila. ¿Qué va a pasar y por qué?
+8. Dos resistencias de 15 $\Omega$ en serie se conectan a 30 V. Calcula la resistencia total y la intensidad.
+9. Se funde una lámpara y las demás siguen encendidas. ¿Cómo estaban conectadas? Explícalo.
+10. Calcula la potencia de un aparato de 230 V por el que pasan 3 A, y el coste de tenerlo 2 h a 0,15 €/kWh.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El frotamiento arranca electrones de un material y los pasa al otro. El globo gana electrones y queda con carga **negativa**; el jersey los pierde y queda **positivo**. La cantidad que uno gana es exactamente la que el otro pierde.
+
+2. **Falso.** Los protones están en el núcleo y no se mueven. Un cuerpo queda positivo porque ha **perdido electrones**, de modo que le sobran protones de los que ya tenía.
+
+3. **Generador**: empuja los electrones (pila). **Conductores**: llevan la corriente (cables). **Receptores**: transforman la energía eléctrica en otra (lámpara, motor). **Elementos de control**: abren y cierran el paso (interruptor).
+
+4. Intensidad: amperio (A), amperímetro. Voltaje: voltio (V), voltímetro. Resistencia: ohmio ($\Omega$), óhmetro.
+
+5. $I = V : R = 12 : 4 = 3$ A.
+
+6. $R = V : I = 230 : 0{,}2 = 1\,150\ \Omega$.
+
+7. El amperímetro tiene una resistencia casi nula, así que al ponerlo directamente entre los bornes de la pila circularía una intensidad enorme. Se estropearía el aparato y probablemente también la pila. El amperímetro debe ir **en serie**, intercalado en el circuito.
+
+8. $R_T = 15 + 15 = 30\ \Omega$. Entonces $I = 30 : 30 = 1$ A.
+
+9. **En paralelo.** Cada lámpara tiene su propio camino hasta el generador, así que cortar uno no afecta a los demás. Si hubieran estado en serie, el circuito se habría abierto y se habrían apagado todas.
+
+10. $P = V \cdot I = 230 \cdot 3 = 690$ W $= 0{,}69$ kW. En 2 h: $0{,}69 \cdot 2 = 1{,}38$ kWh. Coste: $1{,}38 \cdot 0{,}15 = 0{,}207$ €, unos 21 céntimos.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar la electrización | | | |
+| Dibujar un circuito con símbolos | | | |
+| Definir las tres magnitudes | | | |
+| Calcular con $V = I \cdot R$ | | | |
+| Distinguir serie y paralelo | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Kit de construcción de circuitos: CC"** — PhET Interactive Simulations, Universidad de Colorado. Se montan circuitos en serie y en paralelo y se conectan amperímetros y voltímetros de verdad. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/circuit-construction-kit-dc>
+- **Simulación "Globos y electricidad estática"** — PhET, Universidad de Colorado. Muestra los electrones pasando del jersey al globo, que es justo lo que este tema pide imaginar. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/balloons-and-static-electricity>

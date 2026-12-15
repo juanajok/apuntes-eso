@@ -1,0 +1,521 @@
+---
+title: "Potencias y raíces"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 3
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Comprensión del significado matemático de las potencias de números enteros
+  con exponente natural. Estudio de sus propiedades y realización de operaciones
+  y problemas sencillos con las mismas. Los cuadrados perfectos y las raíces
+  cuadradas exactas. Relaciones inversas entre las operaciones (elevar al
+  cuadrado y extraer la raíz cuadrada).
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 3: las propiedades no se enuncian, se descubren desarrollando la potencia y contando factores; y el apartado 4 pide conjeturar por qué todo número elevado a cero vale 1."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+    donde: "Apartado 5: la raíz cuadrada como operación inversa del cuadrado, igual que restar lo es de sumar; y el uso de la factorización del tema 2 para reconocer cuadrados perfectos."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 1: nombrar bien base y exponente, y leer una potencia en voz alta sin confundirla con una multiplicación."
+objetivos:
+  - "Identificar base y exponente y expresar un producto de factores iguales como potencia"
+  - "Aplicar las propiedades de las potencias de igual base"
+  - "Justificar por qué cualquier número elevado a cero vale 1"
+  - "Reconocer los cuadrados perfectos y calcular raíces cuadradas exactas"
+  - "Operar respetando la jerarquía cuando hay potencias y raíces"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/1ESO/1 03 Potencias.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "matematicas (unidades de potencias y raíces de 1º ESO)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introducen las propiedades de las potencias. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Identificar base y exponente y expresar un producto de factores iguales como potencia"
+    actividades: "Apartado 1 (Qué es una potencia), ejercicios de esa sección"
+    criterio: "8.1"
+  - objetivo: "Aplicar las propiedades de las potencias de igual base"
+    actividades: "Apartado 3 (Las propiedades, descubiertas), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Justificar por qué cualquier número elevado a cero vale 1"
+    actividades: "Apartado 4 (Los dos casos raros), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Reconocer los cuadrados perfectos y calcular raíces cuadradas exactas"
+    actividades: "Apartado 5 (La raíz cuadrada), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Operar respetando la jerarquía cuando hay potencias y raíces"
+    actividades: "Apartado 6 (Jerarquía, ahora con potencias), ejercicios de esa sección"
+    criterio: "3.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un folio doblado\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Jerarquía de las operaciones (tema 1); factorización en primos (tema 2) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** base y exponente y escribir un producto como potencia.
+2. **Aplicar** las propiedades de las potencias de igual base.
+3. **Justificar** por qué cualquier número elevado a cero vale 1.
+4. **Reconocer** los cuadrados perfectos y calcular raíces exactas.
+5. **Operar** respetando la jerarquía cuando hay potencias.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 1: en $3 + 2 \cdot 5$, ¿qué se hace primero?
+2. Calcula $2 \cdot 2 \cdot 2$ y $3 \cdot 3 \cdot 3 \cdot 3$.
+3. Del tema 2: descompón 36 en factores primos.
+4. ¿Qué número multiplicado por sí mismo da 49?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La **multiplicación**: $3 + 10 = 13$.
+2. $2 \cdot 2 \cdot 2 = 8$ y $3 \cdot 3 \cdot 3 \cdot 3 = 81$.
+3. $36 = 2^2 \cdot 3^2$, o sea $2 \cdot 2 \cdot 3 \cdot 3$.
+4. El **7**, porque $7 \cdot 7 = 49$.
+
+La 3 ya está escrita con potencias: si te ha salido, medio tema lo tienes.
+:::
+
+## Un folio doblado
+
+Coge un folio y dóblalo por la mitad. Ahora tiene 2 capas. Dóblalo otra vez: 4.
+Otra: 8.
+
+Si pudieras seguir doblando —no puedes, pero imagina que sí— **hasta 42 veces**,
+¿qué grosor tendría el montón?
+
+La respuesta cuesta creerla: pasaría de la Tierra a la Luna.
+
+Un folio mide unos 0,1 mm. Doblarlo 42 veces daría $2^{42}$ capas, que son más
+de cuatro billones. Multiplicado por el grosor, sale una distancia de cientos de
+miles de kilómetros.
+
+**¿Cómo puede algo tan pequeño crecer tanto?** Porque no crece sumando: crece
+**multiplicándose por sí mismo** una y otra vez. Y para escribir eso hace falta
+una herramienta nueva.
+
+## 1. Qué es una potencia
+
+Una **potencia** es una forma abreviada de escribir un producto de factores
+iguales:
+
+$$\underbrace{2 \cdot 2 \cdot 2 \cdot 2 \cdot 2}_{5 \text{ veces}} = 2^5 = 32$$
+
+$$a^n \quad \longrightarrow \quad
+\begin{cases}
+a & \text{la } \textbf{base}: \text{el factor que se repite} \\
+n & \text{el } \textbf{exponente}: \text{cuántas veces se repite}
+\end{cases}$$
+
+Se lee «dos elevado a cinco», o «dos a la quinta». Y hay dos lecturas con nombre
+propio:
+
+- $a^2$ se lee «a al **cuadrado**», porque es el área de un cuadrado de lado $a$.
+- $a^3$ se lee «a al **cubo**», porque es el volumen de un cubo de arista $a$.
+
+::: {.callout-note title="Vocabulario"}
+- **Potencia**: producto de varios factores iguales.
+- **Base**: el factor que se repite.
+- **Exponente**: el número de veces que se repite la base.
+- **Cuadrado perfecto**: número que es el cuadrado de un natural.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir $2^3$ con $2 \cdot 3$.
+
+$$2^3 = 2 \cdot 2 \cdot 2 = 8 \qquad \text{pero} \qquad 2 \cdot 3 = 6$$
+
+El exponente **no es un factor**: es la cantidad de veces que se escribe la
+base. Se parecen porque los dos números son los mismos, y no tienen nada que ver.
+
+El caso que más engaña es $2^2 = 4$ y $2 \cdot 2 = 4$: coinciden, y de ahí sale
+la idea equivocada. Pruébalo con $2^3$ y se rompe.
+:::
+
+### Ejemplo resuelto
+
+*Escribe como potencia y calcula: $5 \cdot 5 \cdot 5 \cdot 5$.*
+
+Se repite el 5 cuatro veces, así que la base es 5 y el exponente 4:
+
+$$5 \cdot 5 \cdot 5 \cdot 5 = 5^4 = 625$$
+
+### Ejercicios
+
+1. ● Identifica base y exponente en $7^3$.
+2. ● Escribe como potencia: $3 \cdot 3 \cdot 3 \cdot 3 \cdot 3$.
+3. ● Calcula: $2^4$, $3^3$, $10^2$.
+4. ●● Calcula y compara: $4^2$ y $2^4$. ¿Da lo mismo cambiar base y exponente?
+5. ●●● Un folio de 0,1 mm se dobla 10 veces. ¿Cuántas capas hay y qué grosor tiene el montón?
+
+## 2. Las potencias de 10
+
+Merecen apartado propio porque son las más útiles:
+
+| Potencia | Valor | Ceros |
+|---|---|---|
+| $10^1$ | 10 | 1 |
+| $10^2$ | 100 | 2 |
+| $10^3$ | 1 000 | 3 |
+| $10^6$ | 1 000 000 | 6 |
+
+La regla es directa: **el exponente indica cuántos ceros lleva el 1**.
+
+Y por eso el sistema de numeración funciona como funciona. Cuando escribes 3 407,
+en realidad estás escribiendo:
+
+$$3\,407 = 3 \cdot 10^3 + 4 \cdot 10^2 + 0 \cdot 10^1 + 7$$
+
+Cada posición vale diez veces más que la de su derecha. De ahí que se llame
+**sistema decimal posicional**.
+
+### Ejercicios
+
+1. ● ¿Cuántos ceros tiene $10^5$?
+2. ●● Escribe 2 500 como suma de potencias de diez.
+3. ●● Calcula $7 \cdot 10^4$.
+4. ●●● ¿Por qué multiplicar por 100 equivale a añadir dos ceros? Explícalo con potencias de diez.
+
+## 3. Las propiedades, descubiertas
+
+No hay que aprenderse estas reglas de memoria: salen solas si desarrollas la
+potencia y cuentas factores.
+
+### 3.1 Producto de potencias de la misma base
+
+$$2^3 \cdot 2^4 = \underbrace{(2 \cdot 2 \cdot 2)}_{3} \cdot
+\underbrace{(2 \cdot 2 \cdot 2 \cdot 2)}_{4} =
+\underbrace{2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 \cdot 2}_{7} = 2^7$$
+
+Al juntarlos, los factores se **suman**:
+
+$$a^m \cdot a^n = a^{m+n}$$
+
+### 3.2 Cociente de potencias de la misma base
+
+$$\frac{5^6}{5^4} = \frac{5 \cdot 5 \cdot 5 \cdot 5 \cdot 5 \cdot 5}
+{5 \cdot 5 \cdot 5 \cdot 5}$$
+
+Se cancelan cuatro factores arriba y abajo, y quedan dos:
+
+$$a^m : a^n = a^{m-n}$$
+
+### 3.3 Potencia de una potencia
+
+$$(3^2)^3 = 3^2 \cdot 3^2 \cdot 3^2 = 3^{2+2+2} = 3^6$$
+
+Sumar el mismo número tres veces es multiplicarlo por tres:
+
+$$(a^m)^n = a^{m \cdot n}$$
+
+### 3.4 Mismo exponente, distinta base
+
+$$2^3 \cdot 5^3 = (2 \cdot 2 \cdot 2)(5 \cdot 5 \cdot 5) =
+(2 \cdot 5)(2 \cdot 5)(2 \cdot 5) = 10^3$$
+
+$$a^n \cdot b^n = (a \cdot b)^n$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Inventarse una propiedad para la **suma**. No existe:
+
+$$2^3 + 2^4 \neq 2^7$$
+
+Compruébalo: $8 + 16 = 24$, mientras que $2^7 = 128$. No se parecen ni de lejos.
+
+Las propiedades de arriba valen para **multiplicar y dividir** potencias, nunca
+para sumarlas o restarlas. Si hay una suma, no queda otra que calcular cada
+potencia y sumar.
+:::
+
+### Ejemplo resuelto
+
+*Simplifica y calcula: $\dfrac{3^5 \cdot 3^2}{3^4}$.*
+
+Primero el numerador, que es producto de misma base:
+
+$$3^5 \cdot 3^2 = 3^{5+2} = 3^7$$
+
+Y ahora el cociente:
+
+$$\frac{3^7}{3^4} = 3^{7-4} = 3^3 = 27$$
+
+Fíjate en lo que ahorra: sin propiedades habría que calcular 3⁷ = 2 187 y 3⁴ = 81
+y dividir.
+
+### Ejemplo a medias
+
+*Simplifica: $(2^3)^2 \cdot 2^4$.*
+
+$$(2^3)^2 = 2^{3 \cdot 2} = 2^{\underline{\phantom{6}}}
+\qquad\Longrightarrow\qquad
+2^{\underline{\phantom{6}}} \cdot 2^4 = 2^{\underline{\phantom{10}}}$$
+
+### Ejercicios
+
+1. ● Simplifica: $4^2 \cdot 4^5$.
+2. ● Simplifica: $7^8 : 7^6$ y calcula el resultado.
+3. ●● Simplifica: $(5^2)^3$.
+4. ●● Calcula $2^3 + 2^2$ y comprueba que no es $2^5$.
+5. ●●● Simplifica: $\dfrac{2^6 \cdot 3^6}{6^4}$. Pista: mira la propiedad 3.4.
+
+## 4. Los dos casos raros
+
+### 4.1 Exponente 1
+
+$$a^1 = a$$
+
+Un factor repetido una sola vez es él mismo. No hay más.
+
+### 4.2 Exponente 0
+
+$$a^0 = 1 \qquad \text{(para cualquier } a \text{ distinto de cero)}$$
+
+Esto suele chocar: ¿por qué multiplicar «cero veces» da 1 y no 0?
+
+No es un capricho. Sale obligado de la propiedad del cociente. Mira:
+
+$$\frac{2^3}{2^3} = 2^{3-3} = 2^0$$
+
+Pero un número dividido entre sí mismo vale 1:
+
+$$\frac{2^3}{2^3} = \frac{8}{8} = 1$$
+
+Las dos cuentas son la misma, así que $2^0$ **tiene que valer 1** para que la
+propiedad no se rompa. Y lo mismo con cualquier base.
+
+Otra forma de verlo, bajando por la escalera:
+
+| | |
+|---|---|
+| $2^4 = 16$ | |
+| $2^3 = 8$ | (la mitad) |
+| $2^2 = 4$ | (la mitad) |
+| $2^1 = 2$ | (la mitad) |
+| $2^0 = \mathbf{1}$ | (la mitad) |
+
+Cada escalón hacia abajo divide entre 2. Siguiendo el patrón, después del 2
+viene el 1.
+
+### Ejercicios
+
+1. ● Calcula: $9^1$, $9^0$, $1^{25}$.
+2. ●● Explica con la propiedad del cociente por qué $5^0 = 1$.
+3. ●● Construye la escalera de potencias de 3 desde $3^4$ hasta $3^0$.
+4. ●●● ¿Cuánto valdría $0^0$? Busca por qué los matemáticos no se ponen de acuerdo y cita la fuente.
+
+## 5. La raíz cuadrada
+
+Elevar al cuadrado y extraer la raíz cuadrada son **operaciones inversas**,
+igual que sumar y restar, o multiplicar y dividir.
+
+$$7^2 = 49 \qquad \Longleftrightarrow \qquad \sqrt{49} = 7$$
+
+La **raíz cuadrada** de un número es el número que, elevado al cuadrado, lo da.
+
+### 5.1 Los cuadrados perfectos
+
+Un **cuadrado perfecto** es un número que es el cuadrado de un natural. Conviene
+tener los primeros en la cabeza, porque aparecen todo el rato:
+
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| $n^2$ | 1 | 4 | 9 | 16 | 25 | 36 | 49 | 64 | 81 | 100 | 121 | 144 |
+
+Solo estos números —y los que siguen: 169, 196, 225…— tienen raíz cuadrada
+**exacta** dentro de los naturales. La raíz de 50 existe, pero no es un número
+entero, y eso se estudia más adelante.
+
+### 5.2 Reconocerlos con la factorización
+
+Aquí se conecta con el tema 2. Si descompones un número en factores primos y
+**todos los exponentes son pares**, es un cuadrado perfecto:
+
+$$36 = 2^2 \cdot 3^2 \quad \longrightarrow \quad
+\sqrt{36} = 2 \cdot 3 = 6$$
+
+$$225 = 3^2 \cdot 5^2 \quad \longrightarrow \quad
+\sqrt{225} = 3 \cdot 5 = 15$$
+
+Tiene sentido: para que un número sea un cuadrado, sus factores tienen que poder
+repartirse en dos grupos iguales.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 2: descompón 100 en factores primos y comprueba con la regla de los
+exponentes pares si es un cuadrado perfecto. Después calcula su raíz sin usar la
+tabla.
+:::
+
+### Ejemplo resuelto
+
+*Calcula $\sqrt{144}$ usando la factorización.*
+
+Descomponemos:
+
+$$144 = 2^4 \cdot 3^2$$
+
+Los dos exponentes son pares, así que es cuadrado perfecto. Para la raíz, se
+divide cada exponente entre 2:
+
+$$\sqrt{144} = 2^2 \cdot 3^1 = 4 \cdot 3 = 12$$
+
+Comprobación: $12^2 = 144$. Correcto.
+
+### Ejercicios
+
+1. ● Calcula: $\sqrt{25}$, $\sqrt{81}$, $\sqrt{121}$.
+2. ● ¿Es 30 un cuadrado perfecto? ¿Por qué?
+3. ●● Usa la factorización para calcular $\sqrt{196}$.
+4. ●● Entre qué dos naturales está $\sqrt{50}$? Justifícalo.
+5. ●●● Un cuadrado tiene 169 baldosas cuadradas. ¿Cuántas hay en cada lado?
+
+## 6. Jerarquía, ahora con potencias
+
+Del tema 1 recuerdas el orden. Ahora las potencias ocupan su sitio:
+
+| Orden | |
+|---|---|
+| 1.º | Paréntesis |
+| **2.º** | **Potencias y raíces** |
+| 3.º | Multiplicaciones y divisiones, de izquierda a derecha |
+| 4.º | Sumas y restas, de izquierda a derecha |
+
+### Ejemplo resuelto
+
+*Calcula $2 + 3 \cdot 4^2$.*
+
+Primero la potencia, después la multiplicación, y al final la suma:
+
+$$2 + 3 \cdot 4^2 = 2 + 3 \cdot 16 = 2 + 48 = 50$$
+
+Si alguien multiplicara primero obtendría $2 + 12^2 = 146$, que es otra cosa.
+
+### Ejemplo resuelto
+
+*Calcula $(5 - 2)^3 + \sqrt{36}$.*
+
+$$(5-2)^3 + \sqrt{36} = 3^3 + 6 = 27 + 6 = 33$$
+
+El paréntesis va antes que la potencia, y la raíz está al mismo nivel que la
+potencia.
+
+### Ejercicios
+
+1. ● Calcula: $3 + 2^3$.
+2. ●● Calcula: $5 \cdot 2^2 - 7$.
+3. ●● Calcula: $(4 + 1)^2 - \sqrt{49}$.
+4. ●● Calcula: $100 : 5^2 + 3 \cdot 2^3$.
+5. ●●● Coloca paréntesis en $2 + 3^2 \cdot 2$ para que el resultado sea 50.
+
+## Resumen visual
+
+**Qué es**
+
+$$a^n = \underbrace{a \cdot a \cdot \ldots \cdot a}_{n \text{ veces}}
+\qquad a = \text{base}, \quad n = \text{exponente}$$
+
+Y **no** es $a \cdot n$.
+
+**Las cuatro propiedades**
+
+| | |
+|---|---|
+| Producto, misma base | $a^m \cdot a^n = a^{m+n}$ |
+| Cociente, misma base | $a^m : a^n = a^{m-n}$ |
+| Potencia de potencia | $(a^m)^n = a^{m \cdot n}$ |
+| Mismo exponente | $a^n \cdot b^n = (a \cdot b)^n$ |
+
+Para **sumar** potencias no hay propiedad: hay que calcularlas.
+
+**Los dos casos raros**
+
+$$a^1 = a \qquad a^0 = 1$$
+
+**La raíz**
+
+$$n^2 = m \iff \sqrt{m} = n$$
+
+Con factorización: exponentes todos pares → cuadrado perfecto, y la raíz se
+obtiene dividiendo cada exponente entre 2.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El exponente no es un factor: dice cuántas veces se escribe la base.
+2. Las propiedades salen de contar factores; no hay que memorizarlas.
+3. No existe ninguna propiedad para sumar potencias.
+4. $a^0 = 1$ porque es lo único que deja intacta la regla del cociente.
+5. La raíz cuadrada deshace el cuadrado, igual que restar deshace sumar.
+:::
+
+## Autoevaluación
+
+1. Explica qué son la base y el exponente y por qué $2^3$ no es $2 \cdot 3$.
+2. Escribe como potencia: $6 \cdot 6 \cdot 6 \cdot 6$.
+3. Calcula: $3^4$, $10^3$, $5^2$.
+4. Simplifica: $2^5 \cdot 2^3$ y $9^7 : 9^5$.
+5. Simplifica: $(4^2)^3$.
+6. **Verdadero o falso, justificando:** «$3^2 + 3^3 = 3^5$».
+7. Explica con la propiedad del cociente por qué $7^0 = 1$.
+8. Calcula: $\sqrt{64}$, $\sqrt{100}$, $\sqrt{169}$.
+9. Usa la factorización para decidir si 400 es cuadrado perfecto y calcular su raíz.
+10. Calcula respetando la jerarquía: $4 + 2 \cdot 3^2 - \sqrt{25}$.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La **base** es el factor que se repite y el **exponente** cuántas veces se repite. $2^3$ significa $2 \cdot 2 \cdot 2 = 8$, mientras que $2 \cdot 3 = 6$: el exponente no es un factor más, es un contador.
+
+2. $6^4$.
+
+3. $3^4 = 81$, $10^3 = 1\,000$, $5^2 = 25$.
+
+4. $2^5 \cdot 2^3 = 2^8 = 256$. $9^7 : 9^5 = 9^2 = 81$.
+
+5. $(4^2)^3 = 4^6 = 4\,096$.
+
+6. **Falso.** No hay propiedad para la suma. Calculando: $3^2 + 3^3 = 9 + 27 = 36$, mientras que $3^5 = 243$.
+
+7. Porque $\dfrac{7^3}{7^3} = 7^{3-3} = 7^0$ por la propiedad del cociente, y a la vez $\dfrac{343}{343} = 1$ porque todo número dividido entre sí mismo da 1. Las dos expresiones son la misma, luego $7^0 = 1$.
+
+8. $\sqrt{64} = 8$, $\sqrt{100} = 10$, $\sqrt{169} = 13$.
+
+9. $400 = 2^4 \cdot 5^2$. Los dos exponentes son pares, así que **sí** es cuadrado perfecto. Dividiendo cada exponente entre dos: $\sqrt{400} = 2^2 \cdot 5 = 4 \cdot 5 = 20$.
+
+10. Primero potencia y raíz, luego la multiplicación y al final sumas y restas: $4 + 2 \cdot 9 - 5 = 4 + 18 - 5 = 17$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir potencia de multiplicación | | | |
+| Aplicar las propiedades | | | |
+| Justificar el exponente cero | | | |
+| Reconocer cuadrados perfectos | | | |
+| Operar con la jerarquía | | | |
+:::
+
+## Para ampliar
+
+- **Potencias y raíces — Proyecto Descartes (RED Descartes)** — Escenas interactivas para practicar las propiedades con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Simulación "Construye un número" — PhET Interactive Simulations** — Trabaja el valor posicional del apartado 2, que es la base del sistema decimal. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/make-a-ten>

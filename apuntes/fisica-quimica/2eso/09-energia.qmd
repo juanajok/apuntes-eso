@@ -1,0 +1,459 @@
+---
+title: "La energía"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 9
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La energía"
+saberes_basicos: >
+  La energía como causa de los cambios. Tipos de energía y sus manifestaciones.
+  Transformaciones energéticas. Principio de conservación de la energía y
+  degradación. Potencia. Uso doméstico e industrial de la energía: el kilovatio
+  hora. Fuentes de energía renovables y no renovables.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Apartado 3: «gastar energía» se sustituye por «transformar energía y degradar una parte», que es lo que de verdad ocurre en un electrodoméstico."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Ejercicio ●●● del apartado 5: diseñar una medida del consumo real de un aparato de casa y contrastarla con lo que dice su etiqueta."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 5: leer la potencia en la etiqueta de un aparato, convertirla en kWh de consumo y traducirlo a euros en la factura."
+  - codigo: "6.2"
+    texto: "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+    donde: "Apartado 6: renovables frente a no renovables, y la diferencia entre las medidas que dependen de una persona y las que dependen de una decisión colectiva."
+objetivos:
+  - "Reconocer la energía por los cambios que produce y nombrar sus tipos principales"
+  - "Describir la cadena de transformaciones energéticas de un dispositivo cotidiano"
+  - "Aplicar el principio de conservación y explicar qué significa que la energía se degrade"
+  - "Calcular el consumo de un aparato en kilovatios hora a partir de su potencia y su tiempo de uso"
+  - "Clasificar una fuente de energía como renovable o no renovable y justificar la clasificación"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/Energia2.pdf y 2-eso/TrabajoGen.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_2eso_Energia_Medio_ambiente-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se secuencian los tipos de energía y las fuentes, y del tipo de actividades propuestas. No se ha reproducido ningún texto."
+  - id: mareaverde
+    documento: "cn/Temas_2/T8_2ESO_Energia_v1.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del orden de presentación y del nivel de los ejercicios. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Reconocer la energía por los cambios que produce y nombrar sus tipos principales"
+    actividades: "Apartado 1 (Qué es la energía), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Describir la cadena de transformaciones energéticas de un dispositivo cotidiano"
+    actividades: "Apartado 3 (La energía se transforma), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Aplicar el principio de conservación y explicar qué significa que la energía se degrade"
+    actividades: "Apartado 4 (Ni se crea ni se destruye), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular el consumo de un aparato en kilovatios hora a partir de su potencia y su tiempo de uso"
+    actividades: "Apartado 5 (Potencia y factura: el kilovatio hora), ejercicios de esa sección"
+    criterio: "2.2, 3.1"
+  - objetivo: "Clasificar una fuente de energía como renovable o no renovable y justificar la clasificación"
+    actividades: "Apartado 6 (De dónde sale la energía), ejercicios de esa sección"
+    criterio: "6.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una factura de la luz\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La energía |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Multiplicar y dividir con decimales; unidades y prefijos (tema 1); velocidad (tema 7); fuerza y peso (tema 8) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Reconocer** la energía por los cambios que produce y nombrar sus tipos.
+2. **Describir** la cadena de transformaciones energéticas de un aparato cotidiano.
+3. **Aplicar** el principio de conservación y explicar qué es la degradación.
+4. **Calcular** el consumo de un aparato en kWh a partir de su potencia y su tiempo de uso.
+5. **Clasificar** una fuente de energía como renovable o no renovable y justificarlo.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $2\,000 \cdot 3$ y divide el resultado entre 1 000.
+2. Del tema 1: ¿por cuánto multiplica el prefijo "kilo"?
+3. Del tema 6: ¿qué se desprende siempre en una combustión, además de gases?
+4. Del tema 8: ¿en qué unidad se mide una fuerza?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2\,000 \cdot 3 = 6\,000$, y $6\,000 : 1\,000 = 6$.
+2. Por **1 000**.
+3. **Calor** (y normalmente luz).
+4. En **newtons (N)**.
+
+La cuenta de la 1 es exactamente la que harás en el apartado 5 para calcular
+cuánto consume una estufa.
+:::
+
+## Una factura de la luz
+
+Llega a casa la factura de la electricidad y alguien dice: "hay que gastar menos
+energía".
+
+La frase suena razonable, pero encierra un problema: según la física, **la
+energía no se gasta**. No se puede destruir ni un julio. La cantidad de energía
+que hay en el universo es exactamente la misma antes y después de que enciendas
+la estufa.
+
+**Entonces, ¿qué es exactamente lo que se paga en esa factura?**
+
+Este tema termina respondiendo a eso, y la respuesta explica de paso por qué
+tiene sentido apagar la luz al salir de una habitación.
+
+## 1. Qué es la energía
+
+La **energía** es la capacidad de producir **cambios**. Donde algo cambia —se
+mueve, se calienta, se ilumina, se transforma— hay energía actuando.
+
+Igual que las fuerzas, la energía no se ve. Se reconoce por sus efectos.
+
+Su unidad en el Sistema Internacional es el **julio (J)**, que es una cantidad
+muy pequeña para lo cotidiano: levantar un libro un metro cuesta unos 10 J. Por
+eso se usan mucho el **kilojulio (kJ)**, que son 1 000 J, y en electricidad el
+kilovatio hora, que verás en el apartado 5.
+
+::: {.callout-note title="Vocabulario"}
+- **Energía**: capacidad de producir cambios.
+- **Julio (J)**: unidad de energía en el SI. Con mayúscula el símbolo, porque viene de un apellido.
+:::
+
+## 2. Los tipos de energía
+
+La energía se presenta de formas distintas según de dónde venga el cambio que
+puede producir:
+
+| Tipo | La tiene… | Ejemplo |
+|---|---|---|
+| **Cinética** | Todo lo que se mueve | Un coche circulando, el viento |
+| **Potencial gravitatoria** | Lo que está en alto y puede caer | El agua de un embalse |
+| **Potencial elástica** | Lo que está deformado y puede volver | Un muelle comprimido, un arco tensado |
+| **Térmica** | Lo que está caliente | Un radiador, una taza de café |
+| **Química** | Las sustancias que pueden reaccionar | Los alimentos, la gasolina, una pila |
+| **Eléctrica** | Las cargas en movimiento | La corriente de un enchufe |
+| **Luminosa** | La luz | El Sol, una bombilla |
+| **Nuclear** | El núcleo de los átomos | El combustible de una central nuclear |
+
+Dos de ellas dependen de cosas que ya conoces:
+
+- La **cinética** es mayor cuanto más deprisa va el cuerpo y cuanta más masa
+  tiene. Por eso un camión a 50 km/h es mucho más peligroso que una bicicleta a
+  la misma velocidad.
+- La **potencial gravitatoria** es mayor cuanto más alto está el cuerpo y más
+  masa tiene. Por eso duele más un ladrillo que cae desde un tercero que desde
+  una silla.
+
+### Ejercicios
+
+1. ● ¿Qué tipo de energía tiene un balón que rueda?
+2. ● ¿Y una pila de petaca sin usar?
+3. ●● Ordena de menor a mayor energía potencial gravitatoria: una maceta en el suelo, en un primer piso y en un quinto piso.
+4. ●● Dos coches iguales van a 30 y a 90 km/h. ¿Cuál tiene más energía cinética?
+5. ●●● Un arco tensado y una flecha en el aire. Di qué energía tiene cada uno y en qué momento se ha transformado una en otra.
+
+## 3. La energía se transforma
+
+La energía no se queda quieta en su tipo: **pasa de una forma a otra**
+constantemente. Eso es lo que aprovechamos en todos los aparatos que usamos.
+
+| Aparato | Transformación |
+|---|---|
+| Bombilla | Eléctrica → luminosa (y térmica) |
+| Estufa | Eléctrica → térmica |
+| Altavoz | Eléctrica → sonora |
+| Motor de coche | Química → cinética (y térmica) |
+| Placa solar | Luminosa → eléctrica |
+| Pila | Química → eléctrica |
+| Molino | Cinética del viento → eléctrica |
+
+Casi siempre hay más de un paso. A la sucesión de transformaciones se le llama
+**cadena energética**, y conviene aprender a escribirla entera.
+
+### Ejemplo resuelto
+
+*Describe la cadena energética de una central hidroeléctrica, desde el embalse
+hasta la bombilla de tu casa.*
+
+Paso a paso, siguiendo dónde está la energía en cada momento:
+
+1. El agua retenida arriba tiene energía **potencial gravitatoria**.
+2. Al caer por la tubería, esa energía se convierte en **cinética**.
+3. El agua en movimiento hace girar una turbina: sigue siendo **cinética**.
+4. La turbina mueve un generador, que produce energía **eléctrica**.
+5. Por el cable llega a tu casa y la bombilla la convierte en **luminosa**.
+
+$$\text{potencial} \rightarrow \text{cinética} \rightarrow \text{eléctrica}
+\rightarrow \text{luminosa}$$
+
+### Ejercicios
+
+1. ● ¿En qué transforma la energía eléctrica un altavoz?
+2. ●● Escribe la cadena energética de una linterna de pilas.
+3. ●● Escribe la cadena energética desde que comes un plato de pasta hasta que subes corriendo unas escaleras.
+4. ●●● Un coche eléctrico se enchufa, circula y frena. Describe la cadena completa e indica en qué paso se pierde energía como calor.
+
+## 4. Ni se crea ni se destruye
+
+Aquí está el principio más importante de toda la física:
+
+> **La energía ni se crea ni se destruye: únicamente cambia de forma.**
+
+Es el **principio de conservación de la energía**. En cualquier proceso, la
+energía que hay al final es exactamente la misma que había al principio; lo
+único que ha cambiado es en qué forma está.
+
+### 4.1 Entonces, ¿por qué "se gasta"?
+
+Porque hay una trampa en la palabra "transformar". En cada transformación, una
+parte de la energía acaba convertida en **calor** que se dispersa y ya no sirve
+para nada útil.
+
+- Una bombilla incandescente convertía en luz apenas una décima parte de la
+  energía eléctrica que recibía. El resto salía en forma de calor.
+- El motor de un coche desperdicia como calor bastante más de la mitad de la
+  energía química del combustible.
+- Hasta el cable por el que viaja la electricidad se calienta un poco.
+
+A eso se le llama **degradación** de la energía: no se pierde, pero se convierte
+en una forma tan repartida y a tan baja temperatura que ya no hay manera de
+recuperarla.
+
+Así que la factura de la luz no paga energía destruida. Paga **energía útil que
+tú has degradado**, y que hay que volver a producir en otro sitio.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que un aparato "consume" o "gasta" energía como si la hiciera desaparecer.
+
+Lo que hace un aparato es **transformarla**, y en el camino degradar una parte en
+calor. La energía sigue existiendo: está en el aire de la habitación, un poco
+más caliente.
+
+Fíjate en la consecuencia práctica: **una estufa eléctrica es el único aparato
+que aprovecha el 100 %**, porque su objetivo es precisamente calentar. En todos
+los demás, el calor es la pérdida.
+:::
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: en la cadena de la central hidroeléctrica, ¿en cuáles de los
+cinco pasos crees que se degrada algo de energía en forma de calor? Piensa en el
+rozamiento.
+:::
+
+### Ejemplo resuelto
+
+*Una bombilla LED recibe 10 J de energía eléctrica y emite 8 J de luz. ¿Se
+cumple el principio de conservación?*
+
+Sí, pero hay que buscar los 2 J que faltan. No han desaparecido: se han
+transformado en **calor** y han pasado al aire.
+
+$$10\ \text{J (eléctrica)} = 8\ \text{J (luz)} + 2\ \text{J (calor)}$$
+
+La suma cuadra. Y de paso te dice que esa bombilla aprovecha el 80 % de lo que
+recibe, que es muchísimo mejor que una incandescente.
+
+### Ejercicios
+
+1. ● Enuncia el principio de conservación de la energía.
+2. ●● Un motor recibe 500 J y produce 150 J de energía cinética. ¿Cuánta se ha degradado y en qué forma?
+3. ●● ¿Por qué se calienta el cargador del móvil mientras carga?
+4. ●● Explica por qué es incorrecto decir "he gastado energía".
+5. ●●● Si la energía nunca se destruye, ¿por qué tiene sentido preocuparse por ahorrarla? Razónalo con la idea de degradación.
+
+## 5. Potencia y factura: el kilovatio hora
+
+Para leer una factura hace falta una magnitud más: la **potencia**, que dice
+cuánta energía transforma un aparato **en cada segundo**.
+
+$$P = \frac{E}{t}$$
+
+Su unidad es el **vatio (W)**, que es un julio por segundo. Y en la práctica se
+usa el **kilovatio (kW)**, que son 1 000 W.
+
+Despejando sale lo que de verdad interesa:
+
+$$E = P \cdot t$$
+
+Si la potencia va en **kilovatios** y el tiempo en **horas**, la energía sale
+directamente en **kilovatios hora (kWh)**, que es la unidad que aparece en la
+factura.
+
+::: {.callout-tip title="Recuerda"}
+El kilovatio hora es una unidad de **energía**, no de potencia, por mucho que
+lleve "kilovatio" en el nombre. Es la energía que transforma un aparato de 1 kW
+funcionando durante 1 hora.
+
+Equivale a 3 600 000 J, o sea 3,6 MJ. Se usa porque los julios darían números
+incómodamente grandes en una factura.
+:::
+
+### Ejemplo resuelto
+
+*Una estufa de 2 000 W funciona 3 horas al día. ¿Cuánta energía consume al día?
+Si el kWh cuesta 0,15 €, ¿cuánto supone?*
+
+Primero pasamos la potencia a kilovatios, porque queremos el resultado en kWh:
+
+$$P = 2\,000\ \text{W} = 2\ \text{kW}$$
+
+Ahora la energía:
+
+$$E = P \cdot t = 2\ \text{kW} \cdot 3\ \text{h} = 6\ \text{kWh}$$
+
+Y el coste:
+
+$$6\ \text{kWh} \cdot 0{,}15\ \text{€/kWh} = 0{,}90\ \text{€ al día}$$
+
+Que en un mes de invierno son unos 27 €, solo por esa estufa.
+
+### Ejemplo a medias
+
+*Una bombilla LED de 10 W está encendida 5 horas.*
+
+$$P = 10\ \text{W} = 0{,}010\ \text{kW}
+\qquad
+E = 0{,}010 \cdot 5 = \underline{\phantom{0{,}05}}\ \text{kWh}$$
+
+Compara ese número con los 6 kWh de la estufa. Es lo que explica por qué el
+gasto de calefacción pesa mucho más en la factura que el de la iluminación.
+
+### Ejercicios
+
+1. ● ¿Qué mide la potencia? ¿En qué unidad?
+2. ● Pasa a kilovatios: 1 500 W, 800 W, 60 W.
+3. ●● Un horno de 2,5 kW funciona 1,5 h. Calcula la energía en kWh.
+4. ●● Con el kWh a 0,15 €, ¿cuánto cuesta tener encendida 4 h una televisión de 100 W?
+5. ●●● Diseña una manera de comprobar cuánto consume de verdad un aparato de tu casa durante una semana, y compáralo con lo que dice su etiqueta. Di qué datos apuntarías.
+
+## 6. De dónde sale la energía
+
+Las **fuentes de energía** son los recursos de los que la obtenemos. Se
+clasifican por una pregunta sencilla: ¿se agotan?
+
+| | No renovables | Renovables |
+|---|---|---|
+| **Se agotan** | Sí, y a escala humana no se reponen | No, o se reponen solas |
+| **Cuáles** | Carbón, petróleo, gas natural, uranio | Solar, eólica, hidráulica, biomasa, geotérmica |
+| **CO₂** | Los combustibles fósiles emiten mucho | Prácticamente nada al producir |
+| **Problema** | Se acaban y calientan el planeta | Dependen del sol o del viento; ocupan territorio |
+
+Los tres primeros de la columna izquierda son los **combustibles fósiles**, y
+tienen un origen curioso: son restos de seres vivos de hace millones de años.
+Cuando quemas gasolina estás liberando energía que el Sol dejó guardada en unas
+algas del Jurásico.
+
+Eso explica las dos cosas a la vez: por qué contienen tanta energía y por qué no
+se reponen. Tardaron millones de años en formarse y los estamos quemando en dos
+siglos.
+
+### Ejercicios
+
+1. ● Clasifica: viento, carbón, sol, gas natural.
+2. ●● ¿Por qué el petróleo se considera no renovable si sigue habiendo yacimientos?
+3. ●● ¿Qué inconveniente tiene la energía solar frente a una central de gas?
+4. ●●● Elige una medida de ahorro energético que dependa de ti y otra que dependa de una decisión colectiva. Explica por qué hacen falta las dos.
+
+## Resumen visual
+
+**Qué es**
+
+Energía = capacidad de producir cambios. Se mide en **julios (J)**.
+
+**Tipos principales**
+
+Cinética · Potencial (gravitatoria y elástica) · Térmica · Química · Eléctrica ·
+Luminosa · Nuclear
+
+**Las dos ideas que hay que entender juntas**
+
+| Principio de conservación | Degradación |
+|---|---|
+| La energía no se crea ni se destruye | Pero en cada paso una parte acaba en calor disperso |
+| La cantidad total no cambia | Y esa parte ya no sirve para nada útil |
+| Por eso no se "gasta" | Por eso sí hay que ahorrar |
+
+**Para leer una factura**
+
+$$P = \frac{E}{t} \qquad E = P \cdot t \qquad
+\text{[kW]} \cdot \text{[h]} = \text{[kWh]}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La energía es la capacidad de producir cambios y se mide en julios.
+2. Se presenta en muchas formas y pasa de unas a otras en cadenas de transformaciones.
+3. Ni se crea ni se destruye: la cantidad total siempre se conserva.
+4. Pero se degrada: en cada transformación una parte se pierde como calor disperso, y por eso conviene ahorrar.
+5. Consumo en kWh = potencia en kW × tiempo en horas. El kWh es energía, no potencia.
+:::
+
+## Autoevaluación
+
+1. Define energía y di su unidad en el SI.
+2. Di qué tipo de energía predomina en: un embalse lleno, una goma estirada, un plato de comida, una taza de café.
+3. Escribe la cadena energética de un secador de pelo enchufado.
+4. **Verdadero o falso, justificando:** *"Cuando enciendo una bombilla, destruyo energía eléctrica"*.
+5. Un motor recibe 800 J y entrega 300 J útiles. ¿Cuánta energía se ha degradado y en qué forma?
+6. Explica con tus palabras qué significa que la energía se degrada.
+7. Calcula la energía en kWh que consume un aparato de 1 500 W funcionando 4 horas.
+8. **Encuentra el error.** Un alumno escribe: *"La potencia de mi horno es de 3 kWh"*. ¿Dónde falla?
+9. Con el kWh a 0,15 €, ¿cuánto cuesta usar un microondas de 1 000 W durante media hora al día en un mes de 30 días?
+10. Clasifica en renovable o no renovable y justifica: biomasa, uranio, energía eólica, petróleo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La capacidad de producir cambios. Su unidad es el **julio (J)**.
+
+2. Embalse lleno: **potencial gravitatoria**. Goma estirada: **potencial elástica**. Plato de comida: **química**. Taza de café: **térmica**.
+
+3. Eléctrica → térmica (la resistencia que calienta) y cinética (el motor del ventilador), y una parte acaba en sonora, que es el ruido.
+
+4. **Falso.** La energía no se destruye nunca. La bombilla **transforma** la energía eléctrica en luminosa y en térmica. La suma de las dos es igual a la eléctrica que entró.
+
+5. $800 - 300 = 500$ J, degradados en forma de **calor** que se dispersa por el aire y las piezas del motor.
+
+6. Que en cada transformación una parte de la energía acaba convertida en calor repartido por el entorno, a temperatura baja. No desaparece, pero queda tan dispersa que ya no se puede aprovechar para producir ningún cambio útil.
+
+7. $1\,500\ \text{W} = 1{,}5$ kW. Entonces $E = 1{,}5 \cdot 4 = 6$ kWh.
+
+8. Ha confundido potencia con energía. El kWh mide **energía**; la potencia se mide en **kW**. Debería decir "la potencia de mi horno es de 3 kW".
+
+9. $1\,000\ \text{W} = 1$ kW. Al día: $1 \cdot 0{,}5 = 0{,}5$ kWh. En 30 días: $0{,}5 \cdot 30 = 15$ kWh. Coste: $15 \cdot 0{,}15 = 2{,}25$ €.
+
+10. **Renovables**: biomasa (se repone cultivando) y eólica (el viento no se agota). **No renovables**: uranio y petróleo, porque las reservas son limitadas y tardarían millones de años en reponerse.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Nombrar los tipos de energía | | | |
+| Escribir una cadena energética | | | |
+| Aplicar la conservación | | | |
+| Explicar la degradación | | | |
+| Calcular un consumo en kWh | | | |
+| Clasificar fuentes de energía | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Formas y cambios de energía"** — PhET Interactive Simulations, Universidad de Colorado. Se ve cómo la energía va cambiando de forma y cuánta se pierde como calor en cada paso. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/energy-forms-and-changes>
+- **Simulación "Parque de patinaje: energía"** — PhET, Universidad de Colorado. Muestra en tiempo real cómo la energía potencial se convierte en cinética y qué ocurre al añadir rozamiento. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/energy-skate-park-basics>

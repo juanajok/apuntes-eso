@@ -1,0 +1,80 @@
+---
+title: "Solucionario — El movimiento"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/09-movimiento-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El sistema de referencia
+
+1. Un pasajero dormido en un avión está en reposo respecto a su asiento, pero se mueve a varios cientos de kilómetros por hora respecto al suelo.
+
+2. Respecto a la superficie de la Tierra (el suelo).
+
+3. El observador quieto junto a la cinta ve a la persona moverse a una velocidad que es la suma de su ritmo de andar más la velocidad propia de la cinta; la propia persona, en cambio, solo nota su ritmo de paso habitual respecto a la cinta, sin percibir directamente esa velocidad añadida.
+
+4. Sí tiene sentido, pero solo si se añade respecto a qué sistema de referencia: la Luna se mueve claramente respecto a la Tierra (la orbita), pero apenas cambia de posición respecto a sí misma o a un observador situado en ella.
+
+## Soluciones — 2. Escalares y vectoriales
+
+5. Tiempo: escalar. Fuerza: vectorial. Densidad: escalar. Posición: vectorial.
+
+6. Porque el volumen queda completamente descrito con un número y su unidad, sin que haga falta ninguna dirección; el desplazamiento, en cambio, no queda determinado si no se dice también hacia dónde apunta, porque el mismo número de metros en sentidos distintos te deja en sitios distintos.
+
+7. En módulo va más rápido el que circula a $+12$ m/s (12 m/s frente a 8 m/s). No van en el mismo sentido, porque tienen signos distintos.
+
+8. Por ejemplo, un desplazamiento de 5 m hacia el norte y otro de 5 m hacia el este: ambos tienen el mismo módulo, pero son vectores distintos porque apuntan en direcciones diferentes.
+
+## Soluciones — 3. Trayectoria, espacio recorrido y desplazamiento
+
+9. La piedra lanzada horizontalmente describe una trayectoria curva (una parábola). La punta del ventilador describe una trayectoria circular.
+
+10. Espacio recorrido: $2 \cdot 250 = 500$ m. Desplazamiento: **0 m**, porque acaba en el punto de partida.
+
+11. Recorrido total: $5 + 2 = 7$ km. Desplazamiento: $5 - 2 = 3$ km hacia el este.
+
+12. Sí: ocurre siempre que el movimiento sea en línea recta y sin cambiar de sentido. Por ejemplo, si caminas 10 m hacia el este sin detenerte ni volver atrás, el espacio recorrido es 10 m y el módulo del desplazamiento también es 10 m, sin que ninguno de los dos sea cero.
+
+## Soluciones — 4. La velocidad
+
+13. $v_m = \frac{150}{2{,}5} = 60$ km/h.
+
+14. $60 : 3{,}6 \approx 16{,}7$ m/s.
+
+15. $2$ min $30$ s $= 150$ s. $v_m = \frac{200}{150} \approx 1{,}33$ m/s, que equivalen a $1{,}33 \cdot 3{,}6 \approx 4{,}8$ km/h.
+
+16. $12$ km $= 12\,000$ m. $t = \frac{12\,000}{20} = 600$ s, es decir 10 minutos.
+
+17. No es 60 km/h. El primer tramo tarda $\frac{80}{40} = 2$ h y el segundo $\frac{80}{80} = 1$ h, así que el tiempo total es 3 h para 160 km: $v_m = \frac{160}{3} \approx 53{,}3$ km/h. Sale menos de 60 km/h porque pasas más tiempo circulando a la velocidad más baja, y ese tramo pesa más en la media real que en una simple media aritmética de las dos velocidades.
+
+## Soluciones — 5. La aceleración
+
+18. $90 : 3{,}6 = 25$ m/s. $a = \frac{25 - 0}{6} \approx 4{,}17$ m/s².
+
+19. $a = \frac{3 - 15}{4} = \frac{-12}{4} = -3$ m/s². El signo negativo tiene sentido porque la velocidad (positiva) está disminuyendo: al tener signos opuestos la aceleración y la velocidad, el cuerpo frena.
+
+20. $v = a \cdot t = 3 \cdot 8 = 24$ m/s.
+
+21. Está frenando: la velocidad es negativa y la aceleración es positiva, así que tienen signos opuestos, y esa es precisamente la condición para que un cuerpo esté frenando, con independencia del sentido en que se mueva.
+
+## Soluciones — 6. Las gráficas dicen cosas distintas
+
+22. Una línea horizontal: la velocidad no cambia con el tiempo.
+
+23. Una línea horizontal: la posición no cambia con el tiempo, así que el cuerpo está parado.
+
+24. Entre $t=0$ s y $t=1$ s: $v = \frac{15 - 0}{1 - 0} = 15$ m/s. Entre $t=2$ s y $t=3$ s: $v = \frac{45 - 30}{3 - 2} = 15$ m/s. Sale el mismo valor en los dos intervalos, así que la velocidad es constante.
+
+25. La gráfica tendría tres tramos: del segundo 0 al 4, una recta inclinada hacia arriba (la posición crece al correr); del segundo 4 al 7, un tramo horizontal (está parado y su posición no cambia); a partir del segundo 7, de nuevo una recta inclinada hacia arriba, con la misma inclinación que el primer tramo si vuelve a correr al mismo ritmo.
+
+26. En la gráfica velocidad-tiempo, la línea sería una recta inclinada que desciende progresivamente desde el valor inicial hasta llegar a cero, y a partir de ahí se mantendría horizontal sobre el cero. En la gráfica posición-tiempo, la línea sería una curva cada vez menos inclinada (se va aplanando poco a poco) hasta quedar completamente horizontal en el instante en que el cuerpo se detiene.
+
+## Reto final
+
+27. Como los dos completan una vuelta al circuito circular y vuelven al punto de partida, el espacio recorrido de cada uno es 3 km y el desplazamiento de cada uno es 0 km. Pasando los tiempos a horas: 12 minutos son $0{,}2$ h y 15 minutos son $0{,}25$ h. La velocidad media del primero es $\frac{3}{0{,}2} = 15$ km/h, y la del segundo es $\frac{3}{0{,}25} = 12$ km/h.
+
+28. Como el tren circula marcha atrás, su velocidad es negativa. Como va cada vez más despacio hasta detenerse, el módulo de esa velocidad disminuye con el tiempo, lo que exige que la aceleración tenga signo contrario al de la velocidad, es decir, positivo. Ese mismo signo positivo de la aceleración es el que tendría un tren que acelerase hacia delante partiendo del reposo, donde la velocidad también es positiva y creciente; en ese caso, al compartir signo la aceleración y la velocidad, el tren acelera en vez de frenar. La diferencia entre las dos situaciones no está en el signo de la aceleración por sí solo, sino en si coincide o no con el signo de la velocidad en cada caso.

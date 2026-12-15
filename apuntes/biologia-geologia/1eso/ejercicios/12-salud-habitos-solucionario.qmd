@@ -1,0 +1,98 @@
+---
+title: "Solucionario — La salud y los hábitos saludables"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/12-salud-habitos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es la salud
+
+1. Las tres dimensiones son la **física**, la **mental** y la **social**.
+
+2. Por ejemplo, una persona con asma bien controlada con su tratamiento, que hace deporte con normalidad, se siente bien consigo misma y tiene una vida social activa, puede considerarse una persona sana según esta definición, aunque conviva con una enfermedad crónica: lo que cuenta es su bienestar global, no la ausencia total de cualquier problema físico.
+
+3. Porque las tres dimensiones se sostienen entre sí. Alguien puede cuidar mucho su alimentación y su ejercicio físico y, aun así, no estar sano si vive con mucho estrés, se siente solo o no tiene con quién contar: la falta de bienestar mental o social acaba repercutiendo también en el cuerpo, por ejemplo a través del sueño o de las defensas.
+
+4. Porque prevenir suele costar poco esfuerzo mantenido en el tiempo, mientras que curar una enfermedad ya instalada suele exigir tratamientos más largos, más caros y con más sufrimiento. Por ejemplo, cepillarse los dientes a diario cuesta unos minutos, mientras que tratar una caries avanzada requiere varias visitas al dentista, molestias y un coste mucho mayor que si se hubiera prevenido desde el principio.
+
+## Soluciones — 2. Alimentos y nutrientes
+
+5. Las legumbres aportan sobre todo **proteínas** (además de hidratos de carbono y fibra). El aceite de oliva aporta sobre todo **grasas**.
+
+6. Los **minerales** son reguladores (y también forman estructuras como huesos y dientes). Los **hidratos de carbono** son energéticos. El **agua** es reguladora.
+
+7. Dos cualesquiera: el aceite de oliva, los frutos secos o el pescado azul. El cuerpo necesita grasas porque forman parte de las membranas de todas sus células, permiten absorber algunas vitaminas y constituyen una reserva de energía.
+
+8. Porque los alimentos suelen combinar varias sustancias útiles a la vez. Por ejemplo, la leche no solo aporta calcio: también aporta proteínas, agua y algo de grasa, todo junto en el mismo vaso.
+
+9. Los **garbanzos** aportan proteínas, hidratos de carbono, fibra y minerales. El **pimiento** y el **tomate** aportan vitaminas, minerales, fibra y agua. El **atún** aporta proteínas y grasas saludables. El **aceite de oliva** aporta grasas. En conjunto, ese plato reúne los tres grupos funcionales: energéticos, plásticos y reguladores.
+
+## Soluciones — 3. Una alimentación equilibrada
+
+10. Cuatro cualesquiera: variada, con abundancia de vegetales, con cereales preferiblemente integrales, con el agua como bebida principal, poco procesada y suficiente para la actividad de cada persona.
+
+11. Porque los refrescos azucarados aportan una gran cantidad de azúcar sin apenas otros nutrientes, y tomarlos a diario en vez de agua suma un exceso de azúcar que no aparece en ninguna recomendación de alimentación equilibrada. El agua, en cambio, cubre la misma necesidad de hidratación sin ese añadido.
+
+12. Tres motivos: promete un resultado rápido y espectacular («adelgaza sin esfuerzo»), lo cual no encaja con cómo funciona el cuerpo; usa la palabra «toxinas» de forma vaga, sin decir cuáles ni cómo las elimina, y ninguna infusión hace eso por sí sola; y habría que comprobar quién respalda esa afirmación, porque si solo la avala quien vende el producto, no es una prueba fiable.
+
+13. Porque eliminar un grupo entero de alimentos sin necesidad médica suele generar carencias de los nutrientes que ese grupo aportaba, y porque ninguna investigación seria recomienda prohibiciones tan drásticas sin una razón de salud concreta detrás: suele ser una señal de que la dieta se apoya más en una moda que en evidencia.
+
+14. Respuesta abierta: debe aplicar al menos dos de las señales de alarma del apartado (resultados rápidos, alimentos «milagro», prohibición de grupos enteros, respaldo de una sola persona) y citar de dónde ha sacado la recomendación analizada.
+
+## Soluciones — 4. La imagen corporal y lo que la rodea
+
+15. Porque esas imágenes están seleccionadas, iluminadas, posadas y casi siempre editadas o generadas digitalmente. No muestran cómo son los cuerpos reales del día a día, ni siquiera el de la persona que aparece en la fotografía.
+
+16. Porque el aspecto externo de una persona no indica de forma fiable cómo está por dentro: alguien puede parecer «muy sano» y no estarlo, y alguien puede tener un aspecto poco convencional y estar perfectamente sano. La salud depende de factores físicos, mentales y sociales que no se ven a simple vista.
+
+17. Se puede acudir a la familia, al tutor o tutora, al departamento de orientación del centro, o a un médico o médica. Cualquiera de esas vías sirve para empezar, y contarlo pronto ayuda a que la situación mejore antes.
+
+18. Porque es una enfermedad real, con una base que afecta al funcionamiento del cuerpo y de la mente, igual que otras enfermedades reconocidas. Nadie elige tenerla ni la mantiene por gusto o por capricho, y por eso tiene tratamiento y quien la sufre no tiene la culpa de padecerla.
+
+19. Respuesta abierta y personal. Debe identificar si el contenido observado promete resultados rápidos, muestra cuerpos muy editados o poco representativos, y si detrás hay algún producto o servicio que se intenta vender, relacionándolo con lo explicado en el apartado.
+
+## Soluciones — 5. Relaciones de buen trato
+
+20. Dos cualesquiera: acepta un «no» sin insistir, anima a tener otras amistades, habla los problemas cuando surgen, o respeta el espacio y las cosas de la otra persona.
+
+21. Dos cualesquiera: presiona hasta conseguir que cedas, intenta controlar con quién hablas, humilla o grita para tener razón, o revisa el móvil y exige contraseñas.
+
+22. Porque revisar el móvil de otra persona o exigirle sus contraseñas es una forma de **control**, no de cariño: busca vigilar y limitar la libertad de esa persona en vez de confiar en ella. Una relación sana se construye sobre la confianza, no sobre la vigilancia.
+
+23. Porque el buen trato exige que todas las personas reciban el mismo respeto, sea cual sea su forma de sentir o de querer. Juzgar o rechazar a alguien por su orientación o su identidad rompe la base de igualdad y respeto que define a una relación de buen trato.
+
+24. Respuesta abierta y personal. Debe identificar al menos una señal de cada columna de la tabla (buen trato / trato que no lo es) presente en el ejemplo elegido, explicando por qué corresponde a cada categoría.
+
+## Soluciones — 6. Sueño, movimiento y pantallas
+
+25. A esa edad se recomiendan en torno a **nueve o diez horas** de sueño.
+
+26. Se recomienda alrededor de **una hora al día** de actividad física de intensidad moderada o alta.
+
+27. Tres cualesquiera: se consolida lo aprendido durante el día, se libera la hormona del crecimiento y el sistema inmunitario se recupera.
+
+28. Porque el sedentarismo no depende solo de si haces deporte algún día de la semana, sino de cuántas horas seguidas pasas sentado el resto de los días. Entrenar dos horas el sábado no compensa pasar el resto de la semana sentado sin apenas moverse: lo que ayuda es levantarse con frecuencia todos los días, no concentrar el movimiento en un solo momento.
+
+29. Respuesta abierta y personal. El análisis debe señalar, por ejemplo, si las horas de pantalla antes de dormir están recortando las horas de sueño, o si el tiempo sentado desplaza al tiempo de movimiento, y proponer un cambio concreto y realizable, no una promesa vaga.
+
+## Soluciones — 7. Las drogas
+
+30. Una **droga** es cualquier sustancia que altera el funcionamiento del sistema nervioso. La **dependencia** es la necesidad de seguir consumiendo esa sustancia que puede generar su consumo repetido.
+
+31. Porque «legal» significa que su venta está permitida para personas adultas, no que carezca de efectos dañinos. El alcohol y el tabaco son legales y están, precisamente por ser los más consumidos, entre las drogas que más daño causan a la salud.
+
+32. Porque el cerebro de una persona adolescente todavía se está formando y reorganizando, y las sustancias que alteran el sistema nervioso interfieren en ese proceso de desarrollo. En una persona adulta, cuyo cerebro ya ha completado su formación, el mismo consumo causa un daño relativamente menor, aunque siga siendo perjudicial.
+
+33. Porque en el momento en que aparece la presión del grupo no siempre da tiempo a pensar una respuesta con calma. Tener ya decidida de antemano una excusa o un plan permite reaccionar rápido sin tener que improvisar bajo presión, lo que hace mucho más fácil mantener la decisión de no consumir.
+
+34. Respuesta abierta. Por ejemplo: «La mayoría de los chicos y chicas de tu edad no beben alcohol, aunque lo parezca por lo que se ve en redes o se comenta en el grupo». Se apoya en el dato del apartado de que las encuestas muestran que, a estas edades, la mayoría de las personas no consume, y que la sensación de que «todo el mundo lo hace» es un espejismo.
+
+## Soluciones — Reto final
+
+35. Dormir menos horas de las recomendadas afecta a la dimensión **física**, porque el cuerpo no completa procesos como la liberación de la hormona del crecimiento o la recuperación del sistema inmunitario. Y afecta también a la dimensión **mental**, porque durante el sueño se consolida lo aprendido durante el día y descansar mal empeora el ánimo y la capacidad de gestionar el estrés. Un mismo mal hábito, el de dormir poco, puede así deteriorar dos dimensiones de la salud a la vez, porque están conectadas entre sí.
+
+36. Se le podría explicar que la sensación de que «todos beben» suele ser un espejismo: las encuestas muestran que a esa edad la mayoría de los chicos y chicas no consume alcohol, así que no está solo en su decisión de no hacerlo, y puede ayudarle tener pensada de antemano una excusa para las próximas ocasiones. Sobre las comparaciones con cuerpos de redes, se le podría recordar que esas imágenes suelen estar editadas y seleccionadas, que no representan cuerpos reales, y que compararse con ellas es compararse con algo que no existe; si la preocupación por su cuerpo le pesa, merece la pena que se lo cuente a un adulto de confianza.

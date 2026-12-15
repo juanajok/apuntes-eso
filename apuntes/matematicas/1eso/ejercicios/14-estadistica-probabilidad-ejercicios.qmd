@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Estadística y probabilidad"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 14
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/14-estadistica-probabilidad.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/14-estadistica-probabilidad-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Interpretar enunciados de problemas matemáticos sencillos organizando los datos dados, estableciendo las relaciones básicas y directas entre ellos y analizando las preguntas formuladas."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+  - codigo: "8.1"
+    texto: "Comunicar la información utilizando el lenguaje matemático apropiado, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`14-estadistica-probabilidad-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. De qué habla la estadística
+
+1. ● Distingue población y muestra: se entrevista a 150 pasajeros de un aeropuerto por el que pasan 20 000 personas al día.
+2. ● Clasifica estas variables: equipo de fútbol favorito, número de hijos, peso corporal.
+3. ●● Además del ahorro de tiempo, ¿qué otra ventaja tiene trabajar con una muestra bien elegida en vez de con toda la población?
+4. ●●● Una encuesta sobre el uso del transporte público se realiza solo a las personas que esperan en una parada de autobús. ¿Qué sesgo tiene esa muestra?
+
+## 2. Tablas de frecuencias
+
+5. ● Construye la tabla de frecuencias absolutas de estos datos: 3, 4, 3, 6, 4, 3, 5.
+6. ●● Con esos mismos datos, calcula las frecuencias relativas y los porcentajes correspondientes.
+7. ●● Pregunta a varios compañeros cuántas horas duermen un día cualquiera y organiza los resultados en una tabla.
+8. ●●● En una tabla estadística, un valor tiene frecuencia relativa 0,2 y frecuencia absoluta 6. Deduce el tamaño total de esa muestra.
+
+## 3. Gráficos: cuál usar
+
+9. ● ¿Qué tipo de gráfico emplearías para mostrar el medio de transporte que usa cada alumno para ir al instituto?
+10. ●● Calcula el ángulo del sector que le correspondería a una categoría que supone el 15 % del total.
+11. ●● Con la tabla de frecuencias que obtuviste en el apartado 2, dibuja el diagrama de barras correspondiente.
+12. ●●● En una encuesta se pregunta «¿qué días de la semana practicas deporte?» permitiendo marcar varios días a la vez. ¿Por qué un diagrama de sectores no sería adecuado para mostrar esos resultados?
+
+## 4. Medidas: centro y dispersión
+
+13. ● Calcula la media de 2, 6, 10 y 14.
+14. ● Halla la moda y el rango de: 6, 2, 8, 2, 9, 2, 5.
+15. ●● Obtén la media, la moda y también el rango de esta serie: 7, 9, 7, 12, 7, 8, 15.
+16. ●● Dos equipos de baloncesto anotan, de media, 60 puntos por partido. Uno tiene un rango de 4 puntos entre sus partidos y el otro un rango de 30. ¿Qué indica esa diferencia sobre la regularidad de cada equipo?
+17. ●●● En una asignatura, la nota final se calcula ponderando un 50 % el proyecto y un 50 % el examen. Con un 4 en el examen y un 8 en el proyecto, ¿se llega exactamente a un 6?
+
+## 5. Probabilidad
+
+18. ● Halla la probabilidad de obtener un múltiplo de 3 al lanzar un dado.
+19. ● Halla la probabilidad de que salga cruz al lanzar una moneda.
+20. ●● En una urna hay 4 bolas amarillas, 3 moradas y 3 blancas. Calcula la probabilidad de sacar una amarilla y la de que no salga amarilla.
+21. ●● En una baraja española de 40 cartas hay 4 ases. Calcula la probabilidad de sacar un as al extraer una carta al azar.
+22. ●●● Si $P(B) = 0{,}45$, ¿cuánto vale la probabilidad de que **no** ocurra $B$? Justifica tu respuesta con la relación entre un suceso y su contrario.
+
+## Reto final
+
+23. ●●● Une lo aprendido en los apartados 2 y 4: con los datos 3, 4, 3, 6, 4, 3, 5 del apartado 2, calcula su media y su moda, y comprueba que la moda coincide con el valor que tenía mayor frecuencia absoluta en la tabla.
+24. ●●● Une lo aprendido en los apartados 2 y 3: en una clase de 30 alumnos, 12 prefieren fútbol, 9 baloncesto y el resto natación. Calcula qué porcentaje prefiere cada deporte y el ángulo que ocuparía cada uno en un diagrama de sectores.
+25. ●●● Une lo aprendido en los apartados 4 y 5: en una bolsa hay 10 bolas numeradas del 1 al 10. Calcula primero la media de esos diez números, y después la probabilidad de que, al extraer una bola al azar, su número sea mayor que esa media.

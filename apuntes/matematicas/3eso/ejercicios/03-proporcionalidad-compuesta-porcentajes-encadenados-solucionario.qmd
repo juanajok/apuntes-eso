@@ -1,0 +1,123 @@
+---
+title: "Solucionario — Proporcionalidad compuesta y porcentajes encadenados"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/03-proporcionalidad-compuesta-porcentajes-encadenados-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Reconocer las relaciones
+
+1. **Inversamente proporcional**: cuantas más costureras trabajan a la vez,
+   menos días hacen falta para coser el mismo lote.
+
+2. **Inversamente proporcional**: más impresoras funcionando a la vez
+   imprimen los mismos folletos en menos tiempo.
+
+3. Es **inversamente proporcional**: a más distancia recorrida con la misma
+   velocidad, más tiempo se tarda — pero si lo que varía es la velocidad
+   con la distancia fija, entonces el tiempo baja al subir la velocidad,
+   así que la relación entre velocidad y tiempo es inversa.
+
+4. Al pasar de 5 a 8 horas diarias se trabaja más cada día, así que el
+   muro se levanta en **menos** días: es una relación **inversa** entre
+   horas diarias y días totales.
+
+5. En «más grifos, menos tiempo», al aumentar una magnitud (grifos) la
+   otra (tiempo) disminuye: es una relación **inversa**. En «más horas de
+   riego, más agua», al aumentar una magnitud (horas) la otra (agua)
+   también aumenta: es una relación **directa**. La diferencia está en si
+   las dos magnitudes crecen juntas (directa) o si una crece mientras la
+   otra decrece (inversa).
+
+## Soluciones — 2. Regla de tres compuesta
+
+6. Más albañiles, menos días (inversa); más metros de muro, más días
+   (directa): $5 \cdot \dfrac{6}{8} \cdot \dfrac{60}{40} = 5 \cdot
+   0{,}75\cdot1{,}5=5{,}625$ días.
+
+7. Más impresoras, más folletos (directa); más horas, más folletos
+   (directa): $4\,000 \cdot \dfrac{6}{10} \cdot \dfrac{5}{3} = 4\,000
+   \cdot0{,}6\cdot1{,}6\overline{6}=4\,000$ folletos (el efecto de tener
+   menos impresoras se compensa exactamente con más horas de trabajo).
+
+8. Más costureras, menos días (inversa); más camisas, más días (directa);
+   más horas diarias, menos días (inversa): $4\cdot\dfrac{5}{8}\cdot
+   \dfrac{72}{30}\cdot\dfrac{6}{8}=4\cdot0{,}625\cdot2{,}4\cdot0{,}75=4{,}5$
+   días.
+
+9. Menos grifos, más horas (inversa); más capacidad, más horas (directa):
+   $9\cdot\dfrac{12}{8}\cdot3=9\cdot1{,}5\cdot3=40{,}5$ horas.
+
+10. Más trabajadores, menos días (inversa); más hectáreas, más días
+    (directa): $4\cdot\dfrac{15}{20}\cdot\dfrac{10}{6}=4\cdot0{,}75\cdot
+    1{,}6\overline{6}=5$ días.
+
+## Soluciones — 3. Cadenas de porcentajes
+
+11. $300\cdot0{,}85\cdot1{,}21=308{,}55$ €.
+
+12. $250\cdot1{,}21\cdot0{,}70=211{,}75$ €.
+
+13. $\dfrac{90{,}75}{0{,}75\cdot1{,}21}=\dfrac{90{,}75}{0{,}9075}=100$ €.
+
+14. $1{,}05\cdot0{,}97=1{,}0185$: el índice combinado es mayor que 1, así
+    que el ahorro neto **crece** de un año a otro, aunque menos de lo que
+    parecería solo con el 5 % de interés.
+
+15. $1{,}08\cdot0{,}98=1{,}0584$: el índice combinado sigue siendo mayor
+    que 1, así que el valor final del terreno, descontados los gastos de
+    gestión, aumenta un 5,84 % respecto al valor inicial.
+
+## Soluciones — 4. Comparar ofertas
+
+16. Descuento único del 35 %: índice $0{,}65$. Dos descuentos seguidos:
+    $0{,}80\cdot0{,}90=0{,}72$. Como $0{,}65<0{,}72$, el **descuento único
+    del 35 %** es más barato.
+
+17. $0{,}85\cdot0{,}75=0{,}6375$: un descuento equivalente del
+    $(1-0{,}6375)\cdot100=36{,}25\ \%$.
+
+18. Descuento único del 50 %: índice $0{,}50$. Cadena del 30 % y 25 %:
+    $0{,}70\cdot0{,}75=0{,}525$. Como $0{,}50<0{,}525$, el **descuento
+    único del 50 %** es mejor oferta.
+
+19. Entidad A (recargo simple del 5 % sobre 3 000 €): $3\,000\cdot0{,}05=150$
+    €. Entidad B ($2{,}5\ \%+2{,}3\ \%=4{,}8\ \%$ sobre el mismo capital
+    inicial cada vez): $3\,000\cdot0{,}048=144$ €. La **entidad A** resulta
+    más cara: cobra 6 € más al cabo del año.
+
+20. Gimnasio X: índice $0{,}55$. Gimnasio Y: $0{,}75\cdot0{,}80=0{,}60$.
+    Como $0{,}55<0{,}60$, el **gimnasio X**, con su descuento directo del
+    45 %, resulta más barato.
+
+## Reto final
+
+21. Más grúas, menos horas: es una relación **inversa** entre grúas y
+    tiempo. Con 6 grúas y el doble de mercancía: $6\cdot\dfrac{9}{6}\cdot2
+    =6\cdot1{,}5\cdot2=18$ horas.
+
+22. Horas para los 8 operarios: más operarios, menos horas (inversa); más
+    cajas, más horas (directa): $5\cdot\dfrac{6}{8}\cdot\dfrac{640}{400}=5
+    \cdot0{,}75\cdot1{,}6=6$ horas. El índice de subida del precio por
+    hora es, directamente, $1{,}10$ (una subida del 10 %).
+
+23. Cadena del 20 % y el 15 %: $0{,}80\cdot0{,}85=0{,}68$. El descuento
+    único del 32 % tiene índice $1-0{,}32=0{,}68$. Los dos índices
+    **coinciden exactamente**: en este caso concreto, ambas opciones son
+    igual de convenientes.
+
+24. Al encadenar descuentos, el segundo porcentaje no se aplica sobre el
+    precio original, sino sobre el precio ya rebajado por el primero: por
+    eso la reducción total es siempre algo menor que la simple suma de
+    los porcentajes. Es la misma idea que distinguir una relación directa
+    de una inversa en el apartado 1: no se puede tratar cada paso como si
+    fuera independiente del anterior, hay que encadenarlos correctamente,
+    en este caso multiplicando índices en vez de sumar porcentajes.
+
+25. Más embotelladoras, menos horas (inversa); más botellas, más horas
+    (directa): $5\cdot\dfrac{4}{6}\cdot\dfrac{3\,600}{2\,000}=5\cdot0{,}6\overline{6}
+    \cdot1{,}8=6$ horas.

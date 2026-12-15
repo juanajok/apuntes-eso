@@ -1,0 +1,68 @@
+---
+title: "Cuaderno de ejercicios — Interés simple y compuesto"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/04-interes-simple-compuesto.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/04-interes-simple-compuesto-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar y aplicar las herramientas y estrategias apropiadas que contribuyan a la resolución de problemas en función de las cuestiones planteadas."
+  - codigo: "2.2"
+    texto: "Comprobar la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado, evaluando el alcance y repercusión de estas desde diferentes perspectivas."
+  - codigo: "6.2"
+    texto: "Identificar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados, mostrando curiosidad e interés en un conocimiento integral de la realidad."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`04-interes-simple-compuesto-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Repaso: interés simple
+
+1. ● Calcula el interés simple de 3 000 € al 3 % anual durante 4 años.
+2. ● Depositas 2 500 € al 2 % anual simple durante 5 años. ¿Con cuánto dinero en total te quedas al final?
+3. ●● Calcula el interés simple de 1 200 € al 3,5 % anual durante 30 meses (pasa antes el tiempo a años).
+4. ●● Un capital de 900 € genera 108 € de interés simple en 4 años. Deduce el tipo de interés anual aplicado.
+5. ●●● Un capital genera 60 € de interés simple en 2 años al 3 % anual. Calcula el capital inicial.
+
+## 2. Interés compuesto
+
+6. ● Calcula el capital final de 800 € al 3 % de interés compuesto anual durante 2 años.
+7. ● Calcula el capital final de 1 500 € al 2 % compuesto anual durante 3 años.
+8. ●● 2 400 € se invierten al 5 % compuesto durante 3 años. Obtén, más allá del capital final, cuánto dinero se ha generado en concepto de intereses.
+9. ●●● Un capital de 4 000 € se invierte al 3 % compuesto durante 6 años. Calcula el capital final.
+10. ●●● Un capital de 1 000 € se convierte en 1 210 € al cabo de 2 años de interés compuesto. Deduce el tipo de interés anual aplicado.
+
+## 3. Simple frente a compuesto
+
+11. ● Un capital de 2 000 € se coloca al 4 % anual durante 5 años. Calcula el capital final con interés simple y con interés compuesto, y halla la diferencia entre ambos.
+12. ●● Explica, sin hacer ningún cálculo, por qué a partir del segundo año el capital compuesto siempre supera al simple para el mismo capital y tipo.
+13. ●●● Alguien va a pedir un préstamo de 5 000 € a devolver en 6 años. Le ofrecen el mismo tipo de interés en dos modalidades, simple o compuesto. ¿Cuál le conviene aceptar como deudor? Razona tu respuesta.
+14. ●●● Comprueba, calculando el capital final año a año, que un capital de 100 € al 10 % compuesto anual coincide con lo que da la fórmula $C\cdot(1{,}10)^n$ para $n=1$ y para $n=2$.
+
+## 4. Cambios de divisas
+
+15. ● Con el tipo de cambio 1 € = 160 JPY, convierte 200 € a yenes.
+16. ● Con el mismo tipo de cambio, convierte 8 000 JPY a euros.
+17. ●● Un viaje cuesta 45 000 JPY. Con el tipo de cambio 1 € = 160 JPY, ¿cuántos euros necesitas (redondeado a los céntimos)?
+18. ●●● Una casa de cambio te da 155 JPY por cada euro al cambiar euros a yenes, pero solo te da 1 € por cada 165 JPY al cambiar de vuelta. Cambias 300 € a yenes y, justo después, vuelves a cambiar esos yenes a euros. ¿Recuperas los 300 €? Calcula cuánto ganas o pierdes.
+19. ●●● Cada euro vale 1,08 dólares, y cada dólar vale a su vez 148 yenes. Calcula cuántos yenes equivalen a 200 €, combinando los dos cambios (esto se llama «tipo de cambio cruzado»).
+
+## Reto final
+
+20. ●●● Une lo aprendido en los apartados 2 y 4: inviertes 1 000 USD al 4 % compuesto anual durante 3 años. Sabiendo que cada euro equivale a 1,08 dólares, calcula cuánto valdrá ese capital final expresado en euros.
+21. ●●● Une lo aprendido en los apartados 1 y 4: depositas 600 € al 2 % simple anual durante 4 años en un banco que opera en libras. Si el tipo de cambio es 1 € = 0,86 GBP, calcula el capital final en euros y su equivalente en libras.
+22. ●●● Une lo aprendido en los apartados 1 y 3: dos capitales iguales de 2 000 € se invierten durante 3 años, uno al 3 % simple y otro al 3 % compuesto. Calcula ambos capitales finales y expresa la diferencia como un porcentaje del capital simple.
+23. ●●● Une lo aprendido en los apartados 2 y 3: comprueba que un capital de 500 € al 8 % compuesto durante 2 años supera al mismo capital al 8 % simple durante esos mismos 2 años, calculando ambos resultados.
+24. ●●● Une lo aprendido en los apartados 3 y 4: un ahorrador compara dos opciones para invertir 1 000 €: mantenerlos en euros al 4 % compuesto durante 3 años, o convertirlos primero a dólares (1 € = 1,08 USD), invertirlos al mismo 4 % compuesto durante esos 3 años, y reconvertirlos después a euros con el mismo tipo de cambio. ¿Da lo mismo el resultado en las dos opciones? Razona tu respuesta sin necesidad de completar todos los cálculos.
+25. ●●● Une lo aprendido en los apartados 1 y 2: si 800 € generan un interés simple de 96 € en 4 años, calcula el tipo de interés anual aplicado y, con ese mismo tipo, calcula qué capital final darían esos 800 € en 4 años de interés compuesto.

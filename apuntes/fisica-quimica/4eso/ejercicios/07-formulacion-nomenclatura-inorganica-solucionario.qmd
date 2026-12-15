@@ -1,0 +1,74 @@
+---
+title: "Solucionario — Formulación y nomenclatura inorgánica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/07-formulacion-nomenclatura-inorganica-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Recordamos: valencia y compuestos binarios
+
+1. Estroncio +2, oxígeno −2: $\text{SrO}$. Litio +1, bromo −1: $\text{LiBr}$.
+
+2. En SnO, el oxígeno aporta −2, así que el estaño debe estar con +2: **óxido de estaño(II)**. En SnO₂, los dos oxígenos suman −4, así que el estaño debe estar con +4: **óxido de estaño(IV)**.
+
+3. Cruzando las valencias +4 y −2 se obtiene $\text{S}_2\text{O}_4$, que se simplifica dividiendo por 2: $\text{SO}_2$.
+
+4. El aluminio tiene valencia +3 y el oxígeno, −2. El mínimo común múltiplo de 3 y 2 es 6, así que hacen falta $6/3=2$ átomos de aluminio y $6/2=3$ átomos de oxígeno para que las cargas se compensen: de ahí $\text{Al}_2\text{O}_3$.
+
+## Soluciones — 2. Los hidróxidos
+
+5. Litio +1 con un solo OH⁻: $\text{LiOH}$. Bario +2 con dos OH⁻: $\text{Ba(OH)}_2$.
+
+6. El estroncio solo tiene valencia +2, así que Sr(OH)₂ se nombra sin número romano: **hidróxido de estroncio**. El zinc también tiene una única valencia, +2: **hidróxido de zinc**.
+
+7. La plata actúa con +1 y el hidroxilo con −1, así que hace falta un único OH: $\text{AgOH}$.
+
+8. Como el cobalto tiene dos valencias posibles (+2 y +3), hay que indicarlo con número romano según cuántos OH lleve cada fórmula: Co(OH)₂ es **hidróxido de cobalto(II)** y Co(OH)₃ es **hidróxido de cobalto(III)**.
+
+9. Es falsa, porque el número romano solo hace falta cuando el metal tiene más de una valencia posible. El zinc solo tiene una valencia (+2), así que "hidróxido de zinc" ya identifica sin ambigüedad la fórmula Zn(OH)₂ y no necesita número romano. El cobalto, en cambio, tiene dos valencias posibles (+2 y +3), así que decir solo "hidróxido de cobalto" dejaría sin determinar si se trata de Co(OH)₂ o de Co(OH)₃; el número romano es imprescindible para deshacer esa ambigüedad.
+
+## Soluciones — 3. Los ácidos oxácidos
+
+10. $\text{Br}_2\text{O} + \text{H}_2\text{O} \to 2\ \text{HBrO}$. Como el +1 es la valencia más baja del bromo, el nombre lleva el prefijo hipo- y el sufijo -oso: **ácido hipobromoso**.
+
+11. $\text{Br}_2\text{O}_5 + \text{H}_2\text{O} \to 2\ \text{HBrO}_3$. El bromo, igual que el cloro, puede llegar hasta +7; el +5 no es ni su valencia más alta ni la más baja, sino la intermedia superior, que se nombra con el sufijo -ico sin ningún prefijo: **ácido brómico**.
+
+12. $\text{SeO}_3 + \text{H}_2\text{O} \to \text{H}_2\text{SeO}_4$. El selenio está con su valencia más alta (+6), así que el nombre termina en -ico: **ácido selénico**.
+
+13. $\text{SeO}_2 + \text{H}_2\text{O} \to \text{H}_2\text{SeO}_3$. El selenio está ahora con su valencia más baja (+4), así que el nombre termina en -oso: **ácido selenioso**.
+
+14. Si el bromo actúa con +7, cruzando valencias con el oxígeno (−2) se obtiene $\text{Br}_2\text{O}_7$. Comprobando la reacción: $\text{Br}_2\text{O}_7 + \text{H}_2\text{O} \to 2\ \text{HBrO}_4$; contando átomos, el oxígeno cuadra ($7+1=8$ a la izquierda, $2\times4=8$ a la derecha) y el hidrógeno también ($2$ a ambos lados), así que la deducción es correcta.
+
+## Soluciones — 4. Las sales ternarias
+
+15. BaSO₄: bario +2 con sulfato −2, proporción 1:1, **sulfato de bario**. LiNO₃: litio +1 con nitrato −1, proporción 1:1, **nitrato de litio**.
+
+16. Sulfito de sodio: el ion sulfito es SO₃²⁻ y el sodio es Na⁺, así que hacen falta dos sodios: $\text{Na}_2\text{SO}_3$. Nitrato de calcio: el ion nitrato es NO₃⁻ y el calcio es Ca²⁺, así que hacen falta dos nitratos: $\text{Ca(NO}_3)_2$.
+
+17. El ion nitrito es NO₂⁻ y el hierro, en este compuesto, es Fe³⁺. Hacen falta tres nitritos por cada hierro: $\text{Fe(NO}_2)_3$.
+
+18. En Co(NO₃)₃ hay tres NO₃⁻ (carga total −3), así que el cobalto está con +3: **nitrato de cobalto(III)**. En SnSO₄, el sulfato aporta −2, así que el estaño está con +2: **sulfato de estaño(II)**.
+
+19. El ion carbonato es CO₃²⁻ y la plata es Ag⁺, así que hacen falta dos platas por cada carbonato: $\text{Ag}_2\text{CO}_3$.
+
+20. El ion fosfato es PO₄³⁻ y el aluminio es Al³⁺: ambas cargas ya son iguales en valor absoluto, así que basta un ion de cada uno: $\text{AlPO}_4$. Sumando los números de oxidación: $(+3) + (-3) = 0$, así que el compuesto es neutro. ✓
+
+## Soluciones — 5. De la fórmula al nombre y del nombre a la fórmula
+
+21. LiCl: metal + no metal sin oxígeno, sal binaria. H₂SeO₄: hidrógeno + no metal + oxígeno, ácido oxácido. Co(OH)₃: metal + grupo OH, hidróxido. SrO: metal + oxígeno, óxido.
+
+22. BaSO₄: metal + no metal + oxígeno, sal ternaria; **sulfato de bario**. HBr: solo dos elementos, hidrógeno y un no metal sin oxígeno; es el mismo tipo de compuesto binario (hidrácido) que ya se formulaba en 3º ESO; **bromuro de hidrógeno** (en disolución, ácido bromhídrico). LiOH: metal + OH, hidróxido; **hidróxido de litio**. ZnO: metal + oxígeno, óxido; **óxido de zinc**.
+
+23. Hidruro de litio: litio +1 con hidrógeno −1 (frente a un metal), $\text{LiH}$. Hidróxido de zinc: zinc +2 con dos OH⁻, $\text{Zn(OH)}_2$. Carbonato de potasio: carbonato CO₃²⁻ con potasio +1, hacen falta dos potasios, $\text{K}_2\text{CO}_3$.
+
+24. H₂SeO₃: lleva hidrógeno, un no metal (selenio) y oxígeno, así que es un ácido oxácido; es el mismo compuesto obtenido en el ejercicio 13, **ácido selenioso**. KH: metal (potasio) más hidrógeno, sin oxígeno, es un hidruro; **hidruro de potasio**. CoSO₄: metal (cobalto) más un grupo con no metal y oxígeno (sulfato, con carga −2, así que el cobalto está con +2), es una sal ternaria; **sulfato de cobalto(II)**. HI: solo hidrógeno y un no metal (yodo), sin oxígeno; es un hidrácido, la misma familia que HBr del ejercicio 22.
+
+## Reto final
+
+25. El cobalto(III) es Co³⁺. Con el hidroxilo (−1) hacen falta tres: $\text{Co(OH)}_3$; comprobación $(+3) + 3(-1) = 0$. ✓ Con el sulfato (−2), cruzando las cargas 3 y 2 se obtiene $\text{Co}_2(\text{SO}_4)_3$; comprobación $2(+3) + 3(-2) = 6 - 6 = 0$. ✓
+
+26. Multiplicando por dos para trabajar con números enteros más cómodos: $2\ \text{B}_2\text{O}_3 + 6\ \text{H}_2\text{O} \to 4\ \text{H}_3\text{BO}_3$. Comprobación átomo a átomo: boro, $2\times2=4$ a ambos lados; oxígeno, $2\times3+6=12$ a la izquierda y $4\times3=12$ a la derecha; hidrógeno, $6\times2=12$ a la izquierda y $4\times3=12$ a la derecha. El ajuste es correcto y el resultado es el ácido bórico, $\text{H}_3\text{BO}_3$. Clasificándolo según la tabla del apartado 5: la fórmula tiene hidrógeno, un no metal (boro) y oxígeno, la misma pista que identifica a un ácido oxácido.

@@ -1,0 +1,96 @@
+---
+title: "Solucionario — Potencias, radicales y logaritmos"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/02-potencias-radicales-logaritmos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Raíces de índice cualquiera
+
+1. $\sqrt[3]{27}=3$, porque $3^3=27$.
+
+2. $\sqrt[3]{-125}=-5$, porque $(-5)^3=-125$.
+
+3. $\left(\sqrt[3]{8}\right)^2 = 2^2 = 4$.
+
+4. $\sqrt{-25}$ no existe porque el índice es par (2) y ningún número real
+   al cuadrado da negativo. En cambio $\sqrt[3]{-1000}$ sí existe, porque
+   con índice impar el radicando puede ser negativo: $\sqrt[3]{-1000}=-10$,
+   ya que $(-10)^3=-1000$.
+
+5. $\sqrt[4]{x^5} = x^{\frac{5}{4}}$.
+
+## Soluciones — 2. Simplificar radicales
+
+6. $24=2^3\cdot3$, así que $\sqrt[3]{24}=2\sqrt[3]{3}$.
+
+7. $80=2^4\cdot5$, así que $\sqrt[4]{80}=2\sqrt[4]{5}$.
+
+8. $135=3^3\cdot5$, así que $\sqrt[3]{135}=3\sqrt[3]{5}$. En cambio,
+   $135=3^3\cdot5=3^2\cdot(3\cdot5)=9\cdot15$, así que
+   $\sqrt{135}=3\sqrt{15}$. No coinciden porque la raíz cúbica agrupa los
+   factores de tres en tres y la cuadrada de dos en dos: cada índice
+   extrae del radicando un grupo de tamaño distinto.
+
+9. $432=2^4\cdot27=2^4\cdot3^3$, así que $\sqrt[4]{432}=2\sqrt[4]{27}$.
+
+## Soluciones — 3. Operaciones con radicales
+
+10. $\sqrt[3]{7}\cdot\sqrt[3]{49}=\sqrt[3]{343}=7$, porque $7^3=343$.
+
+11. $4\sqrt[3]{3}+5\sqrt[3]{3}=9\sqrt[3]{3}$.
+
+12. $686=2\cdot7^3$, así que $\sqrt[3]{686}=7\sqrt[3]{2}$. Sumando:
+    $7\sqrt[3]{2}+\sqrt[3]{2}=8\sqrt[3]{2}$.
+
+13. $\sqrt[5]{64}:\sqrt[5]{2}=\sqrt[5]{32}=2$, porque $2^5=32$.
+
+14. $1024=2^{10}=2^9\cdot2$, y $2^9=(2^3)^3$, así que
+    $\sqrt[3]{1024}=8\sqrt[3]{2}$. Sumando:
+    $8\sqrt[3]{2}+\sqrt[3]{2}=9\sqrt[3]{2}$.
+
+## Soluciones — 4. Definición de logaritmo
+
+15. $\log_{10}100\,000=5$, porque $10^5=100\,000$.
+
+16. $\log_3 9=2$, porque $3^2=9$.
+
+17. $\log_2 64=6$, porque $2^6=64$.
+
+18. $\log_5\frac{1}{25}=-2$, porque $5^{-2}=\frac{1}{25}$.
+
+19. Elevar $a$ al exponente 0 da siempre 1, sea cual sea la base $a$
+    (mientras $a>0$ y $a\neq1$): $a^0=1$. Como el logaritmo es precisamente
+    ese exponente, $\log_a 1$ tiene que ser $0$ en cualquier base válida.
+
+## Soluciones — 5. Propiedades de los logaritmos
+
+20. $\log 81 = \log(3^4) = 4\log 3 \approx 4\cdot0{,}477=1{,}908$.
+
+21. $\log 2{,}5 = \log 5 - \log 2 \approx 0{,}699-0{,}301=0{,}398$.
+
+22. $\log 16 = \log(2^4) = 4\log 2 \approx 4\cdot0{,}301=1{,}204$.
+
+23. $\log 12 = \log(4\cdot3) = \log 4+\log 3 = 2\log 2+\log 3 \approx
+    2\cdot0{,}301+0{,}477=1{,}079$.
+
+24. $\log(a^3\cdot b)-\log(a\cdot b) = \log\left(\dfrac{a^3\cdot b}{a\cdot
+    b}\right) = \log(a^2) = 2\log a$.
+
+## Reto final
+
+25. $\sqrt[3]{1000}=10$, porque $10^3=1\,000$. Su cuadrado es $10^2=100$, y
+    $\log_{10}100=2$.
+
+26. $250=2\cdot5^3$, así que $\sqrt[3]{250}=5\sqrt[3]{2}$. $2000=2^4\cdot5^3
+    = (2\cdot5)^3\cdot2$, así que $\sqrt[3]{2000}=10\sqrt[3]{2}$. Ambos son
+    radicales semejantes (mismo índice y mismo radicando, $\sqrt[3]{2}$),
+    así que se pueden sumar: $5\sqrt[3]{2}+10\sqrt[3]{2}=15\sqrt[3]{2}$.
+
+27. $\log_2 8=3$ (porque $2^3=8$) y $\log_2 4=2$ (porque $2^2=4$). Sumando:
+    $3+2=5$. Y en efecto, $\log_2 32=5$, porque $2^5=32$: coincide, tal
+    como predice la propiedad del logaritmo de un producto ($8\cdot4=32$).

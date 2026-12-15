@@ -1,0 +1,132 @@
+---
+title: "Solucionario — Resolver problemas y números naturales"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/01-resolver-problemas-naturales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Las cuatro fases
+
+1. Primero **comprender** (separar datos y pregunta), después **planificar**
+   (elegir cómo abordarlo), a continuación **ejecutar** (hacer los cálculos)
+   y por último **comprobar** (revisar si el resultado encaja).
+
+2. Si se empieza a calcular sin haber entendido bien qué se pide, es
+   frecuente usar mal un dato o responder a una pregunta distinta de la que
+   se ha formulado; entender primero evita ese tipo de error desde el
+   principio.
+
+3. Datos: 24 estanterías, 32 libros por estantería, 150 libros prestados.
+   Pregunta: cuántos libros quedan en las estanterías. Relación: los libros
+   que quedan son el total inicial menos los que se han prestado.
+
+4. **Comprender**: como en el ejercicio anterior. **Planificar**: primero
+   se calcula el total de libros y después se resta lo prestado.
+   **Ejecutar**: $24 \cdot 32 = 768$ libros en total; $768 - 150 = 618$
+   libros quedan en las estanterías. **Comprobar**: 618 libros prestados
+   más 150 en las estanterías vuelven a dar 768, que coincide con el total
+   calculado.
+
+## Soluciones — 2. Seis estrategias
+
+5. Conviene **empezar por el final**, deshaciendo cada paso con su
+   operación contraria.
+
+6. Deshaciendo los pasos: $30 : 2 = 15$, y $15 - 8 = 7$. El número era
+   **7**. Comprobación: $7 + 8 = 15$, y $15 \cdot 2 = 30$. Correcto.
+
+7. Con un tramo de 20 m y árboles cada 10 m se ven 3 árboles y 2 huecos: hay
+   un árbol más que huecos. Aplicando esa relación a 60 m: $60 : 10 = 6$
+   huecos, así que hacen falta $6 + 1 = 7$ árboles.
+
+8. Probar al azar es elegir valores sin ningún criterio y sin aprender nada
+   de los intentos fallidos. El ensayo y error organizado, en cambio, usa
+   cada intento para saber si el valor probado se queda corto o se pasa, y
+   ajusta el siguiente intento con esa información.
+
+9. Se puede probar primero con un número mucho más pequeño de espectadores y
+   de filas —por ejemplo, 12 espectadores en unas pocas filas— para
+   descubrir qué operación relaciona los datos; una vez claro el método, se
+   aplica igual con los 720 espectadores reales.
+
+## Soluciones — 3. La jerarquía de las operaciones
+
+10. $6 + 3 \cdot 4 = 6 + 12 = 18$. $(6+3) \cdot 4 = 9 \cdot 4 = 36$.
+
+11. $18 - 2 \cdot 5 + 3 = 18 - 10 + 3 = 11$.
+
+12. $24 : 6 \cdot 2 = 4 \cdot 2 = 8$. $24 : (6 \cdot 2) = 24 : 12 = 2$.
+
+13. $40 - [10 + 3 \cdot (6-2)] = 40 - [10 + 3 \cdot 4] = 40 - [10 + 12] = 40 - 22 = 18$.
+
+14. $(5 + 3) \cdot 3 - 4 = 8 \cdot 3 - 4 = 24 - 4 = 20$.
+
+## Soluciones — 4. Calcular con cabeza
+
+15. $38 + 47 = 40 + 47 - 2 = 87 - 2 = 85$.
+
+16. $15 \cdot 8 = 15 \cdot 4 \cdot 2 = 60 \cdot 2 = 120$.
+
+17. $8 \cdot 103 = 8 \cdot 100 + 8 \cdot 3 = 800 + 24 = 824$.
+
+18. $17 + 8 + 3 + 12 = (17 + 3) + (8 + 12) = 20 + 20 = 40$.
+
+19. $5 \cdot 18 \cdot 2 = 5 \cdot 2 \cdot 18$ reordenando los factores
+    (**conmutativa**), y luego $5 \cdot 2 = 10$ agrupando esos dos primero
+    (**asociativa**), para terminar con $10 \cdot 18 = 180$.
+
+## Soluciones — 5. Comprobar: la fase que nadie hace
+
+20. $297 \cdot 31 \approx 300 \cdot 30 = 9\,000$. (El resultado exacto es
+    $9\,207$, cercano a la estimación.)
+
+21. El resultado de $53 \cdot 41$ tiene que rondar $50 \cdot 40 = 2\,000$, así
+    que un resultado de solo 353 tiene muchas menos cifras de las que le
+    corresponden: es imposible que sea correcto sin necesidad de operar.
+    (El valor exacto es $2\,173$.)
+
+22. Comprobar al revés consiste en partir del resultado obtenido y aplicar
+    las operaciones contrarias, en orden inverso, para ver si se regresa a
+    los datos de partida. Aporta más que repetir la misma cuenta porque, si
+    el error estaba en un paso concreto, repetir el cálculo igual reproduce
+    el mismo fallo, mientras que deshacerlo por el camino contrario suele
+    sacarlo a la luz.
+
+23. **Estimación**: dos horas son 120 minutos, y un cuarto de hora son 15
+    minutos más, así que se esperan $120 + 15 = 135$ minutos. **Al
+    revés**: $135 : 60 = 2{,}25$ horas, que son exactamente 2 horas y
+    cuarto. Las dos comprobaciones coinciden: la respuesta es correcta.
+
+## Soluciones — 6. Cuando te atascas
+
+24. Por ejemplo: volver a leer el enunciado en voz alta, y probar con
+    números más pequeños que los del problema original.
+
+25. Porque saber exactamente en qué paso se torció el razonamiento permite
+    corregir justo esa parte la próxima vez; quedarse solo con el resultado
+    correcto no dice nada sobre qué falló ni cómo evitarlo en el futuro.
+
+26. Respuesta abierta: por ejemplo, «me bloqueé al plantear la ecuación
+    porque confundí el dato con la incógnita, no al resolverla».
+
+## Reto final
+
+27. **Comprender**: 6 estanterías, 45 cajas cada una, 38 cajas retiradas;
+    se pregunta cuántas cajas quedan. **Planificar**: calcular el total de
+    cajas y restar las retiradas. **Ejecutar**: $6 \cdot 45 = 270$ cajas en
+    total; $270 - 38 = 232$ cajas quedan. **Comprobar**: $232 + 38 = 270$,
+    que coincide con el total de partida.
+
+28. $997 + 358 = 1\,000 + 358 - 3 = 1\,358 - 3 = 1\,355$; el atajo es
+    redondear 997 hasta 1 000 y devolver después los 3 de más. Para la
+    estimación: $411 \cdot 29 \approx 400 \cdot 30 = 12\,000$, así que un
+    cálculo exacto de esa multiplicación debería rondar los doce mil (el
+    valor exacto es $11\,919$).
+
+29. Conviene empezar por el final, deshaciendo la resta y la multiplicación
+    en orden inverso: $24 : 3 = 8$, y $8 + 7 = 15$. El número era **15**.
+    Comprobación: $15 - 7 = 8$, y $8 \cdot 3 = 24$. Correcto.

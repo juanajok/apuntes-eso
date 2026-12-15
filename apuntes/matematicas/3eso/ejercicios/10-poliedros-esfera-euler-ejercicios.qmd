@@ -1,0 +1,64 @@
+---
+title: "Cuaderno de ejercicios — Poliedros, la esfera y el teorema de Euler"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/3eso/10-poliedros-esfera-euler.qmd"
+solucionario: "apuntes/matematicas/3eso/ejercicios/10-poliedros-esfera-euler-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones, manualmente y con el apoyo de herramientas tecnológicas."
+  - codigo: "6.1"
+    texto: "Reconocer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación: inferir, medir, comunicar, clasificar y predecir."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`10-poliedros-esfera-euler-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Poliedros regulares
+
+1. ● Sin mirar la tabla resumen, di de qué polígono están hechas las caras de un tetraedro y cuántas caras tiene en total.
+2. ● De los cinco poliedros regulares, ¿cuál tiene exactamente 30 aristas y 12 vértices?
+3. ●● Un cubo y un octaedro comparten un mismo número: ¿cuál es, y a qué elemento de cada poliedro corresponde en cada caso?
+4. ●●● El ángulo interior de un heptágono regular mide aproximadamente 128,6°. Siguiendo el mismo razonamiento que con el hexágono, explica por qué tampoco puede existir un poliedro regular de caras heptagonales.
+
+## 2. El teorema de Euler
+
+1. ● Un prisma hexagonal (dos caras hexagonales y seis rectangulares) tiene $V=12$ y $A=18$. Verifica que cumple el teorema de Euler.
+2. ● Un poliedro convexo tiene 10 caras y 11 vértices. Obtén sus aristas.
+3. ●● Un poliedro convexo tiene 14 vértices y 21 aristas. Obtén sus caras.
+4. ●●● Comprueba la relación $3C=2A$ (válida cuando todas las caras son triangulares) en el octaedro, con $C=8$ y $A=12$.
+
+## 3. Poliedros convexos y no convexos
+
+1. ● Con tus propias palabras, ¿cuándo se dice que un poliedro es convexo?
+2. ● ¿Es un octaedro un poliedro convexo? ¿Y una figura con forma de estrella de puntas entrantes?
+3. ●● Un prisma tiene una muesca hundida hacia dentro en una de sus caras laterales. ¿Sigue siendo convexo? Justifica tu respuesta.
+4. ●●● Un poliedro con forma de anillo (como un marco con un agujero que lo atraviesa por completo) tiene $V=12$, $A=24$ y $C=12$. Obtén $V-A+C$, compáralo con 2 y explica qué tiene de particular este poliedro.
+
+## 4. La esfera y el globo terráqueo
+
+1. ● Un meridiano, ¿corresponde a un círculo máximo o a uno menor? Justifica.
+2. ● De los paralelos del globo terráqueo, ¿hay alguno que sea también un círculo máximo? ¿Cuál, y por qué?
+3. ●● Obtén el radio del paralelo 50°N, con $R=6\,378$ km y $\cos50°\approx0{,}64$.
+4. ●●● Dos ciudades comparten el mismo paralelo pero tienen longitudes distintas. ¿Se encuentran sobre el mismo círculo (máximo o menor, según corresponda)? Razona tu respuesta.
+
+## Reto final
+
+1. ●●● Une lo aprendido en los apartados 1 y 2: identifica, con la tabla del primer apartado, qué poliedro regular tiene 8 vértices y 12 aristas, y comprueba que cumple el teorema de Euler.
+2. ●●● Une lo aprendido en los apartados 2 y 3: un poliedro convexo tiene 5 vértices y 6 caras; obtén sus aristas con el teorema de Euler. Si ese mismo poliedro tuviera además un agujero que lo atravesara de lado a lado, ¿seguiría cumpliendo necesariamente esa relación? Razona tu respuesta.
+3. ●●● Une lo aprendido en los apartados 3 y 4: un prisma octogonal (dos caras octogonales y ocho rectangulares) tiene $V=16$ y $A=24$; comprueba que es convexo y que cumple el teorema de Euler con esos datos. Calcula además el radio del paralelo 70°N, con $R=6\,378$ km y $\cos70°\approx0{,}34$.
+4. ●●● Une lo aprendido en los apartados 1 y 4: identifica, con la tabla del primer apartado, qué poliedro regular tiene 12 vértices y 20 caras. Calcula después el radio del paralelo 20°N, con $R=6\,378$ km y $\cos20°\approx0{,}94$.
+5. ●●● Une lo aprendido en los apartados 2 y 4: un poliedro convexo tiene 6 vértices y 9 aristas; obtén sus caras con el teorema de Euler. Calcula además el radio del paralelo cuya latitud cumple $\cos\varphi=0{,}17$, con $R=6\,378$ km.

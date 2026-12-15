@@ -1,0 +1,523 @@
+---
+title: "El enlace químico"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 5
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Compuestos químicos: su formación, propiedades físicas y químicas y valoración
+  de su utilidad e importancia en otros campos como la ingeniería o el deporte.
+  El enlace químico: iónico, covalente y metálico. Compuestos químicos de
+  especial interés.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 1 (por qué se unen los átomos) y apartado 6: justificar por qué el diamante es extraordinariamente duro y por qué el cobre conduce la electricidad, a partir del tipo de enlace que los forma."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 2 y 3: deducir la fórmula de un compuesto iónico y representar diagramas de Lewis de moléculas covalentes a partir del número de electrones de valencia, con el procedimiento razonado paso a paso."
+objetivos:
+  - "Predecir el tipo de enlace entre dos elementos a partir de su electronegatividad"
+  - "Explicar la formación de un enlace iónico y justificar las propiedades de los compuestos iónicos"
+  - "Representar enlaces covalentes sencillos con diagramas de Lewis y determinar su polaridad"
+  - "Explicar el modelo del enlace metálico y justificar la conductividad de los metales"
+  - "Justificar las propiedades físicas de una sustancia a partir del tipo de enlace que la forma"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/Enlaces4.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 4º ESO (enlace iónico, covalente con diagramas de Lewis y polaridad, y enlace metálico) y del nivel de exigencia de los ejercicios. Contenido, ejemplos, escenarios y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_el_atomo_y_los_modelos_atomicos-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de la conexión entre configuración electrónica y regla del octeto trabajada en las escenas interactivas del recurso. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Predecir el tipo de enlace entre dos elementos a partir de su electronegatividad"
+    actividades: "Apartado 1 (Por qué se unen los átomos), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar la formación de un enlace iónico y justificar las propiedades de los compuestos iónicos"
+    actividades: "Apartado 2 (El enlace iónico), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Representar enlaces covalentes sencillos con diagramas de Lewis y determinar su polaridad"
+    actividades: "Apartados 3 y 4 (El enlace covalente; La polaridad del enlace), ejercicios de esas secciones"
+    criterio: "1.2"
+  - objetivo: "Explicar el modelo del enlace metálico y justificar la conductividad de los metales"
+    actividades: "Apartado 5 (El enlace metálico), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Justificar las propiedades físicas de una sustancia a partir del tipo de enlace que la forma"
+    actividades: "Apartado 6 (Comparando los tres enlaces), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Dos formas de carbono, dos mundos aparte\") ancla el tema en el contraste real entre el diamante y el grafito antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Configuración electrónica, electrones de valencia y regla del octeto (tema 4 y FyQ 3º ESO); iones (tema 3) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Predecir** el tipo de enlace entre dos elementos según su electronegatividad.
+2. **Explicar** la formación de un enlace iónico y sus propiedades.
+3. **Representar** enlaces covalentes con diagramas de Lewis y su polaridad.
+4. **Explicar** el modelo del enlace metálico y la conductividad de los metales.
+5. **Justificar** las propiedades físicas de una sustancia según su enlace.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: ¿qué son los electrones de valencia?
+2. De 3º ESO: ¿qué es la regla del octeto?
+3. Del tema 4: escribe la configuración electrónica del sodio (Z = 11) y del cloro (Z = 17).
+4. De 3º ESO: ¿cómo se forma un ion positivo? ¿Y uno negativo?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Los electrones de la capa más externa de un átomo, los que determinan su
+   comportamiento químico.
+2. Que los átomos tienden a ganar, perder o compartir electrones hasta
+   alcanzar ocho electrones en su última capa —la configuración de un gas
+   noble—.
+3. Sodio: $1s^2 \ 2s^2 \ 2p^6 \ 3s^1$. Cloro: $1s^2 \ 2s^2 \ 2p^6 \ 3s^2 \ 3p^5$.
+4. Un ion positivo se forma cuando un átomo pierde uno o más electrones; uno
+   negativo, cuando los gana.
+:::
+
+## Dos formas de carbono, dos mundos aparte
+
+El diamante es el material natural más duro que existe: solo otro diamante puede
+rayarlo. El grafito —la mina de un lápiz— se deshace con solo pasar un dedo por
+encima, y deja marca en el papel con la más mínima presión.
+
+Y sin embargo, los dos están hechos exactamente del mismo elemento: **carbono**,
+y nada más que carbono. Ni una impureza, ni un átomo distinto. La diferencia
+completa entre la joya más dura del planeta y la mina que se deshace en tu mano
+está, únicamente, en **cómo están unidos entre sí** esos átomos de carbono.
+
+Este tema trata de eso: de por qué los átomos se unen, y de cómo la forma
+concreta en que lo hacen —el tipo de **enlace**— decide casi todas las
+propiedades de la sustancia resultante: si es duro o blando, si funde a 30 °C o
+a 3 000 °C, si conduce la electricidad o no.
+
+## 1. Por qué se unen los átomos
+
+Ya sabes que todos los átomos «persiguen» la configuración de gas noble —ocho
+electrones en la última capa, salvo el helio, que se conforma con dos—. Ese
+impulso es el motor de todo enlace químico, y lo que decide **cómo** lo consigue
+cada átomo es su **electronegatividad**: la tendencia a atraer hacia sí los
+electrones de un enlace, que estudiaste en el tema 4 como una tendencia
+periódica.
+
+| Situación | Qué ocurre |
+|---|---|
+| Un átomo muy electronegativo frente a uno poco electronegativo | El primero **arranca** electrones al segundo: **enlace iónico** |
+| Dos átomos parecidos en electronegatividad, ambos altos (no metales) | **Comparten** electrones: **enlace covalente** |
+| Muchos átomos idénticos de electronegatividad baja (metales) | **Ceden** sus electrones a un fondo común: **enlace metálico** |
+
+Esta tabla es el mapa de todo el tema: cada fila es uno de los tres apartados
+siguientes.
+
+### Ejercicios
+
+1. ● ¿Qué tienen en común los tres tipos de enlace, en cuanto al objetivo que persiguen los átomos?
+2. ● ¿Qué decide, en cada caso, si el enlace será iónico, covalente o metálico?
+3. ●● El sodio (metal, poco electronegativo) y el cloro (no metal, muy electronegativo) forman un compuesto. ¿Qué tipo de enlace esperas? Justifícalo.
+4. ●●● Dos átomos de oxígeno (no metal, muy electronegativo) se unen entre sí. ¿Qué tipo de enlace esperas, si ninguno puede «ganarle» electrones al otro?
+
+## 2. El enlace iónico
+
+Cuando un átomo muy electronegativo se enfrenta a otro poco electronegativo, el
+segundo **cede** uno o más electrones al primero. El que pierde electrones se
+convierte en un **catión** (ion positivo); el que los gana, en un **anión** (ion
+negativo). La atracción eléctrica entre cargas opuestas —positivas y
+negativas— es el propio enlace.
+
+Este proceso ocurre simultáneamente en un número enormísimo de átomos, y el
+resultado no son parejas sueltas, sino una **red cristalina**: una estructura
+ordenada donde cada ion está rodeado de iones del signo contrario.
+
+### Ejemplo resuelto
+
+*Explica la formación del cloruro de sodio (NaCl) a partir del sodio (Z = 11,
+configuración $2, 8, 1$) y el cloro (Z = 17, configuración $2, 8, 7$).*
+
+El sodio tiene **un** electrón de más respecto a la configuración de gas noble
+más cercana (el neón, con 8 en su última capa). Le sale «barato» perderlo.
+
+El cloro tiene **un** hueco: le faltaría solo un electrón para llegar a 8. Le
+sale «barato» ganarlo.
+
+El sodio cede su electrón sobrante al cloro. El sodio queda como
+$\text{Na}^+$ (2, 8) y el cloro como $\text{Cl}^-$ (2, 8, 8): ambos alcanzan
+configuración de gas noble. La atracción entre estas cargas opuestas forma el
+enlace, y el proceso se repite en un número gigantesco de átomos, dando lugar a
+una red cristalina de $\text{Na}^+$ y $\text{Cl}^-$ alternados.
+
+### Ejemplo a medias
+
+*Explica la formación del óxido de magnesio (MgO) a partir del magnesio (Z = 12,
+configuración $2, 8, 2$) y el oxígeno (Z = 8, configuración $2, 6$). Completa
+los huecos.*
+
+El magnesio tiene ___________________________ electrones de más respecto al
+gas noble anterior. Le sale barato ___________________________.
+
+El oxígeno tiene ___________________________ huecos respecto al gas noble
+siguiente. Le sale barato ___________________________.
+
+El magnesio cede sus electrones al oxígeno, formando los iones
+$\text{Mg}^{\underline{\phantom{2+}}}$ y $\text{O}^{\underline{\phantom{2-}}}$.
+
+### Ejercicios
+
+1. ● ¿Qué es un catión? ¿Y un anión?
+2. ● ¿Por qué un compuesto iónico se representa como una red cristalina y no como moléculas sueltas?
+3. ●● Explica la formación del fluoruro de calcio ($\text{CaF}_2$) a partir del calcio ($2, 8, 8, 2$) y el flúor ($2, 7$), sabiendo que hacen falta dos átomos de flúor por cada uno de calcio.
+4. ●●● Los compuestos iónicos tienen puntos de fusión muy altos y son duros pero quebradizos. Con lo que sabes de la red cristalina, propón una explicación para por qué son duros y, a la vez, se rompen con facilidad al golpearlos.
+
+## 3. El enlace covalente
+
+Cuando dos átomos son ambos muy electronegativos —típicamente, dos no
+metales—, ninguno «gana» al otro en el tira y afloja por los electrones. La
+solución es **compartirlos**: cada átomo aporta uno o más electrones a un par
+compartido, y ambos cuentan ese par como propio para completar su octeto.
+
+El resultado de esta unión son **moléculas**: entidades discretas y bien
+definidas, a diferencia de la red continua del enlace iónico. Se representan con
+**diagramas de Lewis**, donde los electrones de valencia se dibujan como puntos
+alrededor del símbolo, y el par compartido —el enlace— se simplifica con una
+raya.
+
+| Compuesto | Diagrama simplificado | Tipo de enlace |
+|---|---|---|
+| $\text{H}_2$ | H — H | Simple (1 par compartido) |
+| $\text{O}_2$ | O = O | Doble (2 pares compartidos) |
+| $\text{N}_2$ | N ≡ N | Triple (3 pares compartidos) |
+
+### Ejemplo resuelto
+
+*Deduce el diagrama de Lewis del ácido clorhídrico (HCl), a partir de que el
+hidrógeno tiene 1 electrón de valencia y el cloro, 7.*
+
+**Objetivo de cada átomo**: el hidrógeno «quiere» llegar a 2 electrones (como el
+helio); el cloro, a 8.
+
+**Electrones disponibles**: 1 del hidrógeno + 7 del cloro = 8 en total.
+
+**Reparto**: se forma **un par compartido** entre ambos átomos (H — Cl). Ese par
+cuenta para los dos: el hidrógeno queda con 2 electrones a su alrededor (el par
+compartido) y el cloro queda con 8 (el par compartido más sus otros 6
+electrones, que quedan como tres pares sin compartir).
+
+**Comprobación**: $1$ enlace $\times$ 2 electrones $+ \ 3$ pares no enlazantes
+$\times$ 2 electrones $= 2 + 6 = 8$ electrones en total. ✓
+
+### Ejemplo a medias
+
+*Deduce el diagrama de Lewis del agua ($\text{H}_2\text{O}$), sabiendo que el
+oxígeno tiene 6 electrones de valencia y necesita 2 enlaces para completar su
+octeto. Completa los huecos.*
+
+**Electrones disponibles**: $2 \times 1$ (de los dos H) $+ \ \underline{\phantom{6}}$
+(del O) $= \underline{\phantom{8}}$ en total.
+
+**Reparto**: el oxígeno forma ___________________________ pares compartidos, uno
+con cada átomo de hidrógeno.
+
+**Comprobación**: cada hidrógeno queda con ___________________________
+electrones a su alrededor, y el oxígeno queda con ___________________________.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Olvidar los **pares de electrones no enlazantes** al contar el octeto.
+
+En el ejemplo del HCl, es fácil ver el par compartido y olvidar que el cloro
+tiene, además, tres pares de electrones **propios** sin compartir. Si solo
+cuentas el par del enlace, el cloro parece tener 2 electrones en vez de 8, y la
+comprobación del octeto no cuadra. **Cuenta siempre todos los electrones de
+valencia del átomo, compartidos y no compartidos.**
+:::
+
+### Ejercicios
+
+1. ● ¿Cuántos electrones de valencia aporta el nitrógeno (grupo 15) a un enlace covalente?
+2. ● ¿Por qué el $\text{N}_2$ forma un triple enlace y no uno simple? (Pista: ¿cuántos electrones le faltan al nitrógeno para el octeto?)
+3. ●● Deduce el diagrama de Lewis del metano ($\text{CH}_4$), sabiendo que el carbono tiene 4 electrones de valencia y forma 4 enlaces simples, uno con cada hidrógeno.
+4. ●●● Deduce el diagrama de Lewis del dióxido de carbono ($\text{CO}_2$), sabiendo que el carbono forma un doble enlace con cada uno de los dos oxígenos.
+
+## 4. La polaridad del enlace covalente
+
+En un enlace covalente entre átomos **idénticos** ($\text{H}_2$, $\text{O}_2$),
+el par compartido se reparte exactamente por igual: es un enlace **apolar**.
+
+Pero si los dos átomos son distintos, casi nunca tienen la misma
+electronegatividad. El más electronegativo **atrae con más fuerza** el par
+compartido hacia sí, y queda con una pequeña carga negativa; el otro, con una
+pequeña carga positiva equivalente. Es un enlace **polar**, y esas cargas
+parciales se representan con la letra griega delta: $\delta^-$ y $\delta^+$.
+
+### Ejemplo resuelto
+
+*Indica si el enlace H—Cl es polar o apolar, y hacia qué átomo se desplaza la
+carga negativa.*
+
+El hidrógeno y el cloro son elementos distintos, con electronegatividades
+distintas. El cloro es más electronegativo que el hidrógeno (está mucho más
+cerca del grupo de los halógenos, con alta electronegatividad).
+
+Por tanto, el par compartido se desplaza hacia el cloro: el enlace es **polar**,
+con $\delta^-$ sobre el cloro y $\delta^+$ sobre el hidrógeno.
+
+### Ejemplo a medias
+
+*Indica si el enlace O—H (como en el agua) es polar o apolar. Completa los
+huecos.*
+
+El oxígeno y el hidrógeno son elementos ___________________________.
+
+El ___________________________ es más electronegativo.
+
+El par compartido se desplaza hacia el ___________________________: el enlace
+es ___________________________, con $\delta^-$ sobre el
+___________________________.
+
+::: {.callout-tip title="Recuerda"}
+Que un enlace sea polar no significa que toda la molécula lo sea: la **forma**
+de la molécula también cuenta, porque las polaridades de varios enlaces pueden
+compensarse entre sí. Eso es química de bachillerato; en 4º ESO basta con que
+sepas identificar la polaridad de **un enlace individual** a partir de la
+diferencia de electronegatividad entre los dos átomos que lo forman.
+:::
+
+### Ejercicios
+
+1. ● ¿Es polar o apolar el enlace en la molécula $\text{Cl}_2$? Justifícalo.
+2. ● En el enlace C—O, ¿hacia qué átomo se desplaza la carga negativa, sabiendo que el oxígeno es más electronegativo que el carbono?
+3. ●● Ordena de menos a más polar los enlaces H—H, H—O y H—F, sabiendo que la electronegatividad crece de izquierda a derecha en un periodo y O está antes que F.
+4. ●●● Explica por qué un enlace entre dos átomos del mismo elemento —como en $\text{N}_2$ o $\text{Cl}_2$— es siempre apolar, sea cual sea el elemento.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: la electronegatividad es una tendencia periódica que estudiaste
+en el tema 4. Recuerda cómo varía al bajar en un grupo y al avanzar en un
+periodo, y explica por qué el flúor es el elemento más electronegativo de toda
+la tabla.
+:::
+
+## 5. El enlace metálico
+
+Los átomos metálicos tienen pocos electrones de valencia y **baja
+electronegatividad**: no les interesa retenerlos con fuerza. El modelo que
+explica el enlace metálico imagina que todos los átomos de un trozo de metal
+**ceden sus electrones de valencia a un fondo común**, compartido por todo el
+material, mientras los núcleos —convertidos en cationes— quedan fijos en una
+red ordenada.
+
+Ese conjunto de electrones libres, que no pertenecen a ningún átomo en
+concreto y pueden moverse por todo el metal, recibe el nombre informal de **mar
+de electrones**, y es lo que explica las propiedades características de los
+metales:
+
+| Propiedad | Explicación con el modelo |
+|---|---|
+| **Conducen la electricidad** | Los electrones libres se desplazan con facilidad al aplicar un voltaje |
+| **Conducen el calor** | Los electrones libres transmiten energía rápidamente por todo el material |
+| **Son maleables y dúctiles** | Los cationes pueden desplazarse unos sobre otros sin romper el enlace, porque el mar de electrones los envuelve a todos por igual |
+| **Tienen brillo** | Los electrones libres reflejan la luz que incide sobre la superficie |
+
+### Ejemplo resuelto
+
+*Explica, con el modelo del enlace metálico, por qué el cobre de un cable
+conduce la electricidad.*
+
+En el cobre sólido, cada átomo ha cedido sus electrones de valencia a un fondo
+común que envuelve toda la red de cationes de cobre. Esos electrones no están
+ligados a ningún átomo concreto y pueden desplazarse libremente por todo el
+material.
+
+Al conectar el cable a una pila, el campo eléctrico empuja a esos electrones
+libres en una dirección determinada: ese flujo ordenado de carga **es**
+exactamente la corriente eléctrica. Por eso los metales, y no los compuestos
+iónicos o covalentes, son los conductores por excelencia.
+
+### Ejemplo a medias
+
+*Explica por qué una lámina de oro se puede martillear hasta hacerla
+extremadamente fina (es maleable) sin que se rompa. Completa los huecos.*
+
+En el oro, los cationes están rodeados por
+___________________________, que no pertenece a ningún átomo en particular.
+
+Al golpear la lámina, los cationes pueden ___________________________ unos
+sobre otros, porque el enlace no depende de que cada catión mantenga su
+posición exacta respecto a un vecino concreto, sino de estar envuelto por
+___________________________.
+
+Por eso el metal se deforma en vez de romperse: a diferencia de un compuesto
+___________________________, donde desplazar los iones enfrenta cargas del
+mismo signo y hace saltar el cristal.
+
+### Ejercicios
+
+1. ● ¿Qué es el «mar de electrones» del enlace metálico?
+2. ● ¿Por qué los metales tienen brillo, según el modelo del enlace metálico?
+3. ●● Explica, con el modelo, por qué los metales conducen el calor tan bien como la electricidad.
+4. ●●● Compara, con el modelo, por qué un compuesto iónico se rompe (es quebradizo) al golpearlo, mientras que un metal se deforma (es maleable).
+
+## 6. Comparando los tres enlaces
+
+Cada tipo de enlace deja una huella característica en las propiedades del
+material, y esa huella permite predecir cómo se comportará una sustancia sin
+necesidad de haberla visto nunca.
+
+| | Iónico | Covalente (molecular) | Metálico |
+|---|---|---|---|
+| **Partículas que forma** | Red cristalina de iones | Moléculas discretas | Red de cationes en un mar de electrones |
+| **Punto de fusión** | Muy alto | Bajo o medio | Variable (desde bajo hasta muy alto) |
+| **Dureza** | Duro pero quebradizo | Blando (sólidos moleculares) | Variable |
+| **Conductividad en sólido** | No conduce | No conduce | Conduce |
+| **Conductividad fundido o disuelto** | Conduce (iones libres) | No conduce | Conduce |
+| **Ejemplo** | NaCl (sal común) | $\text{H}_2\text{O}$, $\text{CO}_2$ | Cobre, hierro, oro |
+
+### Ejemplo resuelto
+
+*Retoma el gancho inicial: el diamante y el grafito son ambos carbono puro, con
+enlace covalente entre sus átomos. El diamante es extraordinariamente duro y no
+conduce; el grafito es blando y sí conduce. ¿Cómo puede ser, si el tipo de
+enlace es el mismo en los dos?*
+
+El tipo de enlace —covalente— es el mismo, pero **la estructura que forma** es
+distinta. En el diamante, cada átomo de carbono se une mediante enlaces
+covalentes a otros cuatro, formando una red tridimensional rígida sin fin: por
+eso es tan duro y no conduce, porque no hay electrones libres.
+
+En el grafito, cada átomo de carbono se une a otros tres formando láminas
+planas, y esas láminas se apilan unas sobre otras con una unión mucho más
+débil entre sí, lo que permite que se deslicen fácilmente —de ahí que el
+grafito se desprenda al escribir—. Además, en el grafito sobra un electrón por
+átomo que queda relativamente libre entre las láminas, y eso explica que
+conduzca la electricidad, a diferencia del diamante.
+
+**Conclusión**: el tipo de enlace decide mucho, pero **cómo se organiza** esa
+unión en el espacio también importa, y puede dar lugar a materiales con
+propiedades opuestas a partir del mismo elemento.
+
+### Ejemplo a medias
+
+*Un compuesto funde a 801 °C, y solo conduce la electricidad cuando está
+fundido o disuelto en agua, nunca en estado sólido. Completa los huecos para
+deducir su tipo de enlace.*
+
+Un punto de fusión tan alto sugiere un enlace ___________________________, no
+uno covalente molecular.
+
+Que no conduzca en sólido pero sí en disolución o fundido es típico de un
+compuesto ___________________________, porque solo entonces sus
+___________________________ quedan libres para moverse.
+
+**Conclusión**: el enlace es ___________________________.
+
+### Ejercicios
+
+1. ● Clasifica el enlace de: la sal común (NaCl), el cobre y el agua.
+2. ●● Un material conduce la electricidad tanto en estado sólido como fundido. ¿Qué tipo de enlace tiene, con toda probabilidad?
+3. ●● Un material es blando, funde a baja temperatura y nunca conduce la electricidad, ni sólido ni fundido. ¿Qué tipo de enlace tiene?
+4. ●●● Busca (o recuerda) un objeto cotidiano hecho de un material metálico y otro hecho de un material iónico, y explica, con la tabla de este apartado, por qué cada material se usa para esa función concreta.
+
+## Resumen visual
+
+**Por qué se unen los átomos**
+
+Todos buscan la configuración de gas noble. Cómo lo consiguen depende de la
+**electronegatividad**.
+
+**Los tres enlaces**
+
+| Iónico | Covalente | Metálico |
+|---|---|---|
+| Se ceden electrones | Se comparten electrones | Se ceden a un fondo común |
+| Metal + no metal | No metal + no metal | Metal + metal |
+| Red cristalina de iones | Moléculas | Red de cationes en un mar de electrones |
+
+**Polaridad**
+
+En un enlace entre átomos distintos, el más electronegativo se queda con
+$\delta^-$; el otro, con $\delta^+$. Entre átomos iguales, el enlace es apolar.
+
+**El mismo elemento, enlaces distintos**
+
+Diamante y grafito: mismo átomo, mismo tipo de enlace (covalente), pero
+estructura distinta y propiedades opuestas.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todo enlace busca la configuración de gas noble; la electronegatividad decide cómo se consigue.
+2. El enlace iónico cede electrones y forma redes cristalinas; el covalente los comparte y forma moléculas; el metálico los cede a un fondo común.
+3. Un enlace entre átomos distintos suele ser polar; entre átomos iguales, es siempre apolar.
+4. El mar de electrones del enlace metálico explica la conductividad, el brillo y la maleabilidad de los metales.
+5. Las propiedades de una sustancia —dureza, punto de fusión, conductividad— se deducen del tipo de enlace que la forma.
+:::
+
+## Autoevaluación
+
+1. ¿Qué tipo de enlace esperas entre el potasio (metal) y el bromo (no metal)?
+2. Explica con tus palabras qué significa que un compuesto iónico forme una «red cristalina» y no moléculas sueltas.
+3. Deduce el diagrama de Lewis del flúor molecular ($\text{F}_2$), sabiendo que cada átomo de flúor tiene 7 electrones de valencia.
+4. ¿Es polar o apolar el enlace en la molécula $\text{F}_2$ del ejercicio anterior? Justifícalo.
+5. Indica si el enlace N—H es polar, sabiendo que el nitrógeno es más electronegativo que el hidrógeno, y hacia qué átomo se desplaza la carga negativa.
+6. Explica, con el modelo del mar de electrones, por qué el hierro se puede forjar en distintas formas sin romperse.
+7. Un compuesto es duro, funde a 1 413 °C y solo conduce fundido o en disolución. Clasifica su tipo de enlace.
+8. **Encuentra el error.** Un alumno dice que el diamante no conduce la electricidad porque «no tiene enlace covalente». ¿Dónde falla su razonamiento?
+9. **Verdadero o falso, justificando:** «Dos átomos del mismo elemento, al unirse, siempre forman un enlace apolar».
+10. Explica por qué el grafito conduce la electricidad y el diamante no, aunque ambos sean carbono puro con enlace covalente.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Iónico**: el potasio, poco electronegativo, cede un electrón al bromo, muy electronegativo.
+
+2. Los iones positivos y negativos se atraen en todas direcciones, no solo entre parejas: cada ion queda rodeado de iones del signo contrario formando una estructura ordenada y continua, así que no tiene sentido hablar de una «molécula» de NaCl, sino de un cristal completo.
+
+3. F—F, con tres pares de electrones no enlazantes en cada átomo, además del par compartido: cada flúor queda con 8 electrones a su alrededor (2 del enlace + 6 propios).
+
+4. **Apolar**, porque los dos átomos son del mismo elemento y tienen idéntica electronegatividad; el par compartido se reparte exactamente por igual.
+
+5. Es **polar**. El nitrógeno, más electronegativo, atrae con más fuerza el par compartido, así que la carga negativa se desplaza hacia el nitrógeno ($\delta^-$) y el hidrógeno queda con $\delta^+$.
+
+6. Los cationes de hierro están envueltos por un mar de electrones común que no depende de mantener una posición fija respecto a un vecino concreto. Al aplicar fuerza, los cationes pueden desplazarse unos sobre otros sin romper el enlace, porque el mar de electrones los sigue envolviendo a todos.
+
+7. El punto de fusión muy alto y la conductividad solo en fundido o disolución son típicos del enlace **iónico**.
+
+8. El diamante **sí** tiene enlace covalente: la razón de que no conduzca no es el tipo de enlace, sino que en su estructura todos los electrones de valencia están firmemente compartidos en enlaces fijos, sin electrones libres que puedan moverse, a diferencia del grafito.
+
+9. **Verdadero.** Si los dos átomos son idénticos, tienen exactamente la misma electronegatividad, así que ninguno puede atraer el par compartido con más fuerza que el otro: el reparto es siempre igualitario.
+
+10. En el diamante cada carbono se une a otros cuatro formando una red rígida sin electrones libres. En el grafito cada carbono se une solo a otros tres, formando láminas con un electrón «sobrante» por átomo que queda relativamente libre para moverse entre las láminas, lo que permite la conducción eléctrica que el diamante no tiene.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Predecir el tipo de enlace por electronegatividad | | | |
+| Explicar el enlace iónico y sus propiedades | | | |
+| Diagramas de Lewis y polaridad | | | |
+| El modelo del enlace metálico | | | |
+| Justificar propiedades a partir del enlace | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Polaridad de enlace"** — PhET Interactive Simulations, Universidad de Colorado. Permite variar la electronegatividad de dos átomos ficticios y observar en directo cómo se desplaza la nube de electrones, exactamente el apartado 4. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/molecule-polarity>
+- **Simulación "Estructuras de Lewis"** — PhET, Universidad de Colorado. Ayuda a practicar la construcción de diagramas de Lewis del apartado 3 con retroalimentación inmediata. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/molecule-shapes>
+- **Tabla periódica dinámica** — PTable (Michael Dayah). Incluye valores de electronegatividad de cada elemento, útiles para predecir el tipo de enlace del apartado 1. <https://ptable.com/?lang=es>

@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Cinemática: movimiento rectilíneo y circular"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 11
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/11-cinematica-movimiento-rectilineo-circular.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/11-cinematica-movimiento-rectilineo-circular-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+  - codigo: "2.2"
+    texto: "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`11-cinematica-movimiento-rectilineo-circular-solucionario.qmd`. Cotéjalas
+solo después de haberlo intentado.
+:::
+
+## 1. El MRU: ecuación y gráficas
+
+1. ● Un tren de mercancías circula a 54 km/h constantes. ¿Cuántos metros recorre en 2 minutos?
+2. ● Si dibujas la gráfica posición-tiempo de un MRU, ¿qué magnitud física obtienes calculando la pendiente de la recta?
+3. ●● Un repartidor en bicicleta parte de $x_0 = 300$ m y circula con velocidad negativa, acercándose al origen a 2,5 m/s. Determina en qué posición se encuentra tras 40 s.
+4. ●● Un cuerpo mantiene una velocidad constante de 8 m/s durante 25 s. Usando el área bajo la gráfica $v$-$t$, determina el espacio que recorre.
+5. ●●● Dos corredores parten del mismo punto, uno a 5 m/s y otro a 3,5 m/s, moviéndose ambos en la misma dirección y sentido. Calcula la distancia que los separa transcurridos 40 s.
+
+## 2. El MRUA: las tres ecuaciones
+
+6. ● Un cuerpo parte del reposo con $a = 6$ m/s². Calcula su velocidad a los 4 s.
+7. ● Usando esos mismos datos, determina qué distancia ha recorrido el cuerpo en esos 4 s.
+8. ●● Un camión que va a 25 m/s frena con $a = -2{,}5$ m/s². ¿Cuánto tarda en pararse?
+9. ●● Un coche acelera de 5 a 25 m/s en una distancia de 150 m. Calcula su aceleración con la tercera ecuación.
+10. ●●● Un patinador con $v_0 = 3$ m/s acelera a 0,6 m/s². ¿Cuánto tiempo tarda en recorrer 40 m? (pista: tendrás que plantear y resolver una ecuación cuadrática)
+
+## 3. Gráficas del MRUA
+
+11. ● ¿Qué forma tiene la gráfica $v$-$t$ de un movimiento con aceleración constante distinta de cero?
+12. ● ¿Por qué la gráfica $x$-$t$ de un MRUA no puede ser nunca una línea recta, salvo el caso trivial de aceleración nula?
+13. ●● La velocidad de un cuerpo pasa de 5 a 25 m/s en 8 s, siguiendo una línea recta en su gráfica $v$-$t$. Determina la aceleración a partir de la pendiente y el espacio recorrido a partir del área bajo la gráfica.
+14. ●● En el MRUA, la velocidad instantánea se lee como la inclinación de la curva $x$-$t$ en cada punto. Explica por qué esa inclinación no es siempre la misma, a diferencia de lo que ocurre con la pendiente de la recta $v$-$t$.
+15. ●●● Traza un boceto de la gráfica $v$-$t$ para un cuerpo que primero mantiene una velocidad constante y después frena de manera uniforme hasta detenerse. ¿Qué aspecto tiene la gráfica $x$-$t$ correspondiente en el tramo de frenado?
+
+## 4. La caída libre
+
+16. ● Se suelta un objeto desde una altura de 10 m sin velocidad inicial. Determina el tiempo que tarda en alcanzar el suelo.
+17. ● Calcula la velocidad de llegada del objeto anterior.
+18. ●● Se lanza una piedra hacia abajo con una velocidad inicial de 4 m/s desde una altura de 30 m. Determina el tiempo que tarda en alcanzar el suelo.
+19. ●● Un objeto lanzado hacia arriba a 18 m/s, ¿a qué altura máxima llega?
+20. ●●● Desde la azotea de un edificio de 15 m se deja caer una pelota, y en el mismo instante, desde el suelo, se lanza otra hacia arriba a 14 m/s. ¿Llegan a chocar en el aire? Calcula en qué instante.
+
+## 5. El movimiento circular uniforme
+
+21. ● Un ventilador de techo da 3 vueltas por segundo. Calcula su periodo.
+22. ● ¿Cuál es la velocidad angular de ese mismo ventilador?
+23. ●● Una turbina eólica completa una vuelta cada 6 s. Calcula su frecuencia en Hz.
+24. ●● Dos puntos de una rueda de bicicleta, uno a 12 cm del eje y otro a 48 cm, comparten la misma velocidad angular $\omega$. Determina cuál de los dos se mueve con mayor rapidez lineal y calcula la razón entre ambas velocidades.
+25. ●●● Las aspas de un molino de viento, de 6 m de longitud, completan una vuelta cada 5 s. Calcula $\omega$ y la velocidad lineal de la punta de un aspa.
+
+## Reto final
+
+26. ●●● Une lo aprendido en los apartados 2 y 3: en la gráfica $v$-$t$ de un cuerpo, la velocidad crece en línea recta desde 6 hasta 26 m/s a lo largo de 5 s. Calcula la aceleración con la pendiente, el espacio recorrido con el área bajo la gráfica, y comprueba el resultado con la ecuación de posición del apartado 2.
+27. ●●● Une lo aprendido en los apartados 4 y 5: un objeto en caída libre tarda 3 s en llegar al suelo desde cierta altura; calcula esa altura. Después, imagina que ese mismo tiempo (3 s) es el periodo de un tiovivo de 4 m de radio, y calcula la velocidad lineal de su borde.

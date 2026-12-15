@@ -1,0 +1,69 @@
+---
+title: "Cuaderno de ejercicios — Introducción a la química orgánica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/08-introduccion-quimica-organica.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/08-introduccion-quimica-organica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+moléculas de este cuaderno son distintas de las que aparecen resueltas en
+el apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`08-introduccion-quimica-organica-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. El carbono: un elemento con superpoderes
+
+1. ● ¿Por qué el carbono forma siempre cuatro enlaces covalentes?
+2. ● Con tus propias palabras, explica qué diferencia hay entre una fórmula molecular y una fórmula semidesarrollada.
+3. ●● El nitrógeno tiene cinco electrones de valencia y, en principio, también podría encadenarse consigo mismo. Explica por qué, aun así, no forma cadenas comparables a las del carbono.
+4. ●●● Piensa en un objeto de tu entorno que no esté fabricado con compuestos de carbono (por ejemplo, algo metálico o de vidrio) y explica qué tiene de distinto su composición respecto a la de un plástico.
+
+## 2. Los hidrocarburos saturados: alcanos
+
+5. ● Escribe la fórmula molecular del octano y del nonano.
+6. ● ¿Qué alcano lineal corresponde a la fórmula CH₃-CH₂-CH₂-CH₂-CH₂-CH₂-CH₂-CH₂-CH₃? Da su nombre completo.
+7. ●● Escribe la fórmula semidesarrollada del octano (8 carbonos).
+8. ●● Nombra el hidrocarburo CH₃-CH₂-CH(CH₃)-CH₂-CH₃.
+9. ●●● El propano de una bombona de camping también se usa como combustible doméstico. Escribe la reacción de combustión completa del propano con oxígeno, ajustando los coeficientes de cada sustancia que interviene.
+
+## 3. Los hidrocarburos insaturados: alquenos y alquinos
+
+10. ● Escribe la fórmula molecular del propeno.
+11. ● Escribe la fórmula molecular del etino.
+12. ●● Nombra el hidrocarburo CH₃-CH=CH-CH₂-CH₂-CH₃.
+13. ●● Escribe la fórmula semidesarrollada del pent-1-ino.
+14. ●●● El hex-3-eno tiene el doble enlace justo en el centro de su cadena de seis carbonos. Escribe su fórmula semidesarrollada y explica por qué, en este caso concreto, el localizador resulta el mismo empiece a contarse desde el extremo que se empiece.
+
+## 4. Los grupos funcionales: cuando entran otros elementos
+
+15. ● ¿Qué grupo funcional tiene la molécula CH₃-CH₂-CH₂-CH₂-OH?
+16. ● ¿Qué grupo funcional tiene la molécula CH₃-CH₂-CH₂-COOH?
+17. ●● Identifica la familia de CH₃-CH₂-NH₂ y razona qué elemento adicional, ausente en un hidrocarburo puro, es el responsable de esa clasificación.
+18. ●● La molécula CH₃-CO-CH₃ tiene un grupo carbonilo, igual que un aldehído, pero el carbono de ese grupo no está en el extremo de la cadena sino en el medio. Identifica de qué familia se trata (pista: no es un aldehído).
+19. ●●● El ácido butanoico (CH₃-CH₂-CH₂-COOH) y el butan-1-ol (CH₃-CH₂-CH₂-CH₂-OH) tienen cadenas de longitud parecida. Compara los grupos funcionales de ambas moléculas y argumenta por qué, pese al parecido de sus cadenas, pertenecen a familias distintas.
+
+## 5. Compuestos orgánicos de interés industrial y biológico
+
+20. ● Cita dos compuestos orgánicos que se usen como combustible, sean o no hidrocarburos, y di de qué familia es cada uno.
+21. ●● El metanol se usa como disolvente industrial y como aditivo en algunos combustibles, pero resulta muy tóxico si se ingiere. Relaciona este uso doble con el grupo funcional que tiene.
+22. ●● El ácido cítrico de las frutas cítricas pertenece a la misma familia que el ácido acético del vinagre. Explica qué tienen en común sus estructuras, a partir del grupo funcional estudiado en el apartado 4.
+23. ●●● Razona por qué las grasas y los aceites, moléculas orgánicas con varios grupos funcionales, sirven al cuerpo humano como reserva de energía a largo plazo, mientras que un hidrocarburo puro como el butano no se almacena en el organismo.
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 2 y 3: el hidrocarburo de fórmula CH₃-CH₂-CH=CH-CH₂-CH₂-CH₃ tiene siete carbonos y un doble enlace. Cuenta los carbonos para deducir la raíz del nombre y, numerando la cadena por los dos extremos posibles, quédate con el resultado más pequeño para dar el nombre completo del compuesto.
+25. ●●● Une lo aprendido en los apartados 3 y 4: la molécula CH₂=CH-CH₂-OH combina un enlace doble con un grupo funcional. Nombra la cadena carbonada considerando solo el enlace múltiple (como si el resto de la molécula fuera un simple hidrocarburo) y, por separado, identifica el grupo funcional real que lleva la molécula y su familia.

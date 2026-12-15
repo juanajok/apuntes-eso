@@ -1,0 +1,254 @@
+---
+title: "Funciones: dominio, simetría, TVM y funciones a trozos"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 12
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Dominio de definición de una función. Simetría: funciones pares e
+  impares. Tasa de variación media como medida de la variación de una
+  función en un intervalo. Funciones definidas a trozos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 1: representar qué valores de $x$ quedan excluidos del dominio de una función (denominadores que se anulan, radicandos negativos)."
+  - codigo: "5.1"
+    texto: "Deducir relaciones entre los conocimientos y experiencias matemáticas, formando un todo coherente."
+    donde: "Apartado 2: conectar la comprobación algebraica $f(-x)=f(x)$ o $f(-x)=-f(x)$ con la simetría gráfica (respecto al eje Y o respecto al origen) que ya se reconoce visualmente."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 3: interpretar con las unidades correctas el significado de la tasa de variación media de una tarifa por tramos en un contexto real."
+objetivos:
+  - "Determinar el dominio de una función a partir de su expresión algebraica, identificando denominadores que se anulan y radicandos negativos"
+  - "Clasificar una función como par, impar o ninguna de las dos, comprobando algebraicamente si $f(-x)=f(x)$ o $f(-x)=-f(x)$"
+  - "Calcular la tasa de variación media de una función y evaluar funciones definidas a trozos en un contexto real"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/10_Funciones_4B.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance del dominio de una función, la simetría (funciones pares e impares) y la tasa de variación media en 4º ESO B. Se comprobó que el concepto intuitivo de función y la representación de funciones lineales y cuadráticas ya se trabajaron en cursos anteriores, por lo que este apunte formaliza tres ideas nuevas para el alumnado: el cálculo del dominio a partir de la expresión algebraica (no solo de una gráfica), la clasificación de una función en par, impar o ninguna de las dos (contenido propio de la opción B, ausente del reparto de la opción A), y la tasa de variación media aplicada a funciones definidas a trozos. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Determinar el dominio de una función a partir de su expresión algebraica, identificando denominadores que se anulan y radicandos negativos"
+    actividades: "Apartado 1 (Dominio de una función), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Clasificar una función como par, impar o ninguna de las dos, comprobando algebraicamente si $f(-x)=f(x)$ o $f(-x)=-f(x)$"
+    actividades: "Apartado 2 (Simetría: funciones pares e impares), ejemplo resuelto y ejercicios"
+    criterio: "5.1"
+  - objetivo: "Calcular la tasa de variación media de una función y evaluar funciones definidas a trozos en un contexto real"
+    actividades: "Apartado 3 (TVM y funciones a trozos), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+dua:
+  representacion: "El apartado 2 describe siempre la simetría en dos registros a la vez, el algebraico ($f(-x)$) y el gráfico (eje Y u origen), para que quien parta de la intuición visual pueda anclarla a la comprobación algebraica y viceversa."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 3 usa una tarifa de aparcamiento real como contexto, para que la interpretación de la TVM (euros por hora) tenga un significado tangible más allá del cálculo algebraico."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | D · Álgebra (funciones) |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Evaluar una función en un punto; representación de funciones lineales y cuadráticas (cursos anteriores) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Determinar** el dominio de una función.
+2. **Clasificar** una función como par, impar o ninguna de las dos.
+3. **Calcular** la TVM y evaluar funciones definidas a trozos.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $f(3)$ si $f(x)=2x-1$.
+2. ¿Cuánto vale $\dfrac{5}{0}$?
+3. ¿Existe $\sqrt{-4}$ dentro de los números reales?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $f(3)=2\cdot3-1=5$.
+2. No está definido: no se puede dividir entre $0$.
+3. No, no existe ninguna raíz cuadrada real de un número negativo.
+
+Estas dos ideas —que no se puede dividir entre $0$ y que no existe la
+raíz cuadrada real de un número negativo— son la clave del primer
+apartado de este tema.
+:::
+
+## No todas las funciones están definidas en todas partes
+
+Una función no siempre acepta cualquier valor de $x$: algunas fórmulas
+excluyen ciertos números. Además, algunas funciones tienen una simetría
+especial en su gráfica que se puede comprobar sin necesidad de
+dibujarla, solo con álgebra.
+
+## 1. Dominio de una función
+
+::: {.callout-note title="Vocabulario"}
+El **dominio** de una función es el conjunto de valores de $x$ para los
+que la función está definida. Hay que excluir del dominio:
+
+- los valores que anulan un **denominador**;
+- los valores que hacen **negativo** el radicando de una raíz de índice par.
+:::
+
+### Ejemplo resuelto
+
+*Calcula el dominio de $f(x)=\dfrac{3}{x-2}$ y de $g(x)=\sqrt{x-5}$.*
+
+En $f$, el denominador se anula si $x-2=0$, es decir, $x=2$:
+
+$$\text{Dom}(f)=\mathbb{R}-\{2\}$$
+
+En $g$, el radicando debe ser mayor o igual que $0$:
+
+$$x-5\ge0 \Rightarrow x\ge5 \Rightarrow \text{Dom}(g)=[5,+\infty)$$
+
+### Ejercicios
+
+1. ● Calcula el dominio de $f(x)=\dfrac{1}{x+3}$.
+2. ● Calcula el dominio de $f(x)=\sqrt{x+7}$.
+3. ●● Calcula el dominio de $f(x)=\dfrac{2x}{x^2-9}$ (factoriza antes el denominador).
+4. ●●● Calcula el dominio de $f(x)=\sqrt{\dfrac{1}{x-1}}$ (el radicando, además de no negativo, no puede anularse porque está en un denominador).
+
+### Ejemplo a medias
+
+*Calcula el dominio de $f(x)=\dfrac{4}{x+6}$.*
+
+El denominador se anula si $x+6=\underline{\phantom{0}} \Rightarrow x=\underline{\phantom{-6}}$
+
+$$\text{Dom}(f)=\mathbb{R}-\{-6\}$$
+
+## 2. Simetría: funciones pares e impares
+
+::: {.callout-note title="Vocabulario"}
+Una función es **par** si $f(-x)=f(x)$ para todo $x$ (su gráfica es
+simétrica respecto al **eje Y**). Es **impar** si $f(-x)=-f(x)$ (su
+gráfica es simétrica respecto al **origen**). Si no cumple ninguna de
+las dos condiciones, no es ni par ni impar.
+:::
+
+### Ejemplo resuelto
+
+*Clasifica $f(x)=x^2-3$ y $g(x)=x^3-2x$.*
+
+$$f(-x)=(-x)^2-3=x^2-3=f(x) \Rightarrow f \text{ es par}$$
+
+$$g(-x)=(-x)^3-2(-x)=-x^3+2x=-(x^3-2x)=-g(x) \Rightarrow g \text{ es impar}$$
+
+![La misma comprobación algebraica, $f(-x)=f(x)$ o $f(-x)=-f(x)$, se ve como una simetría en la gráfica.](figuras/funcion-par-impar.svg){#fig-funcion-par-impar fig-alt="Dos paneles con gráficas de funciones. A la izquierda, la parábola f(x)=x²−3 es simétrica respecto al eje Y: los puntos (−1,−2) y (1,−2) están a la misma altura. A la derecha, la cúbica g(x)=x³−2x es simétrica respecto al origen: los puntos (−1,1) y (1,−1) están alineados con el origen, que actúa como centro de simetría."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Calcular mal $(-x)^2$, escribiéndolo como $-x^2$. El cuadrado de un
+número negativo es siempre positivo: $(-x)^2=x^2$, no $-x^2$. Ese
+error lleva a clasificar como impar una función que en realidad es
+par.
+:::
+
+### Ejercicios
+
+1. ● Clasifica $f(x)=x^4+1$ (calcula $f(-x)$).
+2. ● Clasifica $f(x)=5x$ (calcula $f(-x)$).
+3. ●● Clasifica $f(x)=x^2+x$ (calcula $f(-x)$ y compáralo con $f(x)$ y con $-f(x)$).
+4. ●●● Demuestra que la suma de dos funciones pares es siempre una función par.
+
+## 3. TVM y funciones a trozos
+
+::: {.callout-note title="Vocabulario"}
+La **tasa de variación media** (TVM) de una función entre $x=a$ y
+$x=b$ es $\dfrac{f(b)-f(a)}{b-a}$. Una función **a trozos** se define
+con fórmulas distintas según el intervalo de $x$.
+:::
+
+### Ejemplo resuelto
+
+*Una tarifa de aparcamiento cobra $f(x)=2x$ € si $0\le x\le3$ horas, y $f(x)=6+1{,}5(x-3)$ € si $x>3$ horas. Calcula el coste de $5$ horas y la TVM entre $x=2$ y $x=5$.*
+
+Como $5>3$, uso la segunda fórmula:
+
+$$f(5)=6+1{,}5\cdot(5-3)=6+3=9\text{ €}$$
+
+Como $2\le3$, uso la primera fórmula: $f(2)=2\cdot2=4$ €.
+
+$$\text{TVM}=\frac{f(5)-f(2)}{5-2}=\frac{9-4}{3}=\frac{5}{3}\approx1{,}67\text{ €/hora}$$
+
+### Ejercicios
+
+1. ● Con la tarifa anterior, calcula $f(3)$ usando las dos fórmulas y comprueba que coinciden.
+2. ● Calcula la TVM de $f(x)=x^2$ entre $x=1$ y $x=4$.
+3. ●● Una función a trozos es $f(x)=x+1$ si $x<2$, y $f(x)=2x-1$ si $x\ge2$. Calcula $f(-1)$, $f(2)$ y $f(5)$, y la TVM entre $x=-1$ y $x=5$.
+4. ●●● Interpreta, con sus unidades, el significado de una TVM de $1{,}67$ €/hora en el contexto de la tarifa de aparcamiento del ejemplo resuelto.
+
+## Resumen visual
+
+**Dominio**: excluye los valores que anulan un denominador o hacen negativo un radicando de índice par.
+
+**Simetría**: par si $f(-x)=f(x)$ (simétrica respecto al eje Y); impar si $f(-x)=-f(x)$ (simétrica respecto al origen).
+
+**TVM**: $\dfrac{f(b)-f(a)}{b-a}$. Las funciones a trozos se evalúan eligiendo la fórmula correspondiente al intervalo de $x$.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El dominio excluye los valores que anulan un denominador o hacen negativo un radicando de índice par.
+2. Una función es par si $f(-x)=f(x)$; es impar si $f(-x)=-f(x)$.
+3. Una función par es simétrica respecto al eje Y; una impar, respecto al origen.
+4. La TVM entre $a$ y $b$ es $\dfrac{f(b)-f(a)}{b-a}$.
+5. En una función a trozos, hay que elegir la fórmula que corresponde al intervalo de $x$ antes de evaluar.
+:::
+
+## Autoevaluación
+
+1. Calcula el dominio de $f(x)=\dfrac{5}{x-4}$.
+2. Calcula el dominio de $f(x)=\sqrt{2x-6}$.
+3. Calcula el dominio de $f(x)=\dfrac{x}{x^2-16}$.
+4. Clasifica $f(x)=x^2+5$ (par, impar o ninguna).
+5. Clasifica $f(x)=x^3$ (par, impar o ninguna).
+6. Clasifica $f(x)=x^2+3x$ (par, impar o ninguna).
+7. Calcula la TVM de $f(x)=x^2-1$ entre $x=0$ y $x=3$.
+8. Una tarifa telefónica cobra $f(x)=10$ € si $x\le100$ minutos, y $f(x)=10+0{,}05(x-100)$ € si $x>100$ minutos. Calcula el coste de $150$ minutos.
+9. **Encuentra el error.** Para clasificar $f(x)=x^2+1$, un alumno calcula $f(-x)=-x^2+1$ y concluye que es impar. ¿Qué ha hecho mal?
+10. Explica con tus palabras qué significa, gráficamente, que una función sea par.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\text{Dom}(f)=\mathbb{R}-\{4\}$.
+
+2. $2x-6\ge0 \Rightarrow x\ge3 \Rightarrow \text{Dom}(f)=[3,+\infty)$.
+
+3. $x^2-16=0 \Rightarrow x=\pm4 \Rightarrow \text{Dom}(f)=\mathbb{R}-\{-4,4\}$.
+
+4. $f(-x)=(-x)^2+5=x^2+5=f(x)$: **es par**.
+
+5. $f(-x)=(-x)^3=-x^3=-f(x)$: **es impar**.
+
+6. $f(-x)=x^2-3x$. No coincide con $f(x)=x^2+3x$ ni con $-f(x)=-x^2-3x$: **no es ni par ni impar**.
+
+7. $f(0)=0^2-1=-1$; $f(3)=3^2-1=8$. $\text{TVM}=\dfrac{8-(-1)}{3-0}=\dfrac{9}{3}=3$.
+
+8. $f(150)=10+0{,}05\cdot(150-100)=10+0{,}05\cdot50=10+2{,}5=12{,}5$ €.
+
+9. El error está en calcular $(-x)^2$ como $-x^2$: el cuadrado de $-x$ es siempre $x^2$ (positivo), no $-x^2$. El cálculo correcto es $f(-x)=(-x)^2+1=x^2+1=f(x)$, así que la función **es par**, no impar.
+
+10. Que una función sea par significa que su gráfica es simétrica respecto al eje Y (el eje vertical): si doblases el plano por el eje Y, la parte de la gráfica situada a la izquierda coincidiría exactamente con la parte situada a la derecha.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Determinar el dominio de una función | | | |
+| Clasificar una función en par, impar o ninguna | | | |
+| Calcular la TVM y evaluar funciones a trozos | | | |
+:::
+
+## Para ampliar
+
+- **Dominio y simetría de funciones — Proyecto Descartes (RED Descartes)** — Escenas interactivas para comprobar el dominio y la simetría de distintas funciones. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra: Funciones a trozos** — Applets para representar y evaluar funciones definidas a trozos. <https://www.geogebra.org/m/funciones-a-trozos>

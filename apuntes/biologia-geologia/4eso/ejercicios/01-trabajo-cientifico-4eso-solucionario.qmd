@@ -1,0 +1,80 @@
+---
+title: "Solucionario — El trabajo científico en 4º ESO"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/01-trabajo-cientifico-4eso-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Preguntas e hipótesis con rigor científico
+
+1. La pregunta de investigación es «¿influye el tipo de levadura en lo que sube una masa de pan?». Para convertirla en hipótesis le falta una respuesta provisional y explicada: por ejemplo, «la levadura fresca hace subir la masa más que la levadura seca porque tiene más células vivas activas desde el primer momento».
+
+2. Una predicción útil tiene que decir **qué se mide** (la variable que vas a observar) y **qué se compara** (entre qué grupos o condiciones). Sin esos dos elementos no hay forma de comprobar si la hipótesis se cumple o no.
+
+3. Hipótesis: los rábanos reciben más energía para la fotosíntesis cuantas más horas de sol reciben, y por eso crecen más rápido. Predicción: al medir la altura de los rábanos de las macetas más soleadas y compararla con la de las menos soleadas, las primeras mostrarán, de media, un crecimiento mensual mayor.
+
+4. Le falta indicar qué se mide y con qué se compara: «mejora el humor» no dice cómo se detectaría ese cambio. Reformulada: quien hace 30 minutos de ejercicio moderado tres veces por semana puntuará más alto en un cuestionario de estado de ánimo, al cabo de un mes, que quien no hace ese ejercicio.
+
+5. Pregunta: ¿influye el material del recipiente en el tiempo que tarda en derretirse un cubito de hielo? Hipótesis: el metal conduce el calor mejor que el plástico, así que un cubito en un recipiente metálico absorbe calor del ambiente más rápido y se derrite antes. Predicción: al colocar dos cubitos iguales, uno en un recipiente metálico y otro en uno de plástico, a la misma temperatura ambiente, el del recipiente metálico tardará menos minutos en derretirse por completo.
+
+6. Respuesta abierta: cualquier planteamiento con los tres elementos es válido si cumple la estructura enseñada. Por ejemplo: pregunta —¿influye el tipo de cargador en el tiempo que tarda el móvil en cargarse al 100 %?—; hipótesis —un cargador de mayor potencia entrega más energía por segundo y por eso carga más rápido—; predicción —al cargar el mismo móvil con dos cargadores de potencia distinta, partiendo de la misma batería, el de mayor potencia tardará menos minutos en llegar al 100 %.
+
+## Soluciones — 2. Variables y sesgos: diseñar sin trampas
+
+7. Una variable extraña es cualquier factor del entorno del experimento que no forma parte de lo que se quiere estudiar, pero que puede alterar el resultado si no se controla. Ejemplo propio: al comparar el tiempo de reacción de dos grupos, la hora del día en que se hace la prueba (más despiertos por la mañana, más cansados por la tarde) puede actuar como variable extraña si no se mantiene igual para los dos grupos.
+
+8. Se evita el **sesgo de confirmación**: si registras todos los datos antes de comprobar a qué grupo pertenecen, no puedes descartar, sin darte cuenta, los que no encajan con lo que esperabas.
+
+9. Puede aparecer un **sesgo del observador**: como el profesor sabe quién lleva la zapatilla nueva, puede cronometrar con más benevolencia (o más exigencia) a ese grupo sin proponérselo. Se evitaría con un diseño ciego: que cronometre otra persona que no sepa qué zapatilla lleva puesta cada alumno.
+
+10. Hay un **sesgo de selección**: los dos grupos que se comparan no eran comparables de partida, porque una clase ya rendía mejor antes de introducir los podcasts. Cualquier diferencia final podría deberse a esa ventaja previa y no al propio podcast.
+
+11. Respuesta orientativa: variable independiente, la marca de auriculares; variable dependiente, el nivel de ruido ambiente que se sigue oyendo. Sesgo de selección si se prueban en entornos distintos de partida (uno más ruidoso que otro); sesgo del observador si la misma persona que valora «cuánto ruido se oye» sabe qué marca lleva puesta; sesgo de confirmación si solo se anotan las pruebas en las que la marca preferida «suena mejor». Se evita probando ambas marcas en el mismo entorno, con una persona que no sepa qué marca prueba cada vez, y registrando todas las pruebas.
+
+12. Variable independiente: el tipo de agua de riego (grifo o lluvia). Variable dependiente: el crecimiento de la albahaca. Sesgo: la cantidad de luz recibida (una maceta al sol, otra casi a oscuras) es una variable extraña sin controlar que puede explicar la diferencia de crecimiento tanto o más que el tipo de agua. Corrección: colocar las dos macetas en el mismo punto de luz y cambiar solo el tipo de agua.
+
+## Soluciones — 3. Control positivo y control negativo
+
+13. La calibración con aire sin alcohol es el **control negativo**: se espera que el aparato marque cero. La calibración con la muestra de concentración conocida es el **control positivo**: se espera que el aparato la detecte y la mida correctamente.
+
+14. Porque el control negativo solo demuestra que el aparato no se inventa un resultado positivo cuando no lo hay. Sin un control positivo no hay forma de comprobar que el método es capaz de detectar el efecto cuando de verdad existe; un resultado «no se detectó nada» sería ambiguo.
+
+15. El cristal sin tratar es el **control negativo**: si sigue sucio, confirma que la grasa no desaparece sola. El cristal con el limpiador comercial es el **control positivo**: si queda limpio, confirma que el método de comprobar la limpieza del cristal sí es capaz de detectar que un producto eficaz funciona. Solo con los dos controles comportándose como se espera tiene sentido interpretar el resultado del cristal con vinagre.
+
+16. La tira sumergida en agua sin cloro es el control negativo: debe marcar ausencia de cloro, y si no lo hiciera, la tira estaría fallando. La tira con concentración conocida de cloro es el control positivo: debe marcar esa concentración, y si no lo hiciera, indicaría que el lote de tiras no es fiable para medir el agua real de la piscina.
+
+17. Grupo experimental: cocina con el espray de canela aplicado. Control negativo: una zona igual, sin ningún espray, de la que se espera que las hormigas sigan pasando con normalidad. Control positivo: una zona tratada con un insecticida comercial ya conocido, del que se espera que sí las repela. Si el espray de canela reduce el paso de hormigas tanto como el insecticida comercial, y la zona sin tratar sigue teniendo paso normal, se puede concluir que el espray funciona.
+
+18. Control negativo: una muestra sin almidón (por ejemplo, agua), de la que se espera que la tira no cambie de color. Control positivo: una muestra con almidón puro conocido, de la que se espera que la tira sí cambie de color. Si los dos controles fallan (la tira cambia con el agua o no cambia con el almidón puro), significa que el problema está en la propia tira reactiva, y no se puede sacar ninguna conclusión sobre los alimentos analizados hasta repetir la prueba con tiras que funcionen.
+
+## Soluciones — 4. Fuentes fiables en la era digital
+
+19. **Autoría** (para saber quién firma y su formación), **propósito** (para detectar si busca informar, vender u opinar), **objetividad** (para comprobar si presenta varios puntos de vista) y **actualización** (para saber si la información sigue vigente).
+
+20. Un artículo sin fecha sobre suplementos deportivos no permite saber si las recomendaciones siguen actualizadas: la nutrición deportiva cambia con nuevos estudios, y una pauta de hace diez años puede haber quedado desfasada o incluso desaconsejada hoy.
+
+21. No cuenta como confirmación real. Si un blog solo repite lo que dice el otro, en realidad hay una única fuente de información, aunque parezca que hay dos webs de acuerdo. Confirmar de verdad exigiría encontrar una fuente independiente, que no dependa de la primera.
+
+22. Autoría: falla, no hay autor identificable. Propósito: dudoso, vender un libro relacionado sugiere intención comercial detrás del contenido. Objetividad: sospechosa, un título tan rotundo («curan enfermedades») sin matices ni estudios citados es señal de alarma. Actualización: falla, no hay fecha. Conclusión: esta fuente no es fiable y no debería usarse sin contrastarla con un organismo sanitario oficial.
+
+23. Respuesta abierta y variable según la noticia elegida; debe aplicar los cuatro criterios uno a uno (quién la firma, para qué se publicó, si presenta matices, cuándo se publicó) y citar el medio o la web donde se encontró.
+
+24. La web oficial de un organismo sanitario suele cumplir los cuatro criterios: autoría institucional identificable, propósito informativo, presentación de datos con matices y fecha de actualización visible. Una publicación en redes sociales, en cambio, suele carecer de autoría verificable, mezclar opinión con información, usar un tono más emocional y no indicar cuándo se revisó por última vez.
+
+## Soluciones — 5. Citar con respeto a la propiedad intelectual
+
+25. Paráfrasis es contar una idea ajena con palabras propias, citando de dónde viene esa idea. Ejemplo: si un artículo dice que cierto hábito de sueño mejora la memoria, y yo escribo «dormir suficientes horas ayuda a fijar lo aprendido, según explica [autor], [título]», estoy parafraseando y citando a la vez.
+
+26. Porque solo puedes garantizar que has entendido y trasladado bien una idea si la has leído directamente en su fuente original. Si citas algo que solo conoces porque otra fuente lo menciona de pasada, corres el riesgo de repetir un error de esa fuente intermedia sin saberlo, y además atribuyes autoría a algo que no has comprobado tú mismo.
+
+27. Autoría (para saber quién respalda la información), título del trabajo (para poder localizarlo exactamente), dónde está publicado (para poder verificar el contexto), fecha de publicación (para valorar si sigue vigente) y fecha de consulta (porque el contenido de una web puede cambiar o desaparecer después de que tú la hayas leído).
+
+28. Respuesta orientativa siguiendo el modelo del apartado: Nombre del canal o autor, *Título del vídeo*, plataforma, fecha de publicación (hace un año). Consultado el [fecha de hoy].
+
+29. Sigue siendo plagio. Cambiar el orden de las palabras no cambia la idea original, que sigue siendo de quien la creó primero; sin una cita que indique de dónde procede, se está presentando como propio un contenido ajeno.
+
+30. Respuesta abierta: debe incluir autoría, título, dónde está publicado (plataforma, editorial o cadena) y fecha, siguiendo el modelo de cinco datos del apartado, con el quinto dato (fecha de consulta) si la fuente elegida es una web.

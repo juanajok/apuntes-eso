@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Diagrama de árbol de una extracción sin reposición</title>
+  <desc id="desc">Un diagrama de árbol de dos niveles para la extracción de dos bolas, sin devolver la primera, de una bolsa con cuatro bolas verdes y seis blancas (diez en total). En el primer nivel, dos ramas salen del inicio: una hacia «primera bola verde», con probabilidad cuatro décimos, y otra hacia «primera bola blanca», con probabilidad seis décimos. Del nodo «primera verde» salen dos ramas de segundo nivel: «segunda verde», con probabilidad tres novenos, porque ya solo quedan tres verdes de nueve bolas, y «segunda blanca», con probabilidad seis novenos. Del nodo «primera blanca» salen otras dos ramas de segundo nivel, con probabilidades distintas: «segunda verde», con probabilidad cuatro novenos, porque las cuatro verdes originales siguen todas en la bolsa, y «segunda blanca», con probabilidad cinco novenos, porque ya solo quedan cinco blancas de nueve. La figura señala que, al no haber reposición, las probabilidades del segundo nivel dependen de qué bola salió primero: tres novenos y cuatro novenos son distintas, mientras que en una extracción con reposición ambas ramas de «segunda verde» valdrían siempre cuatro décimos.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="24" class="tt" text-anchor="middle">Extracción de 2 bolas sin reposición (4 verdes + 6 blancas)</text>
+  <!-- inicio -->
+  <circle cx="50" cy="210" r="4.5" fill="#1f2933"/>
+  <!-- nivel 1 -->
+  <line x1="50" y1="210" x2="250" y2="110" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="50" y1="210" x2="250" y2="310" stroke="#c99a2e" stroke-width="2.4"/>
+  <text x="140" y="150" class="pq" text-anchor="middle" fill="#3d7ea6">4/10</text>
+  <text x="140" y="278" class="pq" text-anchor="middle" fill="#c99a2e">6/10</text>
+  <circle cx="250" cy="110" r="4.5" fill="#1f2933"/>
+  <circle cx="250" cy="310" r="4.5" fill="#1f2933"/>
+  <text x="256" y="100" class="et" text-anchor="start" fill="#3d7ea6">1ª: Verde</text>
+  <text x="256" y="330" class="et" text-anchor="start" fill="#c99a2e">1ª: Blanca</text>
+  <!-- nivel 2, desde Verde -->
+  <line x1="250" y1="110" x2="470" y2="60" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="250" y1="110" x2="470" y2="160" stroke="#c99a2e" stroke-width="2.4"/>
+  <text x="360" y="76" class="pq" text-anchor="middle" fill="#3d7ea6">3/9</text>
+  <text x="360" y="144" class="pq" text-anchor="middle" fill="#c99a2e">6/9</text>
+  <!-- nivel 2, desde Blanca -->
+  <line x1="250" y1="310" x2="470" y2="260" stroke="#3d7ea6" stroke-width="2.4"/>
+  <line x1="250" y1="310" x2="470" y2="360" stroke="#c99a2e" stroke-width="2.4"/>
+  <text x="360" y="276" class="pq" text-anchor="middle" fill="#3d7ea6">4/9</text>
+  <text x="360" y="344" class="pq" text-anchor="middle" fill="#c99a2e">5/9</text>
+  <!-- hojas -->
+  <circle cx="470" cy="60" r="4" fill="#1f2933"/>
+  <circle cx="470" cy="160" r="4" fill="#1f2933"/>
+  <circle cx="470" cy="260" r="4" fill="#1f2933"/>
+  <circle cx="470" cy="360" r="4" fill="#1f2933"/>
+  <text x="480" y="56" class="num" text-anchor="start">V-V: 4/10 · 3/9 = 2/15</text>
+  <text x="480" y="156" class="num" text-anchor="start">V-B: 4/10 · 6/9 = 4/15</text>
+  <text x="480" y="256" class="num" text-anchor="start">B-V: 6/10 · 4/9 = 4/15</text>
+  <text x="480" y="356" class="num" text-anchor="start">B-B: 6/10 · 5/9 = 1/3</text>
+  <text x="360" y="400" class="pq" text-anchor="middle">Sin reposición, 3/9 ≠ 4/9: la probabilidad del 2.º nivel depende de la 1.ª bola extraída.</text>
+</svg>

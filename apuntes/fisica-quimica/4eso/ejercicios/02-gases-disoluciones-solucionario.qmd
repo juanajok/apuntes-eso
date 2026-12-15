@@ -1,0 +1,76 @@
+---
+title: "Solucionario — Gases y disoluciones"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 2
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/02-gases-disoluciones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La ley de Avogadro
+
+1. No. Si tienen el mismo número de partículas y la misma presión y temperatura, la ley de Avogadro obliga a que ocupen también el mismo volumen; dos volúmenes distintos en esas condiciones no pueden contener el mismo número de partículas.
+
+2. Si solo queda un tercio de las partículas iniciales, y ni la presión ni la temperatura cambian, el volumen ocupado se reduce también a un tercio: $9 / 3 = 3$ L.
+
+3. Los dos recipientes guardan igual número de partículas, porque ocupan idéntico volumen en idénticas condiciones de presión y temperatura, tal como establece la ley de Avogadro. No guardan igual masa, ya que cada partícula de dióxido de carbono es mucho más pesada que cada partícula de hidrógeno.
+
+4. El número de partículas es el mismo en los dos recipientes, según la ley de Avogadro, pero la masa total de cada gas se debe a la masa individual de sus moléculas, y una molécula de dióxido de carbono es bastante más pesada que una molécula de hidrógeno; por eso el recipiente con dióxido de carbono resulta más pesado en conjunto, aunque el número de partículas sea idéntico en los dos casos.
+
+## Soluciones — 2. La ecuación general de los gases
+
+5. Volumen constante: $\dfrac{1}{250} = \dfrac{p_2}{500} \Rightarrow p_2 = \dfrac{500}{250} = 2$ atm.
+
+6. $\dfrac{2 \cdot 6}{300} = \dfrac{p_2 \cdot 3}{450} \Rightarrow p_2 = \dfrac{2 \cdot 6 \cdot 450}{300 \cdot 3} = \dfrac{5\,400}{900} = 6$ atm.
+
+7. $\dfrac{8 \cdot 4}{400} = \dfrac{p_2 \cdot 8}{300} \Rightarrow p_2 = \dfrac{8 \cdot 4 \cdot 300}{400 \cdot 8} = \dfrac{9\,600}{3\,200} = 3$ atm.
+
+8. Temperaturas a kelvin: $T_1 = 27 + 273 = 300$ K; $T_2 = 87 + 273 = 360$ K. Volumen constante: $\dfrac{20}{300} = \dfrac{p_2}{360} \Rightarrow p_2 = \dfrac{20 \cdot 360}{300} = 24$ atm. Por eso este tipo de recipientes debe incorporar un sistema que libere gas de forma controlada si la presión interior sube demasiado, evitando que el propio recipiente termine reventando.
+
+## Soluciones — 3. Problemas combinados de gases
+
+9. Al no variar ni la temperatura ni la cantidad de gas, se trata de un caso de la ley de Boyle-Mariotte: $1 \cdot 2 = 0{,}25 \cdot V_2 \Rightarrow V_2 = \dfrac{1 \cdot 2}{0{,}25} = 8$ m³.
+
+10. $1 \cdot 12 = 3 \cdot V_2 \Rightarrow V_2 = \dfrac{1 \cdot 12}{3} = 4$ mL.
+
+11. $8 \cdot 4 = 4 \cdot V_2 \Rightarrow V_2 = \dfrac{8 \cdot 4}{4} = 8$ L.
+
+12. $8 \cdot 4 = 1 \cdot V_2 \Rightarrow V_2 = 32$ L. El volumen final es $\dfrac{32}{4} = 8$ veces el volumen inicial; por eso la seguridad en el buceo exige liberar el aire de forma continua a medida que se asciende, en vez de retenerlo, ya que ese volumen creciente no cabría dentro de los pulmones si no se deja escapar.
+
+## Soluciones — 4. La concentración de una disolución, revisada
+
+13. $60 \ \text{g} \ / \ 0{,}4 \ \text{L} = 150$ g/L.
+
+14. Tomando 1 L de disolución (1 000 mL) como referencia, su masa es $1{,}08 \cdot 1\,000 = 1\,080$ g. La masa de soluto en esa masa es $1\,080 \cdot 0{,}15 = 162$ g, que es lo que hay en 1 L: la concentración es **162 g/L**.
+
+15. Tomando 1 L de disolución (1 000 mL) como referencia, su masa es $1{,}25 \cdot 1\,000 = 1\,250$ g. El porcentaje en masa es $\dfrac{350}{1\,250} \cdot 100 = 28\ \%$.
+
+16. Masa de la disolución: $0{,}96 \cdot 750 = 720$ g. Masa de amoniaco puro: $720 \cdot 0{,}10 = 72$ g.
+
+## Soluciones — 5. Solubilidad: curvas y cristalización
+
+17. Insaturada, porque a 40 °C la tabla permite hasta 29 g disueltos en 100 g de agua, y 18 g es menos que ese límite.
+
+18. Saturada, porque a 60 °C la tabla marca exactamente 40 g como máximo disuelto en 100 g de agua, y esa disolución contiene justo esa cantidad.
+
+19. A 60 °C caben hasta 40 g disueltos, así que los 35 g quedan completamente disueltos (la disolución está insaturada a esa temperatura). Al bajar la temperatura hasta 40 °C, el límite se reduce a 29 g, y como 35 g supera ese nuevo límite, sí se produce cristalización: precipitan $35 - 29 = 6$ g.
+
+20. A 60 °C la tabla marca 40 g por cada 100 g de agua; con 250 g de agua (2,5 veces más), la disolución saturada contiene $40 \cdot 2{,}5 = 100$ g de soluto. A 0 °C el límite es 14 g por cada 100 g de agua, es decir $14 \cdot 2{,}5 = 35$ g con 250 g de agua. Cristalizan $100 - 35 = 65$ g.
+
+## Soluciones — 6. Diluciones combinadas
+
+21. $450 \cdot 60 = C_2 \cdot 360 \Rightarrow C_2 = \dfrac{450 \cdot 60}{360} = 75$ g/L.
+
+22. $600 \cdot V_1 = 150 \cdot 300 \Rightarrow V_1 = \dfrac{150 \cdot 300}{600} = 75$ mL.
+
+23. El volumen total de la mezcla es $150 + 350 = 500$ mL, y todo el soluto procede de los 150 mL iniciales: $240 \cdot 150 = C_2 \cdot 500 \Rightarrow C_2 = \dfrac{240 \cdot 150}{500} = 72$ g/L.
+
+24. La cuarta parte de 320 g/L es 80 g/L. $320 \cdot 40 = 80 \cdot V_2 \Rightarrow V_2 = \dfrac{320 \cdot 40}{80} = 160$ mL. El agua añadida es $160 - 40 = 120$ mL.
+
+## Reto final
+
+25. Base de cálculo: 200 mL de disolución. Masa de la disolución: $1{,}26 \cdot 200 = 252$ g. Masa de soluto: $252 \cdot 0{,}35 = 88{,}2$ g. Concentración inicial en g/L: $88{,}2 \ \text{g} \ / \ 0{,}2 \ \text{L} = 441$ g/L. Al diluir hasta 500 mL: $441 \cdot 200 = C_2 \cdot 500 \Rightarrow C_2 = \dfrac{441 \cdot 200}{500} = 176{,}4$ g/L.
+
+26. Como la cantidad de gas cambia, no basta con la ecuación general: hay que tener en cuenta también que el número de partículas se reduce a la mitad, tal como advierte la ley de Avogadro. Combinando ambas leyes: $\dfrac{p_1 V_1}{n_1 T_1} = \dfrac{p_2 V_2}{n_2 T_2}$, con $n_2 = \dfrac{n_1}{2}$: $\dfrac{2 \cdot 4}{n_1 \cdot 300} = \dfrac{p_2 \cdot 3}{0{,}5\,n_1 \cdot 450}$. Despejando, $p_2 = \dfrac{2 \cdot 4 \cdot 450 \cdot 0{,}5}{300 \cdot 3} = \dfrac{1\,800}{900} = 2$ atm.

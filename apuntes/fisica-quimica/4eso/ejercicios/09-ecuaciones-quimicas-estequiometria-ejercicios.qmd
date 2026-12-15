@@ -1,0 +1,76 @@
+---
+title: "Cuaderno de ejercicios — Ecuaciones químicas y estequiometría"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/09-ecuaciones-quimicas-estequiometria.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/09-ecuaciones-quimicas-estequiometria-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+  - codigo: "2.2"
+    texto: "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas más importantes para validar hipótesis de manera informada y coherente con el conocimiento científico existente, diseñando los procedimientos experimentales o deductivos necesarios para resolverlas y analizando los resultados críticamente."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+reacciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`09-ecuaciones-quimicas-estequiometria-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Ajustar ecuaciones con compuestos ternarios
+
+1. ● Ajusta los coeficientes de esta ecuación: $\text{Mg(OH)}_2 + \text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2\text{O}$.
+2. ● Encuentra los coeficientes que ajustan: $\text{Zn} + \text{H}_3\text{PO}_4 \rightarrow \text{Zn}_3(\text{PO}_4)_2 + \text{H}_2$.
+3. ●● Ajusta los coeficientes de esta ecuación: $\text{Al(OH)}_3 + \text{H}_2\text{SO}_4 \rightarrow \text{Al}_2(\text{SO}_4)_3 + \text{H}_2\text{O}$.
+4. ●● Encuentra los coeficientes que ajustan: $\text{NaOH} + \text{H}_3\text{PO}_4 \rightarrow \text{Na}_3\text{PO}_4 + \text{H}_2\text{O}$.
+5. ●●● El butano arde al aire según esta ecuación todavía sin ajustar: $\text{C}_4\text{H}_{10} + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$. Encuentra sus coeficientes y verifica, contando átomos, que los tres elementos cuadran a ambos lados.
+
+## 2. De la ecuación ajustada a los moles
+
+6. ● En $4 \ \text{Na} + \text{O}_2 \rightarrow 2 \ \text{Na}_2\text{O}$, ¿cuántos moles de oxígeno hacen falta para 8 mol de sodio?
+7. ● En la misma ecuación, ¿cuántos moles de óxido de sodio se obtienen con 6 mol de sodio?
+8. ●● En $2 \ \text{SO}_2 + \text{O}_2 \rightarrow 2 \ \text{SO}_3$, ¿cuántos moles de SO₃ se forman a partir de 7 mol de SO₂?
+9. ●●● Dos compañeros discuten: uno defiende que la proporción 4:1:2 de la reacción del sodio también sirve para repartir gramos, y el otro dice que no. ¿Quién tiene razón? Justifica tu respuesta recurriendo a la masa molar de cada sustancia.
+
+## 3. Cálculos estequiométricos masa-masa
+
+Masas molares: CH₄ = 16, CO₂ = 44, Na = 23, Na₂O = 62, CaCO₃ = 100, SO₂ = 64, O₂ = 32, SO₃ = 80.
+
+10. ● Según $\text{CH}_4 + 2 \ \text{O}_2 \rightarrow \text{CO}_2 + 2 \ \text{H}_2\text{O}$, si se queman 16 g de metano, ¿qué masa de CO₂ se produce?
+11. ●● En $4 \ \text{Na} + \text{O}_2 \rightarrow 2 \ \text{Na}_2\text{O}$, ¿cuántos gramos de óxido de sodio se forman a partir de 23 g de sodio?
+12. ●● En la descomposición $\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$, ¿cuántos gramos de CO₂ se desprenden al descomponer 50 g de carbonato de calcio?
+13. ●●● En $2 \ \text{SO}_2 + \text{O}_2 \rightarrow 2 \ \text{SO}_3$, ¿cuántos gramos de oxígeno hacen falta para producir 40 g de SO₃? Comprueba el resultado con la ley de Lavoisier.
+
+## 4. El reactivo limitante y el reactivo en exceso
+
+14. ● Si para hacer un sándwich hacen falta 2 rebanadas de pan y 1 loncha de queso, y tienes 18 rebanadas de pan y 7 lonchas de queso, ¿qué ingrediente actúa como «limitante» y cuántos sándwiches completos puedes preparar?
+15. ●● Se hacen reaccionar 5 mol de N₂ con 3 mol de O₂ según $\text{N}_2 + \text{O}_2 \rightarrow 2 \ \text{NO}$. ¿Cuál es el reactivo limitante?
+16. ●● Se hacen reaccionar 13 g de cinc con 21,9 g de ácido clorhídrico según $\text{Zn} + 2 \ \text{HCl} \rightarrow \text{ZnCl}_2 + \text{H}_2$ (Zn = 65, HCl = 36,5). Determina el reactivo limitante.
+17. ●●● Retomando los datos del ejercicio 16, determina la masa de ZnCl₂ formada (ZnCl₂ = 136) y la masa de ácido clorhídrico que queda sin reaccionar.
+
+## 5. El rendimiento de una reacción
+
+18. ● La masa teórica de un producto es 64 g y se obtienen realmente 56 g. Calcula el rendimiento del proceso.
+19. ● Un proceso tiene un rendimiento del 65 % y la masa teórica es 36 g. ¿Cuántos gramos se obtienen de verdad?
+20. ●● En $\text{CH}_4 + 2 \ \text{O}_2 \rightarrow \text{CO}_2 + 2 \ \text{H}_2\text{O}$, a partir de 32 g de metano se calculan 88 g de CO₂ teóricos. En el laboratorio se pesan 79,2 g. Calcula el rendimiento de la reacción.
+21. ●●● Una reacción tiene un rendimiento del 45 %. Si el objetivo es conseguir 27 g reales de producto, deduce qué masa teórica habría sido necesario plantear en el cálculo previo.
+
+## 6. Cálculos combinados: reactivo limitante y rendimiento
+
+22. ●● Se hacen reaccionar 4,8 g de magnesio con 18,25 g de ácido clorhídrico según $\text{Mg} + 2 \ \text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$ (Mg = 24, HCl = 36,5, MgCl₂ = 95), con un rendimiento del 92 %. Calcula la masa real de cloruro de magnesio obtenida.
+23. ●●● Se hacen reaccionar 12 g de hidróxido de sodio con exceso de ácido fosfórico según $3 \ \text{NaOH} + \text{H}_3\text{PO}_4 \rightarrow \text{Na}_3\text{PO}_4 + 3 \ \text{H}_2\text{O}$ (NaOH = 40, Na₃PO₄ = 164). Si el rendimiento del proceso es del 88 %, ¿cuántos gramos de fosfato de sodio se obtienen realmente?
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 1 y 3: el etano arde según esta ecuación todavía sin ajustar: $\text{C}_2\text{H}_6 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$. Encuentra sus coeficientes y, a partir de ahí, calcula qué masa de CO₂ se produce al quemar 30 g de etano (masa molar del etano = 30 g/mol; del CO₂ = 44 g/mol).
+25. ●●● Une lo aprendido en los apartados 4 y 5: se hacen reaccionar 4 mol de N₂ con 6 mol de O₂ según $\text{N}_2 + \text{O}_2 \rightarrow 2 \ \text{NO}$. Determina el reactivo limitante y, sabiendo que el rendimiento del proceso es del 75 %, calcula cuántos moles de NO se obtienen realmente.

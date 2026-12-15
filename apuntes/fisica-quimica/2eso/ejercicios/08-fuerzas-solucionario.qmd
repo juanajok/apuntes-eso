@@ -1,0 +1,86 @@
+---
+title: "Solucionario — Las fuerzas"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/08-fuerzas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una fuerza
+
+1. **Deformar** un cuerpo (cambiar su forma o tamaño) y **cambiar su movimiento** (ponerlo en marcha, frenarlo o desviarlo).
+
+2. Se mide con un **dinamómetro**, y se expresa en **newtons (N)**.
+
+3. Lanzar una canica parada: predomina el **cambio de movimiento**. Apretar un muelle con la mano: predomina la **deformación**. Doblar una lámina de plástico: predomina también la **deformación**.
+
+4. Deducimos que hay una fuerza porque el movimiento de la pelota ha cambiado de sentido: antes del choque iba hacia la pared y después sale en otra dirección. Las fuerzas no se ven directamente, pero ese cambio de movimiento es precisamente uno de sus dos efectos, así que su presencia se deduce de lo que observamos.
+
+5. Hacen falta el **módulo** (cuánto vale, con su unidad), la **dirección** (la recta a lo largo de la cual actúa) y el **sentido** (hacia dónde, dentro de esa recta).
+
+## Soluciones — 2. Las fuerzas de la naturaleza
+
+6. La fuerza **gravitatoria**.
+
+7. La fuerza **eléctrica**.
+
+8. Las tres actúan **a distancia**, sin necesidad de que los cuerpos se toquen entre sí.
+
+9. Si la gravitatoria pudiera repeler, los planetas podrían salir despedidos lejos del Sol en vez de quedarse girando a su alrededor, porque lo que mantiene a un planeta en su órbita es precisamente que el Sol lo atrae constantemente hacia el centro; sin esa atracción constante, no habría nada que curvara su trayectoria para mantenerlo cerca.
+
+## Soluciones — 3. Medir fuerzas: el dinamómetro
+
+10. Un dinamómetro es, por dentro, un muelle metido en un tubo con una escala graduada; se cuelga la fuerza que se quiere medir y se lee en la escala cuánto se ha estirado el muelle.
+
+11. Como cada 3 N estiran 5 cm, con 6 N (el doble) se estirará el doble: $\frac{6}{3} \cdot 5 = 10$ cm.
+
+12. $\frac{15}{3} \cdot 5 = 25$ cm.
+
+13. Porque todo muelle tiene un límite: si se supera, el muelle se deforma para siempre y ya no vuelve a su longitud original, así que deja de cumplirse la relación de proporcionalidad entre fuerza y alargamiento que valía dentro de su zona normal de trabajo.
+
+14. Respuesta abierta. Por ejemplo, una tabla como esta, construida colgando pesas conocidas de una goma y midiendo cuánto se estira cada vez: Fuerza (N): 0, 2, 4, 6; Alargamiento (cm): 0, 3, 6, 9. Lo importante es que las medidas se tomen colgando pesos conocidos y midiendo siempre desde la misma posición de referencia.
+
+## Soluciones — 4. Sumar fuerzas
+
+15. Mismo sentido, así que se suman: $F_R = 12 + 18 = 30$ N.
+
+16. Sentidos contrarios, así que se restan: $F_R = 18 - 12 = 6$ N, en el sentido de la fuerza de 18 N.
+
+17. La cuerda **no se mueve**, porque las dos fuerzas son iguales y de sentidos contrarios y su resultante es cero. Que la resultante sea cero no significa que no haya fuerzas actuando: las dos fuerzas de 300 N siguen ahí, tirando cada una desde su lado, solo que se compensan exactamente entre sí.
+
+18. Hacia delante hacen $50 + 50 = 100$ N, y hacia atrás $70$ N. Como los sentidos son contrarios, se restan: $F_R = 100 - 70 = 30$ N hacia delante, que es el sentido de la fuerza mayor, así que el trineo se mueve hacia delante.
+
+## Soluciones — 5. La ley de la palanca
+
+19. Se llama **fulcro**.
+
+20. $F_1 \cdot 100 = 500 \cdot 40$, luego $F_1 = \frac{20\,000}{100} = 200$ N.
+
+21. $60 \cdot 90 = F_2 \cdot 30$, luego $F_2 = \frac{5\,400}{30} = 180$ N.
+
+22. Porque un mango largo permite aplicar la fuerza mucho más lejos del punto de apoyo del abrebotellas. Según la ley de la palanca, cuanto mayor es la distancia a la que se aplica la fuerza, menor es la fuerza necesaria para vencer la misma resistencia.
+
+23. Los mangos largos permiten aplicar la fuerza de la mano muy lejos de la bisagra (el punto de apoyo), mientras que la nuez está muy cerca de esa bisagra. Según $F_1 \cdot d_1 = F_2 \cdot d_2$, si $d_1$ (la distancia de la mano) es mucho mayor que $d_2$ (la distancia de la nuez), entonces $F_1$ puede ser mucho menor que $F_2$ y aun así partir la cáscara.
+
+## Soluciones — 6. Masa y peso no son lo mismo
+
+24. El peso se mide en **newtons (N)**; la masa se mide en **kilogramos (kg)**.
+
+25. $P = m \cdot g = 15 \cdot 9{,}8 = 147$ N.
+
+26. $m = P : g = 392 : 9{,}8 = 40$ kg.
+
+27. Su masa **no cambia**, sigue siendo 30 kg, porque la masa es la cantidad de materia y no depende del lugar. Su peso en la Luna es $P = 30 \cdot 1{,}6 = 48$ N.
+
+28. Pesan distinto porque el peso es la fuerza con que el planeta atrae al cuerpo, y esa fuerza depende del valor de $g$ de cada planeta o satélite; como la Luna atrae con menos intensidad que la Tierra ($g$ menor), el mismo cuerpo pesa menos allí. Lo que **no cambia** es la masa, porque la cantidad de materia del cuerpo es la misma esté donde esté.
+
+## Soluciones — Reto final
+
+29. El peso del cuerpo es $P = m \cdot g = 3 \cdot 9{,}8 = 29{,}4$ N. Como cada 3 N estiran 5 cm, el alargamiento es $\frac{29{,}4}{3} \cdot 5 = 49$ cm.
+
+30. En el extremo corto, $F_2 = 300$ N y $d_2 = 50$ cm; en el extremo largo, $d_1 = 150$ cm. Aplicando la ley de la palanca: $F_1 \cdot 150 = 300 \cdot 50$, luego $F_1 = \frac{15\,000}{150} = 100$ N.
+
+31. La resultante es **0 N**, porque las dos fuerzas son iguales y de sentidos contrarios y se anulan entre sí. Eso no significa que no haya ninguna fuerza actuando: las dos fuerzas de 8 N siguen aplicadas sobre el columpio, solo que su efecto conjunto sobre el movimiento es nulo porque se compensan exactamente.

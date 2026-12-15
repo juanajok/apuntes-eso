@@ -1,0 +1,49 @@
+# Plantilla para dar de alta un colegio nuevo.
+#
+# Pasos:
+#   1. Copia esta carpeta completa a colegios/<nombre-del-centro>/
+#      (usa minúsculas y sin espacios, p. ej. colegios/sanjose/).
+#   2. Sustituye este identidad.yml por los datos reales del centro.
+#   3. Añade a esa misma carpeta el escudo del centro (cualquier nombre,
+#      indícalo en `colegio.logo`) y su plantilla de Word (indícalo en
+#      `colegio.reference_docx`). Ninguno de los dos se genera solo:
+#      hay que aportarlos.
+#   4. Imprescindible — arregla los estilos de tabla del reference.docx
+#      que acabas de aportar (ninguna plantilla de Word normal trae los
+#      estilos «Table» y «Compact» que Pandoc necesita; sin esto las
+#      tablas de los apuntes salen sin bordes y mal colocadas):
+#        python3 scripts/arreglar_estilo_tabla.py <nombre-del-centro>
+#   5. Genera el perfil de Quarto de ese centro:
+#        python3 scripts/generar_identidad.py <nombre-del-centro>
+#   6. Renderiza con la identidad de ese centro:
+#        quarto render --profile <nombre-del-centro>
+#
+# El contenido (los temas .qmd) es el mismo para todos los centros; solo
+# cambia lo que hay en esta carpeta.
+
+colegio:
+  nombre: "Nombre completo del centro"
+  nombre_corto: "Nombre corto"
+  tagline: "Lema o subtítulo institucional, si lo tiene"
+  direccion: "Calle, número · CP Ciudad"
+  etiqueta_membrete: "Apuntes de clase"
+  licencia_defecto: "CC BY-SA 4.0"
+  logo: "logo.png"
+  reference_docx: "reference.docx"
+
+libro:
+  titulo: "Apuntes de clase — Nombre del centro"
+  subtitulo: "Apuntes de clase · Docs as Code"
+  autor: "Nombre del centro"
+
+# Deja fuera cualquier color para el que este centro no tenga una marca
+# propia: apuntes.css usa un valor neutro por defecto en ese caso.
+colores:
+  primario: "#01349B"
+  secundario: "#7FC8C7"
+  texto: "#222222"
+  gris: "#666666"
+  gris_claro: "#828282"
+  fondo_pale: "#EAF5F5"
+  borde: "#91BDBC"
+  aviso: "#C9862A"

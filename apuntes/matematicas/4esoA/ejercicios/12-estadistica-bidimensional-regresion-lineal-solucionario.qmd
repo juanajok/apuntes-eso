@@ -1,0 +1,137 @@
+---
+title: "Solucionario — Estadística bidimensional y regresión lineal"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoA/ejercicios/12-estadistica-bidimensional-regresion-lineal-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Diagrama de dispersión
+
+1. Al aumentar las horas de entrenamiento, el tiempo en 5 km va bajando
+   en cada paso ($32\to28\to25\to22\to19$): la nube de puntos muestra una
+   tendencia **negativa**.
+
+2. Al aumentar la antigüedad, el precio de reventa va bajando en cada
+   paso ($18\to14\to11\to8\to5$): tendencia **negativa**.
+
+3. El mes de nacimiento de una persona no tiene ninguna razón física para
+   influir en sus hábitos de riego, así que los puntos se repartirían sin
+   ningún patrón visible: cabría esperar una tendencia **nula**.
+
+4. Al aumentar las horas de sueño, el número de errores va bajando en
+   cada paso ($9\to7\to6\to4\to3$): tendencia **negativa**. Aun así, este
+   patrón no demuestra causalidad: podría haber una tercera variable
+   (por ejemplo, el nivel de estrés) que afectara a la vez al sueño y a
+   la capacidad de concentración, sin que una sea la causa directa de la
+   otra.
+
+5. Al aumentar la antigüedad, el precio va subiendo en cada paso
+   ($12\to20\to29\to38\to48$): tendencia **positiva**.
+
+6. Al aumentar la superficie cultivada, la cosecha va subiendo en cada
+   paso ($8\to15\to24\to30$): tendencia **positiva**. Aquí sí parece
+   razonable pensar en una relación de causa y efecto, ya que hay un
+   mecanismo físico directo: más superficie sembrada permite,
+   normalmente, recolectar más cantidad.
+
+7. Respuesta abierta; ejemplos válidos de tendencia creciente: el número
+   de páginas leídas y el tiempo dedicado a leer; de tendencia
+   decreciente: la cantidad de combustible que queda en un depósito y
+   los kilómetros recorridos desde que se llenó.
+
+## Soluciones — 2. Recta de regresión y predicción
+
+1. $y=5\cdot4+20=20+20=40$ €.
+
+2. $y=5\cdot1+20=5+20=25$ €.
+
+3. No: $x=15$ personas queda muy por encima del rango de datos que se
+   usó para obtener esa recta (entre 1 y 6 personas), así que sería una
+   extrapolación extrema y poco fiable, además de poco realista para una
+   vivienda habitual.
+
+4. $y=-4\cdot10+95=-40+95=55\%$; $y=-4\cdot30+95=-120+95=-25\%$. La
+   predicción a las $10$ horas es fiable, porque está dentro del rango de
+   datos ($0$ a $18$ horas). La de $30$ horas es una extrapolación muy
+   alejada de ese rango y, además, no tiene sentido físico: una batería
+   no puede marcar un $-25\%$.
+
+5. $y=1{,}8\cdot6+5=10{,}8+5=15{,}8$ €.
+
+6. $y=1{,}8\cdot0+5=0+5=5$ €: representa el gasto fijo mínimo (por
+   ejemplo, la cuota base de la tarifa) que se paga aunque no se consuma
+   ningún GB de datos.
+
+7. En ambos casos, las predicciones poco fiables se obtuvieron
+   sustituyendo un valor de $x$ muy alejado del rango de datos con el
+   que se había calculado la recta ($15$ personas frente a un rango de
+   $1$ a $6$; $30$ horas frente a un rango de $0$ a $18$): cuanto más
+   lejos del rango observado, menos garantías hay de que la relación
+   lineal se siga cumpliendo.
+
+## Soluciones — 3. Coeficiente de correlación
+
+1. $r=0{,}81$: relación positiva y bastante fuerte entre las horas de
+   sueño y el rendimiento en el examen.
+
+2. $r=0{,}06$: relación prácticamente nula; el color de la mochila no
+   parece influir en la nota media.
+
+3. El signo negativo indica que una de las dos variables tiende a subir
+   mientras la otra baja: en este caso, a más velocidad del viento,
+   menor tiende a ser el tiempo empleado en la carrera (probablemente
+   porque el viento sopla a favor). El valor $0{,}85$, al estar cercano a
+   $1$ en valor absoluto, indica que esa relación es bastante fuerte.
+
+4. Un coeficiente de correlación mide únicamente la fuerza de una
+   relación **lineal**. Si las ventas suben tanto con mucho frío como
+   con mucho calor (una forma de V), los puntos con temperaturas bajas y
+   ventas altas compensan, al calcular $r$, a los puntos con
+   temperaturas altas y ventas también altas: el resultado puede salir
+   cercano a $0$ aunque exista una relación clara, simplemente porque
+   esa relación no es una línea recta.
+
+5. $r=0{,}93$: relación positiva y muy fuerte entre la antigüedad del
+   vino y su precio.
+
+6. $r=0{,}015$: relación prácticamente nula; el número de mascotas no
+   parece influir en el gasto en gasolina.
+
+7. Con $r=0{,}81$ (ejercicio 1), tendría sentido usar las horas de sueño
+   para predecir el rendimiento con cierta confianza, porque la relación
+   lineal es fuerte. Con $r=0{,}015$ (ejercicio 6), no tendría ningún
+   sentido usar el número de mascotas para predecir el gasto en
+   gasolina, porque apenas existe relación lineal entre ambas variables:
+   la decisión de si merece la pena construir un modelo de predicción
+   depende directamente de lo grande que sea, en valor absoluto, ese
+   coeficiente.
+
+## Reto final
+
+1. $y=-1{,}6\cdot12+35=-19{,}2+35=15{,}8$ minutos. Como el rango de datos
+   original llegaba hasta $10$ horas, y aquí se usa $x=12$, esta
+   predicción es una **extrapolación** (aunque moderada, por quedar solo
+   un poco por encima del rango observado).
+
+2. El signo negativo confirma la tendencia ya observada en el ejercicio
+   1 del apartado 1: a más horas de entrenamiento, menor tiempo en
+   completar los 5 km. El valor $0{,}94$, muy cercano a $1$ en valor
+   absoluto, indica que esa relación decreciente es muy fuerte.
+
+3. Cabría esperar un coeficiente de correlación muy cercano a $0$, ya
+   que no existe ningún vínculo real entre el mes de nacimiento de la
+   persona y la cantidad de plantas que riega: al no haber relación
+   lineal entre las dos variables, el coeficiente debería resultar
+   prácticamente nulo.
+
+4. La ecuación de la recta, por sí sola, no dice si tiene sentido usarla:
+   el diagrama de dispersión permite comprobar visualmente si los puntos
+   siguen realmente una tendencia lineal (y no, por ejemplo, una curva),
+   y el coeficiente de correlación cuantifica lo fuerte que es esa
+   relación lineal. Sin esas dos comprobaciones, se podría acabar
+   prediciendo con una recta que en realidad se ajusta mal a los datos,
+   aunque su ecuación sea perfectamente calculable.

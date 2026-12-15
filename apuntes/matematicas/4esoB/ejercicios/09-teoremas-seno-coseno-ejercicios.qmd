@@ -1,0 +1,65 @@
+---
+title: "Cuaderno de ejercicios — Los teoremas del seno y del coseno"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/4esoB/09-teoremas-seno-coseno.qmd"
+solucionario: "apuntes/matematicas/4esoB/ejercicios/09-teoremas-seno-coseno-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema movilizando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+  - codigo: "3.1"
+    texto: "Formular, comprobar e investigar conjeturas de forma guiada."
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Los
+triángulos de este cuaderno son distintos de los que aparecen resueltos
+en el apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`09-teoremas-seno-coseno-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Teorema del seno
+
+1. ● En un triángulo con $\hat{A}=55^{\circ}$, $\hat{B}=65^{\circ}$ y $a=12$ cm, obtén el ángulo $\hat{C}$ y, con él, los dos lados que faltan.
+2. ● Con $\hat{B}=42^{\circ}$, $\hat{C}=88^{\circ}$ y $b=15$ cm, determina el ángulo $\hat{A}$ y ambos lados restantes.
+3. ●● Dado un triángulo con $\hat{A}=25^{\circ}$, $a=7$ cm y $b=11$ cm, halla el valor del ángulo $\hat{B}$.
+4. ●●● El teorema del seno afirma que, en un mismo triángulo, la razón entre cada lado y el seno de su ángulo opuesto es siempre la misma constante. Apóyate en esa idea para argumentar por qué un lado más corto no puede tener enfrente un ángulo mayor que el de un lado más largo.
+5. ● Un triángulo verifica $\hat{A}=38^{\circ}$, $\hat{C}=97^{\circ}$ y $c=20$ cm. Encuentra el ángulo $\hat{B}$ y los dos lados que faltan.
+6. ●● Conociendo $\hat{C}=62^{\circ}$, $c=14$ cm y $b=10$ cm, obtén el ángulo $\hat{B}$.
+7. ●●● Al aplicar el teorema del seno con dos lados conocidos y el ángulo opuesto a uno de ellos, hace falta recurrir a la función arcoseno. Explica por qué ese paso concreto puede dar lugar a dudas sobre cuál de los dos ángulos posibles corresponde en realidad al triángulo, y qué información adicional ayudaría a resolver esa duda.
+
+## 2. Teorema del coseno
+
+1. ● Dado un triángulo de lados $a=9$ cm, $b=11$ cm y $c=6$ cm, obtén el ángulo $\hat{A}$.
+2. ● Un triángulo tiene $b=14$ cm, $c=9$ cm y $\hat{A}=52^{\circ}$; determina el lado $a$.
+3. ● Con $b=12$ cm, $c=8$ cm y $\hat{A}=40^{\circ}$, halla el valor del lado $a$.
+4. ●● Los lados de un triángulo miden $a=10$ cm, $b=13$ cm y $c=7$ cm. Obtén sus tres ángulos y verifica que su suma da $180^{\circ}$.
+5. ●● Un triángulo tiene lados $a=11$ cm, $b=8$ cm y $c=6$ cm. Encuentra el ángulo $\hat{A}$, opuesto al lado mayor, e indica si resulta agudo u obtuso.
+6. ●●● Cuando $\hat{A}$ es un ángulo obtuso (entre $90^{\circ}$ y $180^{\circ}$), su coseno toma un valor negativo. Parte de ese hecho y de la relación que da el teorema del coseno entre $a^2$, $b^2$, $c^2$ y $\cos\hat{A}$, para demostrar que, en ese caso, el cuadrado del lado $a$ resulta mayor que la suma de los cuadrados de $b$ y $c$.
+7. ●●● Una vez obtenido un ángulo de un triángulo con el teorema del coseno, razona por qué conviene hallar el siguiente ángulo aplicando otra vez ese mismo teorema, en vez de despejarlo a partir del teorema del seno.
+
+## 3. Elegir el teorema adecuado
+
+1. ● Desde dos miradores $A$ y $B$ de una misma ladera, separados $70$ m, se observa una antena $C$ situada en la ladera opuesta: mirando hacia $C$ desde $A$ se forma con el segmento $AB$ un ángulo de $58^{\circ}$, y mirando hacia $C$ desde $B$ se forma con $BA$ un ángulo de $77^{\circ}$. Determina la distancia $AC$.
+2. ● De una misma plaza salen dos calles que forman entre sí un ángulo de $55^{\circ}$; una mide $200$ m y la otra, $160$ m. Obtén, en línea recta, la distancia entre sus dos extremos.
+3. ●● Un triángulo cumple $\hat{A}=48^{\circ}$, $\hat{B}=63^{\circ}$ y $a=14$ cm. Encuentra su perímetro.
+4. ●●● Indica qué dato adicional, además de los ángulos o lados conocidos, marca la diferencia entre necesitar el teorema del seno y necesitar el del coseno, y acompaña tu explicación con un ejemplo numérico de cada uno de los dos casos.
+5. ● Dos torres de control, $A$ y $B$, están separadas $90$ m; desde ellas se observa un barco $C$, con un ángulo de $62^{\circ}$ en $A$ y de $68^{\circ}$ en $B$. Obtén la distancia $BC$.
+6. ●● Un terreno triangular tiene dos lados de $45$ m y $60$ m, que forman entre sí un ángulo de $72^{\circ}$. Encuentra la longitud del tercer lado.
+7. ●●● Sin resolverlo, indica qué teorema emplearías en este problema y por qué: un triángulo del que se conocen sus tres lados, $15$ m, $20$ m y $28$ m, y del que se pide su ángulo mayor.
+
+## Reto final
+
+1. ●●● Retoma el triángulo del apartado 1 (ejercicio 1: $\hat{A}=55^{\circ}$, $\hat{B}=65^{\circ}$, $a=12$ cm), con sus tres lados y sus tres ángulos ya calculados. Partiendo esta vez únicamente de sus tres lados, vuelve a obtener $\hat{C}$ con el otro teorema de este tema, y comprueba que coincide con el valor que ya conocías.
+2. ●●● Retoma el ejercicio 5 del apartado 2 (lados $a=11$, $b=8$, $c=6$, ángulo $\hat{A}$ opuesto al lado mayor). Explica, sin repetir el cálculo, por qué el signo del coseno obtenido ya anticipaba si ese ángulo iba a resultar agudo u obtuso.
+3. ●●● Retoma el problema de los dos miradores del apartado 3 (ejercicio 1). Explica por qué, si en vez de los dos ángulos en $A$ y $B$ te hubieran dado los tres lados del triángulo $ABC$, habrías tenido que cambiar de teorema del seno al del coseno para resolverlo.
+4. ●●● Sintetiza los tres apartados: explica qué papel desempeña, en la elección entre el teorema del seno y el del coseno, el hecho de que un lado y su ángulo opuesto formen (o no) una pareja completa entre los datos conocidos del triángulo.

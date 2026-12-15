@@ -1,0 +1,79 @@
+---
+title: "Cuaderno de ejercicios — La célula"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/06-celula.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/06-celula-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "3.2"
+    texto: "Realizar un trabajo experimental sencillo y de forma guiada y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas a su edad con corrección."
+  - codigo: "3.3"
+    texto: "Interpretar los resultados obtenidos en los trabajos experimentales y proyectos de investigación."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`06-celula-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. La teoría celular
+
+1. ● Enuncia los tres puntos de la teoría celular.
+2. ● ¿Quién demostró que toda célula procede de otra célula anterior?
+3. ●● Explica con tus palabras qué defendía la idea de la generación espontánea y por qué la teoría celular la descarta.
+4. ●● Un compañero afirma: «Robert Hooke fue el primero en observar células vivas al microscopio». Indica si esta afirmación es correcta y corrígela si hace falta.
+5. ●●● Ordena cronológicamente estas cuatro aportaciones y resume en una frase qué añadió cada una a la teoría celular: Virchow, Hooke, Leeuwenhoek, Schleiden y Schwann.
+
+## 2. Vivo o no vivo
+
+6. ● Nombra las tres funciones vitales que debe cumplir todo ser vivo.
+7. ● ¿Está viva la llama de una vela? Justifica tu respuesta comprobando, una por una, las tres funciones vitales.
+8. ●● Ordena de menor a mayor complejidad estos niveles de organización: órgano, célula, tejido, átomo, organismo.
+9. ●● Explica por qué una semilla que lleva meses guardada en un cajón, sin dar señales de actividad, se sigue considerando un ser vivo.
+10. ●●● Un robot aspirador detecta obstáculos con sensores, cambia de dirección para esquivarlos y vuelve solo a su base para cargar la batería cuando esta se agota. Analiza, función por función, si este aparato podría considerarse un ser vivo.
+
+## 3. Lo que toda célula tiene
+
+11. ● Nombra las tres partes que tiene cualquier célula, sea del tipo que sea.
+12. ● ¿Qué molécula forma el material genético de la célula?
+13. ●● Explica, con un ejemplo cotidiano de tu elección, qué significa que la membrana plasmática sea «selectiva» y no un simple muro que separa dos espacios.
+14. ●●● Imagina que se pudiera fabricar una envoltura artificial que dejara pasar absolutamente todo, sin ningún tipo de control. ¿Podría funcionar esa envoltura como membrana de una célula? Razona tu respuesta.
+
+## 4. Procariota y eucariota
+
+15. ● ¿Qué estructura marca la diferencia principal entre una célula procariota y una eucariota?
+16. ● ¿Qué tipo de célula tienen las bacterias y las arqueas?
+17. ●● Explica el significado de las palabras «procariota» y «eucariota» a partir de sus raíces.
+18. ●● Al microscopio se observa una célula de apenas 2 micrómetros, sin orgánulos visibles y con el material genético disperso por todo su interior. ¿De qué tipo de célula se trata probablemente? Justifícalo.
+19. ●●● Durante más de mil millones de años, la Tierra solo tuvo células procariotas, y hoy en día siguen siendo los seres vivos más numerosos del planeta. Relaciona este dato con la idea de que «lo más antiguo es siempre lo más simple y lo peor adaptado». ¿Estás de acuerdo con esa idea?
+
+## 5. Animal y vegetal
+
+20. ● Nombra las tres estructuras que tiene una célula vegetal y no tiene una célula animal.
+21. ● ¿De qué sustancia está hecha la pared celular?
+22. ●● Al observar una muestra al microscopio se ven células redondeadas, sin pared visible y sin ningún punto de color verde en su interior. ¿Se trata de una célula animal o vegetal? Justifica tu respuesta con dos pistas distintas.
+23. ●● Explica por qué las plantas no necesitan desplazarse para conseguir alimento, relacionándolo con una de sus estructuras características.
+24. ●●● Una maceta con una planta se deja varios días sin regar. Explica qué le ocurrirá a la vacuola de sus células y cómo se notará ese cambio en el aspecto general de la planta.
+
+## 6. El microscopio
+
+25. ● ¿Qué parte del microscopio es la lente por la que se mira directamente?
+26. ● Calcula los aumentos totales de un microscopio con un ocular de 10× y un objetivo de 4×.
+27. ●● Explica por qué nunca se debe empezar a enfocar una muestra con el objetivo de mayor aumento disponible.
+28. ●● Calcula los aumentos totales de un microscopio con un ocular de 12× y un objetivo de 45×.
+29. ●●● Un alumno prepara una muestra de piel de tomate, mira por el ocular con el objetivo de 4× puesto, no consigue ver nada con claridad y decide pasar directamente al objetivo de 40× sin haber encontrado antes la muestra. Explica qué error de procedimiento ha cometido y qué riesgo corre al hacerlo así.
+
+## Reto final
+
+30. ●● Relaciona cada estructura con el tipo o tipos de célula que la poseen (puede haber más de una opción por estructura): pared celular, núcleo, cloroplasto, membrana plasmática → procariota, eucariota animal, eucariota vegetal.
+31. ●●● Un investigador observa al microscopio, con un ocular de 10× y un objetivo de 40×, una muestra formada por células diminutas, de 1 a 2 micrómetros, sin núcleo definido y sin pared gruesa visible. Indica de qué tipo de célula se trata y a cuántos aumentos la está observando.
+32. ●●● Explica con tus propias palabras por qué «todos los seres vivos están formados por células» y «toda célula procede de otra célula anterior» son dos afirmaciones distintas, aunque estén relacionadas dentro de la teoría celular.

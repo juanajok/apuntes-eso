@@ -1,0 +1,84 @@
+---
+title: "Cuaderno de ejercicios — Las fuerzas"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 8
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/08-fuerzas.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/08-fuerzas-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`08-fuerzas-solucionario.qmd`. Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Qué es una fuerza
+
+1. ● Nombra los dos efectos que puede producir una fuerza sobre un cuerpo.
+2. ● ¿Con qué instrumento se mide una fuerza? ¿En qué unidad se expresa?
+3. ●● Indica qué efecto predomina en cada caso: lanzar una canica que estaba parada, apretar un muelle con la mano, doblar una lámina de plástico.
+4. ●●● Explica por qué, aunque no veamos ninguna fuerza directamente, deducimos que hay una actuando sobre una pelota que choca contra una pared y sale despedida en otra dirección.
+5. ● ¿Qué tres datos hacen falta para describir por completo una fuerza?
+
+## 2. Las fuerzas de la naturaleza
+
+6. ● ¿Qué tipo de fuerza mantiene a los planetas girando alrededor del Sol?
+7. ●● Un peine de plástico, frotado con un jersey de lana, atrae trocitos de papel. ¿Qué tipo de fuerza actúa?
+8. ●● ¿Qué tienen en común las tres fuerzas de la naturaleza vistas en este apartado respecto a si hace falta tocar el cuerpo para que actúen?
+9. ●●● La fuerza eléctrica puede atraer o repeler, y la gravitatoria solo atrae. Imagina que la fuerza gravitatoria pudiera también repeler. ¿Qué cambiaría para el movimiento de los planetas alrededor del Sol?
+
+## 3. Medir fuerzas: el dinamómetro
+
+10. ● ¿Qué instrumento se usa para medir fuerzas? Describe brevemente cómo es por dentro.
+11. ●● Con un muelle en el que cada 3 N de fuerza producen 5 cm de alargamiento, ¿cuánto se estirará al colgar 6 N?
+12. ●● Con el mismo muelle del ejercicio anterior, ¿cuánto se estirará al colgar 15 N?
+13. ●● ¿Por qué no se puede aplicar la misma regla de proporcionalidad si colgamos del muelle una fuerza muy superior a su límite?
+14. ●●● Diseña una tabla con al menos 4 medidas (fuerza y alargamiento) que podrías obtener calibrando un dinamómetro casero hecho con una goma elástica y pesas conocidas.
+
+## 4. Sumar fuerzas
+
+15. ● Dos fuerzas de 12 N y 18 N actúan en el mismo sentido sobre un objeto. Calcula la resultante.
+16. ● Las mismas dos fuerzas del ejercicio anterior actúan ahora en sentidos contrarios. Calcula la resultante y di hacia dónde va.
+17. ●● En un juego de la cuerda, un equipo tira con 300 N y el otro tira con 300 N en sentido contrario. ¿Qué le ocurre a la cuerda? ¿Significa que la resultante sea cero que no hay ninguna fuerza actuando?
+18. ●●● Tres perros tiran de un trineo: dos hacia delante con 50 N cada uno y uno hacia atrás con 70 N. Observa la @fig-vectores-tres-fuerzas. ¿Hacia dónde se mueve el trineo y con qué fuerza resultante?
+
+   ![Tres fuerzas sobre un trineo: dos hacia delante y una hacia atrás.](figuras/vectores-tres-fuerzas.svg){#fig-vectores-tres-fuerzas fig-alt="Un trineo dibujado como un rectángulo en el centro. Dos flechas rojas salen de él hacia la derecha, una por encima y otra por debajo, cada una etiquetada con cincuenta newtons. Una flecha azul sale hacia la izquierda, etiquetada con setenta newtons. Las tres fuerzas actúan en la misma línea horizontal, dos en un sentido y una en el sentido contrario."}
+
+## 5. La ley de la palanca
+
+19. ● ¿Cómo se llama el punto de apoyo alrededor del cual gira una palanca?
+20. ●● Una palanca sostiene 500 N a 40 cm del apoyo. ¿Qué fuerza hay que aplicar a 100 cm del apoyo?
+21. ●● Si aplicas 60 N a 90 cm del apoyo, ¿qué resistencia como máximo puedes vencer si está situada a 30 cm del apoyo?
+
+   ![Palanca con una fuerza conocida y una resistencia por calcular.](figuras/palanca-ejercicio.svg){#fig-palanca-ejercicio fig-alt="Una palanca apoyada en un punto de giro. A noventa centímetros del apoyo, en un extremo, se aplica una fuerza de sesenta newtons hacia abajo. En el otro extremo, a treinta centímetros del apoyo, hay una resistencia desconocida marcada con un signo de interrogación."}
+22. ●● ¿Por qué cuesta menos esfuerzo quitar un tapón con un abrebotellas de mango largo que con uno de mango corto?
+23. ●●● Un cascanueces tiene los mangos muy largos y el hueco donde se coloca la nuez está muy cerca de la bisagra. Explica, usando la ley de la palanca, por qué así se puede partir una nuez dura haciendo poca fuerza con la mano.
+
+## 6. Masa y peso no son lo mismo
+
+24. ● ¿En qué unidad se mide el peso? ¿Y la masa?
+25. ● Calcula el peso en la Tierra de un cuerpo de 15 kg de masa.
+26. ●● Un objeto pesa 392 N en la Tierra. ¿Cuál es su masa?
+27. ●● Un robot explorador de 30 kg se lleva a la Luna, donde $g = 1{,}6$ N/kg. Calcula su masa y su peso allí.
+28. ●●● Explica por qué dos objetos de la misma masa pesan distinto en la Tierra y en la Luna, y di qué es lo que realmente no cambia entre los dos lugares.
+
+## Reto final
+
+29. ●● Con un muelle que se estira 5 cm por cada 3 N, calcula cuánto se estirará al colgar un cuerpo de 3 kg de masa (calcula antes su peso en newtons con $P = m \cdot g$).
+30. ●●● Una palanca de 200 cm de longitud total se apoya de manera que un extremo queda a 50 cm del punto de apoyo y el otro a 150 cm. Si en el extremo corto se coloca una resistencia de 300 N, ¿qué fuerza hay que aplicar en el extremo largo?
+31. ●● Dos fuerzas de 8 N actúan sobre un columpio en sentidos contrarios y se anulan. ¿Cuál es la resultante? ¿Significa esto que no hay ninguna fuerza actuando sobre el columpio?

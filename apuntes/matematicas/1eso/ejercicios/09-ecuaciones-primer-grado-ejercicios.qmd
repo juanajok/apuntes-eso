@@ -1,0 +1,72 @@
+---
+title: "Cuaderno de ejercicios — Ecuaciones de primer grado"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/09-ecuaciones-primer-grado.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/09-ecuaciones-primer-grado-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener soluciones matemáticas de un problema sencillo usando las estrategias adecuadas."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+  - codigo: "7.1"
+    texto: "Elaborar representaciones matemáticas sencillas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+ecuaciones y situaciones de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`09-ecuaciones-primer-grado-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Ecuación, incógnita y solución
+
+1. ● Indica cuál es la incógnita y cuáles son los dos miembros en $4x - 3 = 13$.
+2. ● Comprueba si $x = 4$ es solución de $3x - 2 = 11$.
+3. ●● Comprueba si $x = -3$ es solución de $2x + 5 = x - 2$.
+4. ●●● De estas tres expresiones, una es identidad y dos son ecuaciones: $2x + 2x = 4x$; $x + 6 = 10$; $7x = 21$. Indica cuál es cuál y por qué.
+
+## 2. La balanza: qué se puede hacer sin romper la igualdad
+
+5. ● Resuelve: $x + 9 = 20$.
+6. ● Resuelve: $x - 6 = 11$.
+7. ●● Resuelve: $4x = 36$.
+8. ●● Resuelve: $\dfrac{x}{5} = 7$.
+9. ●●● En $3x + 9 = 21$, ¿se puede pasar el 3 dividiendo directamente al otro lado sin haber restado antes el 9? Pruébalo de las dos formas y explica qué falla en la que no funciona.
+
+## 3. Resolver paso a paso
+
+10. ● Resuelve: $5x + 3 = 28$.
+11. ● Resuelve: $6x - 2 = 3x + 13$.
+12. ●● Resuelve: $4(x - 1) = 16$.
+13. ●● Resuelve: $\dfrac{x}{4} + 5 = 9$.
+14. ●●● Resuelve: $3(x + 2) - 5 = 2(x - 1)$.
+
+## 4. Comprobar no es opcional
+
+15. ● Comprueba si $x = 6$ es solución de $3x - 4 = 14$.
+16. ●● Comprueba si $x = -2$ es solución de $5x + 1 = 2x - 5$.
+17. ●● Resuelve y comprueba: $8x - 5 = 5x + 16$.
+18. ●●● Resuelve e interpreta el resultado: $4x + 5 = 4x - 1$.
+
+## 5. Problemas con ecuaciones
+
+19. ● Piensa un número, multiplícalo por 4 y súmale 5. Sale 33. ¿Qué número era?
+20. ●● Un lápiz y una goma cuestan 5 € en total. El lápiz cuesta 1 € más que la goma. ¿Cuánto vale cada uno?
+21. ●● Tengo el doble de canicas que mi amigo. Entre los dos tenemos 45 canicas. ¿Cuántas tiene cada uno?
+22. ●● En un triángulo isósceles, cada lado igual mide 3 cm más que la base, y el perímetro mide 30 cm. Halla los tres lados.
+23. ●●● Un número más su tercera parte es 24. ¿Cuál es el número?
+
+## Reto final
+
+24. ●●● Une lo aprendido en los apartados 1 y 4: comprueba si $x = 5$ es solución de $6x - 7 = 4x + 3$; si no lo es, resuélvela correctamente.
+25. ●●● Une lo aprendido en los apartados 3 y 5: mi hermano tiene el doble de mi edad menos 3 años, y entre los dos sumamos 33 años. Plantea la ecuación con mi edad como incógnita y halla las dos edades.
+26. ●●● Une lo aprendido en los apartados 2 y 4: resuelve $\dfrac{x}{3} + 4 = 10$ y comprueba sustituyendo el resultado en la ecuación original.

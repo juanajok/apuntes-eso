@@ -1,0 +1,551 @@
+---
+title: "Gases y disoluciones"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 2
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Sistemas materiales: resolución de problemas y situaciones de aprendizaje
+  diversas sobre las disoluciones y los gases, entre otros sistemas materiales
+  significativos. Los gases. Ley general de los gases. Disoluciones.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 1 a 3 (ley de Avogadro, ecuación general de los gases) y apartados 5 a 6 (concentración y disoluciones combinadas con la densidad): problemas de varios pasos razonados, no solo sustitución en una fórmula."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+    donde: "Apartados 4 y 7: conversión entre unidades de concentración usando la densidad, y cálculos de dilución con las unidades correctas en cada paso."
+objetivos:
+  - "Aplicar la ley de Avogadro y relacionarla con las leyes de los gases ya conocidas"
+  - "Resolver problemas con la ecuación general de los gases en varios pasos"
+  - "Convertir la concentración de una disolución entre distintas unidades usando la densidad"
+  - "Interpretar una curva de solubilidad y calcular la masa que cristaliza al enfriar una disolución"
+  - "Calcular la concentración resultante de una dilución en problemas combinados"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/Gases3.pdf y 3-eso/Disoluciones3.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del nivel de exigencia y la notación habituales al tratar leyes de los gases y concentración en Física y Química de la ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "fisica_quimica/gases_disoluciones (El universo químico de gases y disoluciones)"
+    autoria: "Mª Elvira González Aguado, Proyecto EDIA (Cedec, INTEF)"
+    uso: "consulta del alcance y la secuencia habituales de gases y disoluciones en 4º ESO (inclusión de la ley de Avogadro, tipos de concentración, dilución y cristalización por enfriamiento) y de las dificultades típicas del alumnado. Los escenarios, datos numéricos y ejercicios de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Aplicar la ley de Avogadro y relacionarla con las leyes de los gases ya conocidas"
+    actividades: "Apartado 1 (La ley de Avogadro), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Resolver problemas con la ecuación general de los gases en varios pasos"
+    actividades: "Apartados 2 y 3 (La ecuación general de los gases; Problemas combinados de gases), ejercicios de esas secciones"
+    criterio: "1.2"
+  - objetivo: "Convertir la concentración de una disolución entre distintas unidades usando la densidad"
+    actividades: "Apartado 4 (La concentración de una disolución, revisada), ejercicios de esa sección"
+    criterio: "3.2"
+  - objetivo: "Interpretar una curva de solubilidad y calcular la masa que cristaliza al enfriar una disolución"
+    actividades: "Apartado 5 (Solubilidad: curvas y cristalización), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Calcular la concentración resultante de una dilución en problemas combinados"
+    actividades: "Apartado 6 (Diluciones combinadas), ejercicios de esa sección"
+    criterio: "3.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El buceador que subió demasiado deprisa\") ancla el tema en una situación real donde gases y disoluciones deciden literalmente la vida o la muerte, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | B · La materia |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Modelo cinético-molecular, leyes de Boyle, Charles y Gay-Lussac, y concentración en g/L, % en masa y % en volumen (FyQ 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** la ley de Avogadro junto con las demás leyes de los gases.
+2. **Resolver** problemas con la ecuación general de los gases en varios pasos.
+3. **Convertir** la concentración de una disolución entre distintas unidades.
+4. **Interpretar** una curva de solubilidad y calcular una cristalización.
+5. **Calcular** la concentración resultante de una dilución.
+
+## ¿Qué necesitas recordar?
+
+1. De 3º ESO: escribe la ley de Boyle-Mariotte y di en qué condición se cumple.
+2. De 3º ESO: pasa 20 °C a kelvin.
+3. De 3º ESO: si disuelves 30 g de sal en 500 mL de agua, ¿cómo calculas la concentración en g/L?
+4. ¿Por qué un refresco con gas pierde burbujas más deprisa cuando está caliente que cuando está frío?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $p_1 V_1 = p_2 V_2$, a temperatura constante.
+2. $20 + 273 = 293$ K.
+3. Dividiendo la masa de soluto entre el volumen de disolución en litros: $30 \ \text{g} / 0{,}5 \ \text{L} = 60$ g/L.
+4. Porque la solubilidad de un gas en un líquido **baja** al subir la temperatura: el gas disuelto escapa con más facilidad. Es el mismo motivo por el que un pez necesita agua fría bien oxigenada.
+:::
+
+## El buceador que subió demasiado deprisa
+
+Un buceador respira aire comprimido bajo el agua. A 30 metros de profundidad, la
+presión es unas cuatro veces la de la superficie, y parte de ese aire —sobre todo
+el nitrógeno— se disuelve en su sangre, exactamente igual que el $\text{CO}_2$
+se disuelve en un refresco cerrado a presión.
+
+Si sube a la superficie despacio, el nitrógeno disuelto vuelve a pasar a gas poco
+a poco y se elimina al respirar, sin problema. Pero si sube demasiado deprisa, la
+presión baja de golpe y el nitrógeno forma burbujas **dentro del propio cuerpo**,
+igual que las burbujas que salen de golpe al abrir una botella agitada. Es lo que
+se conoce como enfermedad descompresiva, y puede ser grave.
+
+Detrás de ese accidente hay dos ideas que vas a formalizar en este tema: cómo se
+comporta un gas cuando cambian presión, volumen y temperatura, y cómo se
+disuelve un gas —o una sal— en un líquido según las condiciones. Son, en el
+fondo, la misma física aplicada a dos sistemas distintos.
+
+## 1. La ley de Avogadro
+
+En 1811 Amedeo Avogadro propuso una hipótesis que, con el tiempo, resultó
+decisiva: si dos recipientes de **igual volumen** guardan gases distintos **en
+las mismas condiciones de presión y de temperatura**, dentro de cada uno hay
+exactamente el mismo número de partículas, sin que importe de qué gas se trate.
+
+De ahí sale una cuarta ley, que completa a las tres que ya conoces de 3º ESO:
+manteniendo fijas la presión y la temperatura, cuanto más gas metas en el
+recipiente, más espacio ocupará, y esa relación es de **proporcionalidad
+directa**.
+
+$$\frac{V_1}{n_1} = \frac{V_2}{n_2}$$
+
+donde $n$ representa la cantidad de gas (más adelante, cuando trabajes con el
+mol, la expresarás en esa unidad). Por ahora basta con la idea central: **doblar
+la cantidad de gas, a presión y temperatura fijas, dobla el volumen que ocupa**.
+
+Esto explica algo que quizá te sorprenda: si un globo de helio y otro de aire
+tienen idéntico tamaño y están sometidos a idénticas condiciones de presión y
+temperatura, dentro de ambos flota **exactamente la misma cantidad de
+partículas**, aunque el helio pese mucho menos por partícula individual. Por
+eso uno flota y el otro no: no es cuestión de cuántas partículas hay, sino de
+cuánto pesa cada una.
+
+### Ejemplo resuelto
+
+*Un globo con 3 L de un gas contiene una cierta cantidad de partículas. Si a la
+misma presión y temperatura se añade gas hasta duplicar esa cantidad, ¿qué
+volumen ocupará?*
+
+$$\frac{V_1}{n_1} = \frac{V_2}{n_2} \qquad \Longrightarrow \qquad
+\frac{3}{n_1} = \frac{V_2}{2 n_1}$$
+
+$$V_2 = \frac{3 \cdot 2 n_1}{n_1} = 6 \ \text{L}$$
+
+**Comprobación de sentido**: al doblar la cantidad de gas, el volumen se dobla
+también. Encaja con la proporcionalidad directa de la ley.
+
+### Ejemplo a medias
+
+*Un recipiente contiene 4 L de gas. Si se retira la mitad de las partículas, sin
+cambiar presión ni temperatura, ¿qué volumen ocupará el gas restante? Completa
+los huecos.*
+
+$$\frac{V_1}{n_1} = \frac{V_2}{n_2} \qquad \Longrightarrow \qquad
+\frac{4}{n_1} = \frac{V_2}{\underline{\phantom{0,5\,n_1}}}$$
+
+$$V_2 = \underline{\phantom{2}} \ \text{L}$$
+
+### Ejercicios
+
+1. ● Dos globos, a la misma presión y temperatura, contienen el mismo número de partículas. ¿Tienen que ocupar el mismo volumen?
+2. ● Un recipiente con cierta cantidad de gas ocupa 5 L. Si se triplica la cantidad de gas, a presión y temperatura constantes, ¿qué volumen ocupará?
+3. ●● Un globo de helio y uno de aire tienen el mismo volumen, a la misma presión y temperatura. ¿Contienen el mismo número de partículas? ¿Y la misma masa de gas?
+4. ●●● Explica, con la ley de Avogadro, por qué no tiene sentido decir que «un gas pesa más que otro por tener más partículas en el mismo volumen», a igualdad de presión y temperatura.
+
+## 2. La ecuación general de los gases
+
+Las cuatro leyes que conoces —Boyle, Charles, Gay-Lussac y Avogadro— son casos
+particulares de una relación más general entre presión, volumen, temperatura y
+cantidad de gas:
+
+$$\frac{p_1 \cdot V_1}{T_1} = \frac{p_2 \cdot V_2}{T_2}$$
+
+Esta es la que ya usaste en 3º ESO para resolver problemas donde cambian a la vez
+presión, volumen y temperatura, con la cantidad de gas fija. **La temperatura va
+siempre en kelvin**, por el mismo motivo que en 3º ESO: la escala Celsius no
+tiene un cero real, y estas fórmulas incluyen una división.
+
+### Ejemplo resuelto
+
+*Un gas ocupa 4 L a 2 atm y 27 °C. Se comprime hasta 2 L y se calienta hasta
+127 °C. ¿Cuál es la presión final?*
+
+**Paso 1. Temperaturas a kelvin**:
+
+$$T_1 = 27 + 273 = 300 \ \text{K} \qquad T_2 = 127 + 273 = 400 \ \text{K}$$
+
+**Paso 2. Ecuación general**:
+
+$$\frac{2 \cdot 4}{300} = \frac{p_2 \cdot 2}{400}$$
+
+$$p_2 = \frac{2 \cdot 4 \cdot 400}{300 \cdot 2} = \frac{3\,200}{600} = 5{,}3 \ \text{atm}$$
+
+**Comprobación de sentido**: se ha reducido el volumen a la mitad y se ha subido
+la temperatura; los dos cambios empujan la presión hacia arriba, así que un
+resultado bastante mayor que 2 atm tiene sentido.
+
+### Ejemplo a medias
+
+*Un gas ocupa 6 L a 1 atm y 300 K. Se expande hasta 9 L y se enfría hasta 250 K.
+Completa los huecos.*
+
+$$\frac{1 \cdot 6}{300} = \frac{p_2 \cdot \underline{\phantom{9}}}{\underline{\phantom{250}}}$$
+
+$$p_2 = \frac{1 \cdot 6 \cdot 250}{300 \cdot 9} = \underline{\phantom{0,56}} \ \text{atm}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Aplicar la ecuación general cuando la cantidad de gas **no** es constante.
+
+Si en un problema se añade o se quita gas del recipiente —no solo se cambia la
+presión, el volumen o la temperatura—, la ecuación general no basta: hay que
+tener en cuenta también la ley de Avogadro del apartado 1, porque $n$ ha
+cambiado. Antes de usar la fórmula, comprueba siempre: ¿la cantidad de gas es la
+misma al principio y al final?
+:::
+
+### Ejercicios
+
+1. ● Un gas ocupa 2 L a 1 atm y 300 K. Se calienta hasta 600 K a volumen constante. Calcula la presión final.
+2. ●● Un gas ocupa 3 L a 2 atm y 20 °C. Se lleva a 1 atm y 80 °C. Calcula el volumen final.
+3. ●● Un gas a 4 atm, 5 L y 350 K se comprime hasta 2 L y se enfría hasta 280 K. Calcula la presión final.
+4. ●●● Una bombona de gas a 15 atm y 25 °C se dispara al sol y alcanza 65 °C sin poder cambiar de volumen. ¿Cuál es la nueva presión? ¿Por qué las bombonas llevan una válvula de seguridad?
+
+## 3. Problemas combinados de gases
+
+En 4º ESO los problemas de gases se complican al combinar varios pasos: cambios
+de unidades de presión, situaciones con dos etapas, o preguntas que piden
+interpretar el resultado, no solo calcularlo.
+
+### Ejemplo resuelto
+
+*Un buzo llena sus pulmones con 6 L de aire a 4 atm (a 30 m de profundidad) y
+sube a la superficie (1 atm) sin exhalar, mientras la temperatura corporal se
+mantiene constante. ¿Qué volumen ocuparía ese aire en la superficie?*
+
+Temperatura constante, cantidad de gas constante: es la ley de Boyle.
+
+$$p_1 V_1 = p_2 V_2$$
+
+$$4 \cdot 6 = 1 \cdot V_2$$
+
+$$V_2 = 24 \ \text{L}$$
+
+**Interpretación**: los pulmones no pueden expandirse a 24 L. Ese aire, al no
+tener sitio, dañaría el tejido pulmonar. Por eso la primera norma de buceo es
+**no retener nunca la respiración al subir**: hay que exhalar poco a poco para
+dejar salir el gas que se va expandiendo, tal y como se cuenta en el gancho
+inicial de este tema.
+
+### Ejemplo a medias
+
+*Una burbuja de gas de 2 mL se forma a 20 m de profundidad, donde la presión es
+3 atm, y sube hasta la superficie, a 1 atm, sin cambiar la temperatura. Completa
+los huecos.*
+
+$$p_1 V_1 = p_2 V_2$$
+
+$$3 \cdot 2 = 1 \cdot \underline{\phantom{V_2}}$$
+
+$$V_2 = \underline{\phantom{6}} \ \text{mL}$$
+
+### Ejercicios
+
+1. ● Un gas ocupa 2 L a 3 atm. ¿Qué volumen ocupará a 1 atm, a temperatura constante?
+2. ●● Un aerosol contiene gas a 2 atm y 20 °C. Un rótulo advierte de no superar los 50 °C. ¿A qué presión llegaría el gas si se calentara hasta esa temperatura, en un recipiente rígido?
+3. ●● Un submarinista sube desde 40 m (5 atm) hasta 10 m (2 atm) sin exhalar, a temperatura constante. Si en el fondo tenía 4 L de aire en los pulmones, ¿qué volumen tendría ese aire a 10 m?
+4. ●●● Retoma el ejercicio anterior: si sigue subiendo sin exhalar hasta la superficie (1 atm), calcula el volumen final y explica por qué exhalar poco a poco durante toda la subida es la norma de seguridad más importante del buceo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si en el problema del buzo la cantidad de aire en los pulmones
+aumentara (por ejemplo, si tomara una bocanada extra bajo el agua), ¿qué ley
+tendrías que usar además de la de Boyle para calcular el volumen final?
+:::
+
+## 4. La concentración de una disolución, revisada
+
+Ya sabes calcular la concentración de una disolución en gramos por litro (g/L),
+en porcentaje en masa (% m) y en porcentaje en volumen (% V). Lo nuevo en 4º ESO
+es **convertir entre unas y otras**, y para eso hace falta un dato que quizá no
+usaste antes: la **densidad de la disolución**.
+
+$$\rho = \frac{m_{\text{disolución}}}{V_{\text{disolución}}}$$
+
+La densidad conecta la masa de la disolución (necesaria para el % en masa) con
+su volumen (necesario para los g/L), así que es la pieza que falta para pasar de
+una unidad a otra.
+
+### Ejemplo resuelto
+
+*Una disolución de ácido clorhídrico tiene una concentración del 20 % en masa y
+una densidad de 1,10 g/mL. Expresa su concentración en g/L.*
+
+**Paso 1. Tomar 1 L de disolución como base de cálculo** (1 000 mL).
+
+**Paso 2. Masa de la disolución**, con la densidad:
+
+$$m_{\text{disolución}} = \rho \cdot V = 1{,}10 \ \text{g/mL} \cdot 1\,000 \ \text{mL} = 1\,100 \ \text{g}$$
+
+**Paso 3. Masa de soluto**, con el porcentaje:
+
+$$m_{\text{soluto}} = 1\,100 \ \text{g} \cdot 0{,}20 = 220 \ \text{g}$$
+
+**Paso 4. Concentración en g/L**:
+
+$$220 \ \text{g} \ / \ 1 \ \text{L} = 220 \ \text{g/L}$$
+
+**Comprobación de sentido**: 220 g de HCl en un litro es una disolución muy
+concentrada, coherente con un ácido comercial concentrado al 20 %.
+
+### Ejemplo a medias
+
+*Una disolución de sosa cáustica (NaOH) tiene una concentración de 180 g/L y una
+densidad de 1,15 g/mL. Calcula su concentración en % en masa. Completa los
+huecos.*
+
+**Base de cálculo**: 1 L de disolución = 1 000 mL.
+
+**Masa de la disolución**:
+
+$$m_{\text{disolución}} = 1{,}15 \cdot \underline{\phantom{1\,000}} = \underline{\phantom{1\,150}} \ \text{g}$$
+
+**Masa de soluto**: 180 g (es lo que dan los 180 g/L en 1 L).
+
+**Porcentaje en masa**:
+
+$$\% \ m = \frac{180}{\underline{\phantom{1\,150}}} \cdot 100 = \underline{\phantom{15,7}} \ \%$$
+
+::: {.callout-tip title="Recuerda"}
+El truco de las conversiones de concentración es siempre el mismo: **elige una
+base de cálculo fija**, casi siempre 1 litro o 100 g de disolución, y calcula
+sobre esa base la masa de soluto y la masa total. La densidad es el puente entre
+masa y volumen; sin ella, no se puede pasar de % en masa a g/L, ni al revés.
+:::
+
+### Ejercicios
+
+1. ● Una disolución tiene 40 g de soluto en 500 mL. Calcula su concentración en g/L.
+2. ●● Una disolución tiene una densidad de 1,05 g/mL y una concentración del 12 % en masa. Calcula su concentración en g/L.
+3. ●● Una disolución de 250 g/L tiene una densidad de 1,08 g/mL. Calcula su concentración en % en masa.
+4. ●●● Una etiqueta de vinagre indica «6 % de ácido acético» y densidad 1,01 g/mL. Calcula cuántos gramos de ácido acético hay en una botella de 500 mL.
+
+## 5. Solubilidad: curvas y cristalización
+
+La **solubilidad** de una sustancia es la máxima cantidad que se puede disolver
+en una cantidad fija de disolvente, a una temperatura dada. Para la mayoría de
+sales sólidas, la solubilidad **aumenta con la temperatura**, y se representa en
+una curva de solubilidad.
+
+| Temperatura (°C) | Solubilidad del nitrato de potasio (g / 100 g agua) |
+|---|---|
+| 0 | 13 |
+| 20 | 32 |
+| 40 | 64 |
+| 60 | 110 |
+
+Una disolución es **saturada** cuando contiene la cantidad máxima que la curva
+permite a esa temperatura; **insaturada**, si contiene menos; y **sobresaturada**
+si contiene más de lo que la curva indica, un estado inestable que solo se
+consigue con procedimientos especiales.
+
+Si una disolución saturada en caliente se enfría, la curva baja: la disolución ya
+no puede sostener tanto soluto disuelto, y el exceso **cristaliza**, es decir,
+precipita en forma de sólido.
+
+### Ejemplo resuelto
+
+*Se prepara una disolución saturada de nitrato de potasio en 100 g de agua a
+60 °C. Se enfría hasta 20 °C. ¿Cuántos gramos cristalizan?*
+
+**A 60 °C**, la curva dice que caben 110 g disueltos en 100 g de agua: esa es la
+masa de soluto inicial.
+
+**A 20 °C**, la curva dice que solo caben 32 g disueltos en 100 g de agua: esa es
+la masa que puede quedar disuelta.
+
+**Masa que cristaliza**:
+
+$$110 \ \text{g} - 32 \ \text{g} = 78 \ \text{g}$$
+
+**Comprobación de sentido**: al enfriar tanto, la solubilidad cae a menos de un
+tercio, así que es razonable que cristalice la mayor parte del soluto.
+
+### Ejemplo a medias
+
+*La misma disolución saturada a 40 °C (100 g de agua) se enfría hasta 0 °C.
+Completa los huecos con los datos de la tabla.*
+
+Masa disuelta a 40 °C: $\underline{\phantom{64}}$ g.
+
+Masa que puede quedar disuelta a 0 °C: $\underline{\phantom{13}}$ g.
+
+Masa que cristaliza: $64 - \underline{\phantom{13}} = \underline{\phantom{51}}$ g.
+
+### Ejercicios
+
+1. ● Con la tabla del ejemplo, ¿es saturada, insaturada o sobresaturada una disolución con 50 g de nitrato de potasio en 100 g de agua a 20 °C?
+2. ● ¿Y una con 20 g en 100 g de agua a la misma temperatura?
+3. ●● Se disuelven 90 g de nitrato de potasio en 100 g de agua a 60 °C. Al enfriar hasta 40 °C, ¿cristaliza algo? Razónalo con la tabla.
+4. ●●● Se prepara una disolución saturada con 200 g de agua a 60 °C (el doble de agua que en la tabla). ¿Cuántos gramos de soluto contiene? ¿Cuántos cristalizan al enfriar a 0 °C?
+
+## 6. Diluciones combinadas
+
+Diluir es añadir disolvente a una disolución para bajar su concentración, **sin
+cambiar la cantidad de soluto**. Esa idea —el soluto no cambia— es la que
+resuelve cualquier problema de dilución:
+
+$$C_1 \cdot V_1 = C_2 \cdot V_2$$
+
+donde $C_1$ y $V_1$ son la concentración y el volumen antes de diluir, y $C_2$ y
+$V_2$, después. Funciona con cualquier unidad de concentración, siempre que sea
+la misma a los dos lados.
+
+### Ejemplo resuelto
+
+*Se tienen 100 mL de una disolución de 400 g/L. Se añade agua hasta 500 mL.
+¿Cuál es la nueva concentración?*
+
+$$C_1 V_1 = C_2 V_2$$
+
+$$400 \cdot 100 = C_2 \cdot 500$$
+
+$$C_2 = \frac{400 \cdot 100}{500} = 80 \ \text{g/L}$$
+
+**Comprobación de sentido**: el volumen se ha multiplicado por 5, así que la
+concentración tiene que dividirse entre 5: $400 / 5 = 80$. ✓
+
+### Ejemplo a medias
+
+*Se quiere preparar 1 L de una disolución de 50 g/L a partir de una disolución
+madre de 250 g/L. ¿Qué volumen de disolución madre hace falta? Completa los
+huecos.*
+
+$$C_1 V_1 = C_2 V_2$$
+
+$$250 \cdot \underline{\phantom{V_1}} = 50 \cdot 1\,000$$
+
+$$V_1 = \frac{50 \cdot 1\,000}{250} = \underline{\phantom{200}} \ \text{mL}$$
+
+Y el resto, hasta completar 1 L, es agua: $1\,000 - \underline{\phantom{200}} =
+\underline{\phantom{800}}$ mL.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir «diluir a 500 mL» con «añadir 500 mL de agua».
+
+En el ejemplo resuelto, el volumen final es de 500 mL **en total**, no 100 mL de
+disolución más 500 mL de agua añadida. Fíjate siempre en si el enunciado da el
+**volumen final** o el **volumen de disolvente añadido**: son datos distintos y
+llevan a resultados distintos.
+:::
+
+### Ejercicios
+
+1. ● Se diluyen 50 mL de una disolución de 300 g/L hasta 300 mL. Calcula la concentración final.
+2. ●● ¿Qué volumen de una disolución de 500 g/L hace falta para preparar 250 mL de una disolución de 100 g/L?
+3. ●● Se mezclan 100 mL de una disolución de 200 g/L con 300 mL de agua. Calcula la concentración final e indica qué volumen de agua se ha añadido.
+4. ●●● Una disolución de 400 g/L se diluye a la mitad de su concentración dos veces seguidas (primero una dilución, y sobre el resultado, otra igual). Calcula la concentración final y el volumen total si se partió de 50 mL.
+
+## Resumen visual
+
+**Las cuatro leyes de los gases**
+
+| Boyle | $p_1 V_1 = p_2 V_2$ | $T$ constante |
+|---|---|---|
+| Charles | $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$ | $p$ constante |
+| Gay-Lussac | $\dfrac{p_1}{T_1} = \dfrac{p_2}{T_2}$ | $V$ constante |
+| Avogadro | $\dfrac{V_1}{n_1} = \dfrac{V_2}{n_2}$ | $p$ y $T$ constantes |
+
+$$\boxed{\ \dfrac{p_1 V_1}{T_1} = \dfrac{p_2 V_2}{T_2}\ } \quad \text{(cantidad de gas constante; } T \text{ siempre en kelvin)}$$
+
+**Concentración y densidad**
+
+$$\rho = \frac{m_{\text{disolución}}}{V_{\text{disolución}}}$$
+
+La densidad conecta % en masa con g/L. Elige siempre una base de cálculo fija.
+
+**Solubilidad**
+
+Al enfriar una disolución saturada, cristaliza la diferencia entre lo que cabía
+disuelto antes y lo que cabe después.
+
+**Dilución**
+
+$$C_1 V_1 = C_2 V_2$$
+
+El soluto no cambia; lo que cambia es cuánto disolvente lo rodea.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. A presión y temperatura fijas, el volumen de un gas es proporcional a la cantidad de gas (Avogadro).
+2. La ecuación general de los gases solo vale si la cantidad de gas no cambia, y la temperatura va siempre en kelvin.
+3. La densidad es el puente entre % en masa y g/L: sin ella no se puede convertir de una unidad a otra.
+4. Al enfriar una disolución saturada, cristaliza la diferencia entre la solubilidad inicial y la final.
+5. En una dilución el soluto no cambia: $C_1 V_1 = C_2 V_2$.
+:::
+
+## Autoevaluación
+
+1. Un recipiente con gas ocupa 4 L. Si se duplica la cantidad de gas a presión y temperatura constantes, ¿qué volumen ocupará?
+2. Un gas ocupa 3 L a 2 atm y 300 K. Se lleva a 6 L y 450 K. Calcula la presión final.
+3. Un buzo tiene 5 L de aire en los pulmones a 3 atm. Calcula el volumen que ocuparía ese aire a 1 atm, a temperatura constante, y explica el riesgo de no exhalar al subir.
+4. Una disolución tiene una densidad de 1,20 g/mL y una concentración del 25 % en masa. Calcula su concentración en g/L.
+5. Con la tabla de solubilidad del apartado 5, calcula cuánto cristaliza al enfriar una disolución saturada con 100 g de agua desde 60 °C hasta 0 °C.
+6. Se diluyen 80 mL de una disolución de 600 g/L hasta 400 mL. Calcula la concentración final.
+7. **Encuentra el error.** Un alumno calcula la presión final de un gas que pasa de 20 °C a 40 °C usando esos valores directamente en la ecuación general. ¿Qué falla?
+8. **Verdadero o falso, justificando:** «Si dos gases distintos ocupan el mismo volumen a la misma presión y temperatura, entonces pesan lo mismo».
+9. ¿Qué volumen de una disolución de 400 g/L hace falta para preparar 200 mL de una disolución de 50 g/L?
+10. Explica con tus palabras la diferencia entre una disolución saturada y una sobresaturada.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Por la ley de Avogadro, el volumen es proporcional a la cantidad de gas: al duplicarla, el volumen pasa a 8 L.
+
+2. $\dfrac{2 \cdot 3}{300} = \dfrac{p_2 \cdot 6}{450} \Rightarrow p_2 = \dfrac{2 \cdot 3 \cdot 450}{300 \cdot 6} = 1{,}5$ atm.
+
+3. $3 \cdot 5 = 1 \cdot V_2 \Rightarrow V_2 = 15$ L. Los pulmones no pueden expandirse tanto: si no se exhala durante la subida, el tejido pulmonar se daña.
+
+4. Base de cálculo: 1 L = 1 000 mL. Masa de la disolución: $1{,}20 \cdot 1\,000 = 1\,200$ g. Masa de soluto: $1\,200 \cdot 0{,}25 = 300$ g. Concentración: **300 g/L**.
+
+5. A 60 °C caben 110 g disueltos; a 0 °C, 13 g. Cristalizan $110 - 13 = 97$ g.
+
+6. $600 \cdot 80 = C_2 \cdot 400 \Rightarrow C_2 = \dfrac{600 \cdot 80}{400} = 120$ g/L.
+
+7. No ha pasado las temperaturas a kelvin. Con 20 °C y 40 °C directamente, la relación queda mal calculada porque la escala Celsius no tiene un cero real; hay que usar 293 K y 313 K.
+
+8. **Falso.** Por Avogadro, tienen el mismo número de partículas, pero cada partícula puede tener distinta masa. El volumen igual solo garantiza igual número de partículas, no igual masa total.
+
+9. $400 \cdot V_1 = 50 \cdot 200 \Rightarrow V_1 = \dfrac{50 \cdot 200}{400} = 25$ mL.
+
+10. Una disolución saturada contiene exactamente la máxima cantidad de soluto que admite la curva de solubilidad a esa temperatura. Una sobresaturada contiene más soluto disuelto del que la curva permite: es un estado inestable, y basta una perturbación (un cristal, una agitación) para que el exceso cristalice de golpe.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Ley de Avogadro | | | |
+| Ecuación general de los gases | | | |
+| Problemas combinados de gases | | | |
+| Convertir unidades de concentración | | | |
+| Curvas de solubilidad y cristalización | | | |
+| Diluciones combinadas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Propiedades de los gases"** — PhET Interactive Simulations, Universidad de Colorado. Permite fijar dos variables y observar cómo cambia la tercera al variar la cantidad de gas, que es la ley de Avogadro del apartado 1 en movimiento. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/gas-properties>
+- **Simulación "Concentración"** — PhET, Universidad de Colorado. Permite preparar disoluciones y comprobar cómo cambia la concentración al añadir soluto o disolvente, exactamente el apartado 6. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/concentration>
+- **"El universo químico de gases y disoluciones"** — Proyecto EDIA (Cedec, INTEF), autoría de Mª Elvira González Aguado. Propuesta didáctica de la que se ha consultado la secuencia de contenidos de este tema. Licencia CC BY-SA 4.0.

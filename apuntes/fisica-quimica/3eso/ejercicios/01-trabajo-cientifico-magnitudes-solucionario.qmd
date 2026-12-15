@@ -1,0 +1,95 @@
+---
+title: "Solucionario — El trabajo científico, magnitudes y unidades"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/01-trabajo-cientifico-magnitudes-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Cómo trabaja la ciencia
+
+1. La primera afirmación es falsable: se puede medir el periodo orbital de esos planetas y comprobar si es mayor o menor. La segunda no lo es: no existe ninguna medición posible de «energías» que pudiera desmentirla.
+
+2. Falsabilidad.
+
+3. Respuesta abierta. Por ejemplo: «las plantas que reciben riego abundante crecen más en altura, en dos semanas, que las que reciben un riego moderado, manteniendo igual la cantidad de luz que reciben».
+
+4. Independiente: la cantidad de riego. Dependiente: la altura alcanzada por la planta. Controladas (dos cualesquiera): la especie de planta, la cantidad de luz recibida, el tipo de tierra, la temperatura del lugar donde se colocan las macetas.
+
+5. Sería necesario saber cuántas personas participaron en el estudio, si existió un grupo de control que usara auriculares sin ninguna función especial (o ninguno), cómo se midió exactamente «la concentración», y si el estudio fue publicado y revisado por otros especialistas o solo difundido por la propia empresa.
+
+## Soluciones — 2. Magnitudes fundamentales y derivadas
+
+6. Fundamentales: masa, intensidad de corriente. Derivadas: superficie, aceleración.
+
+7. El trabajo mecánico es fuerza por distancia, así que su unidad SI es newton por metro, es decir, N·m (que recibe además el nombre propio de julio).
+
+8. Densidad = masa / volumen = 480 g / 60 cm³ = 8 g/cm³.
+
+9. Si la fuerza se mide en newtons y la superficie en metros cuadrados, la presión, al ser fuerza entre superficie, se mide en N/m², unidad que en el Sistema Internacional recibe el nombre de pascal.
+
+## Soluciones — 3. Factores de conversión
+
+10. 2,3 km = 2300 m. 580 cm = 5,8 m.
+
+11. 4 horas y cuarto son 4,25 h. $4{,}25 \cdot 3\,600 = 15\,300$ s.
+
+12. $126 : 3{,}6 = 35$ m/s.
+
+13. $25 \cdot 3{,}6 = 90$ km/h.
+
+14. Partiendo de 0,79 g/cm³ y aplicando los dos factores de conversión necesarios (de gramos a kilogramos, y de centímetros cúbicos a metros cúbicos):
+
+$$0{,}79 \cdot \frac{1}{1\,000} \cdot 10^6 = 790$$
+
+el resultado es 790 kg/m³.
+Como la densidad del agua es 1000 kg/m³ y la del aceite (790 kg/m³) es menor, el aceite ocupa más volumen por cada kilogramo de masa que el agua, así que una cantidad de aceite pesa menos que el mismo volumen de agua: por eso el aceite flota sobre ella.
+
+## Soluciones — 4. Notación científica
+
+15. $6{,}8 \cdot 10^4$ y $4{,}7 \cdot 10^{-3}$.
+
+16. $3{,}1 \cdot 10^5 = 310\,000$. $8 \cdot 10^{-4} = 0{,}0008$.
+
+17. $(5 \cdot 10^7) \cdot (3 \cdot 10^{-3}) = 15 \cdot 10^4 = 1{,}5 \cdot 10^5$.
+
+18. $(6 \cdot 10^{-2}) : (2 \cdot 10^{-5}) = 3 \cdot 10^{3}$.
+
+19. Igualando exponentes: $7 \cdot 10^4 + 0{,}3 \cdot 10^4 = 7{,}3 \cdot 10^4$. Comprobación en decimal: $70\,000 + 3\,000 = 73\,000$. ✓
+
+## Soluciones — 5. Cifras significativas
+
+20. 6,08 tiene 3 cifras significativas (el cero está entre cifras). 0,00190 tiene 3 (los ceros a la izquierda no cuentan, pero el cero final tras la coma sí). 45,0 tiene 3 (el cero final decimal cuenta).
+
+21. $2{,}6 \cdot 3{,}184 = 8{,}2784$; como el dato 2,6 aporta únicamente dos cifras significativas, el resultado final debe limitarse también a esas dos cifras: $8{,}3$.
+
+22. $15{,}7 + 2{,}38 = 18{,}08$, pero el dato con menos decimales (15,7) tiene solo uno, así que el resultado se expresa como $18{,}1$.
+
+23. Ambas cantidades representan el mismo volumen, pero 8,00 mL indica que la medida se ha tomado con un instrumento capaz de distinguir centésimas de mililitro y que esas dos últimas cifras salieron cero, mientras que 8,0 mL solo garantiza la precisión hasta las décimas. Escribir ceros de más o de menos cambia la información sobre cuán precisa fue la medición, aunque el valor numérico final sea el mismo.
+
+## Soluciones — 6. El laboratorio
+
+24. Respuesta abierta. Por ejemplo: no dejar mecheros encendidos sin vigilancia (para evitar incendios accidentales) y no comer ni beber en el laboratorio (para evitar la ingestión accidental de sustancias químicas).
+
+25. El pictograma de la llama indica que un producto es inflamable, es decir, que puede arder con facilidad. El del signo de exclamación indica que el producto es irritante o nocivo, sin llegar a la gravedad de otros pictogramas como el de toxicidad aguda.
+
+26. Un reactivo que ha estado fuera de su envase, en contacto con el aire, con material de laboratorio o con otras sustancias, puede haber recogido restos de polvo, humedad o pequeñas trazas de otros productos; volver a introducirlo en el bote original echaría a perder todo lo que quedaba dentro, poniendo en riesgo a cualquiera que use después ese mismo frasco.
+
+27. Respuesta abierta según el producto elegido. Debe incluir el nombre del producto, al menos un pictograma identificado correctamente (por ejemplo, el de irritante en muchos limpiadores, o el de inflamable en algunos disolventes de bricolaje) y una frase H o P transcrita literalmente de la etiqueta.
+
+## Soluciones — 7. Comunicar: del dato al informe
+
+28. La gráfica debe mostrar una línea recta que pasa por el origen, con el eje horizontal en gramos (masa) y el eje vertical en centímetros (alargamiento), pasando por los puntos (0, 0), (50, 1,5), (100, 3) y (150, 4,5): el alargamiento es directamente proporcional a la masa colgada.
+
+29. Siguiendo la proporción de la gráfica (1,5 cm cada 50 g), para 75 g correspondería un alargamiento de 2,25 cm. Como 75 g está entre 50 g y 100 g, es decir, dentro del rango de datos medidos, se trata de una interpolación.
+
+30. Siguiendo la misma proporción, para 400 g correspondería un alargamiento de 12 cm. Esta estimación es mucho menos fiable porque 400 g queda muy por fuera del rango de masas realmente medidas (0 a 150 g): es una extrapolación, y nada garantiza que el resorte siga comportándose de forma proporcional a esa masa tan superior; podría, por ejemplo, haberse deformado permanentemente mucho antes de llegar a esa carga.
+
+## Reto final
+
+31. La velocidad media es distancia entre tiempo: 340 km en 2 h equivalen a 170 km/h. Convirtiendo a unidades del Sistema Internacional: $170 : 3{,}6 = 47{,}2\overline{2}$ m/s, que redondeado con las cifras adecuadas y expresado en notación científica queda aproximadamente como $4{,}7 \cdot 10^1$ m/s.
+
+32. Al estudio le faltaría, en primer lugar, un grupo de control que tomara un producto sin efecto real (un placebo) para poder comparar los resultados, ya que sin él no se puede saber si la mejora observada se debe al suplemento o a otros factores (como la simple expectativa de mejorar). Le falta también un número de participantes mucho mayor, porque con solo 12 personas cualquier diferencia podría deberse al azar. Aplicando las cuatro preguntas del apartado 7.3, habría que preguntarse además quién ha publicado el estudio y dónde, si el titular refleja fielmente lo que dice el estudio original, y si la propia hipótesis de partida («mejora la memoria») se formuló de manera falsable, es decir, especificando de antemano cómo se mediría esa mejora y qué resultado la habría descartado.

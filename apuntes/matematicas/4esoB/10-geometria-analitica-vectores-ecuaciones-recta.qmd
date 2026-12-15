@@ -1,0 +1,276 @@
+---
+title: "Geometría analítica: vectores y ecuaciones de la recta"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 10
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Figuras y objetos geométricos de dos dimensiones: representación y
+  análisis de sus propiedades utilizando la geometría analítica.
+  Coordenadas, puntos y vectores. Conocimiento de las diferentes
+  expresiones algebraicas de una recta: selección de la más adecuada en
+  función de la situación a resolver. Estudio y discusión analítica de las
+  diferentes posiciones relativas de un par de rectas en el plano:
+  incidencia.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas B, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 1: representar puntos y vectores en un sistema de referencia cartesiano, calculando sus componentes y su módulo."
+  - codigo: "7.2"
+    texto: "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación (pictórica, gráfica, verbal o simbólica) valorando su utilidad para compartir información."
+    donde: "Apartado 2: elegir entre la ecuación explícita, implícita o paramétrica de una recta según lo que pide el problema (la pendiente, todos sus puntos, o comprobar si un punto pertenece a ella)."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 3: usar GeoGebra (u otra herramienta digital) para comprobar gráficamente el paralelismo o la perpendicularidad de dos rectas obtenidos algebraicamente con sus vectores de dirección."
+objetivos:
+  - "Calcular las componentes y el módulo de un vector, y la distancia entre dos puntos del plano"
+  - "Obtener la ecuación explícita, implícita o paramétrica de una recta a partir de un punto y un vector de dirección, o de dos puntos, eligiendo la forma más adecuada según el problema"
+  - "Determinar si dos rectas son paralelas o perpendiculares a partir de sus vectores de dirección"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4B/09_geometria.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de puntos y vectores, distancia entre dos puntos, y ecuaciones de la recta (apartados 3.1 a 3.3 de la fuente) en 4º ESO B. La fuente desarrolla estos contenidos tanto en el plano como en el espacio de tres dimensiones, y añade además las ecuaciones del plano (apartado 3.3) y lugares geométricos como circunferencias, esferas y cilindros (apartado 3.4). El currículo LOMLOE (contenido C.2) circunscribe este tema a «figuras y objetos geométricos de dos dimensiones», por lo que este apunte se limita al plano (dos dimensiones) y no trata ni el espacio tridimensional ni las ecuaciones del plano ni los lugares geométricos citados, que quedan fuera del alcance de este curso. Contenido, ejemplos y actividades de este apunte son de elaboración propia, con valores numéricos distintos a los de la fuente."
+trazabilidad:
+  - objetivo: "Calcular las componentes y el módulo de un vector, y la distancia entre dos puntos del plano"
+    actividades: "Apartado 1 (Puntos y vectores), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Obtener la ecuación explícita, implícita o paramétrica de una recta a partir de un punto y un vector de dirección, o de dos puntos, eligiendo la forma más adecuada según el problema"
+    actividades: "Apartado 2 (Ecuaciones de la recta), ejemplo resuelto y ejercicios"
+    criterio: "7.2"
+  - objetivo: "Determinar si dos rectas son paralelas o perpendiculares a partir de sus vectores de dirección"
+    actividades: "Apartado 3 (Paralelismo y perpendicularidad), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+dua:
+  representacion: "Cada apartado combina la fórmula algebraica con su interpretación gráfica descrita en palabras (qué representa un vector, qué es el vector de dirección de una recta), para que quien no pueda dibujar el sistema de referencia disponga igualmente del razonamiento en forma verbal."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en el apartado 1; los apartados 2 y 3 ofrecen ejercicios de dificultad creciente sin repetir el andamiaje para dar más autonomía progresiva."
+  implicacion: "El apartado 3 propone explícitamente el uso de una herramienta digital (GeoGebra) para comprobar visualmente un resultado algebraico, mostrando que ambas formas de verificación son válidas y se complementan."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción B) |
+| **Bloque** | C · Geometría |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Teorema de Pitágoras; ecuación de la recta $y=mx+n$ y significado de la pendiente $m$ (cursos anteriores) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Calcular** componentes, módulos de vectores y distancias entre puntos.
+2. **Obtener** las distintas ecuaciones de una recta.
+3. **Determinar** si dos rectas son paralelas o perpendiculares.
+
+## ¿Qué necesitas recordar?
+
+1. Enuncia el teorema de Pitágoras.
+2. ¿Cuál es la pendiente $m$ de la recta $y=4x-3$?
+3. Calcula $\sqrt{100}$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. En todo triángulo rectángulo se cumple que $a^2=b^2+c^2$, llamando $a$ a la hipotenusa y $b$, $c$ a los catetos.
+2. $m=4$.
+3. $\sqrt{100}=10$.
+
+Vas a usar el teorema de Pitágoras para calcular longitudes en el plano
+sin necesidad de dibujar, solo con las coordenadas de los puntos.
+:::
+
+## Geometría con números
+
+Hasta ahora has representado puntos y rectas dibujándolos. La geometría
+analítica permite trabajar con figuras geométricas usando solo números
+—las coordenadas de los puntos— y operaciones algebraicas, sin necesidad
+de dibujar. Esto es lo que usan, por ejemplo, los sistemas de navegación
+GPS para calcular distancias y trayectorias.
+
+## 1. Puntos y vectores
+
+::: {.callout-note title="Vocabulario"}
+Dados dos puntos $A(a_1,a_2)$ y $B(b_1,b_2)$, el **vector** $\vec{AB}$
+tiene de **componentes** $(b_1-a_1,\ b_2-a_2)$. El **módulo** de un
+vector $u=(x,y)$ (su longitud) se calcula con el teorema de Pitágoras:
+
+$$|u|=\sqrt{x^2+y^2}$$
+
+La **distancia** entre dos puntos $A$ y $B$ es el módulo del vector
+$\vec{AB}$:
+
+$$D(A,B)=\sqrt{(b_1-a_1)^2+(b_2-a_2)^2}$$
+:::
+
+### Ejemplo resuelto
+
+*Calcula las componentes del vector $\vec{AB}$ con $A(1,1)$ y $B(5,4)$, y la distancia entre $A$ y $B$.*
+
+$$\vec{AB}=(5-1,\ 4-1)=(4,3)$$
+
+$$D(A,B)=|\vec{AB}|=\sqrt{4^2+3^2}=\sqrt{16+9}=\sqrt{25}=5$$
+
+![El vector AB "va" de A a B: sus componentes son siempre destino menos origen.](figuras/vector-en-el-plano.svg){#fig-vector-plano fig-alt="Un plano cartesiano con cuadrícula muestra el punto A(1,1) y el punto B(5,4), con una flecha de A a B que representa el vector AB. Una línea de puntos azul horizontal, de longitud 4, y una línea de puntos teja vertical, de longitud 3, señalan las dos componentes del vector: (5−1, 4−1) = (4, 3)."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Calcular las componentes del vector restando el punto de origen menos el
+de destino, en vez de destino menos origen: $\vec{AB}=B-A$, no $A-B$
+(aunque el módulo del vector no cambie de signo al elevar al cuadrado,
+el sentido del vector sí es distinto).
+:::
+
+### Ejercicios
+
+1. ● Calcula las componentes del vector $\vec{AB}$ con $A(2,3)$ y $B(7,3)$.
+2. ● Calcula el módulo del vector $u=(6,8)$.
+3. ●● Calcula la distancia entre los puntos $P(-2,1)$ y $Q(3,13)$.
+4. ●●● Los puntos $O(0,0)$ y $A(6,8)$ son vértices opuestos de un cuadrado. Calcula la longitud de la diagonal y del lado del cuadrado.
+
+### Ejemplo a medias
+
+*Calcula las componentes del vector $\vec{AB}$ con $A(3,-1)$ y $B(-2,11)$, y su módulo.*
+
+$$\vec{AB}=(-2-3,\ 11-(-1))=(\underline{\phantom{-5}},\underline{\phantom{12}})$$
+
+$$|\vec{AB}|=\sqrt{(-5)^2+12^2}=\sqrt{25+144}=\sqrt{169}=13$$
+
+## 2. Ecuaciones de la recta
+
+::: {.callout-note title="Vocabulario"}
+Una recta que pasa por un punto $A(a_1,a_2)$ con **vector de dirección**
+$v=(v_1,v_2)$ tiene **ecuación paramétrica**:
+
+$$x=a_1+tv_1 \qquad y=a_2+tv_2$$
+
+Eliminando el parámetro $t$ se obtiene la **ecuación explícita**
+($y=mx+n$, con $m=v_2/v_1$) o, pasando todo a un miembro, la
+**ecuación implícita** ($ax+by+c=0$).
+:::
+
+### Ejemplo resuelto
+
+*Escribe la ecuación paramétrica, explícita e implícita de la recta que pasa por $A(2,1)$ con vector de dirección $v=(3,2)$.*
+
+Paramétrica:
+
+$$x=2+3t \qquad y=1+2t$$
+
+Explícita: la pendiente es $m=v_2/v_1=2/3$, y pasa por $A(2,1)$:
+
+$$y-1=\frac{2}{3}(x-2) \Rightarrow y=\frac{2}{3}x-\frac{1}{3}$$
+
+Implícita: multiplico por 3 y paso todo a un miembro:
+
+$$3y=2x-1 \Rightarrow 2x-3y-1=0$$
+
+### Ejercicios
+
+1. ● Escribe la ecuación paramétrica de la recta que pasa por $A(1,4)$ con vector de dirección $v=(2,-1)$.
+2. ● Escribe la ecuación paramétrica de la recta que pasa por los puntos $A(0,2)$ y $B(3,5)$ (usa como vector de dirección $\vec{AB}$).
+3. ●● Escribe la ecuación explícita e implícita de la recta que pasa por $A(-1,2)$ con vector de dirección $v=(1,3)$.
+4. ●●● Explica qué ventaja tiene la ecuación paramétrica de una recta frente a la ecuación explícita para obtener puntos concretos de la recta dando valores a $t$.
+
+## 3. Paralelismo y perpendicularidad
+
+::: {.callout-note title="Vocabulario"}
+Dos rectas de vectores de dirección $v=(v_1,v_2)$ y $w=(w_1,w_2)$ son
+**paralelas** si $v$ y $w$ son proporcionales ($v=k\cdot w$, el mismo $k$
+en ambas componentes), y son **perpendiculares** si
+$v_1w_1+v_2w_2=0$.
+:::
+
+### Ejemplo resuelto
+
+*¿Son paralelas las rectas de vectores de dirección $v=(2,4)$ y $w=(3,6)$? ¿Son perpendiculares las rectas de vectores de dirección $v=(2,4)$ y $u=(4,-2)$?*
+
+Para el paralelismo, compruebo si $v=k\cdot w$:
+
+$$2=3k \Rightarrow k=\frac{2}{3} \qquad 4=6k \Rightarrow k=\frac{2}{3}$$
+
+El mismo $k$ en ambas componentes: **son paralelas**.
+
+Para la perpendicularidad, calculo $v_1u_1+v_2u_2$:
+
+$$2\cdot4+4\cdot(-2)=8-8=0$$
+
+El resultado es $0$: **son perpendiculares**.
+
+### Ejercicios
+
+1. ● Comprueba si las rectas de vectores de dirección $v=(1,2)$ y $w=(2,4)$ son paralelas.
+2. ● Comprueba si las rectas de vectores de dirección $v=(3,1)$ y $w=(-1,3)$ son perpendiculares.
+3. ●● Dada la recta $r$ que pasa por $A(1,1)$ con vector de dirección $v=(2,3)$, escribe el vector de dirección de una recta $s$ perpendicular a $r$.
+4. ●●● Usa GeoGebra (u otra herramienta digital) para representar las rectas $r:y=2x+1$ y $s:y=2x-3$. Comprueba gráfica y algebraicamente que son paralelas.
+
+## Resumen visual
+
+**Vectores**: $\vec{AB}=(b_1-a_1,b_2-a_2)$; módulo $|u|=\sqrt{x^2+y^2}$; distancia entre dos puntos = módulo del vector que los une.
+
+**Ecuaciones de una recta**: paramétrica ($x=a_1+tv_1$, $y=a_2+tv_2$), explícita ($y=mx+n$), implícita ($ax+by+c=0$). Se eligen según lo que pida el problema.
+
+**Paralelismo y perpendicularidad**: rectas paralelas si sus vectores de dirección son proporcionales; perpendiculares si $v_1w_1+v_2w_2=0$.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El vector $\vec{AB}$ tiene componentes $B-A$: destino menos origen.
+2. El módulo de un vector (y la distancia entre dos puntos) se calcula con el teorema de Pitágoras.
+3. Una recta queda determinada por un punto y un vector de dirección: de ahí salen sus ecuaciones paramétrica, explícita e implícita.
+4. Dos rectas son paralelas si sus vectores de dirección son proporcionales.
+5. Dos rectas son perpendiculares si el producto $v_1w_1+v_2w_2$ de sus vectores de dirección vale $0$.
+:::
+
+## Autoevaluación
+
+1. Calcula las componentes del vector $\vec{AB}$ con $A(4,-1)$ y $B(-2,7)$.
+2. Calcula el módulo del vector $u=(5,12)$.
+3. Calcula la distancia entre los puntos $P(1,2)$ y $Q(4,6)$.
+4. Escribe la ecuación paramétrica de la recta que pasa por $A(3,-2)$ con vector de dirección $v=(1,4)$.
+5. Escribe la ecuación explícita de la recta que pasa por $A(0,1)$ con vector de dirección $v=(2,1)$.
+6. Escribe la ecuación implícita de la recta $y=-3x+2$.
+7. Comprueba si las rectas de vectores de dirección $v=(4,6)$ y $w=(6,9)$ son paralelas.
+8. Comprueba si las rectas de vectores de dirección $v=(1,5)$ y $w=(5,-1)$ son perpendiculares.
+9. **Encuentra el error.** Para comprobar si $v=(2,3)$ y $w=(4,5)$ son paralelos, un alumno calcula $2\cdot4=8$ y $3\cdot5=15$ y, como $8\neq15$, concluye que no son paralelos. La conclusión es correcta, pero el método no. ¿Cuál es la forma correcta de comprobarlo con las componentes?
+10. Explica con tus palabras qué significa que dos vectores sean «proporcionales» y por qué esa condición implica que las rectas que definen tienen la misma dirección.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\vec{AB}=(-2-4,\ 7-(-1))=(-6,8)$.
+
+2. $|u|=\sqrt{5^2+12^2}=\sqrt{25+144}=\sqrt{169}=13$.
+
+3. $D(P,Q)=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=\sqrt{25}=5$.
+
+4. $x=3+t$, $y=-2+4t$.
+
+5. $m=1/2$: $y=1+\dfrac{1}{2}x=0{,}5x+1$.
+
+6. $y=-3x+2 \Rightarrow 3x+y-2=0$.
+
+7. Compruebo $v=k\cdot w$: $4=6k \Rightarrow k=2/3$; $6=9k \Rightarrow k=2/3$. Mismo $k$: **son paralelas**.
+
+8. $v_1w_1+v_2w_2=1\cdot5+5\cdot(-1)=5-5=0$. **Son perpendiculares**.
+
+9. La forma correcta no es multiplicar las componentes cruzadas, sino comprobar si existe un mismo número $k$ tal que $v=k\cdot w$: $2=4k \Rightarrow k=0{,}5$; $3=5k \Rightarrow k=0{,}6$. Como los dos valores de $k$ no coinciden, los vectores no son proporcionales y, en efecto, las rectas no son paralelas; pero el alumno llegó a la conclusión correcta con un razonamiento que no es el que define el paralelismo.
+
+10. Dos vectores son proporcionales cuando uno se obtiene multiplicando el otro por un mismo número $k$ (el mismo para las dos componentes): $v=k\cdot w$. Multiplicar un vector por un número cambia su longitud (y, si $k$ es negativo, su sentido), pero no cambia la recta que contiene al vector, es decir, no cambia su dirección. Por eso, si los vectores de dirección de dos rectas son proporcionales, ambas rectas tienen la misma dirección y, por tanto, son paralelas (o coincidentes).
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Calcular vectores, módulos y distancias | | | |
+| Obtener las ecuaciones de una recta | | | |
+| Determinar paralelismo y perpendicularidad | | | |
+:::
+
+## Para ampliar
+
+- **Geometría analítica del plano — Proyecto Descartes (RED Descartes)** — Escenas interactivas con puntos, vectores y rectas manipulables. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clasificación: Geometría analítica** — Applets para representar vectores y rectas, y comprobar paralelismo y perpendicularidad. <https://www.geogebra.org/m/geometria-analitica>

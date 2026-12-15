@@ -1,0 +1,481 @@
+---
+title: "Procesos geológicos y riesgos naturales"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 9
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Procesos geológicos externos e internos: diferencias y relación con los
+  riesgos naturales. Medidas de prevención y mapas de riesgos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "5.1"
+    texto: "Identificar los posibles riesgos naturales potenciados por determinadas acciones humanas sobre una zona geográfica, teniendo en cuenta sus características litológicas, relieve, vegetación y factores socioeconómicos."
+    donde: "Apartado 5 (Qué agrava un riesgo: litología, relieve, vegetación y factores socioeconómicos) y apartado 6 (Mapas de riesgo y prevención): identificar, a partir de la descripción de una zona, qué factores potencian cada riesgo y qué medida de prevención corresponde."
+objetivos:
+  - "Diferenciar los procesos geológicos internos de los externos y relacionarlos con los riesgos que generan"
+  - "Explicar el riesgo sísmico y el riesgo volcánico y las medidas que existen para reducirlos"
+  - "Relacionar la litología, el relieve, la vegetación y los factores socioeconómicos de una zona con su nivel de riesgo"
+  - "Interpretar un mapa de riesgos para localizar las zonas más vulnerables"
+  - "Proponer medidas de prevención adecuadas ante un riesgo geológico concreto"
+fuentes:
+  - id: edad-ministerio
+    documento: "4esobiologia (4quincena4: tectónica de placas, terremotos, volcanes, pliegues y fallas)"
+    autoria: "Proyecto ED@D, Ministerio de Educación (edición CIDEAD)"
+    uso: "consulta del alcance y la secuencia habituales al explicar terremotos y volcanes como manifestación de la tectónica de placas. Contenido, casos y redacción de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Diferenciar los procesos geológicos internos de los externos y relacionarlos con los riesgos que generan"
+    actividades: "Apartado 1 (Peligro no es lo mismo que desastre), ejercicios de esa sección"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar el riesgo sísmico y el riesgo volcánico y las medidas que existen para reducirlos"
+    actividades: "Apartado 2 (El riesgo sísmico) y apartado 3 (El riesgo volcánico), ejercicios de esas secciones"
+    criterio: "5.1" # inferido, no citado en `donde`
+  - objetivo: "Relacionar la litología, el relieve, la vegetación y los factores socioeconómicos de una zona con su nivel de riesgo"
+    actividades: "Apartado 5 (Qué agrava un riesgo: litología, relieve, vegetación y factores socioeconómicos), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Interpretar un mapa de riesgos para localizar las zonas más vulnerables"
+    actividades: "Apartado 6 (Mapas de riesgo y prevención), ejercicios de esa sección"
+    criterio: "5.1"
+  - objetivo: "Proponer medidas de prevención adecuadas ante un riesgo geológico concreto"
+    actividades: "Apartado 6 (Mapas de riesgo y prevención), ejercicios de esa sección"
+    criterio: "5.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas comparativas de riesgos, un mapa de riesgo descrito paso a paso y el resumen visual final; \"Lo esencial en 5 líneas\" ofrece una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado con concepto nuevo, para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial parte de un terremoto real y cercano (Lorca, 2011) para plantear una pregunta incómoda —por qué un temblor moderado fue tan destructivo— que el tema entero responde."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | D · Geología |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Estructura y dinámica de la geosfera, tectónica de placas (tema 8); procesos externos e internos del relieve (3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Diferenciar** los procesos geológicos internos de los externos y su relación con los riesgos.
+2. **Explicar** el riesgo sísmico y el riesgo volcánico y cómo se reducen.
+3. **Relacionar** litología, relieve, vegetación y factores socioeconómicos con el nivel de riesgo.
+4. **Interpretar** un mapa de riesgos.
+5. **Proponer** medidas de prevención ante un riesgo concreto.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 8: ¿qué son los bordes de placa y qué tres tipos existen?
+2. Del tema 8: ¿en qué tipo de borde de placa se concentran más terremotos y volcanes?
+3. De 3º ESO: ¿qué diferencia hay entre un proceso geológico interno y uno externo?
+4. De 3º ESO: nombra dos riesgos geológicos externos.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Zonas donde dos placas litosféricas están en contacto: **divergentes** (se separan), **convergentes** (chocan) y **transformantes** (se deslizan una junto a otra).
+2. Los **bordes convergentes y transformantes**: al chocar o rozar dos placas se acumula tensión que se libera de golpe, y en los convergentes además puede fundirse roca y alimentar volcanes.
+3. El interno viene del calor del planeta y **construye** relieve (terremotos, volcanes, formación de cordilleras); el externo viene del Sol y la gravedad y lo **desgasta**.
+4. Dos cualesquiera: inundaciones, deslizamientos, desprendimientos, retroceso costero.
+
+Si fallas la 1 o la 2, repasa el tema 8 antes de seguir: todo este tema da por hecho que sabes situar los bordes de placa en un mapa.
+:::
+
+## Un terremoto moderado que no debería haber sido tan destructivo
+
+El 11 de mayo de 2011, un terremoto de magnitud moderada, en torno a 5,1,
+sacudió Lorca (Murcia). No fue, ni de lejos, el más fuerte registrado en
+España. Aun así, causó nueve muertos, cientos de heridos y daños en miles de
+viviendas.
+
+Terremotos bastante más fuertes ocurren cada año en el mundo sin dejar ni una
+víctima. ¿Por qué este, siendo moderado, resultó tan dañino?
+
+La respuesta no está solo en la magnitud del terremoto. Está en dónde ocurre,
+sobre qué terreno, y cómo se construye y se vive allí. Ese es el asunto de
+este tema.
+
+## 1. Peligro no es lo mismo que desastre
+
+Un **riesgo geológico** no depende solo de la fuerza de un fenómeno natural.
+Depende de tres cosas a la vez:
+
+- La **peligrosidad**: la probabilidad de que ocurra un fenómeno de cierta
+  intensidad en un lugar y un tiempo dados (un terremoto, una erupción, una
+  riada).
+- La **exposición**: cuánta población, viviendas o infraestructuras hay en la
+  zona que puede verse afectada.
+- La **vulnerabilidad**: lo mal o bien preparado que está eso expuesto para
+  resistir el fenómeno (tipo de construcción, planes de emergencia,
+  información de la población).
+
+$$\text{riesgo} = \text{peligrosidad} \times \text{exposición} \times \text{vulnerabilidad}$$
+
+Si cualquiera de los tres factores es cero, el riesgo es cero: un terremoto
+altísimo en un desierto deshabitado no es un desastre, porque la exposición
+es prácticamente nula.
+
+::: {.callout-note title="Vocabulario"}
+- **Riesgo geológico**: probabilidad de que un proceso geológico cause daños a personas o bienes.
+- **Peligrosidad**: probabilidad de que ocurra el fenómeno natural en sí.
+- **Exposición**: población y bienes que pueden verse afectados.
+- **Vulnerabilidad**: capacidad de resistir el daño (construcción, preparación, aviso).
+:::
+
+### Ejemplo resuelto
+
+*Dos pueblos están a la misma distancia de la misma falla activa. El pueblo A
+tiene edificios antiguos de adobe sin refuerzo y ningún plan de emergencia. El
+pueblo B tiene edificios con normativa antisísmica y simulacros anuales.
+¿Cuál sufrirá más daño si ocurre un terremoto de la misma magnitud en ambos?*
+
+La **peligrosidad** es la misma en los dos: misma falla, mismo terremoto
+esperado. Lo que cambia es la **vulnerabilidad**.
+
+- El pueblo A tiene construcciones frágiles y población sin preparar: alta
+  vulnerabilidad.
+- El pueblo B tiene construcciones reforzadas y población entrenada: baja
+  vulnerabilidad.
+
+Con la misma peligrosidad, **el pueblo A sufrirá más daño**. Esto es
+exactamente lo que ocurrió en Lorca: la magnitud fue moderada, pero los focos
+sísmicos fueron muy superficiales —apenas unos kilómetros— y buena parte del
+casco antiguo tenía construcciones vulnerables, lo que multiplicó el daño
+real.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que «más riesgo» significa siempre «terremoto o volcán más fuerte».
+
+Un fenómeno muy intenso en una zona deshabitada y bien preparada puede causar
+menos daño que uno moderado en una zona densamente poblada y con
+construcciones frágiles. El riesgo combina peligrosidad **y** exposición
+**y** vulnerabilidad, no solo la primera.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuáles son los tres factores que determinan el riesgo geológico?
+2. ● Define exposición y vulnerabilidad con tus propias palabras.
+3. ●● Un volcán activo está a punto de entrar en erupción cerca de una ciudad de un millón de habitantes. Si se evacúa a tiempo a toda la población, ¿qué factor del riesgo se ha reducido?
+4. ●●● Dos ciudades sufren un terremoto de la misma magnitud. Una tiene el doble de habitantes que la otra, pero ambas tienen la misma calidad de construcción. ¿En cuál esperarías más daños materiales totales? ¿Y más daños por habitante?
+
+### Ejemplo a medias
+
+*Un pueblo de montaña, con casas de piedra sin reforzar, se sitúa justo sobre
+una falla activa poco conocida hasta ahora. Se acaba de descubrir que esa
+falla puede generar terremotos de magnitud considerable.*
+
+Identifica cada factor:
+
+- La probabilidad de que la falla genere un terremoto fuerte es la
+  `________________`.
+- El número de personas y viviendas del pueblo es la `________________`.
+- Que las casas no estén reforzadas es lo que determina la
+  `________________`.
+
+Por tanto, aunque no se pueda reducir la peligrosidad (no se puede evitar que
+la falla se mueva), sí se puede bajar el riesgo actuando sobre
+`\underline{\phantom{la vulnerabilidad, reforzando las construcciones}}`.
+
+## 2. El riesgo sísmico
+
+### 2.1 Por qué tiembla la tierra
+
+Los terremotos se generan cuando la tensión acumulada entre dos bloques de
+roca, casi siempre en un borde de placa, se libera de golpe. El punto donde
+se origina la rotura se llama **foco** o **hipocentro**; el punto de la
+superficie justo encima es el **epicentro**.
+
+Dos datos del terremoto influyen en el daño que causa:
+
+- La **magnitud**: la energía liberada, un único valor por terremoto (escala
+  de Richter o escalas modernas de momento sísmico).
+- La **intensidad**: el efecto percibido en un lugar concreto (escala de
+  Mercalli), que varía según la distancia al epicentro, la profundidad del
+  foco y el terreno.
+
+Un mismo terremoto tiene **una** magnitud pero **varias** intensidades: no es
+lo mismo estar cerca del epicentro sobre roca firme que lejos, o cerca pero
+sobre terreno blando que amplifica la sacudida.
+
+### 2.2 Medidas de prevención sísmica
+
+Como no se puede impedir un terremoto, la prevención se centra en reducir la
+vulnerabilidad:
+
+| Medida | En qué consiste |
+|---|---|
+| **Normativa de construcción sismorresistente** | Edificios diseñados para flexionar y disipar energía en vez de romperse |
+| **Mapas de peligrosidad sísmica** | Delimitan zonas según la probabilidad e intensidad esperada, y condicionan dónde y cómo se construye |
+| **Planes de emergencia y simulacros** | Preparan a la población para reaccionar en los primeros segundos |
+| **Sistemas de alerta temprana** | Detectan las ondas más rápidas y avisan segundos antes de que lleguen las más destructivas |
+
+Ninguna de estas medidas reduce la peligrosidad. Todas reducen la
+vulnerabilidad, que es la parte del riesgo sobre la que sí se puede actuar.
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre foco y epicentro?
+2. ● ¿Qué mide la magnitud y qué mide la intensidad?
+3. ●● Explica por qué un mismo terremoto puede tener varias intensidades pero una sola magnitud.
+4. ●● Un edificio antiguo y uno construido con normativa sismorresistente reciben el mismo terremoto. ¿Cuál tiene más probabilidades de colapsar y por qué?
+5. ●●● Busca (o recuerda de lo aprendido) qué zonas de España tienen mayor peligrosidad sísmica y relaciónalo con su posición respecto al límite entre las placas africana y euroasiática.
+
+## 3. El riesgo volcánico
+
+### 3.1 Tipos de erupción
+
+No todos los volcanes se comportan igual. La diferencia principal está en la
+viscosidad del magma:
+
+| Tipo de erupción | Magma | Cómo se manifiesta |
+|---|---|---|
+| **Efusiva** | Fluido, pobre en gases | Coladas de lava que avanzan lentamente, poco explosivas |
+| **Explosiva** | Viscoso, rico en gases | Explosiones violentas, columnas de ceniza, piroclastos |
+
+Un ejemplo de erupción efusiva reciente y bien documentado en España es la de
+**Cumbre Vieja, en La Palma (2021)**: durante casi tres meses emitió coladas
+de lava que avanzaron por las laderas, obligaron a evacuar a miles de
+personas y destruyeron cientos de viviendas, sin que se registraran víctimas
+mortales directas gracias a la evacuación previa. Poco antes, en 2011, una
+erupción submarina frente a **El Hierro** obligó también a evacuar el pueblo
+de La Restinga como medida de precaución.
+
+### 3.2 Señales de alerta y prevención
+
+Un volcán activo casi nunca entra en erupción sin avisar. Antes suelen
+detectarse:
+
+- **Enjambres de pequeños terremotos**, por el ascenso del magma.
+- **Deformación del terreno**, porque el magma acumulado abomba la superficie.
+- **Cambios en las emisiones de gases** (aumento de CO₂ o SO₂).
+
+Vigilar estas señales con sismógrafos, GPS de precisión y sensores de gases
+permite decretar evacuaciones preventivas, como ocurrió en La Palma. Es la
+misma lógica que en el riesgo sísmico: no se puede evitar la erupción, pero
+sí reducir la exposición y la vulnerabilidad actuando a tiempo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si un volcán avisa con semanas de antelación y se evacúa a
+toda la población antes de la erupción, ¿qué factor del riesgo se reduce:
+la peligrosidad, la exposición o la vulnerabilidad? Razónalo.
+:::
+
+### Ejercicios
+
+1. ● Nombra dos señales de alerta que suelen preceder a una erupción volcánica.
+2. ● ¿Qué diferencia hay entre una erupción efusiva y una explosiva?
+3. ●● ¿Por qué el magma más viscoso produce erupciones más explosivas?
+4. ●●● En 2021 se evacuó a la población antes de que la lava alcanzara las zonas habitadas de La Palma. Explica, usando la fórmula del apartado 1, por qué esa evacuación reduce el riesgo aunque no impida la erupción.
+
+## 4. Riesgos geológicos externos
+
+No todo el riesgo geológico viene de terremotos y volcanes. Los procesos
+externos también generan riesgos, y en España causan más pérdidas económicas
+acumuladas que los internos:
+
+| Riesgo | Proceso que lo origina | Factor humano que lo agrava |
+|---|---|---|
+| **Inundaciones** | Lluvias intensas, desbordamiento de cauces | Urbanizar llanuras de inundación, sellar el suelo con asfalto |
+| **Deslizamientos** | Movimiento de una ladera empapada o inestable | Cortar el pie de una ladera para una carretera, deforestar |
+| **Desprendimientos** | Caída de bloques sueltos por meteorización | Taludes sin asegurar junto a vías o viviendas |
+| **Retroceso costero** | Erosión marina | Urbanizar hasta la orilla, retirar dunas o vegetación protectora |
+
+Fíjate en un patrón que se repite en toda la tabla: **el fenómeno natural
+lleva ocurriendo siempre; lo que cambia es cuánto lo agravamos.**
+
+### Ejercicios
+
+1. ● Nombra dos riesgos geológicos externos.
+2. ●● ¿Por qué construir en una llanura de inundación aumenta el riesgo aunque no aumente la lluvia?
+3. ●●● Elige uno de los cuatro riesgos de la tabla y describe una medida de prevención distinta a las ya citadas.
+
+## 5. Qué agrava un riesgo: litología, relieve, vegetación y factores socioeconómicos
+
+Este es el apartado que junta todo el tema: para valorar el riesgo real de
+una zona concreta hay que fijarse en cuatro características a la vez.
+
+| Característica | Cómo influye |
+|---|---|
+| **Litología** | Una roca porosa o fracturada se satura de agua y facilita deslizamientos; una arcilla se vuelve inestable al empaparse; un terreno blando amplifica las sacudidas sísmicas |
+| **Relieve** | Las pendientes fuertes facilitan deslizamientos y desprendimientos; los valles estrechos concentran el agua en las riadas |
+| **Vegetación** | Las raíces sujetan el suelo y frenan la escorrentía; un terreno deforestado o quemado pierde esa protección |
+| **Factores socioeconómicos** | El nivel de renta condiciona la calidad de la construcción, el acceso a seguros, la capacidad de reconstruir y de acatar la normativa |
+
+Estas cuatro características no actúan solas. Se combinan.
+
+### Ejemplo resuelto
+
+*Un barrio se construye en la ladera de un valle estrecho, sobre un terreno
+de arcillas, recién deforestado por un incendio, y con viviendas
+autoconstruidas sin licencia por familias con pocos recursos. Valora su nivel
+de riesgo ante lluvias intensas.*
+
+Se repasan las cuatro características, una a una:
+
+- **Litología**: arcillas, que se saturan de agua con facilidad y pierden
+  resistencia. Agrava el riesgo.
+- **Relieve**: ladera de valle estrecho, que concentra el agua de
+  escorrentía. Agrava el riesgo.
+- **Vegetación**: recién quemada, sin raíces que sujeten el suelo. Agrava el
+  riesgo.
+- **Factores socioeconómicos**: construcción sin licencia (probablemente sin
+  normativa técnica) y recursos limitados para prevenir o reconstruir. Agrava
+  el riesgo.
+
+Las cuatro características apuntan en la misma dirección: es una zona de
+**riesgo muy alto** ante deslizamientos e inundaciones repentinas, no por un
+solo factor, sino porque los cuatro se suman.
+
+### Ejercicios
+
+1. ● Nombra las cuatro características que hay que valorar para estimar el riesgo de una zona.
+2. ●● Explica por qué un terreno recién deforestado por un incendio es más vulnerable a las riadas.
+3. ●● ¿Por qué los factores socioeconómicos forman parte del riesgo geológico y no solo la geología del lugar?
+4. ●●● Compara dos laderas con la misma pendiente y la misma roca: una cubierta de bosque y otra recién talada. ¿Cuál tiene más riesgo de deslizamiento y por qué?
+
+### Ejemplo a medias
+
+*Una urbanización se construye sobre roca caliza muy fracturada, en terreno
+llano, con abundante vegetación de raíz profunda, y con viviendas que
+cumplen toda la normativa vigente y una comunidad con recursos para mantener
+el terreno.*
+
+Valora cada característica:
+
+- La roca muy fracturada favorece la infiltración y puede facilitar
+  hundimientos: la litología `________________` el riesgo.
+- El terreno llano, sin pendiente, `________________` el riesgo de
+  deslizamiento.
+- La vegetación de raíz profunda `________________` el terreno frente a la
+  erosión.
+- Las viviendas con normativa y recursos para el mantenimiento suponen una
+  `\underline{\phantom{vulnerabilidad baja}}`.
+
+En conjunto, aunque la litología sea desfavorable, ¿dirías que el riesgo
+global de esta urbanización es alto o bajo? Justifica tu respuesta con lo
+visto en el ejemplo resuelto.
+
+## 6. Mapas de riesgo y prevención
+
+### 6.1 Qué es un mapa de riesgos
+
+Un **mapa de riesgos** representa sobre un plano el nivel de riesgo de cada
+zona, normalmente con una escala de colores (de verde, riesgo bajo, a rojo,
+riesgo alto). Se elabora cruzando varias capas de información: peligrosidad
+del fenómeno, litología, relieve, usos del suelo y densidad de población.
+
+Estos mapas son la herramienta clave de la **ordenación del territorio**: la
+normativa urbanística se apoya en ellos para decidir dónde se puede construir
+y con qué condiciones, o dónde queda prohibido edificar.
+
+### 6.2 De la información al mapa a la decisión
+
+Leer un mapa de riesgos no es solo identificar el color de una zona: es
+entender qué se puede hacer con esa información.
+
+| Nivel de riesgo | Qué suele indicar el mapa | Medida habitual |
+|---|---|---|
+| Alto | Cauces, laderas inestables, fallas activas cercanas | Prohibición de construir, expropiación de lo ya construido en casos graves |
+| Medio | Zonas próximas a las anteriores, terreno desfavorable | Construcción condicionada a normativa reforzada |
+| Bajo | Terreno estable, alejado de cauces y laderas | Construcción sin restricciones específicas |
+
+::: {.callout-tip title="Recuerda"}
+Un mapa de riesgos no elimina el riesgo: solo permite decidir con
+información. El desastre casi siempre aparece cuando se decide ignorarlo.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué información se cruza para elaborar un mapa de riesgos?
+2. ● ¿Para qué sirve un mapa de riesgos en la ordenación del territorio?
+3. ●● Un ayuntamiento recibe un mapa que marca en rojo una zona donde ya hay un barrio construido hace décadas. ¿Qué dilema plantea esta situación?
+4. ●●● Diseña, en un párrafo, tres medidas de prevención distintas (una técnica, una normativa y una educativa) para una zona con riesgo alto de inundación.
+
+## Resumen visual
+
+**El riesgo, en una fórmula**
+
+$$\text{riesgo} = \text{peligrosidad} \times \text{exposición} \times \text{vulnerabilidad}$$
+
+No se puede reducir la peligrosidad. Sí la exposición (evacuación) y la
+vulnerabilidad (construcción, planes, información).
+
+**Riesgos internos y externos**
+
+| | Riesgo sísmico | Riesgo volcánico | Riesgos externos |
+|---|---|---|---|
+| Origen | Bordes de placa | Bordes de placa, puntos calientes | Sol y gravedad |
+| Se puede predecir | Con dificultad, sin fecha exacta | Con señales de alerta previas | Con datos meteorológicos y del terreno |
+| Prevención | Construcción sismorresistente, simulacros | Vigilancia y evacuación preventiva | Ordenación del territorio, no urbanizar cauces ni laderas |
+
+**Qué agrava el riesgo de una zona**
+
+Litología desfavorable + relieve escarpado + vegetación escasa + población
+vulnerable = riesgo muy alto. Basta con que uno de los cuatro cambie para que
+el riesgo cambie.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El riesgo geológico combina peligrosidad, exposición y vulnerabilidad; no depende solo de la fuerza del fenómeno.
+2. La peligrosidad casi no se puede reducir; la exposición y la vulnerabilidad, sí.
+3. En terremotos y volcanes, la vigilancia y la construcción adecuada son las herramientas de prevención.
+4. Litología, relieve, vegetación y factores socioeconómicos, juntos, determinan cuánto se agrava un riesgo en una zona concreta.
+5. Los mapas de riesgo cruzan toda esa información para decidir dónde y cómo se puede construir con seguridad.
+:::
+
+## Autoevaluación
+
+1. Explica la diferencia entre peligrosidad, exposición y vulnerabilidad.
+2. **Verdadero o falso, justificando:** «El riesgo geológico depende solo de la magnitud del fenómeno natural».
+3. Explica la diferencia entre magnitud e intensidad de un terremoto.
+4. Nombra dos medidas de prevención frente al riesgo sísmico.
+5. Describe qué señales suelen anticipar una erupción volcánica y para qué sirven.
+6. **Encuentra el error.** Un compañero escribe: «Como no se puede evitar un terremoto, no tiene sentido invertir en prevención». ¿Dónde falla su razonamiento?
+7. Explica cómo influyen la litología y el relieve en el riesgo de deslizamiento de una ladera.
+8. ¿Por qué los factores socioeconómicos forman parte del análisis del riesgo geológico?
+9. Explica para qué sirve un mapa de riesgos y qué información se necesita para elaborarlo.
+10. Un ayuntamiento decide no construir en una llanura de inundación aunque el terreno sea barato. Explica, con la fórmula del riesgo, por qué es una decisión razonable.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La **peligrosidad** es la probabilidad de que ocurra el fenómeno natural. La **exposición** es la población y los bienes que pueden verse afectados. La **vulnerabilidad** es la capacidad de resistir el daño (construcción, preparación, aviso).
+
+2. **Falso.** El riesgo depende de la peligrosidad, pero también de la exposición y la vulnerabilidad. Un fenómeno muy intenso en una zona deshabitada y bien preparada puede causar menos daño que uno moderado en una zona poblada y vulnerable.
+
+3. La **magnitud** mide la energía liberada por el terremoto y es un único valor. La **intensidad** mide el efecto percibido en un lugar concreto y puede variar según la distancia al epicentro, la profundidad del foco y el tipo de terreno.
+
+4. Dos cualesquiera: normativa de construcción sismorresistente, mapas de peligrosidad sísmica, planes de emergencia y simulacros, sistemas de alerta temprana.
+
+5. Enjambres de pequeños terremotos por el ascenso del magma, deformación del terreno por la presión del magma acumulado, y cambios en las emisiones de gases. Sirven para vigilar el volcán y decretar evacuaciones preventivas antes de la erupción.
+
+6. Falla en confundir peligrosidad con riesgo. Es cierto que no se puede evitar el terremoto (la peligrosidad), pero sí se puede reducir muchísimo el daño actuando sobre la vulnerabilidad: construcción adecuada, planes de emergencia, alerta temprana. La prevención no evita el fenómeno, evita el desastre.
+
+7. Una litología desfavorable (rocas fracturadas, arcillas que se saturan de agua) facilita que el terreno pierda cohesión, y un relieve con pendiente fuerte facilita que ese material se deslice ladera abajo por gravedad. Juntos multiplican la probabilidad de un deslizamiento.
+
+8. Porque determinan la vulnerabilidad: el nivel de renta condiciona la calidad de la construcción, el acceso a información y seguros, y la capacidad de reconstruir tras un desastre. Dos zonas con la misma peligrosidad pueden tener riesgos muy distintos según sus factores socioeconómicos.
+
+9. Un mapa de riesgos sirve para decidir dónde y cómo se puede construir con seguridad, apoyando la ordenación del territorio. Se elabora cruzando peligrosidad del fenómeno, litología, relieve, usos del suelo y densidad de población.
+
+10. Aunque el terreno sea barato (lo que reduciría costes), construir en una llanura de inundación aumenta mucho la exposición: viviendas y personas quedan directamente en la trayectoria de futuras riadas. Como el riesgo es el producto de peligrosidad, exposición y vulnerabilidad, evitar esa exposición reduce el riesgo total aunque la peligrosidad de que llueva mucho siga siendo la misma.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Diferenciar procesos internos y externos y su riesgo | | | |
+| Explicar el riesgo sísmico y el volcánico | | | |
+| Relacionar litología, relieve, vegetación y factores socioeconómicos con el riesgo | | | |
+| Interpretar un mapa de riesgos | | | |
+| Proponer medidas de prevención | | | |
+:::
+
+## Para ampliar
+
+- **Instituto Geográfico Nacional (IGN) — Área de Vigilancia Sísmica y Volcánica** — Mapas de peligrosidad sísmica de España, información de terremotos recientes y de los volcanes vigilados en Canarias. <https://www.ign.es/>
+- **Protección Civil (Ministerio del Interior)** — Explicación pública de los planes de emergencia frente a riesgos naturales y recomendaciones de autoprotección. <https://www.proteccioncivil.es/>

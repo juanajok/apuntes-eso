@@ -1,0 +1,113 @@
+---
+title: "Solucionario — Herencia del sexo, codominancia y alelismo múltiple"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/06-herencia-sexo-codominancia-alelismo-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Cómo se hereda el sexo
+
+1. Tiene **2 cromosomas sexuales** (una pareja, XX o XY) y **44 autosomas** (22 parejas).
+
+2. El **espermatozoide**: el óvulo siempre aporta un cromosoma X, mientras que el espermatozoide puede aportar X o Y, y es esa diferencia la que decide el sexo del hijo.
+
+3. Cada embarazo es un suceso independiente: los gametos que forma el padre en el cuarto embarazo no «recuerdan» los tres anteriores. La probabilidad de que el cuarto hijo sea niña sigue siendo del 50 %, exactamente igual que en cualquier otro embarazo. Pensar lo contrario es la falacia del jugador.
+
+4. La madre aporta siempre X; el padre aporta X o Y con la misma probabilidad:
+
+   | | **X** (madre) |
+   |---|---|
+   | **X** (padre) | XX → niña |
+   | **Y** (padre) | XY → niño |
+
+   En una población grande se espera una proporción del **50 % de niños y 50 % de niñas**.
+
+5. En las mariposas, la hembra (ZW) es quien porta los dos cromosomas sexuales distintos, así que sus óvulos pueden llevar Z o W; el macho (ZZ) siempre aporta Z, sin excepción. Por tanto, en esta especie es el **óvulo (la madre)** quien determina el sexo de la cría, justo al revés que en la especie humana, donde la diferencia la marca el espermatozoide del padre.
+
+6. En las gallinas, con el mismo sistema ZW, ocurre el mismo razonamiento que en las mariposas: la hembra (ZW) forma óvulos con Z o con W, y el macho (ZZ) siempre aporta Z. Así, es la gallina (la madre) quien determina el sexo del pollito, mientras que en la especie humana esa función la cumple el padre a través del espermatozoide.
+
+## Soluciones — 2. Genes que viajan en el cromosoma X
+
+7. Porque el macho es **hemicigoto** para los genes del cromosoma X: solo lleva una copia (su otro cromosoma sexual es el Y, que no lleva ese gen). Cualquier alelo que porte en su único X, dominante o recesivo, se manifiesta siempre, ya que no existe un segundo X que pueda ocultarlo.
+
+8. Los cinco genotipos posibles son: **X^E^X^E^** (hembra, élitros intensos), **X^E^X^e^** (hembra, élitros intensos, portadora), **X^e^X^e^** (hembra, élitros pálidos), **X^E^Y** (macho, élitros intensos) y **X^e^Y** (macho, élitros pálidos).
+
+9. La madre tiene élitros intensos, pero su padre (el abuelo del ejercicio) tenía élitros pálidos, así que ella tuvo que recibir de él un cromosoma X^e^. Como su fenotipo es intenso, también debe llevar un X^E^ (heredado de su madre): su genotipo es **X^E^X^e^** (heterocigota portadora). Cruzando esta madre con un macho de élitros pálidos (X^e^Y):
+
+   | | **X^E^** (madre) | **X^e^** (madre) |
+   |---|---|---|
+   | **X^e^** (padre) | X^E^X^e^ (hembra intensa, portadora) | X^e^X^e^ (hembra pálida) |
+   | **Y** (padre) | X^E^Y (macho intenso) | X^e^Y (macho pálido) |
+
+   Se espera, en igual proporción: hembras intensas portadoras, hembras pálidas, machos intensos y machos pálidos (1:1:1:1).
+
+10. El macho sin aleta dorsal es hemicigoto recesivo (X^a^Y) y solo puede aportar su cromosoma X^a^ a las hijas (a los hijos les pasa el Y). La madre, homocigota normal (X^A^X^A^), aporta siempre un X^A^. Por tanto, **ninguna hija carecerá de aleta dorsal** (todas serán X^A^X^a^, de fenotipo normal), pero **todas las hijas serán portadoras**. Los hijos varones reciben el X^A^ de la madre y el Y del padre, así que ninguno será portador ni estará afectado.
+
+11. Para que el macho tenga élitros pálidos (X^e^Y) sin que ninguno de sus padres los tuviera, su madre —de élitros intensos— tuvo que ser heterocigota portadora (X^E^X^e^), aportándole el cromosoma X^e^. Esa madre, a su vez, solo pudo recibir el alelo e de uno de sus propios progenitores (los abuelos del escarabajo en cuestión): o bien su padre (el abuelo materno) tenía los élitros pálidos, o bien su madre (la abuela materna) era también portadora. Lo más directo es que el **abuelo materno tuviera élitros pálidos**, transmitiendo el alelo oculto a su hija sin que esta lo manifestara.
+
+12. La afirmación es incorrecta. Como el macho es hemicigoto, le basta con un solo alelo recesivo (su única copia del X) para manifestar el carácter, mientras que la hembra necesita los dos alelos recesivos, uno en cada uno de sus dos cromosomas X. Por eso los caracteres recesivos ligados al X son, en general, **más frecuentes en machos que en hembras**, no igual de frecuentes en ambos sexos.
+
+## Soluciones — 3. Cuando ningún alelo manda del todo
+
+13. En la **dominancia incompleta**, el heterocigoto muestra un fenotipo intermedio, mezclado, entre los dos homocigotos. En la **codominancia**, el heterocigoto muestra los dos fenotipos a la vez, plenamente y sin mezclarse.
+
+14. Una flor RB tendrá color **rosa**, intermedio entre el rojo y el blanco.
+
+15. Cruce RR × RB: el progenitor RR solo forma gametos R; el progenitor RB forma gametos R o B en igual proporción.
+
+    | | **R** | **B** |
+    |---|---|---|
+    | **R** | RR | RB |
+
+    Proporción esperada: **1 roja (RR) : 1 rosa (RB)**, sin ninguna flor blanca, porque no hay ningún gameto B por parte del progenitor RR.
+
+16. Respuesta abierta. Ejemplo orientativo: en una especie inventada de mariposa, el color de las alas puede ser azul o amarillo por codominancia, de modo que el heterocigoto presenta manchas azules y amarillas bien diferenciadas en la misma ala, sin mezclarse en un tono verdoso; encaja en la codominancia porque ambos colores se manifiestan plenamente a la vez, en zonas distintas del ala, en vez de fundirse en un color intermedio.
+
+17. Cruce entre dos cabras jaspeadas (heterocigotas, genotipo NB si N es el alelo negro y B el blanco, codominantes): NB × NB da 1 NN (negra) : 2 NB (jaspeada) : 1 BB (blanca), es decir, **25 % negras, 50 % jaspeadas y 25 % blancas**. Si el carácter fuera de dominancia incompleta en vez de codominancia, la proporción numérica sería la misma (1:2:1), pero el grupo intermedio no mostraría manchas negras y blancas diferenciadas, sino un **color gris uniforme**, mezcla de ambos.
+
+18. Cruce NN (negra) × BB (blanca): toda la F1 es NB, es decir, el 100 % jaspeada, tal y como describe el enunciado. Cruzando la F1 entre sí (NB × NB): 1 NN : 2 NB : 1 BB, es decir, **25 % negras, 50 % jaspeadas y 25 % blancas** en la F2. Si el carácter fuera de dominancia incompleta, la F1 (NB) no sería jaspeada sino de un color intermedio uniforme (por ejemplo, gris), y en la F2 aparecería esa misma proporción numérica (25 % negras, 50 % grises, 25 % blancas), pero sin que el grupo intermedio mostrara nunca manchas diferenciadas de ambos colores.
+
+## Soluciones — 4. Más de dos alelos: los grupos sanguíneos
+
+19. El grupo 0 corresponde al genotipo **ii**, el único caso en el que no hay ningún alelo I^A^ ni I^B^ presente; no existe otra combinación que dé ese fenotipo. Los grupos A y B, en cambio, aparecen tanto en homocigosis (I^A^I^A^ o I^B^I^B^) como combinados con el alelo recesivo i (I^A^i o I^B^i), porque el alelo dominante correspondiente enmascara la presencia del alelo i; por eso cada uno admite dos genotipos distintos.
+
+20. Que un gen tenga alelismo múltiple significa que existen **más de dos versiones** de ese gen circulando en la población (en el sistema AB0, tres: I^A^, I^B^ e i), aunque cada individuo concreto solo pueda llevar dos de esas versiones a la vez, una heredada de cada progenitor.
+
+21. La madre de grupo A puede ser I^A^I^A^ o I^A^i, y el padre de grupo 0 es siempre **ii**. Si la madre es I^A^I^A^, todos los hijos serán I^A^i (grupo A). Si la madre es I^A^i, los hijos podrán ser I^A^i (grupo A) o ii (grupo 0), a partes iguales. Por tanto, los grupos **posibles** en la descendencia son A y 0; los grupos **imposibles** son B y AB, porque ninguno de los dos progenitores lleva ningún alelo I^B^ que transmitir.
+
+22. La madre, de grupo AB, tiene genotipo I^A^I^B^ y solo puede aportar un alelo I^A^ o un alelo I^B^ a sus hijos: **nunca puede aportar un alelo i**, porque no lo tiene. Un bebé de grupo 0 necesita genotipo ii, con un alelo i procedente de cada progenitor. Como la madre no puede aportar ese alelo bajo ninguna circunstancia, un hijo de grupo 0 de una madre AB es **genéticamente imposible**, y este caso debería hacer sospechar un error (una confusión de muestras o de historiales, por ejemplo), no una rareza genética.
+
+23. Un hijo de grupo AB necesita recibir un alelo I^A^ y un alelo I^B^, uno de cada progenitor. La madre, de grupo B, puede aportar un alelo I^B^ (o i, pero no le serviría para un hijo AB); el alelo I^A^ que falta tiene que venir obligatoriamente del padre. El candidato de grupo 0 (genotipo ii) no lleva ningún alelo I^A^ y **no puede ser el padre**. El candidato de grupo A sí puede llevar un alelo I^A^ (genotipo I^A^I^A^ o I^A^i) y es, por tanto, **compatible como padre biológico** del niño de grupo AB.
+
+24. La pareja del bebé X (grupos AB y 0) puede tener hijos de grupo A o de grupo B (el progenitor AB aporta I^A^ o I^B^; el progenitor 0 aporta siempre i), pero nunca de grupo AB ni de grupo 0. La pareja del bebé Y (ambos de grupo A) solo puede aportar alelos I^A^ o, como mucho, i si alguno de los dos es heterocigoto I^A^i; en ningún caso puede aparecer un alelo I^B^ en su descendencia, así que sus hijos solo pueden ser de grupo A o, si ambos son heterocigotos, de grupo 0, pero **nunca de grupo B**. Por tanto, si uno de los bebés es de grupo B, pertenece **con seguridad a la familia del bebé X** (la pareja AB y 0), ya que es la única de las dos parejas capaz de tener descendencia de ese grupo.
+
+## Soluciones — 5. Leer un árbol genealógico
+
+25. Las líneas verticales indican la **filiación**: conectan a una pareja (representada por la línea horizontal que las une) con cada uno de sus hijos, situados en la generación inmediatamente inferior.
+
+26. Ambos padres deben ser **heterocigotos Tt**, aunque los dos muestren el fenotipo catador (dominante), porque cada uno tiene que haber aportado un alelo t oculto para que el hijo, de fenotipo recesivo (tt), haya podido recibir uno de cada progenitor.
+
+27. La hija no catadora tiene fenotipo recesivo, así que su genotipo es seguro: **tt**. Sus padres, catadores mas portadores del alelo oculto, son ambos **Tt**. Esa hija (tt) tiene un hijo con un hombre no catador; como el hombre no catador tiene fenotipo recesivo, su genotipo también es seguro: **tt**. Al ser ambos progenitores tt, todos sus posibles hijos serán obligatoriamente tt (no catadores), lo que coincide exactamente con el hijo del enunciado, de genotipo **tt**.
+
+28. Sería genéticamente **imposible** con los datos dados, y debería hacer sospechar un error en la información (por ejemplo, un fallo al registrar el fenotipo o una confusión de paternidad). Si la madre es tt y el padre también es tt, todos sus gametos llevan un alelo t: la única descendencia posible es tt (no catadora). Un hijo catador (con al menos un alelo T) no puede proceder de dos progenitores tt bajo ningún reparto normal de alelos.
+
+29. Como la madre es tt, aporta siempre un alelo t a cada hijo. Para que ambos nietos sean catadores (fenotipo dominante, con al menos un alelo T), cada uno tuvo que recibir un alelo T del padre. Esto permite deducir con certeza que el **padre lleva al menos un alelo T** (no puede ser tt). Lo que **no** se puede deducir con total certeza es si el padre es TT o Tt: si fuera TT, transmitiría T siempre y los dos hijos catadores estarían garantizados; si fuera Tt, transmitiría T solo la mitad de las veces, y obtener dos hijos catadores seguidos por puro azar tendría una probabilidad de 1/4 (1/2 × 1/2), posible pero menos probable. Con solo estos dos datos no se puede descartar por completo que el padre sea Tt; haría falta observar más descendencia (por ejemplo, un hijo no catador) para poder afirmarlo con seguridad.
+
+30. Respuesta abierta. Ejemplo de estructura válida: generación I, un hombre portador no afectado (Aa) y una mujer portadora no afectada (Aa) tienen, en la generación II, un hijo afectado (aa) y una hija no afectada pero portadora (Aa, deducible porque en la generación III uno de sus hijos resulta afectado). Esa hija (Aa) tiene descendencia con un hombre no afectado de genotipo desconocido; si aparece un nieto afectado (aa) en la generación III, ese hombre tuvo que aportar también un alelo a, así que su genotipo debe ser igualmente **Aa**, aunque él mismo no muestre el carácter.
+
+## Reto final
+
+31. En el sistema AB0 (autosómico), tanto hombres como mujeres tienen dos cromosomas homólogos y, por tanto, pueden llevar cualquier combinación de dos de los tres alelos, incluidas las combinaciones codominantes (como el grupo AB). Si el gen estuviera en un cromosoma sexual como el X, las hembras (XX) seguirían pudiendo mostrar combinaciones codominantes de dos alelos distintos, pero los **machos**, al ser hemicigotos (con un solo cromosoma X), solo podrían llevar **un único alelo** de los tres. Esto significa que ningún macho podría mostrar nunca un fenotipo «combinado» de dos alelos a la vez: los machos mostrarían siempre un color puro, correspondiente al único alelo de su X, mientras que solo las hembras podrían presentar los fenotipos mezcla propios de la codominancia entre dos alelos.
+
+32. Para que en una misma camada aparezcan las tres posibilidades (negro, blanco y jaspeado), los dos progenitores deben ser, ambos, heterocigotos para los dos alelos codominantes: es decir, ambos de fenotipo **jaspeado** (genotipo NB, siendo N el alelo negro y B el alelo blanco). El cuadro de Punnett del cruce NB × NB es:
+
+    | | **N** | **B** |
+    |---|---|---|
+    | **N** | NN (negro) | NB (jaspeado) |
+    | **B** | NB (jaspeado) | BB (blanco) |
+
+    Esto da una proporción esperada de 1 negro : 2 jaspeados : 1 blanco, compatible con que en una misma camada de pocos gatitos aparezcan ejemplares de los tres tipos, tal como describe el enunciado.

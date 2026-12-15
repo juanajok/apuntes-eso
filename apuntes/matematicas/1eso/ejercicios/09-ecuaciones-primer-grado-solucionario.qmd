@@ -1,0 +1,103 @@
+---
+title: "Solucionario — Ecuaciones de primer grado"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/09-ecuaciones-primer-grado-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ecuación, incógnita y solución
+
+1. Incógnita: $x$. Primer miembro: $4x - 3$. Segundo miembro: $13$.
+
+2. $3 \cdot 4 - 2 = 10 \neq 11$. **No** es solución.
+
+3. Con $x = -3$: el primer miembro da $2 \cdot (-3) + 5 = -1$ y el segundo
+   da $-3 - 2 = -5$. No coinciden, así que **no** es solución.
+
+4. $2x + 2x = 4x$ es una **identidad**: se cumple sea cual sea el valor de
+   $x$, porque los dos miembros son la misma expresión reducida. $x+6=10$
+   es una **ecuación** con solución $x=4$. $7x=21$ es otra **ecuación**,
+   con solución $x=3$.
+
+## Soluciones — 2. La balanza: qué se puede hacer sin romper la igualdad
+
+5. $x = 20 - 9 = 11$.
+
+6. $x = 11 + 6 = 17$.
+
+7. $x = 36 : 4 = 9$.
+
+8. $x = 7 \cdot 5 = 35$.
+
+9. Sí es posible, pero solo si se divide **todo** el miembro entre 3, 9
+   incluido: $\dfrac{3x+9}{3} = \dfrac{21}{3} \Rightarrow x+3=7
+   \Rightarrow x=4$, el mismo resultado que restando 9 primero. Lo que no
+   vale es dividir solo la parte con $x$ y el número de la derecha, dejando
+   el 9 tal cual: eso daría $x+9=7 \Rightarrow x=-2$, y comprobando en la
+   ecuación original, $3 \cdot (-2) + 9 = 3 \neq 21$, así que ese atajo mal
+   aplicado no funciona.
+
+## Soluciones — 3. Resolver paso a paso
+
+10. $5x = 28 - 3 = 25 \Rightarrow x = 5$.
+
+11. $6x - 3x = 13 + 2 \Rightarrow 3x = 15 \Rightarrow x = 5$.
+
+12. $4x - 4 = 16 \Rightarrow 4x = 20 \Rightarrow x = 5$.
+
+13. $\dfrac{x}{4} = 9 - 5 = 4 \Rightarrow x = 16$.
+
+14. $3x + 6 - 5 = 2x - 2 \Rightarrow 3x + 1 = 2x - 2 \Rightarrow x = -3$.
+
+## Soluciones — 4. Comprobar no es opcional
+
+15. $3 \cdot 6 - 4 = 14$. **Sí** es solución.
+
+16. Con $x = -2$: $5 \cdot (-2) + 1 = -9$ y $2 \cdot (-2) - 5 = -9$.
+    Coinciden, así que **sí** es solución.
+
+17. $8x - 5x = 16 + 5 \Rightarrow 3x = 21 \Rightarrow x = 7$. Comprobación:
+    $8 \cdot 7 - 5 = 51$ y $5 \cdot 7 + 16 = 51$ ✓.
+
+18. Al transponer queda $5 = -1$, que es falso siempre. La ecuación **no
+    tiene solución**: ningún valor de $x$ puede cumplirla, porque los
+    términos con $x$ se cancelan y lo que queda es una igualdad imposible
+    entre números.
+
+## Soluciones — 5. Problemas con ecuaciones
+
+19. $4x + 5 = 33 \Rightarrow 4x = 28 \Rightarrow x = 7$.
+
+20. Llamando $x$ al precio de la goma, el lápiz cuesta $x+1$:
+    $x + (x+1) = 5 \Rightarrow 2x = 4 \Rightarrow x = 2$. La goma cuesta
+    **2 €** y el lápiz, **3 €**.
+
+21. Llamando $x$ a las canicas del amigo, yo tengo $2x$:
+    $x + 2x = 45 \Rightarrow 3x = 45 \Rightarrow x = 15$. Mi amigo tiene
+    **15 canicas** y yo, **30**.
+
+22. Llamando $x$ a la base, cada lado igual mide $x+3$:
+    $2(x+3) + x = 30 \Rightarrow 3x + 6 = 30 \Rightarrow x = 8$. La base
+    mide **8 cm** y cada lado igual, **11 cm**. Comprobación:
+    $8 + 11 + 11 = 30$ ✓.
+
+23. $x + \dfrac{x}{3} = 24$. Multiplicando todo por 3: $3x + x = 72
+    \Rightarrow 4x = 72 \Rightarrow x = 18$.
+
+## Reto final
+
+24. Sustituyendo $x=5$: $6 \cdot 5 - 7 = 23$ y $4 \cdot 5 + 3 = 23$. Los dos
+    miembros coinciden, así que $x=5$ **ya es solución** de la ecuación, sin
+    necesidad de resolverla de nuevo.
+
+25. Llamando $x$ a mi edad, mi hermano tiene $2x - 3$ años:
+    $x + (2x - 3) = 33 \Rightarrow 3x - 3 = 33 \Rightarrow 3x = 36
+    \Rightarrow x = 12$. Yo tengo **12 años** y mi hermano, $2 \cdot 12 - 3
+    = 21$ **años**. Comprobación: $12 + 21 = 33$ ✓.
+
+26. $\dfrac{x}{3} = 10 - 4 = 6 \Rightarrow x = 18$. Comprobación en la
+    ecuación original: $\dfrac{18}{3} + 4 = 6 + 4 = 10$ ✓.

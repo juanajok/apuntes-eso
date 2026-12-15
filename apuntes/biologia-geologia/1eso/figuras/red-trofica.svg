@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Una red trófica sencilla</title>
+  <desc id="desc">Seis organismos unidos por flechas. La hierba, que es el productor, alimenta al conejo y al saltamontes, ambos consumidores primarios. El saltamontes alimenta a la rana, consumidor secundario. El conejo y la rana alimentan al zorro, y el zorro y el conejo al águila, que es el consumidor terciario. Todas las flechas apuntan del organismo que es comido al que se lo come, porque indican en qué sentido se transmite la energía. Abajo, una caja con los descomponedores —hongos y bacterias— recibe los restos de toda la red mediante una flecha discontinua y devuelve minerales a la hierba mediante otra, cerrando el ciclo de la materia.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="tr" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <text x="360" y="26" class="tt" text-anchor="middle">La flecha va del que es comido al que come</text>
+  <text x="360" y="44" class="pq" text-anchor="middle">porque señala hacia dónde va la energía</text>
+  <rect x="54" y="278" width="112" height="44" rx="8" fill="#4f7a35" fill-opacity="0.25" stroke="#4f7a35" stroke-width="2"/>
+  <text x="110" y="298" class="et" text-anchor="middle">hierba</text>
+  <text x="110" y="315" class="pq" text-anchor="middle">productor</text>
+  <rect x="244" y="278" width="112" height="44" rx="8" fill="#a98b6b" fill-opacity="0.25" stroke="#a98b6b" stroke-width="2"/>
+  <text x="300" y="298" class="et" text-anchor="middle">conejo</text>
+  <text x="300" y="315" class="pq" text-anchor="middle">c. primario</text>
+  <rect x="54" y="148" width="112" height="44" rx="8" fill="#7d8f4a" fill-opacity="0.25" stroke="#7d8f4a" stroke-width="2"/>
+  <text x="110" y="168" class="et" text-anchor="middle">saltamontes</text>
+  <text x="110" y="185" class="pq" text-anchor="middle">c. primario</text>
+  <rect x="244" y="148" width="112" height="44" rx="8" fill="#5f8c5a" fill-opacity="0.25" stroke="#5f8c5a" stroke-width="2"/>
+  <text x="300" y="168" class="et" text-anchor="middle">rana</text>
+  <text x="300" y="185" class="pq" text-anchor="middle">c. secundario</text>
+  <rect x="444" y="218" width="112" height="44" rx="8" fill="#b5462f" fill-opacity="0.25" stroke="#b5462f" stroke-width="2"/>
+  <text x="500" y="238" class="et" text-anchor="middle">zorro</text>
+  <text x="500" y="255" class="pq" text-anchor="middle">c. secundario</text>
+  <rect x="584" y="108" width="112" height="44" rx="8" fill="#7b6b52" fill-opacity="0.25" stroke="#7b6b52" stroke-width="2"/>
+  <text x="640" y="128" class="et" text-anchor="middle">águila</text>
+  <text x="640" y="145" class="pq" text-anchor="middle">c. terciario</text>
+  <line x1="170.0" y1="300.0" x2="238.0" y2="300.0" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <line x1="110.0" y1="274.0" x2="110.0" y2="198.0" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <line x1="170.0" y1="170.0" x2="238.0" y2="170.0" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <line x1="357.4695771132691" y1="292.52895497527504" x2="440.6147703162886" y2="248.04574079585768" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <line x1="356.631501381961" y1="178.58911104293077" x2="441.4807819053069" y2="230.75018810761304" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <line x1="547.1791003293454" y1="223.9366396497705" x2="591.2482629930098" y2="147.29900345409328" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <line x1="353.6656314599949" y1="288.3724465170011" x2="584.5455141580052" y2="142.52198067399883" stroke="#c0563a" stroke-width="2" marker-end="url(#tr)"/>
+  <rect x="240" y="352" width="240" height="36" rx="8" fill="#7b8794" fill-opacity="0.22" stroke="#7b8794" stroke-width="2"/>
+  <text x="360" y="375" class="et" text-anchor="middle">descomponedores: hongos y bacterias</text>
+  <path d="M 640 158 Q 660 340 484 370" fill="none" stroke="#7b8794" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#tr)"/>
+  <path d="M 236 370 Q 48 358 96 326" fill="none" stroke="#7b8794" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#tr)"/>
+  <text x="604" y="330" class="pq" text-anchor="middle">restos</text>
+  <text x="140" y="344" class="pq" text-anchor="middle">minerales</text>
+</svg>

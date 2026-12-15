@@ -1,0 +1,82 @@
+---
+title: "Cuaderno de ejercicios — Mezclas, disoluciones y concentración"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 3
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/03-mezclas-disoluciones-concentracion.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/03-mezclas-disoluciones-concentracion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+sustancias, mezclas y cifras de este cuaderno son distintas de las que
+aparecen resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento y las fórmulas. Las soluciones desarrolladas están en un
+fichero aparte: `03-mezclas-disoluciones-concentracion-solucionario.qmd`.
+Cotéjalas solo después de haberlo intentado.
+:::
+
+## 1. Clasificar la materia
+
+1. ● Clasifica: nitrógeno, vinagre, mármol, hielo con trocitos de fruta.
+2. ● Decide si el agua mineral con gas es una sustancia pura o una mezcla, razonando tu respuesta.
+3. ●● Explica, usando el concepto de proporción fija o variable, por qué el amoníaco es un compuesto y una limonada casera es una mezcla.
+4. ●●● Un zumo de naranja recién exprimido parece homogéneo a simple vista, pero al dejarlo reposar unos minutos se ve que la pulpa se separa del líquido. ¿Qué te dice este ejemplo sobre confiar en el aspecto inicial de una mezcla para clasificarla?
+5. ●●● Te entregan un sólido blanco desconocido. Describe dos pruebas que te ayudarían a decidir si es una sustancia pura o una mezcla de dos sólidos distintos.
+
+## 2. Disoluciones
+
+6. ● Identifica soluto y disolvente: agua con sal; una aleación de oro con un poco de plata.
+7. ● Pon un ejemplo de disolución sólido en sólido distinto del citado en el apunte.
+8. ●● Explica por qué la mantequilla no se disuelve en agua pero sí se mezcla bien con otro tipo de grasa.
+9. ●●● ¿Puede una disolución estar muy concentrada y no estar saturada? Piensa en una sustancia muy soluble en agua.
+
+## 3. La concentración
+
+10. ● Calcula la concentración en g/L de 8 g de sal disueltos hasta completar 400 mL de disolución.
+11. ● Calcula el porcentaje en masa de 18 g de azúcar disueltos en 162 g de agua.
+12. ●● Una disolución de 3 L tiene una concentración de 15 g/L. ¿Qué masa de soluto contiene?
+13. ●● Un colutorio bucal indica «alcohol 20 % en volumen». ¿Cuántos mL de alcohol hay en un frasco de 300 mL?
+14. ●●● Se disuelven 12 g de una sal en 88 g de agua y la disolución resultante ocupa 92 mL. Halla, para esta disolución, tanto su porcentaje en masa como su concentración expresada en gramos por litro.
+
+## 4. Diluir
+
+15. ●● Se diluyen 150 mL de una disolución de 80 g/L hasta 600 mL. Calcula la nueva concentración.
+16. ●● ¿Qué volumen de agua hay que añadir a 250 mL de una disolución de 60 g/L para que quede a 15 g/L?
+17. ●●● Un limpiacristales concentrado indica «diluir 1 parte en 4 de agua». Si el concentrado tiene una concentración de 150 g/L, ¿a qué concentración queda la mezcla final?
+
+## 5. Preparar una disolución en el laboratorio
+
+18. ● ¿Qué masa de soluto hace falta para preparar 400 mL de disolución a 25 g/L?
+19. ●● Describe el procedimiento completo para preparar 200 mL de disolución de cloruro de sodio al 8 % en masa (densidad aproximada 1 g/mL), indicando qué instrumentos usarías en cada paso.
+20. ●●● Un compañero prepara una disolución añadiendo directamente 250 mL de agua a 12 g de sal en un vaso, sin usar matraz aforado. Explica qué error de concentración es probable que haya cometido y por qué.
+
+## 6. La solubilidad
+
+21. ● ¿Qué significa que una disolución de una sustancia esté saturada a una temperatura dada?
+22. ●● En un recipiente con 100 g de agua mantenido a 20 °C se añaden 45 g de una sal cuya solubilidad a esa temperatura es de 32 g por cada 100 g de agua. Determina si se disuelve toda la cantidad añadida y, si no, cuánto queda sin disolver.
+23. ●● Explica por qué una lata de refresco recién sacada de la nevera tarda menos en formar burbujas visibles al abrirla que otra que lleva un rato al sol.
+24. ●●● Un vertido de agua muy caliente procedente de una fábrica llega a un tramo de río. Explica por qué esto puede reducir la cantidad de oxígeno disponible para los peces, aunque el agua vertida no contenga ningún contaminante químico.
+
+## 7. Separar los componentes
+
+25. ● ¿Qué método usarías para separar limaduras de un metal magnético mezcladas con arena?
+26. ● ¿Y para recuperar el azúcar disuelto en un almíbar?
+27. ●● ¿Qué método emplearías para separar acetona y agua, que se mezclan completamente entre sí? Justifica por qué la decantación no sirve en este caso.
+28. ●●● Describe, paso a paso, cómo separarías los tres componentes de una mezcla formada por virutas de corcho, azúcar y trocitos de un metal no magnético, señalando en cada etapa qué propiedad estás utilizando.
+
+## Reto final
+
+29. ●●● Une lo aprendido en los apartados 3 y 4: se prepara una disolución de 500 mL con una concentración de 60 g/L. Se toman 100 mL de esa disolución y se diluyen hasta 250 mL. Calcula la concentración final y la masa de soluto que contienen esos 250 mL.
+30. ●●● Une lo aprendido en los apartados 6 y 7: una disolución saturada de una sal a 80 °C, preparada con 100 g de agua, se deja enfriar hasta 20 °C, sabiendo que la solubilidad de esa sal pasa de 180 g (a 80 °C) a 40 g (a 20 °C) por cada 100 g de agua. Calcula cuántos gramos de sólido cristalizan al enfriar, y explica qué método de separación de la tabla del apartado 7 corresponde exactamente a este proceso.

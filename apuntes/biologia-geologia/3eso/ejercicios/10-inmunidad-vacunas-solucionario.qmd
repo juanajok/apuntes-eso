@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Las defensas: inmunidad, vacunas y trasplantes"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/10-inmunidad-vacunas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Las barreras: la defensa que no piensa
+
+1. La mucosidad de la tráquea es una barrera **estructural** (retiene partículas y microorganismos gracias a la disposición del epitelio y los cilios que la recubren). La lisozima de la saliva es una barrera **bioquímica** (una sustancia química que destruye microorganismos). Un pelo de la fosa nasal es una barrera **mecánica** (filtra físicamente partículas del aire inspirado). La microbiota de la piel es una barrera **biológica** (son seres vivos que ocupan el espacio disponible).
+
+2. Además de participar en la digestión de los alimentos, el ácido del estómago actúa como filtro defensivo: su nivel de acidez es capaz de destruir la mayoría de los microorganismos que llegan junto con la comida o la bebida antes de que puedan colonizar el resto del tubo digestivo.
+
+3. La microbiota no ataca directamente a los patógenos, sino que ocupa físicamente el espacio y consume los recursos disponibles en una superficie del cuerpo (como la piel o el intestino). Al no quedar sitio ni alimento libres, a las bacterias dañinas les resulta mucho más difícil instalarse y multiplicarse.
+
+4. Al nacer, la piel del bebé es más fina y su microbiota apenas empieza a formarse, así que dos de las barreras que en una persona adulta funcionan a pleno rendimiento —la mecánica de la piel y la biológica de la microbiota— todavía ofrecen poca protección. Por eso el personal sanitario lava y desinfecta con especial cuidado, para compensar con higiene externa lo que esas barreras propias del bebé todavía no pueden garantizar por sí solas.
+
+5. Un tratamiento antibiótico prolongado no distingue entre bacterias dañinas y bacterias beneficiosas, así que también elimina buena parte de la microbiota que normalmente ocupa la boca. Al quedar espacio libre, un hongo que convivía en pequeña cantidad puede multiplicarse sin la competencia habitual y provocar una infección visible.
+
+6. Lo determinante para que la piel funcione como barrera no es la profundidad del daño, sino la superficie total que deja de estar intacta. Muchos arañazos repartidos por una zona amplia suman, en conjunto, una gran extensión de piel rota, con múltiples puntos de entrada para microorganismos al mismo tiempo; por eso el riesgo de que alguno de ellos progrese hasta una infección generalizada puede ser tan alto como el de una única herida profunda, o incluso mayor.
+
+## Soluciones — 2. Si entran: la respuesta inespecífica
+
+7. Rojez, calor, hinchazón y dolor.
+
+8. Los fagocitos, un tipo de glóbulo blanco.
+
+9. Es el conjunto de fagocitos y bacterias muertos que se acumulan tras el proceso de fagocitosis en una zona infectada.
+
+10. Las células dañadas por el corte emiten sustancias que funcionan como una alarma química; los pequeños vasos sanguíneos de alrededor reaccionan ensanchándose, con lo que aumenta el riego en esa zona concreta, y de ahí proceden el tono rojizo y la sensación de calor. Al ensancharse, esos vasos dejan escapar también algo de líquido hacia el tejido circundante, lo que provoca el abultamiento característico; y ese mismo líquido, al presionar las fibras nerviosas cercanas, es responsable de que la zona duela.
+
+11. Porque no es un efecto accidental de la infección, sino un mecanismo que el propio organismo activa a propósito: al elevar la temperatura dificulta que muchos patógenos se multipliquen con normalidad y, al mismo tiempo, acelera las reacciones del sistema inmunitario frente a ellos.
+
+12. La fiebre no es la enfermedad, sino una herramienta que el cuerpo pone en marcha para combatirla: al subir la temperatura frena la multiplicación de muchos patógenos y hace que el sistema inmunitario reaccione más rápido. Con 37,8 °C y sin malestar importante, el niño está dentro de un rango en el que ese mecanismo puede seguir actuando sin problema; bajarla de forma sistemática en cuanto aparece no acelera la curación, así que solo tendría sentido intervenir si la temperatura fuera muy alta o el malestar muy intenso.
+
+## Soluciones — 3. La respuesta específica: linfocitos y memoria
+
+13. Los linfocitos B.
+
+14. Es una molécula extraña que el sistema inmunitario es capaz de reconocer como ajena al organismo.
+
+15. Significa que cada anticuerpo tiene una forma que solo se ajusta a un antígeno concreto, de manera parecida a como una llave concreta solo abre una cerradura concreta; por eso un anticuerpo fabricado contra un patógeno no sirve para reconocer ni combatir a otro distinto.
+
+16. En la respuesta primaria, que ocurre la primera vez que el organismo se encuentra con un antígeno, pasan días o semanas hasta que se producen anticuerpos, y la cantidad que se llega a fabricar es pequeña. En la respuesta secundaria, que se activa si el mismo antígeno vuelve a aparecer más adelante, la reacción tarda solo horas y la cantidad de anticuerpos producida es muchísimo mayor, gracias a los linfocitos de memoria que quedaron de la primera vez.
+
+17. Al pasar la varicela de niña, su organismo generó linfocitos de memoria capaces de reconocer ese virus concreto. Al volver a estar en contacto con él treinta años después, esos linfocitos han activado una respuesta secundaria: mucho más rápida y con una cantidad de anticuerpos tan alta que ha eliminado el virus antes de que pudiera producir ningún síntoma.
+
+18. Tras la primera exposición, la curva de anticuerpos sube despacio, tarda varios días en hacerse notar y alcanza un nivel relativamente bajo, lo bastante bajo como para que la persona llegue a notar síntomas mientras el organismo reacciona. Quince años después, en la segunda exposición, la curva sube casi de inmediato y alcanza un valor mucho más alto que la primera vez, tan deprisa que el virus queda eliminado antes de que dé tiempo a que aparezca ningún síntoma perceptible.
+
+## Soluciones — 4. Las vacunas
+
+19. Contiene el antígeno de un patógeno concreto —ya sea el microorganismo debilitado o inactivado, un fragmento suyo o las instrucciones para que las propias células lo fabriquen—, pero sin capacidad de causar la enfermedad.
+
+20. Por ejemplo: una vacuna contiene antígenos y hace que sea el propio cuerpo quien fabrique los anticuerpos, mientras que un suero aporta directamente anticuerpos ya elaborados. Además, la vacuna se administra antes, como medida preventiva, y genera memoria inmunitaria duradera, mientras que el suero se usa después, ante una urgencia, y no deja memoria.
+
+21. Es la protección que aparece cuando una proporción muy alta de la población está vacunada frente a una enfermedad: al haber tan pocas personas susceptibles de contagiarse, el patógeno apenas encuentra a quién infectar y la cadena de transmisión se corta, de modo que la enfermedad deja de circular con normalidad.
+
+22. El componente que aporta la vacuna es inofensivo, pero el sistema de defensa del cuerpo lo detecta igualmente como algo extraño y reacciona ante él tal como lo haría frente al patógeno auténtico la primera vez, dejando además linfocitos capaces de recordarlo después. Cuando el patógeno real aparece más adelante, esa huella previa permite activar de inmediato una respuesta mucho más potente y veloz, evitando así que la persona tenga que atravesar la enfermedad para conseguir esa protección.
+
+23. El bebé se beneficia de la inmunidad de grupo: si la mayoría de las personas con las que convive están vacunadas, el patógeno tiene muchas menos oportunidades de circular a su alrededor y de llegar hasta él, porque cada persona inmunizada corta una posible cadena de contagio antes de que le alcance.
+
+24. Ese razonamiento pasa por alto que la inmunidad de grupo depende precisamente de que una proporción muy alta de personas se vacune; si cada individuo decide no hacerlo confiando en que los demás sí lo harán, la proporción de vacunados puede bajar lo suficiente como para que la enfermedad vuelva a circular, y entonces el riesgo aumenta tanto para quien no se vacunó como, sobre todo, para las personas que no pueden hacerlo.
+
+## Soluciones — 5. Trasplantes y donación
+
+25. Es la sustitución de un órgano, tejido o conjunto de células dañados por otros sanos procedentes de un donante.
+
+26. Porque el sistema inmunitario está diseñado para reconocer y atacar cualquier estructura que identifique como ajena al organismo, y un órgano trasplantado, al proceder de otra persona, es reconocido precisamente como algo ajeno.
+
+27. Al frenar la respuesta inmunitaria para evitar el rechazo, los inmunosupresores también reducen la capacidad de defensa del paciente frente a infecciones.
+
+28. Porque la sangre no es una sustancia que pueda sintetizarse de forma artificial en un laboratorio con la misma composición y funcionalidad que la sangre real; solo puede conseguirse extrayéndola del cuerpo de personas que la donan voluntariamente.
+
+29. Buscar compatibilidad significa comparar, dentro de un sistema de clasificación más complejo que el de los grupos sanguíneos, las estructuras de la superficie celular del posible donante con las del paciente que va a recibir el riñón, para elegir a quien presente el mayor grado de coincidencia disponible. Cuanta mayor sea esa coincidencia, menos motivos tendrá el sistema defensivo del receptor para identificar el riñón como un cuerpo extraño y atacarlo, de modo que una compatibilidad alta reduce las probabilidades de que se produzca rechazo.
+
+30. Aunque la persona haya decidido ser donante, en la práctica es a la familia a quien se consulta en el momento del fallecimiento, así que si nunca lo ha hablado con ellos, sus allegados pueden desconocer esa voluntad o dudar sobre qué decidir en un momento de mucha tensión emocional. Comentarlo con antelación evita esa incertidumbre y hace mucho más probable que la decisión de la persona se respete.

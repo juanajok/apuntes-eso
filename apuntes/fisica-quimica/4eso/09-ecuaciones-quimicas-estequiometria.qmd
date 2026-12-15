@@ -1,0 +1,611 @@
+---
+title: "Ecuaciones químicas y estequiometría"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 9
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "El cambio"
+saberes_basicos: >
+  Ecuaciones químicas: ajuste de reacciones químicas y realización de
+  predicciones cualitativas y cuantitativas basadas en la estequiometría,
+  relacionándolas con procesos fisicoquímicos de la industria, el
+  medioambiente y la sociedad. Ajuste de ecuaciones químicas. Cálculos
+  estequiométricos. Rendimiento de una reacción. Reacciones químicas de
+  especial interés.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+    donde: "Apartados 3, 5 y 6: los cálculos estequiométricos masa-masa, el cálculo del rendimiento y los problemas combinados, razonando cada paso y expresando el resultado con precisión."
+  - codigo: "2.2"
+    texto: "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+    donde: "Apartado 4: predecir qué reactivo se agotará antes en una reacción y comprobar esa predicción con el cálculo del reactivo limitante."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas más importantes para validar hipótesis de manera informada y coherente con el conocimiento científico existente, diseñando los procedimientos experimentales o deductivos necesarios para resolverlas y analizando los resultados críticamente."
+    donde: "Apartados 5 y 6: aplicar la definición de rendimiento para contrastar, con datos reales de laboratorio o de industria, lo que predice la ecuación ajustada frente a lo que realmente se obtiene."
+objetivos:
+  - "Ajustar ecuaciones químicas que incluyan compuestos ternarios"
+  - "Interpretar los coeficientes de una ecuación ajustada como una proporción de moles"
+  - "Resolver cálculos estequiométricos masa-masa"
+  - "Determinar el reactivo limitante y el reactivo en exceso de una reacción"
+  - "Calcular el rendimiento de una reacción y aplicar rendimientos distintos del 100 %"
+fuentes:
+  - id: fisquiweb
+    documento: "4-eso/ReacQui4.pdf y 4-eso/CalcEsteq2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales de los cálculos estequiométricos y del rendimiento de una reacción en 4º ESO, y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_4eso_transformaciones_quimicas-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se presentan el ajuste, la lectura en moles y los cálculos estequiométricos en 4º ESO. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Ajustar ecuaciones químicas que incluyan compuestos ternarios"
+    actividades: "Apartado 1 (Ajustar ecuaciones con compuestos ternarios), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Interpretar los coeficientes de una ecuación ajustada como una proporción de moles"
+    actividades: "Apartado 2 (De la ecuación ajustada a los moles), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Resolver cálculos estequiométricos masa-masa"
+    actividades: "Apartado 3 (Cálculos estequiométricos masa-masa), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Determinar el reactivo limitante y el reactivo en exceso de una reacción"
+    actividades: "Apartado 4 (El reactivo limitante y el reactivo en exceso), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Calcular el rendimiento de una reacción y aplicar rendimientos distintos del 100 %"
+    actividades: "Apartado 5 (El rendimiento de una reacción) y apartado 6 (Cálculos combinados: limitante y rendimiento)"
+    criterio: "1.2, 2.3"
+dua:
+  representacion: "La información va por más de un canal: texto, el diagrama de conversión gramos-mol-mol-gramos, tablas comparativas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una ecuación que nunca se cumple del todo\") ancla el tema en un contraste real entre teoría y práctica industrial, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO |
+| **Bloque** | C · El cambio |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Ajuste de ecuaciones y cálculos estequiométricos sencillos (3º ESO, tema 7); el mol y la masa molar (tema 6); formulación binaria y ternaria (tema 7) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Ajustar** ecuaciones con compuestos ternarios.
+2. **Interpretar** los coeficientes de una ecuación en moles.
+3. **Resolver** cálculos estequiométricos masa-masa.
+4. **Determinar** el reactivo limitante y el reactivo en exceso.
+5. **Calcular** el rendimiento de una reacción.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 6 de 3º ESO: ¿qué establece la ley de conservación de la masa (Lavoisier)?
+2. Del tema 6 de 4º ESO: formula el hidróxido de sodio y el sulfato de calcio.
+3. Del tema 6 de 4º ESO: ¿cuál es la masa molar del CO₂ (C = 12, O = 16)?
+4. Un panadero calcula que con una receta le saldrían 20 barras de pan, pero al final del día solo consigue vender 17 en condiciones perfectas. ¿Significa eso que la receta está mal?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Que la masa total de los reactivos es igual a la masa total de los productos.
+2. NaOH y CaSO₄.
+3. $12 + 2 \cdot 16 = 44$ g/mol.
+4. **No necesariamente.** Puede que se le queme alguna, que se le rompa al
+   sacarla del horno o que el horno no reparta el calor igual en todas las
+   bandejas. La receta (la «ecuación») dice el máximo teórico; lo que
+   ocurre de verdad casi siempre es un poco menos. De eso trata el apartado
+   5 de este tema.
+:::
+
+## Una ecuación que nunca se cumple del todo
+
+Cuando un laboratorio farmacéutico fabrica un medicamento, parte de una
+ecuación química perfectamente ajustada que dice, con toda exactitud,
+cuántos gramos de producto deberían salir de cuántos gramos de reactivos.
+
+Y sin embargo, al final del proceso, nunca se obtiene esa cantidad exacta.
+Siempre hay pérdidas: algo de reactivo no llega a reaccionar, parte del
+producto se queda pegado a las paredes del reactor, o una pequeña fracción
+sigue un camino químico distinto al previsto. Los ingenieros químicos dan
+por bueno un proceso si el resultado real ronda el 80 o el 90 % de lo que
+la ecuación promete.
+
+¿Cómo se mide esa diferencia entre lo que la teoría predice y lo que la
+práctica entrega? Ese es el último ingrediente que le falta a la
+estequiometría que empezaste en 3º ESO, y con el que vas a cerrar este
+tema: el **rendimiento de una reacción**.
+
+## 1. Ajustar ecuaciones con compuestos ternarios
+
+Recuerda del curso pasado que ajustar una ecuación es encontrar los
+**coeficientes** con los que cada elemento queda igualado en cantidad a
+uno y otro lado de la flecha, sin tocar nunca los subíndices de las
+fórmulas.
+
+Este curso vas a ajustar ecuaciones con fórmulas más largas —hidróxidos,
+oxoácidos y sales ternarias del tema anterior—, pero el método es
+exactamente el mismo. Un truco que ayuda: trata un grupo poliatómico
+completo (OH, SO₄, NO₃...) como si fuera un solo bloque, en vez de contar
+cada oxígeno por separado, siempre que ese grupo pase entero de un lado a
+otro de la ecuación.
+
+### Ejemplo resuelto
+
+*Ajusta la reacción de neutralización entre el ácido sulfúrico y el
+hidróxido de sodio: $\text{H}_2\text{SO}_4 + \text{NaOH} \rightarrow
+\text{Na}_2\text{SO}_4 + \text{H}_2\text{O}$*
+
+**Sodio**: 1 a la izquierda, 2 a la derecha. Se pone un 2 al NaOH:
+
+$$\text{H}_2\text{SO}_4 + 2 \ \text{NaOH} \rightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O}$$
+
+**Hidrógeno**: ahora hay $2 + 2 = 4$ a la izquierda y solo 2 a la derecha.
+Se pone un 2 al agua:
+
+$$\text{H}_2\text{SO}_4 + 2 \ \text{NaOH} \rightarrow \text{Na}_2\text{SO}_4 + 2 \ \text{H}_2\text{O}$$
+
+**Recuento final**: Na (2 y 2), S (1 y 1), O ($4+2=6$ y $4+2=6$), H
+($2+2=4$ y $4$). Ajustada. ✓
+
+### Ejemplo resuelto
+
+*Ajusta la descomposición del clorato de potasio:
+$\text{KClO}_3 \rightarrow \text{KCl} + \text{O}_2$*
+
+**Potasio y cloro**: 1 y 1 a los dos lados. Ya cuadran.
+
+**Oxígeno**: 3 a la izquierda, y a la derecha viene de dos en dos. Hace
+falta un número par de KClO₃, así que se prueba con 2:
+
+$$2 \ \text{KClO}_3 \rightarrow 2 \ \text{KCl} + 3 \ \text{O}_2$$
+
+**Recuento final**: K (2 y 2), Cl (2 y 2), O (6 y 6). Ajustada. ✓
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Ajustar el grupo poliatómico átomo a átomo cuando pasa entero de un lado a
+otro, complicando el cálculo sin necesidad.
+
+En el ejemplo del sulfato de sodio, si tratas el SO₄ como bloque —«hay 1
+SO₄ a la izquierda y 1 a la derecha»— terminas antes y con menos errores
+que si cuentas azufre y oxígeno por separado desde el principio. Solo hay
+que desglosarlo si el grupo se rompe en la reacción, cosa que en este tema
+no ocurre casi nunca.
+:::
+
+### Ejemplo a medias
+
+*Ajusta la combustión completa del etanol:
+$\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$*
+
+**Carbono**: hay 2 a la izquierda, así que hacen falta
+$\underline{\phantom{2}}$ CO₂ a la derecha.
+
+**Hidrógeno**: hay 6 a la izquierda (contando el OH), así que hacen falta
+$\underline{\phantom{3}}$ H₂O a la derecha.
+
+**Oxígeno**: cuenta cuántos hay ahora a la derecha con esos coeficientes:
+$2 \cdot 2 + 3 \cdot 1 = \underline{\phantom{7}}$. A la izquierda hay 1 en
+el etanol, así que del O₂ deben salir
+$\underline{\phantom{6}}$, es decir $\underline{\phantom{3}}$ moléculas de
+O₂:
+
+$$\text{C}_2\text{H}_5\text{OH} + \underline{\phantom{3}} \ \text{O}_2
+\rightarrow 2 \ \text{CO}_2 + 3 \ \text{H}_2\text{O}$$
+
+### Ejercicios
+
+1. ● Ajusta: $\text{Ca(OH)}_2 + \text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O}$.
+2. ● Ajusta: $\text{Al} + \text{HCl} \rightarrow \text{AlCl}_3 + \text{H}_2$.
+3. ●● Ajusta: $\text{Fe}_2\text{O}_3 + \text{CO} \rightarrow \text{Fe} + \text{CO}_2$.
+4. ●● Ajusta: $\text{HNO}_3 + \text{Ca(OH)}_2 \rightarrow \text{Ca(NO}_3)_2 + \text{H}_2\text{O}$.
+5. ●●● Ajusta la combustión completa del propano, $\text{C}_3\text{H}_8 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$, y comprueba el recuento final de los tres elementos.
+
+## 2. De la ecuación ajustada a los moles
+
+Una ecuación ajustada admite dos lecturas, y la segunda es la que hace
+falta para calcular:
+
+$$2 \ \text{Mg} + \text{O}_2 \ \longrightarrow \ 2 \ \text{MgO}$$
+
+- **En átomos y moléculas**: 2 átomos de magnesio reaccionan con 1
+  molécula de oxígeno y dan 2 unidades fórmula de MgO.
+- **En moles**: 2 mol de magnesio reaccionan con 1 mol de oxígeno y dan
+  2 mol de MgO.
+
+Los **coeficientes de la ecuación son directamente una proporción en
+moles**, y esa proporción no cambia aunque cambien las cantidades que
+reacciones de verdad: si reaccionan 10 mol de Mg, necesitarás 5 mol de O₂,
+porque la proporción $2:1$ es fija.
+
+En gramos, en cambio, esa proporción **no** es $2:1:2$: hay que calcularla,
+porque cada sustancia tiene su propia masa molar. Ese cálculo es el
+apartado siguiente.
+
+### Ejercicios
+
+1. ● En $\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$, ¿cuántos moles de hidrógeno hacen falta para 4 mol de nitrógeno?
+2. ● En la misma ecuación, ¿cuántos moles de amoniaco se obtienen con 2 mol de nitrógeno?
+3. ●● En $2 \ \text{H}_2\text{O}_2 \rightarrow 2 \ \text{H}_2\text{O} + \text{O}_2$, ¿cuántos moles de oxígeno se liberan a partir de 5 mol de agua oxigenada?
+4. ●●● Explica por qué los coeficientes dan una proporción fija en moles, pero no en gramos, apoyándote en lo que sabes del tema 6 sobre la masa molar.
+
+## 3. Cálculos estequiométricos masa-masa
+
+El camino para pasar de la masa de un reactivo a la masa de un producto (o
+de otro reactivo) es siempre el mismo, y conviene tenerlo dibujado antes de
+empezar a operar:
+
+$$\text{gramos del dato} \ \xrightarrow{\ \div M \ } \ \text{moles}
+\ \xrightarrow{\ \text{coeficientes} \ } \ \text{moles}
+\ \xrightarrow{\ \times M \ } \ \text{gramos de la pregunta}$$
+
+**Nunca se salta directamente de gramos a gramos**: el puente son siempre
+los moles, porque ahí es donde la ecuación ajustada da la proporción.
+
+### Ejemplo resuelto
+
+*El mortero de cal fragua absorbiendo CO₂ del aire, según la reacción
+$\text{Ca(OH)}_2 + \text{CO}_2 \rightarrow \text{CaCO}_3 + \text{H}_2\text{O}$.
+¿Cuántos gramos de carbonato de calcio se forman al reaccionar 22 g de
+CO₂?* Datos: masa molar del CO₂ = 44 g/mol; masa molar del CaCO₃ = 100 g/mol.
+
+**Paso 1. A moles.**
+
+$$n = \frac{22}{44} = 0{,}5 \ \text{mol de CO}_2$$
+
+**Paso 2. Proporción de la ecuación.** El CO₂ y el CaCO₃ tienen coeficiente
+1 y 1, así que salen 0,5 mol de CaCO₃.
+
+**Paso 3. A gramos.**
+
+$$m = 0{,}5 \cdot 100 = 50 \ \text{g de CaCO}_3$$
+
+### Ejemplo resuelto
+
+*¿Cuántos gramos de hidróxido de calcio (masa molar 74 g/mol) hicieron
+falta en la reacción anterior para consumir esos 22 g de CO₂?*
+
+Como el coeficiente del Ca(OH)₂ y del CO₂ también es 1 a 1, hacen falta los
+mismos 0,5 mol:
+
+$$m = 0{,}5 \cdot 74 = 37 \ \text{g de Ca(OH)}_2$$
+
+**Comprobación por Lavoisier.** Reactivos: $37 + 22 = 59$ g. Productos: el
+agua formada es $0{,}5 \cdot 18 = 9$ g, y $50 + 9 = 59$ g. ✓
+
+### Ejemplo a medias
+
+*El amoniaco se fabrica industrialmente según
+$\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$. ¿Cuántos gramos
+de amoniaco se obtienen a partir de 42 g de nitrógeno?* Datos:
+N = 14, H = 1.
+
+**Paso 1. A moles.** La masa molar del N₂ es $2 \cdot 14 = 28$ g/mol:
+
+$$n = \frac{42}{\underline{\phantom{28}}} = \underline{\phantom{1,5}}
+\ \text{mol de N}_2$$
+
+**Paso 2. Proporción.** Los coeficientes de N₂ y NH₃ son 1 y 2, así que
+salen $\underline{\phantom{1,5}} \cdot 2 = \underline{\phantom{3}}$ mol de NH₃.
+
+**Paso 3. A gramos.** La masa molar del NH₃ es
+$14 + 3 = \underline{\phantom{17}}$ g/mol:
+
+$$m = \underline{\phantom{3}} \cdot \underline{\phantom{17}} =
+\underline{\phantom{51}} \ \text{g de NH}_3$$
+
+### Ejercicios
+
+Masas molares: H₂ = 2, O₂ = 32, H₂O = 18, N₂ = 28, NH₃ = 17, CO₂ = 44,
+CaCO₃ = 100, Ca(OH)₂ = 74, MgO = 40, Mg = 24.
+
+1. ● En $2 \ \text{Mg} + \text{O}_2 \rightarrow 2 \ \text{MgO}$, ¿cuántos gramos de MgO se obtienen a partir de 48 g de magnesio?
+2. ●● En $2 \ \text{H}_2 + \text{O}_2 \rightarrow 2 \ \text{H}_2\text{O}$, ¿cuántos gramos de agua se forman al quemar 10 g de hidrógeno?
+3. ●● En la reacción del mortero de cal, ¿cuántos gramos de CO₂ hacen falta para obtener 200 g de CaCO₃?
+4. ●●● En $\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$, ¿cuántos gramos de hidrógeno hacen falta para producir 34 g de amoniaco? Comprueba el resultado con la ley de Lavoisier.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 6: recuerda cómo se calcula la masa molar de un compuesto con
+paréntesis, como el Ca(OH)₂ del ejemplo resuelto de este apartado, y
+compruébala tú mismo sumando las masas atómicas.
+:::
+
+## 4. El reactivo limitante y el reactivo en exceso
+
+En un taller de bicicletas, cada bicicleta necesita **2 ruedas y 1
+cuadro**. Si tienes 10 ruedas y 6 cuadros, ¿cuántas bicicletas completas
+puedes montar?
+
+Con 10 ruedas te alcanzaría para 5 cuadros, pero solo tienes 6, así que
+podrías pensar que salen 5. Pero con 6 cuadros necesitarías 12 ruedas, y
+solo tienes 10. El que de verdad decide cuántas bicicletas salen es la
+**pieza que se agota antes**: las ruedas, que solo dan para 5 bicicletas.
+Sobrará 1 cuadro sin usar.
+
+En una reacción química ocurre exactamente lo mismo. Cuando los reactivos
+no están mezclados en la proporción exacta que marca la ecuación ajustada,
+uno de ellos se agota antes que el otro:
+
+- **Reactivo limitante**: el que se acaba primero y determina cuánto
+  producto se puede formar como máximo.
+- **Reactivo en exceso**: el que sobra, parcialmente sin reaccionar.
+
+### Ejemplo resuelto
+
+*Se hacen reaccionar 48 g de magnesio con 48 g de oxígeno según
+$2 \ \text{Mg} + \text{O}_2 \rightarrow 2 \ \text{MgO}$. ¿Cuál es el
+reactivo limitante?* Datos: Mg = 24, O₂ = 32.
+
+**Paso 1. Pasa los dos reactivos a moles.**
+
+$$n_{\text{Mg}} = \frac{48}{24} = 2 \ \text{mol}
+\qquad\qquad
+n_{\text{O}_2} = \frac{48}{32} = 1{,}5 \ \text{mol}$$
+
+**Paso 2. Compara con la proporción de la ecuación (2 a 1).** Con 2 mol de
+Mg harían falta $2 \div 2 = 1$ mol de O₂. Tienes 1,5 mol de O₂, así que
+**sobra oxígeno**: el magnesio es el **reactivo limitante**.
+
+**Paso 3. Calcula con el limitante.** Los 2 mol de Mg dan 2 mol de MgO:
+
+$$m_{\text{MgO}} = 2 \cdot 40 = 80 \ \text{g}$$
+
+### Ejemplo a medias
+
+*Se hacen reaccionar 20 g de cinc con 20 g de azufre según
+$\text{Zn} + \text{S} \rightarrow \text{ZnS}$. ¿Cuál es el reactivo
+limitante y cuántos gramos de sulfuro de cinc se obtienen?* Datos:
+Zn = 65,4, S = 32, ZnS = 97,4.
+
+**Moles de cada reactivo:**
+
+$$n_{\text{Zn}} = \frac{20}{65{,}4} = \underline{\phantom{0,306}} \ \text{mol}
+\qquad\qquad
+n_{\text{S}} = \frac{20}{32} = \underline{\phantom{0,625}} \ \text{mol}$$
+
+Como la proporción de la ecuación es 1 a 1, el que tiene **menos moles** es
+el limitante: el
+$\underline{\phantom{\text{cinc}}}$.
+
+**Moles de ZnS que se forman** (iguales a los moles del limitante):
+$n_{\text{ZnS}} = \underline{\phantom{0,306}}$ mol.
+
+**Gramos de ZnS:**
+$$m = \underline{\phantom{0,306}} \cdot 97{,}4 =
+\underline{\phantom{29,8}} \ \text{g}$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que el reactivo limitante es siempre el que tiene **menos gramos**.
+
+En el ejemplo resuelto del magnesio y el oxígeno, había 48 g de cada uno,
+la misma masa exacta, y aun así el magnesio fue el limitante. Lo que
+decide quién se agota antes no es la masa que tengas, sino **cuántos moles
+tienes de cada uno comparados con la proporción de la ecuación**. Una
+sustancia con masa molar pequeña da muchos más moles por gramo que una con
+masa molar grande.
+:::
+
+### Ejercicios
+
+Masas molares: Al = 27, O₂ = 32, Al₂O₃ = 102, H₂ = 2, N₂ = 28, NH₃ = 17.
+
+1. ● Si necesitas 3 tornillos y 1 tuerca por cada pieza, y tienes 15 tornillos y 4 tuercas, ¿cuál es la pieza «limitante» y cuántas piezas completas puedes montar?
+2. ●● Se hacen reaccionar 4 mol de H₂ con 1 mol de N₂ según $\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$. ¿Cuál es el reactivo limitante?
+3. ●● Se queman 27 g de aluminio con 48 g de oxígeno según $4 \ \text{Al} + 3 \ \text{O}_2 \rightarrow 2 \ \text{Al}_2\text{O}_3$. Determina el reactivo limitante.
+4. ●●● Con los datos del ejercicio anterior, calcula cuántos gramos de Al₂O₃ se forman y cuántos gramos del reactivo en exceso sobran sin reaccionar.
+
+## 5. El rendimiento de una reacción
+
+Todos los cálculos que has hecho hasta ahora suponen que la reacción se
+completa perfectamente y que se recupera hasta el último gramo de
+producto. En un laboratorio o en una fábrica real, eso casi nunca ocurre:
+siempre se pierde algo por el camino.
+
+> El **rendimiento** de una reacción compara lo que se obtiene realmente
+> con lo que predice la ecuación ajustada:
+> $$r \ (\%) = \frac{\text{masa real obtenida}}{\text{masa teórica calculada}} \cdot 100$$
+
+A la masa que calculas con la estequiometría se le llama **masa teórica**,
+y a la que se pesa de verdad al final del proceso, **masa real**. El
+rendimiento siempre es del 100 % o menos: nunca se puede obtener más
+producto del que la ecuación permite.
+
+### Ejemplo resuelto
+
+*Según $\text{N}_2 + 3 \ \text{H}_2 \rightarrow 2 \ \text{NH}_3$, a partir
+de 28 g de nitrógeno se calculan teóricamente 34 g de amoniaco. En una
+planta real se obtienen solo 28,9 g. Calcula el rendimiento del proceso.*
+
+$$r = \frac{28{,}9}{34} \cdot 100 = 85 \ \%$$
+
+Ese 85 % es un valor realista para la síntesis industrial de amoniaco, el
+llamado proceso Haber-Bosch, y es la razón por la que las fábricas
+recirculan los gases que no han reaccionado en vez de desecharlos.
+
+### Ejemplo resuelto
+
+*Si el rendimiento de una reacción es del 75 % y la masa teórica calculada
+de producto es 40 g, ¿cuántos gramos se obtendrán realmente?*
+
+Se despeja la masa real de la fórmula del rendimiento:
+
+$$m_{\text{real}} = \frac{r \cdot m_{\text{teórica}}}{100} =
+\frac{75 \cdot 40}{100} = 30 \ \text{g}$$
+
+::: {.callout-tip title="Recuerda"}
+No confundas el **rendimiento** con el **reactivo limitante**: son dos
+ideas distintas que a menudo se combinan en el mismo problema. El reactivo
+limitante te dice cuánto producto es **posible** obtener como máximo (masa
+teórica). El rendimiento te dice qué fracción de ese máximo se obtiene
+**de verdad**.
+:::
+
+### Ejemplo a medias
+
+*La descomposición de 100 g de clorato de potasio (masa molar 122,5 g/mol)
+según $2 \ \text{KClO}_3 \rightarrow 2 \ \text{KCl} + 3 \ \text{O}_2$
+debería dar 39,2 g de oxígeno. En el laboratorio se recogen 33,3 g. Calcula
+el rendimiento de la reacción.*
+
+$$r = \frac{\underline{\phantom{33,3}}}{\underline{\phantom{39,2}}} \cdot 100
+= \underline{\phantom{85}} \ \%$$
+
+### Ejercicios
+
+1. ● La masa teórica de un producto es 50 g y se obtienen realmente 45 g. Calcula el rendimiento.
+2. ● Un proceso tiene un rendimiento del 90 % y la masa teórica es 20 g. ¿Cuántos gramos se obtienen de verdad?
+3. ●● En $2 \ \text{Mg} + \text{O}_2 \rightarrow 2 \ \text{MgO}$, a partir de 48 g de magnesio se calculan 80 g de MgO teóricos. En el laboratorio se pesan 72 g. Calcula el rendimiento.
+4. ●●● Una reacción tiene un rendimiento del 60 %. Si se necesitan 90 g reales de producto para un experimento, ¿cuántos gramos teóricos habría que haber calculado como mínimo?
+
+## 6. Cálculos combinados: reactivo limitante y rendimiento
+
+Un problema realista de estequiometría reúne, a menudo, los tres bloques
+de este tema: hay que ajustar la ecuación, decidir qué reactivo manda y
+aplicar el rendimiento real del proceso. El orden que evita errores es
+siempre el mismo.
+
+### Ejemplo resuelto
+
+*Se hacen reaccionar 13,08 g de cinc con 9,8 g de ácido sulfúrico según
+$\text{Zn} + \text{H}_2\text{SO}_4 \rightarrow \text{ZnSO}_4 +
+\text{H}_2$. El rendimiento del proceso es del 90 %. ¿Cuántos gramos de
+sulfato de cinc se obtienen realmente?* Datos: Zn = 65,4,
+H₂SO₄ = 98, ZnSO₄ = 161,4.
+
+**Paso 1. Moles de cada reactivo.**
+
+$$n_{\text{Zn}} = \frac{13{,}08}{65{,}4} = 0{,}2 \ \text{mol}
+\qquad\qquad
+n_{\text{H}_2\text{SO}_4} = \frac{9{,}8}{98} = 0{,}1 \ \text{mol}$$
+
+**Paso 2. Reactivo limitante.** La proporción es 1 a 1, y hay menos moles
+de H₂SO₄: el ácido sulfúrico es el limitante.
+
+**Paso 3. Masa teórica de ZnSO₄**, a partir del limitante (0,1 mol, 1 a 1):
+
+$$m_{\text{teórica}} = 0{,}1 \cdot 161{,}4 = 16{,}14 \ \text{g}$$
+
+**Paso 4. Aplica el rendimiento.**
+
+$$m_{\text{real}} = \frac{90 \cdot 16{,}14}{100} = 14{,}53 \ \text{g}$$
+
+### Ejemplo a medias
+
+*Se queman 27 g de aluminio con 40 g de oxígeno según
+$4 \ \text{Al} + 3 \ \text{O}_2 \rightarrow 2 \ \text{Al}_2\text{O}_3$, con
+un rendimiento del 80 %. ¿Cuántos gramos de óxido de aluminio se obtienen
+realmente?* Datos: Al = 27, O₂ = 32, Al₂O₃ = 102.
+
+**Moles de cada reactivo:**
+$$n_{\text{Al}} = \frac{27}{27} = 1 \ \text{mol}
+\qquad\qquad
+n_{\text{O}_2} = \frac{40}{32} = \underline{\phantom{1,25}} \ \text{mol}$$
+
+**Reactivo limitante.** Con 1 mol de Al harían falta $1 \cdot 3/4 =
+\underline{\phantom{0,75}}$ mol de O₂. Como hay más O₂ del que hace falta,
+el limitante es el
+$\underline{\phantom{\text{aluminio}}}$.
+
+**Masa teórica** de Al₂O₃, a partir de 1 mol de Al (proporción 4 a 2):
+$$n_{\text{Al}_2\text{O}_3} = 1 \cdot \frac{2}{4} =
+\underline{\phantom{0,5}} \ \text{mol}
+\qquad\Longrightarrow\qquad
+m_{\text{teórica}} = \underline{\phantom{0,5}} \cdot 102 =
+\underline{\phantom{51}} \ \text{g}$$
+
+**Masa real**, con rendimiento del 80 %:
+$$m_{\text{real}} = \frac{80 \cdot \underline{\phantom{51}}}{100} =
+\underline{\phantom{40,8}} \ \text{g}$$
+
+### Ejercicios
+
+1. ●● Se hacen reaccionar 5,6 g de hierro con 4 g de azufre según $\text{Fe} + \text{S} \rightarrow \text{FeS}$ (Fe = 56, S = 32, FeS = 88), con un rendimiento del 95 %. Calcula la masa real de sulfuro de hierro(II) obtenida.
+2. ●●● Se hacen reaccionar 10 g de carbonato de calcio con exceso de ácido clorhídrico según $\text{CaCO}_3 + 2 \ \text{HCl} \rightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2$ (CaCO₃ = 100, CO₂ = 44). Si el rendimiento del proceso es del 92 %, ¿cuántos gramos de CO₂ se desprenden realmente?
+
+## Resumen visual
+
+**El camino de un cálculo masa-masa**
+
+$$\text{g dato} \ \xrightarrow{\ \div M \ } \ \text{mol}
+\ \xrightarrow{\ \text{coeficientes} \ } \ \text{mol}
+\ \xrightarrow{\ \times M \ } \ \text{g pregunta}$$
+
+**El reactivo limitante**
+
+No lo decide la masa que tengas, sino los **moles comparados con la
+proporción de la ecuación**. El limitante manda; el otro sobra.
+
+**El rendimiento**
+
+$$r \ (\%) = \frac{\text{masa real}}{\text{masa teórica}} \cdot 100
+\qquad
+r \leq 100 \ \%$$
+
+**El orden en un problema combinado**
+
+$$\text{ajustar} \ \to \ \text{moles de cada reactivo} \ \to \
+\text{limitante} \ \to \ \text{masa teórica} \ \to \ \text{masa real}$$
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Ajustar con grupos poliatómicos completos ahorra trabajo cuando ese grupo no se rompe en la reacción.
+2. Los coeficientes de una ecuación ajustada son una proporción fija en moles, nunca en gramos.
+3. En un cálculo masa-masa siempre se cruza por los moles: nunca se salta directamente de gramos a gramos.
+4. El reactivo limitante es el que se agota antes según la proporción de moles, no el que pesa menos.
+5. El rendimiento compara la masa real con la masa teórica, y siempre es del 100 % o menos.
+:::
+
+## Autoevaluación
+
+1. Ajusta: $\text{Fe} + \text{O}_2 \rightarrow \text{Fe}_2\text{O}_3$.
+2. En $2 \ \text{H}_2 + \text{O}_2 \rightarrow 2 \ \text{H}_2\text{O}$, ¿cuántos moles de agua se obtienen a partir de 5 mol de hidrógeno?
+3. Calcula cuántos gramos de CaCO₃ (masa molar 100 g/mol) se obtienen a partir de 11 g de CO₂ (masa molar 44 g/mol) según $\text{Ca(OH)}_2 + \text{CO}_2 \rightarrow \text{CaCO}_3 + \text{H}_2\text{O}$.
+4. **Verdadero o falso, justificando:** «El reactivo que está en menor cantidad de gramos es siempre el reactivo limitante».
+5. Se hacen reaccionar 4 mol de Al con 4 mol de O₂ según $4 \ \text{Al} + 3 \ \text{O}_2 \rightarrow 2 \ \text{Al}_2\text{O}_3$. Determina el reactivo limitante.
+6. Calcula el rendimiento de una reacción en la que la masa teórica es 60 g y la masa real obtenida es 51 g.
+7. Si el rendimiento de un proceso es del 70 % y la masa teórica calculada es 25 g, ¿cuántos gramos se obtienen realmente?
+8. **Encuentra el error.** Un alumno calcula un rendimiento del 115 %. ¿Qué tiene que estar mal en sus cálculos o en sus datos?
+9. Explica con tus palabras la diferencia entre reactivo limitante y rendimiento de una reacción.
+10. Se hacen reaccionar 20 g de cinc con azufre en exceso según $\text{Zn} + \text{S} \rightarrow \text{ZnS}$ (Zn = 65,4, ZnS = 97,4), con un rendimiento del 85 %. Calcula la masa real de ZnS obtenida.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $4 \ \text{Fe} + 3 \ \text{O}_2 \rightarrow 2 \ \text{Fe}_2\text{O}_3$.
+
+2. $n = 5$ mol de H₂ dan 5 mol de H₂O, porque la proporción es 1 a 1.
+
+3. $n_{\text{CO}_2} = \frac{11}{44} = 0{,}25$ mol. Con proporción 1 a 1, salen 0,25 mol de CaCO₃: $m = 0{,}25 \cdot 100 = 25$ g.
+
+4. **Falso.** Lo decide el número de moles comparado con la proporción de la ecuación, no la masa en gramos: una sustancia con masa molar pequeña da más moles por gramo que una con masa molar grande.
+
+5. Con 4 mol de Al harían falta $4 \cdot 3/4 = 3$ mol de O₂. Como hay 4 mol de O₂ disponibles, sobra oxígeno: el **aluminio** es el limitante.
+
+6. $r = \frac{51}{60} \cdot 100 = 85 \ \%$.
+
+7. $m_{\text{real}} = \frac{70 \cdot 25}{100} = 17{,}5$ g.
+
+8. Un rendimiento no puede superar el 100 %, porque la masa teórica es el máximo posible según la ley de Lavoisier. Un resultado de 115 % indica un error: probablemente se ha calculado mal la masa teórica, se han pesado impurezas junto al producto, o se ha equivocado algún dato de la ecuación.
+
+9. El reactivo limitante determina cuánto producto es **posible** obtener como máximo, antes de tener en cuenta ninguna pérdida (es la masa teórica). El rendimiento indica qué porcentaje de esa masa teórica se obtiene realmente en la práctica, por las pérdidas inevitables del proceso.
+
+10. $n_{\text{Zn}} = \frac{20}{65{,}4} = 0{,}306$ mol, que dan la misma cantidad de mol de ZnS (proporción 1 a 1): $m_{\text{teórica}} = 0{,}306 \cdot 97{,}4 = 29{,}8$ g. Con rendimiento del 85 %: $m_{\text{real}} = \frac{85 \cdot 29{,}8}{100} = 25{,}3$ g.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Ajustar ecuaciones con compuestos ternarios | | | |
+| Interpretar coeficientes en moles | | | |
+| Cálculos estequiométricos masa-masa | | | |
+| Determinar el reactivo limitante | | | |
+| Calcular el rendimiento de una reacción | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Reactivos, productos y sobrantes"** — PhET Interactive Simulations, Universidad de Colorado. Trabaja el reactivo limitante y el exceso del apartado 4 de forma visual antes de pasar a los números. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/reactants-products-and-leftovers>
+- **Cálculos en reacciones químicas — FisQuiWeb** — Luis Ignacio García González, IES La Magdalena (Avilés). Ejercicios adicionales de cálculos masa-masa, masa-volumen y rendimiento para 4º ESO. Licencia CC BY-NC-SA 2.5 España. <https://fisquiweb.es/>

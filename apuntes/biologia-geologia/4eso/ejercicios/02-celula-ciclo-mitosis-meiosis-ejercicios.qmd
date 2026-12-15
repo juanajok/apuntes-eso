@@ -1,0 +1,74 @@
+---
+title: "Cuaderno de ejercicios — La célula: ciclo celular, mitosis y meiosis"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 2
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/4eso/02-celula-ciclo-mitosis-meiosis.qmd"
+solucionario: "apuntes/biologia-geologia/4eso/ejercicios/02-celula-ciclo-mitosis-meiosis-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 4º ESO. Texto completo y procedencia en curriculo/biologia-geologia-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante el diseño y la realización de modelos y diagramas y utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`02-celula-ciclo-mitosis-meiosis-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. El núcleo celular
+
+1. ● Completa de memoria una tabla con las cuatro estructuras del núcleo estudiadas y una función de cada una, sin mirar el apunte.
+2. ● ¿Qué le ocurre a la envoltura nuclear cuando el ADN se condensa en cromosomas?
+3. ●● Un técnico observa al microscopio una célula con el núcleo de aspecto granuloso y difuso, sin bastoncillos definidos. ¿Está esa célula dividiéndose? Justifícalo con el vocabulario del apartado.
+4. ●● Explica con tus propias palabras la diferencia entre cromatina y cromosoma usando una analogía distinta a la del apunte (por ejemplo, algo que se guarda enrollado y algo que se despliega).
+5. ●●● El nucleolo fabrica los componentes de los ribosomas, pero desaparece durante buena parte de la división celular. Razona por qué a la célula le conviene detener esa fabricación justo cuando se está dividiendo.
+6. ●●● Describe con palabras un esquema propio (qué dibujarías y con qué colores) que muestre la relación entre envoltura nuclear, poros, cromatina o cromosomas y nucleolo.
+
+## 2. El ciclo celular
+
+7. ● Ordena las cuatro etapas del ciclo celular y resume en una frase qué ocurre en cada una.
+8. ● ¿En qué etapa comprueba la célula que la copia de su ADN fue correcta, justo antes de dividirse?
+9. ●● Una célula de la mucosa intestinal completa su ciclo en 20 horas: 9 en G1, 7 en S, 3 en G2 y 1 en fase M. Calcula qué porcentaje del ciclo ocupa la interfase completa.
+10. ●● Explica por qué una célula que pierde la capacidad de comprobar en G2 corre un riesgo mayor que otra que simplemente acorta G1.
+11. ●●● Una levadura de panadería se reproduce por gemación (una forma de división celular) cada 90 minutos cuando tiene temperatura templada y azúcar disponible. Razona qué le pasaría a la duración de su ciclo si baja mucho la temperatura del ambiente, relacionándolo con qué etapa depende más de que las reacciones químicas vayan rápido.
+12. ●●● Busca información y explica por qué las células que fabrican la sangre en la médula ósea se dividen muchas más veces a lo largo de la vida que las células del músculo cardíaco, relacionando tu respuesta con el concepto de ciclo celular.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: cuando una célula está en la fase S duplicando su ADN, ¿ese material genético está como cromatina o como cromosoma? ¿Cuándo pasa a la otra forma?
+:::
+
+## 3. La mitosis: fases y función
+
+13. ● Ordena las cuatro fases de la mitosis, inventando tu propia forma de recordarlas (distinta a la regla del apunte).
+14. ● Nombra las tres funciones biológicas de la mitosis, con un ejemplo propio distinto a los del apartado para cada una.
+15. ●● Al observar una preparación de raíz de guisante germinado se ve una célula con los cromosomas condensados y agrupados en una sola fila en el centro, sin ninguna separación todavía. ¿En qué fase está y qué dos pistas lo confirman?
+16. ●● Una célula de perro tiene 78 cromosomas. Tras dividirse por mitosis, ¿cuántos cromosomas tendrá cada célula hija? Razónalo a partir de lo que ocurre en la fase S.
+17. ●●● Explica qué le pasaría a un tejido en regeneración, como la piel tras una herida, si un fallo impidiera que la envoltura nuclear se reconstruyera bien durante la telofase.
+18. ●●● Un investigador observa al microscopio varias células del mismo tejido, cada una en una fase distinta de la mitosis, dentro del mismo campo visual. Explica por qué es posible ver eso, aunque todas pertenezcan al mismo organismo y al mismo tejido.
+
+## 4. La meiosis: fases y variabilidad genética
+
+19. ● ¿Cuántas divisiones tiene la meiosis en total y cuántas células hijas produce?
+20. ● En la mitosis solo se separan las copias idénticas de cada cromosoma. Indica qué otra estructura, propia únicamente de la primera división meiótica, también tiene que separarse ahí.
+21. ●● Explica las dos fuentes de variabilidad genética de la meiosis, con un ejemplo propio de cada una distinto al de los hermanos.
+22. ●● Una especie de caracol de jardín tiene 18 cromosomas en sus células (9 pares). ¿Cuántos cromosomas tendrá cada uno de sus gametos tras la meiosis? Razónalo.
+23. ●●● Dos mellizos proceden de dos óvulos distintos, cada uno fecundado por un espermatozoide distinto. Explica por qué, aunque compartan los mismos padres, no son genéticamente idénticos, apoyándote en las dos fuentes de variabilidad de la meiosis.
+24. ●●● Describe (sin necesidad de construirlo) un modelo con gomas elásticas de dos colores para representar el intercambio de fragmentos entre cromosomas homólogos durante la profase I. Indica qué vas a representar, qué materiales usarías, cómo montarías el modelo y cómo comprobarías con un compañero que se entiende bien.
+
+## 5. Mitosis y meiosis, cara a cara
+
+25. ● Copia y completa de memoria una tabla comparativa entre mitosis y meiosis: número de divisiones, células hijas, número de cromosomas de las hijas y función.
+26. ● ¿Cuál de las dos divisiones celulares es la responsable de generar variabilidad genética?
+27. ●● Piensa en una célula de la médula ósea que fabrica glóbulos rojos y en un óvulo en formación dentro de un ovario. Indica de qué tipo de división procede cada una y razona tu respuesta apoyándote en la función que cumple cada célula.
+28. ●● Explica por qué se puede decir que la mitosis «conserva» mientras que la meiosis «mezcla».
+29. ●●● Encadena las ideas de los apartados 2 a 5: explica qué ocurriría si una célula que va a hacer meiosis tuviera un fallo en la fase S y no duplicara bien su ADN, y compáralo con qué pasaría si el mismo fallo ocurriera en una célula que va a hacer mitosis.
+30. ●●● **Encuentra el error.** Un compañero escribe: «la meiosis produce dos células idénticas para reparar tejidos, y la mitosis produce cuatro gametos distintos». Corrígelo explicando en qué se ha equivocado.

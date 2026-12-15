@@ -1,0 +1,73 @@
+---
+title: "Cuaderno de ejercicios — El movimiento"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 7
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/07-movimiento.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/07-movimiento-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`07-movimiento-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. El movimiento es relativo
+
+1. ● ¿Qué necesitamos definir siempre antes de poder decir si un cuerpo se mueve o está quieto?
+2. ● Estás sentado en un ascensor parado en la planta baja. Di un sistema de referencia respecto al cual estés quieto y otro respecto al cual te muevas.
+3. ●● Dos ciclistas circulan uno junto al otro a 25 km/h por una carretera llana. ¿Cómo ve un ciclista al otro? ¿Y una persona sentada en un banco junto a la carretera?
+4. ●●● En un barco que navega en línea recta, sueltas una pelota desde lo alto del mástil. Respecto al barco, ¿qué trayectoria dibuja la pelota al caer? ¿Y respecto a alguien que observa desde el muelle mientras el barco avanza?
+5. ●● Un pasajero de un avión en vuelo estable dice que "las nubes se mueven hacia atrás". ¿Tiene razón? Indica respecto a qué sistema de referencia.
+
+## 2. Trayectoria y distancia recorrida
+
+6. ● ¿Qué tipo de movimiento tiene una piedra atada a una cuerda que gira describiendo círculos?
+7. ● Indica el tipo de movimiento: un objeto que cae en caída libre en línea recta; una moto que toma una curva de la carretera.
+8. ●● Recorres 5 km hasta el instituto y vuelves después por el mismo camino. ¿Cuál es la distancia recorrida en el trayecto completo? ¿Y el desplazamiento?
+9. ●●● ¿Pueden coincidir la distancia recorrida y el desplazamiento cuando la trayectoria es curva? Razona tu respuesta.
+
+## 3. La velocidad
+
+10. ● Un ciclista recorre 60 km en 3 h. Calcula su velocidad en km/h.
+11. ● Pasa 54 km/h a m/s.
+12. ●● Una tortuga se mueve a 0,02 m/s. ¿Qué distancia recorre en 5 minutos?
+13. ●● Un excursionista grita frente a un acantilado situado a 680 m. Sabiendo que el sonido viaja a 340 m/s, calcula cuánto tarda el sonido en llegar hasta el acantilado.
+14. ●●● Diseña cómo medirías la velocidad media de una pelota que rueda por una rampa del patio del instituto. Indica qué medirías, con qué instrumentos y qué cuenta harías.
+
+## 4. El movimiento rectilíneo y uniforme
+
+15. ● ¿Qué dos condiciones debe cumplir un movimiento para ser un MRU?
+16. ●● Un patinador que se mueve en línea recta avanza 8 m cada segundo durante 12 s. ¿Es un MRU? ¿Cuál es su velocidad?
+17. ●● Un ascensor arranca desde parado y va ganando velocidad hasta alcanzar su velocidad de crucero. ¿Es un MRU en ese primer tramo? Justifica tu respuesta.
+18. ●●● Una noria gira a velocidad constante. ¿Es un MRU? Razona tu respuesta fijándote en su trayectoria.
+
+## 5. Las dos gráficas
+
+19. ● En una gráfica velocidad-tiempo, ¿qué magnitud representa el eje Y?
+20. ●● Un tramo horizontal en una gráfica velocidad-tiempo, ¿qué indica sobre el movimiento del cuerpo?
+21. ●● Describe la gráfica espacio-tiempo de un cuerpo que se mueve a 6 m/s durante 8 s. ¿A qué distancia llega?
+22. ●● Describe la gráfica velocidad-tiempo del mismo cuerpo del ejercicio anterior. ¿Qué forma tiene?
+23. ●●● Un ciclista recorre 40 m en 10 s, se detiene 8 s y después recorre 20 m en otros 10 s. Observa la @fig-grafica-movimiento-tramos, que representa este mismo recorrido, y describe el tramo A, el B y el C, indicando en cuál iba más rápido.
+
+   ![Gráfica espacio-tiempo del recorrido del ciclista, dividido en tres tramos.](figuras/grafica-movimiento-tramos.svg){#fig-grafica-movimiento-tramos fig-alt="Gráfica de espacio frente a tiempo con tres tramos. El tramo A va del origen hasta los diez segundos, subiendo de cero a cuarenta metros en línea recta. El tramo B va de los diez a los dieciocho segundos y es una línea horizontal a cuarenta metros: el cuerpo no avanza. El tramo C va de los dieciocho a los veintiocho segundos, subiendo de cuarenta a sesenta metros."}
+
+## Reto final
+
+24. ●● Un tren recorre 180 km en 2 h. Calcula su velocidad en km/h y en m/s.
+25. ●●● En una gráfica espacio-tiempo, la línea de un corredor es más empinada que la de un ciclista durante los primeros 5 s, y luego se vuelve horizontal mientras la del ciclista sigue subiendo con la misma inclinación de antes. Explica qué le ha pasado a cada uno.
+26. ●● Un motorista sale de un pueblo y llega a otro situado a 90 km en 1 h y 30 min. Calcula su velocidad media en km/h y conviértela a m/s.

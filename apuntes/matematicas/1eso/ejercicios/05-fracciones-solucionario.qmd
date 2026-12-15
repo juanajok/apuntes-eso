@@ -1,0 +1,120 @@
+---
+title: "Solucionario — Las fracciones"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/1eso/ejercicios/05-fracciones-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una fracción
+
+1. Numerador **7**, denominador **9**. Se lee «siete novenos».
+
+2. $\frac{3}{8}$ es **propia**. $\frac{6}{6}$ es **igual a la unidad**.
+   $\frac{9}{5}$ es **impropia**.
+
+3. $\frac{7}{20}$.
+
+4. Como fracción, $\frac{4}{7}$; como división, $4 : 7$.
+
+5. Un denominador de cero significaría repartir el todo entre **cero
+   partes**, y eso no describe ningún reparto real: no hay forma de dividir
+   algo en un número nulo de trozos, así que la expresión se queda sin
+   significado.
+
+## Soluciones — 2. Fracciones equivalentes
+
+6. $4 \cdot 15 = 60$ y $6 \cdot 10 = 60$. Coinciden, así que **sí** son
+   equivalentes.
+
+7. $\frac{2}{5} = \frac{2 \cdot 4}{5 \cdot 4} = \frac{8}{20}$.
+
+8. $\text{m.c.d.}(28,42) = 14$, luego $\frac{28}{42} = \frac{2}{3}$.
+
+9. $\text{m.c.d.}(45,60) = 15$, luego $\frac{45}{60} = \frac{3}{4}$.
+
+10. Por ejemplo: $\frac{8}{18}$, $\frac{12}{27}$, $\frac{16}{36}$. Hay
+    infinitas más porque se puede multiplicar el numerador y el denominador
+    por cualquier número natural, y los naturales no se acaban nunca.
+
+## Soluciones — 3. Comparar y ordenar
+
+11. Mismo denominador: gana el numerador mayor. $\frac{8}{11} >
+    \frac{5}{11}$.
+
+12. Mismo numerador: gana el denominador **menor**. $\frac{3}{4} >
+    \frac{3}{10}$, porque repartir entre menos partes deja trozos más
+    grandes.
+
+13. $\text{m.c.m.}(4,10) = 20$. $\frac{3}{4} = \frac{15}{20}$ y
+    $\frac{7}{10} = \frac{14}{20}$. Como $15 > 14$, resulta $\frac{3}{4} >
+    \frac{7}{10}$.
+
+14. $\frac{1}{4} < \frac{2}{3} < \frac{3}{4}$.
+
+15. $\frac{7}{5} = \frac{5}{5} + \frac{2}{5} = 1 + \frac{2}{5}$, así que cae
+    **entre 1 y 2**.
+
+## Soluciones — 4. Sumar y restar
+
+16. $\frac{4}{9} + \frac{3}{9} = \frac{7}{9}$.
+
+17. $\frac{8}{11} - \frac{3}{11} = \frac{5}{11}$, y ya es irreducible porque
+    11 es primo.
+
+18. $\text{m.c.m.}(4,6) = 12$. $\frac{3}{12} + \frac{2}{12} = \frac{5}{12}$.
+
+19. $\text{m.c.m.}(8,3) = 24$. $\frac{21}{24} - \frac{8}{24} =
+    \frac{13}{24}$.
+
+20. $\text{m.c.m.}(4,6,3) = 12$. $\frac{9}{12} + \frac{2}{12} - \frac{4}{12}
+    = \frac{7}{12}$.
+
+## Soluciones — 5. Multiplicar y dividir
+
+21. $\frac{5}{6} \cdot \frac{2}{9} = \frac{10}{54} = \frac{5}{27}$.
+
+22. $\frac{5}{8} : \frac{3}{4} = \frac{5}{8} \cdot \frac{4}{3} =
+    \frac{20}{24} = \frac{5}{6}$.
+
+23. $\frac{2}{5} \cdot \frac{10}{11} = \frac{20}{55} = \frac{4}{11}$.
+
+24. $10 : \frac{1}{4} = 40$.
+
+25. Dividir entre una fracción propia equivale a preguntar cuántas veces
+    cabe esa fracción en el número de partida. Como $\frac{2}{5}$ es menor
+    que la unidad, cabe **más de una vez por cada entero**, así que el
+    resultado sale mayor que el número con el que se empezó.
+
+## Soluciones — 6. La fracción de una cantidad
+
+26. $120 : 5 = 24$. $\frac{1}{5}$ de 120 son **24**.
+
+27. $88 : 4 = 22$, y $22 \cdot 3 = 66$. $\frac{3}{4}$ de 88 son **66**.
+
+28. $45 : 9 = 5$, y $5 \cdot 4 = 20$ ovejas. Los animales que no son ovejas
+    son $45 - 20 = 25$.
+
+29. $500 : 5 = 100$, y $100 \cdot 3 = 300$. El depósito contiene **300 L**.
+
+30. Primero gasto: $96 : 4 = 24$, así que me quedan $96 - 24 = 72$ €.
+    Después gasto $\frac{1}{3}$ de esos 72 €: $72 : 3 = 24$. Al final me
+    quedan $72 - 24 = 48$ €.
+
+## Reto final
+
+31. $\text{m.c.d.}(18,24) = 6$, luego $\frac{18}{24} = \frac{3}{4}$.
+    Sumando: $\text{m.c.m.}(4,6) = 12$, así que $\frac{9}{12} +
+    \frac{2}{12} = \frac{11}{12}$.
+
+32. Primero el producto: $\frac{3}{4} \cdot \frac{4}{5} = \frac{12}{20} =
+    \frac{3}{5}$. Para ordenar, reduzco las tres a treintavos:
+    $\frac{3}{5} = \frac{18}{30}$, $\frac{2}{3} = \frac{20}{30}$,
+    $\frac{5}{6} = \frac{25}{30}$. El orden de menor a mayor queda
+    $\frac{3}{5} < \frac{2}{3} < \frac{5}{6}$.
+
+33. $280 : 7 = 40$, y $40 \cdot 5 = 200$ libros de ficción. Los que no lo
+    son suman $280 - 200 = 80$.

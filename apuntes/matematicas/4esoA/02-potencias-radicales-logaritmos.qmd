@@ -1,0 +1,292 @@
+---
+title: "Potencias de exponente racional, radicales y logaritmos"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 2
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Potencias de exponente racional. Racionalización de denominadores.
+  Definición de logaritmo. Comprensión de la importancia, en ciertos
+  contextos, del concepto de orden de magnitud.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    donde: "Apartado 1: racionalizar un denominador monomio es una herramienta de cálculo que simplifica expresiones con radicales."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartados 2 y 4: comprobar con la calculadora que una fracción y su forma racionalizada dan el mismo valor decimal, y que las escalas logarítmicas (pH, Richter) se comportan como predicen sus propiedades."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 3: expresar con precisión el orden de magnitud de una cantidad, y compararlo con el de otra, es comunicar información numérica con terminología apropiada."
+objetivos:
+  - "Racionalizar denominadores monomios con radicales de cualquier índice"
+  - "Racionalizar denominadores binomios multiplicando por el conjugado"
+  - "Determinar el orden de magnitud de un número y comparar cantidades muy distintas"
+  - "Aplicar los logaritmos y sus propiedades a escalas reales como el pH, la escala Richter o los decibelios"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/01_Reales4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de potencias, radicales y logaritmos en 4º ESO A. Se comprobó que la potencia de exponente racional, las operaciones con radicales, la notación científica y la definición de logaritmo con sus propiedades ya se cubrieron en 3º de ESO (temas 2 y 3), por lo que este apunte se centra en el contenido genuinamente nuevo: la racionalización de denominadores (monomios y binomios), el orden de magnitud, y la aplicación de los logaritmos a escalas reales (pH, Richter, decibelios), que en 3º de ESO solo se mencionaron de pasada. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Racionalizar denominadores monomios con radicales de cualquier índice"
+    actividades: "Apartado 1 (Racionalización de denominadores monomios), ejemplo resuelto y ejercicios"
+    criterio: "1.2"
+  - objetivo: "Racionalizar denominadores binomios multiplicando por el conjugado"
+    actividades: "Apartado 2 (Racionalización de denominadores binomios), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+  - objetivo: "Determinar el orden de magnitud de un número y comparar cantidades muy distintas"
+    actividades: "Apartado 3 (Orden de magnitud), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+  - objetivo: "Aplicar los logaritmos y sus propiedades a escalas reales como el pH, la escala Richter o los decibelios"
+    actividades: "Apartado 4 (Logaritmos y escalas reales), ejemplo resuelto y ejercicios"
+    criterio: "3.3" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, comprobaciones numéricas explícitas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 4 retoma los logaritmos del tema 2 de 3º ESO en contextos reales (pH, terremotos, sonido), mostrando para qué sirve una herramienta que en su momento se presentó de forma más abstracta."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Radicales, potencia de exponente fraccionario, definición y propiedades de los logaritmos (temas 2 y 3, 3º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Racionalizar** denominadores monomios.
+2. **Racionalizar** denominadores binomios usando el conjugado.
+3. **Determinar** el orden de magnitud de un número.
+4. **Aplicar** los logaritmos a escalas reales.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2 (3º ESO): simplifica $\sqrt[3]{54}$.
+2. Del tema 2 (3º ESO): calcula $\log_2 8$.
+3. ¿Cuánto vale $(a+b)(a-b)$, según la igualdad notable ya conocida?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $54=2\cdot3^3$, así que $\sqrt[3]{54}=3\sqrt[3]{2}$.
+2. $\log_2 8=3$, porque $2^3=8$.
+3. $(a+b)(a-b)=a^2-b^2$: suma por diferencia es diferencia de cuadrados.
+
+La tercera respuesta es la clave de este tema: multiplicar por el
+conjugado convierte una resta de raíces cuadradas en una resta de
+cuadrados, sin ninguna raíz.
+:::
+
+## Un denominador incómodo
+
+$\frac{1}{\sqrt{2}}$ y $\frac{\sqrt{2}}{2}$ son el mismo número, pero el
+segundo es mucho más cómodo para operar a mano: no tiene una raíz en el
+denominador. Convertir el primero en el segundo se llama
+**racionalizar**, y este tema enseña a hacerlo incluso cuando el
+denominador tiene una suma o una resta de raíces.
+
+## 1. Racionalización de denominadores monomios
+
+Para quitar una raíz del denominador, se multiplican numerador y
+denominador por la expresión que convierta esa raíz en un número entero.
+
+### Ejemplo resuelto
+
+*Racionaliza $\frac{1}{\sqrt{5}}$ y $\frac{3}{\sqrt[3]{2}}$.*
+
+$$\frac{1}{\sqrt{5}} = \frac{1\cdot\sqrt{5}}{\sqrt{5}\cdot\sqrt{5}} = \frac{\sqrt{5}}{5}$$
+
+Para la raíz cúbica, multiplico por $\sqrt[3]{4}$, porque
+$\sqrt[3]{2}\cdot\sqrt[3]{4}=\sqrt[3]{8}=2$:
+
+$$\frac{3}{\sqrt[3]{2}} = \frac{3\cdot\sqrt[3]{4}}{\sqrt[3]{2}\cdot\sqrt[3]{4}} = \frac{3\sqrt[3]{4}}{2}$$
+
+::: {.callout-tip title="Recuerda"}
+Con índice 2, se multiplica por la misma raíz. Con índice 3, hay que
+completar hasta que el radicando llegue a un cubo perfecto (por ejemplo,
+$\sqrt[3]{2}$ se completa con $\sqrt[3]{4}$, porque $2\cdot4=8=2^3$).
+:::
+
+### Ejercicios
+
+1. ● Racionaliza $\frac{1}{\sqrt{3}}$.
+2. ● Racionaliza $\frac{5}{\sqrt{2}}$.
+3. ●● Racionaliza $\frac{2}{\sqrt[3]{3}}$ (multiplica por $\sqrt[3]{9}$, ya que $\sqrt[3]{3}\cdot\sqrt[3]{9}=\sqrt[3]{27}=3$).
+4. ●●● Racionaliza $\frac{1}{\sqrt[3]{4}}$ (pista: ¿por qué raíz cúbica hay que multiplicar para que $\sqrt[3]{4}$ se convierta en un número entero?).
+
+## 2. Racionalización de denominadores binomios
+
+Cuando el denominador es una suma o resta con una raíz cuadrada, se
+multiplica por su **conjugado** (el mismo binomio cambiando el signo
+central), aplicando la igualdad notable $(a+b)(a-b)=a^2-b^2$ para que
+desaparezca la raíz del denominador.
+
+### Ejemplo resuelto
+
+*Racionaliza $\frac{1}{\sqrt{5}-2}$.*
+
+El conjugado de $\sqrt{5}-2$ es $\sqrt{5}+2$:
+
+$$\frac{1}{\sqrt{5}-2} = \frac{1\cdot(\sqrt{5}+2)}{(\sqrt{5}-2)(\sqrt{5}+2)} = \frac{\sqrt{5}+2}{5-4} = \frac{\sqrt{5}+2}{1} = \sqrt{5}+2$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Multiplicar solo el denominador por el conjugado, y olvidar multiplicar
+también el numerador. Al racionalizar, numerador y denominador se
+multiplican **siempre** por lo mismo, igual que al ampliar una fracción.
+:::
+
+### Ejercicios
+
+1. ● Racionaliza $\frac{1}{\sqrt{2}+1}$.
+2. ● Racionaliza $\frac{1}{\sqrt{7}-1}$.
+3. ●● Racionaliza $\frac{2}{\sqrt{3}-1}$.
+4. ●●● Racionaliza $\frac{1}{\sqrt{6}+\sqrt{2}}$.
+
+### Ejemplo a medias
+
+*Racionaliza $\frac{1}{\sqrt{3}+2}$.*
+
+Conjugado: $\sqrt{3}-\underline{\phantom{2}}$.
+
+$$\frac{1}{\sqrt{3}+2} = \frac{\sqrt{3}-\underline{\phantom{2}}}{(\sqrt{3})^2-\underline{\phantom{2}}^2} = \frac{\sqrt{3}-2}{\underline{\phantom{-1}}}$$
+
+## 3. Orden de magnitud
+
+El **orden de magnitud** de un número es la potencia de 10 más cercana a
+su valor: el exponente de esa potencia en su notación científica.
+Comparar órdenes de magnitud permite valorar cuánto más grande o pequeña
+es una cantidad que otra, sin manejar todas sus cifras.
+
+### Ejemplo resuelto
+
+*El diámetro de un átomo es aproximadamente $10^{-10}$ m, y el diámetro de
+la Tierra es aproximadamente $10^{7}$ m. ¿Cuántos órdenes de magnitud los
+separan?*
+
+$$7 - (-10) = 17$$
+
+La Tierra es, en orden de magnitud, $10^{17}$ veces mayor que un átomo:
+una diferencia enorme, difícil de imaginar sin esta herramienta.
+
+### Ejercicios
+
+1. ● ¿Cuál es el orden de magnitud de $3{,}2\times10^5$?
+2. ● ¿Cuál es el orden de magnitud de $7{,}8\times10^{-3}$?
+3. ●● El grosor de un cabello es aproximadamente $10^{-4}$ m y la altura de un edificio es aproximadamente $10^{2}$ m. ¿Cuántos órdenes de magnitud de diferencia hay?
+4. ●●● La distancia Tierra-Luna es aproximadamente $3{,}8\times10^{8}$ m y la distancia Tierra-Sol es aproximadamente $1{,}5\times10^{11}$ m. ¿Cuántos órdenes de magnitud más lejos está el Sol que la Luna?
+
+## 4. Logaritmos y escalas reales
+
+Muchas escalas científicas son logarítmicas: cada unidad que se sube
+representa multiplicar por 10 (o por otro factor fijo) la cantidad real.
+
+- **pH**: $\text{pH}=-\log[H^+]$, donde $[H^+]$ es la concentración de iones hidrógeno.
+- **Escala Richter**: cada punto multiplica por 10 la amplitud de las ondas sísmicas.
+- **Decibelios**: $dB=10\log(I/I_0)$, donde $I_0$ es una intensidad de referencia.
+
+### Ejemplo resuelto
+
+*Calcula el pH de una disolución con $[H^+]=10^{-3}$ mol/L. ¿Cuántas veces
+más concentración de iones $H^+$ tiene esa disolución que otra de pH 6?*
+
+$$\text{pH} = -\log(10^{-3}) = -(-3) = 3$$
+
+La diferencia entre pH 3 y pH 6 es de 3 unidades, y cada unidad
+multiplica por 10 la concentración:
+
+$$10^{6-3} = 10^3 = 1\,000$$
+
+La disolución de pH 3 tiene **1 000 veces más** concentración de iones
+$H^+$ que la de pH 6 (por eso es mucho más ácida).
+
+::: {.callout-note title="Vocabulario"}
+- **Orden de magnitud**: el exponente de la potencia de 10 que mejor aproxima un número.
+- **Escala logarítmica**: una escala en la que cada unidad representa multiplicar (no sumar) la cantidad real por un factor fijo.
+:::
+
+### Ejercicios
+
+1. ● Calcula el pH de una disolución con $[H^+]=10^{-7}$ mol/L (el agua pura).
+2. ● Calcula el pH de una disolución con $[H^+]=10^{-1}$ mol/L.
+3. ●● Dos terremotos tienen magnitudes Richter 5 y 7. Sabiendo que cada punto multiplica por 10 la amplitud de las ondas sísmicas, ¿cuántas veces mayor es la amplitud del terremoto de magnitud 7 respecto al de magnitud 5?
+4. ●●● Si una intensidad de sonido $I$ es 100 veces mayor que la intensidad de referencia $I_0$, calcula cuántos decibelios representa, usando $dB=10\log(I/I_0)$.
+
+## Resumen visual
+
+**Racionalizar (monomio)**: multiplicar por la raíz que complete el radicando hasta una potencia perfecta.
+
+**Racionalizar (binomio)**: multiplicar por el conjugado, usando $(a+b)(a-b)=a^2-b^2$.
+
+**Orden de magnitud**: el exponente de la potencia de 10 más cercana.
+
+**Escalas logarítmicas**: cada unidad multiplica por un factor fijo la cantidad real.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Racionalizar un denominador monomio consiste en completar el radicando hasta una potencia perfecta.
+2. Racionalizar un denominador binomio consiste en multiplicar por su conjugado.
+3. El orden de magnitud es el exponente de la potencia de 10 más cercana a un número.
+4. Restar los órdenes de magnitud de dos cantidades dice cuántas veces (en potencias de 10) se diferencian.
+5. En una escala logarítmica, cada unidad multiplica la cantidad real por un factor fijo, no la suma.
+:::
+
+## Autoevaluación
+
+1. Racionaliza $\frac{1}{\sqrt{7}}$.
+2. Racionaliza $\frac{4}{\sqrt{2}}$.
+3. Racionaliza $\frac{1}{\sqrt{5}+1}$.
+4. Racionaliza $\frac{3}{\sqrt{6}-2}$.
+5. ¿Cuál es el orden de magnitud de $9{,}1\times10^{-6}$?
+6. La masa de la Tierra es aproximadamente $10^{24}$ kg y la de una persona, aproximadamente $10^2$ kg. ¿Cuántos órdenes de magnitud las separan?
+7. Calcula el pH de una disolución con $[H^+]=10^{-9}$ mol/L.
+8. **Verdadero o falso, justificando:** «Al racionalizar, el valor numérico de la fracción no cambia, solo su forma de escribirla».
+9. **Encuentra el error.** Un alumno racionaliza $\frac{1}{\sqrt{2}+1}$ multiplicando solo el denominador por $\sqrt{2}-1$, sin tocar el numerador. ¿Por qué está mal?
+10. Explica con tus palabras qué significa que dos cantidades se diferencien en 3 órdenes de magnitud.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $\frac{1}{\sqrt{7}}=\frac{\sqrt{7}}{7}$.
+
+2. $\frac{4}{\sqrt{2}}=\frac{4\sqrt{2}}{2}=2\sqrt{2}$.
+
+3. $\frac{1}{\sqrt{5}+1}=\frac{\sqrt{5}-1}{5-1}=\frac{\sqrt{5}-1}{4}$.
+
+4. $\frac{3}{\sqrt{6}-2}=\frac{3(\sqrt{6}+2)}{6-4}=\frac{3\sqrt{6}+6}{2}$.
+
+5. $10^{-6}$.
+
+6. $24-2=22$ órdenes de magnitud.
+
+7. $\text{pH}=-\log(10^{-9})=9$.
+
+8. **Verdadero.** Racionalizar multiplica numerador y denominador por el mismo número (equivalente a multiplicar por 1), así que el valor de la fracción no cambia, solo su forma.
+
+9. Porque al racionalizar hay que multiplicar **toda la fracción** (numerador y denominador) por el conjugado, no solo el denominador; si no, el valor de la fracción cambiaría.
+
+10. Que una es, aproximadamente, $10^3=1\,000$ veces mayor (o menor) que la otra: cada orden de magnitud de diferencia multiplica o divide la cantidad por 10.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Racionalizar denominadores monomios | | | |
+| Racionalizar denominadores binomios | | | |
+| Determinar el orden de magnitud | | | |
+| Aplicar logaritmos a escalas reales | | | |
+:::
+
+## Para ampliar
+
+- **Racionalización de radicales — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Escala de pH interactiva — PhET Interactive Simulations, Universidad de Colorado** — Simulación para explorar el pH de sustancias cotidianas. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/ph-scale>

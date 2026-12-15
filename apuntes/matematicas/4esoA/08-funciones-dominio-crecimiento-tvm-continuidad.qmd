@@ -1,0 +1,311 @@
+---
+title: "Funciones: dominio, crecimiento, TVM y continuidad"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 8
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Dominio de definición de una función. Crecimiento y decrecimiento. Tasa
+  de variación media como medida de la variación de una función en un
+  intervalo. Funciones continuas y discontinuas. Tipos de discontinuidad.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "7.1"
+    texto: "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    donde: "Apartado 1: leer una función dada por su fórmula o por tramos para determinar su dominio y clasificar el tipo de discontinuidad que presenta."
+  - codigo: "5.1"
+    texto: "Deducir relaciones entre los conocimientos y experiencias matemáticas, formando un todo coherente."
+    donde: "Apartado 2: conectar la definición formal de crecimiento y decrecimiento con la idea de pendiente (2º ESO) y con el comportamiento de la parábola en torno al vértice (3º ESO), ya conocidas."
+  - codigo: "8.1"
+    texto: "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos, utilizando diferentes medios, incluidos los digitales, con coherencia, claridad y terminología apropiada."
+    donde: "Apartado 3: calcular la tasa de variación media de una función en un contexto real e interpretar su significado y sus unidades con terminología apropiada."
+objetivos:
+  - "Determinar el dominio de una función y clasificar sus discontinuidades (evitable, de salto finito o de salto infinito) a partir de su expresión o de una tabla de valores"
+  - "Estudiar la monotonía de una función (intervalos de crecimiento, decrecimiento y constancia) a partir de una tabla de valores o una gráfica"
+  - "Calcular la tasa de variación media de una función entre dos puntos e interpretar su significado en un contexto real"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/06_Funciones4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de las características generales de una función (apartados 2.1 a 2.3: dominio y continuidad, monotonía, tasa de variación) en 4º ESO A. Se comprobó que el concepto intuitivo de función, los ejes de coordenadas y la lectura de gráficas ya se trabajaron en cursos anteriores (representaciones de funciones lineales en 2º ESO y de la función cuadrática en 3º ESO), por lo que este apunte se centra en formalizar tres ideas nuevas: el dominio y la clasificación de discontinuidades, la monotonía como concepto general (no solo para rectas o parábolas), y la tasa de variación media. Los extremos (máximos y mínimos) y las funciones definidas a trozos se dejan para el tema 9, donde se retoman junto con la derivación aproximada. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Determinar el dominio de una función y clasificar sus discontinuidades (evitable, de salto finito o de salto infinito) a partir de su expresión o de una tabla de valores"
+    actividades: "Apartado 1 (Dominio y continuidad), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Estudiar la monotonía de una función (intervalos de crecimiento, decrecimiento y constancia) a partir de una tabla de valores o una gráfica"
+    actividades: "Apartado 2 (Crecimiento, decrecimiento y constancia), ejemplo resuelto y ejercicios"
+    criterio: "5.1"
+  - objetivo: "Calcular la tasa de variación media de una función entre dos puntos e interpretar su significado en un contexto real"
+    actividades: "Apartado 3 (Tasa de variación media), ejemplo resuelto y ejercicios"
+    criterio: "8.1"
+dua:
+  representacion: "El mismo par de ideas (dominio/continuidad, crecimiento/decrecimiento) se presenta primero con fórmulas y después con tablas de valores, para que quien prefiera cada representación tenga un punto de entrada."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 3 usa un contexto de población de un pueblo a lo largo de los años, mostrando que la TVM tiene un significado real (habitantes por año) y no es solo una fórmula abstracta."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Pendiente de una recta y su signo (tema 7, 2º ESO); vértice y crecimiento/decrecimiento de una parábola (tema 8, 3º ESO); dominio de una raíz cuadrada (tema 6) y de una fracción algebraica (tema 7), ambos de este curso |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Determinar** el dominio de una función y **clasificar** sus discontinuidades.
+2. **Estudiar** la monotonía de una función: dónde crece, decrece o se mantiene constante.
+3. **Calcular** la tasa de variación media e **interpretarla** en un contexto real.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula los valores de $x$ para los que existe $\sqrt{x-3}$ (tema 6).
+2. Calcula para qué valor de $x$ se anula el denominador de $\dfrac{1}{x-5}$ (tema 7).
+3. En la parábola $y=x^2-4x+3$ (tema 8, 3º ESO), ¿antes o después del vértice $x=2$ es decreciente?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x-3\ge0 \Rightarrow x\ge3$.
+2. $x-5=0 \Rightarrow x=5$.
+3. Antes del vértice ($x<2$) es decreciente; después ($x>2$) es creciente.
+
+Este tema retoma esas tres ideas: dónde "falla" una función (dominio),
+qué ocurre en el punto donde falla (continuidad), y cómo formalizar el
+crecimiento y el decrecimiento que ya intuyes de la parábola.
+:::
+
+## Lo que ya sabes leer en una gráfica
+
+Ya sabes representar una recta y una parábola, y sabes que la parábola
+crece en un tramo y decrece en otro. Este tema pone nombre y precisión a
+esas ideas para **cualquier función**, no solo para rectas y parábolas:
+dónde está definida (dominio), si su gráfica se puede dibujar sin
+levantar el lápiz (continuidad), dónde crece o decrece (monotonía), y
+cuánto varía entre dos puntos (tasa de variación media).
+
+## 1. Dominio y continuidad
+
+::: {.callout-note title="Vocabulario"}
+El **dominio** de una función es el conjunto de valores de $x$ para los
+que la función está definida. Una función es **continua** en un punto si
+su gráfica no tiene ningún "salto" en él; si lo tiene, se dice que es
+**discontinua** en ese punto, y la discontinuidad puede ser:
+
+- **Evitable**: la gráfica se aproxima a un valor por ambos lados, pero ese punto concreto "falta" o está desplazado.
+- **De salto finito**: la gráfica se aproxima a dos valores distintos (pero finitos) por la izquierda y por la derecha.
+- **De salto infinito**: al menos uno de los dos lados se dispara hacia $+\infty$ o $-\infty$.
+:::
+
+![Los tres tipos de discontinuidad, vistos de cerca alrededor de x = a.](figuras/tipos-discontinuidad.svg){#fig-tipos-discontinuidad fig-alt="Tres gráficas pequeñas, una junto a otra, cada una centrada en un punto x igual a a marcado con una línea vertical de puntos. La primera, en azul, muestra una discontinuidad evitable: la curva se acerca por ambos lados a un mismo valor, marcado con un círculo hueco porque ahí falta o difiere el valor real de la función, mientras que un círculo relleno más abajo, en la misma vertical, señala el valor que realmente toma f en a. La segunda, en naranja, muestra una discontinuidad de salto finito: la curva de la izquierda se acerca a un valor con un círculo hueco, y la curva de la derecha arranca en un valor claramente más alto con un círculo relleno; hay un salto entre ambos, pero los dos valores son finitos. La tercera, en dorado, muestra una discontinuidad de salto infinito: la línea vertical de puntos es ahora una asíntota vertical, la rama de la izquierda se hunde hacia abajo sin límite al acercarse a a, y la rama de la derecha sale disparada hacia arriba sin límite justo después de a."}
+
+Para una función dada por una fórmula, el dominio se calcula excluyendo
+los valores de $x$ que no tienen sentido: los que anulan un denominador
+(tema 7), o los que hacen negativo el radicando de una raíz de índice par
+(tema 6).
+
+### Ejemplo resuelto
+
+*Calcula el dominio de $f(x)=\dfrac{1}{x-2}$ y estudia su continuidad en
+$x=2$.*
+
+El denominador se anula en $x-2=0 \Rightarrow x=2$, así que la función no
+está definida en ese punto:
+
+$$\text{Dom}(f) = \mathbb{R} - \{2\}$$
+
+Para ver qué tipo de discontinuidad presenta en $x=2$, calculo valores de
+$f$ muy cerca de $2$ por ambos lados:
+
+| $x$ | $1{,}9$ | $1{,}99$ | $2$ | $2{,}01$ | $2{,}1$ |
+|---|---|---|---|---|---|
+| $f(x)$ | $-10$ | $-100$ | no existe | $100$ | $10$ |
+
+Al acercarme a $x=2$ por la izquierda, $f(x)$ se hace enormemente
+negativo; por la derecha, enormemente positivo. Es una **discontinuidad
+de salto infinito** en $x=2$.
+
+::: {.callout-tip title="Recuerda"}
+Toda función **polinómica** (sin denominadores ni raíces) tiene por
+dominio todo $\mathbb{R}$ y es continua en todo su dominio: nunca presenta
+discontinuidades.
+:::
+
+### Ejercicios
+
+1. ● Calcula el dominio de $f(x)=\dfrac{3}{x+4}$.
+2. ● Calcula el dominio de $f(x)=\sqrt{x-1}$.
+3. ●● Calcula el dominio de $f(x)=x^2-5x+6$ (¿tiene alguna restricción?).
+4. ●●● Una función definida a trozos vale $f(x)=x+1$ si $x<3$ y $f(x)=x+5$ si $x\ge3$. Calcula el valor al que se aproxima $f$ por la izquierda de $x=3$, el valor al que se aproxima por la derecha, y clasifica el tipo de discontinuidad.
+
+### Ejemplo a medias
+
+*Calcula el dominio de $f(x)=\sqrt{2x-8}$.*
+
+El radicando no puede ser negativo:
+
+$$2x-8\ge 0$$
+
+Despejo $x$:
+
+$$2x\ge \underline{\phantom{8}} \ \Rightarrow\ x\ge \underline{\phantom{4}}$$
+
+Dominio: $\text{Dom}(f)=[\underline{\phantom{4}}, +\infty)$.
+
+## 2. Crecimiento, decrecimiento y constancia
+
+::: {.callout-note title="Vocabulario"}
+Una función es **creciente** en un intervalo si, al aumentar $x$, también
+aumenta $f(x)$. Es **decreciente** si, al aumentar $x$, disminuye
+$f(x)$. Es **constante** si $f(x)$ no cambia. Una función es **monótona**
+en un intervalo cuando es únicamente creciente o únicamente decreciente en
+él.
+:::
+
+### Ejemplo resuelto
+
+*Estudia la monotonía de la función dada por esta tabla de valores.*
+
+| $x$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|---|---|---|---|---|---|---|---|
+| $f(x)$ | $5$ | $3$ | $1$ | $1$ | $1$ | $4$ | $8$ |
+
+Comparo cada valor con el siguiente: de $x=0$ a $x=2$, $f(x)$ baja
+($5\to3\to1$): **decreciente**. De $x=2$ a $x=4$, $f(x)$ no cambia
+($1,1,1$): **constante**. De $x=4$ a $x=6$, $f(x)$ sube ($1\to4\to8$):
+**creciente**.
+
+$$\text{Decreciente en } [0,2] \qquad \text{Constante en } [2,4] \qquad \text{Creciente en } [4,6]$$
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir el signo de $f(x)$ (si los valores son positivos o negativos)
+con el crecimiento o decrecimiento (si los valores suben o bajan). Una
+función puede tener valores negativos y ser creciente: por ejemplo, si
+pasa de $f(x)=-5$ a $f(x)=-1$, sigue siendo creciente, porque el valor
+**aumenta** (de $-5$ a $-1$), aunque siga siendo negativo.
+:::
+
+### Ejercicios
+
+1. ● Con la tabla $x=\{0,1,2,3\}$, $f(x)=\{2,4,6,8\}$, indica si la función es creciente, decreciente o constante.
+2. ● Con la tabla $x=\{0,1,2,3\}$, $f(x)=\{9,9,9,9\}$, indica si la función es creciente, decreciente o constante.
+3. ●● Con la tabla $x=\{0,1,2,3,4\}$, $f(x)=\{-3,-1,-1,0,3\}$, indica en qué tramos es creciente, decreciente o constante.
+4. ●●● Explica por qué la función $f(x)=-x^2+4x$ (una parábola cóncava, tema 8 de 3º ESO) es creciente en $(-\infty,2)$ y decreciente en $(2,+\infty)$, sabiendo que su vértice está en $x=2$.
+
+## 3. Tasa de variación media
+
+::: {.callout-note title="Vocabulario"}
+La **tasa de variación media (TVM)** de una función entre dos puntos
+$x_1$ y $x_2$ mide cuánto varía, en promedio, la función por cada unidad
+de $x$:
+
+$$\text{TVM} = \frac{f(x_2)-f(x_1)}{x_2-x_1}$$
+
+Si la TVM es positiva, la función crece (en promedio) en ese intervalo;
+si es negativa, decrece.
+:::
+
+### Ejemplo resuelto
+
+*La población de un pueblo (en habitantes) sigue $f(t)$, donde $t$ son
+los años desde 2020. Se sabe que $f(0)=1\,200$ y $f(4)=1\,600$. Calcula la
+TVM entre 2020 y 2024, e interpreta el resultado.*
+
+$$\text{TVM} = \frac{f(4)-f(0)}{4-0} = \frac{1\,600-1\,200}{4} = \frac{400}{4} = 100$$
+
+La TVM es $100$ habitantes/año: en promedio, el pueblo ganó $100$
+habitantes cada año entre 2020 y 2024.
+
+Si además $f(6)=1\,550$, la TVM entre 2024 y 2026 es:
+
+$$\text{TVM} = \frac{f(6)-f(4)}{6-4} = \frac{1\,550-1\,600}{2} = \frac{-50}{2} = -25$$
+
+La TVM es negativa ($-25$ habitantes/año): en ese periodo, la población
+**disminuyó** en promedio.
+
+::: {.callout-tip title="Recuerda"}
+La TVM depende del intervalo elegido: la misma función puede tener una
+TVM positiva en un tramo y negativa en otro, igual que puede ser
+creciente en un tramo y decreciente en otro.
+:::
+
+### Ejercicios
+
+1. ● Calcula la TVM de $f(x)=2x+3$ entre $x=1$ y $x=4$.
+2. ● Un depósito tiene $f(0)=800$ litros y $f(5)=650$ litros. Calcula la TVM entre $t=0$ y $t=5$, e interpreta el signo del resultado.
+3. ●● Calcula la TVM de $f(x)=x^2$ entre $x=1$ y $x=3$, y entre $x=3$ y $x=5$. ¿Es la misma?
+4. ●●● Con la tabla del apartado 2 ($x=0,\dots,6$; $f(x)=5,3,1,1,1,4,8$), calcula la TVM entre $x=0$ y $x=6$, y compárala con la TVM entre $x=0$ y $x=2$.
+
+## Resumen visual
+
+**Dominio y continuidad**: excluir del dominio lo que anula un denominador o hace negativo un radicando → clasificar el salto (evitable, finito, infinito) si lo hay.
+
+**Monotonía**: comparar valores consecutivos → creciente (sube), decreciente (baja), constante (no cambia).
+
+**TVM**: $\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$ → positiva si crece, negativa si decrece, y su valor tiene unidades del contexto (€/mes, hab/año...).
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El dominio de una función excluye los valores de $x$ que anulan un denominador o dan un radicando negativo.
+2. Una discontinuidad puede ser evitable, de salto finito o de salto infinito.
+3. Una función es creciente, decreciente o constante en un intervalo según suba, baje o se mantenga su valor.
+4. La tasa de variación media es $\text{TVM}=\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$.
+5. El signo de la TVM indica si la función crece o decrece en promedio en ese intervalo, y sus unidades dan significado al resultado.
+:::
+
+## Autoevaluación
+
+1. Calcula el dominio de $f(x)=\dfrac{5}{x-7}$.
+2. Calcula el dominio de $f(x)=\sqrt{x+6}$.
+3. Calcula el dominio de $f(x)=3x-2$ (¿tiene alguna restricción?).
+4. Con la tabla $x=\{0,1,2,3,4\}$, $f(x)=\{10,7,4,4,6\}$, indica en qué tramos es creciente, decreciente o constante.
+5. Calcula la TVM de $f(x)=x^2$ entre $x=0$ y $x=2$.
+6. Una cuenta bancaria tiene $f(0)=500$ € y $f(3)=800$ €. Calcula la TVM entre $t=0$ y $t=3$, e interpreta el resultado con sus unidades.
+7. Clasifica el tipo de discontinuidad de $f(x)=\dfrac{2}{x-1}$ en $x=1$ (piensa en qué ocurre al acercarte a $x=1$ por ambos lados).
+8. **Verdadero o falso, justificando:** «Si el dominio de una función es todo $\mathbb{R}$, la función es necesariamente continua en todo punto».
+9. **Encuentra el error.** Un alumno calcula la TVM de $f(x)=x^2$ entre $x=-2$ y $x=2$ haciendo $\dfrac{f(2)-f(-2)}{2-(-2)}$ y, como le da $0$, concluye que "la función es constante en ese intervalo". ¿Qué falla en su razonamiento?
+10. Explica con tus palabras la diferencia entre el dominio de una función y su continuidad.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $x-7\neq0 \Rightarrow$ Dom$(f)=\mathbb{R}-\{7\}$.
+
+2. $x+6\ge0 \Rightarrow x\ge-6 \Rightarrow$ Dom$(f)=[-6,+\infty)$.
+
+3. Es una función polinómica (de primer grado): Dom$(f)=\mathbb{R}$, sin restricciones.
+
+4. Decreciente en $[0,2]$ (de $10$ a $4$), constante en $[2,3]$ (se mantiene en $4$), creciente en $[3,4]$ (de $4$ a $6$).
+
+5. $\text{TVM}=\dfrac{f(2)-f(0)}{2-0}=\dfrac{4-0}{2}=2$.
+
+6. $\text{TVM}=\dfrac{800-500}{3-0}=\dfrac{300}{3}=100$ €/mes (o la unidad de tiempo que sea $t$): la cuenta gana, en promedio, $100$ € por unidad de tiempo.
+
+7. Al acercarse a $x=1$ por la izquierda, $f(x)$ se hace muy negativo; por la derecha, muy positivo (igual que en el ejemplo resuelto del apartado 1): discontinuidad de **salto infinito**.
+
+8. **Falso.** El dominio y la continuidad son ideas relacionadas pero distintas: una función puede estar definida en todo $\mathbb{R}$ (dominio completo) y aun así tener saltos, si su fórmula cambia de tramo en tramo (función a trozos) sin coincidir en el punto de cambio.
+
+9. Que la TVM sea $0$ entre dos puntos no significa que la función sea constante en todo el intervalo: $f(x)=x^2$ decrece de $x=-2$ a $x=0$ y luego crece de $x=0$ a $x=2$, compensándose el cambio total, pero no es constante en ningún punto de ese tramo.
+
+10. El dominio es el conjunto de valores de $x$ para los que la función existe (está definida); la continuidad se refiere a si, dentro de ese dominio, la gráfica se puede dibujar sin saltos. Una función puede tener un dominio muy amplio y aun así ser discontinua en algún punto de él.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Determinar el dominio y clasificar discontinuidades | | | |
+| Estudiar la monotonía de una función | | | |
+| Calcular e interpretar la tasa de variación media | | | |
+:::
+
+## Para ampliar
+
+- **Funciones: dominio, continuidad y monotonía — Proyecto Descartes (RED Descartes)** — Escenas interactivas para explorar gráficas y sus propiedades. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Clásico** — Para representar funciones y comprobar visualmente su dominio, continuidad y monotonía. <https://www.geogebra.org/classic>

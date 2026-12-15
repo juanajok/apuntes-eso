@@ -1,0 +1,76 @@
+---
+title: "Solucionario — El enlace químico"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/05-enlace-quimico-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Por qué se unen los átomos
+
+1. Todos buscan quedarse con ocho electrones en su última capa (o dos, en el caso del hidrógeno y el helio), es decir, alcanzar una configuración estable de gas noble.
+
+2. La electronegatividad de los átomos que participan en el enlace: si es muy distinta entre ambos, unos electrones se transfieren por completo (iónico); si es alta y parecida en los dos, se comparten (covalente); si es baja en muchos átomos idénticos, se ceden a un conjunto común (metálico).
+
+3. Iónico: el litio, poco electronegativo, cederá su electrón sobrante al flúor, mucho más electronegativo, que lo necesita para completar su octeto.
+
+4. Covalente. Como ambos átomos de nitrógeno tienen la misma electronegatividad, ninguno puede arrebatarle electrones al otro; la única forma de que los dos completen su octeto es compartiendo electrones entre sí.
+
+## Soluciones — 2. El enlace iónico
+
+5. Un catión es un átomo (o grupo de átomos) que ha perdido uno o más electrones y ha quedado con carga positiva; un anión es un átomo que ha ganado uno o más electrones y ha quedado con carga negativa.
+
+6. Porque las fuerzas eléctricas entre los iones actúan en todas las direcciones a la vez, no solo entre parejas concretas: cada ion positivo queda atraído por todos los iones negativos que tiene alrededor, y viceversa, así que el resultado natural es una estructura ordenada y continua, no unidades independientes separables.
+
+7. El potasio tiene un electrón de más respecto al gas noble anterior (el argón); le sale barato perderlo. El oxígeno tiene dos huecos respecto al gas noble siguiente (el neón); le sale barato ganarlos. Como cada potasio solo cede un electrón y el oxígeno necesita dos, hacen falta dos átomos de potasio por cada átomo de oxígeno: cada uno cede su electrón, formando dos iones $\text{K}^+$ y un ion $\text{O}^{2-}$, que se combinan en la proporción $\text{K}_2\text{O}$.
+
+8. En estado sólido, cada ion está fijo en su posición dentro de la red cristalina y no puede desplazarse para transportar carga de un punto a otro. Al disolver el compuesto en agua, la red se rompe y los iones quedan libres para moverse por la disolución, así que ahora sí pueden desplazarse y transportar la corriente eléctrica.
+
+## Soluciones — 3. El enlace covalente
+
+9. 6 electrones de valencia.
+
+10. Porque a cada átomo de oxígeno le faltan 2 electrones para completar el octeto, así que hacen falta dos pares compartidos (un enlace doble) entre los dos átomos, no uno solo.
+
+11. Electrones disponibles: $5$ (del N) $+ \ 3 \times 1$ (de los tres H) $= 8$ en total. El nitrógeno forma tres pares compartidos, uno con cada hidrógeno, y conserva además un par de electrones propios sin compartir. Comprobación: en torno a cada hidrógeno solo hay 2 electrones (los del enlace correspondiente), mientras que alrededor del nitrógeno se cuentan 8 en total, sumando los tres pares de enlace (6) y su par propio (2).
+
+12. El carbono forma un doble enlace con cada azufre: $\text{S} = \text{C} = \text{S}$. Cada azufre queda con 8 electrones a su alrededor (4 del doble enlace compartido más 2 pares propios sin compartir), y el carbono queda con 8 (4 del doble enlace con un azufre más 4 del doble enlace con el otro).
+
+## Soluciones — 4. La polaridad del enlace covalente
+
+13. Apolar. Al tratarse de dos átomos idénticos, su electronegatividad es exactamente igual en ambos, así que ninguno consigue atraer con más fuerza al par de electrones compartido, y este queda repartido por igual entre los dos.
+
+14. Hacia el nitrógeno, por ser el átomo más electronegativo de los dos.
+
+15. La polaridad de cada enlace depende de la diferencia de electronegatividad entre el hidrógeno y el halógeno correspondiente. Como la electronegatividad de los halógenos crece al subir en el grupo (F > Cl > Br), el halógeno menos electronegativo de los tres es el bromo y el más electronegativo es el flúor. De menos a más polar: H—Br, H—Cl, H—F.
+
+16. Un enlace es completamente apolar únicamente cuando los dos átomos tienen exactamente la misma electronegatividad, lo que solo ocurre con certeza entre átomos idénticos. El carbono y el hidrógeno son elementos distintos, así que aunque su diferencia de electronegatividad sea pequeña, no es matemáticamente nula: sigue existiendo un desplazamiento (muy pequeño) del par compartido hacia el átomo algo más electronegativo, lo que basta para clasificar el enlace como polar, aunque sea muy débilmente.
+
+## Soluciones — 5. El enlace metálico
+
+17. Es el conjunto de electrones de valencia que todos los átomos de un metal ceden a un fondo compartido: esos electrones ya no pertenecen a ningún átomo concreto y pueden desplazarse con libertad por todo el material.
+
+18. Porque sus electrones de valencia forman un fondo común capaz de moverse con facilidad por todo el metal, y ese movimiento de electrones libres es precisamente lo que permite transportar energía térmica rápidamente de una zona a otra.
+
+19. Los cationes de aluminio quedan envueltos por el fondo compartido de electrones, y esa unión no depende de que cada catión conserve un vecino fijo y exclusivo. Al doblar la lámina, los cationes se desplazan unos respecto a otros y adoptan nuevas posiciones, pero siguen rodeados por ese mismo fondo de electrones, así que el enlace no llega a romperse.
+
+20. En el aluminio, los electrones de valencia están libres para moverse en cualquier estado, sólido o fundido, porque el propio modelo del enlace metálico consiste en tenerlos deslocalizados desde el principio. En el cloruro de potasio, en cambio, los iones están fijos en posiciones concretas de la red mientras el compuesto es sólido, así que no hay portadores de carga libres para conducir; solo al fundirlo o disolverlo los iones quedan libres para desplazarse y transportar la corriente.
+
+## Soluciones — 6. Comparando los tres enlaces
+
+21. Sulfuro de sodio: iónico. Plata: metálico. Metano: covalente.
+
+22. Con toda probabilidad, iónico.
+
+23. Con toda probabilidad, metálico.
+
+24. Respuesta abierta; por ejemplo, una botella de plástico (compuesto por moléculas covalentes) es blanda, ligera y no conduce la electricidad, propiedades típicas del enlace covalente molecular que la hacen segura y práctica para contener líquidos de uso cotidiano sin riesgo de descarga eléctrica.
+
+## Reto final
+
+25. El calcio, poco electronegativo, y el cloro, muy electronegativo, forman un enlace iónico. El calcio tiene dos electrones de más respecto al gas noble anterior (el argón), así que le sale barato perderlos; cada cloro tiene un solo hueco respecto al gas noble siguiente, así que le sale barato ganar uno. Como el calcio cede dos electrones y cada cloro solo puede aceptar uno, hacen falta dos átomos de cloro por cada átomo de calcio: se forman un ion $\text{Ca}^{2+}$ y dos iones $\text{Cl}^-$, combinados en la proporción $\text{CaCl}_2$.
+
+26. Electrones disponibles: $1$ (del H) $+ \ 7$ (del F) $= 8$ en total. Se forma un único par compartido entre ambos átomos (H—F): en torno al hidrógeno solo quedan esos 2 electrones compartidos, mientras que en torno al flúor hay 8 en total, contando el par de enlace junto con sus otros tres pares propios sin compartir. El hidrógeno y el flúor son elementos distintos, y el flúor destaca precisamente por ser el más electronegativo de todos los elementos conocidos, así que el par compartido queda claramente desplazado hacia él: el enlace es polar, con $\delta^-$ sobre el flúor y $\delta^+$ sobre el hidrógeno.

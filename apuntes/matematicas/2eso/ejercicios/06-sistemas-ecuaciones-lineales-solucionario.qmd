@@ -1,0 +1,111 @@
+---
+title: "Solucionario — Sistemas de dos ecuaciones lineales"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 6
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/06-sistemas-ecuaciones-lineales-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es un sistema y qué es su solución
+
+1. $4+3=7$ ✓ y $2\cdot4-3=5$ ✓. **Sí** es solución.
+
+2. $2+5=7$ ✓ y $2-5=-3$ ✓. **Sí** es solución.
+
+3. Por ejemplo, $x+y=5$; $x-y=3$: sustituyendo, $4+1=5$ ✓ y $4-1=3$ ✓.
+
+4. Un sistema exige que las dos condiciones se cumplan **simultáneamente**.
+   Un par puede encajar perfectamente en una de las ecuaciones y fallar en
+   la otra, así que no basta con revisar una sola: hay que comprobar ambas
+   antes de aceptar el par como solución del sistema completo.
+
+5. Ninguna: dos rectas paralelas y distintas nunca se cortan, así que no
+   existe ningún punto que pertenezca a las dos a la vez. El sistema no
+   tiene solución.
+
+## Soluciones — 2. Método de sustitución
+
+6. Despejando $x=9-y$ y sustituyendo: $(9-y)-y=1 \Rightarrow 8=2y
+   \Rightarrow y=4$, y $x=5$.
+
+7. Sustituyendo $y=x+2$ en la primera: $3x+(x+2)=14 \Rightarrow 4x=12
+   \Rightarrow x=3$, y $y=5$.
+
+8. Despejando $x=3+y$ en la segunda y sustituyendo en la primera:
+   $(3+y)+3y=11 \Rightarrow 4y=8 \Rightarrow y=2$, y $x=5$.
+
+9. Despejando $y=8-x$ en la segunda y sustituyendo en la primera:
+   $2x-(8-x)=4 \Rightarrow 3x=12 \Rightarrow x=4$, y $y=4$.
+
+## Soluciones — 3. Método de igualación
+
+10. Despejando $x$ en las dos: $x=16-y$ y $x=6+y$. Igualando:
+    $16-y=6+y \Rightarrow 10=2y \Rightarrow y=5$, y $x=11$.
+
+11. Despejando $y$ en las dos: $y=17-3x$ y $y=x+1$. Igualando:
+    $17-3x=x+1 \Rightarrow 16=4x \Rightarrow x=4$, y $y=5$.
+
+12. Despejando $x$ en las dos: $x=2+3y$ y $x=10-y$. Igualando:
+    $2+3y=10-y \Rightarrow 4y=8 \Rightarrow y=2$, y $x=8$.
+
+13. Despejando $x$ en las dos: $x=\dfrac{19-3y}{2}$ y $x=7-y$. Igualando:
+    $\dfrac{19-3y}{2}=7-y \Rightarrow 19-3y=14-2y \Rightarrow y=5$, y $x=2$.
+
+## Soluciones — 4. Método de reducción
+
+14. Sumando las dos ecuaciones: $2x=18 \Rightarrow x=9$; sustituyendo,
+    $y=4$.
+
+15. Sumando las dos ecuaciones: $4x=16 \Rightarrow x=4$; sustituyendo,
+    $y=3$.
+
+16. Restando la segunda ecuación de la primera, el término en $y$ se
+    cancela: $x=4$. Sustituyendo en la segunda: $4+3y=10 \Rightarrow
+    3y=6 \Rightarrow y=2$.
+
+17. Multiplicando la segunda por 2: $4x-2y=8$. Sumando con la primera:
+    $7x=21 \Rightarrow x=3$; sustituyendo en la segunda, $6-y=4 \Rightarrow
+    y=2$.
+
+## Soluciones — 5. Problemas con dos incógnitas
+
+18. $x+y=24$; $x-y=8$. Sumando: $2x=32 \Rightarrow x=16$, $y=8$.
+
+19. Con $c$ coches y $m$ motos: $c+m=15$; $4c+2m=46$. Dividiendo la segunda
+    entre 2: $2c+m=23$. Restando la primera: $c=8$, así que $m=7$.
+    **8 coches y 7 motos**.
+
+20. Con $h$ el precio del helado y $r$ el del refresco: $3h+r=11$;
+    $2h+2r=10$, que simplificada es $h+r=5$, así que $r=5-h$. Sustituyendo
+    en la primera: $3h+(5-h)=11 \Rightarrow 2h=6 \Rightarrow h=3$, y $r=2$.
+    **Helado 3 €, refresco 2 €**.
+
+21. Con $x$ el lado igual e $y$ el lado desigual: $y=x-4$; $2x+y=29$.
+    Sustituyendo: $2x+(x-4)=29 \Rightarrow 3x=33 \Rightarrow x=11$, y $y=7$.
+    Los lados iguales miden **11 cm** cada uno y el desigual **7 cm**.
+    Comprobación: $11+11+7=29$ ✓.
+
+22. Con $x$ e $y$ las edades: $x+y=27$; $x=y+5$. Sustituyendo:
+    $(y+5)+y=27 \Rightarrow 2y=22 \Rightarrow y=11$, y $x=16$. Un hermano
+    tiene **16 años** y el otro **11 años**.
+
+## Reto final
+
+23. Por sustitución: despejando $x=3+y$ en la segunda y sustituyendo en la
+    primera, $(3+y)+2y=12 \Rightarrow 3y=9 \Rightarrow y=3$, y $x=6$. Por
+    reducción: restando la segunda de la primera, $3y=9 \Rightarrow y=3$, y
+    sustituyendo $x-3=3 \Rightarrow x=6$. Los dos métodos coinciden en
+    $x=6$, $y=3$.
+
+24. $5+2=7$ ✓ y $2\cdot5-2=8$ ✓, así que sí es solución. Por igualación,
+    despejando $x$ en las dos ecuaciones: $x=7-y$ y $x=\dfrac{8+y}{2}$.
+    Igualando: $7-y=\dfrac{8+y}{2} \Rightarrow 14-2y=8+y \Rightarrow y=2$, y
+    $x=5$: el mismo par obtenido antes.
+
+25. Multiplicando la segunda ecuación por 2: $4x+6y=88$. Restando la
+    primera: $4y=32 \Rightarrow y=8$; sustituyendo en la primera,
+    $4x+16=56 \Rightarrow x=10$. **Cada camiseta cuesta 10 € y cada gorra,
+    8 €**.

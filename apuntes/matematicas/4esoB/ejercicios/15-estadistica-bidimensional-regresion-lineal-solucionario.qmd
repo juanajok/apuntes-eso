@@ -1,0 +1,68 @@
+---
+title: "Solucionario — Estadística bidimensional y regresión lineal"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 15
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/15-estadistica-bidimensional-regresion-lineal-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Diagrama de dispersión
+
+1. A medida que hay más horas de sol, se venden más helados: tendencia **positiva**.
+
+2. A medida que aumenta la velocidad media, el tiempo en llegar disminuye: tendencia **negativa**.
+
+3. Por ejemplo, el color del coche de una persona y su nota media en el instituto: no hay ningún motivo para pensar que una influya en la otra.
+
+4. En una correlación positiva, cuando una variable crece, la otra también lo hace (por ejemplo, la altura de una planta y el número de semanas que lleva creciendo). En una negativa, cuando una crece, la otra decrece (por ejemplo, la cantidad de batería restante de un móvil y las horas que lleva encendido).
+
+5. A medida que el árbol tiene más edad, su tronco es más ancho: tendencia **positiva**.
+
+6. Cuanto más pegados estén los puntos a una única recta imaginaria que los atraviese, más fuerte es la correlación; si los puntos están muy dispersos, sin seguir ninguna línea clara, la correlación es débil, aunque se intuya cierta tendencia general.
+
+7. En una nube con forma de "U", a valores de $x$ muy distintos (uno muy negativo y otro muy positivo) les puede corresponder un valor parecido de $y$; un valor de $x$ intermedio puede tener el $y$ más bajo de todos. Como la tendencia no es "siempre sube" ni "siempre baja" de manera constante, no encaja con ninguna recta, así que un análisis basado solo en buscar una tendencia lineal no detectaría la relación real, que sí existe pero tiene otra forma (curva, no recta).
+
+## Soluciones — 2. Recta de regresión: interpolación y extrapolación
+
+1. $y=-12\cdot20+620=-240+620=380$ asistentes. Como $20$ € está dentro del rango observado ($10$ a $30$ €), es **interpolación**.
+
+2. $y=-12\cdot25+620=-300+620=320$ asistentes. Como $25$ € está dentro del rango observado, también es **interpolación**.
+
+3. $y=-12\cdot60+620=-720+620=-100$ asistentes. Un número negativo de asistentes es imposible, y $60$ € queda muy por encima del rango observado ($10$ a $30$ €): nada asegura que la tendencia detectada con esos precios más bajos se mantenga igual a tanta distancia, así que esta predicción **no es fiable**.
+
+4. Dentro del rango observado hay datos reales que respaldan que la recta describe razonablemente bien la relación entre las variables, así que un resultado sin sentido ahí sería poco probable. Fuera de ese rango no existe ningún dato que confirme que la tendencia se mantiene: la recta puede seguir extendiéndose matemáticamente sin límite, pero nada garantiza que la situación real se comporte igual, y por eso puede acabar prediciendo cosas imposibles, como una cantidad negativa.
+
+5. $y=-12\cdot15+620=-180+620=440$ asistentes.
+
+6. Como $40$ € queda fuera del rango de precios observados ($10$ a $30$ €), se trata de una **extrapolación**: se está prediciendo más allá de la zona en la que hay datos reales que respalden el resultado.
+
+7. Depende también de lo fuerte que sea la correlación: si los puntos están muy dispersos alrededor de la recta (correlación débil), incluso una predicción dentro del rango observado puede alejarse bastante del valor real, porque la recta solo describe una tendencia media, no un ajuste exacto a cada punto.
+
+## Soluciones — 3. Coeficiente de correlación
+
+1. Correlación positiva y fuerte: el valor, cercano a $1$, indica que los puntos están bastante alineados y que ambas variables crecen juntas.
+
+2. Correlación negativa y muy débil: el valor está muy cerca de $0$, así que apenas hay relación lineal apreciable entre las dos variables.
+
+3. Correlación positiva y muy fuerte: al estar tan cerca de $1$, los puntos están casi perfectamente alineados sobre una recta creciente.
+
+4. El coeficiente de correlación solo detecta relaciones de tipo **lineal** (que se ajusten a una recta). La función $y=|x|$ tiene una forma de "V": para $x$ negativos crece hacia atrás y para $x$ positivos crece hacia delante, así que no sigue ninguna tendencia recta constante, aunque sí exista una relación exacta y perfectamente definida entre las dos variables.
+
+5. Correlación negativa y de fuerza media: ni muy débil ni muy fuerte, el valor absoluto ($0{,}5$) queda a medio camino entre $0$ y $1$.
+
+6. Se esperaría un coeficiente **negativo**, porque la tendencia observada en el diagrama de dispersión es que, al aumentar una variable (la velocidad), la otra disminuye (el tiempo); el signo del coeficiente de correlación siempre coincide con el sentido de esa tendencia.
+
+7. En ambos casos, el valor absoluto ($0{,}95$) es el mismo, así que la fuerza de la relación es idéntica: los puntos están igual de alineados alrededor de su recta en los dos casos. La diferencia está en el sentido de esa recta: con $r=0{,}95$ la nube sube de izquierda a derecha (relación positiva), y con $r=-0{,}95$ baja de izquierda a derecha (relación negativa).
+
+## Reto final
+
+1. Se esperaría una pendiente **positiva**, porque la tendencia descrita en el ejercicio 5 del apartado 1 es que el tronco se hace más ancho a medida que el árbol envejece: ambas variables crecen juntas, y eso es precisamente lo que representa una pendiente positiva en la recta de regresión.
+
+2. Ese resultado sin sentido —una asistencia negativa— aparece precisamente porque $60$ € cae muy fuera del rango de precios observados: es un caso de extrapolación, y por tanto no hay ninguna garantía de que la recta siga describiendo la realidad tan lejos de los datos que se usaron para calcularla. El propio resultado imposible es, de hecho, una señal de que esa extrapolación concreta no debe tomarse en serio.
+
+3. La descripción cualitativa («tendencia negativa») solo indica el sentido de la relación, pero no dice nada sobre lo fuerte o débil que es. Saber que $r=-0{,}98$ añade justamente esa información que faltaba: al estar tan cerca de $-1$, confirma que la relación no es solo negativa, sino además muy fuerte, con los puntos casi perfectamente alineados sobre la recta de regresión.
+
+4. El diagrama de dispersión ofrece una primera impresión visual de si existe alguna tendencia y de qué tipo; la recta de regresión traduce esa tendencia en una fórmula que permite hacer predicciones concretas; y el coeficiente de correlación cuantifica cuánto se puede confiar en esa recta, indicando si los puntos están realmente bien alineados o si, por el contrario, la recta es solo una aproximación floja a una nube muy dispersa. Los tres pasos son complementarios: ver la tendencia, calcular la recta y comprobar, con el coeficiente, si merece la pena usarla.

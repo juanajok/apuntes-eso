@@ -1,0 +1,83 @@
+---
+title: "Cuaderno de ejercicios — Fuerzas, gravitación y presión en fluidos"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/12-fuerzas-gravitacion-presion-fluidos.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/12-fuerzas-gravitacion-presion-fluidos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-fuerzas-gravitacion-presion-fluidos-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Las fuerzas son vectores
+
+1. ● Una cuerda tira en horizontal pura, con 90 N (ángulo de 0° respecto a la horizontal). Indica sus dos componentes.
+2. ● Un cable sujeta un objeto tirando en vertical pura, con 45 N (90° respecto a la horizontal). Indica sus dos componentes.
+3. ●● Una fuerza de 70 N forma un ángulo de 53° con la horizontal. Descompónla en sus dos direcciones perpendiculares.
+4. ●●● Una fuerza tiene componentes $F_x = 24$ N y $F_y = 32$ N. Recupera el módulo de la fuerza original con el teorema de Pitágoras.
+
+## 2. Sumar fuerzas
+
+5. ● Representa gráficamente la suma de dos fuerzas perpendiculares de 25 N y 60 N que actúan sobre un mismo cuerpo.
+6. ●● Obtén el módulo de la resultante del ejercicio anterior con el método por componentes.
+7. ●● Sobre un cuerpo actúan $F_1 = 7$ N horizontal y $F_2 = 24$ N vertical. Determina el módulo de la fuerza resultante.
+8. ●●● Una fuerza de 90 N forma 37° con la horizontal, y otra de 20 N es completamente horizontal en sentido contrario a la componente horizontal de la primera. Obtén el valor de la fuerza resultante usando el método de las componentes.
+
+## 3. Las fuerzas del entorno cotidiano
+
+9. ● Nombra la fuerza que actúa a lo largo de una cuerda tensa que sostiene un peso colgado.
+10. ● ¿Qué fuerza es la responsable de que un objeto no se deslice al apoyarse sobre una rampa rugosa?
+11. ●● Una caja de 250 N está en reposo sobre el suelo de un montacargas parado. Obtén el valor de la normal.
+12. ●●● Un paquete de 60 N descansa sobre una mesa horizontal, y en un momento dado alguien lo presiona hacia abajo con 15 N adicionales. Calcula cuánto vale ahora la fuerza normal.
+
+## 4. La ley de la gravitación universal
+
+13. ● Anota la expresión matemática de la ley de gravitación universal, detallando qué representa y en qué unidades se mide cada símbolo.
+14. ●● Si la distancia entre dos cuerpos pasa a ser tres veces menor, deduce cómo cambia el valor de la fuerza gravitatoria apoyándote en la fórmula.
+15. ●● Determina la fuerza de atracción entre dos satélites de 500 kg y 800 kg situados a $2 \times 10^6$ m de distancia entre sí.
+16. ●●● Si te alejas hasta cuadruplicar tu distancia al centro de la Tierra, razona en qué proporción queda tu peso respecto al original.
+
+## 5. La presión y la presión hidrostática
+
+17. ● Obtén la presión que ejerce una fuerza de 450 N repartida sobre una superficie de 3 m².
+18. ● Las raquetas de nieve evitan que una persona se hunda al caminar sobre nieve blanda. Explícalo relacionándolo con la fórmula de la presión.
+19. ●● Un buceador se sitúa a 12 m bajo la superficie de un lago de agua dulce. Determina la presión hidrostática que soporta en ese punto.
+20. ●●● Un batiscafo sumergido en el océano soporta una presión hidrostática de 5 MPa. Sabiendo que la densidad media del agua marina es algo mayor que la del agua dulce, estima a qué profundidad se encuentra tomando $\rho = 1\,025$ kg/m³.
+
+## 6. La presión atmosférica y el principio de Pascal
+
+21. ● Los pilotos de aviones sin cabina presurizada necesitan máscaras de oxígeno a gran altitud. Relaciona este hecho con la presión atmosférica.
+22. ● Explica con tus propias palabras en qué consiste el principio de Pascal.
+23. ●● En una prensa hidráulica, el émbolo pequeño mide 6 cm² y el grande, 180 cm². Si se aplican 25 N en el pequeño, obtén la fuerza que se consigue en el grande.
+24. ●●● Al abrir un bote de conserva envasado al vacío se escucha un característico chasquido de entrada de aire. Relaciona este fenómeno con la presión atmosférica del entorno.
+
+## 7. El principio de Arquímedes
+
+25. ● Explica con tus propias palabras en qué consiste el principio de Arquímedes.
+26. ●● Un objeto de 450 cm³ pesa 3,5 N. Calcula el empuje que recibe al sumergirlo por completo en agua y determina si flota.
+27. ●● Es más sencillo mantenerse a flote en el Mar Muerto que en una piscina corriente. Justifica a qué se debe esa diferencia.
+28. ●●● Un globo aerostático se eleva en el aire igual que un objeto flota en el agua. Explica esa analogía aplicando el mismo principio del empuje.
+
+## Reto final
+
+29. ●●● Une lo aprendido en los apartados 1 y 2: sobre un cuerpo actúan una fuerza de 60 N que forma 30° con la horizontal y otra de 40 N totalmente horizontal, ambas apuntando hacia el mismo lado. Obtén el módulo de la fuerza resultante descomponiendo ambas fuerzas.
+30. ●●● Une lo aprendido en los apartados 4 y 7: calcula el peso de un objeto de 50 kg en la superficie terrestre y, a continuación, el empuje que recibiría al sumergirse por completo en agua si su volumen es de 6 000 cm³. Decide si el objeto flotaría.
+31. ●●● Une lo aprendido en los apartados 5 y 6: obtén la presión total que soporta un buzo a 15 m de profundidad en agua de mar, sumando la presión hidrostática de ese punto y la presión atmosférica en la superficie.

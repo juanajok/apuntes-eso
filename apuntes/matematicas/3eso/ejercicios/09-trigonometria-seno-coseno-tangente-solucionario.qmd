@@ -1,0 +1,89 @@
+---
+title: "Solucionario — Trigonometría: seno, coseno y tangente"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/3eso/ejercicios/09-trigonometria-seno-coseno-tangente-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Por qué la razón no depende del tamaño
+
+1. $7^2+24^2=49+576=625=25^2$. ✓
+
+2. $\dfrac{14}{7}=2$ (y también $\dfrac{48}{24}=2$, $\dfrac{50}{25}=2$):
+   razón de semejanza $k=2$.
+
+3. $\dfrac{24}{25}=0{,}96$; $\dfrac{48}{50}=0{,}96$. **Sí**, coinciden.
+
+4. El triángulo triplicado es $21$-$72$-$75$. El cociente cateto/hipotenusa
+   es $\dfrac{72}{75}=0{,}96$, igual que en los dos anteriores: al
+   multiplicar los tres lados por el mismo número, ese cociente no
+   cambia, porque tanto el numerador como el denominador se multiplican
+   por la misma razón de semejanza y esa multiplicación se cancela.
+
+## Soluciones — 2. Seno, coseno y tangente
+
+1. $\sin\alpha=\dfrac{9}{41}\approx0{,}22$; $\cos\alpha=\dfrac{40}{41}
+   \approx0{,}98$; $\tan\alpha=\dfrac{9}{40}=0{,}225$.
+
+2. $0{,}22^2+0{,}98^2\approx0{,}048+0{,}96=1{,}01$, un resultado prácticamente
+   igual a 1: el pequeño desajuste viene de haber redondeado el seno y el
+   coseno a solo dos cifras decimales.
+
+3. $\sin\alpha=\dfrac{20}{29}\approx0{,}69$; $\cos\alpha=\dfrac{21}{29}
+   \approx0{,}72$; $\tan\alpha=\dfrac{20}{21}\approx0{,}95$.
+
+4. $\sin\alpha=\sqrt{1-0{,}28^2}=\sqrt{1-0{,}0784}=\sqrt{0{,}9216}=0{,}96$.
+
+## Soluciones — 3. Calcular un lado desconocido
+
+1. Cateto opuesto $=15\cdot0{,}34=5{,}1$.
+
+2. Cateto adyacente $=9\cdot0{,}34=3{,}06$.
+
+3. Altura $=7\cdot0{,}88=6{,}16$ m.
+
+4. Sombra $=\dfrac{9}{1{,}43}\approx6{,}29$ m.
+
+## Soluciones — 4. Calcular un ángulo y aplicaciones
+
+1. $\text{arcsin}(0{,}71)\approx45°$.
+
+2. $\text{arctan}\left(\dfrac{7}{10}\right)\approx35°$.
+
+3. Altura $=18\cdot0{,}53=9{,}54$ m.
+
+4. Altura del edificio $=25\cdot0{,}90+1{,}60=22{,}5+1{,}60=24{,}1$ m.
+
+## Reto final
+
+1. $20^2+21^2=400+441=841=29^2$. ✓ Razones del ángulo opuesto al cateto
+   de 20: $\sin\alpha=\dfrac{20}{29}\approx0{,}69$;
+   $\cos\alpha=\dfrac{21}{29}\approx0{,}72$;
+   $\tan\alpha=\dfrac{20}{21}\approx0{,}95$.
+
+2. Cateto opuesto $=10\cdot0{,}87=8{,}7$ cm. Hipotenusa, por Pitágoras:
+   $\sqrt{10^2+8{,}7^2}=\sqrt{100+75{,}69}=\sqrt{175{,}69}\approx13{,}25$
+   cm. Comprobación: $\left(\dfrac{8{,}7}{13{,}25}\right)^2+
+   \left(\dfrac{10}{13{,}25}\right)^2\approx0{,}43+0{,}57=1{,}00$. ✓
+
+3. Altura de la antena: $25\cdot\sin65°\approx25\cdot0{,}91=22{,}75$ m.
+   Distancia horizontal con el coseno de 65°: $25\cdot\cos65°\approx25
+   \cdot0{,}42=10{,}5$ m. Con el seno del ángulo complementario, 25°:
+   $25\cdot\sin25°\approx25\cdot0{,}42=10{,}5$ m. Los dos caminos dan
+   exactamente el mismo resultado, porque el coseno de un ángulo siempre
+   coincide con el seno de su complementario.
+
+4. $\text{arcsin}\left(\dfrac{9}{41}\right)\approx12{,}7°$ y también
+   $\text{arcsin}\left(\dfrac{27}{123}\right)\approx12{,}7°$: da igual cuál
+   de los dos triángulos se use, porque son semejantes y comparten
+   exactamente el mismo ángulo; solo cambia el tamaño de los lados, no el
+   cociente entre ellos.
+
+5. $\sin\alpha=\sqrt{1-0{,}35^2}=\sqrt{1-0{,}1225}=\sqrt{0{,}8775}\approx
+   0{,}94$. El ángulo es $\alpha=\text{arccos}(0{,}35)\approx69{,}5°$, y en
+   efecto $\sin(69{,}5°)\approx0{,}94$: coincide con el valor calculado
+   antes mediante la identidad fundamental.

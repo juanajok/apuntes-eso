@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Una función definida a trozos, con un tramo recto y un tramo curvo</title>
+  <desc id="desc">Un plano cartesiano con la gráfica de una función a trozos. Para x menor o igual que 2, en azul, la gráfica es un tramo recto (una línea) que sube desde el punto menos cuatro, menos uno, hasta el punto dos, cinco. En ese punto (2, 5), marcado con un círculo relleno porque x igual a 2 pertenece a este primer tramo, la fórmula cambia. Para x mayor que 2, en naranja, la gráfica es un tramo curvo (una parábola que se abre hacia abajo) que baja desde ese mismo punto hasta, aproximadamente, el punto seis, menos tres. Una línea vertical de puntos en x igual a 2 marca el punto exacto donde la fórmula deja de ser la recta y pasa a ser la curva. Debajo del eje X se indica el intervalo de validez de cada tramo: "tramo 1: x menor o igual que 2" en azul, y "tramo 2: x mayor que 2" en naranja.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="flechatrozos" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <g stroke="#e4e7eb" stroke-width="1">
+    <line x1="20" y1="10" x2="20" y2="460"/>
+    <line x1="65" y1="10" x2="65" y2="460"/>
+    <line x1="110" y1="10" x2="110" y2="460"/>
+    <line x1="155" y1="10" x2="155" y2="460"/>
+    <line x1="200" y1="10" x2="200" y2="460"/>
+    <line x1="245" y1="10" x2="245" y2="460"/>
+    <line x1="290" y1="10" x2="290" y2="460"/>
+    <line x1="335" y1="10" x2="335" y2="460"/>
+    <line x1="380" y1="10" x2="380" y2="460"/>
+    <line x1="425" y1="10" x2="425" y2="460"/>
+    <line x1="470" y1="10" x2="470" y2="460"/>
+    <line x1="515" y1="10" x2="515" y2="460"/>
+    <line x1="20" y1="10" x2="515" y2="10"/>
+    <line x1="20" y1="55" x2="515" y2="55"/>
+    <line x1="20" y1="100" x2="515" y2="100"/>
+    <line x1="20" y1="145" x2="515" y2="145"/>
+    <line x1="20" y1="190" x2="515" y2="190"/>
+    <line x1="20" y1="235" x2="515" y2="235"/>
+    <line x1="20" y1="280" x2="515" y2="280"/>
+    <line x1="20" y1="325" x2="515" y2="325"/>
+    <line x1="20" y1="370" x2="515" y2="370"/>
+    <line x1="20" y1="415" x2="515" y2="415"/>
+    <line x1="20" y1="460" x2="515" y2="460"/>
+  </g>
+  <line x1="290" y1="10" x2="290" y2="460" stroke="#52606d" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <line x1="10" y1="280" x2="545" y2="280" stroke="#1f2933" stroke-width="1.8" marker-end="url(#flechatrozos)"/>
+  <line x1="200" y1="475" x2="200" y2="5" stroke="#1f2933" stroke-width="1.8" marker-end="url(#flechatrozos)"/>
+  <text x="557" y="285" class="et" text-anchor="middle">X</text>
+  <text x="200" y="0" class="et" text-anchor="middle" dy="12">Y</text>
+  <text x="190" y="296" class="num" text-anchor="end">O</text>
+  <text x="20" y="298" class="num" text-anchor="middle">−4</text>
+  <text x="290" y="298" class="num" text-anchor="middle">2</text>
+  <text x="470" y="298" class="num" text-anchor="middle">6</text>
+  <text x="185" y="330" class="num" text-anchor="end">−1</text>
+  <text x="185" y="150" class="num" text-anchor="end">3</text>
+  <text x="185" y="60" class="num" text-anchor="end">5</text>
+  <text x="185" y="420" class="num" text-anchor="end">−3</text>
+  <path d="M 20,325 L 290,55" fill="none" stroke="#3d7ea6" stroke-width="3.2"/>
+  <path d="M 290,55 Q 420,55 470,415" fill="none" stroke="#c0563a" stroke-width="3.2"/>
+  <circle cx="290" cy="55" r="6" fill="#3d7ea6"/>
+  <text x="290" y="480" class="num" text-anchor="middle">x = 2</text>
+  <text x="60" y="240" class="et" text-anchor="start" fill="#3d7ea6">tramo 1: x ≤ 2</text>
+  <text x="360" y="185" class="et" text-anchor="start" fill="#c0563a">tramo 2: x &gt; 2</text>
+  <text x="310" y="500" class="pq" text-anchor="start">La fórmula cambia justo en x = 2: antes es una recta, después una curva.</text>
+</svg>

@@ -1,0 +1,86 @@
+---
+title: "Solucionario — La electricidad"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/2eso/ejercicios/11-electricidad-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. La materia es eléctrica
+
+1. El **electrón**, que es la partícula de la corteza que se puede arrancar de un átomo a otro. Los protones, al estar en el núcleo, no se mueven.
+
+2. Se queda con carga **negativa**, porque ha ganado electrones de más respecto a los protones que ya tenía.
+
+3. Al frotar el peine contra el pelo, el peine arranca electrones al pelo (o al revés, según los materiales). Ambos quedan cargados con signos contrarios, y como cargas de distinto signo se atraen, cada mechón de pelo es atraído hacia el peine; y como todos los mechones han quedado con el mismo signo entre sí, se repelen unos a otros y se separan.
+
+4. Se **atraen**. Cada bola de corcho adquiere, por contacto, el mismo signo de carga que la varilla que la tocó; como las dos varillas quedan con signos contrarios entre sí al frotarlas, las dos bolas de corcho también quedan con signos contrarios entre sí, y las cargas de signo contrario se atraen.
+
+5. El otro cuerpo quedará con una carga de $-8$ unidades. Tiene que ser exactamente ese valor porque en el frotamiento no se crean ni se destruyen cargas: los electrones que gana uno de los cuerpos son exactamente los que pierde el otro, así que la carga positiva que aparece en uno debe ser igual en cantidad, y de signo contrario, a la negativa que aparece en el otro.
+
+## Soluciones — 2. La corriente eléctrica
+
+6. Hace falta un **conductor** por el que puedan circular los electrones y un **generador** (como una pila o una batería) que los empuje sin parar.
+
+7. **Conductores**: plata, grafito. **Aislantes**: madera seca, goma.
+
+8. El pájaro no corre peligro porque sus dos patas están apoyadas en el mismo cable, al mismo voltaje, así que no hay ninguna diferencia de potencial entre sus patas y no circula corriente a través de su cuerpo. Una persona que tocara el cable y el suelo a la vez sí formaría un camino entre dos puntos con voltajes muy distintos, y la corriente pasaría a través de su cuerpo, que es conductor.
+
+9. El núcleo (aluminio o cobre) es el que hace de **conductor**: debe dejar pasar la corriente con facilidad, y tanto el cobre como el aluminio lo consiguen, aunque el cobre conduce algo mejor. El recubrimiento de plástico hace de **aislante**: evita que la corriente escape del cable y llegue a quien lo toque. Ninguno podría sustituir al otro porque cumplen funciones opuestas: uno tiene que dejar pasar la corriente y el otro tiene que impedirlo.
+
+## Soluciones — 3. El circuito eléctrico
+
+10. La corriente **se para en todo el circuito a la vez**, porque el camino ha dejado de estar cerrado.
+
+11. Se dibujarían las dos rayas paralelas (una larga y otra corta) de la pila, unidas mediante líneas rectas a la línea que se levanta del interruptor y a un círculo con una M del motor, formando un único camino cerrado sin cruces.
+
+12. Las pilas son el **generador** (empujan los electrones). Los cables son los **conductores** (llevan la corriente). La hélice movida por el motor es el **receptor** (transforma la energía eléctrica en movimiento). El botón de encendido es el **elemento de control** (abre y cierra el paso de corriente).
+
+13. Se usan símbolos normalizados porque un dibujo realista de cada pieza sería lento de hacer y podría interpretarse de formas distintas, mientras que un símbolo es rápido de dibujar y representa siempre lo mismo. Que sean iguales en todo el mundo permite que cualquier persona, hable el idioma que hable, pueda leer un esquema eléctrico y entender exactamente qué elementos lleva el circuito y cómo están conectados.
+
+## Soluciones — 4. Las tres magnitudes
+
+14. Se mide con el **voltímetro**, que se conecta **en paralelo**, tocando los dos extremos de lo que se quiere medir.
+
+15. Se mide con el **óhmetro**, y el circuito debe estar **desconectado** (sin corriente circulando) para poder medir la resistencia correctamente.
+
+16. $I = \dfrac{V}{R} = \dfrac{3}{15} = 0{,}2$ A.
+
+17. $R = \dfrac{V}{I} = \dfrac{12}{4} = 3\ \Omega$.
+
+18. $V = I \cdot R = 2{,}5 \cdot 8 = 20$ V.
+
+19. Circulará más intensidad con la pila de **3 V**. Como $I = V/R$ y la resistencia no cambia, al doblar el voltaje (de 1,5 V a 3 V) se dobla también la intensidad que circula.
+
+## Soluciones — 5. Serie y paralelo
+
+20. **Se apagan todas**, porque en serie forman un único camino y, al fundirse una, ese camino se corta para todas las demás.
+
+21. Reciben todos **el mismo voltaje**, el que da la pila.
+
+22. $R_T = 6 + 6 + 6 + 6 = 24\ \Omega$. La intensidad es $I = \dfrac{V}{R_T} = \dfrac{48}{24} = 2$ A.
+
+23. Tienen que estar conectadas **en paralelo**, porque en esa conexión cada bombilla tiene su propio camino hasta el generador, y si una se funde solo se corta su rama, sin afectar a las demás.
+
+24. En **serie**, el voltaje de la pila se reparte entre las tres por igual: $12 : 3 = 4$ V para cada una. En **paralelo**, cada lámpara recibiría directamente el voltaje completo de la pila, es decir, **12 V** cada una.
+
+## Soluciones — 6. De dónde viene y cómo no matarse
+
+25. El agua que cae mueve el generador en una central hidroeléctrica.
+
+26. $P = V \cdot I = 230 \cdot 4 = 920$ W.
+
+27. Porque si se conectara la pila antes de terminar de montar el circuito, en cualquier momento del montaje podría cerrarse accidentalmente un camino no previsto (por ejemplo, tocando dos cables pelados entre sí), provocando un cortocircuito o una descarga. Montar el circuito completo primero y conectar la pila al final evita esos riesgos mientras se manipulan los cables.
+
+28. La central nuclear transforma la energía liberada en la **fisión del uranio** en calor, que convierte agua en vapor y ese vapor mueve un generador que gira. La planta fotovoltaica transforma directamente la **luz** en corriente eléctrica, sin ninguna pieza que gire. Por tanto, la central nuclear **sí** necesita una pieza giratoria (la turbina y el generador) y la fotovoltaica **no**. De las dos, la **fotovoltaica es renovable**, porque la luz del Sol no se agota; la nuclear no lo es, porque el uranio es un recurso limitado.
+
+## Soluciones — Reto final
+
+29. $I = \dfrac{P}{V} = \dfrac{1\,200}{230} \approx 5{,}22$ A.
+
+30. $I = \dfrac{V}{R} = \dfrac{230}{23} = 10$ A. La potencia es $P = V \cdot I = 230 \cdot 10 = 2\,300$ W $= 2{,}3$ kW. En 2 horas consume $E = 2{,}3 \cdot 2 = 4{,}6$ kWh, que a $0{,}15$ €/kWh cuestan $4{,}6 \cdot 0{,}15 = 0{,}69$ €.
+
+31. La energía **luminosa** del Sol llega al panel fotovoltaico y se transforma directamente en energía **eléctrica**, que se almacena como energía **química** en la batería al cargarla. Por la noche, esa energía química se transforma de nuevo en **eléctrica** al descargarse la batería, y cada bombilla LED la transforma finalmente en **luminosa**. Como las bombillas están conectadas en **paralelo**, si se funde una de ellas, cada una tiene su propio camino hasta la batería, así que las demás seguirían encendidas con normalidad.

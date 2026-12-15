@@ -1,0 +1,99 @@
+---
+title: "Solucionario — Genética mendeliana: problemas de herencia"
+asignatura: "Biología y Geología"
+curso: "4º ESO"
+tema: 5
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/4eso/ejercicios/05-genetica-mendeliana-problemas-herencia-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El vocabulario de la herencia
+
+1. Un hámster cc mostrará siempre el fenotipo **crema**, sin excepción: al no llevar ningún alelo dominante (C) que lo enmascare, el alelo recesivo se manifiesta siempre que aparece en doble copia.
+
+2. **CC**: no, porque un hámster canela puede ser CC o Cc; el fenotipo por sí solo no distingue entre ambos. **Cc**: tampoco, por el mismo motivo, ya que su fenotipo (canela) es idéntico al de un CC. **cc**: sí, sin ninguna duda, porque el fenotipo crema solo puede corresponder al genotipo homocigoto recesivo cc.
+
+3. Mostrará el fenotipo **espolvoreado**. Al ser heterocigoto (Ee), lleva un alelo dominante (E) que se manifiesta y «tapa» al recesivo (e), aunque este siga presente en su genotipo.
+
+4. Ejemplo orientativo: dos personas de ojos marrones (dominante) pueden tener un hijo de ojos azules (recesivo) si ambas son heterocigotas portadoras del alelo recesivo, ya que cada una puede aportar ese alelo oculto a la descendencia. Nunca puede ocurrir al revés porque dos personas homocigotas recesivas (ojos azules) no tienen ningún alelo dominante que transmitir: todos sus gametos llevan el alelo recesivo, así que su descendencia solo puede ser homocigota recesiva.
+
+5. Cruce prueba: cruzar la rana verde intensa de genotipo desconocido con una rana verde pálida, de genotipo vv (homocigota recesiva, seguro por su fenotipo). Si en la descendencia aparece alguna rana verde pálida, la rana problema era heterocigota Vv; si toda la descendencia sale verde intensa, el resultado es compatible con que fuera homocigota VV (con la salvedad estadística de que, con pocas crías, podría no haber salido ninguna vv aunque la rana fuera Vv).
+
+6. La afirmación es **falsa** en general. Si ambos canarios amarillos son heterocigotos Aa, un cruce Aa × Aa produce descendencia aa (blanca) con una probabilidad de 1/4, así que sí es posible obtener una cría blanca de dos padres amarillos. La condición necesaria es que **ambos progenitores sean heterocigotos** (portadores ocultos del alelo blanco), no homocigotos dominantes.
+
+## Soluciones — 2. Las leyes de Mendel y el cruce de un solo carácter
+
+7. Cada progenitor Ee forma **dos** tipos de gametos: E y e, en igual proporción.
+
+8. Toda la F1 sale **idéntica entre sí y con el fenotipo dominante** (proporción 100 % dominante), tal como establece la primera ley de Mendel (ley de la uniformidad).
+
+9. Genotipos de los padres: ZZ × zz. Gametos: el homocigoto ZZ solo forma gametos Z; el homocigoto zz solo forma gametos z.
+
+   | | **Z** |
+   |---|---|
+   | **z** | Zz |
+
+   Toda la F1 es **Zz**, de fenotipo lana rizada. La proporción de corderos de lana lisa en la F1 es **0** (0 %): al no existir ningún gameto z por parte del progenitor ZZ, no puede aparecer ningún genotipo zz.
+
+10. Cruce Zz × Zz:
+
+    | | **Z** | **z** |
+    |---|---|---|
+    | **Z** | ZZ | Zz |
+    | **z** | Zz | zz |
+
+    Genotipos: 1 ZZ : 2 Zz : 1 zz. Proporción fenotípica de la F2: **3 lana rizada : 1 lana lisa**.
+
+11. Cruce Rr × Rr, proporción esperada 3:1. Sobre 200 moscas: $200 \div 4 = 50$, así que se esperan $3 \times 50 = 150$ moscas de ojos rojos y $1 \times 50 = 50$ de ojos blancos.
+
+12. No se puede asegurar con seguridad total. El guppy podría ser homocigoto (AA) o heterocigoto (Aa), ya que ambos genotipos muestran el mismo fenotipo dominante (aleta larga) al proceder de un cruce entre dos progenitores de aleta larga que, a su vez, podrían haber sido heterocigotos. Un cruce prueba adecuado sería cruzar este guppy con uno de aleta corta (aa, homocigoto recesivo seguro): si aparece algún descendiente de aleta corta, el guppy era heterocigoto Aa; si toda la descendencia sale de aleta larga, el resultado es compatible con que sea homocigoto AA.
+
+## Soluciones — 3. El problema al revés: el cruce prueba
+
+13. Puedes afirmar con total seguridad que su genotipo es el **doble homocigoto recesivo** para ese carácter, sin ninguna ambigüedad posible.
+
+14. No, es imposible. Si ambos padres son homocigotos recesivos (aa × aa), ninguno de los dos tiene ningún alelo dominante que aportar: todos los gametos de ambos llevan el alelo recesivo, así que toda la descendencia será, obligatoriamente, homocigota recesiva (aa), de fenotipo recesivo.
+
+15. Hay cerditos rosados (fenotipo recesivo), así que su genotipo es seguro: **nn**. Esos dos alelos n proceden de un alelo de cada progenitor; como ambos padres son negros (fenotipo dominante) pero han aportado un alelo n, ninguno puede ser homocigoto NN. **Los dos padres son heterocigotos Nn.** La proporción esperada (3 negros : 1 rosado) sobre 9 crías sería de unas 6,75 negras y 2,25 rosadas; el resultado real (7 y 2) es una desviación pequeña, compatible con el azar de una camada corta.
+
+16. No se puede asegurar con el 100 % de certeza. Lo más probable es que ambas plantas sean homocigotas dominantes, pero un cruce entre dos heterocigotas (Aa × Aa) también podría, por pura casualidad, no producir ningún descendiente aa entre 50 semillas, aunque sería un resultado poco probable. La otra explicación posible es que una o ambas plantas sean heterocigotas y que, simplemente, el azar no haya hecho aparecer ninguna semilla blanca en esta muestra concreta.
+
+17. Cruzar el gato negro de genotipo desconocido con un gato de color recesivo (por ejemplo, blanco, genotipo bb homocigoto recesivo seguro por su fenotipo). Si en la camada aparece algún gatito blanco, el gato negro era heterocigoto Bb; si toda la camada sale negra, el resultado es compatible con que sea homocigoto BB, sin necesidad de esperar a que tenga descendencia con otro gato negro.
+
+18. Hay abejas oscuras (fenotipo recesivo) en la descendencia, así que su genotipo es seguro: **dd**. Esos alelos d proceden de un alelo de cada reina; como ambas son doradas (dominante) pero han aportado un alelo d, **las dos reinas son heterocigotas Dd**. La proporción esperada (3:1) sobre 40 abejas sería de 30 doradas y 10 oscuras; el resultado observado (29 y 11) está muy cerca de lo esperado, una desviación pequeña que respalda razonablemente la hipótesis de que ambas reinas son heterocigotas.
+
+## Soluciones — 4. Dos caracteres a la vez: el cruce dihíbrido
+
+19. Forma **cuatro** tipos distintos de gametos, combinando un alelo de cada gen: por ejemplo, para un doble heterocigoto PpCc serían PC, Pc, pC y pc.
+
+20. La proporción fenotípica típica de un cruce dihíbrido entre dos dobles heterocigotos es **9 : 3 : 3 : 1**.
+
+21. Las combinaciones dobles homocigotas son aquellas en las que ambos genes están en homocigosis, ya sea dominante o recesiva: **LLAA, LLaa, llAA y llaa** (4 de las 16 combinaciones).
+
+22. La fracción de grano rugoso y morado a la vez corresponde al genotipo doble recesivo llaa, que aparece en 1 de las 16 combinaciones: $\frac{1}{4}\times\frac{1}{4} = \frac{1}{16}$ de la descendencia.
+
+23. El carácter «pelo corto» corresponde al genotipo recesivo pp, y como los dos genes son independientes, la fracción esperada de pp no depende en absoluto del gen de la cola: $P(pp) = \frac{1}{4}$. Por tanto, se espera que **1/4 (25 %)** de la camada tenga pelo corto, sea cual sea el estado de la cola, sin necesidad de mirar las 16 casillas completas.
+
+24. Es un cruce prueba dihíbrido: SsVv × ssvv. El progenitor SsVv forma cuatro gametos igual de probables (SV, Sv, sV, sv); el progenitor ssvv solo forma gametos sv. Combinando: SsVv (liso y verde), Ssvv (liso y no verde), ssVv (rugoso y verde) y ssvv (rugoso y no verde), cada uno con una probabilidad de 1/4. La proporción fenotípica esperada es **1 : 1 : 1 : 1**, muy distinta de la 9:3:3:1 que aparece cuando se cruzan dos dobles heterocigotos.
+
+## Soluciones — 5. ¿Encajan los datos con la teoría?
+
+25. $120 \div 4 = 30$; se esperan $3 \times 30 = 90$ del tipo dominante y $1 \times 30 = 30$ del tipo recesivo.
+
+26. $480 \div 16 = 30$; se esperan $9 \times 30 = 270$, $3 \times 30 = 90$, $3 \times 30 = 90$ y $1 \times 30 = 30$ individuos en cada uno de los cuatro grupos, respectivamente.
+
+27. La hipótesis de un solo gen con dominancia completa predice, en la F2 de un cruce entre dos heterocigotos, una proporción 3:1. Sobre 48 pollitos se esperarían $48 \div 4 = 12$, es decir, $3 \times 12 = 36$ de un color y $1 \times 12 = 12$ del otro. El resultado observado (24 y 24) se aleja mucho de lo esperado (36 y 12): es, de hecho, una proporción cercana a 1:1, no a 3:1. **Estos datos no respaldan la hipótesis de un cruce entre dos heterocigotos con dominancia completa**; encajan mejor con un cruce prueba (heterocigoto × homocigoto recesivo), lo que sugiere revisar el genotipo de partida de las gallinas.
+
+28. Sobre $54 + 18 = 72$ plantas, la hipótesis 3:1 predice $72 \div 4 = 18$, es decir, $3 \times 18 = 54$ de hoja lisa y $1 \times 18 = 18$ de hoja rugosa. El resultado observado (54 y 18) **coincide exactamente** con lo esperado, así que respalda con mucha fuerza la hipótesis de un solo gen con dominancia completa.
+
+29. Sobre 320 semillas, $320 \div 16 = 20$; se esperan $9 \times 20 = 180$ de tipo A, $3 \times 20 = 60$ de tipo B, $3 \times 20 = 60$ de tipo C y $1 \times 20 = 20$ de tipo D. Comparando: A (172 frente a 180, diferencia pequeña), B (62 frente a 60, diferencia pequeña), C (58 frente a 60, diferencia pequeña) y D (28 frente a 20, una diferencia proporcionalmente mayor, un 40 % por encima de lo esperado). En conjunto, la mayoría de los grupos se ajustan razonablemente a la hipótesis 9:3:3:1, aunque la desviación del grupo D es la más llamativa y merecería confirmarse con una muestra mayor antes de descartar por completo otra explicación.
+
+30. Con solo 12 plantas, la muestra es demasiado pequeña para sacar conclusiones fiables. La proporción 9:3:3:1 aplicada a 12 individuos predice valores esperados con decimales (6,75 : 2,25 : 2,25 : 0,75) que ni siquiera se pueden alcanzar de forma exacta con un número entero de plantas, y las desviaciones por azar son muy probables con tan pocos datos. La conclusión de la nota de prensa es prematura: haría falta repetir el cruce con muchas más plantas antes de afirmar con seguridad que el carácter depende de dos genes.
+
+## Reto final
+
+31. Cruce JjOo × JjOo: la proporción fenotípica esperada es 9:3:3:1, donde el grupo «ojos rosados y orejas largas» corresponde al genotipo jjO\_, que representa 3 de las 16 combinaciones. Sobre 160 gazapos, $160 \div 16 = 10$, así que se esperan $3 \times 10 = 30$ gazapos de ojos rosados y orejas largas.
+
+32. El valor esperado calculado en el ejercicio anterior era de 30 gazapos; el valor observado es de solo 12, bastante menos de la mitad de lo esperado. Esta diferencia es demasiado grande para atribuirla solo al azar de una camada, así que conviene sospechar de la hipótesis de partida: quizá alguno de los dos conejos no era realmente JjOo, quizá los dos genes no son del todo independientes (podrían estar en el mismo cromosoma), o quizá conviene revisar si se han contado bien los fenotipos antes de aceptar sin más el cruce dihíbrido propuesto.

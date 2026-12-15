@@ -1,0 +1,71 @@
+---
+title: "Cuaderno de ejercicios — Estructura electrónica y tabla periódica"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 4
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/04-estructura-electronica-tabla-periodica.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/04-estructura-electronica-tabla-periodica-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`04-estructura-electronica-tabla-periodica-solucionario.qmd`. Cotéjalas solo
+después de haberlo intentado.
+:::
+
+## 1. Los subniveles y el diagrama de Möller
+
+1. ● Indica, en el orden correcto, todos los subniveles que se llenan entre $1s$ y $5s$, ambos incluidos, según el diagrama de Möller.
+2. ● Según el diagrama de Möller, indica cuál de estos dos subniveles se llena primero: $5s$ o $4d$.
+3. ●● Un compañero cree que los subniveles se llenan siempre en el orden capa 1, luego capa 2, luego capa 3, etc. Pon un ejemplo concreto, con un número atómico, que demuestre que esa idea es incorrecta.
+4. ●● Explica qué significa, en el contexto del diagrama de Möller, que un subnivel "tenga menos energía" que otro.
+5. ●●● Suma cuántos electrones caben, como máximo, en toda la secuencia de subniveles desde $1s$ hasta $4s$, ambos incluidos.
+
+## 2. La configuración electrónica de un átomo
+
+6. ● Escribe la configuración electrónica del carbono (Z = 6).
+7. ● Escribe la configuración electrónica del neón (Z = 10).
+8. ●● Escribe la configuración electrónica del vanadio (Z = 23), siguiendo el diagrama de Möller.
+9. ●● Escribe la configuración electrónica del cinc (Z = 30) y comprueba que el subnivel $3d$ se completa justo antes de empezar a llenar el $4p$.
+10. ●●● Escribe la configuración electrónica del rubidio (Z = 37), usando el diagrama de Möller completo hasta $5s$.
+
+## 3. Los bloques de la tabla periódica
+
+11. ● Indica el bloque de la tabla periódica al que pertenece un elemento cuya configuración electrónica acaba en $4d^7$.
+12. ● Indica el bloque de la tabla periódica al que pertenece un elemento cuya configuración electrónica acaba en $5p^2$.
+13. ● Si un elemento pertenece al bloque $p$ y está situado en el grupo 16, ¿cuántos electrones de valencia tiene?
+14. ●● Deduce el bloque, el periodo y el grupo del elemento con Z = 32 (germanio), sabiendo que su configuración termina en $4p^2$.
+15. ●●● Deduce el bloque, el periodo y el grupo del elemento con Z = 34 (selenio), sabiendo que su configuración termina en $4p^4$.
+
+## 4. Tendencias periódicas
+
+16. ● ¿Qué elemento tiene mayor radio atómico, el potasio (grupo 1, periodo 4) o el cesio (grupo 1, periodo 6)?
+17. ● ¿Qué elemento tiene mayor electronegatividad, el oxígeno o el azufre, sabiendo que ambos son del grupo 16 y el azufre está más abajo?
+18. ●● Ordena de menor a mayor radio atómico: cloro (grupo 17, periodo 3), flúor (grupo 17, periodo 2) y bromo (grupo 17, periodo 4).
+19. ●● Compara la energía de ionización del berilio (grupo 2, periodo 2) y del bario (grupo 2, periodo 6): ¿cuál de los dos tiene menor energía de ionización, y por qué?
+20. ●●● Un alumno razona que, como al descender en un grupo hay más protones en el núcleo, la energía de ionización debería aumentar al bajar, no disminuir. Explica en qué falla ese razonamiento.
+
+## 5. La configuración electrónica de los iones
+
+21. ● Escribe la configuración electrónica del ion $\text{Li}^{+}$ (Z = 3).
+22. ● Escribe la configuración electrónica del ion $\text{N}^{3-}$ (Z = 7).
+23. ●● Escribe la configuración electrónica del ion $\text{Be}^{2+}$ (Z = 4) y compárala con la de un gas noble.
+24. ●● Escribe la configuración electrónica del ion $\text{I}^{-}$ (Z = 53).
+25. ●●● Explica, usando configuraciones electrónicas, por qué el oxígeno forma con facilidad el ion $\text{O}^{2-}$ pero no el $\text{O}^{3-}$.
+
+## Reto final
+
+26. ●●● Une lo aprendido en los apartados 1 y 2: utiliza el diagrama de Möller para escribir la configuración electrónica completa del estroncio (Z = 38), indicando explícitamente el orden en que vas llenando cada subnivel.
+27. ●●● Une lo aprendido en los apartados 4 y 5: el estroncio (Z = 38) y el bromo (Z = 35) forman, respectivamente, los iones $\text{Sr}^{2+}$ y $\text{Br}^{-}$. Escribe la configuración electrónica de ambos iones, comprueba que resulta idéntica, y explica esa coincidencia relacionándola con la estabilidad de la configuración de gas noble.

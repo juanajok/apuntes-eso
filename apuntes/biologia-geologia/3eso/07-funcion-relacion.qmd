@@ -1,0 +1,526 @@
+---
+title: "La función de relación: sistema nervioso y sentidos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 7
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Cuerpo humano"
+saberes_basicos: >
+  Anatomía y fisiología del sistema nervioso. Análisis y visión general de la
+  función de relación: receptores sensoriales, centros de coordinación y órganos
+  efectores. Relación entre los principales sistemas y aparatos del organismo
+  implicados en la función de relación.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 4: leer el esquema de un arco reflejo y deducir por qué la respuesta llega antes que la sensación consciente."
+  - codigo: "1.3"
+    texto: "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante modelos y diagramas, utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora)."
+    donde: "Apartado 1: el esquema receptor–centro–efector se usa como modelo general y se aplica después a cada caso concreto del tema."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartado 6: sueño, pantallas y sustancias, justificados por lo que le hacen al sistema nervioso y no como una lista de prohibiciones."
+objetivos:
+  - "Aplicar el esquema receptor, centro de coordinación y efector a una situación concreta"
+  - "Describir las partes de una neurona y explicar cómo se transmite el impulso"
+  - "Distinguir sistema nervioso central de periférico y nombrar sus partes"
+  - "Diferenciar un acto voluntario de un acto reflejo"
+  - "Comparar el sistema nervioso con el endocrino"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque de relación en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/sinfonia_hormonal"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque con que se presenta la coordinación hormonal en secundaria. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Aplicar el esquema receptor, centro de coordinación y efector a una situación concreta"
+    actividades: "Apartado 1 (El esquema que lo explica todo), ejercicios de esa sección"
+    criterio: "1.3"
+  - objetivo: "Describir las partes de una neurona y explicar cómo se transmite el impulso"
+    actividades: "Apartado 3 (El sistema nervioso), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Distinguir sistema nervioso central de periférico y nombrar sus partes"
+    actividades: "Apartado 3 (El sistema nervioso), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Diferenciar un acto voluntario de un acto reflejo"
+    actividades: "Apartado 4 (Actos voluntarios y actos reflejos), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Comparar el sistema nervioso con el endocrino"
+    actividades: "Apartado 5 (El otro sistema de coordinación: el endocrino), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"La mano que se aparta sola\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Cuerpo humano |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Tejido nervioso (tema 4); la función de relación de 1º ESO; el aparato circulatorio (tema 6) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** el esquema receptor–centro–efector a un caso concreto.
+2. **Describir** la neurona y la transmisión del impulso.
+3. **Distinguir** sistema nervioso central de periférico.
+4. **Diferenciar** un acto voluntario de un acto reflejo.
+5. **Comparar** el sistema nervioso con el endocrino.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 4: ¿cómo son las células del tejido nervioso y por qué?
+2. De 1º ESO: ¿en qué consiste la función de relación?
+3. Del tema 6: ¿qué reparte la sangre por todo el cuerpo?
+4. Si tocas algo muy caliente, ¿retiras la mano antes o después de sentir dolor?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Tienen **prolongaciones muy largas**, porque su función es llevar información
+   lejos.
+2. En captar lo que ocurre alrededor y responder.
+3. Nutrientes, oxígeno, residuos… y también **hormonas**, que salen en el
+   apartado 5.
+4. **Antes.** Retiras la mano y luego duele. Eso no es una impresión tuya: tiene
+   explicación fisiológica y está en el apartado 4.
+:::
+
+## La mano que se aparta sola
+
+Tocas sin querer la puerta del horno. Retiras la mano de golpe.
+
+Y solo entonces, con la mano ya a salvo, llega el dolor.
+
+El orden es ese y no al revés: primero la retirada, después la sensación. Lo has
+comprobado alguna vez y quizá lo diste por una impresión, pero es exactamente lo
+que ocurre.
+
+**Si el cerebro es quien decide las cosas, ¿cómo puede la mano moverse antes de
+que el cerebro se entere?**
+
+## 1. El esquema que lo explica todo
+
+Toda la función de relación, sea cual sea el caso, sigue tres pasos:
+
+$$\text{ESTÍMULO} \rightarrow \text{receptor} \rightarrow
+\text{centro de coordinación} \rightarrow \text{efector} \rightarrow
+\text{RESPUESTA}$$
+
+| Elemento | Qué hace | Ejemplos |
+|---|---|---|
+| **Estímulo** | El cambio que se produce | Luz, sonido, calor, olor, presión |
+| **Receptor** | Lo detecta y lo convierte en señal nerviosa | Órganos de los sentidos |
+| **Centro de coordinación** | Interpreta y decide la respuesta | Encéfalo y médula espinal |
+| **Efector** | Ejecuta la respuesta | **Músculos** y **glándulas** |
+| **Respuesta** | El resultado | Un movimiento o una secreción |
+
+Solo hay **dos tipos de efector**, y conviene fijarlo: si la respuesta es un
+movimiento, la ha hecho un músculo; si es la liberación de una sustancia, una
+glándula. No hay más.
+
+::: {.callout-note title="Vocabulario"}
+- **Estímulo**: cambio del medio capaz de provocar una respuesta.
+- **Receptor**: estructura que detecta un estímulo concreto.
+- **Efector**: órgano que ejecuta la respuesta. Solo músculos y glándulas.
+:::
+
+### Ejercicios
+
+1. ● Nombra los tres elementos entre el estímulo y la respuesta.
+2. ● ¿Cuáles son los dos únicos tipos de efector?
+3. ●● Aplica el esquema a esta situación: suena el despertador y lo apagas.
+4. ●●● Aplica el esquema a esta: ves un limón, se te hace la boca agua. ¿Cuál es el efector aquí?
+
+## 2. Los receptores: los sentidos
+
+Cada receptor detecta **un tipo concreto** de estímulo y ninguno más.
+
+| Sentido | Órgano | Detecta |
+|---|---|---|
+| **Vista** | Ojo (retina) | Luz |
+| **Oído** | Oído interno (caracol) | Vibraciones del aire |
+| **Equilibrio** | Oído interno (conductos semicirculares) | Posición y movimiento de la cabeza |
+| **Olfato** | Pituitaria amarilla, en la nariz | Sustancias químicas en el aire |
+| **Gusto** | Papilas gustativas, en la lengua | Sustancias químicas disueltas |
+| **Tacto** | Piel | Presión, temperatura, dolor |
+
+Dos observaciones que suelen sorprender:
+
+- El **equilibrio** es un sentido más, y está en el oído. Por eso te mareas
+  cuando das vueltas, y por eso una otitis puede provocar vértigo.
+- El **tacto no es un solo sentido**: la piel tiene receptores distintos y
+  especializados para presión, para temperatura y para dolor. Por eso puedes
+  notar que algo está frío sin que te duela, y al revés.
+
+### 2.1 Los sentidos engañan
+
+Los receptores no transmiten la realidad tal cual: envían señales que el cerebro
+**interpreta**. Y esa interpretación se puede equivocar.
+
+Las **ilusiones ópticas** son la prueba: dos líneas del mismo tamaño que parecen
+distintas, colores que cambian según lo que hay al lado. No falla el ojo, falla
+—o más bien acierta demasiado— el procesamiento del cerebro, que rellena y
+supone.
+
+Eso tiene una consecuencia que enlaza con el tema 1: **«lo he visto con mis
+propios ojos» no es una prueba científica**. Por eso en ciencia se mide con
+instrumentos y se repite.
+
+### Ejercicios
+
+1. ● ¿Qué sentido detecta la posición de la cabeza y dónde está?
+2. ● ¿Qué tipo de estímulo detectan el olfato y el gusto?
+3. ●● ¿Por qué se dice que el tacto no es un solo sentido?
+4. ●●● Explica por qué una ilusión óptica no demuestra que tengas mala vista.
+
+## 3. El sistema nervioso
+
+### 3.1 La neurona
+
+Es la célula del tejido nervioso, y su forma es su función:
+
+| Parte | Qué hace |
+|---|---|
+| **Dendritas** | Prolongaciones cortas y ramificadas: **reciben** la señal |
+| **Cuerpo celular (soma)** | Contiene el núcleo; integra lo que llega |
+| **Axón** | Prolongación única y larga: **transmite** la señal |
+
+El **impulso nervioso** es una señal eléctrica que viaja **siempre en el mismo
+sentido**: dendritas → soma → axón. Nunca al revés.
+
+Y entre dos neuronas hay un espacio: la señal no salta. En la **sinapsis**, el
+axón libera unas sustancias químicas —los **neurotransmisores**— que cruzan y
+excitan a la neurona siguiente.
+
+Ese detalle importa más de lo que parece: casi todas las sustancias que alteran
+el sistema nervioso, medicamentos y drogas incluidos, actúan precisamente ahí, en
+la sinapsis.
+
+### 3.2 Central y periférico
+
+| | Sistema nervioso **central** | Sistema nervioso **periférico** |
+|---|---|---|
+| **Qué incluye** | Encéfalo y médula espinal | Los nervios |
+| **Qué hace** | **Decide**: procesa y coordina | **Comunica**: lleva y trae información |
+| **Dónde está** | Protegido por cráneo y columna | Repartido por todo el cuerpo |
+
+El encéfalo tiene tres partes, y cada una hace algo distinto:
+
+| Parte | De qué se ocupa |
+|---|---|
+| **Cerebro** | Pensamiento, memoria, lenguaje, movimientos voluntarios, sensaciones conscientes |
+| **Cerebelo** | Coordinación y equilibrio de los movimientos |
+| **Bulbo raquídeo** | Funciones que no controlas: latido, respiración, digestión |
+
+El **bulbo raquídeo** es el que mantiene el latido y la respiración mientras
+duermes. Es pequeño y es imprescindible: una lesión ahí es incompatible con la
+vida.
+
+La **médula espinal** hace dos cosas: comunica el cuerpo con el encéfalo y, como
+verás ahora, decide por su cuenta en las urgencias.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+«Solo usamos el 10 % del cerebro.»
+
+Es probablemente el bulo más repetido sobre el sistema nervioso, y es **falso**.
+Las técnicas de imagen muestran actividad en todo el encéfalo a lo largo del día;
+no hay zonas de reserva sin usar. Además, un órgano que consume alrededor de la
+quinta parte de la energía del cuerpo no habría conservado durante la evolución un
+90 % inútil.
+
+De dónde salió no está claro, pero se sostiene por dos motivos: resulta halagador
+—implica un potencial oculto— y lo repiten quienes venden métodos para
+«desbloquearlo». Aplícale las señales del tema 1: no es falsable, promete mucho y
+hay un producto detrás.
+:::
+
+### Ejercicios
+
+1. ● Nombra las tres partes de una neurona y di qué hace cada una.
+2. ● ¿Qué es una sinapsis?
+3. ●● ¿Qué parte del encéfalo coordina el equilibrio? ¿Y cuál controla el latido?
+4. ●● ¿En qué se diferencia el sistema nervioso central del periférico?
+5. ●●● ¿Por qué una lesión en el cerebelo produce movimientos torpes pero no impide moverse?
+
+### Ejemplo a medias
+
+*Ves un semáforo ponerse en rojo y frenas la bicicleta. Identifica cada elemento
+del esquema.*
+
+$$\text{estímulo} \to \text{receptor} \to \text{coordinación} \to \text{efector} \to \text{respuesta}$$
+
+| Elemento | En este caso |
+|---|---|
+| Estímulo | `________________` |
+| Receptor | `________________` |
+| Centro de coordinación | `________________` |
+| Efector | `________________` |
+| Respuesta | Frenar |
+
+Y ahora lo importante: ¿es este un acto **voluntario** o **reflejo**? ¿Qué
+cambiaría en la tabla si en vez de esto te pincharas un dedo y lo apartaras sin
+pensar?
+
+## 4. Actos voluntarios y actos reflejos
+
+Ya puedes contestar a lo del horno.
+
+| | Acto **voluntario** | Acto **reflejo** |
+|---|---|---|
+| **Quién decide** | El **cerebro** | La **médula espinal** |
+| **¿Es consciente?** | Sí | **No**, es automático |
+| **Velocidad** | Más lento | **Muy rápido** |
+| **¿Se puede evitar?** | Sí | Normalmente no |
+| **Ejemplo** | Coger un vaso | Retirar la mano del fuego |
+
+### 4.1 El arco reflejo
+
+El camino de un acto reflejo es **corto a propósito**:
+
+$$\text{receptor} \rightarrow \text{neurona sensitiva} \rightarrow
+\textbf{médula espinal} \rightarrow \text{neurona motora} \rightarrow
+\text{músculo}$$
+
+La señal **no sube al cerebro** para decidir. Entra en la médula, allí se conecta
+directamente con la vía de salida y vuelve al músculo.
+
+Y aquí está la explicación de lo del horno: **a la vez** que la médula ordena
+retirar la mano, envía una copia de la información hacia el cerebro. Pero ese
+viaje es más largo. Cuando la información llega arriba y te haces consciente del
+dolor, la mano ya se ha apartado.
+
+No es que el cerebro sea lento. Es que el reflejo se diseñó para no esperarlo.
+
+![Arriba, el sentido único del impulso dentro de la neurona. Abajo, el atajo: entra por la médula y sale sin subir al cerebro.](figuras/arco-reflejo.svg){#fig-reflejo fig-alt="Arriba, una neurona con dendritas ramificadas, cuerpo celular y un axón largo, con una flecha que indica que el impulso viaja siempre de dendritas a axón, y la sinapsis al final donde el mensaje pasa a ser químico. Abajo, el arco reflejo: un estímulo actúa sobre un receptor de la piel; una neurona sensitiva lleva la señal a la médula espinal; allí conecta con una neurona motora que vuelve al músculo. Una flecha discontinua muestra que la información sube al cerebro después."}
+
+::: {.callout-tip title="Recuerda"}
+El sentido de un reflejo es **ganar tiempo cuando hay peligro**. Los milisegundos
+que se ahorra al no consultar al cerebro son la diferencia entre una molestia y
+una quemadura seria.
+
+Por eso los reflejos protegen: retirar la mano, parpadear, toser, apartarse.
+:::
+
+### Ejemplo resuelto
+
+*Pisas una chincheta descalzo. Describe el recorrido completo de la señal e
+indica qué es voluntario y qué no.*
+
+**Reflejo (automático, sin cerebro):**
+
+1. Los receptores de dolor de la piel detectan el pinchazo.
+2. Una neurona sensitiva lleva la señal a la médula espinal.
+3. En la médula se conecta con una neurona motora.
+4. El músculo de la pierna se contrae y retiras el pie.
+
+**Voluntario (después, con cerebro):** la copia de la información llega al
+cerebro, te haces consciente del dolor, miras el suelo, dices algo y decides
+sentarte a mirarte el pie.
+
+Lo primero ocurrió sin ti. Lo segundo, contigo.
+
+### Ejercicios
+
+1. ● ¿Qué órgano coordina un acto reflejo?
+2. ● Clasifica en voluntario o reflejo: parpadear ante un soplo, escribir tu nombre, toser, cerrar el puño.
+3. ●● Ordena los elementos de un arco reflejo.
+4. ●● ¿Por qué los actos reflejos son más rápidos que los voluntarios?
+5. ●●● El médico te golpea la rodilla y la pierna salta. ¿Para qué sirve esa prueba?
+
+## 5. El otro sistema de coordinación: el endocrino
+
+El sistema nervioso no es el único que coordina. El **sistema endocrino** hace lo
+mismo por otra vía: las **hormonas**.
+
+Una **glándula endocrina** fabrica una hormona y la vierte a la **sangre**. La
+sangre la lleva a todo el cuerpo, pero solo responden las células que tienen el
+receptor adecuado.
+
+| | Sistema **nervioso** | Sistema **endocrino** |
+|---|---|---|
+| **Mensaje** | Impulso eléctrico | **Hormona** (química) |
+| **Vía** | Nervios | **Sangre** |
+| **Velocidad** | Milisegundos | Segundos a horas |
+| **Duración del efecto** | Breve | **Prolongada** |
+| **A quién llega** | A un punto concreto | A todo el cuerpo, pero solo responde quien tiene receptor |
+
+Los dos se complementan: el nervioso sirve para lo **rápido y puntual** —apartar
+la mano—; el endocrino, para lo **lento y sostenido** —crecer, madurar, regular
+el azúcar en sangre—.
+
+| Glándula | Hormona | Qué controla |
+|---|---|---|
+| **Hipófisis** | Varias | Dirige a otras glándulas: es la «directora» |
+| **Tiroides** | Tiroxina | El ritmo del metabolismo |
+| **Páncreas** | Insulina y glucagón | El nivel de glucosa en sangre |
+| **Suprarrenales** | Adrenalina | La respuesta de alerta |
+| **Ovarios / testículos** | Estrógenos, progesterona / testosterona | Maduración sexual |
+
+La última fila es la que abre el tema siguiente.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 6: las hormonas viajan por la sangre. Explica entonces por qué el
+sistema endocrino tarda más que el nervioso, usando lo que sabes de cómo circula
+la sangre.
+:::
+
+### Ejercicios
+
+1. ● ¿Por dónde viajan las hormonas?
+2. ● ¿Qué hormona regula el nivel de glucosa en sangre?
+3. ●● Da dos diferencias entre el sistema nervioso y el endocrino.
+4. ●● ¿Por qué una hormona llega a todo el cuerpo pero solo actúa en algunos órganos?
+5. ●●● Ante un susto, ¿qué sistema actúa primero y cuál después? Explica qué hace cada uno.
+
+## 6. Cuidar el sistema nervioso
+
+Aquí las recomendaciones se justifican con fisiología, no con normas.
+
+### 6.1 El sueño
+
+Mientras duermes, el sistema nervioso **consolida** lo aprendido durante el día:
+lo que has estudiado se reorganiza y se fija. Dormir poco no solo cansa: impide
+que ese proceso se complete.
+
+A tu edad hacen falta del orden de **ocho o nueve horas**. Y funciona mejor con
+regularidad que con atracones de fin de semana.
+
+Además, la luz de las pantallas retrasa la señal de sueño, así que apartarlas un
+rato antes de acostarse no es una manía: es fisiología.
+
+### 6.2 Las sustancias actúan en la sinapsis
+
+Recuerda el apartado 3: la comunicación entre neuronas ocurre por
+neurotransmisores. Casi todas las sustancias que alteran la conducta —alcohol,
+cannabis, nicotina, medicamentos psicoactivos— actúan justo ahí, imitando,
+bloqueando o alterando esos neurotransmisores.
+
+Y esto importa especialmente ahora: **el cerebro sigue madurando hasta pasados
+los veinte años**, y las zonas que se terminan de formar más tarde son las del
+control de impulsos y la planificación. Por eso el daño de estas sustancias es
+mayor en la adolescencia que en la edad adulta: interfieren en un sistema que
+todavía se está construyendo.
+
+### 6.3 Otros cuidados
+
+- **Protección**: casco en bici y patinete. Una lesión medular no se repara.
+- **Estrés**: sostenido en el tiempo afecta a la memoria y al ánimo. Descansar,
+  moverse y hablar con alguien no son consejos vagos: reducen su efecto.
+- **Actividad física**: mejora la memoria y el estado de ánimo de forma medible.
+
+### Ejercicios
+
+1. ● ¿Qué ocurre en el sistema nervioso mientras duermes?
+2. ● ¿Cuántas horas de sueño se recomiendan a tu edad?
+3. ●● ¿Dónde actúan la mayoría de las sustancias que alteran la conducta?
+4. ●● ¿Por qué el alcohol hace más daño a un adolescente que a un adulto?
+5. ●●● Analiza tus hábitos de sueño de la última semana y propón un cambio realista, justificándolo con lo que has aprendido.
+
+## Resumen visual
+
+**El esquema general**
+
+$$\text{estímulo} \rightarrow \text{receptor} \rightarrow
+\text{centro de coordinación} \rightarrow \text{efector} \rightarrow
+\text{respuesta}$$
+
+Efectores: **solo** músculos y glándulas.
+
+**La neurona**
+
+Dendritas (reciben) → soma → axón (transmite) → **sinapsis** (química)
+
+**El sistema nervioso**
+
+| Central | Periférico |
+|---|---|
+| Encéfalo (cerebro, cerebelo, bulbo) y médula | Nervios |
+| Decide | Comunica |
+
+**Voluntario frente a reflejo**
+
+| Voluntario | Reflejo |
+|---|---|
+| Decide el **cerebro** | Decide la **médula** |
+| Consciente y más lento | Automático y muy rápido |
+
+**Nervioso frente a endocrino**
+
+| Nervioso | Endocrino |
+|---|---|
+| Eléctrico, por nervios | Químico, por sangre |
+| Rápido y breve | Lento y duradero |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Todo acto de relación es lo mismo: receptor, centro de coordinación y efector.
+2. Solo hay dos efectores posibles: músculos y glándulas.
+3. En el reflejo decide la médula y no se consulta al cerebro; por eso la mano se aparta antes de que duela.
+4. Entre dos neuronas el mensaje es químico, y ahí es donde actúan casi todas las sustancias.
+5. El nervioso es rápido y puntual; el endocrino, lento y sostenido. Se complementan.
+:::
+
+## Autoevaluación
+
+1. Escribe el esquema de la función de relación y aplícalo a un ejemplo propio.
+2. ¿Cuáles son los dos únicos tipos de efector? Pon un ejemplo de respuesta de cada uno.
+3. Nombra las partes de una neurona y explica en qué sentido viaja el impulso.
+4. **Verdadero o falso, justificando:** «El impulso nervioso salta directamente de una neurona a otra».
+5. Nombra las tres partes del encéfalo y la función de cada una.
+6. Explica el recorrido de un arco reflejo y por qué no pasa por el cerebro.
+7. **Encuentra el error.** Un alumno escribe: «Sentí el dolor y entonces retiré la mano». ¿Qué orden es el correcto y por qué?
+8. Da tres diferencias entre el sistema nervioso y el endocrino.
+9. ¿Por qué una hormona llega a todas las células pero solo actúa sobre algunas?
+10. Explica por qué las sustancias psicoactivas son más dañinas en la adolescencia.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Estímulo → receptor → centro de coordinación → efector → respuesta. Por ejemplo: suena el timbre (estímulo), lo capta el oído (receptor), el cerebro lo interpreta (centro), los músculos de las piernas se contraen (efector) y te levantas (respuesta).
+
+2. **Músculos**, cuya respuesta es un movimiento, y **glándulas**, cuya respuesta es la secreción de una sustancia, como salivar o sudar.
+
+3. **Dendritas**: reciben la señal. **Cuerpo celular o soma**: contiene el núcleo e integra lo que llega. **Axón**: transmite la señal. El impulso viaja siempre de dendritas a soma y de soma a axón, nunca al revés.
+
+4. **Falso.** Entre dos neuronas hay un espacio, la sinapsis, y la señal no salta: el axón libera **neurotransmisores**, sustancias químicas que cruzan ese espacio y excitan a la neurona siguiente.
+
+5. **Cerebro**: pensamiento, memoria, lenguaje, movimientos voluntarios y sensaciones conscientes. **Cerebelo**: coordinación y equilibrio. **Bulbo raquídeo**: funciones involuntarias como el latido y la respiración.
+
+6. Receptor → neurona sensitiva → médula espinal → neurona motora → músculo. No pasa por el cerebro porque el objetivo es **ganar tiempo**: el trayecto hasta el encéfalo y la vuelta sería mucho más largo, y en una situación de peligro esos milisegundos cuentan.
+
+7. El orden correcto es al revés: **primero se retira la mano y después llega el dolor**. La médula ordena la retirada por el arco reflejo mientras envía una copia de la información al cerebro; cuando esa información llega y se hace consciente, la mano ya se ha apartado.
+
+8. Tres cualesquiera: el mensaje es eléctrico frente a químico; viaja por nervios frente a por la sangre; es rapidísimo frente a lento; el efecto es breve frente a duradero; y va a un punto concreto frente a llegar a todo el cuerpo.
+
+9. Porque solo responden las células que poseen el **receptor** específico para esa hormona. La sangre la lleva a todas partes, pero donde no hay receptor no hay efecto.
+
+10. Porque actúan en la **sinapsis**, alterando los neurotransmisores, y el cerebro adolescente aún está madurando: las zonas del control de impulsos y la planificación son las últimas en completarse. Interfieren, por tanto, en un sistema todavía en construcción.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar el esquema de la relación | | | |
+| Describir la neurona y la sinapsis | | | |
+| Distinguir central y periférico | | | |
+| Explicar el arco reflejo | | | |
+| Comparar nervioso y endocrino | | | |
+:::
+
+## Para ampliar
+
+- **Instituto Cajal (CSIC)** — Centro de investigación en neurobiología heredero del laboratorio de Santiago Ramón y Cajal, que fue quien demostró que las neuronas son células independientes. Publica material divulgativo. <https://www.cajal.csic.es/>
+- **Proyecto EDIA: "Sinfonía hormonal"** — CeDeC, INTEF. Secuencia sobre el sistema endocrino y su coordinación con el nervioso. Licencia CC BY-SA 4.0. <https://cedec.intef.es/proyecto-edia/>

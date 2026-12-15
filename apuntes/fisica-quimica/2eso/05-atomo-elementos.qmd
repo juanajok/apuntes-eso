@@ -1,0 +1,479 @@
+---
+title: "El átomo y los elementos"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 5
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La materia"
+saberes_basicos: >
+  Desarrollo histórico de los modelos atómicos: Thomson y Rutherford.
+  Partículas subatómicas. Número atómico. Introducción a la tabla periódica
+  de los elementos químicos. Átomos y moléculas: sustancias simples y
+  compuestas de uso frecuente y conocido.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "El apartado 5 nombra con «elemento», «sustancia simple» y «compuesto» cosas que ya conocías por su nombre común: el hierro de una verja, el agua del grifo, el gas de un globo."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 4: leer una casilla de la tabla periódica y sacar de ella cuántos protones, neutrones y electrones tiene el átomo."
+  - codigo: "6.1"
+    texto: "Entender la ciencia como un proceso en construcción a través del análisis histórico de algunos hitos científicos, y las repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente."
+    donde: "Apartado 2 entero: el modelo de Thomson no era «un error», era la mejor explicación posible con los datos de 1904, y Rutherford lo cambió porque apareció un dato nuevo."
+objetivos:
+  - "Describir el modelo de Thomson y el de Rutherford y explicar qué experimento obligó a cambiar de uno a otro"
+  - "Situar en el átomo las tres partículas subatómicas e indicar su carga y su masa relativa"
+  - "Calcular protones, neutrones y electrones de un átomo a partir de su número atómico y su número másico"
+  - "Localizar un elemento en la tabla periódica y decir su grupo, su periodo y si es metal o no metal"
+  - "Distinguir sustancia simple de compuesto a partir de su fórmula"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/Atomo2.pdf y 2-eso/SistemaPeriodico2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "ciencias_naturaleza/EDAD_1eso_la_materia-JS (apartado del átomo)"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta de cómo se introducen los modelos atómicos y qué actividades se proponen. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Describir el modelo de Thomson y el de Rutherford y explicar qué experimento obligó a cambiar de uno a otro"
+    actividades: "Apartado 2 (Dos modelos y un experimento), ejercicios de esa sección"
+    criterio: "6.1"
+  - objetivo: "Situar en el átomo las tres partículas subatómicas e indicar su carga y su masa relativa"
+    actividades: "Apartado 3 (Las tres partículas), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular protones, neutrones y electrones de un átomo a partir de su número atómico y su número másico"
+    actividades: "Apartado 3 (Las tres partículas), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Localizar un elemento en la tabla periódica y decir su grupo, su periodo y si es metal o no metal"
+    actividades: "Apartado 4 (La tabla periódica), ejercicios de esa sección"
+    criterio: "3.1"
+  - objetivo: "Distinguir sustancia simple de compuesto a partir de su fórmula"
+    actividades: "Apartado 5 (Sustancias simples y compuestos), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Una lámina de oro y un resultado imposible\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La materia |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Sumar y restar enteros; el concepto de partícula del tema 2; sustancia pura y mezcla del tema 4 |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Describir** los modelos de Thomson y de Rutherford y explicar qué experimento obligó a cambiar de uno a otro.
+2. **Situar** en el átomo las tres partículas subatómicas, con su carga y su masa.
+3. **Calcular** protones, neutrones y electrones a partir del número atómico y el másico.
+4. **Localizar** un elemento en la tabla periódica: grupo, periodo, metal o no metal.
+5. **Distinguir** una sustancia simple de un compuesto a partir de su fórmula.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿de qué está formada toda la materia?
+2. Del tema 4: ¿qué es una sustancia pura?
+3. Si dos cargas eléctricas son del mismo signo, ¿se atraen o se repelen?
+4. Calcula $23 - 11$ y $56 - 26$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. De **partículas** diminutas que están siempre en movimiento.
+2. La que tiene un solo tipo de materia, con composición y propiedades fijas.
+3. Se **repelen**. Las de signo contrario se atraen.
+4. $23 - 11 = 12$ y $56 - 26 = 30$. Van a salir mucho estas restas.
+
+Si has dudado en la 3, tenla presente: es la clave del experimento de Rutherford.
+:::
+
+## Una lámina de oro y un resultado imposible
+
+En 1911, en el laboratorio de Ernest Rutherford, dos ayudantes disparaban
+partículas muy pequeñas y con carga positiva contra una lámina de oro finísima,
+y anotaban por dónde salían.
+
+Casi todas atravesaban la lámina en línea recta, como se esperaba. Pero una de
+cada ocho mil, más o menos, **rebotaba hacia atrás**.
+
+Rutherford lo comparó con disparar un obús contra un papel de fumar y que el
+obús volviera y te diera. Con el modelo de átomo que se usaba entonces, aquello
+era sencillamente imposible.
+
+**¿Qué había dentro del oro capaz de devolver el disparo?**
+
+## 1. La materia está hecha de átomos
+
+Ya sabes del tema 2 que la materia está formada por partículas. Esas partículas
+se llaman **átomos**, y son muy pequeñas: en el punto que hay al final de esta
+frase caben más de mil millones.
+
+Durante mucho tiempo se pensó que el átomo era la partícula más pequeña posible
+y que no se podía dividir —de hecho *átomo* significa en griego "sin división"—.
+Resultó no ser cierto, y el nombre se quedó de todos modos.
+
+::: {.callout-note title="Vocabulario"}
+- **Átomo**: la partícula más pequeña de un elemento que conserva sus propiedades.
+- **Modelo**: representación simplificada de algo que no podemos ver, hecha para explicar lo que sí observamos.
+:::
+
+Un modelo no es una foto. Nadie ha visto un átomo por dentro: lo que hay son
+experimentos, y modelos que intentan explicarlos. Cuando aparece un experimento
+que el modelo no explica, se cambia el modelo. Eso es exactamente lo que va a
+pasar en el apartado siguiente.
+
+## 2. Dos modelos y un experimento
+
+### 2.1 Thomson (1904): el pudin de pasas
+
+Thomson había descubierto en 1897 que del átomo se podían arrancar partículas
+con carga **negativa**: los **electrones**. Pero la materia normal no está
+cargada, así que en alguna parte tenía que haber carga positiva que compensara.
+
+Su modelo fue el más razonable con esos datos: el átomo es una **esfera maciza
+de carga positiva** con los electrones incrustados por dentro, como las pasas en
+un bizcocho. Todo repartido de manera uniforme.
+
+Fíjate en que este modelo explica bien lo que se conocía: por qué la materia es
+neutra y por qué se pueden arrancar electrones.
+
+### 2.2 Rutherford (1911): casi todo es vacío
+
+Con el modelo de Thomson, las partículas del experimento del oro deberían
+atravesar la lámina desviándose un poco, porque la carga positiva está repartida
+y es blanda. **Ninguna** debería rebotar.
+
+Como algunas rebotaban, Rutherford dedujo lo único que encajaba:
+
+- La carga positiva no está repartida: está **concentrada** en un punto
+  diminuto y muy macizo, el **núcleo**.
+- El resto del átomo está **vacío**, y por ahí pasan la mayoría de las
+  partículas sin enterarse.
+- Los **electrones** giran alrededor del núcleo, muy lejos, en la **corteza**.
+
+Y el átomo resulta estar casi enteramente hueco. Si el núcleo fuera una canica
+en el centro del campo del Bernabéu, los electrones andarían por las gradas y
+entre medias no habría nada.
+
+![Los dos modelos hacen predicciones distintas sobre el mismo experimento, y una de las dos no se cumple. Eso es lo que decide.](figuras/modelos-atomicos.svg){#fig-modelos fig-alt="A la izquierda, el modelo de Thomson: una esfera grande de carga positiva repartida con los electrones incrustados dentro. Las partículas disparadas la atravesarían todas sin que ninguna rebotase. A la derecha, el modelo de Rutherford: un núcleo diminuto y macizo en el centro, cuatro electrones muy alejados y vacío entre medias. Casi todas las partículas pasan de largo, pero la que apunta al núcleo sale despedida hacia atrás."}
+
+Fíjate en la @fig-modelos: los dos modelos no son "uno bonito y otro feo". Cada
+uno **predice** algo distinto sobre el mismo experimento, y solo uno de los dos
+coincide con lo que se vio.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Decir que "Thomson se equivocó". Es una manera pobre de contarlo.
+
+Con los datos de 1904, su modelo era la mejor explicación disponible y explicaba
+todo lo que se sabía entonces. Lo que ocurrió en 1911 fue que apareció **un dato
+nuevo** que no encajaba, y el modelo se cambió por otro que explicaba los datos
+viejos **y** el nuevo.
+
+Así funciona la ciencia: los modelos no son verdades eternas, son las mejores
+explicaciones que hay por ahora.
+:::
+
+### Ejemplo resuelto
+
+*¿Por qué el hecho de que la mayoría de las partículas atravesaran la lámina sin
+desviarse demuestra que el átomo está casi vacío?*
+
+Si el átomo fuera macizo, como proponía Thomson, todas las partículas
+tropezarían con algo al pasar y todas se desviarían.
+
+Como la inmensa mayoría pasa recta, casi todo el espacio que ocupa el átomo
+tiene que estar libre. Y como unas pocas rebotan con fuerza, ese "algo" macizo
+existe, pero ocupa una fracción minúscula del total.
+
+### Ejercicios
+
+1. ● ¿Qué partícula descubrió Thomson?
+2. ● ¿Cómo se llaman las dos zonas del átomo según Rutherford?
+3. ●● Explica con tus palabras por qué el modelo de Thomson no podía explicar los rebotes.
+4. ●●● Si repitieras el experimento con una lámina el doble de gruesa, ¿esperarías más rebotes o menos? Razónalo.
+
+## 3. Las tres partículas
+
+El átomo tiene un núcleo con dos tipos de partículas y una corteza con la
+tercera:
+
+| Partícula | Dónde está | Carga | Masa |
+|---|---|---|---|
+| **Protón** | Núcleo | Positiva (+) | 1 u |
+| **Neutrón** | Núcleo | Sin carga (0) | 1 u |
+| **Electrón** | Corteza | Negativa (−) | Unas 2 000 veces menor |
+
+Dos consecuencias que conviene tener claras:
+
+- **Casi toda la masa está en el núcleo.** Los electrones pesan tan poco que
+  para casi todo se pueden despreciar.
+- **Casi todo el volumen está en la corteza.** El núcleo es diminuto.
+
+En un átomo **neutro**, el número de protones y el de electrones es el mismo, y
+las cargas se cancelan. Por eso un clavo de hierro no da calambre.
+
+### 3.1 Los dos números que identifican un átomo
+
+- El **número atómico**, $Z$, es el **número de protones**. Es lo que decide de
+  qué elemento se trata: todo átomo con 6 protones es carbono, y ninguno que
+  tenga 7 lo es.
+- El **número másico**, $A$, es la suma de protones y neutrones, es decir, las
+  partículas del núcleo.
+
+$$Z = \text{protones} \qquad A = \text{protones} + \text{neutrones}$$
+
+De ahí salen las tres cuentas que vas a hacer siempre:
+
+$$\text{protones} = Z \qquad
+\text{neutrones} = A - Z \qquad
+\text{electrones} = Z \ \text{(si el átomo es neutro)}$$
+
+### Ejemplo resuelto
+
+*El sodio tiene $Z = 11$ y $A = 23$. ¿Cuántos protones, neutrones y electrones
+tiene?*
+
+Vamos una por una:
+
+- **Protones**: son $Z$ directamente, o sea **11**.
+- **Neutrones**: $A - Z = 23 - 11 = $ **12**.
+- **Electrones**: como el átomo es neutro, tantos como protones: **11**.
+
+Comprobación rápida: $11 + 12 = 23$, que es el número másico. Cuadra.
+
+### Ejemplo a medias
+
+*El aluminio tiene $Z = 13$ y $A = 27$.*
+
+- Protones: \_\_\_\_\_\_\_\_
+- Neutrones: $27 - 13 = $ \_\_\_\_\_\_\_\_
+- Electrones: \_\_\_\_\_\_\_\_
+
+::: {.callout-tip title="Recuerda"}
+Lo que identifica al elemento es $Z$, nunca $A$. Existen átomos de carbono con 6
+neutrones y otros con 8, y los dos siguen siendo carbono porque los dos tienen 6
+protones. Cambiar el número de protones sería cambiar de elemento.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué partícula del átomo no tiene carga?
+2. ● Un átomo tiene 8 protones. ¿Cuál es su número atómico?
+3. ●● El hierro tiene $Z = 26$ y $A = 56$. Calcula sus protones, neutrones y electrones.
+4. ●● Un átomo neutro tiene 17 electrones y 18 neutrones. ¿Cuánto valen $Z$ y $A$?
+5. ●●● Dos átomos tienen el mismo $Z$ pero distinto $A$. ¿Son del mismo elemento? ¿En qué se diferencian?
+
+## 4. La tabla periódica
+
+Un **elemento** es una sustancia formada por átomos con el mismo número
+atómico. Se conocen algo más de un centenar, y están ordenados en la **tabla
+periódica**.
+
+La idea es de Mendeléiev (1869): ordenó los elementos y descubrió que sus
+propiedades **se repiten cada cierto número de casillas**. De ahí lo de
+"periódica". Tan seguro estaba del patrón que dejó huecos vacíos y predijo cómo
+serían los elementos que aún no se habían descubierto. Acertó.
+
+Hoy los elementos se ordenan por **número atómico creciente**, y la tabla se lee
+así:
+
+- Las **filas** se llaman **periodos**. Hay 7.
+- Las **columnas** se llaman **grupos**. Hay 18. Los elementos de un mismo grupo
+  se parecen mucho entre sí: por eso las columnas son lo interesante.
+
+Y se divide en tres zonas:
+
+| Zona | Dónde | Cómo son | Ejemplos |
+|---|---|---|---|
+| **Metales** | Izquierda y centro | Brillantes, conducen la electricidad y el calor, se pueden estirar en hilos | Hierro, cobre, aluminio, sodio |
+| **No metales** | Derecha | Malos conductores, frágiles, muchos son gases | Oxígeno, nitrógeno, azufre, cloro |
+| **Gases nobles** | Última columna (grupo 18) | No reaccionan casi con nada | Helio, neón, argón |
+
+Cada casilla lleva el **símbolo** del elemento: una o dos letras, la primera
+siempre mayúscula y la segunda siempre minúscula. `Co` es cobalto; `CO` es otra
+cosa completamente distinta, como verás en el apartado siguiente.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: si el elemento lo decide el número de protones y la tabla está
+ordenada por número atómico creciente, ¿cuántos protones tiene el elemento que
+ocupa la casilla número 20?
+:::
+
+### Ejemplo resuelto
+
+*El magnesio está en el periodo 3 y el grupo 2. ¿Dónde lo busco y qué puedo
+decir de él sin conocerlo?*
+
+Periodo 3 es la tercera fila; grupo 2 es la segunda columna. Está, por tanto, en
+la parte izquierda de la tabla.
+
+Y como está a la izquierda, es un **metal**: será brillante, conducirá la
+electricidad y se podrá estirar. Además, al estar en el grupo 2, se parecerá al
+calcio, que es su vecino de columna.
+
+Todo eso lo he deducido de su posición, sin haberlo visto nunca.
+
+### Ejercicios
+
+1. ● ¿Cómo se llaman las filas de la tabla periódica? ¿Y las columnas?
+2. ● ¿En qué zona están los metales?
+3. ●● El cloro está en el grupo 17. ¿Es metal o no metal? ¿Qué otro elemento se le parecerá?
+4. ●● Escribe correctamente estos símbolos: `NA` (sodio), `fe` (hierro), `CU` (cobre).
+5. ●●● ¿Por qué los gases nobles no reaccionan casi con nada aunque estén en la misma tabla que el resto?
+
+## 5. Sustancias simples y compuestos
+
+Los átomos rara vez andan sueltos: se unen entre sí formando **moléculas**. Y
+según qué átomos se unan, sale una cosa u otra:
+
+- **Sustancia simple**: sus moléculas tienen átomos de **un solo** elemento.
+  El oxígeno del aire ($\text{O}_2$) son dos átomos de oxígeno juntos. El hierro
+  de una verja son solo átomos de hierro.
+- **Compuesto**: sus moléculas tienen átomos de **dos o más** elementos.
+  El agua ($\text{H}_2\text{O}$) tiene hidrógeno y oxígeno.
+
+Todo esto se escribe con una **fórmula**, que se lee de una manera concreta:
+
+$$\text{H}_2\text{O} \longrightarrow
+\begin{cases}
+\text{H}_2 & \text{2 átomos de hidrógeno} \\
+\text{O} & \text{1 átomo de oxígeno (el 1 no se escribe)}
+\end{cases}$$
+
+| Fórmula | Nombre común | ¿Simple o compuesto? | Por qué |
+|---|---|---|---|
+| $\text{O}_2$ | Oxígeno | Simple | Un solo elemento |
+| $\text{H}_2$ | Hidrógeno | Simple | Un solo elemento |
+| $\text{Fe}$ | Hierro | Simple | Un solo elemento |
+| $\text{H}_2\text{O}$ | Agua | Compuesto | Hidrógeno y oxígeno |
+| $\text{CO}_2$ | Dióxido de carbono | Compuesto | Carbono y oxígeno |
+| $\text{NaCl}$ | Sal común | Compuesto | Sodio y cloro |
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Confundir un **compuesto** con una **mezcla**. No son lo mismo, y la diferencia
+es grande.
+
+- El agua es un **compuesto**: el hidrógeno y el oxígeno están unidos
+  químicamente y ya no se comportan como tales. El agua apaga el fuego, aunque
+  el hidrógeno arda y el oxígeno lo avive.
+- El aire es una **mezcla**: el nitrógeno y el oxígeno están juntos pero cada
+  uno sigue siendo lo que era, y se pueden separar por medios físicos.
+
+Un compuesto solo se separa con una reacción química. Una mezcla, con un filtro
+o una destilación, como viste en el tema 4.
+:::
+
+### Ejemplo resuelto
+
+*¿Cuántos átomos de cada elemento hay en una molécula de $\text{H}_2\text{SO}_4$?*
+
+Se leen los símbolos con su subíndice:
+
+- $\text{H}_2$ → 2 átomos de hidrógeno.
+- $\text{S}$ → 1 átomo de azufre (sin subíndice significa uno).
+- $\text{O}_4$ → 4 átomos de oxígeno.
+
+En total, 7 átomos de tres elementos distintos. Es un **compuesto**.
+
+### Ejercicios
+
+1. ● ¿Cuántos átomos tiene una molécula de $\text{O}_2$?
+2. ● Clasifica en simple o compuesto: $\text{N}_2$, $\text{CO}_2$, $\text{Cu}$.
+3. ●● Di cuántos átomos de cada elemento hay en $\text{CaCO}_3$.
+4. ●● Explica la diferencia entre el compuesto agua y la mezcla agua con sal.
+5. ●●● El ozono es $\text{O}_3$ y el oxígeno que respiras es $\text{O}_2$. Los dos son sustancias simples del mismo elemento. ¿Pueden tener propiedades distintas? Razónalo.
+
+## Resumen visual
+
+**Dentro del átomo**
+
+| | Protón | Neutrón | Electrón |
+|---|---|---|---|
+| **Dónde** | Núcleo | Núcleo | Corteza |
+| **Carga** | + | 0 | − |
+| **Masa** | 1 u | 1 u | Despreciable |
+
+$$Z = \text{protones} \qquad
+A - Z = \text{neutrones} \qquad
+\text{electrones} = Z \ \text{(átomo neutro)}$$
+
+**Cómo se organiza la materia**
+
+Átomos → se unen en moléculas → y según qué átomos sean:
+
+| | Sustancia simple | Compuesto | Mezcla |
+|---|---|---|---|
+| **Qué contiene** | Un elemento | Dos o más, unidos | Dos o más, sueltos |
+| **Ejemplo** | $\text{O}_2$ | $\text{H}_2\text{O}$ | Aire |
+| **Cómo se separa** | — | Reacción química | Medios físicos |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. El átomo tiene un núcleo diminuto con casi toda la masa, y una corteza casi vacía con los electrones.
+2. Protón (+, 1 u), neutrón (0, 1 u) y electrón (−, masa despreciable).
+3. $Z$ = protones e identifica el elemento; $A - Z$ = neutrones; en un átomo neutro, electrones = protones.
+4. La tabla periódica ordena los elementos por $Z$: filas = periodos, columnas = grupos, metales a la izquierda.
+5. Sustancia simple = un elemento; compuesto = varios unidos químicamente; mezcla = varios sueltos.
+:::
+
+## Autoevaluación
+
+1. Describe en dos líneas el modelo de Thomson.
+2. ¿Qué observación del experimento de la lámina de oro no encajaba con ese modelo, y qué dedujo Rutherford?
+3. Completa la tabla de las tres partículas: dónde está cada una, su carga y su masa.
+4. **Verdadero o falso, justificando:** *"La masa del átomo está repartida por igual entre el núcleo y la corteza"*.
+5. El azufre tiene $Z = 16$ y $A = 32$. Calcula protones, neutrones y electrones.
+6. Un átomo neutro tiene 20 protones y 20 neutrones. Di cuánto valen $Z$ y $A$ y cuántos electrones tiene.
+7. **Encuentra el error.** Un alumno escribe: *"El número másico me dice de qué elemento se trata"*. ¿Dónde falla?
+8. ¿En qué se diferencian un grupo y un periodo de la tabla periódica?
+9. Clasifica en sustancia simple o compuesto: $\text{Fe}$, $\text{NaCl}$, $\text{H}_2$, $\text{CO}_2$.
+10. **Empareja** cada uno con lo que es —compuesto, mezcla o sustancia simple—: el aire · el agua destilada · el cobre de un cable.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El átomo es una esfera maciza de carga positiva repartida de manera uniforme, con los electrones incrustados por dentro, como las pasas en un bizcocho. El conjunto resulta neutro.
+
+2. Que una pequeña fracción de las partículas **rebotaba hacia atrás**. Con una esfera de carga positiva blanda y repartida eso era imposible. Rutherford dedujo que la carga positiva está concentrada en un **núcleo** diminuto y macizo, y que el resto del átomo está prácticamente vacío.
+
+3. Protón: núcleo, carga positiva, masa 1 u. Neutrón: núcleo, sin carga, masa 1 u. Electrón: corteza, carga negativa, masa unas 2 000 veces menor.
+
+4. **Falso.** Casi toda la masa está en el **núcleo**, porque protones y neutrones pesan unas 2 000 veces más que un electrón. La corteza aporta casi todo el volumen, pero casi nada de masa.
+
+5. Protones: 16. Neutrones: $32 - 16 = 16$. Electrones: 16, porque el átomo es neutro.
+
+6. $Z = 20$ (los protones). $A = 20 + 20 = 40$. Electrones: 20.
+
+7. Confunde los dos números. De qué elemento se trata lo decide el **número atómico** $Z$, es decir, los protones. El número másico $A$ cuenta protones más neutrones, y dos átomos del mismo elemento pueden tener distinto $A$ sin dejar de ser el mismo elemento.
+
+8. El **periodo** es la fila y el **grupo** es la columna. Lo importante es el grupo: los elementos de una misma columna tienen propiedades parecidas.
+
+9. $\text{Fe}$: simple. $\text{NaCl}$: compuesto. $\text{H}_2$: simple. $\text{CO}_2$: compuesto.
+
+10. El aire → **mezcla** (nitrógeno, oxígeno y otros gases sueltos). El agua destilada → **compuesto** (hidrógeno y oxígeno unidos químicamente). El cobre de un cable → **sustancia simple** (un solo elemento).
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar Thomson y Rutherford | | | |
+| Situar las tres partículas | | | |
+| Calcular protones, neutrones y electrones | | | |
+| Leer una posición en la tabla periódica | | | |
+| Distinguir simple, compuesto y mezcla | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Construye un átomo"** — PhET Interactive Simulations, Universidad de Colorado. Se colocan protones, neutrones y electrones a mano y la simulación dice qué elemento sale y si es neutro. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/build-an-atom>
+- **Simulación "Dispersión de Rutherford"** — PhET, Universidad de Colorado. Reproduce el experimento de la lámina de oro y permite comparar el resultado con el modelo de Thomson. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/rutherford-scattering>

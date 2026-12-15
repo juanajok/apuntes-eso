@@ -1,0 +1,90 @@
+---
+title: "Solucionario — Semejanza, Tales y Pitágoras"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 8
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/08-semejanza-tales-pitagoras-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Figuras semejantes y razón de semejanza
+
+1. $\frac{6}{3}=2$, $\frac{10}{5}=2$, $\frac{12}{6}=2$. Los tres cocientes
+   coinciden, así que **sí son semejantes**, con razón $k=2$.
+
+2. $\frac{8}{4}=2$, $\frac{10}{5}=2$, $\frac{16}{8}=2$. Los tres coinciden:
+   **sí son semejantes**.
+
+3. $\frac{10}{5}=2$ y $\frac{16}{8}=2$: los dos cocientes coinciden, así que
+   son semejantes, con razón $k=2$.
+
+4. $6 \text{ cm} \cdot 500 = 3\,000$ cm $= 30$ m.
+
+5. Si $k=1$, las dos figuras tienen exactamente los mismos lados (no solo
+   proporcionales, sino iguales) y los mismos ángulos: en la práctica son
+   dos copias idénticas, del mismo tamaño.
+
+## Soluciones — 2. El teorema de Tales
+
+6. $AB=5+3=8$. $\dfrac{5}{8}=\dfrac{AE}{16} \Rightarrow AE=\dfrac{5\cdot16}{8}=10$.
+
+7. $AB=3+4=7$. $\dfrac{3}{7}=\dfrac{AE}{21} \Rightarrow AE=\dfrac{3\cdot21}{7}=9$.
+
+8. $\dfrac{4}{5}=\dfrac{\text{árbol}}{7{,}5} \Rightarrow \text{árbol} =
+   \dfrac{4\cdot7{,}5}{5}=6$ m.
+
+9. Los dos objetos (farola y árbol) son verticales y proyectan su sombra en
+   el mismo instante, con el sol en la misma posición: eso hace que el
+   ángulo entre cada objeto y su sombra sea el mismo en los dos casos, así
+   que los dos triángulos tienen los mismos ángulos y son semejantes.
+
+## Soluciones — 3. Longitudes, áreas y volúmenes de figuras semejantes
+
+10. Lado: $5 \cdot 4 = 20$ cm. Superficie directa: $20^2=400$ cm².
+    Comprobación con la regla: $5^2 \cdot 4^2 = 25 \cdot 16 = 400$ cm². ✓
+
+11. $36 \cdot 0{,}5^2 = 36 \cdot 0{,}25 = 9$ cm².
+
+12. Arista: $3 \cdot 2 = 6$ cm. Volumen directo: $6^3=216$ cm³.
+    Comprobación: $3^3 \cdot 2^3 = 27 \cdot 8 = 216$ cm³. ✓
+
+13. $25 \cdot 100^2 = 25 \cdot 10\,000 = 250\,000$ cm² $= 25$ m².
+
+## Soluciones — 4. El teorema de Pitágoras
+
+14. $\sqrt{10^2+24^2}=\sqrt{100+576}=\sqrt{676}=26$ cm.
+
+15. $\sqrt{20^2+15^2}=\sqrt{400+225}=\sqrt{625}=25$ cm.
+
+16. $\sqrt{26^2-10^2}=\sqrt{676-100}=\sqrt{576}=24$ cm.
+
+17. $\sqrt{13^2-12^2}=\sqrt{169-144}=\sqrt{25}=5$ m.
+
+18. $\sqrt{9^2+12^2}=\sqrt{81+144}=\sqrt{225}=15$ cm.
+
+## Soluciones — 5. Clasificar triángulos con Pitágoras
+
+19. $c=26$: $c^2=676$. $a^2+b^2=10^2+24^2=676$. Coincide: **rectángulo**.
+
+20. $c=8$: $c^2=64$. $a^2+b^2=6^2+6^2=72$. Como $64<72$: **acutángulo**.
+
+21. $c=7$: $c^2=49$. $a^2+b^2=4^2+5^2=41$. Como $49>41$: **obtusángulo**.
+
+22. $c=61$: $c^2=3\,721$. $a^2+b^2=11^2+60^2=3\,721$. Coincide:
+    **rectángulo**.
+
+## Reto final
+
+23. Hipotenusa original: $\sqrt{9^2+12^2}=\sqrt{81+144}=\sqrt{225}=15$ cm. Al
+    ampliar con $k=2$, los catetos pasan a ser 18 y 24 cm, y su hipotenusa:
+    $\sqrt{18^2+24^2}=\sqrt{324+576}=\sqrt{900}=30$ cm, que es exactamente
+    $15 \cdot 2$.
+
+24. $8 \cdot 5^2 = 8 \cdot 25 = 200$ cm².
+
+25. $\sqrt{20^2+21^2}=\sqrt{400+441}=\sqrt{841}=29$ cm. Con los lados 20, 21
+    y 29 ordenados de menor a mayor: $c^2=29^2=841$ y
+    $a^2+b^2=20^2+21^2=841$. Coinciden, así que efectivamente es un
+    triángulo **rectángulo**.

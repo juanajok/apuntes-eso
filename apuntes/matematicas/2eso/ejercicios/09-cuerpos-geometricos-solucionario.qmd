@@ -1,0 +1,125 @@
+---
+title: "Solucionario — Cuerpos geométricos: áreas y volúmenes"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 9
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/2eso/ejercicios/09-cuerpos-geometricos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Poliedros: elementos y clasificación
+
+1. Un ortoedro tiene 6 caras, 12 aristas y 8 vértices.
+
+2. Un balón de fútbol tiene superficie curva, así que no es un poliedro. Una
+   tienda de campaña piramidal, en cambio, está formada solo por caras
+   planas (el suelo y los paños triangulares o rectangulares), así que sí
+   se puede considerar un poliedro.
+
+3. Ambos son cuerpos con volumen, pero el prisma tiene todas sus caras
+   planas (dos bases iguales y paralelas, y caras laterales rectangulares),
+   mientras que el cilindro tiene una superficie lateral curva y por eso no
+   es un poliedro.
+
+4. Una base hexagonal tiene 6 lados, así que la pirámide tiene 6 caras
+   laterales triangulares. Contando el ápice, tiene $6+1=7$ vértices en
+   total (los 6 de la base más el ápice).
+
+## Soluciones — 2. Prismas: cubos y ortoedros
+
+5. $3 \cdot 4 \cdot 7 = 84$ cm³.
+
+6. $6 \cdot 6^2 = 6 \cdot 36 = 216$ cm².
+
+7. $A_b = 6^2 = 36$ cm², $P = 4\cdot6=24$ cm. Área lateral: $24\cdot11=264$
+   cm². Superficie total: $264+2\cdot36=336$ cm². Volumen: $36\cdot11=396$
+   cm³.
+
+8. $4 \cdot 3 \cdot 1{,}5 = 18$ m³ $= 18\,000$ L (ya que 1 m³ = 1 000 L).
+
+9. Al triplicar solo la altura, el volumen queda multiplicado por 3:
+   $90\cdot3=270$ cm³. Al triplicar en su lugar el lado de la base cuadrada,
+   el área de la base queda multiplicada por $3^2=9$ (porque el área
+   depende del lado al cuadrado), así que el volumen sale
+   $90\cdot9=810$ cm³. Triplicar el lado de la base multiplica mucho más el
+   volumen que triplicar la altura, porque la base interviene con un
+   exponente 2 en la fórmula del volumen y la altura solo con exponente 1.
+
+## Soluciones — 3. Pirámides
+
+10. $A_b=9^2=81$ cm². Volumen: $\dfrac{81\cdot7}{3}=189$ cm³.
+
+11. $P=4\cdot7=28$ cm. Área lateral: $\dfrac{28\cdot9}{2}=126$ cm².
+
+12. $A_b=16^2=256$ cm², $P=4\cdot16=64$ cm. Área lateral:
+    $\dfrac{64\cdot10}{2}=320$ cm². Superficie total: $320+256=576$ cm².
+    Volumen: $\dfrac{256\cdot6}{3}=512$ cm³.
+
+13. Volumen del prisma: $24\cdot9=216$ cm³. Volumen de la pirámide:
+    $\dfrac{24\cdot9}{3}=72$ cm³. En efecto, $72$ es la tercera parte de
+    $216$: se cumple la relación de un tercio entre pirámide y prisma con
+    la misma base y altura.
+
+## Soluciones — 4. Cilindro y cono
+
+14. $\pi\cdot7^2\cdot5 \approx 3{,}14\cdot49\cdot5 = 769{,}3$ cm³.
+
+15. $2\pi\cdot5\cdot8 \approx 2\cdot3{,}14\cdot5\cdot8 = 251{,}2$ cm².
+
+16. Generatriz: $\sqrt{9^2+12^2}=\sqrt{81+144}=\sqrt{225}=15$ cm. Volumen:
+    $\dfrac{\pi\cdot9^2\cdot12}{3} \approx \dfrac{3{,}14\cdot81\cdot12}{3} =
+    1\,017{,}36$ cm³.
+
+17. Generatriz: $\sqrt{8^2+6^2}=\sqrt{64+36}=\sqrt{100}=10$ cm. Área
+    lateral: $\pi\cdot8\cdot10 \approx 3{,}14\cdot80=251{,}2$ cm². Superficie
+    total: $251{,}2+\pi\cdot8^2 \approx 251{,}2+200{,}96=452{,}16$ cm².
+
+18. Volumen del cilindro: $\pi\cdot4^2\cdot12 \approx
+    3{,}14\cdot16\cdot12=602{,}88$ cm³. Volumen del cono:
+    $\dfrac{\pi\cdot4^2\cdot12}{3} \approx \dfrac{602{,}88}{3}=200{,}96$ cm³.
+    De nuevo, el volumen del cono es exactamente un tercio del volumen del
+    cilindro con el mismo radio y la misma altura.
+
+## Soluciones — 5. La esfera
+
+19. Superficie: $4\pi\cdot4^2 \approx 4\cdot3{,}14\cdot16=200{,}96$ cm².
+    Volumen: $\dfrac{4}{3}\pi\cdot4^3 \approx \dfrac{4}{3}\cdot3{,}14\cdot64
+    = 267{,}95$ cm³.
+
+20. Superficie: $4\pi\cdot9^2 \approx 4\cdot3{,}14\cdot81=1\,017{,}36$ cm².
+    Volumen: $\dfrac{4}{3}\pi\cdot9^3 \approx
+    \dfrac{4}{3}\cdot3{,}14\cdot729=3\,052{,}08$ cm³.
+
+21. Volumen de la esfera: $\dfrac{4}{3}\pi\cdot7^3 \approx
+    \dfrac{4}{3}\cdot3{,}14\cdot343=1\,436{,}03$ cm³. El cilindro que la
+    envuelve tiene radio 7 cm y altura igual al diámetro, 14 cm: su
+    volumen es $\pi\cdot7^2\cdot14 \approx 3{,}14\cdot49\cdot14=2\,154{,}04$
+    cm³. Comprobación: $\dfrac{1\,436{,}03}{2\,154{,}04} \approx 0{,}667$,
+    es decir, dos tercios.
+
+22. $4\pi\cdot12^2 \approx 4\cdot3{,}14\cdot144=1\,808{,}64$ cm².
+
+23. Si el radio se multiplica por 3, el volumen (que depende del radio al
+    cubo) queda multiplicado por $3^3=27$. Es la misma idea que la razón de
+    semejanza $k^3$ del tema anterior: al triplicar una longitud
+    ($k=3$) en una figura semejante, el volumen se multiplica por $k^3$.
+
+## Reto final
+
+24. Volumen del cono: $\dfrac{25\cdot10}{3} \approx 83{,}33$ cm³. Volumen de
+    la pirámide: $\dfrac{25\cdot10}{3} \approx 83{,}33$ cm³. Ambos
+    resultados coinciden, porque las dos fórmulas son "un tercio del área
+    de la base por la altura", y aquí la base y la altura son las mismas
+    para las dos figuras.
+
+25. Cubo: $6^3=216$ cm³. Esfera: $\dfrac{4}{3}\pi\cdot3^3 \approx
+    \dfrac{4}{3}\cdot3{,}14\cdot27=113{,}04$ cm³. El cubo tiene mayor
+    volumen.
+
+26. Volumen de la esfera: $\dfrac{4}{3}\pi\cdot8^3 \approx
+    \dfrac{4}{3}\cdot3{,}14\cdot512=2\,143{,}57$ cm³. Volumen del cilindro:
+    $\pi\cdot8^2\cdot16 \approx 3{,}14\cdot64\cdot16=3\,215{,}36$ cm³.
+    Comprobación: $\dfrac{2\,143{,}57}{3\,215{,}36} \approx 0{,}667$, es
+    decir, dos tercios: se confirma de nuevo la relación de Arquímedes.

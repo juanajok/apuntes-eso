@@ -1,0 +1,68 @@
+---
+title: "Solucionario — Funciones exponenciales, logarítmicas y trigonométricas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 13
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/13-funciones-exponenciales-logaritmicas-trigonometricas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Función exponencial
+
+1. $y(0)=1$, $y(1)=6$, $y(2)=36$, $y(3)=216$, $y(4)=1296$.
+
+2. $y(0)=1$, $y(1)=0{,}25$, $y(2)=0{,}0625$, $y(3)\approx0{,}0156$, $y(4)\approx0{,}0039$.
+
+3. Como $0<b<1$, multiplicar por $b$ hace más pequeño el número (por ejemplo, multiplicar por $0{,}5$ es lo mismo que dividir entre $2$). Al pasar de $x$ a $x+1$, el valor se multiplica precisamente por $b$: $b^{x+1}=b^x\cdot b$. Como $b<1$, ese producto siempre da un resultado menor que $b^x$, así que la función decrece en cada paso.
+
+4. $y(0)=2\cdot4^0=2$; $y(2)=2\cdot4^2=2\cdot16=32$; $y(3)=2\cdot4^3=2\cdot64=128$.
+
+5. Las tres funciones son de la forma $y=b^x$, y cualquier número (distinto de $0$) elevado a $0$ vale $1$: $b^0=1$. Por eso las tres pasan por el punto $(0,1)$, sea cual sea su base.
+
+6. $y=3x$: $0,3,6,9,12$. $y=3^x$: $1,3,9,27,81$. Hasta $x=1$ dan el mismo valor ($3$); a partir de $x=2$ la exponencial ya duplica a la lineal ($9$ frente a $6$), y la diferencia se dispara: en $x=4$, $81$ frente a $12$. El crecimiento exponencial supera claramente al lineal a partir de $x=2$.
+
+7. $2^5=32$ y $5^2=25$: valores parecidos en ese punto concreto. Pero mientras la potencial $x^2$ crece multiplicando la base por un exponente fijo (su crecimiento se va frenando en términos relativos), la exponencial $2^x$ multiplica por la misma base constante en cada paso, así que termina disparándose muy por encima de cualquier función potencial cuando $x$ es grande, aunque en $x=5$ todavía estén cerca.
+
+## Soluciones — 2. Función logarítmica
+
+1. $g(1)=0$, $g(5)=1$, $g(25)=2$, $g(125)=3$.
+
+2. $f(3)=4^3=64$; $g(f(3))=\log_464=3$ (porque $4^3=64$), que coincide con el valor de partida.
+
+3. Un logaritmo $\log_a(0)$ tendría que ser el exponente $y$ tal que $a^y=0$; pero ninguna potencia de una base positiva y distinta de $1$ puede dar $0$ (por muy negativo que sea el exponente, el resultado se acerca a $0$ sin llegar nunca a valerlo). Al no existir ese exponente, $\log_a(0)$ no está definido.
+
+4. $g(f(9))=9$, directamente, sin pasar por ningún cálculo intermedio: componer una función con su propia inversa siempre reproduce el número con el que se empezó, sea cual sea ese número.
+
+5. $\log_381=4$, porque $3^4=81$.
+
+6. $g(16)$ no es lo que pide este enunciado; aquí se aplica primero $g$ y después $f$ sobre el nuevo argumento: $g(49)=\log_749=2$ (porque $7^2=49$); $f(g(49))=7^2=49$. El resultado, $49$, coincide con el valor de partida: aplicar la inversa y luego la función original también deshace el cambio, en el orden contrario al del ejemplo resuelto.
+
+7. Como $7^3=343$, el punto $(3,343)$ de $y=7^x$ se corresponde con el punto $(343,3)$ de su inversa $y=\log_7x$: las coordenadas se intercambian. En general, si $(a,b)$ pertenece a la gráfica de una función, el punto $(b,a)$ pertenece a la gráfica de su inversa, porque invertir una función significa precisamente intercambiar los papeles de $x$ e $y$.
+
+## Soluciones — 3. Funciones trigonométricas: periodicidad
+
+1. $\dfrac{2\pi}{T}=\dfrac{2\pi}{10} \Rightarrow T=10$.
+
+2. $f=\dfrac{1}{25}=0{,}04$ (ciclos por segundo).
+
+3. La paridad del coseno garantiza que invertir el signo del ángulo no cambia el resultado: $\cos(-70^{\circ})$ vale lo mismo que $\cos(70^{\circ})$, es decir, $0{,}342$.
+
+4. Al ser el seno una función impar, $\sin(-80^{\circ})=-\sin(80^{\circ})=-0{,}985$.
+
+5. El periodo cumple $\dfrac{2\pi}{T}=\dfrac{2\pi}{24} \Rightarrow T=24$ horas. $h(0)=20+3\cos(0)=20+3=23{\,}^{\circ}\text{C}$. $h(6)=20+3\cos\left(\dfrac{2\pi}{24}\cdot6\right)=20+3\cos\left(\dfrac{\pi}{2}\right)=20+3\cdot0=20{\,}^{\circ}\text{C}$.
+
+6. Como el coseno solo toma valores entre $-1$ y $1$, la temperatura máxima se alcanza cuando $\cos(\cdot)=1$: $h_{\text{máx}}=20+3\cdot1=23{\,}^{\circ}\text{C}$; la mínima, cuando $\cos(\cdot)=-1$: $h_{\text{mín}}=20+3\cdot(-1)=17{\,}^{\circ}\text{C}$.
+
+7. Ha confundido el coseno con el seno: la propiedad $f(-x)=-f(x)$ es la del seno (función **impar**), no la del coseno, que en realidad cumple $f(-x)=f(x)$ (**par**). Por eso el valor correcto es $\cos(-80^{\circ})=\cos(80^{\circ})$, sin cambiar de signo.
+
+## Reto final
+
+1. Comparo dos valores consecutivos: en $x=4$, $y=2\cdot4^4=2\cdot256=512$, todavía por debajo de $1000$; en $x=5$, $y=2\cdot4^5=2\cdot1024=2048$, que ya lo supera. El primer día entero en el que se superan los $1000$ ejemplares es $x=5$.
+
+2. $g(343)=\log_7343$. Como $7^3=343$, resulta $\log_7343=3$, exactamente el primer valor del punto de partida $(3,343)$: aplicar la función logarítmica al segundo valor del punto recupera el primero, confirmando que son funciones inversas.
+
+3. La temperatura vuelve a repetirse cada vez que transcurre un periodo completo, es decir, cada $24$ horas; ese es el menor tiempo posible (aparte de $t=0$ mismo) para el que $h(t)$ vuelve a valer exactamente lo mismo que en $t=0$.
+
+4. La función exponencial y la logarítmica del apartado 1 y 2 están construidas a partir de una única base fija que se combina, respectivamente, con un exponente variable o con un logaritmo variable; por eso ninguna de las dos se repite nunca: la exponencial crece (o decrece) sin límite, y la logarítmica hace lo mismo, aunque mucho más despacio. Las funciones trigonométricas del apartado 3, en cambio, no dependen de ninguna base que se multiplique una y otra vez: su valor queda siempre encerrado entre un máximo y un mínimo fijos, y en vez de alejarse cada vez más, repiten exactamente el mismo patrón de valores cada periodo, indefinidamente.

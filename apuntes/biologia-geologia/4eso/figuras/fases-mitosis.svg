@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las cuatro fases de la mitosis</title>
+  <desc id="desc">Cuatro paneles con un óvalo representando la célula en cada uno. En profase, los cromosomas —dibujados como barras rojas cortas— aparecen dispersos y condensados por todo el interior. En metafase, los cromosomas se alinean en una línea discontinua central, el ecuador de la célula. En anafase, las cromátidas hermanas se separan y se desplazan hacia polos opuestos, señalado con flechas. En telofase, aparecen dos núcleos diferenciados, cada uno rodeado de una envoltura punteada y con su propio lote de cromosomas, uno en cada polo de la célula original.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="90" y="26" class="tt" text-anchor="middle">Profase</text>
+  <ellipse cx="90" cy="120" rx="70" ry="85" fill="none" stroke="#52606d" stroke-width="1.6"/>
+  <text x="6" y="216" class="pq" text-anchor="start">se condensan y</text>
+  <text x="6" y="234" class="pq" text-anchor="start">se hacen visibles</text>
+  <text x="270" y="26" class="tt" text-anchor="middle">Metafase</text>
+  <ellipse cx="270" cy="120" rx="70" ry="85" fill="none" stroke="#52606d" stroke-width="1.6"/>
+  <text x="186" y="216" class="pq" text-anchor="start">se alinean en el</text>
+  <text x="186" y="234" class="pq" text-anchor="start">ecuador de la célula</text>
+  <text x="450" y="26" class="tt" text-anchor="middle">Anafase</text>
+  <ellipse cx="450" cy="120" rx="70" ry="85" fill="none" stroke="#52606d" stroke-width="1.6"/>
+  <text x="366" y="216" class="pq" text-anchor="start">las cromátidas se</text>
+  <text x="366" y="234" class="pq" text-anchor="start">separan a los polos</text>
+  <text x="630" y="26" class="tt" text-anchor="middle">Telofase</text>
+  <ellipse cx="630" cy="120" rx="70" ry="85" fill="none" stroke="#52606d" stroke-width="1.6"/>
+  <text x="546" y="216" class="pq" text-anchor="start">se forman dos</text>
+  <text x="546" y="234" class="pq" text-anchor="start">núcleos, uno por polo</text>
+  <rect x="91" y="123" width="20" height="8" rx="4" fill="#c0563a" transform="rotate(30 101 127)"/>
+  <rect x="66" y="124" width="20" height="8" rx="4" fill="#c0563a" transform="rotate(150 76 128)"/>
+  <rect x="76" y="105" width="20" height="8" rx="4" fill="#c0563a" transform="rotate(250 86 109)"/>
+  <rect x="89" y="111" width="20" height="8" rx="4" fill="#c0563a" transform="rotate(330 99 115)"/>
+  <line x1="210" y1="120" x2="330" y2="120" stroke="#7b8794" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="231" y="105" width="8" height="30" rx="3" fill="#c0563a"/>
+  <line x1="235" y1="105" x2="235" y2="135" stroke="#1f2933" stroke-width="0.8"/>
+  <rect x="251" y="105" width="8" height="30" rx="3" fill="#c0563a"/>
+  <line x1="255" y1="105" x2="255" y2="135" stroke="#1f2933" stroke-width="0.8"/>
+  <rect x="271" y="105" width="8" height="30" rx="3" fill="#c0563a"/>
+  <line x1="275" y1="105" x2="275" y2="135" stroke="#1f2933" stroke-width="0.8"/>
+  <rect x="291" y="105" width="8" height="30" rx="3" fill="#c0563a"/>
+  <line x1="295" y1="105" x2="295" y2="135" stroke="#1f2933" stroke-width="0.8"/>
+  <marker id="mit" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0563a"/>
+  </marker>
+  <rect x="421" y="60" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="421" y="186" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="438" y="60" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="438" y="186" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="455" y="60" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="455" y="186" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="472" y="60" width="8" height="14" rx="3" fill="#c0563a"/>
+  <rect x="472" y="186" width="8" height="14" rx="3" fill="#c0563a"/>
+  <line x1="450" y1="95" x2="450" y2="75" stroke="#c0563a" stroke-width="1.6" marker-end="url(#mit)"/>
+  <line x1="450" y1="145" x2="450" y2="165" stroke="#c0563a" stroke-width="1.6" marker-end="url(#mit)"/>
+  <circle cx="590" cy="120" r="30" fill="none" stroke="#4a7fb5" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="574" y="110" width="8" height="20" rx="3" fill="#c0563a"/>
+  <rect x="588" y="110" width="8" height="20" rx="3" fill="#c0563a"/>
+  <rect x="602" y="110" width="8" height="20" rx="3" fill="#c0563a"/>
+  <circle cx="670" cy="120" r="30" fill="none" stroke="#4a7fb5" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="654" y="110" width="8" height="20" rx="3" fill="#c0563a"/>
+  <rect x="668" y="110" width="8" height="20" rx="3" fill="#c0563a"/>
+  <rect x="682" y="110" width="8" height="20" rx="3" fill="#c0563a"/>
+</svg>

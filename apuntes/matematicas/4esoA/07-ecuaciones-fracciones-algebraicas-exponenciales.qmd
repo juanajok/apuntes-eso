@@ -1,0 +1,285 @@
+---
+title: "Ecuaciones con fracciones algebraicas y exponenciales"
+asignatura: "Matemáticas orientadas a las enseñanzas aplicadas (4º ESO, opción A)"
+curso: "4º ESO"
+tema: 7
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido algebraico"
+saberes_basicos: >
+  Formas equivalentes de expresiones algebraicas en la resolución de
+  ecuaciones lineales y cuadráticas. Estrategias, aplicando cuando proceda
+  la definición de logaritmo, para la resolución de ecuaciones
+  exponenciales sencillas que requieran despejar la incógnita del
+  exponente de una igualdad con potencias.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas A, 4º ESO. Texto completo y procedencia en curriculo/matematicas-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Obtener todas las posibles soluciones matemáticas de un problema activando los conocimientos y utilizando las herramientas tecnológicas necesarias."
+    donde: "Apartado 1: resolver una ecuación racional exige quitar denominadores mediante el m.c.m. y despejar la incógnita hasta obtener la solución."
+  - codigo: "2.1"
+    texto: "Comprobar la corrección matemática de las soluciones de un problema."
+    donde: "Apartado 2: al resolver una ecuación racional, hay que comprobar en la ecuación original si la solución obtenida anula algún denominador antes de darla por válida."
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 3: usar la calculadora para comprobar numéricamente que ambos miembros de una ecuación exponencial coinciden en la solución hallada."
+objetivos:
+  - "Resolver ecuaciones racionales (con la incógnita en el denominador) quitando denominadores mediante el m.c.m."
+  - "Comprobar las soluciones de una ecuación racional en la ecuación original, descartando las que anulan algún denominador"
+  - "Resolver ecuaciones exponenciales expresando ambos miembros como potencias de la misma base, comprobando el resultado con calculadora"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/4A/04_Ec2grado4A.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de \"otras ecuaciones\" (apartado 1.7) en 4º ESO A. Se comprobó que las ecuaciones bicuadradas ya se cubrieron en 3º de ESO (tema 7), y que las ecuaciones irracionales y logarítmicas no forman parte del reparto de este tema (según la tabla de reparto de 4º A, el tema 7 se centra en \"fracciones algebraicas y exponenciales\"), por lo que este apunte se centra en las ecuaciones racionales (con la incógnita en el denominador, incluyendo la comprobación de soluciones extrañas) y en las ecuaciones exponenciales resolubles igualando exponentes de la misma base. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Resolver ecuaciones racionales (con la incógnita en el denominador) quitando denominadores mediante el m.c.m."
+    actividades: "Apartado 1 (Ecuaciones racionales), ejemplo resuelto y ejercicios"
+    criterio: "1.3"
+  - objetivo: "Comprobar las soluciones de una ecuación racional en la ecuación original, descartando las que anulan algún denominador"
+    actividades: "Apartado 2 (Soluciones extrañas), ejemplo resuelto y ejercicios"
+    criterio: "2.1"
+  - objetivo: "Resolver ecuaciones exponenciales expresando ambos miembros como potencias de la misma base, comprobando el resultado con calculadora"
+    actividades: "Apartado 3 (Ecuaciones exponenciales), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+dua:
+  representacion: "Cada apartado sigue la misma estructura de tres pasos (transformar, resolver, comprobar), remarcada en el resumen visual, para que la comprobación de soluciones se perciba como parte del procedimiento y no como un paso opcional."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 2 presenta la comprobación de soluciones como una herramienta de control del propio trabajo, no como un obstáculo añadido, reforzando la autonomía del alumnado al resolver ecuaciones."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 4º ESO (opción A) |
+| **Bloque** | D · Álgebra |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Simplificación y operaciones con fracciones algebraicas (tema 4, 4º ESO A); resolución de ecuaciones de primer y segundo grado; potencias de exponente entero (tema 2, 4º ESO A) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Resolver** ecuaciones racionales quitando denominadores.
+2. **Comprobar** las soluciones y descartar las que anulan un denominador.
+3. **Resolver** ecuaciones exponenciales igualando exponentes.
+
+## ¿Qué necesitas recordar?
+
+1. Simplifica la fracción algebraica $\dfrac{x^2-4}{x+2}$ (tema 4).
+2. Resuelve la ecuación $\dfrac{x}{3}=4$.
+3. Expresa $32$ como una potencia de base $2$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $x^2-4=(x-2)(x+2)$, así que $\dfrac{x^2-4}{x+2}=x-2$ (con $x\neq-2$).
+2. $x=12$.
+3. $32=2^5$.
+
+Este tema combina esas tres ideas: quitar denominadores en una ecuación,
+resolver la ecuación resultante, y trabajar con potencias de la misma
+base.
+:::
+
+## Cuando la incógnita está en el denominador
+
+Ya sabes simplificar y operar con fracciones algebraicas, y resolver
+ecuaciones de primer y segundo grado. Pero, ¿qué pasa si la incógnita
+aparece en el denominador de una fracción dentro de la propia ecuación,
+como en $\dfrac{3}{x}=\dfrac{1}{2}$? O si la incógnita está en un
+exponente, como en $2^{x}=32$? Este tema resuelve ambos casos: ecuaciones
+racionales (con fracciones algebraicas) y ecuaciones exponenciales.
+
+## 1. Ecuaciones racionales
+
+::: {.callout-note title="Vocabulario"}
+Una **ecuación racional** es aquella en la que la incógnita aparece en
+algún denominador. Para resolverla, se **quitan los denominadores**
+multiplicando ambos miembros por su m.c.m., y se resuelve la ecuación
+resultante (de primer o segundo grado).
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $\dfrac{2x+1}{x} - 1 = \dfrac{3}{2x}$.*
+
+El m.c.m. de los denominadores $x$ y $2x$ es $2x$. Multiplico los dos
+miembros por $2x$:
+
+$$2x\cdot\frac{2x+1}{x} - 2x\cdot 1 = 2x\cdot\frac{3}{2x}$$
+
+$$2(2x+1) - 2x = 3$$
+
+Quito el paréntesis y reduzco:
+
+$$4x+2-2x = 3 \ \Rightarrow\ 2x = 1 \ \Rightarrow\ x=\frac{1}{2}$$
+
+Compruebo en la ecuación original: $\dfrac{2\cdot\frac{1}{2}+1}{\frac{1}{2}}-1 =
+\dfrac{2}{\frac{1}{2}}-1=4-1=3$, y $\dfrac{3}{2\cdot\frac{1}{2}}=\dfrac{3}{1}=3$. Se
+cumple, y $x=\frac{1}{2}$ no anula ningún denominador.
+
+::: {.callout-tip title="Recuerda"}
+El m.c.m. de varios denominadores que contienen la incógnita se calcula
+igual que el m.c.m. de números: por ejemplo, el m.c.m. de $x$ y $2x$ es
+$2x$, porque $2x$ es múltiplo de ambos.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $\dfrac{x}{4}+2=\dfrac{3x}{4}$.
+2. ● Resuelve $\dfrac{2}{x}=\dfrac{1}{3}$.
+3. ●● Resuelve $\dfrac{3}{x}+\dfrac{1}{2}=\dfrac{5}{x}$.
+4. ●●● Resuelve $\dfrac{2x-1}{3}=\dfrac{x+2}{x}$ (multiplica en cruz y agrupa términos; obtendrás una ecuación de segundo grado).
+
+### Ejemplo a medias
+
+*Resuelve $\dfrac{3}{x} - \dfrac{1}{2} = \dfrac{1}{2x}$.*
+
+El m.c.m. de $x$, $2$ y $2x$ es $2x$. Multiplico por $2x$:
+
+$$6 - x = 1$$
+
+Despejo $x$:
+
+$$-x = 1-6 = \underline{\phantom{-5}} \ \Rightarrow\ x=\underline{\phantom{5}}$$
+
+## 2. La solución extraña
+
+Al multiplicar una ecuación racional por el m.c.m. de sus denominadores,
+puede aparecer un valor que, al sustituirlo en la ecuación original,
+**anule algún denominador**. Ese valor no es una solución válida: se
+llama **solución extraña**, y hay que descartarlo.
+
+### Ejemplo resuelto
+
+*Resuelve $\dfrac{x}{x-3} = \dfrac{3}{x-3} + 2$.*
+
+Multiplico por $(x-3)$:
+
+$$x = 3 + 2(x-3)$$
+
+$$x = 3+2x-6 = 2x-3$$
+
+$$x-2x = -3 \ \Rightarrow\ -x=-3 \ \Rightarrow\ x=3$$
+
+Compruebo: para $x=3$, el denominador $x-3=0$, así que la ecuación
+original **no está definida** en $x=3$. Es una solución extraña: esta
+ecuación **no tiene solución**.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dar por válida cualquier solución obtenida tras quitar denominadores, sin
+comprobar si anula alguno de los denominadores de la ecuación original.
+En una ecuación racional, comprobar la solución no es opcional: forma
+parte de resolverla.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $\dfrac{2}{x-1}=\dfrac{4}{x-1}-1$ y comprueba si la solución es válida.
+2. ● Resuelve $\dfrac{x+2}{x-3}=\dfrac{5}{x-3}$ y comprueba si la solución es válida.
+3. ●● Resuelve $\dfrac{3x}{x+1}=\dfrac{3}{x+1}+2$ y comprueba si la solución es válida.
+4. ●●● Resuelve $\dfrac{x+1}{x-1}=\dfrac{x+3}{x+1}$ (multiplica en cruz) y comprueba si tiene solución.
+
+## 3. Ecuaciones exponenciales
+
+::: {.callout-note title="Vocabulario"}
+Una **ecuación exponencial** es aquella en la que la incógnita aparece en
+un exponente. Si los dos miembros se pueden expresar como potencias de la
+**misma base**, la ecuación se resuelve igualando los exponentes.
+:::
+
+### Ejemplo resuelto
+
+*Resuelve $3^{2x-1} = \dfrac{1}{27}$.*
+
+Expreso el segundo miembro como potencia de base $3$: $27=3^3$, así que
+$\dfrac{1}{27}=3^{-3}$.
+
+$$3^{2x-1} = 3^{-3}$$
+
+Como las bases son iguales, igualo los exponentes:
+
+$$2x-1=-3 \ \Rightarrow\ 2x=-2 \ \Rightarrow\ x=-1$$
+
+Compruebo con la calculadora: $3^{2\cdot(-1)-1}=3^{-3}=\dfrac{1}{27}$. ✓
+
+::: {.callout-tip title="Recuerda"}
+Antes de igualar exponentes, ambos miembros deben tener **la misma base**.
+Si no la tienen, hay que reescribirlos: por ejemplo, $4=2^2$, $8=2^3$,
+$9=3^2$, $27=3^3$, $\dfrac{1}{16}=2^{-4}$.
+:::
+
+### Ejercicios
+
+1. ● Resuelve $2^x=32$.
+2. ● Resuelve $5^{x-2}=125$.
+3. ●● Resuelve $3^{2x}=\dfrac{1}{9}$.
+4. ●●● Resuelve $9^{x+1}=27^{x}$ (exprésalo todo en base $3$).
+
+## Resumen visual
+
+**Ecuaciones racionales**: identificar denominadores → multiplicar por el m.c.m. → resolver la ecuación resultante → **comprobar** que ninguna solución anula un denominador.
+
+**Ecuaciones exponenciales**: expresar ambos miembros como potencias de la misma base → igualar exponentes → resolver → comprobar con calculadora.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. En una ecuación racional, la incógnita aparece en algún denominador.
+2. Para resolverla, se multiplican ambos miembros por el m.c.m. de los denominadores.
+3. Toda solución de una ecuación racional debe comprobarse: si anula un denominador, es una solución extraña y se descarta.
+4. En una ecuación exponencial, la incógnita está en un exponente.
+5. Si ambos miembros se expresan como potencias de la misma base, la ecuación se resuelve igualando los exponentes.
+:::
+
+## Autoevaluación
+
+1. Resuelve $\dfrac{x}{2}+\dfrac{1}{3}=\dfrac{x}{6}+1$.
+2. Resuelve $\dfrac{5}{x}=\dfrac{1}{4}$.
+3. Resuelve $\dfrac{3}{x}-\dfrac{2}{3}=\dfrac{1}{x}$.
+4. Resuelve $\dfrac{2x}{x+2}=\dfrac{2}{x+2}+3$ y comprueba si la solución es válida.
+5. Resuelve $\dfrac{x+4}{x-2}=\dfrac{6}{x-2}$ y comprueba si la solución es válida.
+6. Resuelve $2^{x+3}=16$.
+7. Resuelve $4^{x}=8$ (exprésalo en base 2).
+8. **Verdadero o falso, justificando:** «Toda solución obtenida al quitar denominadores de una ecuación racional es válida».
+9. **Encuentra el error.** Un alumno resuelve $\dfrac{x+3}{x-2}=\dfrac{5}{x-2}$, quita denominadores y obtiene $x+3=5$, es decir $x=2$. Da esta solución por buena sin más comprobación. ¿Qué error comete?
+10. Explica con tus palabras por qué hay que comprobar las soluciones de una ecuación racional en la ecuación original, y no basta con resolver la ecuación que queda tras quitar denominadores.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. M.c.m. $6$: $3x+2=x+6 \Rightarrow 2x=4 \Rightarrow x=2$.
+
+2. Multiplico en cruz: $20=x \Rightarrow x=20$.
+
+3. M.c.m. $3x$: $9-2x=3 \Rightarrow -2x=-6 \Rightarrow x=3$.
+
+4. Multiplico por $(x+2)$: $2x=2+3(x+2)=3x+8 \Rightarrow -x=8 \Rightarrow x=-8$. El denominador $x+2=-6\neq0$: solución válida.
+
+5. Multiplico por $(x-2)$: $x+4=6 \Rightarrow x=2$. Pero $x=2$ anula el denominador $x-2$: es una solución extraña, **la ecuación no tiene solución**.
+
+6. $16=2^4 \Rightarrow x+3=4 \Rightarrow x=1$.
+
+7. $4=2^2$, $8=2^3$: $2^{2x}=2^3 \Rightarrow 2x=3 \Rightarrow x=1{,}5$.
+
+8. **Falso.** Una solución puede anular algún denominador de la ecuación original; en ese caso es una solución extraña y debe descartarse.
+
+9. Le falta comprobar que $x=2$ no anula el denominador $x-2$ de la ecuación original. Como sí lo anula, $x=2$ es una solución extraña y la ecuación en realidad no tiene solución.
+
+10. Porque al multiplicar por el m.c.m. de los denominadores se puede introducir una solución que, en la ecuación original, hace que algún denominador valga cero (una división entre cero no está definida). Esa solución aparece al resolver la ecuación transformada, pero no es válida en la ecuación de partida.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Resolver ecuaciones racionales | | | |
+| Comprobar y descartar soluciones extrañas | | | |
+| Resolver ecuaciones exponenciales | | | |
+:::
+
+## Para ampliar
+
+- **Ecuaciones racionales y exponenciales — Proyecto Descartes (RED Descartes)** — Escenas interactivas con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra CAS Calculadora** — Para resolver ecuaciones racionales y exponenciales y comprobar simbólicamente el resultado. <https://www.geogebra.org/cas>

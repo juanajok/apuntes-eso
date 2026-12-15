@@ -1,0 +1,82 @@
+---
+title: "Solucionario — Las fuerzas y las leyes de Newton"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 10
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/3eso/ejercicios/10-fuerzas-leyes-newton-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Qué es una fuerza
+
+1. Aplastar una lata de refresco: deforma. Lanzar una jabalina: cambia su movimiento (la pone en marcha). Acelerar una moto: cambia su movimiento.
+
+2. Le falta indicar la dirección y el sentido en que actúa esa fuerza; sin esos datos no queda claro hacia dónde empuja o tira, y una fuerza es una magnitud vectorial que necesita esa información para quedar completamente descrita.
+
+3. Aparecen los dos efectos a la vez: el morro del coche se deforma (queda hundido) y, además, el movimiento del coche cambia bruscamente (frena de golpe).
+
+## Soluciones — 2. La ley de Hooke
+
+4. $x = 0{,}02$ m. $k = \frac{8}{0{,}02} = 400$ N/m.
+
+5. $F = k \cdot x = 150 \cdot 0{,}10 = 15$ N.
+
+6. El alargamiento es $21 - 15 = 6$ cm $= 0{,}06$ m. $k = \frac{3}{0{,}06} = 50$ N/m.
+
+7. Al ser directamente proporcionales, la gráfica sería una recta que pasa por el origen. Tomando el último par de valores, la pendiente (y por tanto la constante) es $k = \frac{8}{0{,}20} = 40$ N/m.
+
+## Soluciones — 3. La resultante
+
+8. $55 + 35 = 90$ N.
+
+9. $55 - 35 = 20$ N, en el sentido de la fuerza mayor (la de 55 N).
+
+10. La resultante es $250 - 250 = 0$ N. La cuerda no se mueve: está en equilibrio, con las dos fuerzas compensándose.
+
+11. Sobre la lámpara actúan su peso, hacia abajo, y la tensión del cable, hacia arriba. Como la lámpara está inmóvil, esas dos fuerzas deben tener el mismo valor y sentidos opuestos, de modo que su resultante es cero y la lámpara no cae ni sube.
+
+## Soluciones — 4. Las tres leyes de Newton
+
+12. Respuesta abierta; debe recoger la idea de que, si sobre un cuerpo no actúa ninguna fuerza neta, ese cuerpo seguirá para siempre tal y como estaba: quieto si estaba quieto, o moviéndose en línea recta y sin cambiar de rapidez si ya se estaba moviendo.
+
+13. $F = m \cdot a = 25 \cdot 6 = 150$ N.
+
+14. $m = \frac{F}{a} = \frac{80}{4} = 20$ kg.
+
+15. Al saltar, la persona empuja con los pies hacia atrás sobre la barca (una fuerza de la persona sobre la barca); por la tercera ley, la barca ejerce sobre la persona una fuerza igual y de sentido contrario, que es la que la impulsa hacia el muelle. Como esas dos fuerzas actúan sobre cuerpos distintos —una sobre la barca y otra sobre la persona— no se anulan: la barca sale despedida hacia atrás mientras la persona avanza hacia delante.
+
+16. Al lanzar el balón, la persona ejerce sobre él una fuerza hacia delante; por la tercera ley, el balón ejerce sobre la persona una fuerza igual y de sentido contrario, hacia atrás. Como la persona está sobre patines, con muy poco rozamiento que se oponga a esa fuerza, retrocede visiblemente al notar ese empuje contrario.
+
+## Soluciones — 5. Masa, peso y gravitación
+
+17. $P = 8 \cdot 9{,}8 = 78{,}4$ N.
+
+18. $m = \frac{294}{9{,}8} = 30$ kg.
+
+19. $P_{\text{Luna}} = 30 \cdot 1{,}6 = 48$ N.
+
+20. Se reduce a la novena parte. Como la fuerza de gravitación decae con el cuadrado de la distancia, al triplicar la distancia la fuerza queda dividida entre $3^2 = 9$.
+
+## Soluciones — 6. Las máquinas simples
+
+21. Respuesta abierta. Por ejemplo, unas tijeras (palanca, multiplica la fuerza) y una polea de un tendedero (cambia el sentido en que se tira).
+
+22. $F \cdot 1{,}2 = 400 \cdot 0{,}3 = 120$, luego $F = \frac{120}{1{,}2} = 100$ N.
+
+23. Porque una rampa larga y suave reparte el mismo esfuerzo total a lo largo de un recorrido mucho mayor, de modo que la fuerza necesaria en cada instante es menor, aunque haya que empujar durante más distancia; subir un escalón alto de golpe exige aplicar toda esa fuerza de una vez, en un tramo muy corto.
+
+24. Tienes que recorrer cuatro veces más distancia con tu extremo de la máquina. Como una máquina simple no crea energía, el producto entre la fuerza aplicada y la distancia recorrida se mantiene constante: si la fuerza se reduce a la cuarta parte, la distancia debe multiplicarse por cuatro para compensarlo.
+
+## Soluciones — 7. Fuerzas y seguridad vial
+
+25. Por la primera ley, en una frenada o un choque brusco el cuerpo del bebé tiende a seguir moviéndose a la velocidad que llevaba mientras no actúe sobre él una fuerza que lo frene; los brazos de un adulto no pueden ejercer, durante ese instante tan corto, una fuerza lo bastante grande y sostenida como para frenar ese impulso sin soltarlo, e incluso pueden aplastarlo contra el propio cuerpo del adulto. Una sillita homologada, en cambio, está anclada firmemente a la estructura del coche y reparte esa fuerza de frenado a través de un arnés diseñado para resistirla sin soltar al bebé.
+
+26. Por la segunda ley, $F = m \cdot a$, y la aceleración (o deceleración) que sufren los ocupantes depende de en cuánto tiempo se produce el cambio de velocidad. Al deformarse y arrugarse las zonas delantera y trasera, el coche tarda más en detenerse del todo que si fuera completamente rígido, de modo que ese mismo cambio de velocidad ocurre de forma más gradual; al repartirse en más tiempo, la fuerza que reciben los ocupantes resulta considerablemente menor que si el coche se detuviera en seco.
+
+## Reto final
+
+27. $P = m \cdot g = 4 \cdot 9{,}8 = 39{,}2$ N. Como esa es la fuerza resultante que actúa sobre el objeto en caída libre, $a = \frac{F}{m} = \frac{39{,}2}{4} = 9{,}8$ m/s². La masa no influye en el resultado final porque aparece a la vez en el cálculo de la fuerza (más masa, más peso) y en el cálculo de la aceleración a partir de la fuerza (más masa, menos aceleración para la misma fuerza), y esos dos efectos se cancelan exactamente entre sí.
+
+28. El alargamiento del muelle es $x = 0{,}06$ m, así que la fuerza que soporta es $F = k \cdot x = 80 \cdot 0{,}06 = 4{,}8$ N. Usando esa fuerza como resistencia de la palanca a 0,2 m del apoyo: $F_{\text{aplicada}} \cdot 0{,}8 = 4{,}8 \cdot 0{,}2 = 0{,}96$, luego $F_{\text{aplicada}} = \frac{0{,}96}{0{,}8} = 1{,}2$ N.

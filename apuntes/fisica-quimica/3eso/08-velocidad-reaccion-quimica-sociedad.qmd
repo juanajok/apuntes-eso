@@ -1,0 +1,507 @@
+---
+title: "Velocidad de reacción, química y sociedad"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 8
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "El cambio"
+saberes_basicos: >
+  Análisis de los factores que afectan a las reacciones químicas: predicción
+  cualitativa de la evolución de las reacciones, entendiendo su importancia en la
+  resolución de problemas actuales por parte de la ciencia. Análisis cualitativo
+  de la influencia de la temperatura y la concentración en una reacción química.
+  Interpretación microscópica de las reacciones químicas: explicación de las
+  relaciones de la química con el medio ambiente, la tecnología y la sociedad.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.3"
+    texto: "Identificar en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución."
+    donde: "Apartado 6: el proyecto de identificar un problema químico del entorno inmediato —el instituto, el barrio— y proponer una actuación concreta con fundamento químico."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Apartado 3: diseñar los experimentos que aíslan un factor cada vez. Sin variables controladas no se puede atribuir el cambio de velocidad a nada."
+  - codigo: "6.2"
+    texto: "Analizar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad."
+    donde: "Apartados 4 y 5: la lluvia ácida, el agujero de ozono y el efecto invernadero como tres casos con desenlaces distintos, y la química verde como respuesta."
+objetivos:
+  - "Explicar la velocidad de una reacción con el modelo de colisiones"
+  - "Predecir el efecto de la temperatura y la concentración sobre una reacción"
+  - "Diseñar un experimento que aísle un solo factor"
+  - "Explicar el papel de un catalizador y por qué no se consume"
+  - "Analizar un problema ambiental de origen químico y las medidas adoptadas"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/ReacQui3.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance habitual del tratamiento cualitativo de la velocidad de reacción en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_3eso_reacciones_quimicas_2-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del enfoque de los factores que afectan a la velocidad. No se ha reproducido ningún texto."
+  - id: edia
+    documento: "REA de Física y Química de 3º ESO sobre química y medio ambiente"
+    autoria: "Proyecto EDIA, CeDeC (Ministerio de Educación)"
+    uso: "consulta del enfoque de proyecto aplicado al entorno del centro. No se ha reproducido ningún texto ni actividad."
+trazabilidad:
+  - objetivo: "Explicar la velocidad de una reacción con el modelo de colisiones"
+    actividades: "Apartado 2 (El modelo de colisiones), ejercicios de esa sección"
+    criterio: "6.2" # inferido, no citado en `donde`
+  - objetivo: "Predecir el efecto de la temperatura y la concentración sobre una reacción"
+    actividades: "Apartado 3 (Los factores), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Diseñar un experimento que aísle un solo factor"
+    actividades: "Apartado 3 (Los factores), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Explicar el papel de un catalizador y por qué no se consume"
+    actividades: "Apartado 3 (Los factores), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Analizar un problema ambiental de origen químico y las medidas adoptadas"
+    actividades: "Apartado 4 (La química y el medio ambiente), ejercicios de esa sección"
+    criterio: "6.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un clavo que tarda años y una explosión que dura milésimas\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · El cambio |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Reacciones y ajuste (tema 7); modelo cinético y temperatura (tema 2); concentración (tema 3) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** la velocidad de reacción con el modelo de colisiones.
+2. **Predecir** el efecto de la temperatura y la concentración.
+3. **Diseñar** un experimento que aísle un factor.
+4. **Explicar** qué hace un catalizador.
+5. **Analizar** un problema ambiental de origen químico.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿qué mide la temperatura, en términos de partículas?
+2. Del tema 3: ¿qué significa que una disolución esté concentrada?
+3. Del tema 7: ¿qué le pasa a los enlaces durante una reacción?
+4. ¿Por qué se guarda la comida en la nevera?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La **energía cinética media**: cómo de deprisa se mueven.
+2. Que hay mucho soluto por unidad de volumen.
+3. Se **rompen** los de los reactivos y se **forman** otros nuevos.
+4. Para frenar las reacciones que la estropean. Sin saberlo, has usado el primer
+   factor del apartado 3.
+:::
+
+## Un clavo que tarda años y una explosión que dura milésimas
+
+El hierro se oxida. Un clavo dejado a la intemperie tarda meses en cubrirse de
+herrumbre, y años en deshacerse.
+
+La lana de acero del tema anterior se oxida también. Pero si la acercas a una
+llama, arde en segundos.
+
+**Es la misma reacción química**: hierro más oxígeno da óxido de hierro. Los
+mismos reactivos, los mismos productos, la misma ecuación ajustada.
+
+Lo que cambia es la **velocidad**, y la diferencia entre las dos situaciones es de
+un factor de varios millones. Este tema explica de qué depende eso, y por qué
+saberlo importa: la mitad de la industria química consiste en acelerar reacciones
+útiles, y la otra mitad en frenar las que no lo son.
+
+## 1. Qué es la velocidad de reacción
+
+La **velocidad de una reacción** mide cuánta cantidad de reactivo se consume —o de
+producto se forma— por unidad de tiempo.
+
+Las hay de todas las escalas:
+
+| Reacción | Escala de tiempo |
+|---|---|
+| Explosión de pólvora | Milisegundos |
+| Combustión de una vela | Minutos |
+| Cocción de un huevo | Minutos |
+| Fermentación del pan | Horas |
+| Oxidación de un clavo | Meses |
+| Formación del petróleo | Millones de años |
+
+## 2. El modelo de colisiones
+
+Para que dos partículas reaccionen tienen que **chocar**. Pero no basta con eso:
+hacen falta tres condiciones.
+
+1. **Que choquen.** Sin encuentro no hay reacción.
+2. **Que choquen con energía suficiente.** Romper los enlaces de los reactivos
+   cuesta energía; un choque flojo los deja intactos. A esa energía mínima se le
+   llama **energía de activación**.
+3. **Que choquen bien orientadas.** Si la parte que tiene que reaccionar queda del
+   otro lado, el choque se desaprovecha.
+
+De ahí sale la regla que ordena todo el tema:
+
+> **Todo lo que aumente el número de choques eficaces acelera la reacción.**
+
+Y con esa sola frase se pueden deducir los cuatro factores del apartado
+siguiente, en vez de memorizarlos.
+
+::: {.callout-note title="Vocabulario"}
+- **Velocidad de reacción**: cantidad transformada por unidad de tiempo.
+- **Energía de activación**: la energía mínima que necesita un choque para ser eficaz.
+- **Catalizador**: sustancia que acelera una reacción sin consumirse.
+- **Choque eficaz**: el que tiene energía y orientación suficientes para reaccionar.
+:::
+
+### Ejercicios
+
+1. ● Enumera las tres condiciones de un choque eficaz.
+2. ●● ¿Por qué no reacciona todo lo que choca?
+3. ●●● Dos gases están mezclados a temperatura ambiente y no reaccionan, pero con una chispa explotan. Explícalo con la energía de activación.
+
+## 3. Los factores
+
+### 3.1 Temperatura
+
+**Más temperatura, más velocidad.** Y por dos motivos a la vez, no uno:
+
+- Las partículas se mueven más deprisa, así que **chocan más veces por segundo**.
+- Los choques son **más energéticos**, así que una fracción mucho mayor supera la
+  energía de activación.
+
+El segundo pesa más que el primero. Como regla aproximada, subir 10 °C llega a
+duplicar la velocidad de muchas reacciones.
+
+**Por eso funciona la nevera**: no impide que la comida se estropee, solo frena
+las reacciones que lo hacen. Y por eso el congelador funciona aún mejor.
+
+### 3.2 Concentración
+
+**Más concentración, más velocidad.** Si hay más partículas en el mismo volumen,
+se encuentran más a menudo.
+
+Es lo que ocurre al soplar sobre unas brasas: aumentas la concentración de oxígeno
+que llega, y avivas el fuego.
+
+### 3.3 Superficie de contacto
+
+En reacciones donde interviene un sólido, **cuanto más dividido esté, más
+rápido**. Un terrón de azúcar tarda en disolverse; el azúcar molido, no.
+
+La razón es que la reacción **solo ocurre en la superficie**: el interior del
+terrón no está en contacto con nada. Moler multiplica la superficie sin cambiar la
+masa.
+
+Esto tiene una consecuencia peligrosa: los silos de harina y las serrerías pueden
+sufrir **explosiones de polvo**. Un saco de harina no arde bien, pero la misma
+harina dispersa en el aire tiene tanta superficie expuesta que arde entera de
+golpe.
+
+### 3.4 Catalizadores
+
+Un **catalizador** acelera una reacción **rebajando su energía de activación**:
+proporciona un camino alternativo más fácil. Y no se consume: al terminar sigue
+ahí, listo para volver a actuar.
+
+| Ejemplo | Qué hace |
+|---|---|
+| Catalizador de un coche | Convierte CO y óxidos de nitrógeno en gases menos dañinos |
+| Enzimas del cuerpo | Aceleran reacciones que a 37 °C serían lentísimas |
+| Levadura del pan | Sus enzimas fermentan los azúcares de la harina |
+
+Las **enzimas** merecen un momento: tu cuerpo hace a 37 °C reacciones que en un
+laboratorio exigirían cientos de grados. No es magia, es catálisis, y sin ella no
+existiría la vida tal como la conocemos.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que un catalizador hace que se obtenga **más** producto.
+
+No. Un catalizador cambia **la velocidad**, no la cantidad. Si una reacción iba a
+producir 10 g de producto, con catalizador producirá los mismos 10 g, solo que
+antes.
+
+Y tampoco se gasta: por eso el catalizador de un coche dura años, y por eso hace
+falta muy poca cantidad. Si se consumiera, habría que reponerlo como el
+combustible.
+:::
+
+![Dos reacciones iguales que parten de la misma concentración de reactivo, con velocidades distintas.](figuras/factores-velocidad-reaccion.svg){#fig-factores-velocidad-reaccion fig-alt="Gráfica de concentración de reactivo frente al tiempo con dos curvas que parten del mismo punto. La curva roja baja muy deprisa y llega a concentración cero enseguida: es la reacción con catalizador, o a mayor temperatura. La curva azul baja mucho más despacio y tarda bastante más en llegar a cero: es la misma reacción sin catalizador, o a menor temperatura."}
+
+::: {.callout-tip title="Recuerda"}
+El decreto de 3.º ESO nombra explícitamente solo dos factores: **la temperatura y
+la concentración**. Los otros dos se incluyen aquí porque salen de la misma idea
+—más choques eficaces— y porque explican fenómenos cotidianos que el alumnado ya
+ha visto.
+
+Si te aprendes los cuatro por separado, son cuatro cosas. Si entiendes el modelo
+de colisiones, es una.
+:::
+
+### Ejemplo resuelto
+
+*Una pastilla efervescente tarda 40 s en disolverse en agua a 20 °C. Predice qué
+pasará si el agua está a 50 °C, y justifícalo con el modelo.*
+
+**Predicción**: tardará **menos**.
+
+**Justificación con el modelo de colisiones**, que es lo que se evalúa:
+
+1. A más temperatura, las partículas se mueven más deprisa y **chocan más veces
+   por segundo**.
+2. Además cada choque lleva **más energía**, así que una fracción mayor supera la
+   energía de activación.
+
+Los dos efectos empujan en la misma dirección, así que hay más choques eficaces
+por segundo y la reacción se acelera.
+
+Fíjate en que la respuesta no es «porque el calor acelera las reacciones»: eso es
+repetir la pregunta. La justificación tiene que llegar hasta los choques.
+
+### Ejemplo a medias
+
+*La misma pastilla, ahora molida, en agua a 20 °C. Completa el razonamiento.*
+
+**Predicción**: tardará `______` que la pastilla entera.
+
+**Justificación**: la reacción solo ocurre en la `______________` de contacto
+entre el sólido y el agua. Al moler, la masa es la misma pero la
+`______________` expuesta es mucho mayor, así que hay más
+`________________` por segundo.
+
+Y una pregunta de control: ¿ha cambiado la **cantidad** de gas que se desprende
+al final, o solo el tiempo que tarda?
+
+### 3.5 Aislar un factor
+
+Para demostrar que un factor influye hay que **cambiar solo ese**, como en el tema
+1. Un buen diseño para la reacción entre una pastilla efervescente y agua:
+
+| Experimento | Qué cambia | Qué se mantiene |
+|---|---|---|
+| A: agua fría vs. caliente | Temperatura | Trozo entero, mismo volumen |
+| B: pastilla entera vs. molida | Superficie | Misma agua, misma temperatura |
+
+Si cambiaras dos cosas a la vez —agua caliente **y** pastilla molida— el
+experimento sería más espectacular y no demostraría nada, porque no sabrías a
+cuál atribuir el efecto.
+
+### Ejercicios
+
+1. ● Explica por qué la comida dura más en la nevera.
+2. ● ¿Por qué se sopla sobre las brasas?
+3. ●● Explica por qué el azúcar molido se disuelve antes que un terrón.
+4. ●● ¿Por qué un catalizador no se agota?
+5. ●●● Diseña un experimento para comprobar si la concentración afecta a la velocidad de la reacción entre vinagre y bicarbonato. Indica qué mides y qué mantienes fijo.
+
+## 4. La química y el medio ambiente
+
+El criterio 6.2 pide analizar «las necesidades ambientales más importantes que
+demanda la sociedad». Tres casos, con tres desenlaces distintos, dicen más que
+cualquier lista.
+
+### 4.1 La lluvia ácida: un problema resuelto
+
+**Qué pasaba.** Al quemar carbón y derivados del petróleo con impurezas de azufre
+se emite SO₂, que en la atmósfera acaba convertido en ácido sulfúrico y cae con la
+lluvia. En los años ochenta acidificó lagos enteros en Escandinavia y Canadá,
+mató bosques y corroyó monumentos de piedra caliza.
+
+**Qué se hizo.** Desulfurar los combustibles, instalar filtros en las centrales y
+limitar las emisiones por ley.
+
+**Cómo acabó.** Las emisiones de SO₂ en Europa cayeron drásticamente y muchos
+lagos se han recuperado. **Funcionó.**
+
+### 4.2 El agujero de ozono: el caso de éxito
+
+**Qué pasaba.** Los **CFC** —gases usados en aerosoles y frigoríficos— llegan a la
+estratosfera y destruyen el ozono que filtra la radiación ultravioleta. En 1985 se
+detectó un agujero sobre la Antártida.
+
+**Qué se hizo.** El **Protocolo de Montreal** (1987) prohibió los CFC. Lo firmaron
+todos los países del mundo.
+
+**Cómo acabó.** Las evaluaciones científicas periódicas indican que la capa de
+ozono se está recuperando. Se cita habitualmente como el tratado ambiental más
+eficaz de la historia.
+
+**Por qué salió bien**, y esto es lo interesante: había **alternativas técnicas
+disponibles** y el número de fabricantes afectados era pequeño. Cuando existe un
+sustituto viable, la prohibición es barata.
+
+### 4.3 El efecto invernadero: el problema abierto
+
+**Qué pasa.** El CO₂ y otros gases retienen calor en la atmósfera. Este efecto es
+natural y necesario —sin él la Tierra estaría muy por debajo de cero—, pero la
+quema masiva de combustibles fósiles lo ha intensificado.
+
+**Por qué es más difícil.** No hay un sustituto único ni un puñado de fabricantes:
+el CO₂ sale de la energía, del transporte, de la agricultura y del cemento del
+tema 7. Cambiarlo implica cambiar la base energética entera.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 7: la fabricación de cemento descompone caliza y libera CO₂ **de la
+propia piedra**, no del combustible. Explica por qué eso hace que ese CO₂ no se
+elimine simplemente cambiando a energía renovable.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué gas provoca la lluvia ácida y de dónde sale?
+2. ●● ¿Por qué el Protocolo de Montreal funcionó tan bien?
+3. ●● ¿Por qué el efecto invernadero es un problema más difícil que el del ozono?
+4. ●●● Busca qué gases sustituyeron a los CFC y si han planteado problemas nuevos.
+
+## 5. La química y la sociedad
+
+Es fácil quedarse con la lista de problemas. Conviene el otro lado:
+
+| Aportación | Qué supuso |
+|---|---|
+| **Fertilizantes** | El proceso Haber-Bosch del tema 7 permitió alimentar a una población que se multiplicó |
+| **Medicamentos** | Antibióticos, analgésicos, vacunas |
+| **Potabilización** | La cloración del agua evitó epidemias que mataban a millones |
+| **Materiales** | Plásticos, aleaciones, semiconductores |
+
+Y la misma química que resolvió esos problemas creó otros: los plásticos que
+conservan alimentos son los que hoy contaminan los océanos.
+
+### 5.1 La química verde
+
+De ahí sale un enfoque relativamente reciente que consiste en **diseñar los
+procesos para que no generen el problema**, en vez de limpiarlo después. Sus ideas
+principales:
+
+- Prevenir residuos antes que tratarlos.
+- Usar disolventes menos peligrosos, empezando por el agua.
+- Aprovechar catalizadores para trabajar a menos temperatura y gastar menos
+  energía.
+- Preferir materias primas renovables.
+
+Fíjate en la tercera: es exactamente el apartado 3.4 de este tema. Un catalizador
+que permite hacer una reacción a 80 °C en vez de a 400 °C ahorra energía en cada
+lote, para siempre.
+
+## 6. Tu proyecto: un problema del entorno
+
+El criterio 1.3 pide identificar «situaciones problemáticas reales en el entorno
+inmediato» y **emprender iniciativas**. Esto es una propuesta de trabajo, no un
+ejercicio de clase.
+
+**Los pasos:**
+
+1. **Identifica** un problema concreto de tu instituto, tu casa o tu barrio con un
+   componente químico. Por ejemplo: qué se hace con las pilas usadas, cuánto
+   plástico de un solo uso se tira en la cafetería, qué productos de limpieza se
+   usan y qué pictogramas llevan, o si hay puntos de vertido en un arroyo cercano.
+2. **Documéntate** en fuentes fiables y anota cuáles son.
+3. **Mide algo.** Un dato propio vale más que diez citados: cuenta, pesa,
+   fotografía durante una semana.
+4. **Propón una actuación concreta y realista**, con quién tendría que hacerla y
+   qué costaría.
+5. **Comunícalo** en el formato que mejor funcione: cartel, vídeo corto,
+   presentación al consejo escolar.
+
+El paso 4 es el que distingue este trabajo de una redacción. «Habría que
+concienciar» no es una propuesta; «colocar un contenedor de pilas en la entrada y
+gestionarlo con el punto limpio municipal» sí lo es.
+
+### Ejercicios
+
+1. ●● Elige el problema y justifica en cinco líneas por qué es un problema químico y no de otro tipo.
+2. ●● Diseña qué vas a medir y durante cuánto tiempo.
+3. ●●● Redacta la propuesta con destinatario, coste estimado y forma de comprobar si ha funcionado.
+
+## Resumen visual
+
+**El modelo de colisiones**
+
+Para reaccionar hay que **chocar**, con **energía** suficiente y bien
+**orientadas**.
+
+$$\text{más choques eficaces} \ \longrightarrow \ \text{más velocidad}$$
+
+**Los factores**
+
+| Temperatura | ↑ | Chocan más y más fuerte |
+|---|---|---|
+| Concentración | ↑ | Se encuentran más a menudo |
+| Superficie | ↑ | Hay más sitio donde reaccionar |
+| Catalizador | ↑ | Rebaja la energía de activación |
+
+Un catalizador **no se consume** y **no cambia cuánto** se obtiene: solo cuándo.
+
+**Tres casos ambientales**
+
+| Lluvia ácida | Resuelto con filtros y ley |
+|---|---|
+| Ozono | Resuelto: había sustituto y pocos fabricantes |
+| Efecto invernadero | Abierto: afecta a toda la base energética |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La misma reacción puede tardar milésimas o siglos: lo que cambia es la velocidad.
+2. Los cuatro factores no son cuatro reglas, son una: más choques eficaces.
+3. Un catalizador cambia el cuándo, nunca el cuánto, y no se gasta.
+4. Un experimento que cambia dos cosas a la vez no demuestra nada.
+5. Los problemas ambientales se resuelven cuando existe una alternativa viable, y por eso el del ozono salió mejor que el del clima.
+:::
+
+## Autoevaluación
+
+1. Explica qué es un choque eficaz.
+2. ¿Por qué la temperatura acelera una reacción por dos motivos distintos?
+3. Explica con el modelo por qué el azúcar molido se disuelve antes.
+4. **Verdadero o falso, justificando:** «Un catalizador aumenta la cantidad de producto obtenido».
+5. **Verdadero o falso, justificando:** «Guardar la leche en la nevera impide que se estropee».
+6. ¿Por qué puede explotar un silo de harina?
+7. Diseña un experimento que demuestre que la temperatura afecta a la velocidad de disolución de una pastilla efervescente.
+8. **Encuentra el error.** Un alumno prueba a la vez agua caliente y pastilla molida, ve que va mucho más rápido y concluye que la temperatura es el factor decisivo. ¿Dónde falla?
+9. Explica el origen químico de la lluvia ácida y cómo se combatió.
+10. ¿Por qué el problema del ozono se resolvió más fácilmente que el del cambio climático?
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El choque entre partículas que tiene **energía suficiente** para romper los enlaces de los reactivos y además la **orientación adecuada**. Los demás choques no producen reacción.
+
+2. Porque las partículas se mueven más deprisa, así que **chocan más veces**, y además cada choque es **más energético**, así que una fracción mayor supera la energía de activación.
+
+3. Porque la reacción ocurre en la superficie de contacto. Al moler, la misma masa expone muchísima más superficie, mientras que en el terrón el interior no toca el agua.
+
+4. **Falso.** Cambia la velocidad, no la cantidad. Se obtiene lo mismo, antes.
+
+5. **Falso**, con matiz: lo **frena**. Las reacciones que estropean la leche siguen ocurriendo, solo que mucho más despacio. Por eso la leche también caduca en la nevera.
+
+6. Porque la harina dispersa en el aire expone una superficie enorme y está rodeada de oxígeno por todos lados. Una chispa basta para que arda toda a la vez, y esa combustión instantánea es una explosión.
+
+7. Dos vasos con el **mismo volumen** de agua, uno frío y otro caliente, y **una pastilla entera igual** en cada uno. Se mide el tiempo hasta que desaparece. Todo lo demás se mantiene fijo.
+
+8. Ha cambiado **dos variables a la vez**, así que no puede atribuir el efecto a ninguna. Podría ser la temperatura, la superficie o las dos. Para concluir algo hay que hacer los dos experimentos por separado.
+
+9. Al quemar combustibles con azufre se emite SO₂, que en la atmósfera se transforma en ácido sulfúrico y cae con la lluvia acidificando lagos y suelos. Se combatió desulfurando los combustibles, instalando filtros en las centrales y limitando las emisiones por ley.
+
+10. Porque para los CFC existía un **sustituto técnico disponible** y los fabricaban muy pocas empresas, así que prohibirlos era barato y fácil de vigilar. El CO₂ procede de la energía, el transporte, la agricultura y la industria a la vez, y no hay un único recambio.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar con el modelo de colisiones | | | |
+| Predecir el efecto de cada factor | | | |
+| Aislar un factor en un experimento | | | |
+| Entender qué hace un catalizador | | | |
+| Analizar un problema ambiental | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Reacciones y velocidades"** — PhET Interactive Simulations, Universidad de Colorado. Permite cambiar temperatura y concentración y ver cómo varía el número de choques eficaces por segundo. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/reactions-and-rates>
+- **El Protocolo de Montreal** — Programa de las Naciones Unidas para el Medio Ambiente. Documentación oficial del tratado del apartado 4.2 y de sus evaluaciones periódicas. <https://www.unep.org/ozonaction>

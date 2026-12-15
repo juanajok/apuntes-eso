@@ -1,0 +1,94 @@
+---
+title: "Cuaderno de ejercicios — La medida y el trabajo científico"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/2eso/01-medida-trabajo-cientifico.qmd"
+solucionario: "apuntes/fisica-quimica/2eso/ejercicios/01-medida-trabajo-cientifico-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Conocer las metodologías propias de la ciencia para identificar y describir fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+  - codigo: "3.2"
+    texto: "Conocer y respetar las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, identificando los materiales e instrumentos básicos del mismo."
+  - codigo: "3.3"
+    texto: "Identificar los símbolos más utilizados en el etiquetado de productos químicos y en las instalaciones de un laboratorio, interpretando su significado."
+  - codigo: "3.4"
+    texto: "Entender y valorar la importancia de la eliminación de residuos y el reciclaje de material en el laboratorio para la protección y conservación del medio ambiente."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`01-medida-trabajo-cientifico-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado; si comparas antes de pensar, el ejercicio no te sirve de
+nada.
+:::
+
+## 1. Cómo trabaja la ciencia
+
+1. ● Ordena estas etapas: análisis, comunicación, hipótesis, observación, experimentación, conclusión.
+2. ● ¿Qué diferencia hay entre el grupo experimental y el grupo de control de un experimento?
+3. ●● Di si son hipótesis científicas y por qué: *"el zumo de limón elimina las manchas de tinta"*; *"los duendes cambian de sitio los calcetines cuando nadie mira"*.
+4. ●● Un alumno quiere comprobar si el pan de molde enmohece antes a temperatura ambiente que en la nevera. Identifica qué sería el grupo experimental y cuál el grupo de control.
+5. ●●● Diseña un experimento para averiguar si los caramelos de menta refrescan más cuanto más fríos están antes de comerlos. Indica qué cambias, qué mantienes igual y qué medirías.
+
+## 2. Magnitudes y unidades
+
+6. ● ¿Cuál es la unidad SI de tiempo? ¿Y su símbolo?
+7. ● Corrige lo que esté mal escrito: `8 Kgs.`, `15S`, `3 M`, `40 cm.`
+8. ●● ¿Es el gramo la unidad SI de masa? ¿Cuál lo es en realidad?
+9. ●● Ordena de menor a mayor estas longitudes: 3 hm, 500 dm, 2 km, 40 m.
+10. ●●● La aceleración se mide en m/s². ¿De qué dos magnitudes básicas procede esa unidad, y por qué el tiempo aparece elevado al cuadrado?
+
+## 3. Cambiar de unidad sin equivocarse
+
+11. ● Pasa a metros: 7 km, 320 cm, 95 mm.
+12. ● Pasa a segundos: 8 min, 3 h.
+13. ●● Pasa 54 km/h a m/s.
+14. ●● Pasa 12 m/s a km/h.
+15. ●●● Una manguera de riego suelta 5 L cada minuto. ¿Cuántos litros suelta en dos horas? ¿Y cuántos m³?
+
+## 4. Los instrumentos y su precisión
+
+16. ● ¿Qué instrumento usarías para medir el tiempo que tarda una canica en caer al suelo desde una mesa?
+17. ● ¿Qué instrumento usarías para medir con precisión el volumen de aceite que cabe en un vaso?
+18. ●● Clasifica en directa o indirecta: la longitud de un lápiz; la velocidad media de un ciclista; la masa de una manzana.
+19. ●● Una balanza de cocina tiene una precisión de 1 g. ¿Tiene sentido anotar con ella la masa de un anillo como 3,2451 g?
+20. ●●● Explica cómo medirías el espesor de una lámina de papel de aluminio de cocina con una regla de milímetros.
+
+## 5. El laboratorio
+
+21. ● ¿Qué instrumento mide volúmenes con precisión: el matraz Erlenmeyer o la probeta?
+22. ● ¿Qué significa el pictograma del árbol y el pez muertos?
+23. ●● Un frasco de disolvente lleva el pictograma de la llama. ¿Qué precaución debes tomar si trabajas cerca de un mechero encendido?
+24. ●● ¿Por qué no se debe oler un producto acercando la nariz directamente al frasco?
+25. ●●● Terminas una práctica con restos de aceite usado, agua con azúcar disuelta y un termómetro roto. Di qué haces con cada cosa y por qué.
+
+## 6. Contar el resultado: tablas y gráficas
+
+26. ● En una gráfica que muestra cómo se calienta un vaso de agua con el tiempo, ¿qué magnitud iría en el eje X?
+27. ●● Un alumno calienta agua y anota esta tabla:
+
+| Tiempo (min) | 0 | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|---|
+| Temperatura (ºC) | 18 | 26 | 34 | 42 | 50 |
+
+Usando la tabla, ¿qué temperatura habría a los 3 minutos?
+
+28. ●● ¿Por qué la línea de esa gráfica no pasa por el punto (0, 0)?
+29. ●●● Diseña una tabla para anotar los datos de un experimento en el que mides la distancia que recorre un coche de juguete cada segundo. Di qué columnas pondrías y cada cuánto medirías.
+
+## Reto final
+
+30. ●● Un compañero afirma que "el aceite de oliva virgen extra da más energía que el normal, se note o no se note". ¿Es una hipótesis científica? Explica tu respuesta apoyándote en lo visto sobre el método científico y sobre cómo debe expresarse una medida.
+31. ●● Convierte 4 500 mm a metros. Si esa fuera la longitud real de una habitación, ¿qué instrumento usarías para medirla directamente: una regla de 1 mm de precisión o una cinta métrica?
+32. ●●● Diseña un pequeño experimento para comprobar si una regla metálica se alarga al calentarla. Indica la hipótesis, qué instrumento usarías para medir su longitud, con qué precisión, y qué columnas pondrías en la tabla de datos.

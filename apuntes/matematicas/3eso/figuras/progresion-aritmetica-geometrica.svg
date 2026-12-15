@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Progresión aritmética frente a progresión geométrica</title>
+  <desc id="desc">Dos paneles con barras, uno junto al otro, representando los cinco primeros términos de dos sucesiones que empiezan las dos en 2. En el panel izquierdo, la progresión aritmética con diferencia 3, las barras suben de una en una la misma altura: 2, 5, 8, 11 y 14; las puntas de las barras quedan alineadas en línea recta. En el panel derecho, la progresión geométrica con razón 3, las barras crecen multiplicando por 3 cada vez: 2, 6, 18, 54 y 162; las tres primeras barras son pequeñas y casi iguales entre sí, y la última se dispara muy por encima de las demás, mostrando una curva que se acelera en vez de una línea recta.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="24" class="tt" text-anchor="middle">Cinco primeros términos, empezando los dos en 2</text>
+  <line x1="360" y1="46" x2="360" y2="336" stroke="#e4e7eb" stroke-width="1.4"/>
+  <text x="190" y="52" class="et" text-anchor="middle">Progresión aritmética</text>
+  <text x="190" y="68" class="pq" text-anchor="middle">a₁ = 2,  d = 3 (se suma 3 cada vez)</text>
+  <line x1="55" y1="320" x2="330" y2="320" stroke="#1f2933" stroke-width="1.6"/>
+  <line x1="55" y1="320" x2="55" y2="80" stroke="#1f2933" stroke-width="1.6"/>
+  <rect x="55" y="287.5" width="34" height="32.5" fill="#3d7ea6"/>
+  <rect x="115" y="238.75" width="34" height="81.25" fill="#3d7ea6"/>
+  <rect x="175" y="190" width="34" height="130" fill="#3d7ea6"/>
+  <rect x="235" y="141.25" width="34" height="178.75" fill="#3d7ea6"/>
+  <rect x="295" y="92.5" width="34" height="227.5" fill="#3d7ea6"/>
+  <polyline points="72,287.5 132,238.75 192,190 252,141.25 312,92.5" fill="none" stroke="#1f2933" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="72" y="280" class="num" text-anchor="middle">2</text>
+  <text x="132" y="231" class="num" text-anchor="middle">5</text>
+  <text x="192" y="182" class="num" text-anchor="middle">8</text>
+  <text x="252" y="133" class="num" text-anchor="middle">11</text>
+  <text x="312" y="85" class="num" text-anchor="middle">14</text>
+  <text x="72" y="335" class="pq" text-anchor="middle">n=1</text>
+  <text x="132" y="335" class="pq" text-anchor="middle">n=2</text>
+  <text x="192" y="335" class="pq" text-anchor="middle">n=3</text>
+  <text x="252" y="335" class="pq" text-anchor="middle">n=4</text>
+  <text x="312" y="335" class="pq" text-anchor="middle">n=5</text>
+  <text x="190" y="358" class="pq" text-anchor="middle">Crece en línea recta: +3 siempre</text>
+  <text x="530" y="52" class="et" text-anchor="middle">Progresión geométrica</text>
+  <text x="530" y="68" class="pq" text-anchor="middle">a₁ = 2,  r = 3 (se multiplica por 3 cada vez)</text>
+  <line x1="395" y1="320" x2="670" y2="320" stroke="#1f2933" stroke-width="1.6"/>
+  <line x1="395" y1="320" x2="395" y2="80" stroke="#1f2933" stroke-width="1.6"/>
+  <rect x="395" y="316.94" width="34" height="3.06" fill="#c0563a"/>
+  <rect x="455" y="310.82" width="34" height="9.18" fill="#c0563a"/>
+  <rect x="515" y="292.47" width="34" height="27.53" fill="#c0563a"/>
+  <rect x="575" y="237.41" width="34" height="82.59" fill="#c0563a"/>
+  <rect x="635" y="72.24" width="34" height="247.76" fill="#c0563a"/>
+  <polyline points="412,316.94 472,310.82 532,292.47 592,237.41 652,72.24" fill="none" stroke="#1f2933" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="412" y="312" class="num" text-anchor="middle">2</text>
+  <text x="472" y="305" class="num" text-anchor="middle">6</text>
+  <text x="532" y="287" class="num" text-anchor="middle">18</text>
+  <text x="592" y="232" class="num" text-anchor="middle">54</text>
+  <text x="652" y="65" class="num" text-anchor="middle">162</text>
+  <text x="412" y="335" class="pq" text-anchor="middle">n=1</text>
+  <text x="472" y="335" class="pq" text-anchor="middle">n=2</text>
+  <text x="532" y="335" class="pq" text-anchor="middle">n=3</text>
+  <text x="592" y="335" class="pq" text-anchor="middle">n=4</text>
+  <text x="652" y="335" class="pq" text-anchor="middle">n=5</text>
+  <text x="530" y="358" class="pq" text-anchor="middle">Se dispara: ×3 cada vez</text>
+</svg>

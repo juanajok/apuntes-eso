@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Un prisma pentagonal y el teorema de Euler</title>
+  <desc id="desc">Un prisma pentagonal dibujado en perspectiva, formado por dos pentágonos, uno delante y otro detrás, unidos por cinco aristas laterales. El pentágono delantero se dibuja con relleno azul claro y línea continua; el pentágono trasero, más pequeño en apariencia por la perspectiva, se dibuja con línea discontinua gris para indicar que queda detrás. Cada una de las cinco caras laterales que unen ambos pentágonos es un rectángulo; una de ellas se resalta en naranja como ejemplo. Se han marcado con puntos los diez vértices del prisma: cinco en el pentágono delantero y cinco en el trasero. En total el prisma tiene 10 vértices, 15 aristas (5 en cada pentágono más 5 laterales) y 7 caras (2 pentagonales más 5 rectangulares). A la derecha se escribe el teorema de Euler, V menos A más C igual a 2, con los valores sustituidos: 10 menos 15 más 7 igual a 2.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="350" y="24" class="tt" text-anchor="middle">Prisma pentagonal: V, A y C se pueden contar</text>
+  <polygon points="230,175 310.8,233.7 460.8,123.7 380,65" fill="#c0563a" fill-opacity="0.22" stroke="none"/>
+  <polygon points="380,65 460.8,123.7 430,218.8 330,218.8 299.2,123.7" fill="none" stroke="#7b8794" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <line x1="230" y1="175" x2="380" y2="65" stroke="#1f2933" stroke-width="2"/>
+  <line x1="310.8" y1="233.7" x2="460.8" y2="123.7" stroke="#1f2933" stroke-width="2"/>
+  <line x1="280" y1="328.8" x2="430" y2="218.8" stroke="#1f2933" stroke-width="2"/>
+  <line x1="180" y1="328.8" x2="330" y2="218.8" stroke="#1f2933" stroke-width="2"/>
+  <line x1="149.2" y1="233.7" x2="299.2" y2="123.7" stroke="#1f2933" stroke-width="2"/>
+  <polygon points="230,175 310.8,233.7 280,328.8 180,328.8 149.2,233.7" fill="#3d7ea6" fill-opacity="0.18" stroke="#1f2933" stroke-width="2.4"/>
+  <circle cx="230" cy="175" r="4.5" fill="#1f2933"/>
+  <circle cx="310.8" cy="233.7" r="4.5" fill="#1f2933"/>
+  <circle cx="280" cy="328.8" r="4.5" fill="#1f2933"/>
+  <circle cx="180" cy="328.8" r="4.5" fill="#1f2933"/>
+  <circle cx="149.2" cy="233.7" r="4.5" fill="#1f2933"/>
+  <circle cx="380" cy="65" r="4.5" fill="#52606d"/>
+  <circle cx="460.8" cy="123.7" r="4.5" fill="#52606d"/>
+  <circle cx="430" cy="218.8" r="4.5" fill="#52606d"/>
+  <circle cx="330" cy="218.8" r="4.5" fill="#52606d"/>
+  <circle cx="299.2" cy="123.7" r="4.5" fill="#52606d"/>
+  <text x="215" y="262" class="pq" text-anchor="middle">cara pentagonal</text>
+  <text x="215" y="276" class="pq" text-anchor="middle">(delantera)</text>
+  <line x1="470" y1="95" x2="510" y2="70" stroke="#7b8794" stroke-width="1.2"/>
+  <text x="514" y="70" class="pq" text-anchor="start" fill="#7b8794">cara pentagonal (trasera)</text>
+  <line x1="345" y1="149" x2="380" y2="180" stroke="#c0563a" stroke-width="1.2"/>
+  <text x="384" y="188" class="pq" text-anchor="start" fill="#c0563a">cara rectangular (hay 5)</text>
+  <rect x="470" y="220" width="205" height="165" rx="8" class="caja"/>
+  <text x="572" y="246" class="et" text-anchor="middle">Recuento</text>
+  <text x="490" y="270" class="pq" text-anchor="start">V = 10 vértices</text>
+  <text x="490" y="290" class="pq" text-anchor="start">A = 15 aristas</text>
+  <text x="490" y="310" class="pq" text-anchor="start">C = 7 caras (2 + 5)</text>
+  <text x="572" y="340" class="et" text-anchor="middle">V − A + C = 2</text>
+  <text x="572" y="364" class="et" text-anchor="middle" fill="#3d7ea6">10 − 15 + 7 = 2</text>
+  <path d="M630 359 L636 365 L648 351" fill="none" stroke="#3d7ea6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

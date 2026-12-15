@@ -1,0 +1,141 @@
+---
+title: "Solucionario — Ecuaciones con radicales, exponenciales y logarítmicas"
+asignatura: "Matemáticas orientadas a las enseñanzas académicas (4º ESO, opción B)"
+curso: "4º ESO"
+tema: 7
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/matematicas/4esoB/ejercicios/07-ecuaciones-radicales-exponenciales-logaritmicas-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Ecuaciones irracionales
+
+1. $x+10=36 \Rightarrow x=26$.
+
+2. $3x+4=25 \Rightarrow x=7$.
+
+3. Elevo al cuadrado ambos miembros: $4x+1=(x-1)^2$, que desarrollado da
+   $x^2-2x+1$; igualando y simplificando queda $x^2-6x=0$, es decir,
+   $x(x-6)=0$, así que las dos posibles soluciones son $x=0$ y $x=6$.
+   Sustituyendo $x=0$ en la ecuación de partida sale una raíz cuadrada
+   de valor $1$, frente a un segundo miembro que vale $-1$: como esos
+   dos números no son iguales, esta candidata queda descartada.
+   Sustituyendo $x=6$, la raíz vale $5$ y el segundo miembro también
+   vale $5$: sí es una solución válida. La única solución de la
+   ecuación es, por tanto, $x=6$.
+
+4. Elevo al cuadrado ambos miembros: $2x-1=(x-2)^2$, que desarrollado da
+   $x^2-4x+4$; igualando y simplificando queda $x^2-6x+5=0$, que se
+   factoriza como $(x-1)(x-5)=0$, con posibles soluciones $x=1$ y
+   $x=5$. Sustituyendo $x=1$ en la ecuación original, la raíz cuadrada
+   vale $1$ mientras que el segundo miembro vale $-1$: no coinciden, así
+   que se descarta. Sustituyendo $x=5$, la raíz vale $3$ y el segundo
+   miembro también vale $3$: es una solución válida. La ecuación tiene,
+   por tanto, una única solución, $x=5$.
+
+5. Despejo un radical: $\sqrt{x+9}=2+\sqrt{x-3}$. Elevo al cuadrado:
+   $x+9=4+4\sqrt{x-3}+(x-3) \Rightarrow x+9=x+1+4\sqrt{x-3} \Rightarrow
+   8=4\sqrt{x-3} \Rightarrow 2=\sqrt{x-3}$. Elevo al cuadrado de nuevo:
+   $4=x-3 \Rightarrow x=7$. Compruebo en la ecuación de partida:
+   $\sqrt{16}-\sqrt{4}=4-2=2$ ✓.
+
+6. $x-11=49 \Rightarrow x=60$.
+
+7. No puede aparecer ninguna solución extraña en ese caso: si $k>0$, el
+   valor $6$ (o cualquier $k$ positivo) es exactamente lo que puede dar
+   una raíz cuadrada, así que toda solución de la ecuación de segundo
+   grado obtenida al elevar al cuadrado también cumple la ecuación
+   original. Si $k$ fuera negativo, en cambio, la ecuación
+   $\sqrt{\text{algo}}=k$ no tendría ninguna solución real de partida
+   (una raíz cuadrada nunca da negativo), aunque la ecuación resultante
+   de elevar al cuadrado sí pudiera tener soluciones: todas ellas serían
+   extrañas.
+
+## Soluciones — 2. Ecuaciones exponenciales
+
+1. $64=2^6 \Rightarrow x=6$.
+
+2. $\dfrac{1}{8}=2^{-3} \Rightarrow 3x=-3 \Rightarrow x=-1$.
+
+3. $50$ no es una potencia exacta de $2$: tomo logaritmos en ambos
+   miembros. $x\log2=\log50 \Rightarrow
+   x=\dfrac{\log50}{\log2}\approx\dfrac{1{,}699}{0{,}301}\approx5{,}644$.
+
+4. Tomo logaritmos: $(x+2)\log3=x\log5 \Rightarrow x\log3+2\log3=x\log5
+   \Rightarrow 2\log3=x(\log5-\log3) \Rightarrow
+   x=\dfrac{2\log3}{\log5-\log3}\approx\dfrac{0{,}954}{0{,}222}\approx4{,}301$.
+
+5. $125=5^3 \Rightarrow x=3$.
+
+6. $\dfrac{1}{9}=3^{-2} \Rightarrow 2x=-2 \Rightarrow x=-1$.
+
+7. Un logaritmo (con base fija mayor que $0$ y distinta de $1$) es una
+   función que a cada número positivo le asigna un único resultado, y
+   nunca asigna el mismo resultado a dos números positivos distintos.
+   Por eso, si dos cantidades son iguales, sus logaritmos también lo
+   son, y si los logaritmos de dos cantidades coinciden, esas cantidades
+   coinciden entre sí: aplicar el logaritmo a los dos miembros de una
+   igualdad produce, por tanto, una igualdad completamente equivalente,
+   sin perder ni añadir ninguna solución.
+
+## Soluciones — 3. Ecuaciones logarítmicas
+
+1. $\log(6x)=\log54 \Rightarrow 6x=54 \Rightarrow x=9$.
+
+2. $\log\left(\dfrac{x+2}{5}\right)=\log2 \Rightarrow x+2=10
+   \Rightarrow x=8$.
+
+3. $\log\left(\dfrac{x}{4}\right)=\log6 \Rightarrow x=24$.
+
+4. $\log(x^3)=\log1000 \Rightarrow x^3=1000 \Rightarrow x=10$.
+
+5. $\log(x^2)=\log144 \Rightarrow x^2=144 \Rightarrow x=12$ o $x=-12$.
+   Descarto $x=-12$ porque haría negativo el argumento del logaritmo de
+   partida; la única solución admisible es $x=12$.
+
+6. $\log(x(x+4))=\log21 \Rightarrow x^2+4x-21=0 \Rightarrow
+   (x+7)(x-3)=0 \Rightarrow x=-7$ o $x=3$. Con $x=-7$: $x+4=-3<0$, no
+   admisible. Con $x=3$: $x+4=7>0$ y $x=3>0$, admisible. La solución es
+   $x=3$.
+
+7. Las propiedades de los logaritmos (como la del producto o la del
+   cociente) permiten reescribir una suma o resta de logaritmos como un
+   único logaritmo, pero ese logaritmo combinado puede tener un dominio
+   distinto —normalmente más amplio— que la expresión de partida. Un
+   valor de $x$ podría dar un argumento positivo en el logaritmo
+   combinado y, aun así, hacer negativo o nulo el argumento de alguno de
+   los logaritmos originales antes de combinarlos; solo comprobando esos
+   argumentos de partida se detecta ese tipo de solución no admisible.
+
+## Reto final
+
+1. Con $x=7$: el primer radical queda $x+9=16>0$, y el segundo,
+   $x-3=4>0$; ambos son positivos, así que los dos radicales tienen
+   sentido. Esa comprobación previa (que lo de dentro de cada raíz no
+   sea negativo) es necesaria pero no suficiente por sí sola: garantiza
+   que la expresión está definida, aunque todavía haría falta sustituir
+   y comprobar que se cumple la igualdad completa, como ya se hizo en el
+   ejercicio 5.
+
+2. El valor hallado en el ejercicio 6 del apartado 2 es $x=-1$. Entonces
+   $3^{x+1}=3^{-1+1}=3^0=1$.
+
+3. Aunque $x=-7$ resuelve correctamente la ecuación de segundo grado
+   $x^2+4x-21=0$ obtenida al quitar los logaritmos, al sustituirla en el
+   segundo logaritmo original, $\log(x)$, el argumento sería $-7$, un
+   número negativo, para el que el logaritmo no está definido; por eso
+   se descarta, y la única solución que queda es $x=3$.
+
+4. En las ecuaciones irracionales, es elevar al cuadrado lo que puede
+   introducir una solución extraña, porque esa operación no distingue
+   entre un número y su opuesto; se detecta sustituyendo cada candidata
+   en la ecuación original con la raíz sin elevar. En las ecuaciones
+   exponenciales, tomar logaritmos no introduce soluciones falsas (es
+   una operación reversible sin restricciones, como se argumentó en el
+   apartado 2), así que ahí el riesgo no aparece. En las ecuaciones
+   logarítmicas, es la reducción a un único logaritmo mediante sus
+   propiedades la que puede ocultar una restricción del dominio; se
+   detecta sustituyendo cada candidata en los logaritmos **originales**,
+   antes de combinarlos, y comprobando que todos sus argumentos resulten
+   positivos.

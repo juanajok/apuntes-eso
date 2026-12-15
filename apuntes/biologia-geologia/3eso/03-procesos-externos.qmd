@@ -1,0 +1,471 @@
+---
+title: "Los procesos externos y el modelado del relieve"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 3
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Transformaciones geológicas debidas a la energía externa del planeta Tierra.
+  Uso de los minerales y las rocas: su utilización en la fabricación de
+  materiales y objetos cotidianos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 3: leer una forma del relieve —un valle, un acantilado, una duna— y deducir qué agente la produjo."
+  - codigo: "6.1"
+    texto: "Interpretar el paisaje analizando sus elementos y reflexionando sobre el impacto ambiental de determinadas acciones humanas."
+    donde: "Apartados 3 y 5: identificar en un paisaje qué agente lo ha modelado, y qué cambia cuando interviene el ser humano."
+  - codigo: "6.2"
+    texto: "Valorar la importancia del paisaje como patrimonio natural analizando la fragilidad de los elementos que lo componen."
+    donde: "Apartado 5: por qué una formación kárstica o una duna tardan milenios en formarse y se destruyen en una tarde."
+  - codigo: "6.3"
+    texto: "Relacionar los procesos geológicos externos e internos con la energía que los activa y diferenciar unos de otros."
+    donde: "Apartado 1: el Sol y la gravedad como motores de todo lo externo, y el contraste con la energía interna del tema 2."
+objetivos:
+  - "Identificar el Sol y la gravedad como motores de los procesos externos"
+  - "Distinguir meteorización física de química y poner ejemplos de cada una"
+  - "Ordenar las fases de erosión, transporte y sedimentación"
+  - "Deducir el agente responsable a partir de una forma del relieve"
+  - "Valorar la fragilidad del paisaje y relacionar rocas y minerales con sus usos"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque de geología externa en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/geopaisajes"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque de interpretación del paisaje como tarea de indagación. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Identificar el Sol y la gravedad como motores de los procesos externos"
+    actividades: "Apartado 1 (El motor: el Sol y la gravedad), ejercicios de esa sección"
+    criterio: "6.3"
+  - objetivo: "Distinguir meteorización física de química y poner ejemplos de cada una"
+    actividades: "Apartado 2 (Primero se altera: la meteorización), ejercicios de esa sección"
+    criterio: "6.1" # inferido, no citado en `donde`
+  - objetivo: "Ordenar las fases de erosión, transporte y sedimentación"
+    actividades: "Apartado 3 (Después se mueve: erosión, transporte y sedimentación), ejercicios de esa sección"
+    criterio: "1.1, 6.1"
+  - objetivo: "Deducir el agente responsable a partir de una forma del relieve"
+    actividades: "Apartado 3 (Después se mueve: erosión, transporte y sedimentación), ejercicios de esa sección"
+    criterio: "1.1, 6.1"
+  - objetivo: "Valorar la fragilidad del paisaje y relacionar rocas y minerales con sus usos"
+    actividades: "Apartado 5 (El paisaje: frágil y aprovechado), ejercicios de esa sección"
+    criterio: "6.1, 6.2"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un río que se llevó una cordillera\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | B · Geología |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Tipos de roca y ciclo de las rocas (1º ESO); energía interna (tema 2); el ciclo del agua |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** el Sol y la gravedad como motores de lo externo.
+2. **Distinguir** meteorización física de química.
+3. **Ordenar** las fases de erosión, transporte y sedimentación.
+4. **Deducir** el agente responsable de una forma del relieve.
+5. **Valorar** la fragilidad del paisaje y los usos de rocas y minerales.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 2: ¿qué energía construye el relieve?
+2. De 1º ESO: ¿qué le pasa al agua cuando se congela, se contrae o se expande?
+3. De 1º ESO: ¿qué roca reacciona con los ácidos y burbujea?
+4. Del tema 2: ¿qué diferencia hay entre energía interna y externa?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La **interna**.
+2. Se **expande**. Ese detalle rompe montañas, como verás en el apartado 2.
+3. La **caliza**, porque contiene calcita.
+4. La interna viene del calor del planeta y construye; la externa viene del Sol y
+   destruye.
+
+Las respuestas 2 y 3 son las dos claves del apartado 2. No sigas sin tenerlas.
+:::
+
+## Un río que se llevó una cordillera
+
+Los Apalaches, en el este de Estados Unidos, fueron hace unos 300 millones de
+años una cordillera comparable al Himalaya actual: picos de miles de metros,
+formados cuando chocaron dos continentes.
+
+Hoy su cumbre más alta no llega a los 2 100 metros. Son colinas redondeadas y
+boscosas.
+
+Nadie las derribó. Se las llevó la lluvia, grano a grano, durante 300 millones
+de años.
+
+**¿Cómo puede el agua deshacer una cordillera?** Y una pregunta más incómoda:
+si esto lleva pasando desde siempre, **¿por qué queda algún relieve en pie?**
+
+## 1. El motor: el Sol y la gravedad
+
+Los procesos geológicos externos son los que ocurren **en la superficie**, y su
+energía tiene dos fuentes:
+
+- El **Sol**, que calienta de forma desigual la Tierra, mueve el aire y el agua y
+  hace funcionar el ciclo del agua entero.
+- La **gravedad**, que hace que todo lo que se suelta caiga ladera abajo.
+
+Los dos juntos explican el viento, la lluvia, los ríos, los glaciares y las olas:
+todos los **agentes geológicos externos**.
+
+Y todos hacen lo mismo: **desgastar el relieve y repartirlo**. La energía interna
+levanta; la externa allana.
+
+::: {.callout-note title="Vocabulario"}
+- **Agente geológico externo**: elemento capaz de modificar el relieve desde la superficie (agua, hielo, viento, mar, seres vivos).
+- **Meteorización**: alteración de las rocas **en su sitio**, sin transporte.
+- **Erosión**: arranque y retirada de los fragmentos alterados.
+- **Modelado**: el conjunto de formas del relieve que produce un agente.
+:::
+
+### Ejercicios
+
+1. ● ¿Cuáles son las dos fuentes de energía de los procesos externos?
+2. ●● ¿Por qué el ciclo del agua depende del Sol?
+3. ●● Explica en una frase qué hace la energía interna y qué hace la externa.
+4. ●●● Si la energía externa lleva actuando 4 600 millones de años, ¿por qué la Tierra no es completamente plana?
+
+## 2. Primero se altera: la meteorización
+
+Antes de que un agente pueda llevarse una roca, algo tiene que romperla. Eso es
+la **meteorización**, y ocurre **sin que la roca se mueva del sitio**.
+
+### 2.1 Meteorización física
+
+Rompe la roca en fragmentos **sin cambiar su composición**.
+
+| Proceso | Cómo funciona | Dónde |
+|---|---|---|
+| **Gelifracción** | El agua se mete en una grieta, se congela, **se expande** y hace palanca | Alta montaña, climas fríos |
+| **Termoclastia** | Cambios bruscos de temperatura dilatan y contraen la roca hasta agrietarla | Desiertos |
+| **Haloclastia** | Las sales cristalizan en los poros y los revientan | Costas, zonas áridas |
+| **Descompresión** | Al quitarse el peso de encima, la roca se expande y se agrieta | Macizos graníticos |
+
+La **gelifracción** es la más eficaz en nuestras montañas, y funciona gracias a
+la rareza del agua que viste en 1º: al congelarse aumenta de volumen. Ese
+aumento, repetido cada noche de invierno, parte bloques enormes. Los canchales
+que ves al pie de los picos son su resultado.
+
+### 2.2 Meteorización química
+
+Aquí **sí cambia la composición** de la roca.
+
+| Proceso | Qué ocurre | Ejemplo |
+|---|---|---|
+| **Disolución** | El agua con CO₂ disuelve la caliza | Cuevas y simas |
+| **Oxidación** | El oxígeno reacciona con minerales de hierro | Rocas rojizas |
+| **Hidratación** | Los minerales incorporan agua y se hinchan | Arcillas que se expanden |
+
+La **disolución** de la caliza merece atención porque produce paisajes enteros.
+El agua de lluvia disuelve algo de CO₂ del aire y se vuelve ligeramente ácida.
+Esa agua apenas ácida disuelve la caliza —lo mismo que la gota de ácido del
+laboratorio de 1º, pero a cámara lenta— y acaba excavando galerías.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar «meteorización» y «erosión» como sinónimos.
+
+- **Meteorización**: la roca se altera **donde está**. Nada se mueve.
+- **Erosión**: los fragmentos ya alterados **se arrancan y se van**.
+
+Primero una, después la otra. Una roca meteorizada pero no erosionada sigue en su
+sitio, hecha polvo pero quieta.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre meteorización física y química?
+2. ● ¿Qué proceso rompe las rocas por congelación del agua?
+3. ●● ¿Por qué la termoclastia es típica de los desiertos?
+4. ●● Explica cómo el agua de lluvia acaba disolviendo una montaña de caliza.
+5. ●●● Una roca de granito y otra de caliza llevan siglos a la intemperie en el mismo sitio. ¿Cuál esperarías que esté más alterada químicamente? ¿Por qué?
+
+## 3. Después se mueve: erosión, transporte y sedimentación
+
+Los agentes externos actúan siempre en la misma secuencia:
+
+$$\text{erosión} \rightarrow \text{transporte} \rightarrow \text{sedimentación}$$
+
+1. **Erosión**: se arrancan los materiales alterados.
+2. **Transporte**: se llevan a otro sitio. Cuanta más energía tiene el agente,
+   mayores son los fragmentos que puede mover.
+3. **Sedimentación**: cuando el agente pierde energía, suelta la carga. Y la
+   suelta **por orden**: primero lo más grande y pesado, al final lo más fino.
+
+Ese último punto explica muchas cosas: por qué en la cabecera de un río hay
+cantos rodados y en la desembocadura barro, o por qué al fondo de un vaso de agua
+turbia primero se posa la arena y luego el limo.
+
+### 3.1 Cada agente deja su firma
+
+Y aquí está lo útil del tema: **mirando una forma del relieve se puede saber qué
+la hizo**.
+
+| Agente | Erosiona así | Deja estas formas |
+|---|---|---|
+| **Ríos** | Excavan hacia abajo en el curso alto | Valle en **V**, meandros, terrazas, **delta** |
+| **Glaciares** | Arrancan y arrastran bloques enormes | Valle en **U**, circos, **morrenas** |
+| **Viento** | Pule y arranca partículas finas | **Dunas**, rocas en forma de seta |
+| **Mar** | Golpea la costa con las olas | **Acantilados**, playas, flechas y tómbolos |
+| **Aguas subterráneas** | Disuelven la caliza | **Karst**: dolinas, simas, cuevas, estalactitas |
+| **Seres vivos** | Raíces, madrigueras, y sobre todo el ser humano | Suelos, terrazas de cultivo, canteras |
+
+La pareja más característica es la de los valles:
+
+- Un **valle en V** lo excava un río: el agua corta hacia abajo, en una línea
+  estrecha.
+- Un **valle en U** lo excava un glaciar: la lengua de hielo ocupa todo el fondo
+  y lo desgasta a lo ancho.
+
+Por eso, si ves un valle de fondo plano y paredes rectas en una montaña donde hoy
+no hay hielo, sabes que **antes lo hubo**.
+
+### Ejemplo resuelto
+
+*En una montaña encuentras un valle de fondo ancho y plano, con paredes casi
+verticales, y al fondo un montón desordenado de bloques de todos los tamaños
+mezclados con barro. ¿Qué lo formó?*
+
+Dos pistas y las dos apuntan al mismo agente:
+
+- **Valle en U**: es la firma de un glaciar; un río habría dejado una V.
+- **Bloques de todos los tamaños mezclados sin orden**: es una **morrena**. Un
+  río habría clasificado los materiales por tamaño; el hielo no clasifica nada,
+  lo arrastra todo junto y lo suelta de golpe al fundirse.
+
+Fue un **glaciar**, aunque hoy no quede hielo.
+
+### Ejercicios
+
+1. ● Ordena: sedimentación, transporte, erosión.
+2. ● ¿Qué forma de valle deja un río? ¿Y un glaciar?
+3. ●● ¿Por qué en la desembocadura de un río hay barro y no cantos rodados?
+4. ●● ¿Qué es una morrena y por qué sus materiales están sin clasificar?
+5. ●●● Encuentras arena muy fina y redondeada, con los granos pulidos. ¿Qué agente la ha transportado? Justifícalo.
+
+### Ejemplo a medias
+
+*Un canto rodado de un río es redondeado y liso; uno de una ladera es anguloso.
+Explica la diferencia.*
+
+Ordena los tres procesos que ha sufrido cada uno:
+
+- El de la ladera solo ha sufrido `________________` y ha caído por gravedad.
+- El del río ha sufrido además `________________`, y durante ese viaje ha ido
+  chocando y rozando.
+
+Por tanto, **cuanto más redondeado está un canto, más `______` ha viajado**. Y
+esa idea permite deducir algo de un río mirando solo sus piedras: ¿dónde
+esperarías los cantos más angulosos, cerca del nacimiento o de la desembocadura?
+
+## 4. El modelado kárstico
+
+Merece un apartado porque en España hay mucho y porque enlaza directamente con
+lo que aprendiste sobre la caliza.
+
+El agua ligeramente ácida se infiltra por las grietas de la caliza y la va
+disolviendo:
+
+| Forma | Qué es |
+|---|---|
+| **Lapiaz** | Surcos y crestas en la superficie de la roca |
+| **Dolina** | Depresión cerrada, en forma de embudo |
+| **Sima** | Pozo vertical que comunica con el interior |
+| **Cueva** | Galería excavada por el agua subterránea |
+| **Estalactita** | Formación que crece desde el techo hacia abajo |
+| **Estalagmita** | Formación que crece desde el suelo hacia arriba |
+
+Las estalactitas y estalagmitas son el proceso al revés: el agua cargada de
+carbonato gotea, pierde CO₂, y el carbonato **vuelve a precipitar**. Crecen del
+orden de un centímetro por siglo.
+
+::: {.callout-tip title="Recuerda"}
+Truco para no confundirlas: la estala**c**tita cuelga del **c**ielo (techo); la
+estala**g**mita crece desde el suelo, como si **g**erminara.
+:::
+
+### Ejercicios
+
+1. ● ¿Sobre qué roca se desarrolla el modelado kárstico?
+2. ● ¿Cuál crece desde el techo: la estalactita o la estalagmita?
+3. ●● Explica por qué el agua de lluvia es capaz de disolver la caliza.
+4. ●●● Una estalactita mide 60 cm. Estima cuánto tiempo lleva formándose y di qué implica eso para su conservación.
+
+## 5. El paisaje: frágil y aprovechado
+
+### 5.1 Lo que tardó y lo que dura
+
+Junta los números que han ido saliendo:
+
+| Formación | Tiempo en formarse |
+|---|---|
+| Un centímetro de suelo | Siglos |
+| Un centímetro de estalactita | Un siglo |
+| Un sistema de cuevas | Cientos de miles de años |
+| Un acantilado | Milenios |
+
+Y ahora compáralo con lo que tarda en destruirse: una cantera abierta en una
+ladera, un incendio que deja el suelo desnudo, una carretera que corta una duna,
+unas firmas grabadas en una estalagmita.
+
+Eso es lo que significa que el paisaje sea **patrimonio natural frágil**: no es
+renovable en escala humana. Lo que se rompe no vuelve.
+
+### 5.2 Riesgos de los procesos externos
+
+No todo el riesgo geológico es volcánico o sísmico. Los procesos externos también
+matan, y en España bastante más:
+
+| Riesgo | Cuándo ocurre | Cómo se agrava por acción humana |
+|---|---|---|
+| **Inundaciones** | Lluvias intensas, riadas | Construir en cauces y llanuras de inundación; sellar suelo con asfalto |
+| **Deslizamientos** | Laderas empapadas o descalzadas | Cortar el pie de una ladera para una carretera; deforestar |
+| **Desprendimientos** | Bloques sueltos por gelifracción | Taludes mal asegurados |
+| **Retroceso costero** | Erosión marina | Urbanizar hasta la orilla; retirar dunas |
+
+Fíjate en la columna de la derecha: **el fenómeno es natural, el desastre casi
+nunca lo es**. Es la misma idea del riesgo del tema 2, aplicada aquí.
+
+### 5.3 Para qué usamos las rocas
+
+El bloque del currículo incluye expresamente el uso de rocas y minerales, y en
+3º conviene mirar la cadena entera:
+
+| Materia prima | Se convierte en |
+|---|---|
+| Caliza | Cemento, hormigón, cal |
+| Arcilla | Ladrillos, tejas, cerámica |
+| Yeso | Escayola, tabiques |
+| Arena (cuarzo) | Vidrio, chips, hormigón |
+| Granito, mármol | Encimeras, fachadas, suelos |
+| Bauxita | Aluminio |
+| Coltán, litio | Móviles, baterías |
+
+La última fila es la que conviene mirar despacio. Los minerales de los aparatos
+electrónicos se extraen en unos pocos países, a menudo con impactos ambientales y
+sociales graves, y el aparato se usa dos o tres años. Reparar y reciclar
+electrónica no es un gesto simbólico: es minería que no se abre.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 3: la arena de las playas la traen sobre todo los ríos. Si se
+construyen presas que retienen los sedimentos, ¿qué le pasará a las playas de la
+desembocadura con el paso de los años?
+:::
+
+### Ejercicios
+
+1. ● Nombra dos riesgos geológicos externos.
+2. ● ¿Qué roca es la materia prima del cemento?
+3. ●● Explica por qué construir en una llanura de inundación aumenta el riesgo.
+4. ●● ¿Por qué se dice que el paisaje es un patrimonio no renovable?
+5. ●●● Elige un objeto de tu mochila, averigua de qué minerales está hecho y de dónde salen. Cita la fuente.
+
+## Resumen visual
+
+**Las dos energías, otra vez**
+
+| Interna (tema 2) | Externa (este tema) |
+|---|---|
+| Calor del planeta | **Sol y gravedad** |
+| Construye relieve | **Lo desgasta y lo reparte** |
+
+**La secuencia**
+
+$$\text{meteorización} \rightarrow \text{erosión} \rightarrow
+\text{transporte} \rightarrow \text{sedimentación}$$
+
+La meteorización no mueve nada; la erosión sí.
+
+**La firma de cada agente**
+
+| Agente | Su forma característica |
+|---|---|
+| Río | Valle en **V**, meandros, delta |
+| Glaciar | Valle en **U**, circos, morrenas |
+| Viento | Dunas, rocas en seta |
+| Mar | Acantilados, playas, flechas |
+| Agua subterránea | Karst: dolinas, simas, cuevas |
+
+**El riesgo externo**
+
+El fenómeno es natural; el desastre suele ser de diseño. Construir en el cauce,
+descalzar una ladera o quitar una duna multiplica el daño.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Los procesos externos los mueven el Sol y la gravedad, y desgastan lo que la energía interna levanta.
+2. La meteorización altera la roca en su sitio; la erosión se lleva los fragmentos.
+3. El agua se expande al congelarse, y esa rareza rompe montañas por gelifracción.
+4. Cada agente deja una firma: valle en V es río, valle en U es glaciar.
+5. El paisaje tarda milenios en formarse y una tarde en destruirse: no es renovable.
+:::
+
+## Autoevaluación
+
+1. Explica cuáles son las fuentes de energía de los procesos externos y qué hace cada una.
+2. Define meteorización y erosión, y explica en qué se diferencian.
+3. **Verdadero o falso, justificando:** «La meteorización transporta los fragmentos de roca».
+4. Explica el proceso de gelifracción y por qué depende de una rareza del agua.
+5. Nombra dos procesos de meteorización química con un ejemplo de cada uno.
+6. Ordena las fases de la acción de un agente geológico externo.
+7. **Encuentra el error.** Un alumno escribe: «El valle es en U, así que lo excavó un río muy caudaloso». ¿Dónde falla?
+8. Explica por qué en la desembocadura de un río se depositan los materiales más finos.
+9. **Empareja** cada forma con su agente: duna · morrena · acantilado · dolina.
+10. Explica por qué se dice que en un desastre por inundación el fenómeno es natural pero el desastre no.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. El **Sol**, que calienta la Tierra de forma desigual y mueve el aire y el agua, y la **gravedad**, que hace caer ladera abajo todo lo que se suelta. Entre los dos hacen funcionar el viento, la lluvia, los ríos, los glaciares y las olas.
+
+2. La **meteorización** es la alteración de la roca **en el mismo sitio**, sin transporte. La **erosión** es el arranque y la retirada de esos fragmentos ya alterados. Primero ocurre una y después la otra.
+
+3. **Falso.** La meteorización solo altera la roca donde está; no mueve nada. Quien arranca y retira los fragmentos es la **erosión**.
+
+4. El agua entra en una grieta, se congela y **aumenta de volumen** en lugar de contraerse, como hacen casi todas las sustancias. Ese aumento hace de cuña y ensancha la grieta. Repetido cada ciclo de hielo y deshielo, acaba partiendo bloques enormes.
+
+5. Dos cualesquiera: **disolución** —el agua ligeramente ácida disuelve la caliza y forma cuevas—; **oxidación** —el oxígeno reacciona con los minerales de hierro y da tonos rojizos—; **hidratación** —los minerales incorporan agua y se hinchan, como las arcillas—.
+
+6. Erosión → transporte → sedimentación. (Antes de todo ello, la meteorización.)
+
+7. Un valle en **U** es la firma de un **glaciar**, no de un río. Un río excava en línea estrecha y deja un valle en **V**, por caudaloso que sea; el hielo ocupa todo el fondo y lo desgasta a lo ancho.
+
+8. Porque el agente sedimenta **por orden**, según va perdiendo energía: primero suelta lo más grande y pesado y al final lo más fino. En la desembocadura el río ha perdido casi toda su energía, así que solo le queda por soltar el material más fino.
+
+9. Duna → **viento**. Morrena → **glaciar**. Acantilado → **mar**. Dolina → **aguas subterráneas** (modelado kárstico).
+
+10. Porque la lluvia intensa y la crecida del río son fenómenos naturales que han ocurrido siempre. Lo que convierte eso en catástrofe son decisiones humanas: construir viviendas en la llanura de inundación, ocupar el cauce, y sellar el suelo con asfalto de modo que el agua no se infiltre y corra más deprisa.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Identificar los motores externos | | | |
+| Distinguir meteorización física y química | | | |
+| Ordenar erosión, transporte y sedimentación | | | |
+| Deducir el agente por la forma del relieve | | | |
+| Valorar la fragilidad del paisaje | | | |
+:::
+
+## Para ampliar
+
+- **Instituto Geológico y Minero de España (IGME-CSIC)** — Mapas geológicos y guías de puntos de interés geológico de toda España, muchos descargables. Sirve para identificar qué modelado hay cerca de donde vives. <https://www.igme.es/>
+- **Geoparques mundiales de la UNESCO en España** — Territorios reconocidos por su patrimonio geológico, con material divulgativo sobre cómo se formó cada paisaje. <https://www.igme.es/patrimonio/Geoparques.htm>

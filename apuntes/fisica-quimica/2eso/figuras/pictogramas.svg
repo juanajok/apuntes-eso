@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Los seis pictogramas de peligro más frecuentes en el laboratorio</title>
+  <desc id="desc">Seis rombos rojos sobre fondo blanco, cada uno con un símbolo negro dentro. Una llama significa inflamable, como el alcohol o la acetona. Una calavera sobre dos tibias significa tóxico, como el metanol. Dos chorros que corroen una superficie significan corrosivo, como el ácido clorhídrico. Un signo de admiración significa nocivo o irritante, como la lejía diluida. Una llama sobre un círculo significa comburente, es decir, que aviva el fuego aunque no arda: así se etiqueta el agua oxigenada concentrada. Un árbol seco junto a un pez muerto significa peligroso para el medio ambiente, como muchos disolventes.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="26" class="tt" text-anchor="middle">Los pictogramas que verás en un frasco</text>
+  <rect x="78.0" y="74.0" width="44" height="44" transform="rotate(45 100 96)" fill="#ffffff" stroke="#c0563a" stroke-width="4"/>
+  <path d="M 100 110 q -13 -10 -5 -20 q 2 6 6 7 q -4 -11 4 -17 q 0 9 8 13 q 6 5 -1 17 z" fill="#1f2933"/>
+  <text x="100" y="140" class="et" text-anchor="middle">Inflamable</text>
+  <text x="100" y="156" class="pq" text-anchor="middle">alcohol, acetona</text>
+  <rect x="318.0" y="74.0" width="44" height="44" transform="rotate(45 340 96)" fill="#ffffff" stroke="#c0563a" stroke-width="4"/>
+  <circle cx="340" cy="92" r="10" fill="#1f2933"/>
+  <circle cx="336" cy="90" r="2.6" fill="#fff"/>
+  <circle cx="344" cy="90" r="2.6" fill="#fff"/>
+  <rect x="336" y="101" width="8" height="5" rx="1.5" fill="#1f2933"/>
+  <path d="M 329 109 L 351 101 M 351 109 L 329 101" stroke="#1f2933" stroke-width="2.6"/>
+  <text x="340" y="140" class="et" text-anchor="middle">Tóxico</text>
+  <text x="340" y="156" class="pq" text-anchor="middle">metanol</text>
+  <rect x="558.0" y="74.0" width="44" height="44" transform="rotate(45 580 96)" fill="#ffffff" stroke="#c0563a" stroke-width="4"/>
+  <path d="M 566 82 l 8 -4 l 7 14 z" fill="#1f2933"/>
+  <path d="M 576 94 l 2 8 M 579 104 l 1 4" stroke="#1f2933" stroke-width="2"/>
+  <path d="M 564 110 h 32 l -4 4 h -24 z" fill="#1f2933"/>
+  <path d="M 582 82 l 8 -4 l 7 14 z" fill="#1f2933"/>
+  <path d="M 592 94 l 2 8" stroke="#1f2933" stroke-width="2"/>
+  <text x="580" y="140" class="et" text-anchor="middle">Corrosivo</text>
+  <text x="580" y="156" class="pq" text-anchor="middle">ácido clorhídrico</text>
+  <rect x="78.0" y="202.0" width="44" height="44" transform="rotate(45 100 224)" fill="#ffffff" stroke="#c0563a" stroke-width="4"/>
+  <rect x="97" y="208" width="6" height="20" rx="2" fill="#1f2933"/>
+  <circle cx="100" cy="235" r="3.6" fill="#1f2933"/>
+  <text x="100" y="268" class="et" text-anchor="middle">Nocivo</text>
+  <text x="100" y="284" class="pq" text-anchor="middle">lejía diluida</text>
+  <rect x="318.0" y="202.0" width="44" height="44" transform="rotate(45 340 224)" fill="#ffffff" stroke="#c0563a" stroke-width="4"/>
+  <circle cx="340" cy="230" r="11" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <path d="M 340 218 q -11 -8 -4 -16 q 1 5 5 6 q -3 -9 3 -13 q 0 7 7 10 q 5 4 -1 13 z" fill="#1f2933"/>
+  <text x="340" y="268" class="et" text-anchor="middle">Comburente</text>
+  <text x="340" y="284" class="pq" text-anchor="middle">agua oxigenada</text>
+  <rect x="558.0" y="202.0" width="44" height="44" transform="rotate(45 580 224)" fill="#ffffff" stroke="#c0563a" stroke-width="4"/>
+  <path d="M 566 232 h 28" stroke="#1f2933" stroke-width="2.4"/>
+  <path d="M 570 232 v -14 M 570 222 l -5 -5 M 570 218 l 5 -5" stroke="#1f2933" stroke-width="2.2" fill="none"/>
+  <path d="M 582 226 q 7 -6 14 0 q -7 6 -14 0 z" fill="#1f2933"/>
+  <path d="M 596 222 l 4 -3 v 10 l -4 -3 z" fill="#1f2933"/>
+  <text x="580" y="268" class="et" text-anchor="middle">Medio ambiente</text>
+  <text x="580" y="284" class="pq" text-anchor="middle">muchos disolventes</text>
+</svg>

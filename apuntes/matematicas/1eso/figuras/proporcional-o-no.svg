@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las dos son rectas, pero solo una es proporcionalidad directa</title>
+  <desc id="desc">Dos gráficas con los mismos ejes. La de la izquierda representa y igual a dos x: una recta que arranca exactamente en el origen, marcado con un punto grueso. Al duplicar el valor de x, el de y también se duplica, así que es una proporcionalidad directa. La de la derecha representa y igual a dos x más tres: tiene la misma inclinación, pero arranca tres unidades por encima del origen, y una línea de puntos señala ese hueco. Cuando x vale cero, y ya vale tres. Al pasar x de uno a dos, y pasa de cinco a siete, que no es el doble. Por eso no es proporcionalidad directa aunque también sea una recta.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="ejeprop" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="240" y="34" class="tt" text-anchor="middle">y = 2x</text>
+  <line x1="90" y1="258" x2="90" y2="56" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeprop)"/>
+  <line x1="82" y1="250" x2="304" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeprop)"/>
+  <text x="82" y="48" class="et" text-anchor="end">y</text>
+  <text x="302" y="238" class="et" text-anchor="end">x</text>
+  <line x1="90" y1="250" x2="180" y2="70" stroke="#3d7ea6" stroke-width="3"/>
+  <circle cx="90" cy="250" r="6" fill="#3d7ea6"/>
+  <text x="104" y="272" class="pq" text-anchor="start" fill="#3d7ea6">pasa por el origen</text>
+  <text x="190" y="300" class="et" text-anchor="middle">SÍ es proporcional</text>
+  <text x="190" y="320" class="pq" text-anchor="middle">el doble de x da el doble de y</text>
+  <text x="580" y="34" class="tt" text-anchor="middle">y = 2x + 3</text>
+  <line x1="430" y1="258" x2="430" y2="56" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeprop)"/>
+  <line x1="422" y1="250" x2="644" y2="250" stroke="#1f2933" stroke-width="1.6" marker-end="url(#ejeprop)"/>
+  <text x="422" y="48" class="et" text-anchor="end">y</text>
+  <text x="642" y="238" class="et" text-anchor="end">x</text>
+  <line x1="430" y1="148" x2="476" y2="56" stroke="#c0563a" stroke-width="3"/>
+  <circle cx="430" cy="148" r="6" fill="#c0563a"/>
+  <line x1="430" y1="250" x2="430" y2="148" stroke="#7b8794" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="444" y="152" class="pq" text-anchor="start" fill="#c0563a">en x = 0 ya vale 3</text>
+  <text x="530" y="300" class="et" text-anchor="middle">NO es proporcional</text>
+  <text x="530" y="320" class="pq" text-anchor="middle">de x = 1 a x = 2, y pasa de 5 a 7</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Circuito en serie con cuatro resistencias iguales</title>
+  <desc id="desc">Un circuito rectangular cerrado con una pila de cuarenta y ocho voltios y cuatro resistencias de seis ohmios cada una, dibujadas como rectángulos, todas colocadas una tras otra en el tramo superior del circuito, formando un único camino.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="360" y="28" class="tt" text-anchor="middle">Cuatro resistencias en serie</text>
+  <path d="M 90 150 H 630 V 210 H 90 Z" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <rect x="87" y="173" width="6" height="14" fill="#ffffff"/>
+  <line x1="75" y1="174" x2="105" y2="174" stroke="#1f2933" stroke-width="2.8"/>
+  <line x1="82" y1="186" x2="98" y2="186" stroke="#1f2933" stroke-width="2.8"/>
+  <text x="60" y="174" class="et" text-anchor="middle">+</text>
+  <text x="60" y="194" class="et" text-anchor="middle">−</text>
+  <rect x="170" y="139" width="40" height="22" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="190" y="130" class="et" text-anchor="middle">6 Ω</text>
+  <rect x="300" y="139" width="40" height="22" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="320" y="130" class="et" text-anchor="middle">6 Ω</text>
+  <rect x="430" y="139" width="40" height="22" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="450" y="130" class="et" text-anchor="middle">6 Ω</text>
+  <rect x="560" y="139" width="40" height="22" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <text x="580" y="130" class="et" text-anchor="middle">6 Ω</text>
+  <text x="360" y="236" class="et" text-anchor="middle">pila: 48 V</text>
+  <text x="60" y="250" class="pq" text-anchor="start">Las cuatro resistencias son iguales y están una detrás de otra: un único camino cerrado.</text>
+</svg>

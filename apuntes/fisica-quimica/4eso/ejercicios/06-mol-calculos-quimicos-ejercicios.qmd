@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — El mol y los cálculos químicos"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/4eso/06-mol-calculos-quimicos.qmd"
+solucionario: "apuntes/fisica-quimica/4eso/ejercicios/06-mol-calculos-quimicos-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 4º ESO. Texto completo y procedencia en curriculo/fisica-quimica-4eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de la nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`06-mol-calculos-quimicos-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+Masas atómicas para todo el cuaderno:
+
+| Elemento | Masa (u) | Elemento | Masa (u) | Elemento | Masa (u) |
+|---|---|---|---|---|---|
+| Ca | 40 | Mg | 24 | Ag | 108 |
+| K | 39 | Al | 27 | P | 31 |
+| Na | 23 | S | 32 | Fe | 56 |
+| O | 16 | Cl | 35,5 | H | 1 |
+| N | 14 | C | 12 | | |
+
+## 1. Masa atómica y masa molecular: repaso y un paso más
+
+1. ● Calcula la masa molecular del amoniaco, $\text{NH}_3$.
+2. ● Calcula la masa molecular del carbonato de calcio, $\text{CaCO}_3$.
+3. ●● Calcula la masa molecular del óxido de aluminio, $\text{Al}_2\text{O}_3$.
+4. ●● Calcula la masa molecular del sulfato de amonio, $(\text{NH}_4)_2\text{SO}_4$.
+5. ●●● Calcula la masa molecular del fosfato de calcio, $\text{Ca}_3(\text{PO}_4)_2$. Después, cuenta el número total de átomos de oxígeno presentes en una sola fórmula unitaria de este compuesto.
+
+## 2. El mol y la constante de Avogadro
+
+6. ● ¿Cuál es la masa molar del amoniaco calculada en el ejercicio 1? ¿Y la del carbonato de calcio del ejercicio 2?
+7. ● ¿Cuántas partículas hay en 4 moles de cualquier sustancia?
+8. ●● Un mol de aluminio y un mol de dióxido de carbono contienen exactamente el mismo número de partículas, pero pesan cantidades muy distintas. Razona a qué se debe esa diferencia.
+9. ●● ¿Cuál es la diferencia esencial entre hablar de "una molécula" de una sustancia y hablar de "un mol" de esa misma sustancia?
+10. ●●● Un compañero afirma: "Si dos sustancias distintas tienen la misma masa en gramos, tienen que contener el mismo número de moles". ¿Es correcto? Justifica tu respuesta con un ejemplo.
+
+## 3. Conversiones entre masa, mol y número de partículas
+
+11. ● ¿Cuántos moles hay en 128 g de oxígeno molecular, $\text{O}_2$ (masa molar 32 g/mol)?
+12. ● ¿Cuántos gramos pesan 3 moles de amoniaco, $\text{NH}_3$ (masa molar 17 g/mol)?
+13. ●● ¿Cuántas moléculas hay en 33 g de dióxido de carbono, $\text{CO}_2$ (masa molar 44 g/mol)?
+14. ●● ¿Cuántos átomos de calcio hay en una muestra de 60 g de calcio puro?
+15. ●●● Un comprimido contiene 1,06 g de carbonato de sodio, $\text{Na}_2\text{CO}_3$ (masa molar 106 g/mol). ¿Cuántas fórmulas unitarias de esa sustancia hay en el comprimido?
+
+## 4. La concentración molar de una disolución
+
+16. ● Calcula la concentración molar de una disolución con 3 moles de soluto en 2 L de disolución.
+17. ● ¿Cuántos moles de soluto hay en 5 L de una disolución 0,3 mol/L?
+18. ●● Se disuelven 11,2 g de hidróxido de potasio, KOH (masa molar 56 g/mol), hasta completar 400 ml de disolución. Calcula su concentración molar.
+19. ●● Quieres preparar 2 L de una disolución de sacarosa (masa molar 342 g/mol) con una concentración de 0,05 mol/L. Calcula la masa de sacarosa que debes pesar.
+20. ●●● Tienes 400 ml de una disolución 0,25 mol/L de nitrato de plata, $\text{AgNO}_3$ (masa molar 170 g/mol). Determina la masa de soluto disuelta y el número de fórmulas unitarias de $\text{AgNO}_3$ presentes en esa disolución.
+
+## 5. Cálculos combinados: de la etiqueta a las partículas
+
+21. ●● Una bebida para deportistas indica una concentración de potasio de 0,01 mol/L. Si una botella contiene 0,75 L, ¿cuántos gramos de potasio contiene y cuántos iones potasio hay disueltos?
+22. ●● En una ración de 300 g de una salsa comercial hay disueltos 2,98 g de cloruro de potasio, KCl, un sustituto habitual de la sal común cuya masa molar es 74,5 g/mol. Averigua cuántos moles de esa sal contiene y a cuántos iones potasio equivalen.
+23. ●●● Se preparan 250 ml de una disolución de cloruro de magnesio, $\text{MgCl}_2$ (masa molar 95 g/mol), disolviendo 5,7 g de sal. Halla su concentración molar y, teniendo en cuenta que cada fórmula unitaria libera dos iones cloruro al disolverse, determina cuántos iones $\text{Cl}^-$ quedan disueltos en total.
+24. ●●● Un suplemento de calcio contiene 600 mg de carbonato de calcio, $\text{CaCO}_3$ (masa molar 100 g/mol), por comprimido. ¿Cuántos moles de calcio puro aporta cada comprimido, y cuántos átomos de calcio son?
+
+## Reto final
+
+25. ●●● Une lo aprendido en los apartados 1 y 3: calcula la masa molecular del fosfato de sodio, $\text{Na}_3\text{PO}_4$, y a continuación calcula cuántos moles y cuántos gramos de oxígeno puro (como elemento) están contenidos en una muestra que pesa exactamente esa misma cantidad de gramos que la masa molecular calculada.
+26. ●●● Une lo aprendido en los apartados 4 y 5: se preparan 300 ml de una disolución de nitrato de amonio, $\text{NH}_4\text{NO}_3$ (masa molar 80 g/mol), disolviendo 12 g de sal. Calcula su concentración molar y, a continuación, cuántos iones nitrato ($\text{NO}_3^-$) hay disueltos, sabiendo que cada fórmula unitaria libera un ion amonio y un ion nitrato.

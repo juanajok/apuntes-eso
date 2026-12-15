@@ -1,0 +1,78 @@
+---
+title: "Solucionario — La atmósfera"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/1eso/ejercicios/04-atmosfera-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. De qué está hecho el aire
+
+1. Los dos gases mayoritarios son el **nitrógeno**, con un 78 % aproximadamente, y el **oxígeno**, con un 21 % aproximadamente. Entre los dos suman casi todo el aire.
+
+2. **Falso.** El gas más abundante es el nitrógeno (78 %), no el oxígeno (21 %). Aunque el oxígeno sea el que usamos para respirar, no es el mayoritario en la mezcla.
+
+3. Porque respirar oxígeno puro durante un tiempo prolongado resulta perjudicial para el organismo: el cuerpo humano está adaptado a funcionar con la mezcla habitual del aire, en la que el oxígeno es solo una quinta parte. Por eso las bombonas de buceo llevan aire comprimido con una proporción de gases parecida a la atmosférica, y el oxígeno puro se reserva para usos médicos muy controlados.
+
+4. El 78 % de 200 personas son $200 \cdot 0{,}78 = 156$ personas que prefieren ir andando, y el 21 % son $200 \cdot 0{,}21 = 42$ personas que prefieren el coche. Esos mismos dos porcentajes, 78 % y 21 %, son los que corresponden en el aire al **nitrógeno** y al **oxígeno** respectivamente: es una coincidencia numérica entre dos situaciones completamente distintas, no una relación real entre el tráfico y la atmósfera.
+
+5. El vapor de agua procede sobre todo de la evaporación de mares, ríos y lagos, y esa evaporación depende directamente de la temperatura y de si hay agua líquida cerca. Por eso cambia mucho: un día de calor junto al mar tendrá mucho vapor en el aire, y un día frío en el interior, muy poco. El nitrógeno y el oxígeno, en cambio, no dependen de condiciones tan variables de un lugar y un momento a otro, así que su proporción apenas cambia.
+
+## Soluciones — 2. Las capas de la atmósfera
+
+6. Vuelan en la **estratosfera**, la capa donde también se encuentra la capa de ozono.
+
+7. De la superficie hacia arriba: **troposfera, estratosfera, mesosfera, termosfera y exosfera**.
+
+8. La temperatura baja unos 6 ºC por cada kilómetro de ascenso. Con 5 km de subida: $5 \cdot 6 = 30$ ºC de bajada. $26 - 30 = -4$ ºC. En la cumbre haría aproximadamente **−4 ºC**.
+
+9. Se encuentra en la **termosfera** (que llega hasta los 500 km). En esa capa pueden observarse fenómenos como las **auroras boreales**, y también es la zona donde orbitan satélites y estaciones espaciales.
+
+10. Ha reventado en la **estratosfera**. La tabla de capas indica que la estratosfera va desde los 12 km hasta los 50 km de altura; como 55 km está justo por encima de ese límite, en realidad se encontraría ya muy cerca del comienzo de la **mesosfera** (que empieza a los 50 km), así que lo correcto es situarlo en el límite entre estratosfera y mesosfera, del lado de la mesosfera.
+
+## Soluciones — 3. Para qué sirve la atmósfera
+
+11. Por ejemplo: proporciona los gases necesarios para la vida (oxígeno para respirar, CO₂ para la fotosíntesis) y filtra la radiación ultravioleta peligrosa del Sol. (También seria válido: regula la temperatura o nos protege de los meteoritos.)
+
+12. La capa de ozono absorbe principalmente la **radiación ultravioleta**.
+
+13. El tratado (el Protocolo de Montreal) prohibió los gases CFC, que eran los responsables de destruir la capa de ozono. Al dejar de emitirse esos gases, la capa ha podido ir regenerándose poco a poco, y es la prueba de que una decisión política internacional, cumplida por la mayoría de los países, puede resolver un problema ambiental global.
+
+14. La capa de ozono de la estratosfera absorbe la mayor parte de la radiación ultravioleta antes de que llegue al suelo. Sin esa protección, la radiación que recibiría esa persona en la playa sería mucho más intensa y las quemaduras y el daño a la piel serían mucho mayores de los que ya sufre.
+
+15. No es correcta. El agujero de la capa de ozono y el cambio climático son dos problemas distintos: el primero lo provocan los CFC y afecta al filtro de radiación ultravioleta; el segundo lo provocan el CO₂ y otros gases de efecto invernadero y afecta a la temperatura media del planeta. Que uno se resuelva no arregla el otro, porque tienen causas diferentes.
+
+## Soluciones — 4. El efecto invernadero
+
+16. El principal responsable del aumento actual del efecto invernadero es el **dióxido de carbono (CO₂)**.
+
+17. **Falso.** El efecto invernadero es un fenómeno natural y necesario: gracias a él la temperatura media del planeta es de unos 15 ºC en lugar de los −18 ºC que habría sin él. Lo que hay que evitar no es el efecto en sí, sino su **aumento** por encima de lo natural.
+
+18. En ambos casos, la luz del Sol atraviesa un material transparente (el cristal del invernadero o los gases de la atmósfera), calienta lo que hay dentro, y el calor generado tiene dificultades para escapar de nuevo hacia fuera. Por eso la temperatura interior sube mucho más que la exterior, tanto dentro del invernadero de cristal como bajo la atmósfera.
+
+19. El efecto invernadero **natural** es el que ha existido siempre en la atmósfera gracias a gases como el CO₂ y el vapor de agua, y es imprescindible para mantener el planeta habitable. El **aumento** del efecto invernadero es el añadido que provoca la actividad humana al quemar combustibles fósiles, que suelta más CO₂ del que el planeta puede retirar y hace que se retenga más calor del habitual, elevando la temperatura media.
+
+20. Si se cumple ese acuerdo, la cantidad de CO₂ que ambos países emiten a la atmósfera se reduciría notablemente. Como hay menos gas de efecto invernadero añadido, se retendría menos calor extra, y el ritmo al que sube la temperatura media del planeta debería frenarse, aunque no desaparecería del todo si otros países siguen emitiendo al mismo ritmo.
+
+## Soluciones — 5. La contaminación del aire
+
+21. Por ejemplo: el **dióxido de carbono (CO₂)**, que procede de quemar combustibles fósiles, y los **óxidos de nitrógeno (NOₓ)**, que proceden sobre todo de los motores diésel. (También serían válidas otras combinaciones de la tabla del apartado.)
+
+22. Los **óxidos de nitrógeno y de azufre** son los principales responsables de la lluvia ácida, porque reaccionan con el agua de las nubes y forman ácidos.
+
+23. El ozono es el mismo gas tanto en la estratosfera como cerca del suelo, pero su efecto depende de dónde esté. En la estratosfera filtra la radiación ultravioleta y nos protege; a ras de suelo, donde se respira directamente, es un gas irritante que daña los ojos y las vías respiratorias, y por eso se avisa cuando su concentración sube en verano.
+
+24. Es probable que se deba a la **lluvia ácida**: el tráfico intenso emite óxidos de nitrógeno, que reaccionan con el agua de las nubes y forman ácidos que, al llover, corroen materiales como la piedra caliza, igual que ocurre con estatuas y edificios antiguos en zonas muy contaminadas.
+
+25. Limitar el tráfico privado ataca mejor el origen del problema, porque actúa directamente sobre la fuente que genera los contaminantes (los motores de los vehículos). Repartir mascarillas protege a las personas de forma puntual, pero no reduce ni un gramo la cantidad de contaminantes que se emite; por eso es una medida de protección individual, no una solución al problema de fondo.
+
+## Soluciones — Reto final
+
+26. **Troposfera** → ocurre el tiempo atmosférico. **Estratosfera** → está la capa de ozono. **Mesosfera** → se desintegran los meteoritos. **Termosfera** → están las auroras.
+
+27. Aunque el CO₂ sea una proporción diminuta del aire, es precisamente uno de los gases capaces de retener parte del calor que el suelo emite hacia el espacio. No importa tanto la cantidad de CO₂ como su capacidad de actuar sobre el calor: una variación pequeña en su proporción puede cambiar de forma notable cuánto calor queda retenido, y eso basta para alterar la temperatura media de todo el planeta.
+
+28. Por ejemplo: sin capa de ozono, la radiación ultravioleta llegaría al suelo casi sin filtrar (apartado 3), lo que provocaría un aumento muy grave de quemaduras, cáncer de piel y daños oculares en personas y animales, además de dañar el material genético de muchos seres vivos. Por otro lado, al perderse una de las funciones de la atmósfera (apartado 1 y 3: aportar gases, filtrar radiación, regular temperatura y frenar meteoritos), la vida en la superficie tal como la conocemos dejaría de ser viable a medio plazo.

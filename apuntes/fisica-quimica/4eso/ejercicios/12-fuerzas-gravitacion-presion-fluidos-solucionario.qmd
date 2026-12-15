@@ -1,0 +1,88 @@
+---
+title: "Solucionario — Fuerzas, gravitación y presión en fluidos"
+asignatura: "Física y Química"
+curso: "4º ESO"
+tema: 12
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/fisica-quimica/4eso/ejercicios/12-fuerzas-gravitacion-presion-fluidos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Las fuerzas son vectores
+
+1. Al ir toda la fuerza en horizontal, $F_x = 90$ N y $F_y = 0$ N.
+
+2. Al ir toda la fuerza en vertical, $F_x = 0$ N y $F_y = 45$ N.
+
+3. $F_x = 70 \cdot \cos(53°) = 70 \cdot 0{,}6 = 42$ N. $F_y = 70 \cdot \sin(53°) = 70 \cdot 0{,}8 = 56$ N.
+
+4. $F = \sqrt{24^2 + 32^2} = \sqrt{576 + 1\,024} = \sqrt{1\,600} = 40$ N.
+
+## Soluciones — 2. Sumar fuerzas
+
+5. El dibujo debe mostrar un vector de 25 N y otro de 60 N formando 90° entre sí, colocados uno a continuación del otro; la resultante va desde el origen del primero hasta la punta del segundo.
+
+6. Como ya están cada una en un eje distinto: $R_x = 25$ N, $R_y = 60$ N. $R = \sqrt{25^2 + 60^2} = \sqrt{625 + 3\,600} = \sqrt{4\,225} = 65$ N.
+
+7. $R = \sqrt{7^2 + 24^2} = \sqrt{49 + 576} = \sqrt{625} = 25$ N.
+
+8. Componente horizontal de la primera fuerza: $90 \cdot \cos(37°) = 90 \cdot 0{,}8 = 72$ N; como la segunda va en sentido contrario, $R_x = 72 - 20 = 52$ N. Componente vertical: $R_y = 90 \cdot \sin(37°) = 90 \cdot 0{,}6 = 54$ N. Módulo: $\sqrt{52^2 + 54^2} = \sqrt{2\,704 + 2\,916} = \sqrt{5\,620} \approx 75$ N.
+
+## Soluciones — 3. Las fuerzas del entorno cotidiano
+
+9. La **tensión**.
+
+10. El **rozamiento**.
+
+11. Al no haber más fuerzas verticales en juego, la normal iguala al peso: $N = 250$ N.
+
+12. Ahora el suelo (a través de la mesa) tiene que sostener el peso del paquete y, además, la fuerza extra que lo empuja hacia abajo: $N = 60 + 15 = 75$ N.
+
+## Soluciones — 4. La ley de la gravitación universal
+
+13. $F = G \cdot \dfrac{m_1 \cdot m_2}{r^2}$, donde $F$ es la fuerza de atracción (N), $G = 6{,}67 \times 10^{-11}$ N·m²/kg² es la constante de gravitación universal, $m_1$ y $m_2$ las masas de los dos cuerpos (kg) y $r$ la distancia entre sus centros (m).
+
+14. Al estar $r$ elevada al cuadrado en el denominador, si la distancia se reduce a un tercio, la fuerza queda multiplicada por $3^2 = 9$: la atracción se hace nueve veces mayor.
+
+15. $F = 6{,}67 \times 10^{-11} \cdot \dfrac{500 \cdot 800}{(2 \times 10^6)^2} = 6{,}67 \times 10^{-11} \cdot \dfrac{400\,000}{4 \times 10^{12}} \approx 6{,}67 \times 10^{-18}$ N. Una fuerza absolutamente inapreciable entre dos objetos de masa tan pequeña comparados con un planeta.
+
+16. Al cuadruplicarse $r$, el denominador de la fórmula queda multiplicado por $4^2 = 16$, así que el peso se reduce a la dieciseisava parte del original.
+
+## Soluciones — 5. La presión y la presión hidrostática
+
+17. $P = \dfrac{450}{3} = 150$ Pa.
+
+18. Las raquetas reparten el peso de la persona sobre una superficie de apoyo mucho más ancha; como la fuerza (el peso) no cambia pero la superficie sí aumenta mucho, la presión sobre la nieve disminuye y el pie no llega a hundirse.
+
+19. Agrupando $\rho \cdot g$ para el agua dulce en un único factor, $1\,000 \cdot 9{,}8 = 9\,800$ N/m³: $P_{\text{hid}} = 9\,800 \cdot 12 = 117\,600$ Pa.
+
+20. Despejando la profundidad de $P_{\text{hid}} = \rho \cdot g \cdot h$: $h = \dfrac{5 \times 10^6}{1\,025 \cdot 9{,}8} \approx 497{,}8$ m.
+
+## Soluciones — 6. La presión atmosférica y el principio de Pascal
+
+21. A gran altitud queda muy poca columna de aire por encima de la aeronave, así que la presión y la cantidad de oxígeno disponible por respiración caen mucho; sin cabina presurizada, el piloto necesita oxígeno adicional para compensar esa falta.
+
+22. Cuando se aplica presión en un punto cualquiera de un fluido cerrado dentro de un recipiente, esa misma presión llega sin perderse a cualquier otro punto del fluido, sea cual sea su forma.
+
+23. $\dfrac{25}{6} = \dfrac{F_2}{180} \Rightarrow F_2 = \dfrac{25 \cdot 180}{6} = 750$ N.
+
+24. Dentro del bote al vacío la presión es mucho más baja que la atmosférica exterior; al romper el cierre, el aire de fuera entra de golpe buscando igualar ambas presiones, y ese movimiento repentino de aire es lo que produce el chasquido.
+
+## Soluciones — 7. El principio de Arquímedes
+
+25. Cualquier cuerpo sumergido en un fluido recibe un empuje hacia arriba cuyo valor coincide con el peso del volumen de fluido que ese cuerpo ha desplazado.
+
+26. Al SI: $450 \ \text{cm}^3 = 0{,}00045 \ \text{m}^3$. Con $\rho \cdot g = 9\,800$ N/m³ para el agua: $E = 9\,800 \cdot 0{,}00045 = 4{,}41$ N. Como $4{,}41$ N es mayor que su peso, $3{,}5$ N, el objeto **flota**.
+
+27. El agua del Mar Muerto tiene una concentración de sales mucho más alta que una piscina corriente, lo que le da una densidad mayor; a igualdad de volumen sumergido, un fluido más denso desaloja más masa y genera más empuje, así que el cuerpo flota con más facilidad y se hunde menos.
+
+28. El globo está lleno de un gas menos denso que el aire que lo rodea; ese aire desplazado por el globo pesa más que el propio globo con su gas, así que el empuje que recibe supera a su peso, exactamente igual que un objeto flota cuando el fluido que desaloja pesa más que él.
+
+## Reto final
+
+29. Componente horizontal de la primera fuerza: $60 \cdot \cos(30°) \approx 51{,}96$ N; sumándole la segunda fuerza, que va hacia el mismo lado: $R_x = 51{,}96 + 40 = 91{,}96$ N. Componente vertical: $R_y = 60 \cdot \sin(30°) = 30$ N. Módulo: $\sqrt{91{,}96^2 + 30^2} \approx 96{,}7$ N.
+
+30. Peso en la superficie: $P = 50 \cdot 9{,}8 = 490$ N. Empuje al sumergirlo por completo (volumen $6\,000 \ \text{cm}^3 = 0{,}006 \ \text{m}^3$), usando de nuevo $\rho \cdot g = 9\,800$ N/m³: $E = 9\,800 \cdot 0{,}006 = 58{,}8$ N. Como el empuje disponible es muchísimo menor que su peso, el objeto **se hunde**.
+
+31. Para el agua de mar, $\rho \cdot g = 1\,025 \cdot 9{,}8 = 10\,045$ N/m³, así que la presión hidrostática a 15 m vale $10\,045 \cdot 15 = 150\,675$ Pa. Sumando la presión atmosférica en superficie: $150\,675 + 101\,325 = 252\,000$ Pa en total sobre el buzo.

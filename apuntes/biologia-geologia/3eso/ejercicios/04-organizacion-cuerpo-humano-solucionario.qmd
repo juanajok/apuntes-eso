@@ -1,0 +1,76 @@
+---
+title: "Solucionario — La organización del cuerpo humano"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 4
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/04-organizacion-cuerpo-humano-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Los niveles de organización
+
+1. De menor a mayor: célula pulmonar → tejido pulmonar → pulmón → aparato respiratorio. Cada elemento agrupa varios del nivel anterior: muchas células pulmonares parecidas forman el tejido, varios tejidos forman el órgano (el pulmón) y varios órganos de tejidos distintos forman el aparato completo.
+
+2. Ese nivel es el **tejido**: por definición reúne células semejantes entre sí que realizan conjuntamente la misma tarea.
+
+3. Es incorrecto: el hígado es un **órgano**, no un tejido, porque en él colaboran varios tipos de tejido distintos (epitelial en su superficie, conjuntivo con vasos sanguíneos, y células propias del hígado) para cumplir una función conjunta. Un tejido, en cambio, está formado por un único tipo de células parecidas entre sí.
+
+4. Se trata de un **órgano**. La razón es que reúne varios tejidos diferentes —el epitelial de los túbulos, el conjuntivo de los vasos— que cooperan para lograr una función común, que en este caso es filtrar la sangre; eso es justamente lo que distingue a un órgano de un simple tejido.
+
+5. El sistema óseo se llama **sistema** porque casi todos sus órganos (los huesos) están hechos fundamentalmente del mismo tipo de tejido, el óseo. El aparato urinario se llama **aparato** porque sus órganos —riñones, uréteres, vejiga, uretra— están construidos con tejidos muy diferentes entre sí y, aun así, colaboran en una misma función: producir y expulsar la orina.
+
+6. Una correspondencia razonable: el **libro suelto** equivaldría a la **célula**, la unidad más pequeña con sentido propio. La **estantería**, que reúne libros parecidos sobre un mismo tema, equivaldría al **tejido**, que reúne células parecidas con la misma función. La **sala de lectura**, que combina varias estanterías de temas distintos para ofrecer un servicio conjunto (por ejemplo, consulta y préstamo), equivaldría al **órgano**. Y el **edificio completo**, que reúne varias salas con funciones distintas colaborando en el objetivo de prestar servicio a los lectores, equivaldría al **aparato** o al organismo completo.
+
+## Soluciones — 2. Los cuatro tejidos
+
+7. El tejido **conjuntivo**.
+
+8. Dos cualesquiera: el cerebro, la médula espinal, los nervios.
+
+9. Porque el plasma actúa como esa gran cantidad de sustancia intermedia (aquí líquida) que separa a las células sanguíneas unas de otras, y esa combinación de células dispersas dentro de abundante material intercelular es exactamente lo que define a un tejido conjuntivo, aunque en este caso la sustancia sea líquida en vez de sólida o fibrosa.
+
+10. Porque la función de este tejido es transmitir señales de un punto a otro del cuerpo, a veces a distancias de más de un metro (por ejemplo, desde la médula hasta el pie); una célula redondeada y compacta no podría cubrir esa distancia, mientras que una prolongación larga y fina sí puede actuar como un cable que conduce la señal hasta su destino.
+
+11. Se ha dañado el tejido **epitelial**. Esa zona pierde temporalmente su función de barrera protectora, por lo que queda más expuesta a la entrada de microorganismos y a la pérdida de líquidos hasta que la piel se regenera.
+
+12. Pertenecen al tejido **conjuntivo**. Su resistencia no depende de tener muchas células, sino de la gran cantidad de material fibroso que las rodea: son esas fibras, y no las células en sí, las que aguantan la fuerza del tirón.
+
+13. En el tejido **epitelial** las células están muy juntas, sin apenas espacio entre ellas, lo que le permite cumplir una función de recubrimiento y barrera; aparece, por ejemplo, en la piel. En el tejido **muscular** las células son alargadas y capaces de contraerse, lo que le permite cumplir una función de movimiento; aparece, por ejemplo, en el corazón o en cualquier músculo del brazo.
+
+## Soluciones — 3. Por qué salen células distintas del mismo ADN
+
+14. Ese proceso se llama **diferenciación celular**.
+
+15. Tienen el **mismo ADN**: todas las células de una misma persona proceden de una única célula inicial y conservan idénticas instrucciones genéticas.
+
+16. Es posible porque, aunque ambas células comparten el mismo ADN, cada una activa un conjunto distinto de genes y mantiene silenciados los demás. El espermatozoide activa los genes relacionados con la movilidad y la reproducción, y la célula de la córnea activa los relacionados con formar una superficie transparente; ninguna de las dos usa el manual genético entero.
+
+17. La partitura completa que todos los músicos tienen delante equivale al ADN, idéntico para toda la orquesta (para todas las células del cuerpo). Pero cada músico solo toca la parte de su propio instrumento, igual que cada célula solo «lee» y utiliza la parte del ADN que corresponde a su especialización, dejando el resto sin usar.
+
+18. Porque las células madre todavía no han activado un conjunto fijo de genes: conservan la posibilidad de especializarse en distintos tipos celulares según las señales que reciban. Esa flexibilidad es lo que permitiría, en teoría, dirigirlas para que se conviertan en células del músculo cardíaco y sustituyan al tejido dañado por el infarto.
+
+19. El error está en decir que «cada célula fabrica su propia versión del ADN». Eso es falso: todas las células de una persona conservan **el mismo ADN**, sin fabricar copias distintas. Lo que realmente diferencia al estómago del páncreas es que cada uno activa genes distintos de ese mismo ADN compartido; eso es la diferenciación celular, no una fabricación de ADN nuevo.
+
+## Soluciones — 4. Los aparatos y las tres funciones
+
+20. Pertenece a la función de **reproducción**.
+
+21. El aparato **digestivo**, el **respiratorio**, el **circulatorio** y el **excretor**.
+
+22. Se ven exigidos, sobre todo, el **excretor** (tiene que ajustar cuánta agua conserva el cuerpo para no deshidratarse), el **circulatorio** (transporta el agua y las sales disponibles a todos los tejidos) y el **respiratorio** (aumenta su ritmo con el esfuerzo físico y con el calor). Si además la persona suda mucho, pierde agua y sales que después deberá reponer con la alimentación.
+
+23. Cenar es un acto de **alimentación**: consiste en introducir comida de forma voluntaria. Pero que esas moléculas lleguen realmente a cada una de las células del cuerpo depende de un proceso involuntario, la **nutrición**, en el que participan varios aparatos (digestivo, circulatorio, respiratorio, excretor) que la persona no controla conscientemente.
+
+24. Pertenecen a la función de **relación**, porque su trabajo es captar información del entorno (luz, sonido, sustancias químicas, presión) para que el cuerpo pueda responder a ella.
+
+25. El **respiratorio** capta el oxígeno del aire en los alvéolos y lo introduce en la sangre; el **circulatorio** lo transporta a través de los vasos sanguíneos hasta llegar a los capilares del músculo de la pierna; una vez allí, la célula muscular utiliza ese oxígeno junto con la glucosa disponible para obtener la energía que le permite seguir contrayéndose.
+
+26. Sin el aporte de oxígeno del aparato respiratorio, las células del cuerpo no pueden completar el proceso por el que obtienen energía y comienzan a acumular un déficit; aunque el digestivo, el circulatorio y el excretor sigan funcionando con normalidad, ninguno de ellos puede sustituir el oxígeno que solo aporta la respiración, así que a los pocos minutos las células empiezan a sufrir las consecuencias de esa falta de energía.
+
+## Reto final
+
+27. La médula espinal forma parte del **sistema nervioso**, y un sistema se define precisamente porque todos sus órganos están hechos del mismo tipo de tejido (el nervioso) y trabajan de forma coordinada. Si la enfermedad destruye ese tejido en la médula, interrumpe la comunicación entre el cerebro y muchas otras zonas del cuerpo a la vez, porque esa parte del sistema es un punto de paso obligado para las señales que van y vienen; por eso el daño repercute mucho más allá del lugar exacto donde ocurre.
+
+28. Cuando se decide subir corriendo, el aparato **nervioso** (función de relación) da la orden de moverse; el aparato **locomotor** (función de relación) ejecuta el movimiento contrayendo los músculos de la pierna; para mantener ese esfuerzo, el aparato **respiratorio** (función de nutrición) aumenta la entrada de oxígeno; el aparato **circulatorio** (función de nutrición) reparte ese oxígeno y la glucosa disponible más deprisa hasta el músculo; y, con ese aporte extra, las células musculares completan el proceso que les permite liberar la energía necesaria para seguir subiendo los escalones.

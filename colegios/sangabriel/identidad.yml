@@ -1,0 +1,36 @@
+# Identidad visual del Colegio San Gabriel.
+#
+# Este fichero es la ÚNICA fuente de la marca del centro: nombre, textos
+# del membrete/pie y colores corporativos. `scripts/generar_identidad.py`
+# lo lee para producir el perfil de Quarto (`_quarto-sangabriel.yml`) y
+# los parciales de CSS/HTML de esta carpeta — no se editan a mano.
+#
+# `logo` y `reference_docx` son nombres de archivo relativos a esta misma
+# carpeta (colegios/sangabriel/).
+
+colegio:
+  nombre: "Colegio San Gabriel"
+  nombre_corto: "San Gabriel"
+  tagline: "Centro concertado · Hermanos de San Gabriel"
+  direccion: "C/ Eugenia de Montijo, 92 · 28025 Madrid"
+  etiqueta_membrete: "Apuntes de clase"
+  licencia_defecto: "CC BY-SA 4.0"
+  logo: "logo.png"
+  reference_docx: "reference.docx"
+
+libro:
+  titulo: "Apuntes de clase — Colegio San Gabriel"
+  subtitulo: "Matemáticas · Física y Química · Biología y Geología"
+  autor: "Colegio San Gabriel"
+
+# Colores de la papelería corporativa v5. Cualquier color que no se
+# indique aquí usa el valor neutro por defecto de apuntes.css.
+colores:
+  primario: "#01349B"
+  secundario: "#7FC8C7"
+  texto: "#222222"
+  gris: "#666666"
+  gris_claro: "#828282"
+  fondo_pale: "#EAF5F5"
+  borde: "#91BDBC"
+  aviso: "#C9862A"

@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — Los números decimales"
+asignatura: "Matemáticas"
+curso: "1º ESO"
+tema: 6
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/matematicas/1eso/06-numeros-decimales.qmd"
+solucionario: "apuntes/matematicas/1eso/ejercicios/06-numeros-decimales-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 1º ESO. Texto completo y procedencia en curriculo/matematicas-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Aplicar herramientas y estrategias apropiadas que contribuyan a la resolución de problemas sencillos y relacionados con la vida cotidiana."
+  - codigo: "2.1"
+    texto: "Conocer y aplicar las herramientas básicas para la comprobación de la corrección matemática de las soluciones obtenidas en la resolución de un problema."
+  - codigo: "5.1"
+    texto: "Comenzar a realizar conexiones sencillas entre diferentes procesos matemáticos aplicando conocimientos y experiencias previas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+cifras de este cuaderno son distintas de las que aparecen resueltas en el
+apunte, así que tendrás que aplicar tú mismo el razonamiento. Las
+soluciones desarrolladas están en un fichero aparte:
+`06-numeros-decimales-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. Qué hay detrás de la coma
+
+1. ● ¿Qué valor tiene la cifra 5 en 7,53? ¿Y en 7,35?
+2. ● Descompón el número 6,47 indicando cuánto vale cada una de sus cifras.
+3. ●● Traduce a número: «nueve unidades y tres milésimas».
+4. ●● ¿Cuántas décimas hay en 4,8? ¿Y cuántas centésimas hay en ese mismo número?
+5. ●●● Explica por qué añadir un cero al final de un decimal no cambia su valor, mientras que añadir un cero al final de un número entero sí lo cambia.
+
+## 2. De fracción a decimal
+
+6. ● Pasa a decimal: $\frac{3}{5}$, $\frac{9}{20}$.
+7. ●● Pasa a decimal y clasifica: $\frac{5}{9}$, $\frac{11}{16}$.
+8. ●● Pasa a decimal y clasifica: $\frac{7}{12}$.
+9. ●●● ¿Puede el periodo de un número periódico estar formado por una única cifra? Pon un ejemplo distinto de los que aparecen en el apunte.
+
+## 3. Cómo saberlo sin dividir
+
+10. ● Sin dividir, di si $\frac{3}{50}$ da decimal exacto.
+11. ●● Sin dividir, di si $\frac{7}{15}$ da decimal exacto.
+12. ●● Sin dividir, di si $\frac{8}{20}$ da decimal exacto. Cuidado con el paso previo.
+13. ●●● Los números 10, 50 y 200 tienen algo en común en su factorización. ¿Qué relación guarda eso con que las fracciones con esos denominadores den siempre decimal exacto?
+
+## 4. Comparar decimales
+
+14. ● Compara: 5,2 y 5,19.
+15. ● Compara: 0,4 y 0,04.
+16. ●● Ordena de menor a mayor: 3,6 · 3,58 · 3,602 · 3,06.
+17. ●● Escribe un decimal que esté entre 0,6 y 0,7.
+18. ●●● Un compañero afirma que entre 0,6 y 0,7 solo caben nueve decimales, los de una cifra. ¿Tiene razón? Justifica tu respuesta pensando en decimales con más cifras.
+
+## 5. Operar con decimales
+
+19. ● Calcula: $8{,}3 + 15{,}62$.
+20. ● Calcula: $30 - 12{,}45$.
+21. ●● Calcula: $0{,}35 \cdot 0{,}6$.
+22. ●● Calcula: $6{,}3 : 2{,}1$.
+23. ●●● Antes de multiplicar, redondea los dos factores a un solo decimal para anticipar el resultado, y después calcula con exactitud: $9{,}8 \cdot 5{,}1$.
+
+## 6. Redondear: decidir cuánta precisión hace falta
+
+24. ● Redondea 5,372 a las décimas.
+25. ● Trunca 5,372 a las décimas y compara el resultado con el del ejercicio anterior.
+26. ●● Redondea 0,0781 a las centésimas.
+27. ●● Un paquete de 750 g cuesta 2,85 €. ¿Cuánto cuesta el kilo? Redondea a céntimos.
+28. ●●● Para llevar a 170 personas de excursión hay autocares de 45 plazas cada uno. Calcula cuántos autocares hacen falta y explica por qué la respuesta no sale de redondear la división de la forma habitual.
+
+## Reto final
+
+29. ●●● Combina lo aprendido en los apartados 2 y 3: sin dividir, anticipa si $\frac{9}{60}$ dará decimal exacto, y comprueba tu predicción dividiendo de verdad.
+30. ●●● Combina lo aprendido en los apartados 4 y 5: calcula $12{,}5 - 3{,}75$ y coloca el resultado junto con 8,7 y 8,68 en orden de menor a mayor.
+31. ●●● Combina lo aprendido en los apartados 1 y 6: un pluviómetro registra 23,467 mm de lluvia en un día. Redondea esa cantidad a las décimas e indica qué cifra has consultado para tomar la decisión.

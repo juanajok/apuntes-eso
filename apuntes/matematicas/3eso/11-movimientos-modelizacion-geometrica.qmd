@@ -1,0 +1,289 @@
+---
+title: "Movimientos y modelización geométrica"
+asignatura: "Matemáticas"
+curso: "3º ESO"
+tema: 11
+sesiones_estimadas: 11
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido espacial"
+saberes_basicos: >
+  Transformaciones geométricas: isometrías directas e inversas.
+  Composición de movimientos en el plano. Reconocimiento de las
+  transformaciones geométricas presentes en mosaicos y frisos como
+  modelización matemática de diseños del entorno.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 3º ESO. Texto completo y procedencia en curriculo/matematicas-3eso.md"
+criterios_evaluacion:
+  - codigo: "3.3"
+    texto: "Emplear herramientas tecnológicas adecuadas en la investigación y comprobación de conjeturas o problemas."
+    donde: "Apartado 1: comprobar con GeoGebra o sobre papel si una transformación conserva o invierte el sentido de los ángulos, antes de clasificarla como directa o inversa."
+  - codigo: "7.1"
+    texto: "Representar conceptos, procedimientos, información y resultados matemáticos de modos distintos y con diferentes herramientas, incluidas las digitales, visualizando ideas, estructurando procesos matemáticos y valorando su utilidad para compartir información."
+    donde: "Apartado 2: representar paso a paso la composición de dos movimientos hasta obtener el movimiento único equivalente."
+  - codigo: "6.2"
+    texto: "Identificar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados, mostrando curiosidad e interés en un conocimiento integral de la realidad."
+    donde: "Apartados 3 y 4: los mosaicos y los frisos conectan las transformaciones geométricas con el arte, la arquitectura y el diseño del entorno cotidiano."
+objetivos:
+  - "Clasificar una isometría como directa o inversa según conserve o invierta el sentido de los ángulos"
+  - "Componer dos movimientos y describir el resultado como un único movimiento equivalente"
+  - "Identificar el motivo mínimo y las transformaciones que generan un mosaico"
+  - "Clasificar un friso según las isometrías que contiene, además de la traslación"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/3ESO/09 Movimientos 3.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance de isometrías directas/inversas, composición de movimientos, mosaicos y frisos en 3º de ESO; se comprobó que las traslaciones, los giros y las simetrías con coordenadas ya se cubrieron en 2º de ESO (tema 10), por lo que este apunte se centra en el contenido genuinamente nuevo: la clasificación en directas e inversas, la composición de movimientos, y la modelización geométrica de mosaicos y frisos. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Clasificar una isometría como directa o inversa según conserve o invierta el sentido de los ángulos"
+    actividades: "Apartado 1 (Isometrías directas e inversas), ejemplo resuelto y ejercicios"
+    criterio: "3.3"
+  - objetivo: "Componer dos movimientos y describir el resultado como un único movimiento equivalente"
+    actividades: "Apartado 2 (Composición de movimientos), ejemplo resuelto y ejercicios"
+    criterio: "7.1"
+  - objetivo: "Identificar el motivo mínimo y las transformaciones que generan un mosaico"
+    actividades: "Apartado 3 (Mosaicos y el motivo mínimo), ejercicios de esa sección"
+    criterio: "6.2"
+  - objetivo: "Clasificar un friso según las isometrías que contiene, además de la traslación"
+    actividades: "Apartado 4 (Clasificación de frisos), ejemplo resuelto y ejercicios"
+    criterio: "6.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, ejemplos con letras del alfabeto para los frisos y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El apartado 2 retoma la simetría central del tema 10 de 2º ESO al mostrar que dos giros de 180° combinados encajan con lo ya aprendido, en vez de presentar la composición como una idea aislada."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | C · Geometría |
+| **Sesiones** | 11 |
+| **Se da por sabido** | Traslaciones, giros y simetrías con coordenadas (tema 10, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Clasificar** una isometría como directa o inversa.
+2. **Componer** dos movimientos en uno equivalente.
+3. **Identificar** el motivo mínimo de un mosaico.
+4. **Clasificar** un friso según sus simetrías.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 10 (2º ESO): ¿qué transformación es aplicar un giro de 180° respecto a un punto?
+2. Del tema 10 (2º ESO): al aplicar una simetría axial, ¿la figura cambia de tamaño?
+3. Al mirarte en un espejo, ¿tu mano derecha aparece a la derecha o a la izquierda de la imagen?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Es lo mismo que una **simetría central** respecto a ese punto.
+2. **No**: una simetría, como cualquier isometría, conserva tamaño y forma.
+3. A la **izquierda**: el espejo invierte la imagen.
+
+Esa última pregunta ya contiene la idea central de este tema: hay
+transformaciones (como el espejo) que invierten la orientación, y otras que
+no.
+:::
+
+## Lo que el espejo invierte y lo que no
+
+Levanta la mano derecha delante de un espejo: en la imagen, esa mano
+parece la izquierda. Ahora traslada un objeto o gíralo: su "lateralidad" no
+cambia, aunque cambie su posición. Esa diferencia —invertir o no invertir
+el sentido— separa las isometrías en dos grandes familias, y es la primera
+idea de este tema.
+
+## 1. Isometrías directas e inversas
+
+Una isometría es **directa** si conserva el sentido (horario o antihorario)
+de los ángulos de una figura; es **inversa** si lo invierte, como hace un
+espejo.
+
+- **Traslaciones** y **giros**: isometrías directas.
+- **Simetrías** (axiales): isometrías inversas.
+
+### Ejemplo resuelto
+
+*Dibuja un triángulo ABC nombrando sus vértices en sentido antihorario.
+Aplica una traslación y comprueba el sentido de A'B'C'. Aplica después una
+simetría axial y comprueba de nuevo el sentido.*
+
+Al trasladar, A'B'C' sigue leyéndose en sentido **antihorario**: la
+traslación es directa. Al aplicar la simetría axial, A'B'C' se lee ahora en
+sentido **horario**: el orden de los vértices se ha invertido, como en un
+espejo. La simetría es inversa.
+
+::: {.callout-tip title="Recuerda"}
+Para comprobarlo con GeoGebra: construye el triángulo, aplica la
+transformación y recorre los vértices transformados en el mismo orden que
+en la figura original. Si el sentido del recorrido se mantiene, la
+isometría es directa; si se invierte, es inversa.
+:::
+
+### Ejercicios
+
+1. ● Clasifica como directa o inversa: una traslación de un triángulo.
+2. ● Clasifica como directa o inversa: una simetría respecto al eje Y.
+3. ●● Si compones dos simetrías axiales seguidas (dos isometrías inversas), ¿el resultado es directo o inverso? Razona con la idea de "el espejo de un espejo".
+4. ●●● Clasifica como directa o inversa la composición de un giro (directo) seguido de una simetría axial (inversa).
+
+## 2. Composición de movimientos
+
+**Componer** dos movimientos es aplicar uno detrás del otro. El resultado
+es siempre otro movimiento único, que a veces se puede describir de forma
+más sencilla:
+
+- Dos **traslaciones** se componen sumando sus vectores.
+- Dos **giros** del mismo centro se componen sumando sus ángulos.
+
+![Una traslación y un giro aplicados uno detrás de otro sobre el mismo triángulo, paso a paso.](figuras/composicion-de-movimientos.svg){#fig-composicion fig-alt="Un triángulo ABC en tres posiciones sucesivas, cada una en un color distinto. La original, en negro, tiene vértices A, B y C. Una flecha indica una traslación que lleva la figura hasta una segunda posición, en azul discontinuo, con vértices A', B' y C'; el vértice C' es además el centro del segundo movimiento. Ese segundo movimiento es un giro de 90° alrededor de ese punto, que lleva la figura azul hasta una tercera posición, en naranja, con vértices A'', B'' y C''; el vértice C'' coincide con el centro de giro, así que no se desplaza en este paso. El triángulo naranja final es el resultado de componer los dos movimientos."}
+
+### Ejemplo resuelto
+
+*Compón dos giros del mismo centro $O$, de 70° y 110°, en el mismo
+sentido. Compón también dos traslaciones de vectores $(2,3)$ y $(-1,4)$.*
+
+$$70°+110° = 180°$$
+
+Un giro de 180° respecto a un punto es, como ya sabes del tema 10 de 2º
+ESO, lo mismo que una **simetría central** respecto a ese punto.
+
+$$(2,3)+(-1,4) = (1,7)$$
+
+La composición de las dos traslaciones es una única traslación de vector
+$(1,7)$.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Sumar los ángulos de dos giros sin comprobar si superan 360°. Un giro de
+250° compuesto con otro de 200° da $450°$, que equivale a un giro de
+$450°-360°=90°$: hay que restar vueltas completas.
+:::
+
+### Ejercicios
+
+1. ● Compón dos traslaciones de vectores $(3,1)$ y $(2,-4)$. Calcula el vector resultante.
+2. ● Compón dos giros del mismo centro, de 40° y 50°, en el mismo sentido. Calcula el ángulo total.
+3. ●● Compón dos giros del mismo centro, de 150° y 210°, en el mismo sentido. El resultado supera 360°: ¿a qué giro equivale?
+4. ●●● Explica por qué componer dos simetrías axiales de ejes paralelos da como resultado una traslación (pista: piensa en qué le ocurre a un punto situado entre los dos ejes al reflejarlo dos veces seguidas).
+
+### Ejemplo a medias
+
+*Compón dos giros del mismo centro, de 95° y 105°, en el mismo sentido.*
+
+$$95°+\underline{\phantom{105°}} = \underline{\phantom{200°}}$$
+
+## 3. Mosaicos y el motivo mínimo
+
+Un **mosaico** cubre todo el plano repitiendo una **celda unidad**
+mediante traslaciones, sin huecos ni superposiciones. Dentro de cada
+celda, el **motivo mínimo** es la parte más pequeña que, mediante giros o
+simetrías, genera toda la celda.
+
+### Ejercicios
+
+1. ● ¿Qué transformación genera todo un mosaico a partir de su celda unidad?
+2. ● Si una celda unidad cuadrada tiene un centro de giro de 90° en su centro, ¿cuántas copias del motivo mínimo caben en la celda, aplicando ese giro repetidamente?
+3. ●● Una celda unidad hexagonal tiene un centro de giro de 60°. ¿Cuántas copias del motivo mínimo caben en cada celda?
+4. ●●● Dibuja un motivo sencillo (una letra o una figura pequeña), gíralo tres veces 90° alrededor de un punto para completar una celda con simetría de giro de 90°, y trasládala para extenderla en un mosaico. Describe los pasos que has seguido.
+
+## 4. Clasificación de frisos
+
+Un **friso** repite un motivo mediante traslación a lo largo de una franja.
+Además de la traslación (que siempre está presente), un friso puede tener
+también giros de 180°, simetría de eje horizontal, simetría de eje
+vertical, o simetría con deslizamiento (una simetría seguida de una
+traslación a lo largo del propio eje).
+
+### Ejemplo resuelto
+
+*Compara los frisos formados repitiendo las letras "V", "C" y "N".
+¿Qué simetrías tiene cada uno, además de la traslación?*
+
+- **VVVVV**: la letra V tiene un eje de simetría **vertical**; el friso tiene simetría de eje vertical.
+- **CCCCC**: la letra C tiene un eje de simetría **horizontal**; el friso tiene simetría de eje horizontal.
+- **NNNNN**: la letra N no tiene ejes de simetría, pero girada 180° coincide consigo misma; el friso tiene **giro de 180°**.
+
+::: {.callout-note title="Vocabulario"}
+- **Friso**: patrón que se repite por traslación en una sola dirección.
+- **Simetría con deslizamiento**: una simetría axial combinada con una traslación paralela al eje.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué isometría comparten todos los frisos, sin excepción?
+2. ● La letra "H" tiene eje de simetría horizontal, eje de simetría vertical y giro de 180°. Si formas el friso "HHHHH", ¿qué simetrías tiene, además de la traslación?
+3. ●● La letra "Z" tiene giro de 180° pero ningún eje de simetría. Si formas el friso "ZZZZZ", ¿qué transformación, además de la traslación, se puede aplicar?
+4. ●●● Busca en tu entorno (una reja, una puntilla, un azulejo, una cenefa) un friso real. Descríbelo e indica qué simetrías tiene, además de la traslación.
+
+## Resumen visual
+
+**Isometrías**: directas (traslación, giro) conservan el sentido; inversas (simetría) lo invierten.
+
+**Composición**: traslación + traslación = traslación (suma de vectores); giro + giro del mismo centro = giro (suma de ángulos).
+
+**Mosaico**: celda unidad (por traslación) + motivo mínimo (por giros o simetrías dentro de la celda).
+
+**Friso**: traslación siempre presente, más posiblemente giro de 180°, simetría horizontal, vertical o con deslizamiento.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una isometría es directa si conserva el sentido de los ángulos, e inversa si lo invierte, como un espejo.
+2. Dos traslaciones se componen sumando vectores; dos giros del mismo centro, sumando ángulos.
+3. Un mosaico se genera trasladando una celda unidad, que a su vez puede generarse girando o reflejando un motivo mínimo.
+4. Un friso siempre tiene traslación, y puede tener además giros de 180°, simetría horizontal, vertical o con deslizamiento.
+5. Componer dos isometrías inversas (dos simetrías) da como resultado una isometría directa.
+:::
+
+## Autoevaluación
+
+1. Clasifica como directa o inversa una simetría axial.
+2. Clasifica como directa o inversa un giro de 45°.
+3. Compón dos traslaciones de vectores $(4,-2)$ y $(-1,3)$. Calcula el vector resultante.
+4. Compón dos giros del mismo centro, de 120° y 130°, en el mismo sentido. El resultado supera 360°: ¿a qué giro equivale?
+5. ¿Qué transformación genera todo un mosaico a partir de su celda unidad?
+6. Una celda unidad cuadrada tiene un centro de giro de 90°. ¿Cuántas copias del motivo mínimo caben en la celda?
+7. La letra "S" tiene giro de 180° pero ningún eje de simetría. ¿Qué transformación, además de la traslación, tendría el friso "SSSSS"?
+8. **Verdadero o falso, justificando:** «Componer dos isometrías inversas siempre da como resultado otra isometría inversa».
+9. **Encuentra el error.** Un alumno compone dos giros del mismo centro, de 200° y 250°, y concluye que el giro resultante es de 450°. ¿Qué le falta a su respuesta?
+10. Explica con tus palabras la diferencia entre el motivo mínimo y la celda unidad de un mosaico.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. **Inversa**.
+
+2. **Directa**.
+
+3. $(4,-2)+(-1,3) = (3,1)$.
+
+4. $120°+130°=250°$, que no supera 360°, así que el giro resultante es directamente de **250°**.
+
+5. La **traslación**.
+
+6. **4** copias (giros de 90°, 180°, 270° y la posición original).
+
+7. El **giro de 180°**.
+
+8. **Falso.** Componer dos isometrías inversas da una isometría directa: cada inversión de sentido se deshace con la siguiente ("el espejo de un espejo" no está invertido).
+
+9. Le falta comprobar si el resultado supera 360° y, si es así, restar una vuelta completa: $450°-360°=90°$. El giro equivalente es de 90°, no de 450°.
+
+10. La celda unidad es la pieza que, trasladada, cubre todo el mosaico sin huecos; el motivo mínimo es una porción aún más pequeña que, mediante giros o simetrías, genera esa celda unidad completa.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Clasificar isometrías directas e inversas | | | |
+| Componer dos movimientos | | | |
+| Identificar el motivo mínimo de un mosaico | | | |
+| Clasificar un friso según sus simetrías | | | |
+:::
+
+## Para ampliar
+
+- **Isometrías y mosaicos — Proyecto Descartes (RED Descartes)** — Escenas interactivas para explorar composiciones de movimientos y mosaicos. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **GeoGebra Calculadora Gráfica** — Para construir figuras, aplicar transformaciones y comprobar si son directas o inversas. <https://www.geogebra.org/graphing>

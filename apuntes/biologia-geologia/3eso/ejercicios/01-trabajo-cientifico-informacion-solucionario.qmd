@@ -1,0 +1,80 @@
+---
+title: "Solucionario — El trabajo científico y la información fiable"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 1
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/01-trabajo-cientifico-informacion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. De la observación a la predicción
+
+1. Le añade una **predicción comprobable**: no basta con explicar lo que ya se observa, hay que arriesgarse a decir qué debería ocurrir si la explicación es cierta, de modo que exista algo que pueda medirse después.
+
+2. No es falsable, y por tanto no es una hipótesis científica útil: no existe ninguna observación imaginable que pudiera contradecirla, porque cualquier cosa que pase (buena o mala) se explicaría siempre invocando «la suerte».
+
+3. Por ejemplo: «los peces nadan más deprisa por el ruido de clase; si se mide su velocidad en un aula silenciosa y en una con ruido, deberían moverse más en la ruidosa». Incluye qué se compara y qué se espera observar.
+
+4. Porque si una idea no puede fallar en ningún caso imaginable, ningún resultado la pone a prueba: da igual lo que se observe, siempre «encajará», y eso significa que en realidad no aporta información sobre el mundo.
+
+5. Por ejemplo: «las plantas del pasillo crecen torcidas por falta de luz directa; si se giran 180 grados, en dos semanas se inclinarán hacia el lado contrario». Se puede comprobar y puede salir mal.
+
+6. Por ejemplo: «el ruido de un frigorífico se debe a que el compresor está peor sujeto a la carcasa; si se aprietan los tornillos de sujeción, el ruido debería bajar de forma notable». Es arriesgada porque podría no cambiar nada.
+
+## Soluciones — 2. Las variables y su control
+
+7. La variable independiente es el **tipo de música** (o su ausencia), porque es lo que el investigador decide cambiar a propósito entre los grupos.
+
+8. Es el conjunto de sujetos que no recibe el tratamiento que se investiga, y su función es servir de referencia: solo comparando con él se puede saber si lo observado se debe realmente a la intervención o habría ocurrido de todos modos.
+
+9. Una variable extraña es algo que también podría influir en el resultado y que no se había previsto controlar. Por ejemplo, en un experimento sobre concentración al estudiar, la hora del día en que cada alumno hace la prueba podría afectar sin que nadie lo tuviera en cuenta.
+
+10. Porque al repartir a los sujetos por sorteo entre los grupos, cualquier característica desconocida que pudiera influir (por ejemplo, quién ha dormido peor esa semana) queda repartida por igual entre todos los grupos, en lugar de acumularse en uno solo.
+
+11. Consiste en que ni el participante ni la persona que evalúa los resultados saben qué grupo ha recibido el tratamiento real y cuál el placebo, de modo que ni las expectativas de quien participa ni la interpretación de quien evalúa puedan sesgar el resultado.
+
+12. Por ejemplo: **variable independiente**, escuchar o no un pódcast mientras se estudia; **variable dependiente**, la puntuación obtenida en una prueba sobre lo estudiado; **controladas**, el tiempo total de estudio y el tema estudiado (igual para todos); para que las expectativas no contaminen el resultado, ni quien corrige la prueba debería saber qué grupo escuchó el pódcast, y a ser posible los grupos se asignarían al azar.
+
+## Soluciones — 3. Correlación no es causalidad
+
+13. Significa que, de forma sistemática, cuando una sube (o baja) la otra también lo hace, sin que eso implique por sí solo que una sea la causa de la otra.
+
+14. La tercera variable es la **lluvia**: cuando llueve más, aumentan tanto las ventas de paraguas como los accidentes (por peor visibilidad y suelo resbaladizo). Ninguna de las dos causa la otra.
+
+15. Podría ser que los alumnos de familias con más recursos o más hábito de estudio lleven más libros y, a la vez, tengan mejores notas por esos mismos motivos, sin que llevar libros en sí mismo cambie nada.
+
+16. Hace falta un **experimento** con asignación al azar: coger personas parecidas, repartirlas por sorteo entre hacer o no hacer el cambio que se estudia, y comparar los resultados.
+
+17. Las cuatro posibilidades: que las farmacias causen enfermedad (poco plausible), que la enfermedad cause que se abran más farmacias (la flecha al revés, y la más razonable aquí: donde hay más gente enferma o más población, se instalan más farmacias), que una tercera variable —como una población más envejecida— explique ambas, o pura casualidad. La explicación más razonable es la segunda: hay más farmacias donde hay más necesidad, no al revés.
+
+18. Respuesta libre; por ejemplo, «los pueblos con más gimnasios tienen menos casos de cierta enfermedad»: la tercera variable oculta podría ser el nivel de renta, que permite pagar tanto el gimnasio como un mejor acceso a la sanidad.
+
+## Soluciones — 4. De dónde sale la información
+
+19. Es el proceso por el que, antes de publicarse, otros investigadores del mismo campo examinan un trabajo científico y pueden rechazarlo o pedir cambios si detectan fallos.
+
+20. Empezando por la más fiable: en primer lugar quedaría la revisión sistemática; en segundo lugar, el artículo revisado por pares; y cerrando la lista, la nota de prensa.
+
+21. Porque la nota de prensa es un resumen que redacta la propia institución para darse visibilidad, y con frecuencia exagera o simplifica los resultados reales del estudio; el estudio original es la fuente que se puede comprobar.
+
+22. Como mínimo: quién es el autor o autores, el título del artículo, en qué revista o web está publicado, la fecha de publicación y, si se ha consultado en internet, la fecha de consulta.
+
+23. Buscaría el estudio concreto al que se refiere el vídeo, comprobaría quién lo ha publicado y si ha sido revisado por pares, y vería si organismos oficiales dicen algo parecido sobre el tema antes de dar el dato por bueno.
+
+24. Respuesta libre: debe incluirse la referencia completa (autoría, título, medio, fecha y fecha de consulta) de ambas fuentes, y una clasificación razonada de cuál ocupa un nivel más alto en la jerarquía del apartado 4 (por ejemplo, un artículo revisado por pares por encima de una noticia de divulgación).
+
+## Soluciones — 5. Pseudociencia, bulos y conspiraciones
+
+25. Vale cualquier selección de tres: que ninguna prueba imaginable pueda refutarla; que se defienda solo con casos personales en lugar de datos verificables; que se presente como algo ancestral o proveniente de la naturaleza sin más justificación; que permanezca invariable con el paso del tiempo; que emplee vocabulario científico sin aclarar su significado; que atribuya su rechazo a una conspiración; o que lleve asociada la venta de un producto.
+
+26. Porque un solo caso no permite descartar la casualidad, ni conocer cuántas personas lo probaron y no mejoraron (esos casos no suelen contarse), y no compara con lo que habría pasado sin el remedio.
+
+27. Porque la antigüedad de una práctica no dice nada sobre si funciona: muchas prácticas antiguas eran ineficaces o peligrosas, igual que muchas sustancias «naturales» son tóxicas. Lo que demuestra que algo funciona son los datos, no cuánto tiempo lleve usándose.
+
+28. Porque convierte cualquier resultado en una confirmación: si los datos apoyan la idea, «funciona»; si no la apoyan, es que «la ocultan». Una afirmación compatible con cualquier resultado posible no puede ser puesta a prueba y por tanto no aporta información.
+
+29. Respuesta libre; debe repasar la tabla completa (falsabilidad, testimonios, apelación a lo natural, si cambia con el tiempo, uso de palabras vacías, conspiración, venta de producto) aplicada al caso elegido, con la fuente del anuncio citada.
+
+30. Es el rasgo de la **conspiración**: sugiere que existe un colectivo (los médicos) que oculta información por interés propio. Resulta eficaz porque apela a la desconfianza hacia las instituciones y hace que rechazar la idea parezca sospechoso, sin necesidad de aportar ninguna prueba a favor del producto.

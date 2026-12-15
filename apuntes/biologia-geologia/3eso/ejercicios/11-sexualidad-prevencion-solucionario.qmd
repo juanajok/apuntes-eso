@@ -1,0 +1,82 @@
+---
+title: "Solucionario — Sexualidad, prevención y responsabilidad"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 11
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/11-sexualidad-prevencion-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. Sexo y sexualidad no son lo mismo
+
+1. El sexo se refiere al conjunto de rasgos biológicos de una persona —cromosomas, gónadas, hormonas, genitales—. La sexualidad es algo mucho más amplio: una dimensión de la persona que incluye los afectos, los vínculos con los demás, la identidad, la comunicación y el deseo, y que no se reduce a lo biológico ni a la reproducción.
+
+2. Es hacia quién siente atracción una persona.
+
+3. Porque la sexualidad no aparece de golpe en un momento concreto ni desaparece después: forma parte de la persona desde que nace, se expresa de formas distintas en cada etapa de la vida y sigue estando presente en la vida adulta y en la vejez, cambiando de forma pero sin dejar de existir.
+
+4. Falla en tratar como un problema o un defecto algo que forma parte de la variabilidad humana normal. La orientación sexual no es una decisión que haya que justificar ni «corregir»: cada persona tiene derecho a vivir la suya sin dar explicaciones, y juzgarla o señalarla no es una simple opinión, es una forma de discriminación.
+
+5. Una opinión legítima podría ser, por ejemplo, decir «a mí no me atraen las mismas películas que a mi hermano», expresando un gusto personal sin afectar a nadie. Un acto de discriminación sería, en cambio, reírse de un compañero delante de toda la clase por cómo se viste o por quién le gusta, señalándolo y haciendo que se sienta excluido por algo que no ha elegido y que no perjudica a nadie.
+
+## Soluciones — 2. El consentimiento
+
+6. Libre, informado, específico, reversible y consciente.
+
+7. No. La ausencia de un «no» no equivale a un «sí»: el silencio, la duda o quedarse paralizado no son formas de expresar consentimiento, porque el consentimiento tiene que darse de manera activa y consciente, no deducirse de que la otra persona no se haya negado.
+
+8. Consentir es acceder a algo porque realmente se quiere, con libertad. Ceder es acceder por otro motivo distinto, como el miedo a que la otra persona se enfade o la incomodidad de decir que no. Por ejemplo, aceptar ir a una fiesta que no apetece nada solo para que un grupo de amigos deje de insistir es ceder, no consentir de verdad.
+
+9. Ignora que el consentimiento es específico y reversible: que alguien no protestara en una ocasión anterior no significa que haya dado un permiso válido para todas las veces siguientes. Cada situación requiere que se pregunte y se acuerde de nuevo, precisamente porque el consentimiento puede cambiar de una vez a otra.
+
+10. La señal de alarma que aparece es el chantaje emocional, disfrazado de una supuesta prueba de amor: se da a entender que si la otra persona quisiera de verdad, no necesitaría que se le explicaran las cosas, cuando en realidad toda relación sana necesita comunicación explícita. No es una muestra de buen trato porque traslada la responsabilidad de adivinar a la otra persona y convierte la falta de comunicación en un reproche, en lugar de resolver el problema hablando con claridad.
+
+## Soluciones — 3. Asertividad: decir lo que se piensa sin agredir
+
+11. Es la capacidad de expresar con claridad lo que se quiere y lo que no se quiere, defendiendo la propia posición sin agredir ni descalificar a la otra persona.
+
+12. «Bueno, vale, como quieras» es una respuesta **pasiva**, porque acaba cediendo sin decir lo que realmente se piensa. «Prefiero no ir, y no voy a cambiar de idea» es **asertiva**, porque expresa con claridad la postura sin atacar a nadie. «Eres un plasta, deja de insistir» es **agresiva**, porque descalifica a la otra persona en lugar de limitarse a exponer la propia decisión.
+
+13. Consiste en repetir con calma la misma idea, sin dejarse arrastrar a justificarla ni a discutir cada vez que la otra persona insiste. Por ejemplo, ante la insistencia repetida de alguien, responder varias veces seguidas «te he dicho que prefiero no ir» sin añadir más argumentos ni entrar en la discusión.
+
+14. Porque hablar en primera persona describe lo que uno mismo siente o decide, sin atribuir intenciones a la otra persona ni convertir la conversación en un ataque; eso reduce la sensación de estar siendo acusado y facilita que el mensaje se escuche sin generar una respuesta defensiva. Acusar directamente («tú siempre») suele provocar que la otra persona se ponga a la defensiva y deje de escuchar el contenido real del mensaje.
+
+15. Por ejemplo: «No es que no confíe en el grupo, es que hoy prefiero no ir, y eso no tiene por qué significar nada más».
+
+## Soluciones — 4. Las infecciones de transmisión sexual
+
+16. Víricas, por ejemplo: VIH, VPH y herpes genital. Bacterianas, por ejemplo: sífilis y gonorrea.
+
+17. El preservativo, porque es el único método que pone una barrera física entre los fluidos y, al mismo tiempo, impide el paso de los gametos.
+
+18. Porque una persona puede tener la infección y encontrarse perfectamente bien, sin saberlo ella misma, y seguir manteniendo relaciones sin protección pensando que no hay ningún riesgo. Al no haber síntomas que avisen, la infección puede transmitirse sin que nadie sea consciente de lo que está ocurriendo, lo que facilita que se extienda más.
+
+19. Porque la sífilis está causada por una bacteria, y las infecciones bacterianas se curan con antibióticos, que actúan sobre estructuras propias de las bacterias. El herpes genital, en cambio, está causado por un virus, y los antibióticos no tienen ningún efecto sobre los virus; por eso el herpes no se cura, sino que se controla, con periodos sin síntomas y brotes puntuales.
+
+20. Una prueba realizada hace un año solo informa de la situación que había en ese momento concreto, no de lo que ha ocurrido después. Si esa persona ha mantenido relaciones nuevas sin protección desde entonces, ha podido exponerse a una infección en cualquiera de ellas, así que el resultado de aquel análisis no dice nada sobre su estado actual.
+
+## Soluciones — 5. Los métodos anticonceptivos
+
+21. Es un método **intrauterino**. Actúa dificultando la fecundación y la implantación del óvulo fecundado, sin depender de hormonas.
+
+22. El de barrera, y en concreto el preservativo.
+
+23. La doble protección consiste en combinar el preservativo con otro método, por ejemplo uno hormonal, para conseguir a la vez una alta eficacia frente al embarazo y protección frente a las ITS. Se recomienda porque los métodos hormonales, el DIU o los métodos definitivos evitan el embarazo pero no protegen frente a ninguna infección, así que usar solo uno de ellos deja sin cubrir el riesgo de contagio.
+
+24. Porque ese método se basa en calcular el día en que se produce la ovulación a partir de la duración habitual del ciclo, y en la adolescencia los ciclos son especialmente irregulares y variables de un mes a otro. Calcular con precisión un día fértil que en realidad cambia constantemente no es fiable, y además los espermatozoides pueden sobrevivir varios días, lo que amplía todavía más el margen de error.
+
+25. Que no haya ocurrido un embarazo hasta ahora no significa que el método sea seguro, sino que puede deberse en parte al azar: puede haber espermatozoides presentes antes de la eyaculación, y el control necesario para retirarse siempre a tiempo puede fallar en cualquier momento. Cada relación es, en cierto modo, una nueva oportunidad para que ese fallo ocurra, así que la ausencia de problemas previos no garantiza nada sobre el futuro.
+
+## Soluciones — 6. Dónde preguntar
+
+26. Por ejemplo, el centro de salud o centro joven y el departamento de orientación del centro educativo.
+
+27. No es plenamente fiable. Las amistades suelen repetir lo que han oído a otras personas, sin comprobar si es correcto, así que un error puede transmitirse de una persona a otra sin que nadie lo corrija, incluso con buena intención.
+
+28. Porque la pornografía es un producto guionizado, interpretado y editado con fines comerciales, no un reflejo fiel de cómo son los cuerpos, las reacciones o las relaciones reales. Aprender de ahí cómo funcionan las relaciones sexuales es como aprender a conducir viendo una película de persecuciones: no solo no informa correctamente, sino que puede transmitir una idea equivocada de aspectos tan importantes como el consentimiento y el respeto mutuo.
+
+29. Esa cuenta falla en varios de los criterios: quien firma no parece ser un profesional identificable de la salud, el fin de la publicación es vender un producto y no informar de manera desinteresada, y no aporta ninguna evidencia científica contrastable que respalde lo que promete. Por esos tres motivos, no puede considerarse una fuente fiable sobre salud sexual.
+
+30. Le diría que la atención en un centro de salud o centro joven es gratuita y confidencial, también para menores de edad, y que el personal que atiende es profesional y está para ayudar, no para juzgar. Hacerse una prueba o resolver una duda allí no es distinto de hacerse cualquier otro análisis médico, y no tiene por qué implicar que sus padres se enteren si él no quiere contárselo.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Traslación, giro y simetría axial de un mismo triángulo</title>
+  <desc id="desc">Tres paneles, cada uno con un triángulo escaleno en color oscuro y una copia transformada en un color distinto. En el panel izquierdo, la copia azul está desplazada respecto al triángulo original según un vector, dibujado como una flecha entre ambos: es una traslación. En el panel central, la copia naranja está girada 90 grados alrededor de un punto marcado como centro, con un arco que señala el ángulo de giro. En el panel derecho hay una recta vertical discontinua que actúa de eje de simetría, y la copia dorada es el reflejo especular del triángulo original al otro lado de esa recta, como en un espejo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5"
+          markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/>
+  </marker>
+  <text x="120" y="28" class="tt" text-anchor="middle">Traslación</text>
+  <text x="120" y="46" class="pq" text-anchor="middle">según un vector</text>
+  <polygon points="70,220 140,230 90,150" fill="none" stroke="#1f2933" stroke-width="2.2"/>
+  <polygon points="130,180 200,190 150,110" fill="#cfe4f0" stroke="#3d7ea6" stroke-width="2.2"/>
+  <line x1="90" y1="150" x2="150" y2="110" stroke="#1f2933" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#flecha)"/>
+  <text x="128" y="122" class="pq" text-anchor="middle">vector</text>
+  <text x="120" y="300" class="pq" text-anchor="middle">original (gris) y trasladado (azul)</text>
+  <text x="350" y="28" class="tt" text-anchor="middle">Giro</text>
+  <text x="350" y="46" class="pq" text-anchor="middle">centro O, 90°</text>
+  <polygon points="290,240 360,250 330,170" fill="none" stroke="#1f2933" stroke-width="2.2"/>
+  <polygon points="330,160 320,230 400,200" fill="#f5d0c5" stroke="#c0563a" stroke-width="2.2"/>
+  <path d="M 320 220 A 60 60 0 0 0 340 155" fill="none" stroke="#7b8794" stroke-width="1.4"/>
+  <circle cx="350" cy="220" r="4" fill="#1f2933"/>
+  <text x="358" y="216" class="pq" text-anchor="start">O</text>
+  <text x="365" y="185" class="pq" text-anchor="start">90°</text>
+  <text x="350" y="300" class="pq" text-anchor="middle">original (gris) y girado (naranja)</text>
+  <text x="580" y="28" class="tt" text-anchor="middle">Simetría axial</text>
+  <text x="580" y="46" class="pq" text-anchor="middle">eje de simetría</text>
+  <line x1="580" y1="90" x2="580" y2="280" stroke="#52606d" stroke-width="2" stroke-dasharray="6 4"/>
+  <polygon points="510,260 560,270 530,190" fill="none" stroke="#1f2933" stroke-width="2.2"/>
+  <polygon points="650,260 600,270 630,190" fill="#f3e3c3" stroke="#c99a2e" stroke-width="2.2"/>
+  <line x1="510" y1="260" x2="650" y2="260" stroke="#e4e7eb" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <line x1="530" y1="190" x2="630" y2="190" stroke="#e4e7eb" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text x="580" y="300" class="pq" text-anchor="middle">original (gris) y reflejado (dorado)</text>
+</svg>

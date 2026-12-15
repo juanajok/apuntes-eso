@@ -1,0 +1,385 @@
+---
+title: "La geosfera: la Tierra por dentro"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 2
+sesiones_estimadas: 7
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Geología"
+saberes_basicos: >
+  Análisis de la estructura básica de la geosfera. La geosfera: estructura y
+  composición de corteza, manto y núcleo. Uso de modelos básicos para la
+  representación y comprensión de procesos o elementos de la naturaleza.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+    donde: "Apartados 2 y 3: leer el corte de la Tierra por capas y la tabla de profundidades, y sacar de ahí en qué capa está un punto dado."
+  - codigo: "4.1"
+    texto: "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando conocimientos, datos e informaciones aportadas o recursos digitales."
+    donde: "Apartado 4: explicar por qué el interior está caliente y por qué el núcleo externo líquido produce el campo magnético, a partir de los datos de la tabla."
+objetivos:
+  - "Nombrar las capas de la geosfera y ordenarlas por profundidad"
+  - "Indicar el estado y la composición aproximada de cada capa"
+  - "Interpretar un corte de la Tierra y situar en él una profundidad dada"
+  - "Distinguir corteza continental de corteza oceánica"
+  - "Explicar con qué pruebas se conoce el interior si nadie ha bajado hasta allí"
+fuentes:
+  - id: mareaverde
+    documento: "cn/Temas_1/1_Tema_05_La_geosfera.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del alcance y la secuencia habituales del tema en 1º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/investigando_geodiversidad"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta de qué actividades se proponen sobre la estructura de la Tierra. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Nombrar las capas de la geosfera y ordenarlas por profundidad"
+    actividades: "Apartado 2 (Tres capas: corteza, manto y núcleo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Indicar el estado y la composición aproximada de cada capa"
+    actividades: "Apartado 2 (Tres capas: corteza, manto y núcleo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Interpretar un corte de la Tierra y situar en él una profundidad dada"
+    actividades: "Apartado 2 (Tres capas: corteza, manto y núcleo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Distinguir corteza continental de corteza oceánica"
+    actividades: "Apartado 3 (La corteza no es igual en todas partes), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar con qué pruebas se conoce el interior si nadie ha bajado hasta allí"
+    actividades: "Apartado 4 (Cómo se sabe todo esto), ejercicios de esa sección"
+    criterio: "4.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El agujero más profundo del mundo\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 1º ESO |
+| **Bloque** | B · Geología |
+| **Sesiones** | 7 |
+| **Se da por sabido** | Restar números de cuatro cifras; leer una tabla; el concepto de densidad a nivel intuitivo |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Nombrar** las capas de la geosfera y ordenarlas por profundidad.
+2. **Indicar** el estado y la composición aproximada de cada capa.
+3. **Interpretar** un corte de la Tierra y situar en él una profundidad dada.
+4. **Distinguir** la corteza continental de la oceánica.
+5. **Explicar** cómo se conoce el interior si nadie ha bajado hasta allí.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $2\,900 - 70$ y $6\,371 - 5\,150$.
+2. ¿Qué es más denso: el hierro o el corcho?
+3. ¿En qué estado está una sustancia que fluye y toma la forma del recipiente?
+4. Del tema 1: ¿qué es un modelo científico?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2\,900 - 70 = 2\,830$ y $6\,371 - 5\,150 = 1\,221$.
+2. El **hierro**, con muchísima diferencia.
+3. En estado **líquido**.
+4. Una representación simplificada de algo que no podemos ver, hecha para explicar lo que sí observamos.
+
+La 4 es la clave del tema: nadie ha visto el interior de la Tierra, así que todo
+lo que vas a estudiar aquí es un modelo.
+:::
+
+## El agujero más profundo del mundo
+
+Entre 1970 y 1989, en la península de Kola, al norte de Rusia, un equipo perforó
+el pozo más profundo jamás excavado. Llegaron a algo más de **12 kilómetros**.
+
+Tardaron casi veinte años, la broca alcanzó temperaturas para las que no estaba
+diseñada y al final tuvieron que parar.
+
+Doce kilómetros suena a muchísimo. Pero el radio de la Tierra es de **6 371
+kilómetros**. Es decir, aquella hazaña no llegó ni al **0,2 %** del camino hasta
+el centro. Comparado con el planeta entero, apenas se rascó la cáscara.
+
+**Entonces, ¿cómo sabemos lo que hay debajo?**
+
+## 1. La geosfera y las otras esferas
+
+La Tierra se estudia dividiéndola en cuatro partes, y este curso vas a ver tres
+de ellas en temas distintos:
+
+| Esfera | Qué es | Dónde se estudia |
+|---|---|---|
+| **Geosfera** | La parte rocosa, desde la superficie hasta el centro | Este tema |
+| **Atmósfera** | La capa de gases que la rodea | Tema 4 |
+| **Hidrosfera** | Toda el agua del planeta | Tema 5 |
+| **Biosfera** | El conjunto de los seres vivos | Temas 7 a 10 |
+
+La **geosfera** es con diferencia la más grande de las cuatro: es prácticamente
+todo el planeta. Lo demás es una capa fina por encima.
+
+::: {.callout-note title="Vocabulario"}
+- **Geosfera**: la parte sólida y rocosa de la Tierra, desde la superficie hasta el centro.
+- **Capa**: cada una de las zonas concéntricas en que se divide la geosfera.
+:::
+
+### Ejercicios
+
+1. ● ¿Cómo se llama la parte rocosa de la Tierra?
+2. ● ¿Qué esfera contiene toda el agua del planeta?
+3. ●● ¿En cuál de las cuatro esferas estás tú ahora mismo? Puede ser más de una.
+4. ●●● La geosfera es la más grande de las cuatro. Explica por qué, entonces, la vida se concentra en una franja finísima.
+
+## 2. Tres capas: corteza, manto y núcleo
+
+La geosfera no es una bola uniforme de piedra. Está formada por **capas**, y
+cada una tiene su composición, su estado y su temperatura.
+
+| Capa | Desde | Hasta | Estado | De qué está hecha |
+|---|---|---|---|---|
+| **Corteza** | 0 km | 5-70 km | Sólida | Rocas ligeras, sobre todo silicatos |
+| **Manto** | 70 km | 2 900 km | Sólido, pero fluye muy despacio | Silicatos de hierro y magnesio |
+| **Núcleo externo** | 2 900 km | 5 150 km | **Líquido** | Hierro y níquel |
+| **Núcleo interno** | 5 150 km | 6 371 km | Sólido | Hierro y níquel |
+
+![Las capas están dibujadas **en proporción**. Casi todos los esquemas engordan la corteza para que se vea, y con eso se acaba creyendo que es una capa importante. No lo es: es la línea del borde.](figuras/capas-geosfera.svg){#fig-geosfera fig-alt="Un cuarto de circunferencia que representa el radio terrestre de 6371 kilómetros, con las capas a escala. La corteza, de 0 a 70 kilómetros, es una línea finísima en el borde exterior. El manto, de 70 a 2900 kilómetros, ocupa la mayor parte del dibujo. El núcleo externo, de 2900 a 5150 kilómetros, es la única capa líquida. El núcleo interno, de 5150 kilómetros al centro, vuelve a ser sólido."}
+
+Tres cosas que conviene fijar antes de seguir:
+
+- **El manto es la capa gorda.** Ocupa casi todo el volumen del planeta: unos
+  2 830 km de espesor frente a los 70 km escasos de la corteza.
+- **Hacia dentro, todo aumenta**: la temperatura, la presión y la densidad. El
+  centro anda por los 5 000 ºC, parecido a la superficie del Sol.
+- **El núcleo interno está más caliente que el externo y aun así es sólido.**
+  Parece imposible, y tiene explicación: lo aplasta tanta presión que no puede
+  fundirse.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que el manto es un mar de lava líquida sobre el que flotan los
+continentes.
+
+**El manto es sólido.** Lo que ocurre es que, sometido a esas presiones y
+durante millones de años, se deforma y fluye muy lentamente, unos pocos
+centímetros al año. Es sólido como lo es el hielo de un glaciar, que también
+avanza sin dejar de ser hielo.
+
+La lava de los volcanes es roca fundida, sí, pero procede de bolsas concretas y
+es una parte minúscula del manto, no el manto entero.
+:::
+
+### Ejemplo resuelto
+
+*¿Qué espesor tiene el manto?*
+
+Miramos la tabla: empieza donde acaba la corteza, a unos 70 km, y termina a
+2 900 km.
+
+$$2\,900 - 70 = 2\,830\ \text{km}$$
+
+Casi **2 830 kilómetros**. Compáralo con los 12 km del pozo de Kola: ni siquiera
+atravesó la corteza.
+
+### Ejemplo a medias
+
+*¿Qué espesor tiene el núcleo interno?*
+
+$$6\,371 - 5\,150 = \underline{\phantom{1\,221}}\ \text{km}$$
+
+### Ejercicios
+
+1. ● Ordena de fuera hacia dentro: manto, núcleo interno, corteza, núcleo externo.
+2. ● ¿Cuál es la única capa líquida?
+3. ●● ¿Qué espesor tiene el núcleo externo? Calcúlalo con la tabla.
+4. ●● ¿En qué capa estarías a 1 500 km de profundidad? ¿Y a 6 000 km?
+5. ●●● El núcleo interno está más caliente que el externo y sin embargo es sólido. Explica por qué.
+
+## 3. La corteza no es igual en todas partes
+
+La corteza es la capa que pisas, y tiene dos variedades muy distintas:
+
+| | Corteza continental | Corteza oceánica |
+|---|---|---|
+| **Dónde está** | Bajo los continentes | Bajo los océanos |
+| **Espesor** | 30-70 km | 5-10 km |
+| **Roca principal** | Granito | Basalto |
+| **Densidad** | Menor | Mayor |
+| **Antigüedad** | Hasta 4 000 millones de años | Menos de 200 millones |
+
+Fíjate en la última fila, que es la más sorprendente: **el fondo de los océanos
+es muchísimo más joven que los continentes**. Se está fabricando y destruyendo
+continuamente, mientras que los continentes se conservan.
+
+Y fíjate también en el espesor: la corteza es más gruesa justo donde hay
+montañas. Bajo el Himalaya llega a los 70 km; bajo el Atlántico, a 7 u 8. Una
+cordillera no es solo lo que sobresale: tiene también una raíz hacia abajo.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 2: si la corteza continental es menos densa que la oceánica, y ya
+sabes que lo menos denso tiende a quedar por encima, ¿por qué crees que los
+continentes están más altos que el fondo del mar?
+:::
+
+### Ejercicios
+
+1. ● ¿Cuál es más gruesa: la corteza continental o la oceánica?
+2. ● ¿Qué roca predomina en el fondo de los océanos?
+3. ●● ¿Por qué la corteza oceánica es mucho más joven que la continental?
+4. ●●● Bajo una cordillera la corteza es más gruesa. Relaciónalo con lo que sabes de densidad.
+
+## 4. Cómo se sabe todo esto
+
+Aquí está lo interesante del tema. Nadie ha bajado nunca más allá de 12 km, y
+sin embargo la tabla del apartado 2 está llena de datos. ¿De dónde salen?
+
+De **pruebas indirectas**, que son las que se obtienen midiendo algo en
+superficie y deduciendo lo que hay debajo.
+
+### 4.1 Los terremotos
+
+Es la prueba principal. Cuando se produce un terremoto, las vibraciones
+—llamadas **ondas sísmicas**— atraviesan el planeta y salen por el otro lado,
+donde se registran con aparatos.
+
+Y esas ondas cambian de velocidad y de dirección según el material que
+atraviesan. Midiendo cuándo llegan y por dónde, se deduce qué hay dentro, igual
+que un médico deduce lo que hay bajo la piel con una ecografía.
+
+Un dato concreto y muy revelador: hay un tipo de onda sísmica que **no puede
+atravesar líquidos**. Esas ondas dejan una «zona de sombra» al otro lado del
+planeta donde no llegan nunca. Esa sombra es la prueba de que el núcleo externo
+es líquido.
+
+### 4.2 Otras pruebas
+
+- **La densidad del planeta.** Se puede calcular la masa y el volumen de la
+  Tierra, y sale una densidad media mucho mayor que la de las rocas de la
+  superficie. Conclusión: dentro tiene que haber algo bastante más denso, como
+  el hierro.
+- **Los meteoritos.** Muchos se formaron a la vez que la Tierra y a partir del
+  mismo material. Los hay rocosos y los hay metálicos, de hierro y níquel: una
+  pista de lo que puede haber en el núcleo.
+- **El campo magnético.** La Tierra se comporta como un imán gigante, y eso
+  requiere metal líquido en movimiento. Encaja exactamente con un núcleo externo
+  de hierro fundido y girando.
+
+::: {.callout-tip title="Recuerda"}
+Todo lo que sabes del interior de la Tierra es un **modelo**, como viste en el
+tema 1: una explicación que encaja con todas las pruebas disponibles. No es una
+foto.
+
+Y como todo modelo, se ha ido corrigiendo. El núcleo interno sólido no se
+descubrió hasta 1936, y quien lo dedujo fue la sismóloga danesa **Inge
+Lehmann**, analizando ondas que llegaban donde no debían.
+:::
+
+### Ejemplo resuelto
+
+*Un terremoto en Chile se registra en un observatorio de Japón, pero cierto tipo
+de ondas no llega nunca. ¿Qué se deduce?*
+
+Que en el camino, es decir, en el interior del planeta, hay algo que esas ondas
+no pueden atravesar.
+
+Como sabemos que ese tipo de onda no se propaga por los líquidos, la conclusión
+es que **hay una capa líquida en el interior**: el núcleo externo.
+
+Fíjate en el razonamiento: no hemos visto el núcleo. Hemos visto **dónde no
+llega una onda**, y de ahí hemos deducido lo que hay.
+
+### Ejercicios
+
+1. ● ¿Cuál es la principal prueba indirecta del interior de la Tierra?
+2. ●● ¿Qué demuestra la «zona de sombra» de las ondas sísmicas?
+3. ●● ¿Por qué la densidad media del planeta indica que hay hierro dentro?
+4. ●● ¿Qué relación hay entre el núcleo externo líquido y la brújula?
+5. ●●● Si mañana se perforase un pozo de 100 km, ¿cambiaría mucho lo que sabemos? Razónalo.
+
+## Resumen visual
+
+**Las capas, de fuera adentro**
+
+| Capa | Profundidad | Estado | Material |
+|---|---|---|---|
+| Corteza | 0 - 70 km | Sólida | Silicatos ligeros |
+| Manto | 70 - 2 900 km | Sólido que fluye | Silicatos de Fe y Mg |
+| Núcleo externo | 2 900 - 5 150 km | Líquido | Hierro y níquel |
+| Núcleo interno | 5 150 - 6 371 km | Sólido | Hierro y níquel |
+
+Hacia el centro aumentan **temperatura, presión y densidad**.
+
+**Los dos tipos de corteza**
+
+| Continental | Oceánica |
+|---|---|
+| 30-70 km · granito · menos densa · muy antigua | 5-10 km · basalto · más densa · joven |
+
+**Cómo lo sabemos**
+
+Ondas sísmicas (la prueba principal) · densidad media del planeta · meteoritos ·
+campo magnético.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. La geosfera tiene cuatro capas: corteza, manto, núcleo externo y núcleo interno.
+2. El manto es sólido aunque fluya despacio; el único líquido es el núcleo externo.
+3. Hacia el centro aumentan la temperatura, la presión y la densidad.
+4. Hay dos cortezas: la continental es gruesa, ligera y antigua; la oceánica es fina, densa y joven.
+5. Todo esto se deduce de pruebas indirectas, sobre todo de cómo viajan las ondas de los terremotos.
+:::
+
+## Autoevaluación
+
+1. Nombra las cuatro capas de la geosfera ordenadas desde la superficie.
+2. Indica el estado de cada una de esas cuatro capas.
+3. **Verdadero o falso, justificando:** «El manto es un océano de lava líquida».
+4. Calcula el espesor del núcleo externo con los datos de la tabla.
+5. ¿En qué capa te encontrarías a 3 000 km de profundidad? ¿Y a 40 km?
+6. Explica dos diferencias entre la corteza continental y la oceánica.
+7. **Encuentra el error.** Un alumno escribe: «Sabemos cómo es el interior de la Tierra porque se han hecho pozos hasta el manto». ¿Qué falla?
+8. ¿Qué prueba tenemos de que el núcleo externo es líquido?
+9. ¿Por qué el núcleo interno es sólido si está más caliente que el externo?
+10. Explica por qué lo que sabemos del interior de la Tierra se llama «modelo» y no «descripción».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Corteza, manto, núcleo externo y núcleo interno.
+
+2. Corteza: **sólida**. Manto: **sólido**, aunque se deforma y fluye muy lentamente. Núcleo externo: **líquido**. Núcleo interno: **sólido**.
+
+3. **Falso.** El manto es sólido. Fluye a unos pocos centímetros al año por efecto de la presión y el tiempo, igual que el hielo de un glaciar avanza sin dejar de ser hielo. La lava de los volcanes procede de bolsas concretas, no de un manto fundido.
+
+4. $5\,150 - 2\,900 = 2\,250$ km.
+
+5. A 3 000 km estarías en el **núcleo externo** (empieza en 2 900). A 40 km, en la **corteza** si es continental; bajo el océano ya estarías en el manto.
+
+6. Dos cualesquiera: la continental mide 30-70 km y la oceánica 5-10 km; la continental es de granito y la oceánica de basalto; la continental es menos densa; la continental puede tener miles de millones de años y la oceánica menos de 200 millones.
+
+7. El pozo más profundo del mundo llegó a algo más de **12 km**, ni siquiera atravesó la corteza. Nadie ha llegado al manto. Lo que sabemos procede de **pruebas indirectas**, sobre todo de las ondas sísmicas.
+
+8. Que cierto tipo de ondas sísmicas no atraviesa líquidos, y deja una zona de sombra al otro lado del planeta donde no se registran nunca. Esa sombra delata una capa líquida.
+
+9. Porque la presión que soporta es enormísima. Aunque la temperatura bastaría para fundirlo, la presión lo comprime tanto que no puede pasar a líquido.
+
+10. Porque nadie lo ha visto. Es una explicación construida para encajar con todas las pruebas indirectas que tenemos, y se ha ido corrigiendo según aparecían pruebas nuevas: el núcleo interno, por ejemplo, no se descubrió hasta 1936.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Nombrar y ordenar las capas | | | |
+| Decir el estado y la composición de cada una | | | |
+| Situar una profundidad en el corte | | | |
+| Distinguir las dos cortezas | | | |
+| Explicar las pruebas indirectas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Placas tectónicas"** — PhET Interactive Simulations, Universidad de Colorado. Permite construir cortezas de distinto tipo y ver cómo se comportan según su densidad y su espesor. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/plate-tectonics>
+- **Instituto Geológico y Minero de España (IGME-CSIC)** — Organismo público de investigación geológica. Publica mapas geológicos y material divulgativo sobre la estructura y la historia de la Tierra. <https://www.igme.es/>

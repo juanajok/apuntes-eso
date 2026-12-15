@@ -1,0 +1,452 @@
+---
+title: "Salud y enfermedad: los agentes infecciosos"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 9
+sesiones_estimadas: 6
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "Salud y enfermedad"
+saberes_basicos: >
+  Concepto de enfermedades infecciosas y no infecciosas: diferenciación en base
+  a su etiología. Virus y bacterias infecciosas. Razonamiento acerca de las
+  medidas de prevención y tratamientos de las enfermedades infecciosas en
+  función de su agente causal y reflexión sobre la importancia del uso adecuado
+  de los antibióticos.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar conceptos y procesos biológicos y geológicos interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica y obteniendo conclusiones fundamentadas."
+    donde: "Apartado 4: leer una tabla de agentes causales y deducir de ella qué tratamiento tiene sentido y cuál no."
+  - codigo: "2.2"
+    texto: "Reconocer la información sobre temas biológicos y geológicos con base científica, distinguiéndola de pseudociencias, bulos, teorías conspiratorias y creencias infundadas y manteniendo una actitud escéptica ante estos."
+    donde: "Apartado 5: los bulos más extendidos sobre antibióticos y sobre remedios para infecciones, analizados con lo aprendido en el tema 1."
+  - codigo: "5.3"
+    texto: "Proponer y adoptar, hábitos saludables responsables, analizando las acciones propias y ajenas con actitud crítica y a partir de fundamentos fisiológicos."
+    donde: "Apartado 5: por qué terminar un tratamiento o lavarse las manos funciona, explicado por el mecanismo y no por obediencia."
+objetivos:
+  - "Distinguir enfermedad infecciosa de no infecciosa según su causa"
+  - "Identificar los principales tipos de agente patógeno"
+  - "Explicar por qué un virus no es un ser vivo y qué implica para su tratamiento"
+  - "Razonar qué tratamiento corresponde a cada agente causal"
+  - "Explicar la resistencia a los antibióticos y cómo se genera"
+fuentes:
+  - id: edad-ministerio
+    documento: "3esobiologia"
+    autoria: "Proyecto ED@D, Ministerio de Educación"
+    uso: "consulta del alcance y la secuencia habituales del bloque de salud en 3º ESO. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: edia
+    documento: "biologia_geologia/gabinete-microbiologico_web"
+    autoria: "Proyecto EDIA, CeDeC (INTEF)"
+    uso: "consulta del enfoque con que se plantean los microorganismos y la enfermedad en secundaria. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Distinguir enfermedad infecciosa de no infecciosa según su causa"
+    actividades: "Apartado 1 (Salud, enfermedad y causas), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Identificar los principales tipos de agente patógeno"
+    actividades: "Apartado 2 (Los agentes patógenos), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Explicar por qué un virus no es un ser vivo y qué implica para su tratamiento"
+    actividades: "Apartado 2 (Los agentes patógenos), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Razonar qué tratamiento corresponde a cada agente causal"
+    actividades: "Apartado 4 (Los antibióticos y su límite), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Explicar la resistencia a los antibióticos y cómo se genera"
+    actividades: "Apartado 4 (Los antibióticos y su límite), ejercicios de esa sección"
+    criterio: "1.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Un frasco olvidado en verano\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · Salud y enfermedad |
+| **Sesiones** | 6 |
+| **Se da por sabido** | Los cinco reinos y los virus (1º ESO); la microbiota (tema 5); fuentes fiables (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Distinguir** enfermedad infecciosa de no infecciosa.
+2. **Identificar** los principales tipos de agente patógeno.
+3. **Explicar** por qué un virus no es un ser vivo y qué implica.
+4. **Razonar** qué tratamiento corresponde a cada agente.
+5. **Explicar** cómo se genera la resistencia a los antibióticos.
+
+## ¿Qué necesitas recordar?
+
+1. De 1º ESO: ¿a qué reino pertenecen las bacterias y qué tipo de célula tienen?
+2. De 1º ESO: ¿son los virus seres vivos? ¿Por qué?
+3. Del tema 5: ¿qué es la microbiota y para qué sirve?
+4. Si tienes gripe, ¿te curará un antibiótico?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. Al reino **moneras**, y su célula es **procariota**: sin núcleo.
+2. **No** se consideran seres vivos: no tienen célula, no se nutren y solo se
+   reproducen dentro de otra célula.
+3. El conjunto de bacterias que viven en nuestro intestino y nos benefician:
+   fermentan fibra, producen vitaminas y ocupan sitio a las dañinas.
+4. **No.** Y entender exactamente por qué es el objetivo de este tema.
+:::
+
+## Un frasco olvidado en verano
+
+En septiembre de 1928, Alexander Fleming volvió de vacaciones a su laboratorio de
+Londres. Había dejado unas placas con bacterias sin recoger.
+
+En una de ellas había crecido un moho por contaminación. Y alrededor del moho,
+las bacterias **habían desaparecido**: había un círculo limpio.
+
+Otro habría tirado la placa contaminada, que es lo que se hace normalmente.
+Fleming se preguntó qué estaba matando a las bacterias.
+
+Aquel moho era *Penicillium*, y la sustancia que producía, la **penicilina**. Se
+calcula que los antibióticos han salvado cientos de millones de vidas.
+
+Y hoy estamos en riesgo de perderlos. **¿Cómo puede dejar de funcionar un
+medicamento que funcionaba?**
+
+## 1. Salud, enfermedad y causas
+
+La **salud**, según la OMS, es el estado de bienestar físico, mental y social, no
+solo la ausencia de enfermedad. Una **enfermedad** es una alteración del
+funcionamiento normal del organismo.
+
+Y la primera clasificación útil es por su **causa**:
+
+| | **Infecciosas** | **No infecciosas** |
+|---|---|---|
+| **Causa** | Un organismo que invade el cuerpo | Cualquier otra cosa |
+| **¿Se contagian?** | **Sí** | **No** |
+| **Ejemplos** | Gripe, tuberculosis, malaria, covid | Diabetes, asma, cáncer, artrosis, anemia |
+
+Las **no infecciosas** tienen causas muy variadas: genéticas, degenerativas,
+carenciales, ambientales, o por estilo de vida. Y son con diferencia las que más
+muertes causan en países como el nuestro.
+
+::: {.callout-note title="Vocabulario"}
+- **Patógeno**: agente capaz de causar enfermedad.
+- **Infección**: entrada y multiplicación de un patógeno en el organismo.
+- **Contagio**: transmisión de un patógeno de un individuo a otro.
+- **Etiología**: la causa de una enfermedad.
+:::
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que todas las enfermedades se contagian.
+
+**Solo las infecciosas.** La diabetes, el asma o el cáncer no se pegan por
+compartir un vaso ni por estar cerca de alguien. Que una enfermedad sea grave o
+frecuente no la hace contagiosa.
+
+Y al revés: hay infecciosas leves —un resfriado— que se contagian con muchísima
+facilidad.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué diferencia hay entre una enfermedad infecciosa y una no infecciosa?
+2. ● Clasifica: gripe, diabetes, tuberculosis, asma.
+3. ●● ¿Es contagioso el cáncer? Justifícalo.
+4. ●●● ¿Por qué las enfermedades no infecciosas causan hoy más muertes que las infecciosas en España?
+
+## 2. Los agentes patógenos
+
+| Agente | Qué es | Enfermedades | Tratamiento |
+|---|---|---|---|
+| **Virus** | No son seres vivos; material genético en una cápsula | Gripe, sarampión, covid, sida, hepatitis | **Antivirales**; muchas veces solo se tratan los síntomas |
+| **Bacterias** | Procariotas | Tuberculosis, tétanos, salmonelosis, faringitis estreptocócica | **Antibióticos** |
+| **Hongos** | Eucariotas | Pie de atleta, candidiasis | **Antifúngicos** |
+| **Protozoos** | Eucariotas unicelulares | Malaria, toxoplasmosis | Antiparasitarios |
+| **Gusanos** | Pluricelulares | Tenia, anisakis | Antiparasitarios |
+
+Fíjate en la última columna: **cada tipo de agente necesita su propio tipo de
+medicamento**. No hay un tratamiento universal, y ese es el punto del que sale
+todo lo demás.
+
+### 2.1 Por qué los virus son distintos
+
+Recuerda de 1º: un virus **no es un ser vivo**. No tiene célula, no se nutre, no
+responde a estímulos. Es material genético envuelto en proteínas.
+
+Y solo se reproduce **dentro de una célula ajena**: la invade, secuestra su
+maquinaria y la obliga a fabricar copias del virus.
+
+Eso tiene una consecuencia enorme para el tratamiento. Un antibiótico funciona
+atacando estructuras propias de las bacterias —su pared, sus ribosomas, su forma
+de copiar el ADN—. Un virus **no tiene nada de eso**: usa la maquinaria de tu
+propia célula.
+
+Atacar a un virus es, por tanto, atacar a la célula que lo aloja. Por eso hay
+muchísimos antibióticos y muy pocos antivirales, y por eso los antivirales suelen
+ser específicos de un solo virus.
+
+### 2.2 Y la microbiota
+
+Del tema 5 recuerdas que en tu intestino viven billones de bacterias que te
+benefician. Conviene tenerlo presente aquí: **la inmensa mayoría de las bacterias
+no son patógenas**. Muchas son necesarias.
+
+Bacteria no es sinónimo de enfermedad.
+
+### Ejercicios
+
+1. ● Nombra tres tipos de agente patógeno con una enfermedad de cada uno.
+2. ● ¿Qué medicamento actúa contra las bacterias?
+3. ●● Explica por qué un virus no puede reproducirse por sí mismo.
+4. ●● ¿Por qué hay muchos antibióticos y pocos antivirales?
+5. ●●● Del tema 5: ¿por qué es incorrecto decir que las bacterias son «malas»?
+
+## 3. Cómo se transmiten
+
+| Vía | Cómo | Ejemplos | Cómo se corta |
+|---|---|---|---|
+| **Aérea** | Gotitas al hablar, toser o estornudar | Gripe, tuberculosis, covid | Ventilar, distancia, mascarilla |
+| **Digestiva** | Agua o alimentos contaminados | Salmonelosis, cólera, hepatitis A | Higiene alimentaria, agua potable |
+| **Contacto directo** | Piel, mucosas, heridas | Hongos, herpes | Higiene, no compartir toallas |
+| **Sexual** | Relaciones sin protección | VIH, sífilis, clamidia | Preservativo (tema 11) |
+| **Sanguínea** | Sangre, agujas, transfusiones | VIH, hepatitis B y C | Material estéril, control de sangre donada |
+| **Por vector** | Un animal transporta el patógeno | Malaria (mosquito), enfermedad de Lyme (garrapata) | Control del vector, repelentes |
+
+La utilidad de esta tabla está en la última columna: **si sabes cómo entra, sabes
+cómo cortarlo**. No hace falta memorizar medidas de prevención sueltas; se
+deducen de la vía.
+
+### Ejemplo resuelto
+
+*Aparece un brote de una enfermedad nueva en un colegio y se sospecha que se
+transmite por vía aérea. ¿Qué medidas tienen sentido y cuáles no?*
+
+Si la vía es aérea, la clave es el aire compartido:
+
+- **Tienen sentido**: ventilar las aulas, reducir aglomeraciones en interiores,
+  mascarilla, quedarse en casa con síntomas.
+- **No tienen sentido**, o muy poco: desinfectar exhaustivamente las superficies,
+  o prohibir compartir el material. Esas medidas atajarían una transmisión por
+  contacto, que no es la que hay.
+
+Fíjate en el razonamiento: la medida se elige **a partir de la vía**, no de la
+sensación de estar haciendo algo.
+
+### Ejercicios
+
+1. ● Nombra tres vías de transmisión con un ejemplo de cada una.
+2. ● ¿Qué es un vector?
+3. ●● ¿Qué medidas cortan una transmisión por vía digestiva?
+4. ●● ¿Por qué ventilar es eficaz contra una enfermedad de transmisión aérea?
+5. ●●● La malaria se transmite por un mosquito. Propón dos estrategias de control y di en qué punto de la cadena actúa cada una.
+
+### Ejemplo a medias
+
+*Clasifica estas cuatro enfermedades por el tipo de agente que las causa y di si
+un antibiótico serviría.*
+
+| Enfermedad | Agente | ¿Antibiótico? |
+|---|---|---|
+| Gripe | `________` | `______` |
+| Tuberculosis | `________` | `______` |
+| Pie de atleta | `________` | `______` |
+| Malaria | `________` | `______` |
+
+Y la conclusión que hay que saber explicar: un antibiótico solo actúa sobre
+`________________`, así que tomarlo para una gripe no solo no cura, sino que
+favorece las `________________________`.
+
+## 4. Los antibióticos y su límite
+
+Un **antibiótico** es una sustancia que mata bacterias o impide que se
+multipliquen. Y hay que decirlo con todas las letras:
+
+> **Los antibióticos NO funcionan contra los virus.**
+
+Ni contra la gripe, ni contra un resfriado, ni contra la mayoría de los dolores
+de garganta, que son víricos.
+
+| Enfermedad | Agente | ¿Antibiótico? |
+|---|---|---|
+| Gripe | Virus | **No** |
+| Resfriado común | Virus | **No** |
+| Covid | Virus | **No** |
+| Faringitis estreptocócica | Bacteria | **Sí** |
+| Tuberculosis | Bacteria | **Sí** |
+| Pie de atleta | Hongo | No: antifúngico |
+
+### 4.1 La resistencia: la respuesta a Fleming
+
+Ya podemos contestar a la pregunta del principio.
+
+Cuando tomas un antibiótico, mueren casi todas las bacterias. Pero en una
+población de millones puede haber alguna que, por azar, tenga una variante que la
+haga resistente.
+
+Esas sobreviven. Y como el antibiótico ha eliminado a toda su competencia,
+tienen el terreno libre para multiplicarse. La siguiente generación es resistente
+entera.
+
+$$\text{uso excesivo} \rightarrow \text{sobreviven las resistentes}
+\rightarrow \text{se multiplican} \rightarrow \text{el antibiótico deja de servir}$$
+
+No es que las bacterias «se acostumbren» individualmente: es que **seleccionamos**
+a las que ya eran resistentes. Es evolución en directo, y ocurre en semanas.
+
+La resistencia a los antibióticos es hoy uno de los problemas de salud pública
+más serios que existen: enfermedades que se curaban con una pastilla están
+volviendo a ser difíciles de tratar.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Dos ideas muy extendidas y las dos falsas:
+
+- **«Me he hecho resistente al antibiótico».** No. Quien se hace resistente es
+  **la bacteria**, no la persona.
+- **«Ya me encuentro bien, dejo de tomarlo».** Cuando desaparecen los síntomas
+  quedan bacterias vivas: precisamente las **más resistentes**, que son las que
+  más tardan en morir. Dejarlo entonces es seleccionarlas a propósito.
+:::
+
+### 4.2 Uso responsable
+
+Y ahora las normas se justifican solas:
+
+| Norma | Por qué |
+|---|---|
+| **Solo con receta** | Un médico distingue si el agente es bacteriano |
+| **Nunca para un virus** | No hace nada y sí selecciona resistencias |
+| **Terminar el tratamiento** | Las últimas en morir son las más resistentes |
+| **No automedicarse ni reutilizar sobras** | Cada bacteria necesita su antibiótico y su dosis |
+| **No dar los tuyos a otra persona** | Puede tener otra infección distinta |
+
+### Ejercicios
+
+1. ● ¿Sirve un antibiótico contra la gripe? ¿Por qué?
+2. ● ¿Qué medicamento se usa contra los hongos?
+3. ●● Explica cómo se genera una bacteria resistente.
+4. ●● ¿Por qué hay que terminar un tratamiento antibiótico aunque ya te encuentres bien?
+5. ●●● «Me he hecho resistente a los antibióticos.» Explica por qué esa frase está mal construida.
+
+## 5. Bulos sobre infecciones
+
+Este apartado aplica directamente lo del tema 1. Las enfermedades infecciosas son
+uno de los terrenos con más desinformación, y conviene reconocer los patrones.
+
+| Bulo frecuente | Por qué no se sostiene |
+|---|---|
+| «Los antibióticos curan cualquier infección» | Solo actúan sobre bacterias |
+| «Si tomo antibiótico, me curaré antes del resfriado» | No actúa sobre virus; solo selecciona resistencias |
+| «Este remedio natural mata el virus» | «Natural» no significa eficaz; habría que ver el ensayo |
+| «Las enfermedades se curan reforzando las defensas» | El sistema inmunitario no se «refuerza» a voluntad (tema 10) |
+| «Antes no había tantas enfermedades» | Había más, y mataban más; lo que ha mejorado es el diagnóstico |
+
+Aplica el método del tema 1: busca la fuente original, mira quién lo firma, mira
+si vende algo, y comprueba qué dicen los organismos oficiales.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 1: uno de los rasgos de una pseudociencia era apelar a lo natural.
+Explica por qué «es natural» no dice nada sobre si un remedio funciona, usando
+como contraejemplo algo natural y peligroso.
+:::
+
+### Ejercicios
+
+1. ● ¿Por qué un antibiótico no acorta un resfriado?
+2. ●● Analiza este mensaje con los criterios del tema 1: «Un médico revela el remedio natural que la industria no quiere que sepas».
+3. ●● ¿Por qué parece que «antes había menos enfermedades»?
+4. ●●● Busca una afirmación sobre salud que circule ahora y compruébala paso a paso. Cita las fuentes.
+
+## Resumen visual
+
+**Por su causa**
+
+| Infecciosas | No infecciosas |
+|---|---|
+| Las causa un patógeno | Genéticas, degenerativas, carenciales, ambientales |
+| **Se contagian** | **No se contagian** |
+
+**Los agentes y su tratamiento**
+
+| Agente | Medicamento |
+|---|---|
+| Bacteria | **Antibiótico** |
+| Virus | Antiviral (pocos y específicos) |
+| Hongo | Antifúngico |
+| Protozoo o gusano | Antiparasitario |
+
+**Por qué el virus es especial**
+
+No es un ser vivo · usa la maquinaria de tu célula · por eso no hay antibiótico
+que valga
+
+**La resistencia**
+
+Uso excesivo → sobreviven las que ya eran resistentes → se multiplican sin
+competencia → el antibiótico deja de servir
+
+No se hace resistente la persona: **se hace resistente la bacteria**.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Solo se contagian las enfermedades infecciosas; las demás, por graves que sean, no.
+2. Cada tipo de agente necesita su propio medicamento: no hay tratamiento universal.
+3. Un virus usa la maquinaria de tu célula, y por eso los antibióticos no le afectan.
+4. La resistencia no la adquiere la persona: seleccionamos a las bacterias que ya la tenían.
+5. Si sabes por qué vía entra un patógeno, deduces cómo cortarlo.
+:::
+
+## Autoevaluación
+
+1. Define salud y enfermedad, y clasifica las enfermedades según su causa.
+2. **Verdadero o falso, justificando:** «Todas las enfermedades graves se contagian».
+3. Nombra cinco tipos de agente patógeno con una enfermedad de cada uno.
+4. Explica por qué un virus no se considera un ser vivo.
+5. Explica por qué los antibióticos no sirven contra los virus.
+6. **Encuentra el error.** Un alumno escribe: «Tomé antibiótico para la gripe y a los tres días estaba mejor, así que funcionó». ¿Qué falla en ese razonamiento?
+7. Nombra tres vías de transmisión y una medida que corte cada una.
+8. Explica paso a paso cómo aparece una bacteria resistente a un antibiótico.
+9. ¿Por qué hay que terminar un tratamiento antibiótico completo?
+10. Analiza este mensaje con lo aprendido: «Refuerza tus defensas con este producto natural y no volverás a resfriarte».
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. La **salud** es el estado de bienestar físico, mental y social, no solo la ausencia de enfermedad. La **enfermedad** es una alteración del funcionamiento normal. Se clasifican en **infecciosas**, causadas por un patógeno y contagiosas, y **no infecciosas**, de causa genética, degenerativa, carencial o ambiental, y no contagiosas.
+
+2. **Falso.** La gravedad y el contagio son cosas independientes. El cáncer o la diabetes son graves y no se contagian; un resfriado es leve y se contagia con enorme facilidad.
+
+3. **Virus**: gripe. **Bacterias**: tuberculosis. **Hongos**: pie de atleta. **Protozoos**: malaria. **Gusanos**: tenia.
+
+4. Porque no está formado por células, no realiza la función de nutrición, no responde a estímulos y solo puede reproducirse **dentro de una célula ajena**, secuestrando su maquinaria.
+
+5. Porque los antibióticos actúan sobre estructuras propias de las bacterias —la pared celular, sus ribosomas, su forma de copiar el ADN— y los virus no tienen ninguna de ellas: usan la maquinaria de nuestras propias células.
+
+6. Confunde coincidencia con causa, que es lo del tema 1. La gripe es vírica y se cura sola en unos días; el antibiótico no hizo nada. Habría mejorado igual sin tomarlo, y al tomarlo contribuyó a seleccionar bacterias resistentes.
+
+7. Tres cualesquiera: **aérea** → ventilar y mascarilla; **digestiva** → higiene alimentaria y agua potable; **contacto directo** → higiene y no compartir toallas; **sanguínea** → material estéril; **por vector** → control del mosquito o la garrapata.
+
+8. En una población de millones de bacterias, alguna tiene por azar una variante que la hace resistente. Al tomar el antibiótico mueren todas las sensibles, pero esa sobrevive. Como ha desaparecido su competencia, se multiplica sin freno y la nueva población es resistente entera. Es selección, no acostumbramiento.
+
+9. Porque cuando desaparecen los síntomas todavía quedan bacterias vivas, y precisamente las **más resistentes**, que son las que más tardan en morir. Interrumpir el tratamiento equivale a dejar vivas justo a las peores.
+
+10. Tiene varias señales de alarma del tema 1: promete un resultado absoluto —«no volverás a resfriarte»—, apela a lo **natural** como si eso garantizara eficacia, y vende un producto. Además parte de una idea falsa: las defensas no se «refuerzan» tomando algo, como se ve en el tema 10. Habría que buscar el ensayo que lo respalde, y no lo hay.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Distinguir infecciosa de no infecciosa | | | |
+| Identificar los agentes patógenos | | | |
+| Explicar por qué el virus es distinto | | | |
+| Razonar el tratamiento según el agente | | | |
+| Explicar la resistencia a antibióticos | | | |
+:::
+
+## Para ampliar
+
+- **Plan Nacional frente a la Resistencia a los Antibióticos (PRAN)** — Ministerio de Sanidad. Datos reales de consumo y resistencias en España y material divulgativo. Es la fuente oficial de lo del apartado 4. <https://www.resistenciaantibioticos.es/>
+- **Organización Mundial de la Salud — Resistencia a los antimicrobianos** — Informes globales sobre uno de los diez principales problemas de salud pública mundial. <https://www.who.int/es/health-topics/antimicrobial-resistance>

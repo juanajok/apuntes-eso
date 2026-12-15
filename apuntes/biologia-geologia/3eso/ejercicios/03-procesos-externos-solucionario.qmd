@@ -1,0 +1,80 @@
+---
+title: "Solucionario — Los procesos externos y el modelado del relieve"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 3
+tipo: "solucionario"
+cuaderno_relacionado: "apuntes/biologia-geologia/3eso/ejercicios/03-procesos-externos-ejercicios.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+---
+
+## Soluciones — 1. El motor: el Sol y la gravedad
+
+1. Por un lado, la radiación solar: al repartirse de forma desigual sobre la superficie terrestre, pone en marcha las masas de aire y el agua, dando origen al viento y a la lluvia. Por otro lado, la fuerza de la **gravedad**, que arrastra hacia zonas más bajas cualquier material que quede suelto en una pendiente.
+
+2. La desgasta y la reparte: mientras la energía interna levanta relieve, la externa lo erosiona, lo transporta y lo deposita en otro lugar.
+
+3. Porque es el calor del Sol el que hace que el agua se evapore de mares y ríos, forme nubes y caiga después como lluvia o nieve; sin esa aportación de energía el agua no circularía entre la superficie y la atmósfera.
+
+4. La gravedad hace que cualquier material suelto —una roca fracturada, tierra removida, nieve acumulada— tienda a caer o deslizarse ladera abajo, y también es la que hace avanzar a los ríos y a los glaciares hacia zonas más bajas.
+
+5. Sin el Sol se detendrían el ciclo del agua, el viento, la lluvia y por tanto la acción de ríos, glaciares (que dependen de la nieve) y olas; sin embargo, procesos gobernados directamente por la gravedad, como los desprendimientos de bloques sueltos por una ladera, seguirían ocurriendo.
+
+6. La energía interna **construye** relieve (levanta montañas mediante volcanes, terremotos, pliegues y fallas), mientras que la externa lo **destruye y reparte** mediante erosión, transporte y sedimentación.
+
+## Soluciones — 2. Primero se altera: la meteorización
+
+7. La meteorización física rompe la roca en fragmentos más pequeños **sin cambiar su composición**; la química transforma la composición de los minerales de la roca.
+
+8. La **gelifracción**: el agua entra en una grieta, se congela, aumenta de volumen y hace de cuña hasta partir el bloque.
+
+9. Porque en esas zonas el agua con sales disueltas se infiltra en los poros de la roca y, al evaporarse, los cristales de sal que quedan dentro crecen y ejercen presión hasta reventar la roca; eso requiere ciclos de humedad y sequedad típicos de costas y zonas áridas.
+
+10. Actúan la **haloclastia** (meteorización física): la sal del agua marina cristaliza en los poros de la piedra y los revienta; y la **disolución** (meteorización química): el agua de lluvia, algo ácida por el CO₂ disuelto, ataca la calcita de la caliza y la va disolviendo poco a poco.
+
+11. Porque al retirar el peso de roca y tierra que tenía encima, la presión que la comprimía disminuye de golpe, y la roca se expande ligeramente hacia el espacio liberado; ese movimiento genera grietas paralelas a la superficie: es la meteorización por **descompresión**.
+
+12. Predominaría la meteorización **física**, en concreto la gelifracción (y también la termoclastia si hay grandes saltos de temperatura), porque la meteorización química necesita agua líquida en cantidad para que se produzcan las reacciones de disolución, oxidación o hidratación, y en un clima muy frío con poca agua líquida esas reacciones apenas pueden darse.
+
+## Soluciones — 3. Después se mueve: erosión, transporte y sedimentación
+
+13. Erosión → transporte → sedimentación.
+
+14. Un glaciar deja un valle en forma de **U**; un río deja un valle en forma de **V**.
+
+15. Porque el río tiene mucha más energía cerca del nacimiento, en zonas de más pendiente, y solo puede transportar allí los fragmentos más grandes y angulosos, que caen por gravedad desde las laderas cercanas; al llegar a la desembocadura ha perdido casi toda su energía y solo conserva capacidad para llevar el material más fino, que además se ha ido redondeando por el roce durante el transporte.
+
+16. Una morrena es la acumulación de materiales que deja un glaciar al fundirse o retirarse. Sus materiales no están clasificados porque el hielo, a diferencia del agua, no separa las partículas por tamaño durante el transporte: arrastra bloques enormes junto con arena y barro y lo suelta todo mezclado de golpe.
+
+17. Los transportó el **viento**. La ausencia de ríos cercanos descarta el agua como agente de transporte, y la uniformidad y el pulido de los granos son típicos del transporte eólico, en el que las partículas chocan repetidamente entre sí en el aire y quedan muy redondeadas y de tamaño parecido, seleccionadas por el propio viento.
+
+18. Lo formó un **río**, no un glaciar. Aunque el fondo sea ancho y las paredes empinadas podrían parecer indicio de un valle en U, la clave está en los materiales: un glaciar deja bloques de todos los tamaños mezclados sin orden (morrena), mientras que unas terrazas escalonadas con cantos clasificados por tamaño son propias de un curso de agua, que sedimenta por orden según va perdiendo energía.
+
+## Soluciones — 4. El modelado kárstico
+
+19. Se desarrolla sobre roca **caliza**.
+
+20. La **estalagmita**, que crece desde el suelo hacia arriba a medida que el agua que gotea deposita carbonato.
+
+21. Porque al caer a través del aire, el agua de lluvia disuelve algo del dióxido de carbono atmosférico y se vuelve ligeramente ácida; esa acidez, aunque muy débil, es suficiente para disolver la calcita de la caliza si actúa durante mucho tiempo, del mismo modo (a cámara mucho más lenta) que un ácido de laboratorio reacciona con esta roca.
+
+22. Si crece del orden de un centímetro por siglo, 45 cm suponen aproximadamente $45 \times 100 = 4\,500$ años. Esto implica que, si se rompe, no se puede recuperar en ninguna escala de tiempo humana: su conservación depende de no tocarla, porque lo que tardó milenios en formarse no vuelve a crecer en una vida ni en muchas generaciones.
+
+23. De menor a mayor: **lapiaz** (surcos en la superficie de la roca) < **dolina** (depresión en forma de embudo) < **sima** (pozo vertical que puede comunicar con galerías y cuevas mucho más extensas).
+
+24. Porque el ritmo de crecimiento de estas formaciones es de apenas un centímetro por siglo: reponer lo destruido en un instante llevaría siglos o milenios, un plazo muchísimo mayor que cualquier vida humana, así que el daño es, a efectos prácticos, definitivo.
+
+## Soluciones — 5. El paisaje: frágil y aprovechado
+
+25. Dos cualesquiera: inundaciones, deslizamientos, desprendimientos, retroceso costero.
+
+26. Se obtiene principalmente de la **arena** (cuarzo).
+
+27. Porque una llanura de inundación es precisamente la zona por la que el río se desborda de forma natural cuando lleva mucho caudal; construir allí no cambia ese comportamiento del río, solo coloca viviendas y personas en el camino del agua, aumentando la exposición al riesgo.
+
+28. Porque su formación requiere procesos naturales lentísimos —siglos para un centímetro de suelo, milenios para una cueva o un acantilado— mientras que puede destruirse en muy poco tiempo (una cantera, un incendio, una construcción), y esa asimetría entre lo que tarda en crearse y lo que tarda en destruirse es lo que lo hace no renovable a escala humana.
+
+29. Al retirar las dunas, que actúan como una defensa natural que amortigua el oleaje y retiene arena, la costa quedaría más expuesta a la erosión marina directa; con los años cabría esperar una pérdida progresiva de arena y un retroceso de la línea de costa, agravado si además hay menos aporte de sedimentos desde los ríos cercanos.
+
+30. Respuesta libre; por ejemplo, unas gafas con montura metálica y cristales: el cristal procede de arena de cuarzo fundida, y ciertos componentes metálicos de la montura pueden proceder de minerales como la bauxita (para el aluminio); debe justificarse relacionando cada material del objeto elegido con la materia prima de la tabla del apartado 5.3.

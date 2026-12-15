@@ -1,0 +1,80 @@
+---
+title: "Cuaderno de ejercicios — Electricidad y magnetismo"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 12
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/12-electricidad-magnetismo.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/12-electricidad-magnetismo-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`12-electricidad-magnetismo-solucionario.qmd`. Cotéjalas solo después de
+haberlo intentado.
+:::
+
+## 1. La carga eléctrica
+
+1. ● Indica qué tipo de carga adquiere un cuerpo que ha perdido electrones.
+2. ● Dos cuerpos tienen ambos carga positiva. Indica si entre ellos aparece una fuerza de atracción o de repulsión.
+3. ●● Explica por qué un peine de plástico frotado con un jersey de lana consigue levantar trocitos pequeños de papel.
+4. ●●● Al frotar una regla de plástico con un paño de lana, la regla queda cargada negativamente. Razona con qué signo se queda el paño una vez terminado el frotamiento.
+
+## 2. Fuerza eléctrica y fuerza gravitatoria
+
+5. ● Nombra dos parecidos entre la fuerza eléctrica y la fuerza gravitatoria.
+6. ●● Explica por qué no sientes ninguna atracción eléctrica hacia las paredes de tu habitación, a pesar de que están hechas de átomos con cargas.
+7. ●●● Si la fuerza eléctrica es billones de veces más intensa que la gravitatoria, ¿por qué es la gravedad la que mantiene a los planetas en órbita y no la fuerza eléctrica?
+
+## 3. La corriente eléctrica
+
+8. ● Indica qué magnitud (intensidad, voltaje o resistencia) mide cada aparato: amperímetro, voltímetro, óhmetro.
+9. ● ¿Cómo hay que conectar un voltímetro en un circuito para medir correctamente?
+10. ●● Usando la analogía del agua, explica qué le pasaría a la intensidad si aumentas mucho la resistencia de un circuito sin cambiar el voltaje.
+11. ●●● Dos cables de alta tensión pasan muy cerca uno del otro, sujetos por el mismo poste, sin llegar a tocarse. Explica por qué no pasa corriente de uno a otro a través del aire, a pesar de que ambos están a mucho voltaje.
+
+## 4. La ley de Ohm
+
+12. ● Calcula $I$ si $V = 15$ V y $R = 5$ Ω.
+13. ● Calcula $V$ si $I = 4$ A y $R = 25$ Ω.
+14. ●● Calcula $R$ si $V = 125$ V e $I = 5$ A.
+15. ●● Un horno conectado a 230 V deja pasar 8 A. Calcula su resistencia y su potencia (recuerda, del tema 11, que $P = V \cdot I$).
+16. ●●● Con esta tabla de un circuito —$V$: 0, 4, 8, 12, 16 V; $I$: 0, 1, 2, 3, 4 A—, comprueba que la resistencia sale la misma usando dos parejas de valores distintas, e indica su valor.
+17. ●●● Si divides entre dos el voltaje aplicado a una resistencia y mantienes la resistencia sin cambiar, ¿qué le ocurre a la intensidad? Justifícalo con la fórmula.
+
+## 5. Asociación de resistencias
+
+18. ● Calcula la equivalente de 8 Ω y 12 Ω en serie.
+19. ●● Calcula la equivalente de dos resistencias de 15 Ω en paralelo.
+20. ●● Calcula la equivalente de 9 Ω y 18 Ω en paralelo, y comprueba que sale menor que 9 Ω.
+21. ●● Tres resistencias de 15 Ω en serie se conectan a 45 V. Calcula la intensidad que circula.
+22. ●●● En una vivienda, al enchufar a la vez la lavadora, el horno y el aire acondicionado en la misma regleta, salta el interruptor automático. Explica qué le ocurre a la intensidad total cuando conectas varios aparatos en paralelo y por qué eso puede hacer saltar el automático.
+
+## 6. Magnetismo
+
+23. ● ¿Qué ocurre si acercas el polo norte de un imán al polo sur de otro?
+24. ●● ¿Qué le pasaría a la aguja de una brújula situada cerca de un cable por el que de repente empieza a circular corriente eléctrica?
+25. ●●● Las grúas de los desguaces que levantan chatarra metálica usan electroimanes en vez de imanes permanentes. Explica qué ventaja práctica ofrece un electroimán frente a un imán normal en esta aplicación concreta.
+
+## 7. Seguridad eléctrica
+
+26. ● ¿Por qué es peligroso usar un secador de pelo enchufado estando de pie sobre un suelo de baño mojado?
+27. ●● Explica la diferencia entre lo que protege un magnetotérmico y lo que protege un diferencial en el cuadro eléctrico de una vivienda.
+
+## Reto final
+
+28. ●●● Une lo aprendido en los apartados 4 y 5: dos resistencias de 24 Ω y 40 Ω se conectan en paralelo a una pila de 12 V. Calcula la resistencia equivalente, la intensidad total que sale de la pila, y explica por qué esa intensidad total es mayor que la que circularía si las mismas dos resistencias se conectaran en serie a la misma pila.

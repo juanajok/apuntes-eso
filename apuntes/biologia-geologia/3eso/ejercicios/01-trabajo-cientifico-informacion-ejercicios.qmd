@@ -1,0 +1,76 @@
+---
+title: "Cuaderno de ejercicios — El trabajo científico y la información fiable"
+asignatura: "Biología y Geología"
+curso: "3º ESO"
+tema: 1
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/3eso/01-trabajo-cientifico-informacion.qmd"
+solucionario: "apuntes/biologia-geologia/3eso/ejercicios/01-trabajo-cientifico-informacion-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 3º ESO. Texto completo y procedencia en curriculo/biologia-geologia-3eso.md"
+criterios_evaluacion:
+  - codigo: "2.1"
+    texto: "Resolver cuestiones sobre Biología y Geología localizando, seleccionando y organizando información de distintas fuentes y citándolas correctamente."
+  - codigo: "2.2"
+    texto: "Reconocer la información sobre temas biológicos y geológicos con base científica, distinguiéndola de pseudociencias, bulos, teorías conspiratorias y creencias infundadas y manteniendo una actitud escéptica ante estos."
+  - codigo: "3.1"
+    texto: "Plantear preguntas e hipótesis e intentar realizar predicciones sobre fenómenos biológicos o geológicos que puedan ser respondidas o contrastadas utilizando métodos científicos."
+  - codigo: "3.2"
+    texto: "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y geológicos de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada."
+  - codigo: "3.4"
+    texto: "Interpretar los resultados obtenidos en un proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`01-trabajo-cientifico-informacion-solucionario.qmd`. Cotéjalas solo después
+de haberlo intentado.
+:::
+
+## 1. De la observación a la predicción
+
+1. ● ¿Qué requisito le añade una hipótesis científica a una explicación cualquiera?
+2. ● Di si esta afirmación es una hipótesis falsable y por qué: «la suerte existe».
+3. ●● Convierte en hipótesis con predicción: «los peces de la pecera del aula nadan más deprisa cuando hay ruido en clase».
+4. ●● Explica por qué una hipótesis debe poder fallar para resultar útil en ciencia.
+5. ●● Un compañero afirma: «las plantas del pasillo crecen torcidas porque buscan la luz de la ventana». Reformúlalo como hipótesis con una predicción comprobable.
+6. ●●● Escribe una hipótesis con predicción sobre por qué unos frigoríficos de la misma marca hacen más ruido que otros.
+
+## 2. Las variables y su control
+
+7. ● En un experimento sobre si el tipo de música ayuda a concentrarse al estudiar, ¿cuál es la variable independiente?
+8. ● ¿Qué es un grupo de control y para qué sirve?
+9. ●● Explica qué es una variable extraña y pon un ejemplo distinto al del apunte.
+10. ●● ¿Por qué asignar los sujetos al azar protege incluso contra variables que ni siquiera conoces?
+11. ●● Explica en qué consiste un ensayo a doble ciego con placebo.
+12. ●●● Diseña un experimento para comprobar si escuchar un pódcast mientras se estudia empeora la memoria. Indica variable independiente, dependiente, dos controladas y cómo evitarías que las expectativas contaminen el resultado.
+
+## 3. Correlación no es causalidad
+
+13. ● ¿Qué significa que dos variables estén correlacionadas?
+14. ●● En los meses en que se venden más paraguas también aumentan los accidentes de tráfico. ¿Cuál es la tercera variable que explica ambas cosas a la vez?
+15. ●● Un estudio observa que los alumnos que llevan más libros en la mochila sacan mejores notas. Propón una explicación distinta de «llevar más libros mejora las notas».
+16. ●● ¿Qué tipo de estudio hace falta para poder afirmar que una cosa causa otra, y no solo que van juntas?
+17. ●●● Un titular afirma: «los pueblos con más farmacias tienen más personas enfermas: las farmacias provocan enfermedades». Analiza esta afirmación con las cuatro posibilidades explicadas en el apartado.
+18. ●●● Piensa un ejemplo propio (distinto de los vistos en el tema) de dos variables que suban juntas sin que una cause la otra, y explica cuál sería la tercera variable oculta.
+
+## 4. De dónde sale la información
+
+19. ● ¿Qué es la revisión por pares?
+20. ● Ordena de más a menos fiable: una nota de prensa, una revisión sistemática, un artículo revisado por pares.
+21. ●● ¿Por qué conviene desconfiar más de una nota de prensa que del estudio original en el que se basa?
+22. ●● ¿Qué datos mínimos necesitas para citar correctamente un artículo publicado en una revista digital?
+23. ●●● Encuentras un vídeo que afirma «según los científicos» sin dar más detalles. Explica qué pasos darías para comprobar si el dato es fiable.
+24. ●●● Localiza dos fuentes reales que traten un mismo tema de ciencia, clasifícalas según la jerarquía del apartado 4 y cita ambas correctamente.
+
+## 5. Pseudociencia, bulos y conspiraciones
+
+25. ● Nombra tres rasgos que delatan una pseudociencia.
+26. ● ¿Por qué un testimonio personal no constituye una prueba científica?
+27. ●● Explica por qué que un remedio se anuncie como «milenario» no demuestra que funcione.
+28. ●● ¿Por qué el argumento de la conspiración nunca puede perder, sea cual sea el resultado?
+29. ●●● Analiza un producto real que hayas visto anunciado (por ejemplo, unas pulseras magnéticas contra el dolor articular o un parche «detox») con la tabla de señales del apartado 5.1. Cita dónde lo has encontrado.
+30. ●●● Un anuncio afirma: «los médicos no quieren que sepas esto». Identifica qué rasgo de pseudociencia contiene esa frase y explica por qué es tan eficaz para captar la atención.

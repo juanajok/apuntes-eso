@@ -1,0 +1,77 @@
+---
+title: "Cuaderno de ejercicios — El movimiento"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 9
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/fisica-quimica/3eso/09-movimiento.qmd"
+solucionario: "apuntes/fisica-quimica/3eso/ejercicios/09-movimiento-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+  - codigo: "3.1"
+    texto: "Emplear datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+  - codigo: "3.2"
+    texto: "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura, consiguiendo una comunicación efectiva con toda la comunidad científica."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Las
+situaciones y cifras de este cuaderno son distintas de las que aparecen
+resueltas en el apunte, así que tendrás que aplicar tú mismo el
+razonamiento. Las soluciones desarrolladas están en un fichero aparte:
+`09-movimiento-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. El sistema de referencia
+
+1. ● Cita una situación cotidiana en la que un mismo cuerpo pueda describirse como parado para una persona y como moviéndose para otra, al mismo tiempo.
+2. ● ¿Respecto a qué sistema de referencia decimos que un avión vuela a 800 km/h?
+3. ●● Una persona camina sobre una cinta transportadora de un aeropuerto que también se mueve. Describe qué velocidad ve un observador quieto junto a la cinta y qué velocidad nota la propia persona respecto a la cinta.
+4. ●●● ¿Tiene sentido preguntar si la Luna se mueve? Explica qué falta añadir a la pregunta para que tenga una respuesta.
+
+## 2. Escalares y vectoriales
+
+5. ● Clasifica en escalar o vectorial: tiempo, fuerza, densidad, posición.
+6. ●● ¿Por qué el volumen de un cuerpo es una magnitud escalar y su desplazamiento no?
+7. ●● Un ciclista va a $-8$ m/s y otro a $+12$ m/s. ¿Cuál de los dos va más rápido en módulo? ¿Van en el mismo sentido?
+8. ●●● Da un ejemplo de dos desplazamientos con el mismo módulo pero que sean magnitudes distintas entre sí.
+
+## 3. Trayectoria, espacio recorrido y desplazamiento
+
+9. ● Describe la trayectoria de: una piedra lanzada horizontalmente desde un puente, la punta de un ventilador en marcha.
+10. ●● Un corredor da dos vueltas completas a una pista de 250 m y se detiene justo donde había empezado. Calcula cuánto ha corrido en total y cuál es su desplazamiento final.
+11. ●● Caminas 5 km hacia el este y luego 2 km hacia el oeste. ¿Cuánto has recorrido en total? ¿Cuál es tu desplazamiento?
+12. ●●● ¿Puede el espacio recorrido ser igual al módulo del desplazamiento sin ser nulo ninguno de los dos? Pon un ejemplo y explica en qué condición ocurre.
+
+## 4. La velocidad
+
+13. ● Un autobús recorre 150 km en 2,5 h. Calcula su velocidad media en km/h.
+14. ● Pasa el resultado anterior a m/s.
+15. ●● Una nadadora hace 200 m en 2 minutos y 30 segundos. Calcula su velocidad media, primero en m/s y después conviértela a km/h.
+16. ●● Un camión a 20 m/s, ¿cuánto tarda en recorrer 12 km?
+17. ●●● Recorres 80 km a 40 km/h y otros 80 km a 80 km/h. ¿Es tu velocidad media 60 km/h? Calcúlala de verdad y explica la diferencia.
+
+## 5. La aceleración
+
+18. ● Un coche pasa de 0 a 90 km/h en 6 s. Calcula su aceleración en m/s² (pasa antes la velocidad a m/s).
+19. ●● Un ciclista que va a 15 m/s frena hasta 3 m/s en 4 s. Calcula su aceleración e interpreta el signo.
+20. ●● Una moto que parte del reposo acelera a 3 m/s² durante 8 s. ¿Qué velocidad alcanza?
+21. ●●● Un cuerpo tiene $v = -9$ m/s y $a = +2$ m/s². ¿Está frenando o acelerando? Justifícalo comparando los dos signos.
+
+## 6. Las gráficas dicen cosas distintas
+
+22. ● En una gráfica velocidad-tiempo, ¿qué forma tiene la línea cuando el cuerpo se mueve con velocidad constante?
+23. ● En una gráfica posición-tiempo, ¿qué forma tiene la línea cuando el cuerpo está parado?
+24. ●● Una bicicleta recorre estas posiciones: 0 m en $t=0$ s, 15 m en $t=1$ s, 30 m en $t=2$ s, 45 m en $t=3$ s. Comprueba que su velocidad es constante usando dos instantes cualesquiera.
+25. ●● Dibuja (con palabras, describiendo tramos) la gráfica posición-tiempo de una persona que corre 4 s, se para 3 s y vuelve a correr.
+26. ●●● Imagina un cuerpo que frena progresivamente hasta pararse del todo. ¿Qué forma tendría la línea de su gráfica velocidad-tiempo? ¿Y la de su gráfica posición-tiempo?
+
+## Reto final
+
+27. ●●● Une lo aprendido en los apartados 3 y 4: dos ciclistas salen del mismo punto, dan una vuelta completa a un circuito circular de 3 km y vuelven al punto de partida, uno en 12 minutos y el otro en 15 minutos. Calcula el espacio recorrido y el desplazamiento de cada uno, y calcula también la velocidad media de cada uno en km/h.
+28. ●●● Une lo aprendido en los apartados 2 y 5: un tren circula marcha atrás cada vez más despacio hasta detenerse. Razona qué signo tienen su velocidad y su aceleración durante esa maniobra, y explica por qué, a pesar de tener una aceleración con el mismo signo que otro tren que acelera hacia delante, en este caso el tren está frenando.

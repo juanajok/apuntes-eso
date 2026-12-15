@@ -1,0 +1,568 @@
+---
+title: "Las fuerzas y las leyes de Newton"
+asignatura: "Física y Química"
+curso: "3º ESO"
+tema: 10
+sesiones_estimadas: 10
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La interacción"
+saberes_basicos: >
+  Las fuerzas como agentes de cambio: relación de los efectos de las fuerzas,
+  tanto en el estado de movimiento o de reposo de un cuerpo como produciendo
+  deformaciones en los sistemas que actúan. Fuerza y movimiento. Ley de Hooke.
+  Cálculo de la resultante de varias fuerzas. Aplicación de las leyes de Newton:
+  observación de situaciones cotidianas o de laboratorio que permiten entender
+  cómo se comportan los sistemas materiales ante la acción de las fuerzas y
+  predecir el efecto de estas en situaciones cotidianas y de seguridad vial.
+  Introducción a la Ley de la Gravitación Universal. Maquinas simples.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Física y Química, 3º ESO. Texto completo y procedencia en curriculo/fisica-quimica-3eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes y medios de comunicación."
+    donde: "Apartado 4 y apartado 7: explicar el cinturón de seguridad, el reposacabezas y el airbag desde la ley de la inercia. El decreto nombra expresamente la seguridad vial."
+  - codigo: "1.2"
+    texto: "Resolver los problemas fisicoquímicos planteados en este curso utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar la solución o soluciones y expresando adecuadamente los resultados."
+    donde: "Apartados 2, 3 y 4: los problemas de ley de Hooke, resultante y segunda ley de Newton, siempre con las unidades del SI y comprobando el sentido del resultado."
+  - codigo: "2.3"
+    texto: "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+    donde: "Apartado 2.2: predecir con la ley de Hooke cuánto se alargará un muelle antes de colgarle la pesa, y diseñar la tabla de medidas que lo comprueba."
+objetivos:
+  - "Identificar los dos efectos de una fuerza y medirla en newtons"
+  - "Aplicar la ley de Hooke y determinar la constante de un muelle"
+  - "Calcular la resultante de fuerzas en la misma dirección"
+  - "Enunciar y aplicar las tres leyes de Newton a situaciones cotidianas"
+  - "Distinguir masa y peso y calcular el peso en distintos planetas"
+  - "Explicar el funcionamiento de una palanca y de otras máquinas simples"
+fuentes:
+  - id: fisquiweb
+    documento: "3-eso/VelocAcelFuer.pdf; 4-eso/Dinamica.pdf y 4-eso/Gravedad.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 3º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: descartes-edad
+    documento: "fisica_quimica/EDAD_4eso_las_fuerzas-JS y EDAD_4eso_astronomia_grav_univ-JS"
+    autoria: "RED Descartes (obra derivada del proyecto ED@D del Ministerio de Educación)"
+    uso: "consulta del orden en que se presentan las leyes de Newton y la gravitación. No se ha reproducido ningún texto."
+  - id: fisiquimicamente
+    documento: "2eso/fuerzas/fuerzas-poster.pdf"
+    autoria: "FisiQuímicamente"
+    uso: "consulta del enfoque visual de la composición de fuerzas. No se ha reproducido ningún texto ni imagen."
+trazabilidad:
+  - objetivo: "Identificar los dos efectos de una fuerza y medirla en newtons"
+    actividades: "Apartado 1 (Qué es una fuerza), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Aplicar la ley de Hooke y determinar la constante de un muelle"
+    actividades: "Apartado 2 (La ley de Hooke), ejercicios de esa sección"
+    criterio: "1.2, 2.3"
+  - objetivo: "Calcular la resultante de fuerzas en la misma dirección"
+    actividades: "Apartado 3 (La resultante), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Enunciar y aplicar las tres leyes de Newton a situaciones cotidianas"
+    actividades: "Apartado 4 (Las tres leyes de Newton), ejercicios de esa sección"
+    criterio: "1.1, 1.2"
+  - objetivo: "Distinguir masa y peso y calcular el peso en distintos planetas"
+    actividades: "Apartado 5 (Masa, peso y gravitación), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+  - objetivo: "Explicar el funcionamiento de una palanca y de otras máquinas simples"
+    actividades: "Apartado 6 (Las máquinas simples), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"Por qué el cinturón no es una recomendación\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 3º ESO |
+| **Bloque** | D · La interacción |
+| **Sesiones** | 10 |
+| **Se da por sabido** | Velocidad y aceleración (tema 9); magnitudes vectoriales (tema 9); proporcionalidad y gráficas (Matemáticas) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Identificar** los dos efectos de una fuerza y medirla en newtons.
+2. **Aplicar** la ley de Hooke y hallar la constante de un muelle.
+3. **Calcular** la resultante de varias fuerzas.
+4. **Aplicar** las tres leyes de Newton a situaciones cotidianas.
+5. **Distinguir** masa y peso.
+6. **Explicar** cómo funciona una palanca.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 9: ¿qué es una magnitud vectorial?
+2. Del tema 9: ¿qué significa que un cuerpo tenga aceleración?
+3. Del tema 1: ¿en qué se diferencian la masa y el peso?
+4. Vas en un autobús que frena de golpe. ¿Hacia dónde te vas tú?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. La que necesita número, unidad, dirección y sentido para quedar descrita.
+2. Que su velocidad **cambia**: aumenta, disminuye o cambia de dirección.
+3. La masa es la cantidad de materia (kg); el peso es la fuerza con que la
+   Tierra la atrae (N).
+4. **Hacia delante.** Y la explicación no es que «algo te empuje»: es que nada te
+   frenó a ti. Eso es la ley de la inercia, y el apartado 4 la desarrolla.
+:::
+
+## Por qué el cinturón no es una recomendación
+
+Un choque a 50 km/h contra un obstáculo fijo equivale, para el cuerpo que va
+dentro, a **caer desde un tercer piso**.
+
+El número sale de comparar velocidades: 50 km/h son unos 14 m/s, y eso es lo que
+llevas al llegar al suelo tras caer unos diez metros. Nadie se tiraría por una
+ventana de un tercero, y sin embargo mucha gente hace ese trayecto a diario sin
+abrocharse.
+
+Lo que ocurre en un choque sin cinturón es que **el coche se para y tú no**. Nada
+te ha empujado hacia delante: sencillamente, nada te ha frenado. Ese principio
+tiene nombre desde 1687 y es la primera de las tres leyes de este tema.
+
+## 1. Qué es una fuerza
+
+Una **fuerza** es toda interacción capaz de producir uno de estos dos efectos:
+
+| Efecto | Ejemplo |
+|---|---|
+| **Deformar** un cuerpo | Estirar un muelle, abollar una lata |
+| **Cambiar su movimiento** | Arrancar, frenar, torcer |
+
+Se mide en **newtons (N)** y es una magnitud **vectorial**: hay que decir cuánto,
+en qué dirección y en qué sentido. Se representa con una flecha cuya longitud es
+proporcional a su valor.
+
+Para hacerte una idea: un newton equivale, más o menos, a lo que tira la Tierra
+de 100 g. Sostener una manzana en la mano cuesta alrededor de 1 N.
+
+::: {.callout-note title="Vocabulario"}
+- **Fuerza**: interacción que deforma un cuerpo o cambia su movimiento.
+- **Newton (N)**: unidad SI de fuerza.
+- **Dinamómetro**: instrumento que mide fuerzas aprovechando la ley de Hooke.
+- **Resultante**: la fuerza única equivalente a todas las que actúan.
+:::
+
+### Ejercicios
+
+1. ● Di qué efecto produce la fuerza en cada caso: chutar un balón, apretar una esponja, frenar en bici.
+2. ●● ¿Por qué una fuerza no se puede describir solo con un número?
+3. ●●● ¿Puede una fuerza producir los dos efectos a la vez? Pon un ejemplo.
+
+## 2. La ley de Hooke
+
+Cuelga pesos de un muelle y mide cuánto se estira. Sale esto:
+
+| Fuerza (N) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Alargamiento (cm) | 0 | 2 | 4 | 6 | 8 |
+
+Los datos son **directamente proporcionales**, y su gráfica es una recta que pasa
+por el origen: exactamente lo que estudiaste en Matemáticas.
+
+$$F = k \cdot x$$
+
+donde $x$ es el **alargamiento** —no la longitud total del muelle— y $k$ es la
+**constante elástica**, que se mide en **N/m** y dice cómo de duro es: cuanto
+mayor es $k$, más cuesta estirarlo.
+
+### 2.1 Para qué sirve
+
+Un **dinamómetro** es un muelle con una escala. Como el alargamiento es
+proporcional a la fuerza, medir centímetros equivale a medir newtons.
+
+### Ejemplo resuelto
+
+*Un muelle se alarga 4 cm al colgarle 2 N. ¿Cuál es su constante? ¿Cuánto se
+alargará con 5 N?*
+
+Primero al SI: $4$ cm $= 0{,}04$ m.
+
+$$k = \frac{F}{x} = \frac{2}{0{,}04} = 50 \ \text{N/m}$$
+
+Y ahora la predicción:
+
+$$x = \frac{F}{k} = \frac{5}{50} = 0{,}1 \ \text{m} = 10 \ \text{cm}$$
+
+**Comprobación de sentido**: 5 N es dos veces y media 2 N, así que el
+alargamiento debe ser dos veces y media 4 cm. Y 10 lo es.
+
+### 2.2 Predecir antes de medir
+
+Esto es lo que pide el criterio 2.3, y es una práctica que merece la pena hacer
+en este orden:
+
+1. Mide el alargamiento con **dos** pesas y calcula $k$.
+2. **Antes de colgar la tercera**, escribe en el cuaderno cuánto predices que se
+   alargará.
+3. Cuélgala y comprueba.
+
+El paso 2 es el que convierte la práctica en ciencia. Si solo mides y anotas,
+estás haciendo de aparato de medida; si predices y compruebas, estás poniendo a
+prueba una ley.
+
+### Ejemplo a medias
+
+*Un muelle de constante 200 N/m sostiene una carga que lo alarga 6 cm. ¿Qué
+fuerza soporta?*
+
+Al SI primero: $6$ cm $= \underline{\phantom{0{,}06}}$ m.
+
+$$F = k \cdot x = 200 \cdot \underline{\phantom{0{,}06}} = \underline{\phantom{12}} \ \text{N}$$
+
+Y una comprobación: si con esa fuerza se alarga 6 cm, ¿cuánto se alargaría con el
+doble de fuerza? `______` cm.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar la **longitud total** del muelle en vez del **alargamiento**.
+
+Si un muelle mide 10 cm en reposo y 14 cm con una pesa, en la fórmula va
+$x = 4$ cm, **no** 14.
+
+Y un aviso sobre los límites de la ley: solo se cumple mientras el muelle sea
+**elástico**. Pasado cierto punto se deforma para siempre y deja de recuperar su
+forma; ahí la fórmula ya no vale y la gráfica deja de ser una recta.
+:::
+
+### Ejercicios
+
+1. ● Un muelle se alarga 3 cm con 6 N. Calcula su constante en N/m.
+2. ●● Un muelle de $k = 100$ N/m se alarga 8 cm. ¿Qué fuerza actúa?
+3. ●● Un muelle mide 12 cm en reposo y 20 cm al colgarle 4 N. Halla $k$.
+4. ●●● Con la tabla del apartado 2, dibuja la gráfica y calcula $k$ a partir de su pendiente.
+
+## 3. La resultante
+
+Sobre un cuerpo suelen actuar **varias fuerzas a la vez**. La **resultante** es la
+fuerza única que produciría el mismo efecto que todas juntas.
+
+En este curso solo se componen fuerzas de la **misma dirección**, y entonces
+basta con sumar teniendo en cuenta el signo:
+
+| Situación | Resultante |
+|---|---|
+| **Mismo sentido** | Se suman: $F_R = F_1 + F_2$ |
+| **Sentidos opuestos** | Se restan, y manda la mayor: $F_R = F_1 - F_2$ |
+| **Iguales y opuestas** | $F_R = 0$: **equilibrio** |
+
+```
+   mismo sentido            sentidos opuestos
+   ──30N→ ──20N→            ──30N→   ←20N──
+        ↓                          ↓
+      ──50N→                    ──10N→
+```
+
+### 3.1 Equilibrio no significa quieto
+
+Si la resultante es cero, el cuerpo **no cambia** su movimiento. Puede estar
+parado o puede seguir moviéndose exactamente igual que antes. Las dos cosas son
+equilibrio.
+
+Un paracaidista que ha alcanzado su velocidad máxima cae **a velocidad constante**
+con resultante cero: el peso hacia abajo y el rozamiento del aire hacia arriba se
+compensan.
+
+### Ejercicios
+
+1. ● Calcula la resultante de 40 N y 25 N en el mismo sentido.
+2. ● Calcula la resultante de 40 N y 25 N en sentidos opuestos, e indica su sentido.
+3. ●● Dos equipos tiran de una cuerda con 300 N cada uno. ¿Cuál es la resultante? ¿Se mueve la cuerda?
+4. ●●● Un libro está quieto sobre una mesa. Dibuja las fuerzas que actúan y explica por qué no cae.
+
+## 4. Las tres leyes de Newton
+
+### 4.1 Primera ley: la inercia
+
+> Un cuerpo mantiene su estado de reposo o de movimiento rectilíneo uniforme
+> mientras la **resultante** de las fuerzas sobre él sea **cero**.
+
+La **inercia** es esa resistencia a cambiar de estado, y depende de la masa:
+cuanta más masa, más cuesta arrancar y más cuesta frenar.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Creer que **hace falta una fuerza para mantener el movimiento**.
+
+Es lo que dice la experiencia diaria —si dejas de empujar un carrito, se para—,
+y es exactamente lo que Newton corrigió. El carrito no se para porque le falte tu
+empujón: **se para porque el rozamiento lo frena**.
+
+Sin rozamiento seguiría indefinidamente. Por eso una sonda espacial no lleva los
+motores encendidos: avanza sola.
+
+La fuerza no mantiene el movimiento. La fuerza **cambia** el movimiento.
+:::
+
+### 4.2 Segunda ley: fuerza y aceleración
+
+> La aceleración que adquiere un cuerpo es proporcional a la fuerza resultante e
+> inversamente proporcional a su masa.
+
+$$F = m \cdot a$$
+
+Y de aquí sale la definición del newton: **1 N es la fuerza que da a 1 kg una
+aceleración de 1 m/s²**.
+
+$$1 \ \text{N} = 1 \ \text{kg} \cdot \text{m/s}^2$$
+
+### Ejemplo resuelto
+
+*Un coche de 1 200 kg acelera a 2 m/s². ¿Qué fuerza ejerce el motor?*
+
+$$F = m \cdot a = 1\,200 \cdot 2 = 2\,400 \ \text{N}$$
+
+### Ejemplo resuelto
+
+*Sobre un carro de 50 kg se aplica una fuerza de 200 N. ¿Qué aceleración
+adquiere?*
+
+$$a = \frac{F}{m} = \frac{200}{50} = 4 \ \text{m/s}^2$$
+
+**Interpretación**: cada segundo gana 4 m/s. Si partía del reposo, a los 3
+segundos irá a 12 m/s.
+
+### 4.3 Tercera ley: acción y reacción
+
+> Si un cuerpo A ejerce una fuerza sobre B, entonces B ejerce sobre A una fuerza
+> igual y de sentido contrario.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que la acción y la reacción **se anulan** y que por tanto nada se movería
+nunca.
+
+No se anulan porque **actúan sobre cuerpos distintos**. Y para sumar fuerzas
+—apartado 3— tienen que actuar sobre **el mismo** cuerpo.
+
+Al nadar, tú empujas el agua hacia atrás y el agua te empuja a ti hacia delante.
+Una fuerza actúa sobre el agua y la otra sobre ti. Por eso avanzas.
+:::
+
+### Ejercicios
+
+1. ● Enuncia con tus palabras la primera ley de Newton.
+2. ● Calcula la fuerza necesaria para que una masa de 20 kg acelere a 3 m/s².
+3. ●● Una fuerza de 60 N produce una aceleración de 4 m/s². ¿Cuál es la masa?
+4. ●● Explica con la tercera ley por qué retrocede un arma al disparar.
+5. ●●● Un cohete acelera en el vacío, donde no hay nada contra lo que empujar. Explícalo con la tercera ley.
+
+![Las tres leyes de Newton, una junto a otra.](figuras/leyes-de-newton.svg){#fig-leyes-de-newton fig-alt="Tres paneles. En el primero, un bloque con velocidad constante en línea recta: la primera ley, la inercia. En el segundo, un bloque con una flecha roja de fuerza y una flecha azul de aceleración, junto a la fórmula F igual a m por a: la segunda ley. En el tercero, dos bloques con dos flechas de igual longitud y sentido contrario entre ellos, acción y reacción, actuando sobre cuerpos distintos: la tercera ley."}
+
+## 5. Masa, peso y gravitación
+
+### 5.1 No son lo mismo
+
+| | Masa | Peso |
+|---|---|---|
+| Qué es | Cantidad de materia | **Fuerza** con que un astro la atrae |
+| Unidad | kg | **N** |
+| ¿Cambia de planeta? | **No** | **Sí** |
+| Se mide con | Balanza | Dinamómetro |
+
+$$P = m \cdot g$$
+
+donde $g$ es la **gravedad** del lugar: en la Tierra vale unos **9,8 m/s²** y en
+la Luna unos **1,6 m/s²**.
+
+### Ejemplo resuelto
+
+*Una persona de 60 kg de masa: ¿cuánto pesa en la Tierra y en la Luna?*
+
+$$P_{\text{Tierra}} = 60 \cdot 9{,}8 = 588 \ \text{N}$$
+$$P_{\text{Luna}} = 60 \cdot 1{,}6 = 96 \ \text{N}$$
+
+**Su masa sigue siendo 60 kg en los dos sitios.** Lo que cambia es la fuerza con
+que el astro tira de ella, y por eso en la Luna se dan aquellos saltos.
+
+### 5.2 La ley de la gravitación universal
+
+Newton se dio cuenta de algo que hoy parece obvio y entonces no lo era: **la
+fuerza que hace caer una manzana es la misma que mantiene a la Luna en órbita**.
+
+> Dos cuerpos cualesquiera se atraen. Esa atracción crece cuanto mayores son las
+> dos masas, y **decae con el cuadrado** de lo que los separa.
+
+Tres consecuencias que conviene entender:
+
+- **Es universal**: actúa entre dos cuerpos cualesquiera, tú y este libro
+  incluidos. No lo notas porque vuestras masas son ridículas comparadas con la de
+  la Tierra.
+- **Es siempre atractiva**: no existe la gravedad que repele.
+- **Cae muy deprisa con la distancia**: al doblar la distancia, la fuerza se
+  divide entre cuatro, no entre dos.
+
+Y ahí está lo que hizo grande a esa idea: unificó dos cosas que se creían de
+mundos distintos, la física de la Tierra y la de los cielos.
+
+### Ejercicios
+
+1. ● Calcula el peso en la Tierra de un cuerpo de 5 kg.
+2. ●● Un objeto pesa 245 N en la Tierra. ¿Cuál es su masa?
+3. ●● ¿Cuánto pesaría ese objeto en la Luna?
+4. ●●● Si te alejas de la Tierra hasta el doble de distancia de su centro, ¿tu peso se reduce a la mitad? Justifícalo.
+
+## 6. Las máquinas simples
+
+Una **máquina simple** no crea fuerza de la nada: **cambia su valor, su dirección
+o su punto de aplicación** para que la tarea resulte más cómoda.
+
+| Máquina | Qué hace |
+|---|---|
+| **Palanca** | Multiplica la fuerza a costa de recorrer más distancia |
+| **Plano inclinado** | Reparte el esfuerzo de subir a lo largo de un recorrido mayor |
+| **Polea fija** | Cambia el sentido: tiras hacia abajo para subir algo |
+| **Polea móvil** | Reduce a la mitad la fuerza necesaria |
+
+### 6.1 La ley de la palanca
+
+$$F \cdot b_F = R \cdot b_R$$
+
+donde $F$ es la fuerza que aplicas, $R$ la resistencia que quieres vencer, y
+$b_F$ y $b_R$ sus distancias al punto de apoyo.
+
+### Ejemplo resuelto
+
+*Quieres levantar una piedra de 500 N situada a 0,4 m del punto de apoyo, y
+empujas a 2 m del apoyo. ¿Qué fuerza necesitas?*
+
+$$F \cdot 2 = 500 \cdot 0{,}4$$
+$$F = \frac{200}{2} = 100 \ \text{N}$$
+
+Con 100 N mueves algo de 500 N. Pero **no sale gratis**: tendrás que recorrer
+cinco veces más distancia con tu extremo de la palanca que la que sube la piedra.
+
+Eso es lo que quiere decir que una máquina no crea energía: **cambia el reparto
+entre fuerza y distancia, y el producto se mantiene**.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del tema 9: en la segunda ley aparece la aceleración. Si sobre un coche de
+1 000 kg actúa una fuerza resultante de 5 000 N, calcula su aceleración y después
+la velocidad que alcanzará en 4 s partiendo del reposo. Vas a necesitar las dos
+fórmulas, la de este tema y la del anterior.
+:::
+
+### Ejercicios
+
+1. ● Nombra tres máquinas simples de tu casa y di qué hace cada una.
+2. ●● En una palanca, la resistencia de 300 N está a 0,5 m del apoyo y tú empujas a 1,5 m. ¿Qué fuerza necesitas?
+3. ●● ¿Por qué es más fácil subir una cuesta larga y suave que una corta y empinada, si la altura es la misma?
+4. ●●● Si una máquina te permite hacer la mitad de fuerza, ¿qué tienes que dar a cambio?
+
+## 7. Fuerzas y seguridad vial
+
+El decreto pide expresamente aplicar las leyes de Newton a la seguridad vial, y
+los tres dispositivos del coche se explican con la **primera ley**.
+
+| Dispositivo | Qué problema resuelve |
+|---|---|
+| **Cinturón** | En un choque el coche se para y tú seguirías. El cinturón es lo que te frena a ti |
+| **Reposacabezas** | En un golpe por detrás el cuerpo sale disparado hacia delante y la cabeza se queda atrás |
+| **Airbag** | Alarga el tiempo de la frenada, y por la segunda ley, más tiempo significa menos fuerza |
+
+La fila del airbag merece detenerse. Frenar de 14 m/s a 0 en 0,01 s exige una
+fuerza enorme; hacerlo en 0,1 s exige diez veces menos. **El airbag no absorbe el
+golpe: lo estira en el tiempo.** Y por eso también los coches modernos se
+deforman en un accidente en vez de quedar intactos.
+
+### Ejercicios
+
+1. ●● Explica con la primera ley por qué un objeto suelto en el maletero es peligroso en un frenazo.
+2. ●● ¿Por qué la distancia de frenada crece mucho más deprisa que la velocidad?
+3. ●●● Explica con la segunda ley por qué es mejor que un coche se deforme al chocar.
+
+## Resumen visual
+
+**Una fuerza** deforma o cambia el movimiento. Se mide en **N** y es vectorial.
+
+**Hooke**
+
+$$F = k \cdot x \qquad (x = \text{alargamiento, no longitud total})$$
+
+**Resultante**
+
+| Mismo sentido | Se suman |
+|---|---|
+| Sentidos opuestos | Se restan |
+| Resultante cero | **Equilibrio**: parado o a velocidad constante |
+
+**Las tres leyes**
+
+| 1.ª · Inercia | Sin fuerza resultante, nada cambia |
+|---|---|
+| 2.ª · $F = m \cdot a$ | La fuerza produce aceleración |
+| 3.ª · Acción-reacción | Iguales, opuestas y **sobre cuerpos distintos** |
+
+**Masa y peso**
+
+$$P = m \cdot g \qquad g_{\text{Tierra}} \approx 9{,}8 \ \text{m/s}^2$$
+
+La masa no cambia de planeta; el peso sí.
+
+**Máquinas simples**
+
+Cambian el reparto entre fuerza y distancia. **No crean energía.**
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Una fuerza no mantiene el movimiento: lo cambia.
+2. En la ley de Hooke va el alargamiento, y solo mientras el muelle sea elástico.
+3. Resultante cero no significa quieto: significa que nada cambia.
+4. Acción y reacción no se anulan porque actúan sobre cuerpos distintos.
+5. Una máquina simple no regala fuerza: te la cambia por distancia.
+:::
+
+## Autoevaluación
+
+1. Di qué efecto produce la fuerza: estirar una goma, empujar un columpio.
+2. Un muelle se alarga 5 cm al aplicarle 10 N. Calcula su constante en N/m.
+3. ¿Cuánto se alargará ese muelle con 25 N?
+4. Calcula la resultante de tres fuerzas de 20 N, 30 N y 15 N, actuando las dos primeras hacia la derecha y la tercera hacia la izquierda.
+5. **Verdadero o falso, justificando:** «Si la resultante es cero, el cuerpo está parado».
+6. Una fuerza de 90 N actúa sobre una masa de 30 kg. Calcula la aceleración.
+7. **Encuentra el error.** Un alumno dice que la acción y la reacción se anulan y que por eso nada podría moverse. ¿Dónde falla?
+8. Un astronauta tiene 75 kg de masa. Calcula su peso en la Tierra y en la Luna.
+9. En una palanca, una resistencia de 800 N está a 0,25 m del apoyo. ¿Qué fuerza necesitas aplicando a 2 m?
+10. Explica con la primera ley por qué en un choque frontal sales despedido hacia delante.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Estirar una goma: **deformación**. Empujar un columpio: **cambio de movimiento**.
+
+2. $5$ cm $= 0{,}05$ m, luego $k = \frac{10}{0{,}05} = 200$ N/m.
+
+3. $x = \frac{25}{200} = 0{,}125$ m $= 12{,}5$ cm.
+
+4. Hacia la derecha: $20 + 30 = 50$ N. Restando la de la izquierda: $50 - 15 = 35$ N **hacia la derecha**.
+
+5. **Falso.** Significa que su movimiento **no cambia**, y eso incluye estar parado o ir a velocidad constante en línea recta. Un paracaidista a velocidad máxima tiene resultante cero y se mueve.
+
+6. $a = \frac{90}{30} = 3$ m/s².
+
+7. Falla en que la acción y la reacción **actúan sobre cuerpos distintos**, y para que dos fuerzas se anulen tienen que actuar sobre el mismo cuerpo. Al nadar, tú empujas el agua y el agua te empuja a ti: son dos cuerpos, y por eso avanzas.
+
+8. $P_{\text{Tierra}} = 75 \cdot 9{,}8 = 735$ N. $P_{\text{Luna}} = 75 \cdot 1{,}6 = 120$ N. Su masa es 75 kg en los dos sitios.
+
+9. $F \cdot 2 = 800 \cdot 0{,}25 = 200$, luego $F = 100$ N.
+
+10. Porque antes del choque tú te movías a la misma velocidad que el coche. Al chocar, el coche se detiene bruscamente, pero sobre ti no actúa ninguna fuerza que te frene, así que por inercia sigues moviéndote hacia delante. El cinturón es precisamente la fuerza que falta.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Efectos de una fuerza | | | |
+| Ley de Hooke | | | |
+| Calcular la resultante | | | |
+| Las tres leyes de Newton | | | |
+| Masa y peso | | | |
+| Palancas y máquinas simples | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "Fuerzas y movimiento: fundamentos"** — PhET Interactive Simulations, Universidad de Colorado. Permite aplicar fuerzas a un objeto y ver la resultante y la aceleración a la vez: es el apartado 3 y el 4 juntos. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/forces-and-motion-basics>
+- **Simulación "Ley de Hooke"** — PhET, Universidad de Colorado. Se cuelgan pesas de muelles con distinta constante y se mide el alargamiento. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/hookes-law>
+- **Simulación "Fuerza de gravedad"** — PhET, Universidad de Colorado. Muestra cómo cambia la atracción al variar masas y distancia, incluida la caída con el cuadrado. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/gravity-force-lab>

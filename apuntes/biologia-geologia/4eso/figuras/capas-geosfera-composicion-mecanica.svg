@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420"
+     role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Las capas de la geosfera según composición y según mecánica</title>
+  <desc id="desc">Dos columnas de rectángulos apilados que representan cortes de la geosfera, de la superficie arriba al centro abajo. La columna izquierda muestra la división por composición: corteza, manto y núcleo, tres franjas gruesas. La columna derecha muestra la división por comportamiento mecánico: litosfera, muy fina; astenosfera; mesosfera; núcleo externo; y núcleo interno, cinco franjas de distinto grosor. Líneas discontinuas horizontales conectan ambas columnas a la misma profundidad, mostrando que la litosfera ocupa la corteza entera más la parte más superficial del manto, y que el límite entre mesosfera y núcleo externo coincide con el límite entre manto y núcleo.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1f2933; }
+    .et { font-size: 15px; }
+    .pq { font-size: 12.5px; fill: #7b8794; }
+    .tt { font-size: 16px; font-weight: 600; }
+    .num { font-size: 13px; fill: #7b8794; }
+    .caja { fill: #ffffff; stroke: #52606d; stroke-width: 1.6; }
+  </style>
+  <text x="190" y="28" class="tt" text-anchor="middle">Por composición</text>
+  <text x="530" y="28" class="tt" text-anchor="middle">Por comportamiento mecánico</text>
+  <rect x="100" y="55" width="180" height="20" fill="#3d6b8c" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="190" y="70.0" class="et" text-anchor="middle">Corteza</text>
+  <rect x="100" y="75" width="180" height="180" fill="#4a90b8" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="190" y="170.0" class="et" text-anchor="middle">Manto</text>
+  <rect x="100" y="255" width="180" height="100" fill="#c99a2e" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="190" y="310.0" class="et" text-anchor="middle">Núcleo</text>
+  <rect x="440" y="55" width="180" height="25" fill="#3d6b8c" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="530" y="72.5" class="et" text-anchor="middle">Litosfera</text>
+  <rect x="440" y="80" width="180" height="35" fill="#4a90b8" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="530" y="102.5" class="et" text-anchor="middle">Astenosfera</text>
+  <rect x="440" y="115" width="180" height="140" fill="#3d6b8c" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="530" y="190.0" class="et" text-anchor="middle">Mesosfera</text>
+  <rect x="440" y="255" width="180" height="80" fill="#9fbdd1" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="530" y="300.0" class="et" text-anchor="middle">Núcleo externo</text>
+  <rect x="440" y="335" width="180" height="20" fill="#c99a2e" fill-opacity="0.55" stroke="#52606d" stroke-width="1.2"/>
+  <text x="530" y="349.0" class="pq" text-anchor="middle">Núcleo interno</text>
+  <line x1="280" y1="255" x2="440" y2="255" stroke="#7b8794" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="280" y1="75" x2="440" y2="75" stroke="#7b8794" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="20" y="380" class="pq" text-anchor="start">El límite manto-núcleo SÍ coincide con el límite mesosfera-núcleo</text>
+  <text x="20" y="398" class="pq" text-anchor="start">externo. El límite corteza-manto NO coincide con ningún límite</text>
+  <text x="20" y="416" class="pq" text-anchor="start">mecánico: cae dentro de la litosfera, que incluye parte del manto.</text>
+</svg>

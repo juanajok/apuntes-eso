@@ -1,0 +1,412 @@
+---
+title: "Potencias, raíces y jerarquía"
+asignatura: "Matemáticas"
+curso: "2º ESO"
+tema: 2
+sesiones_estimadas: 9
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_matematico: "Sentido numérico"
+saberes_basicos: >
+  Profundización en las relaciones inversas entre elevar al cuadrado y
+  extraer la raíz cuadrada. Estimación y obtención de raíces cuadradas
+  aproximadas. Identificación de patrones y regularidades numéricas.
+  Reconocimiento y aplicación de la jerarquía de operaciones en cálculos con
+  números enteros, fraccionarios o decimales, con uso correcto de los
+  paréntesis.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Matemáticas, 2º ESO. Texto completo y procedencia en curriculo/matematicas-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.2"
+    texto: "Conocer y aplicar diversas herramientas y estrategias que contribuyan a la resolución de problemas."
+    donde: "Apartados 1, 2, 3 y 5: las propiedades de las potencias, el exponente negativo, la estimación de raíces no exactas y la jerarquía combinada son las herramientas de cálculo del tema."
+  - codigo: "3.1"
+    texto: "Formular y comprobar conjeturas sencillas de forma guiada analizando patrones, propiedades y relaciones."
+    donde: "Apartado 4: la regularidad entre cuadrados consecutivos y entre números triangulares consecutivos no se da hecha, se formula observando las diferencias y se comprueba con un caso nuevo."
+  - codigo: "8.1"
+    texto: "Comunicar información utilizando el lenguaje matemático cada vez con mayor precisión, utilizando diferentes medios, oralmente y por escrito, al describir, explicar y justificar razonamientos, procedimientos y conclusiones."
+    donde: "Apartado 2: explicar por qué $a^{-n}$ y $\\frac{1}{a^n}$ son la misma cantidad, y cómo se conecta con la notación científica del tema 1."
+objetivos:
+  - "Aplicar las propiedades de las potencias, incluido el exponente negativo"
+  - "Relacionar la potencia de exponente negativo con la notación científica"
+  - "Calcular raíces cuadradas exactas y estimar raíces no exactas entre dos naturales consecutivos"
+  - "Formular conjeturas sobre patrones numéricos que involucran cuadrados y raíces"
+  - "Operar respetando la jerarquía cuando se combinan potencias, raíces, fracciones y decimales"
+fuentes:
+  - id: mareaverde
+    documento: "mat/LOMLOE/2ESO/2_02_Numeros.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta de los números triangulares y cuadrados como ejemplo de patrón numérico (apartado 1.2 de ese capítulo). Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+trazabilidad:
+  - objetivo: "Aplicar las propiedades de las potencias, incluido el exponente negativo"
+    actividades: "Apartado 1 (repaso) y apartado 2 (exponente negativo), ejercicios de esas secciones"
+    criterio: "1.2"
+  - objetivo: "Relacionar la potencia de exponente negativo con la notación científica"
+    actividades: "Apartado 2, ejemplo resuelto y ejercicio 4"
+    criterio: "8.1"
+  - objetivo: "Calcular raíces cuadradas exactas y estimar raíces no exactas entre dos naturales consecutivos"
+    actividades: "Apartado 3 (Raíces cuadradas: exactas y aproximadas), ejercicios de esa sección"
+    criterio: "1.2"
+  - objetivo: "Formular conjeturas sobre patrones numéricos que involucran cuadrados y raíces"
+    actividades: "Apartado 4 (Patrones con cuadrados y triangulares), ejemplo resuelto y ejercicios"
+    criterio: "3.1"
+  - objetivo: "Operar respetando la jerarquía cuando se combinan potencias, raíces, fracciones y decimales"
+    actividades: "Apartado 5 (Jerarquía, ahora con todo junto), ejercicios de esa sección"
+    criterio: "1.2" # inferido, no citado literalmente en `donde`
+dua:
+  representacion: "La información va por más de un canal: texto, tablas de patrones y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) en cada apartado, para que cada alumno demuestre lo aprendido a su nivel."
+  implicacion: "El gancho retoma la escalera de potencias del tema 3 de 1º ESO y la prolonga hacia los exponentes negativos, ligando lo nuevo a algo que el alumnado ya reconoce."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | A · Números y operaciones |
+| **Sesiones** | 9 |
+| **Se da por sabido** | Potencias de exponente natural y sus propiedades, cuadrados perfectos y raíz cuadrada exacta (tema 3, 1º ESO); notación científica (tema 1, 2º ESO) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Aplicar** las propiedades de las potencias, incluido el exponente negativo.
+2. **Relacionar** la potencia de exponente negativo con la notación científica.
+3. **Calcular** raíces cuadradas exactas y **estimar** las que no lo son.
+4. **Formular** conjeturas sobre patrones numéricos con cuadrados y raíces.
+5. **Operar** respetando la jerarquía cuando se combinan potencias, raíces, fracciones y decimales.
+
+## ¿Qué necesitas recordar?
+
+1. Del tema 3 (1º ESO): calcula $2^3 \cdot 2^4$ usando la propiedad del producto.
+2. ¿Cuánto vale $5^0$? ¿Y $5^1$?
+3. Del tema 1 de este curso: escribe $0{,}001$ en notación científica.
+4. Calcula $\sqrt{81}$.
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $2^3 \cdot 2^4 = 2^{7} = 128$.
+2. $5^0 = 1$ y $5^1 = 5$.
+3. $0{,}001 = 1 \times 10^{-3}$.
+4. $\sqrt{81} = 9$.
+
+La 3 es la pista de este tema: ese $-3$ del exponente **es una potencia de
+verdad**, no solo una forma de escribir decimales. Hoy le ponemos nombre.
+:::
+
+## La escalera no se para en el 1
+
+En 1º de ESO viste esta escalera:
+
+$$2^4=16 \quad\to\quad 2^3=8 \quad\to\quad 2^2=4 \quad\to\quad 2^1=2 \quad\to\quad 2^0=1$$
+
+Cada escalón hacia abajo divide entre 2. Y aquí surge la pregunta que se quedó
+sin responder: **¿qué hay después del 1?**
+
+Si el patrón sigue, el siguiente escalón debería ser $1 : 2 = 0{,}5$. Pero
+¿cómo se escribe eso con un exponente? La respuesta —$2^{-1}$— es la puerta de
+entrada a este tema, y no es un capricho de notación: es la misma potencia de
+siempre, solo que contando hacia el otro lado.
+
+## 1. Repaso exprés: las propiedades de las potencias
+
+Del tema 3 de 1º ESO recuerdas estas cuatro propiedades, válidas para
+multiplicar y dividir potencias:
+
+| | |
+|---|---|
+| Producto, misma base | $a^m \cdot a^n = a^{m+n}$ |
+| Cociente, misma base | $a^m : a^n = a^{m-n}$ |
+| Potencia de potencia | $(a^m)^n = a^{m \cdot n}$ |
+| Mismo exponente, distinta base | $a^n \cdot b^n = (a \cdot b)^n$ |
+
+Siguen sin existir propiedades para la suma o la resta de potencias: si hay
+una suma, se calcula cada potencia por separado.
+
+### Ejercicios
+
+1. ● Simplifica: $3^4 \cdot 3^2$.
+2. ● Simplifica: $6^7 : 6^5$.
+3. ●● Simplifica: $(2^3)^2$.
+4. ●● Calcula $4^2 + 4^1$ y comprueba que no es $4^3$.
+
+## 2. Potencias de exponente negativo
+
+La propiedad del cociente no exige que el exponente de arriba sea mayor que el
+de abajo. Míralo con $2^3 : 2^5$:
+
+$$2^3 : 2^5 = 2^{3-5} = 2^{-2}$$
+
+Pero también puedes calcularlo directamente, sin propiedades:
+
+$$2^3 : 2^5 = \frac{8}{32} = \frac{1}{4} = \frac{1}{2^2}$$
+
+Las dos cuentas son la misma cantidad, así que:
+
+$$2^{-2} = \frac{1}{2^2} = \frac{1}{4}$$
+
+En general:
+
+$$a^{-n} = \frac{1}{a^{n}} \qquad (a \neq 0)$$
+
+Un exponente negativo **no hace que el número sea negativo**: lo convierte en
+el inverso (una fracción), que además es un número positivo si la base lo era.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Pensar que $2^{-2}$ es $-4$. No lo es:
+
+$$2^{-2} = \frac{1}{2^{2}} = \frac{1}{4} = 0{,}25 \qquad \text{(positivo)}$$
+
+El signo menos está **en el exponente**, no en el resultado.
+:::
+
+Y aquí se cierra el círculo con el tema 1: las potencias de 10 con exponente
+negativo son, literalmente, la notación científica de los números pequeños.
+
+$$10^{-3} = \frac{1}{10^{3}} = \frac{1}{1\,000} = 0{,}001$$
+
+### Ejemplo resuelto
+
+*Calcula $3^{-2}$ y exprésalo como fracción y como decimal.*
+
+$$3^{-2} = \frac{1}{3^{2}} = \frac{1}{9} = 0{,}\widehat{1}$$
+
+(Un decimal periódico, como los del tema 6 de 1º ESO.)
+
+### Ejercicios
+
+1. ● Calcula: $2^{-3}$, $10^{-2}$.
+2. ● Escribe como fracción: $4^{-2}$.
+3. ●● Calcula: $5^{-1} + 5^{0}$.
+4. ●● Comprueba, usando la definición de potencia negativa, que $10^{-4} = 0{,}0001$.
+5. ●●● Simplifica usando las propiedades del apartado 1: $2^{3} \cdot 2^{-5}$.
+
+### Ejemplo a medias
+
+*Calcula $5^{-3}$ como fracción.*
+
+$$5^{-3} = \frac{1}{5^{\underline{\phantom{3}}}} = \frac{1}{\underline{\phantom{125}}}$$
+
+## 3. Raíces cuadradas: exactas y aproximadas
+
+Recuerdas del tema 3 de 1º ESO que un **cuadrado perfecto** tiene raíz
+cuadrada exacta:
+
+| $n$ | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|
+| $n^2$ | 16 | 25 | 36 | 49 | 64 | 81 | 100 |
+
+Pero la mayoría de los números **no** son cuadrados perfectos, y su raíz no es
+exacta. Aun así, se puede **estimar** situándola entre dos naturales
+consecutivos.
+
+### Ejemplo resuelto
+
+*¿Entre qué dos naturales está $\sqrt{50}$? Da una estimación con un decimal.*
+
+Busco los cuadrados perfectos más cercanos a 50:
+
+$$7^2 = 49 \qquad 8^2 = 64$$
+
+Como $49 < 50 < 64$, se cumple que $7 < \sqrt{50} < 8$.
+
+Y como 50 está mucho más cerca de 49 que de 64 (a solo 1, frente a 14), la
+raíz estará más cerca de 7 que de 8:
+
+$$\sqrt{50} \approx 7{,}1$$
+
+(Con calculadora: $\sqrt{50} = 7{,}0710\ldots$, muy cerca de la estimación.)
+
+### Ejercicios
+
+1. ● ¿Entre qué dos naturales está $\sqrt{20}$?
+2. ● ¿Entre qué dos naturales está $\sqrt{90}$?
+3. ●● Estima con un decimal $\sqrt{70}$, siguiendo el método del ejemplo.
+4. ●● Calcula con la calculadora $\sqrt{55}$ y redondea a las centésimas.
+5. ●●● Con la calculadora, calcula $\sqrt{2}$ con todos los decimales que muestre. ¿Ves que la expresión decimal termine o que se repita algún grupo de cifras? Compáralo con los decimales periódicos del tema 6 de 1º ESO.
+
+### Ejemplo a medias
+
+*¿Entre qué dos naturales está $\sqrt{40}$?*
+
+$$\underline{\phantom{6}}^2 = 36 \qquad \underline{\phantom{7}}^2 = 49$$
+
+Como $36 < 40 < 49$: $\underline{\phantom{6}} < \sqrt{40} < \underline{\phantom{7}}$.
+
+## 4. Patrones con cuadrados y triangulares
+
+Los cuadrados perfectos esconden una regularidad. Míralos en fila junto con
+las diferencias entre cada uno y el siguiente:
+
+| $n^2$ | 1 | 4 | 9 | 16 | 25 | 36 |
+|---|---|---|---|---|---|---|
+| **Diferencia con el anterior** | — | 3 | 5 | 7 | 9 | 11 |
+
+Las diferencias son los números impares, en orden. No es casualidad:
+
+$$(n+1)^2 - n^2 = n^2 + 2n + 1 - n^2 = 2n+1$$
+
+y $2n+1$ es siempre un número impar.
+
+::: {.callout-note title="Vocabulario"}
+**Conjeturar**: proponer una regla a partir de observar varios casos, y
+después comprobarla con un caso nuevo antes de darla por buena.
+:::
+
+### Ejemplo resuelto
+
+*Sin calcular $15^2$ directamente, obtenlo a partir de $14^2 = 196$ usando el
+patrón de las diferencias.*
+
+La diferencia entre $14^2$ y $15^2$ es el impar $2 \cdot 14 + 1 = 29$:
+
+$$15^2 = 14^2 + 29 = 196 + 29 = 225$$
+
+Comprobación: $15 \cdot 15 = 225$. ✓ El patrón funciona.
+
+### Ejercicios
+
+1. ● Calcula los cuadrados de 1 a 6 y comprueba que sus diferencias son los impares 3, 5, 7, 9, 11.
+2. ●● Los números triangulares son 1, 3, 6, 10, 15… (se forman apilando filas de piedrecitas: una fila de 1, luego de 2, luego de 3…). Calcula las diferencias entre términos consecutivos y formula una conjetura sobre cuál sería el siguiente término.
+3. ●● Usa tu conjetura del ejercicio 2 para predecir el término que sigue a 15, y comprueba sumando $1+2+3+4+5+6$.
+4. ●●● Formula con palabras (o con letras) una conjetura general que relacione $n^2$ y $(n+1)^2$, a partir de lo que has visto en el ejemplo resuelto.
+
+## 5. Jerarquía, ahora con todo junto
+
+El orden sigue siendo el del tema 3 de 1º ESO, pero ahora las expresiones
+combinan potencias, raíces, fracciones y decimales:
+
+| Orden | |
+|---|---|
+| 1.º | Paréntesis |
+| 2.º | Potencias y raíces |
+| 3.º | Multiplicaciones y divisiones, de izquierda a derecha |
+| 4.º | Sumas y restas, de izquierda a derecha |
+
+### Ejemplo resuelto
+
+*Calcula: $(2{,}5 - 0{,}5)^2 + \sqrt{9} \cdot 2$.*
+
+Primero el paréntesis:
+
+$$2{,}5 - 0{,}5 = 2$$
+
+Después potencia y raíz:
+
+$$2^2 = 4 \qquad \sqrt{9} = 3$$
+
+Después la multiplicación:
+
+$$3 \cdot 2 = 6$$
+
+Y por último la suma:
+
+$$4 + 6 = 10$$
+
+### Ejercicios
+
+1. ● Calcula: $3^2 + \sqrt{16}$.
+2. ● Calcula: $(5-2)^2 - \sqrt{9}$.
+3. ●● Calcula: $2 \cdot 3^2 - \sqrt{25} : 5$.
+4. ●● Calcula: $(1{,}5 + 0{,}5)^2 \cdot 2 - \sqrt{4}$.
+5. ●●● Coloca paréntesis en $3 + 2 \cdot 5^2$ para que el resultado sea 125.
+
+### Ejemplo a medias
+
+*Calcula: $(3-1)^3 : \sqrt{4} + 5$.*
+
+$$(3-1)^3 = \underline{\phantom{2}}^3 = \underline{\phantom{8}}
+\qquad\qquad
+\underline{\phantom{8}} : \sqrt{4} = \underline{\phantom{8}} :
+\underline{\phantom{2}} = \underline{\phantom{4}}$$
+
+$$\underline{\phantom{4}} + 5 = \underline{\phantom{9}}$$
+
+## Resumen visual
+
+**Exponente negativo**
+
+$$a^{-n} = \frac{1}{a^{n}} \qquad \text{(un exponente negativo no da un número negativo)}$$
+
+$$10^{-3} = \frac{1}{1\,000} = 0{,}001 \quad \text{— la base de la notación científica del tema 1}$$
+
+**Raíces**
+
+| Exacta | No exacta |
+|---|---|
+| $\sqrt{49} = 7$ | $\sqrt{50}$: entre 7 y 8, $\approx 7{,}1$ |
+
+**Patrón de los cuadrados**
+
+$$(n+1)^2 - n^2 = 2n+1 \quad \text{(siempre un número impar)}$$
+
+**Jerarquía**
+
+Paréntesis → potencias y raíces → multiplicar/dividir → sumar/restar.
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. $a^{-n} = \dfrac{1}{a^n}$: el exponente negativo invierte, no cambia el signo del resultado.
+2. Las potencias de 10 con exponente negativo son la notación científica de los números pequeños.
+3. Una raíz no exacta se estima situándola entre los dos cuadrados perfectos consecutivos más cercanos.
+4. Observar diferencias entre términos de una lista de números es una forma de descubrir un patrón y conjeturar una regla.
+5. La jerarquía no cambia al combinar fracciones o decimales: potencias y raíces siempre van antes que multiplicar/dividir, y estas antes que sumar/restar.
+:::
+
+## Autoevaluación
+
+1. Calcula: $2^{-4}$, expresado como fracción y como decimal.
+2. Explica por qué $3^{-2}$ no es un número negativo.
+3. Comprueba que $10^{-2} = 0{,}01$ usando la definición de potencia negativa.
+4. ¿Entre qué dos naturales está $\sqrt{60}$?
+5. Estima con un decimal $\sqrt{45}$.
+6. Calcula con la calculadora $\sqrt{33}$ y redondea a las centésimas.
+7. Calcula las diferencias entre los cuadrados de 5, 6, 7 y 8, y comprueba que son impares consecutivos.
+8. **Verdadero o falso, justificando:** «$2^{-3}$ es mayor que $2^{3}$».
+9. Calcula: $(4-1)^2 + \sqrt{16} : 2$.
+10. Coloca paréntesis en $4 + 1 \cdot 3^2$ para que el resultado sea 45.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. $2^{-4} = \dfrac{1}{2^4} = \dfrac{1}{16} = 0{,}0625$.
+
+2. Porque el exponente negativo se traduce en «uno partido por», y una
+   fracción con numerador y denominador positivos es positiva:
+   $3^{-2} = \frac{1}{9}$, que es mayor que 0.
+
+3. $10^{-2} = \dfrac{1}{10^2} = \dfrac{1}{100} = 0{,}01$.
+
+4. $7^2 = 49$ y $8^2=64$, y $49 < 60 < 64$, así que $7 < \sqrt{60} < 8$.
+
+5. $6^2=36$ y $7^2=49$; 45 está más cerca de 49 que de 36, así que
+   $\sqrt{45} \approx 6{,}7$. (Con calculadora: $6{,}708\ldots$)
+
+6. $\sqrt{33} \approx 5{,}74$.
+
+7. $6^2-5^2=11$, $7^2-6^2=13$, $8^2-7^2=15$: son los impares consecutivos 11, 13, 15.
+
+8. **Falso.** $2^{-3} = \frac{1}{8} = 0{,}125$, que es mucho menor que
+   $2^{3}=8$. El exponente negativo hace el número pequeño, no grande.
+
+9. $(4-1)^2 + \sqrt{16} : 2 = 3^2 + 4:2 = 9 + 2 = 11$.
+
+10. $(4+1) \cdot 3^2 = 5 \cdot 9 = 45$.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Aplicar las propiedades de las potencias | | | |
+| Calcular potencias de exponente negativo | | | |
+| Estimar raíces cuadradas no exactas | | | |
+| Formular conjeturas a partir de patrones | | | |
+| Operar con la jerarquía combinada | | | |
+:::
+
+## Para ampliar
+
+- **Potencias de exponente negativo — Proyecto Descartes (RED Descartes)** — Escenas interactivas de conversión entre potencias negativas y fracciones, con corrección inmediata. Licencia CC BY-NC-SA. <https://proyectodescartes.org/>
+- **Simulación "Estimación" — PhET Interactive Simulations, Universidad de Colorado** — Útil para practicar de nuevo la estimación numérica del apartado 3. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/estimation>

@@ -1,0 +1,448 @@
+---
+title: "El movimiento"
+asignatura: "Física y Química"
+curso: "2º ESO"
+tema: 7
+sesiones_estimadas: 8
+modo: original
+licencia: "CC BY-SA 4.0"
+sentido_cientifico: "La interacción"
+saberes_basicos: >
+  Introducción a la cinemática. El movimiento y su carácter relativo. Sistemas
+  de referencia. Posición, trayectoria y distancia recorrida. La velocidad y
+  sus unidades. Movimiento rectilíneo y uniforme. Representaciones gráficas
+  espacio-tiempo y velocidad-tiempo.
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo de Física y Química, 2º ESO. Texto completo y procedencia en curriculo/fisica-quimica-2eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Identificar los fenómenos fisicoquímicos cotidianos más relevantes utilizando la terminología científica adecuada."
+    donde: "Apartado 1: «ir deprisa» se sustituye por una velocidad con su número y su unidad, y «moverse» por «moverse respecto a un sistema de referencia»."
+  - codigo: "2.2"
+    texto: "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias de forma guiada, que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+    donde: "Ejercicio ●●● del apartado 3: diseñar la medida de la velocidad media al recorrer el pasillo del instituto, decidiendo qué se mide y con qué."
+  - codigo: "3.1"
+    texto: "Utilizar datos en diferentes formatos para interpretar y comunicar información relativa a un proceso fisicoquímico concreto."
+    donde: "Apartado 5 entero: el mismo movimiento contado como tabla, como gráfica espacio-tiempo y como gráfica velocidad-tiempo, y la traducción entre los tres formatos."
+objetivos:
+  - "Explicar por qué el movimiento es relativo y elegir un sistema de referencia para describirlo"
+  - "Distinguir trayectoria, distancia recorrida y posición"
+  - "Calcular velocidad, distancia o tiempo despejando de la fórmula del movimiento uniforme"
+  - "Convertir velocidades entre metros por segundo y kilómetros por hora"
+  - "Interpretar y dibujar gráficas espacio-tiempo y velocidad-tiempo de un movimiento uniforme"
+fuentes:
+  - id: fisquiweb
+    documento: "2-eso/MovConcepMRU2.pdf"
+    autoria: "Luis Ignacio García González (IES La Magdalena, Avilés)"
+    uso: "consulta del alcance y la secuencia habituales del tema en 2º ESO y del nivel de exigencia de los ejercicios. Contenido, ejemplos y actividades de este apunte son de elaboración propia."
+  - id: mareaverde
+    documento: "cn/Temas_2/T6_2ESO_El_movimiento_v1.pdf"
+    autoria: "Proyecto Marea Verde"
+    uso: "consulta del orden de presentación y del tipo de situaciones cotidianas empleadas. No se ha reproducido ningún texto."
+trazabilidad:
+  - objetivo: "Explicar por qué el movimiento es relativo y elegir un sistema de referencia para describirlo"
+    actividades: "Apartado 1 (El movimiento es relativo), ejercicios de esa sección"
+    criterio: "1.1"
+  - objetivo: "Distinguir trayectoria, distancia recorrida y posición"
+    actividades: "Apartado 2 (Trayectoria y distancia recorrida), ejercicios de esa sección"
+    criterio: "1.1" # inferido, no citado en `donde`
+  - objetivo: "Calcular velocidad, distancia o tiempo despejando de la fórmula del movimiento uniforme"
+    actividades: "Apartado 3 (La velocidad), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Convertir velocidades entre metros por segundo y kilómetros por hora"
+    actividades: "Apartado 3 (La velocidad), ejercicios de esa sección"
+    criterio: "2.2"
+  - objetivo: "Interpretar y dibujar gráficas espacio-tiempo y velocidad-tiempo de un movimiento uniforme"
+    actividades: "Apartado 5 (Las dos gráficas), ejercicios de esa sección"
+    criterio: "3.1"
+dua:
+  representacion: "La información va por más de un canal: texto, tablas/esquemas y el resumen visual del tema; \"Lo esencial en 5 líneas\" da una versión reducida para repaso o adaptación."
+  accion_expresion: "Andamiaje decreciente (ejemplo resuelto -> ejemplo a medias -> ejercicios en tres niveles ●/●●/●●●) para que cada alumno demuestre lo aprendido a su nivel; los ● se resuelven solo con la sección leída."
+  implicacion: "El gancho inicial (\"El pasajero que no se mueve\") ancla el tema en una situación reconocible antes de la teoría, para sostener el interés y el sentido de la tarea."
+---
+
+## Ficha de la unidad
+
+| | |
+|---|---|
+| **Curso** | 2º ESO |
+| **Bloque** | La interacción |
+| **Sesiones** | 8 |
+| **Se da por sabido** | Dividir con decimales; factores de conversión (tema 1); dibujar e interpretar una gráfica (tema 1) |
+| **Licencia** | CC BY-SA 4.0 |
+
+## ¿Qué vas a aprender?
+
+Al terminar este tema serás capaz de:
+
+1. **Explicar** por qué el movimiento es relativo y elegir un sistema de referencia.
+2. **Distinguir** trayectoria, distancia recorrida y posición.
+3. **Calcular** velocidad, distancia o tiempo despejando de la fórmula.
+4. **Convertir** velocidades entre m/s y km/h.
+5. **Interpretar** y dibujar gráficas espacio-tiempo y velocidad-tiempo.
+
+## ¿Qué necesitas recordar?
+
+1. Calcula $100 : 20$ y $240 : 80$.
+2. Del tema 1: ¿cómo se pasa de km/h a m/s?
+3. ¿Cuántos segundos hay en media hora?
+4. En una gráfica, ¿qué significa que la línea sea horizontal?
+
+::: {.callout-note collapse="true" title="Comprueba tus respuestas"}
+1. $100 : 20 = 5$ y $240 : 80 = 3$.
+2. Dividiendo entre 3,6.
+3. $30 \cdot 60 = 1\,800$ segundos.
+4. Que la magnitud del eje vertical **no cambia** aunque pase el tiempo.
+
+La 4 va a ser importante: en este tema aparecen dos gráficas distintas y una
+línea horizontal significa cosas muy distintas en cada una.
+:::
+
+## El pasajero que no se mueve
+
+Vas sentado en un tren a 120 km/h leyendo un libro.
+
+Para el revisor que está de pie en el pasillo, tú llevas media hora en el mismo
+sitio: no te has movido ni un centímetro.
+
+Para alguien que mira desde el andén de una estación por la que pasáis, has
+cruzado delante de él como una exhalación.
+
+**¿Quién tiene razón? ¿Te estás moviendo o no?**
+
+La respuesta incómoda es que los dos tienen razón, y este tema empieza
+explicando por qué eso no es una trampa sino la base de toda la física del
+movimiento.
+
+## 1. El movimiento es relativo
+
+Un cuerpo **se mueve** cuando cambia de posición respecto a otro cuerpo que
+tomamos como referencia. Ese otro cuerpo es el **sistema de referencia**.
+
+No existe el "estar quieto" a secas. Siempre hay que decir **respecto a qué**:
+
+- Respecto al asiento del tren, tú estás quieto.
+- Respecto al andén, te mueves a 120 km/h.
+- Respecto al Sol, además te mueves a unos 30 km por segundo, porque la Tierra
+  entera va girando.
+
+Las tres afirmaciones son correctas a la vez. Lo único que cambia es la
+referencia elegida.
+
+::: {.callout-note title="Vocabulario"}
+- **Sistema de referencia**: el cuerpo o punto respecto al cual describimos el movimiento.
+- **Posición**: el lugar que ocupa un cuerpo respecto a ese sistema de referencia.
+:::
+
+En clase se toma casi siempre el suelo como referencia, porque es lo cómodo. Pero
+conviene decirlo, no darlo por supuesto.
+
+### Ejemplo resuelto
+
+*Vas en un autobús. Sueltas una moneda y cae a tus pies, no hacia atrás. ¿Se
+mueve la moneda?*
+
+Depende de la referencia:
+
+- **Respecto al autobús**: la moneda solo baja, en línea recta. Se mueve hacia
+  abajo.
+- **Respecto a la carretera**: la moneda baja **y además** avanza a la misma
+  velocidad que el autobús, porque la llevaba consigo. Dibuja una curva.
+
+Por eso cae a tus pies y no hacia atrás: mientras cae, sigue avanzando contigo.
+
+### Ejercicios
+
+1. ● ¿Qué es un sistema de referencia?
+2. ● Estás sentado en clase. Di un sistema de referencia respecto al cual estés quieto y otro respecto al cual te muevas.
+3. ●● Dos coches van por la autopista a 100 km/h uno al lado del otro. ¿Cómo ve el conductor de uno al otro? ¿Y alguien desde el puente?
+4. ●●● Un pasajero de un tren dice "el paisaje se mueve". ¿Está diciendo una tontería? Justifícalo.
+
+## 2. Trayectoria y distancia recorrida
+
+Cuando un cuerpo se mueve va pasando por una sucesión de posiciones. La línea
+que dibuja se llama **trayectoria**.
+
+Según su forma, el movimiento recibe un nombre:
+
+| Trayectoria | Movimiento | Ejemplo |
+|---|---|---|
+| Recta | Rectilíneo | Un ascensor |
+| Circunferencia | Circular | Una noria |
+| Curva cualquiera | Curvilíneo | Un balón chutado |
+
+La **distancia recorrida** es lo que mide esa trayectoria: los metros que
+realmente ha hecho el cuerpo.
+
+Y ojo, porque no es lo mismo que el **desplazamiento**, que es la separación en
+línea recta entre el punto de salida y el de llegada. Si das una vuelta entera a
+la pista y vuelves al punto de partida, has recorrido 400 m pero tu
+desplazamiento es cero: has acabado donde empezaste.
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Usar "distancia recorrida" y "desplazamiento" como sinónimos.
+
+Coinciden **solo** cuando el movimiento es en línea recta y sin dar la vuelta. En
+cuanto hay una curva o un cambio de sentido, la distancia recorrida es mayor que
+el desplazamiento.
+
+En este curso trabajaremos casi siempre con la **distancia recorrida**, que es
+la que marca el cuentakilómetros.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué forma tiene la trayectoria de un movimiento rectilíneo?
+2. ● Di qué tipo de movimiento tiene: la aguja de un reloj, un tren en una vía recta.
+3. ●● Recorres 3 km de ida y 3 km de vuelta por el mismo camino. ¿Cuál es la distancia recorrida? ¿Y el desplazamiento?
+4. ●●● ¿Puede la distancia recorrida ser menor que el desplazamiento? Razónalo.
+
+## 3. La velocidad
+
+La **velocidad** dice cuánta distancia se recorre en cada unidad de tiempo:
+
+$$v = \frac{e}{t}$$
+
+donde $e$ es la distancia recorrida y $t$ el tiempo empleado.
+
+El SI la mide en **m/s**, que se lee «metros por segundo» y sale de dividir una
+unidad de espacio entre una de tiempo. En la vida diaria se usa el **km/h**. Del tema 1 ya sabes
+cómo pasar de una a otra:
+
+$$\text{de km/h a m/s: dividir entre } 3{,}6
+\qquad
+\text{de m/s a km/h: multiplicar por } 3{,}6$$
+
+De la fórmula salen las otras dos despejando:
+
+$$e = v \cdot t \qquad\qquad t = \frac{e}{v}$$
+
+### Ejemplo resuelto
+
+*Un atleta recorre 100 m en 20 s. ¿Cuál es su velocidad, en m/s y en km/h?*
+
+Lo que nos dan es distancia y tiempo, y lo que piden es velocidad, así que
+aplicamos la fórmula directamente:
+
+$$v = \frac{100\ \text{m}}{20\ \text{s}} = 5\ \text{m/s}$$
+
+Y ahora la pasamos a km/h multiplicando por 3,6:
+
+$$5 \cdot 3{,}6 = 18\ \text{km/h}$$
+
+Merece la pena quedarse con esta pareja: **5 m/s = 18 km/h**. Sirve para
+comprobar de un vistazo si un resultado es razonable.
+
+### Ejemplo resuelto
+
+*Un coche va a 90 km/h. ¿Cuánto tarda en recorrer 240 km?*
+
+Aquí la incógnita es el tiempo. Ojo con las unidades: la velocidad está en km/h
+y la distancia en km, así que el tiempo saldrá en horas y no hace falta
+convertir nada.
+
+$$t = \frac{e}{v} = \frac{240\ \text{km}}{90\ \text{km/h}} = 2{,}67\ \text{h}$$
+
+Es decir, 2 horas y 40 minutos, porque $0{,}67 \cdot 60 \approx 40$ min.
+
+### Ejemplo a medias
+
+*Un ciclista va a 8 m/s durante 300 s. ¿Qué distancia recorre?*
+
+$$e = v \cdot t = 8\ \text{m/s} \cdot 300\ \text{s} = \underline{\phantom{2\,400}}\ \text{m}$$
+
+::: {.callout-tip title="Recuerda"}
+Antes de dividir, comprueba que las unidades **casan**. Si la velocidad está en
+m/s, el tiempo tiene que estar en segundos y la distancia en metros. Mezclar km
+con segundos es el error que más resultados estropea en este tema.
+:::
+
+### Ejercicios
+
+1. ● Un tren recorre 300 km en 3 h. Calcula su velocidad en km/h.
+2. ● Pasa 72 km/h a m/s.
+3. ●● Un caracol se mueve a 0,005 m/s. ¿Cuánto recorre en 10 minutos?
+4. ●● ¿Cuánto tarda en llegar el sonido de un trueno que estalla a 1 020 m, si el sonido va a 340 m/s?
+5. ●●● Diseña cómo medirías tu velocidad media al recorrer el pasillo del instituto. Di qué mides, con qué instrumentos y qué cuenta haces.
+
+## 4. El movimiento rectilíneo y uniforme
+
+Un movimiento es **rectilíneo y uniforme** (MRU) cuando cumple dos condiciones a
+la vez:
+
+- La trayectoria es una **línea recta**.
+- La velocidad es **constante**: no cambia en todo el trayecto.
+
+Que la velocidad sea constante significa que en tiempos iguales recorre
+distancias iguales. Si en el primer segundo hace 5 m, en el segundo hará otros
+5 m, y así siempre.
+
+Es el movimiento de una cinta transportadora, de un ascensor una vez arrancado o
+de un coche con el control de velocidad puesto en una recta.
+
+::: {.callout-caution title="Recuperación: repasa lo anterior"}
+Del apartado 1: si un movimiento es uniforme respecto al andén, ¿tiene que serlo
+también respecto a otro tren que circula en sentido contrario? Piensa antes de
+responder.
+:::
+
+### Ejercicios
+
+1. ● ¿Qué dos condiciones cumple un MRU?
+2. ●● Un coche recorre 20 m cada segundo durante 10 s. ¿Es un MRU? ¿Cuál es su velocidad?
+3. ●● Un coche frena poco a poco hasta pararse. ¿Es un MRU? ¿Por qué?
+4. ●●● Un tiovivo gira a velocidad constante. ¿Es un MRU? Cuidado con la respuesta.
+
+## 5. Las dos gráficas
+
+Un movimiento se puede contar de tres maneras: con una tabla, con una gráfica
+espacio-tiempo y con una gráfica velocidad-tiempo. Dicen lo mismo, y hay que
+saber pasar de una a otra.
+
+Partamos de esta tabla, la de un cuerpo que va a 5 m/s:
+
+| Tiempo (s) | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| **Distancia (m)** | 0 | 5 | 10 | 15 | 20 |
+
+### 5.1 Gráfica espacio-tiempo
+
+En el eje X va el tiempo y en el eje Y la distancia. Con los datos de la tabla
+sale una **línea recta que sube**.
+
+Y esa recta tiene un significado: **su inclinación es la velocidad**. Cuanto más
+empinada, más deprisa va el cuerpo, porque recorre más distancia en el mismo
+tiempo.
+
+- Recta que sube → el cuerpo avanza.
+- Recta **horizontal** → el cuerpo está **parado**: pasa el tiempo y la distancia
+  no cambia.
+- Recta más empinada → más velocidad.
+
+### 5.2 Gráfica velocidad-tiempo
+
+En el eje X va el tiempo y en el eje Y la velocidad. Como en un MRU la velocidad
+no cambia, sale una **línea horizontal** a la altura de 5.
+
+Aquí es donde hay que tener cuidado, porque una línea horizontal en esta gráfica
+significa lo contrario que en la otra:
+
+| Línea horizontal en… | Significa… |
+|---|---|
+| Gráfica **espacio-tiempo** | El cuerpo está parado |
+| Gráfica **velocidad-tiempo** | El cuerpo va a velocidad constante |
+
+![El mismo movimiento, contado de las dos maneras. Lo que engaña es que las dos tienen el tiempo en el eje X.](figuras/graficas-mru.svg){#fig-graficas fig-alt="A la izquierda, la gráfica espacio-tiempo: una recta que sube desde el origen, con un triángulo punteado que marca el incremento de tiempo y el de distancia, porque la pendiente de esa recta es la velocidad. A la derecha, la gráfica velocidad-tiempo del mismo movimiento: una recta horizontal a la altura de cinco metros por segundo. En la primera una línea plana significaría cuerpo parado; en la segunda significa velocidad constante."}
+
+::: {.callout-warning title="⚠ Error frecuente"}
+Leer las dos gráficas como si fueran la misma. **No lo son**, y lo que engaña es
+que las dos tienen el tiempo en el eje X.
+
+Antes de interpretar nada, mira **qué pone en el eje Y**. Si pone metros, la
+línea plana es un cuerpo parado. Si pone metros por segundo, la línea plana es un
+cuerpo que va a toda velocidad sin cambiarla.
+:::
+
+### Ejemplo resuelto
+
+*En una gráfica espacio-tiempo, la línea de un ciclista es más empinada que la de
+un peatón. ¿Quién va más rápido?*
+
+El ciclista. En la gráfica espacio-tiempo, la inclinación **es** la velocidad: a
+más pendiente, más metros recorridos por segundo.
+
+Y se puede comprobar con números: si en 10 s el ciclista sube hasta 50 m y el
+peatón hasta 15 m, sus velocidades son 5 m/s y 1,5 m/s.
+
+### Ejercicios
+
+1. ● En una gráfica espacio-tiempo, ¿qué magnitud va en el eje X?
+2. ●● Un tramo horizontal en una gráfica espacio-tiempo, ¿qué indica?
+3. ●● Dibuja la gráfica espacio-tiempo de un cuerpo que va a 10 m/s durante 5 s. ¿Hasta qué valor llega?
+4. ●● Dibuja la gráfica velocidad-tiempo del mismo cuerpo. ¿Qué forma tiene?
+5. ●●● Un cuerpo camina 20 m en 10 s, se para 5 s y luego recorre 30 m en 10 s. Dibuja su gráfica espacio-tiempo y di en qué tramo iba más rápido.
+
+## Resumen visual
+
+**El movimiento es relativo**
+
+Nada se mueve o está quieto a secas: siempre **respecto a un sistema de
+referencia**.
+
+**Las tres fórmulas son una sola**
+
+$$v = \frac{e}{t} \qquad e = v \cdot t \qquad t = \frac{e}{v}$$
+
+$$\text{km/h} \xrightarrow{\ :\,3{,}6\ } \text{m/s}
+\qquad
+\text{m/s} \xrightarrow{\ \cdot\,3{,}6\ } \text{km/h}$$
+
+**Las dos gráficas, que no son la misma**
+
+| | Espacio-tiempo | Velocidad-tiempo |
+|---|---|---|
+| **Eje Y** | Distancia (m) | Velocidad (m/s) |
+| **MRU** | Recta inclinada | Recta horizontal |
+| **Línea horizontal** | Cuerpo parado | Velocidad constante |
+| **Más pendiente** | Más velocidad | (no aplica) |
+
+::: {.callout-tip title="Lo esencial en 5 líneas"}
+1. Moverse es cambiar de posición respecto a un sistema de referencia; sin decir cuál, la pregunta no tiene respuesta.
+2. La trayectoria es la línea que dibuja el cuerpo; la distancia recorrida es lo que mide esa línea.
+3. $v = e/t$, en m/s. De km/h a m/s se divide entre 3,6; al revés se multiplica.
+4. En un MRU la trayectoria es recta y la velocidad no cambia.
+5. En la gráfica espacio-tiempo la pendiente es la velocidad; en la velocidad-tiempo, el MRU sale plano.
+:::
+
+## Autoevaluación
+
+1. Explica con un ejemplo propio por qué el movimiento es relativo.
+2. ¿Qué diferencia hay entre trayectoria y distancia recorrida?
+3. **Verdadero o falso, justificando:** *"Si un cuerpo vuelve al punto de partida, no ha recorrido ninguna distancia"*.
+4. Un autobús recorre 150 km en 2 h. Calcula su velocidad en km/h y en m/s.
+5. Un corredor va a 4 m/s. ¿Qué distancia recorre en 3 minutos?
+6. ¿Cuánto tarda un tren a 120 km/h en recorrer 300 km?
+7. **Encuentra el error.** Un alumno calcula: *"Un coche va a 90 km/h y recorre 1 800 m, luego tarda $1\,800 : 90 = 20$ h"*. ¿Dónde falla?
+8. Describe qué movimiento representa una recta horizontal en una gráfica espacio-tiempo.
+9. Describe qué movimiento representa una recta horizontal en una gráfica velocidad-tiempo.
+10. Con la tabla del apartado 5, calcula la velocidad y explica cómo se ve ese valor en la gráfica espacio-tiempo.
+
+## Soluciones
+
+::: {.callout-note collapse="true" title="Ver soluciones"}
+1. Respuesta libre. Por ejemplo: sentado en el sofá estoy quieto respecto a la casa, pero me muevo a unos 1 600 km/h respecto al centro de la Tierra por la rotación del planeta. Las dos cosas son ciertas a la vez porque la referencia es distinta.
+
+2. La **trayectoria** es la línea que dibuja el cuerpo al moverse; es una forma. La **distancia recorrida** es cuánto mide esa línea; es un número con unidades de longitud.
+
+3. **Falso.** Lo que vale cero es el **desplazamiento**, que mide la separación en línea recta entre salida y llegada. La distancia recorrida es todo el camino hecho, y puede ser muy grande: quien da una vuelta a la pista recorre 400 m aunque acabe donde empezó.
+
+4. $v = 150 : 2 = 75$ km/h. En m/s: $75 : 3{,}6 = 20{,}83$ m/s.
+
+5. Tres minutos son $3 \cdot 60 = 180$ s. Entonces $e = 4 \cdot 180 = 720$ m.
+
+6. $t = 300 : 120 = 2{,}5$ h, es decir, 2 horas y 30 minutos.
+
+7. Ha mezclado unidades: la velocidad está en km/h y la distancia en metros. Hay que igualarlas primero. Pasando a m/s: $90 : 3{,}6 = 25$ m/s, y entonces $t = 1\,800 : 25 = 72$ s. Su resultado de 20 h era absurdo: un coche no tarda casi un día en hacer menos de dos kilómetros.
+
+8. Un cuerpo **parado**. Pasa el tiempo y su distancia no cambia.
+
+9. Un cuerpo que se mueve con **velocidad constante**, es decir, un movimiento uniforme.
+
+10. $v = 5 : 1 = 5$ m/s (o $20 : 4$, sale igual, que es lo que confirma que la velocidad es constante). En la gráfica espacio-tiempo ese valor es la **pendiente** de la recta: por cada segundo que se avanza en el eje X, la línea sube 5 m en el eje Y.
+:::
+
+::: {.callout-note title="¿Cómo lo llevas?"}
+Marca para cada objetivo: **Sé hacerlo solo** / **Necesito el ejemplo delante** / **Necesito repasar la sección**.
+
+| | Solo | Con ejemplo | A repasar |
+|---|---|---|---|
+| Explicar la relatividad del movimiento | | | |
+| Distinguir trayectoria y distancia | | | |
+| Despejar velocidad, distancia o tiempo | | | |
+| Convertir m/s y km/h | | | |
+| Leer las dos gráficas sin confundirlas | | | |
+:::
+
+## Para ampliar
+
+- **Simulación "El hombre en movimiento"** — PhET Interactive Simulations, Universidad de Colorado. Se mueve un muñeco y las gráficas de posición y velocidad se dibujan solas a la vez: es la manera más rápida de ver que la pendiente es la velocidad. Es una simulación *heredada* (funciona en el navegador, pero no está en la lista principal). Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/legacy/moving-man>
+- **Simulación "Movimiento de un proyectil"** — PhET, Universidad de Colorado. Útil para ver que la trayectoria depende de cómo se lance y no solo de la velocidad. Licencia CC BY 4.0. <https://phet.colorado.edu/es/simulations/projectile-motion>

@@ -1,0 +1,82 @@
+---
+title: "Cuaderno de ejercicios — Los ecosistemas y el suelo"
+asignatura: "Biología y Geología"
+curso: "1º ESO"
+tema: 10
+tipo: "cuaderno_ejercicios"
+apunte_relacionado: "apuntes/biologia-geologia/1eso/10-ecosistemas-suelo.qmd"
+solucionario: "apuntes/biologia-geologia/1eso/ejercicios/10-ecosistemas-suelo-solucionario.qmd"
+modo: original
+licencia: "CC BY-SA 4.0"
+curriculo: "Decreto 65/2022, de 20 de julio (Comunidad de Madrid), anexo II, Biología y Geología, 1º ESO. Texto completo y procedencia en curriculo/biologia-geologia-1eso.md"
+criterios_evaluacion:
+  - codigo: "1.1"
+    texto: "Analizar de forma sencilla, conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.)."
+  - codigo: "5.1"
+    texto: "Relacionar con fundamentos científicos la preservación de la biodiversidad, la conservación del medio ambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+  - codigo: "6.1"
+    texto: "Interpretar el paisaje analizando sus elementos y reflexionando sobre los problemas provocados por determinadas acciones humanas."
+---
+
+::: {.callout-note title="Cómo usar este cuaderno"}
+Los ejercicios están marcados con ● (fácil), ●● (medio) o ●●● (reto). Intenta
+resolverlos por tu cuenta con lo explicado en el apunte antes de mirar nada.
+Las soluciones desarrolladas están en un fichero aparte:
+`10-ecosistemas-suelo-solucionario.qmd`. Cotéjalas solo después de haberlo
+intentado.
+:::
+
+## 1. Qué es un ecosistema
+
+1. ● En un estanque del parque de tu barrio hay carpas, ranas, algas, agua, piedras y barro. Separa esos elementos en los que forman la biocenosis y los que forman el biotopo.
+2. ● Cita tres factores abióticos que condicionan la vida en el patio de un colegio con césped y árboles.
+3. ●● Un terrario de clase con dos lagartijas, arena, un plato de agua y una lámpara de calor, ¿cumple los requisitos para llamarse ecosistema? Justifícalo con la definición del apartado.
+4. ●● Explica, con un ejemplo propio distinto de un charco o de un tronco podrido, por qué el tamaño no es lo que convierte un lugar en ecosistema.
+5. ●●● En el interior de una cueva sin ninguna abertura al exterior viven murciélagos, grillos ciegos y bacterias que se alimentan del guano acumulado en el suelo. Indica qué factor abiótico limita más la vida en ese lugar y explica por qué allí no puede haber plantas.
+
+## 2. Relaciones entre seres vivos
+
+6. ● Clasifica en intra o interespecífica: una manada de gacelas que pace junta; un guepardo cazando a una de esas gacelas.
+7. ● Un cangrejo ermitaño lleva sobre su concha prestada una anémona, que lo defiende con sus tentáculos urticantes mientras se alimenta de los restos de comida que deja el cangrejo. ¿Qué tipo de relación interespecífica es?
+8. ●● Explica con tus propias palabras la diferencia entre mutualismo y simbiosis, poniendo un ejemplo propio distinto del liquen.
+9. ●● Dos gallos del mismo corral se enfrentan para decidir cuál manda en el gallinero. Indica si la relación es intra o interespecífica y de qué tipo.
+10. ●● Un ave llamada picabueyes se posa sobre el lomo de los búfalos y les quita garrapatas y otros parásitos de la piel para comérselos, sin causarles ninguna herida. Explica por qué esto no es parasitismo, aunque el ave se alimente de los parásitos del búfalo.
+11. ●●● En una charca conviven renacuajos que compiten entre sí por el alimento disponible y que, a la vez, son comidos por una culebra de agua. Identifica las dos relaciones distintas que aparecen en el enunciado y clasifica cada una.
+
+## 3. Ecosistemas terrestres y acuáticos
+
+12. ● ¿Cuál es el factor limitante principal en un arrecife de coral?
+13. ● Nombra dos ejemplos de ecosistema terrestre y dos de ecosistema acuático, distintos de los que aparecen en el apunte.
+14. ●● Un nenúfar tiene hojas que flotan en la superficie de un estanque y un tallo flexible que no se sostendría fuera del agua. Explica por qué no necesita un tallo rígido como una planta terrestre.
+15. ●● En un mismo día, un desierto puede pasar de 38 ºC a mediodía a 5 ºC de madrugada, mientras que el mar cercano apenas varía 2 ºC entre el día y la noche. Explica a qué característica del agua se debe esa diferencia.
+16. ●●● Una marisma costera se llena de agua salada en marea alta y queda casi seca en marea baja, dos veces al día. ¿La clasificarías como ecosistema terrestre, acuático o con rasgos de los dos? Razónalo con los factores de la tabla del apartado.
+
+## 4. Quién se come a quién
+
+17. ● ¿Qué papel ocupa el fitoplancton en una cadena trófica marina?
+18. ● En la cadena `fitoplancton → krill → sardina → atún`, ¿quién es el consumidor secundario?
+19. ●● ¿Por qué, sin descomponedores, un huerto escolar acabaría lleno de restos de plantas y con la tierra cada vez más pobre?
+20. ●● Escribe una cadena trófica de cuatro eslabones, distinta de las del apunte, que empiece por un productor de un huerto o jardín.
+21. ●●● En un huerto hay lechugas, caracoles que se las comen, sapos que comen caracoles y una culebra que come sapos. Si una plaga elimina de golpe a todos los sapos, explica qué pasaría con los caracoles y con la culebra, razonando en las dos direcciones.
+22. ●●● ¿Por qué en un ecosistema hay siempre muchos más productores que consumidores terciarios, tanto en número de individuos como en biomasa total? Relaciónalo con lo que le ocurre a la energía en cada paso de la cadena.
+
+## 5. Cómo nace un suelo
+
+23. ● ¿Cómo se llama el proceso lento por el cual una roca se convierte en suelo fértil?
+24. ● En un corte de terreno hecho para construir una carretera de montaña, ¿qué horizonte esperarías encontrar justo encima de la roca madre, apenas alterado?
+25. ●● Un volcán expulsa lava que, al enfriarse, forma una roca desnuda sin ningún resto orgánico. Describe, con tus propias palabras, las primeras etapas por las que pasará ese terreno hasta empezar a formar un suelo.
+26. ●● Nombra tres funciones del suelo distintas de sostener a las plantas.
+27. ●●● Comparando dos terrenos, uno con un horizonte A de 40 cm de espesor y otro con un horizonte A de apenas 2 cm justo sobre la roca, ¿cuál de los dos es previsiblemente más antiguo y más fértil? Justifícalo.
+
+## 6. El suelo es un recurso no renovable
+
+28. ● ¿Por qué se considera al suelo un recurso no renovable, si al final la roca madre que hay debajo sigue estando ahí?
+29. ● Nombra dos causas humanas de pérdida de suelo distintas de la deforestación.
+30. ●● Una ladera dedicada al cultivo de viñedos pierde gran parte de su capa fértil tras una serie de tormentas fuertes seguidas. Explica por qué cultivar en pendiente sin ninguna protección facilita esa pérdida.
+31. ●● ¿Qué diferencia hay entre que un suelo se degrade por sobrepastoreo y que se selle por completo bajo asfalto?
+32. ●●● Una comunidad agrícola decide sustituir el monocultivo de un mismo cereal cada año por la rotación de tres cultivos distintos, y además ara siguiendo las curvas de nivel en las zonas con pendiente. Explica cómo actúa cada una de esas dos medidas para frenar la pérdida de suelo.
+
+## Reto final
+
+33. ●● Un promotor quiere urbanizar una ladera con bosque autóctono para construir naves industriales. Explica qué ocurriría con el suelo del lugar, con la red trófica del bosque y con la capacidad del terreno para absorber el agua de lluvia.
+34. ●●● Diseña, en un máximo de cinco líneas, un plan de recuperación de un terreno degradado por sobrepastoreo, que tenga en cuenta la formación del suelo, la cubierta vegetal y al menos una relación entre seres vivos que ayude a acelerar el proceso.
