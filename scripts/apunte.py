@@ -22,7 +22,7 @@ GRUPOS = [f"{m}/{d.name}" for m in MATERIAS
 CENTROS = RAIZ / "colegios"
 
 
-def crear(grupo, numero, titulo):
+def preparar(grupo, numero, titulo):
     materia, nivel = grupo.split("/")
     curso = f"{nivel[0]}º ESO"
     nombre = MATERIAS[materia]
@@ -50,8 +50,12 @@ def crear(grupo, numero, titulo):
         fm = re.sub(f"^{clave}: .*", lambda _: linea, fm, flags=re.M)
     fm = fm.replace("sentido_matematico:", "sentido_cientifico:") if materia != "matematicas" else fm
     ruta = carpeta / f"{numero:02}-{slug}.qmd"
+    return ruta, f"---{fm}\n---" + cuerpo.replace("{{curso}}", curso)
+
+
+def guardar(ruta, texto):
     with ruta.open("x", encoding="utf-8") as salida:
-        salida.write(f"---{fm}\n---" + cuerpo.replace("{{curso}}", curso))
+        salida.write(texto)
     print(ruta.relative_to(RAIZ))
 
 
@@ -110,22 +114,40 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     acciones = parser.add_subparsers(dest="accion", required=True)
     nuevo = acciones.add_parser("crear", help="crear un borrador de tema")
-    nuevo.add_argument("grupo", choices=GRUPOS)
-    nuevo.add_argument("numero", type=int)
-    nuevo.add_argument("titulo")
+    ia = acciones.add_parser("redactar", help="crear un tema con IA y validarlo")
+    for comando in (nuevo, ia):
+        comando.add_argument("grupo", choices=GRUPOS)
+        comando.add_argument("numero", type=int)
+        comando.add_argument("titulo")
+    ia.add_argument("--proveedor", choices=["claude", "codex", "prompt", "entrada"], required=True)
+    ia.add_argument("--modelo")
+    ia.add_argument("--contexto", default="", help="indicaciones pedagógicas sin datos personales")
+    ia.add_argument("--sesiones", type=int, default=3)
+    ia.add_argument("--exportar", action="store_true", help="generar documentos tras validar")
     publicar = acciones.add_parser("generar", help="validar y exportar un QMD")
     publicar.add_argument("ruta", type=Path)
     centros = sorted(p.parent.name for p in CENTROS.glob("*/identidad.yml")
                      if not p.parent.name.startswith("_"))
-    publicar.add_argument("--centro", choices=["neutro", *centros], default="neutro")
-    publicar.add_argument("--formato", choices=["docx", "pdf", "ambos"], default="ambos")
+    for comando in (publicar, ia):
+        comando.add_argument("--centro", choices=["neutro", *centros], default="neutro")
+        comando.add_argument("--formato", choices=["docx", "pdf", "ambos"], default="ambos")
     args = parser.parse_args()
     try:
         if args.accion == "crear":
-            crear(args.grupo, args.numero, args.titulo.strip())
+            guardar(*preparar(args.grupo, args.numero, args.titulo.strip()))
+        elif args.accion == "redactar":
+            from redaccion import redactar
+
+            ruta, plantilla = preparar(args.grupo, args.numero, args.titulo.strip())
+            texto = redactar(args, ruta, plantilla)
+            if texto:
+                guardar(ruta, texto)
+                print("Revisa el contenido y las soluciones antes de usarlo en el aula.")
+                if args.exportar:
+                    generar(ruta, args.centro, args.formato)
         else:
             generar(args.ruta, args.centro, args.formato)
-    except (ValueError, OSError, subprocess.CalledProcessError, yaml.YAMLError) as exc:
+    except (ValueError, RuntimeError, OSError, subprocess.CalledProcessError, yaml.YAMLError) as exc:
         parser.exit(1, f"Error: {exc}\n")
 
 

@@ -1,0 +1,165 @@
+---
+bloque: "La energía y su uso racional"
+saberes_basicos: "Consumo doméstico de energía eléctrica. Comparación de propuestas de ahorro usando datos de potencia y tiempo."
+criterios_evaluacion:
+  - codigo: "1.2"
+    donde: "Apartado 1, cálculo del consumo a partir de la potencia y la duración."
+  - codigo: "1.3"
+    donde: "Apartado 3, elección justificada de una medida de ahorro en casa."
+objetivos:
+  - "Calcular el consumo eléctrico en kWh"
+  - "Comparar consumos durante el mismo periodo"
+  - "Justificar una medida de ahorro con datos"
+trazabilidad:
+  - objetivo: "Calcular el consumo eléctrico en kWh"
+    actividades: "Apartado 1, lámpara y ventilador"
+    criterio: "1.2"
+  - objetivo: "Comparar consumos durante el mismo periodo"
+    actividades: "Apartado 2, equipos de música"
+    criterio: "1.2"
+  - objetivo: "Justificar una medida de ahorro con datos"
+    actividades: "Apartado 3, elección entre dos medidas"
+    criterio: "1.3"
+dua:
+  representacion: "Una tabla relaciona magnitudes, unidades y preguntas."
+  accion_expresion: "Los ejemplos con huecos ayudan a preparar una explicación oral o escrita."
+  implicacion: "El grupo elige qué cambio recomendar a una familia."
+---
+
+## Ficha de la unidad
+
+| Dato | Plan de trabajo |
+|---|---|
+| Curso y tema | 3º ESO · 13 · Energía en casa |
+| Duración propuesta | 3 sesiones, una por apartado |
+| Punto de partida | Multiplicación con decimales y conversión de minutos a horas |
+| Saberes | Consumo eléctrico y ahorro doméstico |
+| Criterios | 1.2, resolución razonada de problemas, y 1.3, propuestas ante problemas cotidianos |
+
+## ¿Qué vas a aprender?
+
+1. Calcular el consumo eléctrico en kWh.
+2. Comparar consumos durante el mismo periodo.
+3. Justificar una medida de ahorro con datos.
+
+## ¿Qué necesitas recordar?
+
+1. ¿Cuántas horas son 15 minutos?
+2. ¿Cuántos kilovatios son 500 vatios?
+3. ¿Cuánto da la mitad de 0,8?
+
+**Comprueba tus respuestas.** Divide 15 entre 60 para obtener 0,25 h. Divide 500 entre 1000 para obtener 0,5 kW. La mitad de 0,8 es 0,4.
+
+## ¿Qué aparato gana la carrera?
+
+Una lámpara de 10 W funciona cinco horas. Una batidora de 300 W funciona dos minutos. Leo apuesta por la batidora como la que más energía consume. ¿Le darías la razón?
+
+## 1. De la potencia al consumo
+
+La potencia mide la rapidez con que un equipo transfiere energía. Si la potencia se mantiene constante, multiplica los kilovatios por las horas de uso. Así obtienes la energía en kilovatios hora.
+
+$$E = P \cdot t$$
+
+### Ejemplo resuelto
+
+La lámpara funciona a 10 W. Para expresar el consumo en kWh, pasamos a kilovatios dividiendo entre mil. Obtenemos 0,010 kW. Multiplicamos por las cinco horas y obtenemos 0,050 kWh.
+
+**Error frecuente.** Multiplicar 10 por 5 da 50 Wh. Si escribieras 50 kWh habrías multiplicado el consumo real por mil.
+
+### Ejemplo a medias
+
+Un ventilador de 40 W funciona tres horas. Su potencia es 0,040 kW. Completa el producto de 0,040 por 3. El resultado es `___` kWh.
+
+### Ejercicios
+
+1. ● Calcula el consumo de una luz de 20 W en dos horas.
+2. ●● Calcula el consumo de un equipo de 600 W en media hora.
+3. ●●● Vuelve a la batidora. ¿Acertó Leo? Explica cómo convertiste los minutos.
+
+## 2. Comparar en el mismo periodo
+
+Para comparar dos aparatos durante una semana, cuenta las horas que funciona cada uno en esos siete días. Supón potencia constante durante el uso y consumo nulo el resto del tiempo.
+
+### Ejemplo resuelto
+
+Un altavoz de 20 W funciona dos horas al día y otro de 60 W funciona tres horas cada sábado. El primero suma 14 horas semanales. Su consumo es 0,020 por 14, es decir, 0,28 kWh. El segundo consume 0,060 por 3, que son 0,18 kWh. Gana el primero por 0,10 kWh.
+
+**Error frecuente.** Comparar el consumo diario del primero con toda la semana del segundo cambia la conclusión.
+
+### Ejemplo a medias
+
+Una pantalla de 50 W funciona una hora cada día. En siete días suma `___` horas y consume `___` kWh. Multiplica las horas por 0,050 kW.
+
+### Ejercicios
+
+1. ● Una radio de 10 W funciona dos horas diarias. Calcula su consumo semanal.
+2. ●● Un equipo consume 0,03 kWh diarios. ¿Supera a la radio en siete días?
+3. ●●● Una biblioteca abre cinco días. Una pantalla de 100 W se usa dos horas por día de apertura. Compara su consumo con otro de 0,9 kWh semanales.
+
+**Recuperación espaciada.** ¿Qué conversión necesitas antes de multiplicar 30 W por dos horas para obtener kWh?
+
+## 3. ¿Qué cambio merece la pena?
+
+El ahorro se calcula restando el consumo previsto al inicial durante el mismo periodo. Una recomendación útil tiene en cuenta qué necesita la familia.
+
+### Ejemplo resuelto
+
+Una familia puede reducir una hora diaria de pantalla de 100 W o dos horas diarias de luz decorativa de 10 W. La primera opción ahorra 0,100 kWh al día. La segunda ahorra 0,020 kWh. Si ambas son viables, la primera ahorra cinco veces más.
+
+**Error frecuente.** Elegir solo por las horas evitadas deja fuera la potencia de cada equipo.
+
+### Ejemplo a medias
+
+Si un aparato consumía 0,8 kWh cada día y ahora consume 0,5 kWh, el ahorro diario es `___` kWh. Para obtener el semanal multiplica por `___`.
+
+### Ejercicios
+
+1. ● El consumo semanal baja de 3 a 2,4 kWh. ¿Cuánto se ahorra?
+2. ●● Compara el ahorro al evitar una hora de uso de un aparato de 80 W o tres horas de otro de 30 W.
+3. ●●● Si la pantalla del ejemplo se necesita para estudiar y solo pueden evitarse diez minutos diarios de uso, ¿qué recomendarías? Presenta el cálculo en una tabla o explícalo en voz alta.
+
+## Resumen visual
+
+| Pregunta | Magnitud | Unidad |
+|---|---|---|
+| ¿A qué ritmo? | Potencia | kW |
+| ¿Durante cuánto tiempo? | Tiempo | h |
+| ¿Cuánta energía? | Potencia por tiempo | kWh |
+| ¿Cuánto se evita? | Consumo inicial menos consumo final | kWh |
+
+**Lo esencial en 5 líneas**
+
+- Divide los vatios entre mil.
+- Divide los minutos entre sesenta.
+- Multiplica kW por horas.
+- Compara periodos iguales.
+- Resta consumos para medir el ahorro.
+
+## Autoevaluación
+
+1. Elige la unidad de energía entre kW, h y kWh.
+2. Convierte 250 W a kW.
+3. Calcula el consumo de 250 W durante 20 minutos.
+4. Verdadero o falso. El aparato más potente siempre consume más energía. Justifica.
+5. Encuentra el error en «30 minutos equivalen a 0,30 horas».
+6. Compara 0,2 kWh diarios durante siete días con 1,3 kWh semanales.
+7. Si el consumo semanal pasa de 4,2 a 3,5 kWh, calcula el ahorro.
+8. ¿Qué ahorra más en un día, evitar dos horas de uso de 40 W o media hora de 200 W? Justifica.
+
+## Soluciones
+
+1. El kWh expresa energía, porque combina potencia y tiempo.
+2. Al dividir 250 entre 1000 obtenemos 0,25 kW.
+3. Veinte minutos son un tercio de hora. El producto de 0,25 por un tercio es aproximadamente 0,083 kWh.
+4. Falso. La batidora consume 0,300 por 2/60, es decir, 0,010 kWh. La lámpara consume cinco veces más.
+5. Una hora tiene 60 minutos. Al dividir 30 entre 60 obtenemos 0,5 h.
+6. Multiplicamos 0,2 por siete y obtenemos 1,4 kWh. El primer consumo supera al segundo en 0,1 kWh semanales.
+7. Restamos 3,5 a 4,2 y obtenemos 0,7 kWh semanales.
+8. La primera opción evita 0,040 por 2, es decir, 0,080 kWh. La segunda evita 0,200 por 0,5, es decir, 0,100 kWh. La segunda ahorra 0,020 kWh más.
+
+**Autochequeo.** Para cada objetivo elige «Sé hacerlo solo», «Necesito el ejemplo delante» o «Necesito repasar la sección».
+
+## Para ampliar
+
+- Diseña una tabla con las horas de uso ficticias de dos equipos durante una semana. Cambia un solo dato para invertir el resultado.
+- Representa los consumos del ejemplo de los altavoces con barras y explica por qué las alturas cambian si el segundo se usa también el domingo.

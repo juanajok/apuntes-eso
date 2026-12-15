@@ -27,7 +27,42 @@ También puedes pasar la ruta de un cuaderno o de un solucionario en
 `apuntes/<materia>/<curso>/ejercicios/`. Revisa qué documento compartes
 con el alumnado. Los temas incluyen soluciones de autoevaluación.
 
-## Crear un tema
+## Redactar y exportar con IA
+
+Con Claude Code o Codex instalado, autenticado y con conexión al proveedor,
+elige un número libre e invoca directamente `redactar`. No ejecutes antes
+`crear` para ese número. Ambos comandos protegen los temas existentes.
+
+```bash
+.venv/bin/python scripts/apunte.py redactar fisica-quimica/3eso 13 "Energía en casa" \
+  --sesiones 3 --contexto "Reforzar las conversiones de unidades" \
+  --proveedor claude --exportar --centro sangabriel
+```
+
+Para usar Codex cambia a `--proveedor codex`. Si omites `--modelo`, se utiliza
+el configurado en el cliente elegido. Las sesiones por defecto son tres.
+Sin `--exportar` se guarda únicamente el QMD validado. Si la exportación falla,
+usa `generar` sobre el QMD guardado.
+
+El [redactor](prompts/redactor.md) recibe la ficha, el contexto, las pautas
+didácticas y el currículo local. Evita introducir datos personales. El programa
+completa el texto literal de los criterios, valida el tema y encarga a un
+[revisor](prompts/revisor.md) una segunda lectura sin historial. Si hay errores
+se admite una corrección y se repiten los controles. Se realizan hasta cuatro
+llamadas con la cuenta del cliente elegido. La revisión docente final sigue
+siendo necesaria. Consulta la [especificación](specs/002-redaccion.md).
+
+Para inspeccionar el encargo sin hacer llamadas, selecciona `--proveedor prompt`.
+Para importar una respuesta obtenida por otro medio, usa `--proveedor entrada`.
+Esta vía aplica los controles locales y omite la revisión del segundo modelo.
+Puedes reproducir el ejemplo sin conexión en una copia de pruebas con el tema 13 libre.
+
+```bash
+.venv/bin/python scripts/apunte.py redactar fisica-quimica/3eso 13 "Energía en casa" \
+  --proveedor entrada --exportar --centro sangabriel < tests/fixtures/energia.txt
+```
+
+## Crear una plantilla para redactar a mano
 
 ```bash
 .venv/bin/python scripts/apunte.py crear fisica-quimica/3eso 13 "Energía en casa"
