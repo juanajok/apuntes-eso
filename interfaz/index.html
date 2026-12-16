@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula Clara · Preparar apuntes</title>
+<link rel="stylesheet" href="/aula.css">
+<script src="/aula.js" defer></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1Zm10 1v15"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l4 2"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2l-2 2v1m0 3h.01"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 4q1 8 9 9-8 1-9 9-1-8-9-9 8-1 9-9ZM19 1v7m-3.5-3.5h7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="school" viewBox="0 0 24 24"><path d="M2 20h20M3 10v10m18-10v10M7 20V8l5-4 5 4v12M2 10l5-2m10 0 5 2M10 20v-5h4v5m-2-10v1"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m3 16 13-13 5 5-13 13H3Zm10-10 5 5"/></symbol>
+</defs></svg>
+<header><nav class="wrap">
+<div class="brand"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#0c66e4"/><path fill="#fff" d="M7 10q6-1 11 3v16q-5-4-11-3Zm24 0q-6-1-11 3v16q5-4 11-3Z"/><path d="M19 11 15 6l4 1 4-1Z" fill="#a4ebff"/></svg>Aula Clara</div>
+<button id="crear" aria-current="page"><svg><use href="#pen"/></svg>Crear apunte</button>
+<button id="historial"><svg><use href="#clock"/></svg>Mis apuntes</button>
+<button id="ayuda"><svg><use href="#help"/></svg>Ayuda</button>
+</nav></header>
+<main class="wrap">
+<div id="avance"><ol id="pasos" aria-label="Etapas"></ol></div>
+<p role="alert" id="error" hidden></p>
+<div id="inicio">
+<h1>Prepara tu apunte</h1>
+<p class="intro">Elige un tema del catálogo o crea uno nuevo para tu clase.</p>
+<div class="grid">
+<form id="formulario" class="card">
+<div class="modos">
+<label><input name="modo" value="catalogo" type="radio" checked><span><svg><use href="#book"/></svg>Del catálogo</span></label>
+<label><input name="modo" value="nuevo" type="radio"><span><svg><use href="#spark"/></svg>Nuevo con IA</span></label>
+</div>
+<div class="dos">
+<label>Asignatura<select required id="materia"></select></label>
+<label>Curso<select required id="grupo"></select></label>
+</div>
+<label id="deLista">Tema<select id="tema"></select></label>
+<div id="deIA" hidden>
+<label>Título del tema<input type="text" id="titulo" placeholder="Por ejemplo, Energía en casa" maxlength="120"></label>
+<div class="dos"><label>Enfoque<select id="apoyo"><option>Equilibrado</option><option>Más apoyo y ejemplos guiados</option><option>Retos de ampliación</option></select></label>
+<label>Sesiones<input type="number" id="sesiones" min="1" max="30" value="3"></label></div>
+<label>Indicaciones para la IA <small>Opcional</small><textarea rows="3" maxlength="700" id="contexto" placeholder="Por ejemplo, incluye un glosario y situaciones cotidianas."></textarea></label>
+</div>
+<label>Centro educativo<select id="centro"></select></label>
+<hr>
+<label>Tipo de revisión<select id="proveedor"><option value="local">Local · Sin IA</option><option value="codex">Completa · Codex</option><option value="claude">Completa · Claude Code</option></select></label>
+<p id="explica" class="note"></p>
+</form>
+<aside class="card resumen">
+<div class="portada"><img src="/ciencia.svg" alt=""></div>
+<div class="interior">
+<span class="eyebrow">Resumen del apunte</span>
+<h2 id="nombre"></h2>
+<p id="ficha"></p>
+<p class="centro"><svg><use href="#school"/></svg><span id="nombreCentro"></span></p>
+<hr>
+<div class="archivos"><span class="doc">W</span>Word editable <span class="pdf">PDF</span>PDF A4</div>
+<button class="primary" id="empezar" type="submit" form="formulario"><span>Preparar apunte</span><svg><use href="#arrow"/></svg></button>
+<small id="pie">Podrás revisarlo antes de descargarlo.</small>
+</div></aside>
+</div></div>
+<div id="trabajo" hidden>
+<button class="back" id="volver">← Mis apuntes</button>
+<h1 id="tituloTrabajo"></h1><p class="intro" id="detalle"></p>
+<div class="grid">
+<section class="card"><div class="line"><h2 id="estado" role="status"></h2><span class="spinner" id="spinner"></span></div>
+<div id="avisos"></div><div id="resultados"></div>
+<div id="fuentes"></div></section>
+<aside class="card acciones">
+<h2>Documentos</h2><p id="avisoDoc"></p><div id="enlaces"></div>
+<button id="editar"><svg><use href="#pen"/></svg>Revisar y editar texto</button>
+<button id="aprobar" class="primary">Aprobar esta versión</button>
+<button id="reintentar">Volver a configurar</button></aside>
+</div></div>
+<div id="anteriores" hidden><h1>Mis apuntes</h1><p class="intro">Cada revisión se guarda como una versión en este equipo.</p><div id="lista" class="card"></div></div>
+<footer>ESO · Comunidad de Madrid <span>Guardado en este equipo</span></footer>
+</main>
+<dialog id="modal"><div class="line"><h2 id="cabecera"></h2><button id="cerrar" aria-label="Cerrar">×</button></div><div id="contenido"></div></dialog>
+</body></html>

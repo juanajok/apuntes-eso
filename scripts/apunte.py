@@ -84,6 +84,9 @@ def generar(ruta, centro, formato):
 
     # Un directorio aislado evita que Quarto fusione los capítulos del libro.
     destino = RAIZ / "salida" / centro / ruta.relative_to(DIR_APUNTES).parent
+    renderizar(ruta, centro, formato, destino)
+
+def renderizar(ruta, centro, formato, destino):
     formatos = ("docx", "pdf") if formato == "ambos" else (formato,)
     with tempfile.TemporaryDirectory() as directorio:
         tmp = Path(directorio)
@@ -107,7 +110,7 @@ def generar(ruta, centro, formato):
         for ext in formatos:
             archivo = tmp / f"{ruta.stem}.{ext}"
             shutil.copyfile(archivo, destino / archivo.name)
-            print((destino / archivo.name).relative_to(RAIZ))
+            print(destino / archivo.name)
 
 
 def main():

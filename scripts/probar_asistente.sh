@@ -11,6 +11,7 @@ node tests/asistente.mjs
 "$python_local" -m playwright install chromium firefox webkit
 fallo=0
 for motor in chromium firefox webkit; do
+    "$python_local" tests/navegador_aula.py "$motor" || fallo=1
     "$python_local" tests/navegador.py "$motor" || fallo=1
 done
 exit "$fallo"

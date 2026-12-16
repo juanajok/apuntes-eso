@@ -1,4 +1,5 @@
 """Redacción y revisión sin conceder al modelo escritura en el catálogo."""
+import base64
 import json
 from pathlib import Path
 import re
@@ -31,7 +32,7 @@ def criterios(texto, nivel):
     return extraer(texto)
 
 
-def consultar(args, prompt):
+def consultar(args, prompt, imagenes=()):
     with tempfile.TemporaryDirectory() as carpeta:
         salida = Path(carpeta) / "respuesta.txt"
         if args.proveedor == "claude":
@@ -40,6 +41,17 @@ def consultar(args, prompt):
         else:
             cmd = ["codex", "exec", "--ephemeral", "--skip-git-repo-check",
                    "--sandbox", "read-only", "--output-last-message", str(salida)]
+        if imagenes and args.proveedor == "claude":
+            cmd.extend(["--input-format", "stream-json"])
+            partes = [{"type": "text", "text": prompt}]
+            for imagen in imagenes:
+                partes.append({"type": "image", "source": {"type": "base64",
+                               "media_type": "image/jpeg",
+                               "data": base64.b64encode(imagen.read_bytes()).decode()}})
+            prompt = json.dumps({"type": "user", "message": {"role": "user", "content": partes}}) + "\n"
+        elif imagenes:
+            for imagen in imagenes:
+                cmd.extend(["--image", str(imagen)])
         if args.modelo:
             cmd.extend(["--model", args.modelo])
         if args.proveedor == "codex":
@@ -122,7 +134,7 @@ def comprobar(texto, ruta):
         raise ValueError("\n".join(informe.errores))
 
 
-def redactar(args, ruta, plantilla):
+def preparar_encargo(args, plantilla):
     if args.sesiones < 1:
         raise ValueError("Indica al menos una sesión.")
     materia, nivel = args.grupo.split("/")
@@ -139,6 +151,11 @@ def redactar(args, ruta, plantilla):
     encargo = (leer("prompts/redactor.md") + "\nENCARGO\n" + json.dumps(datos, ensure_ascii=False)
                + "\nGUÍA\n" + guia + "\nCURRÍCULO\n" + curriculo
                + "\nCódigos permitidos: " + ", ".join(oficiales))
+    return encargo, ficha, oficiales, fuente
+
+
+def redactar(args, ruta, plantilla):
+    encargo, ficha, oficiales, fuente = preparar_encargo(args, plantilla)
     if args.proveedor == "prompt":
         print(encargo)
         return

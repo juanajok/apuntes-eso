@@ -1,0 +1,344 @@
+"""Aplicación de escritorio local para preparar, comprobar y revisar materiales."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+import hashlib
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
+import mimetypes
+import re
+import secrets
+import shutil
+import subprocess
+from threading import Lock
+from types import SimpleNamespace
+import webbrowser
+
+import yaml
+
+import jueces
+import solapamiento
+from apunte import GRUPOS, MATERIAS, preparar, renderizar
+from redaccion import componer, consultar, criterios, leer, preparar_encargo
+from validar import DIR_APUNTES, RAIZ, parte_front_matter, valida
+
+SALIDA = RAIZ / "salida/aula"
+EJEMPLO = dict(grupo="biologia-geologia/1eso", tema="06-celula", centro="neutro",
+               proveedor="local", sesiones=3, titulo="", contexto="")
+CENTROS = {"neutro": "Sin membrete", "sangabriel": "Colegio San Gabriel",
+           "ieslafortuna": "IES La Fortuna"}
+TAREAS = {}
+COLA = ThreadPoolExecutor(max_workers=1)
+LOCK = Lock()
+ACTIVOS = ("cola", "trabajando")
+
+
+def catalogo():
+    grupos = []
+    for grupo in sorted(GRUPOS):
+        materia, nivel = grupo.split("/")
+        temas = []
+        for ruta in sorted((DIR_APUNTES / grupo).glob("[0-9][0-9]-*.qmd")):
+            ficha = yaml.safe_load(parte_front_matter(leer(ruta))[0])
+            temas.append(dict(id=ruta.stem, titulo=ficha["title"], sesiones=ficha["sesiones_estimadas"]))
+        grupos.append(dict(id=grupo, materia=MATERIAS[materia], curso=nivel[0]+"º ESO"+
+                           (" "+nivel[-1] if nivel[-1] in "AB" else ""), temas=temas))
+    return dict(grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
+                proveedores=[p for p in ("codex", "claude") if shutil.which(p)],
+                fuentes=sum(1 for _ in solapamiento.CRUDO.rglob("*.md")))
+
+
+def configurar(datos):
+    if not isinstance(datos, dict):
+        raise ValueError("Configuración inválida.")
+    d = {k: datos.get(k, v) for k, v in EJEMPLO.items()}
+    if type(d["sesiones"]) is not int or not 1 <= d["sesiones"] <= 30:
+        raise ValueError("Selecciona de 1 a 30 sesiones.")
+    if not all(isinstance(v, str) for k, v in d.items() if k != "sesiones"):
+        raise ValueError("Revisa los campos del formulario.")
+    if (d["grupo"] not in GRUPOS or d["centro"] not in CENTROS
+            or d["proveedor"] not in ("codex", "claude", "local")):
+        raise ValueError("Grupo, centro o proveedor incorrecto.")
+    d["titulo"] = d["titulo"].strip()
+    if len(d["contexto"]) > 800 or len(d["titulo"]) > 120 or re.search(r'[{}<>\n\r]', d["titulo"]):
+        raise ValueError("Revisa el título y las indicaciones.")
+    if d["tema"]:
+        ruta = DIR_APUNTES / d["grupo"] / (d["tema"] + ".qmd")
+        if not re.fullmatch(r"[0-9]{2}-[a-z0-9-]+", d["tema"]) or not ruta.is_file():
+            raise ValueError("Tema inexistente.")
+        meta = yaml.safe_load(parte_front_matter(leer(ruta))[0])
+        d.update(titulo=meta["title"], sesiones=meta["sesiones_estimadas"], contexto="")
+    elif d["proveedor"] == "local" or not d["titulo"]:
+        raise ValueError("Escribe un título y elige una IA para crear un tema.")
+    return d
+
+
+def validar_edicion(cuerpo, original):
+    if not isinstance(cuerpo, str) or not cuerpo.strip() or len(cuerpo) > 160000:
+        raise ValueError("El contenido está vacío o es demasiado largo.")
+    # Solo se conservan recursos y marcas especiales ya presentes en el tema local.
+    patron = r"\{\{<|^\s*(?:---|~~~|```)|!\[|<[/!a-zA-Z]|\{=|\\(?:input|include)|\]\("
+    anteriores = set(original.splitlines())
+    if any(re.search(patron, linea) and linea not in anteriores for linea in cuerpo.splitlines()):
+        raise ValueError("Usa texto y fórmulas. Mantén intactas las líneas de imágenes, enlaces y código.")
+
+
+def directorio(t):
+    return SALIDA / t["id"]
+
+
+def guardar(t):
+    carpeta = directorio(t)
+    carpeta.mkdir(parents=True, exist_ok=True)
+    temporal = carpeta / "estado.tmp"
+    temporal.write_text(json.dumps(t, ensure_ascii=False, indent=2), encoding="utf-8")
+    temporal.replace(carpeta / "informe.json")
+
+
+def actualizar(t, **cambios):
+    with LOCK:
+        t.update(cambios)
+        guardar(t)
+
+
+def iniciar(datos):
+    t = dict(id=secrets.token_hex(16), datos=datos, fecha=datetime.now().isoformat(timespec="seconds"),
+             estado="cola", paso="En espera", jueces=[], avisos=[], vuelta=0, historial=[], archivos=[])
+    guardar(t)
+    return t
+
+
+def huella(t):
+    return {f: hashlib.sha256((directorio(t) / f).read_bytes()).hexdigest()
+            for f in ("tema.qmd", "tema.docx", "tema.pdf")}
+
+
+def aprobar(t):
+    if (t["estado"] != "revision" or {j["nombre"] for j in t["jueces"]} != set(jueces.UMBRALES)
+            or not all(j["ok"] for j in t["jueces"]) or not t.get("muestras")
+            or huella(t) != t["huella"]):
+        raise ValueError("Esta versión aún no reúne los requisitos para aprobarse.")
+    actualizar(t, estado="aprobado", paso="Aprobado por el docente",
+               aprobado=datetime.now().isoformat(timespec="seconds"))
+
+
+def revisar(t, args, texto, curriculo, ruta):
+    actualizar(t, paso="Comprobando estructura y coincidencias literales")
+    informe = valida(ruta)
+    for aviso in informe.avisos:
+        if "preguntas de autoevaluación" in aviso:
+            informe.error(aviso)
+    actualizar(t, avisos=informe.avisos, fuentes=len(solapamiento.corpus()),
+               comprobado=informe.ok)
+    if informe.errores:
+        return informe.errores
+    if args.proveedor == "local":
+        return []
+    errores = []
+    for nombre in jueces.UMBRALES:
+        if nombre == "Presentación":
+            continue
+        actualizar(t, paso="Revisión de " + nombre.lower())
+        contexto = ""
+        if nombre == "Currículo":
+            contexto = curriculo
+        if nombre == "Pedagogía":
+            contexto = args.contexto
+        if nombre == "Originalidad":
+            total, fragmentos = jueces.muestras(texto)
+            actualizar(t, fuentes=total, muestras=[f.split(" — ")[0] for f in fragmentos])
+            if not fragmentos:
+                actualizar(t, avisos=t["avisos"]+["Sin muestras afines para revisar la originalidad."])
+                continue
+            contexto = "\n".join(fragmentos)
+        juicio = jueces.evaluar(args, nombre, texto, contexto)
+        actualizar(t, jueces=t["jueces"]+[juicio])
+        if not juicio["ok"]:
+            errores.append(json.dumps(juicio, ensure_ascii=False))
+    return errores
+
+
+def procesar(t, edicion=None):
+    args = SimpleNamespace(**t["datos"], modelo=None)
+    carpeta = directorio(t)
+    ruta = carpeta / "tema.qmd"
+    actualizar(t, estado="trabajando", paso="Preparando la unidad")
+    materia, nivel = args.grupo.split("/")
+    curriculo = leer(f"curriculo/{materia}-{nivel[:4]}.md")
+    permitidos = criterios(curriculo, nivel)
+    nuevo = not args.tema and edicion is None
+    if args.tema:
+        origen = DIR_APUNTES / args.grupo / (args.tema + ".qmd")
+        texto = leer(origen)
+        if (origen.parent / "figuras").is_dir():
+            shutil.copytree(origen.parent / "figuras", carpeta / "figuras")
+    if edicion is not None:
+        texto = edicion
+    if nuevo:
+        numero = next(i for i in range(1, 100) if not any((DIR_APUNTES/args.grupo).glob(f"{i:02}-*.qmd")))
+        _, plantilla = preparar(args.grupo, numero, args.titulo)
+        encargo, ficha, oficiales, fuente = preparar_encargo(args, plantilla)
+        prompt = encargo
+    # El corpus se comparte dentro de la tarea, nunca entre revisiones de distintos trabajos.
+    solapamiento._CACHE.clear()
+    for vuelta in range(4 if nuevo else 1):
+        actualizar(t, vuelta=vuelta, jueces=[], archivos=[], avisos=[], muestras=[], comprobado=False)
+        if nuevo:
+            actualizar(t, paso="Corrigiendo el borrador" if vuelta else "Redactando el tema")
+            respuesta = consultar(args, prompt)
+        errores = []
+        try:
+            if nuevo:
+                texto = componer(respuesta, ficha, oficiales, fuente)
+            fm, cuerpo = parte_front_matter(texto)
+            meta = yaml.safe_load(fm)
+            if not isinstance(meta, dict) or not meta.get("criterios_evaluacion") or any(
+                    str(c["codigo"]) not in permitidos for c in meta["criterios_evaluacion"]):
+                raise ValueError("Hay criterios que no pertenecen a este curso.")
+            ruta.write_text(texto, encoding="utf-8")
+            actualizar(t, archivos=["tema.qmd"])
+            errores = revisar(t, args, texto, curriculo, ruta)
+            if not errores:
+                actualizar(t, paso="Componiendo Word y PDF")
+                renderizar(ruta, args.centro, "ambos", carpeta)
+                cantidad = jueces.comprueba_archivos(ruta)
+                actualizar(t, paginas=cantidad, archivos=["tema.qmd", "tema.docx", "tema.pdf"])
+                if args.proveedor != "local":
+                    actualizar(t, paso="Inspeccionando las páginas de Word y PDF")
+                    visual = jueces.visual(args, ruta)
+                    actualizar(t, jueces=t["jueces"]+[visual])
+                    if not visual["ok"]:
+                        errores.append(json.dumps(visual, ensure_ascii=False))
+        except (ValueError, yaml.YAMLError) as exc:
+            errores = [str(exc)]
+        if not errores:
+            completo = len(t["jueces"]) == len(jueces.UMBRALES) and bool(t.get("muestras"))
+            actualizar(t, estado="revision" if completo else "borrador", huella=huella(t),
+                       paso="Pendiente de tu aprobación" if completo else "Borrador disponible")
+            return
+        registro = dict(vuelta=vuelta, errores=errores, jueces=t["jueces"])
+        actualizar(t, historial=t["historial"]+[registro])
+        if not nuevo or vuelta == 3:
+            actualizar(t, estado="bloqueado", paso="Necesita correcciones", errores=errores)
+            return
+        prompt = (encargo + "\nCORRECCIÓN. Devuelve el tema completo. Modifica solo las partes "
+                  "afectadas por estos hallazgos:\n" + "\n".join(errores) + "\nBORRADOR\n" + respuesta)
+
+
+def ejecutar(t, edicion=None):
+    try:
+        procesar(t, edicion)
+    except Exception as exc:
+        mensaje = str(exc)
+        if isinstance(exc, subprocess.CalledProcessError):
+            mensaje = f"No se pudo completar la operación con {exc.cmd[0]}. Comprueba su instalación."
+        actualizar(t, estado="error", paso="Proceso interrumpido", errores=[mensaje[:800]])
+
+
+class Servicio(BaseHTTPRequestHandler):
+    def responder(self, datos, codigo=200, tipo="application/json", nombre=None):
+        contenido = datos if isinstance(datos, bytes) else json.dumps(datos, ensure_ascii=False).encode()
+        self.send_response(codigo)
+        self.send_header("Content-Type", tipo)
+        self.send_header("Content-Length", str(len(contenido)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Content-Security-Policy", "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; object-src 'none'; base-uri 'none'")
+        if nombre:
+            self.send_header("Content-Disposition", f'attachment; filename="{nombre}"')
+        self.end_headers()
+        self.wfile.write(contenido)
+
+    def permitido(self):
+        host = f"127.0.0.1:{self.server.server_port}"
+        return self.headers.get("Host") == host and self.headers.get("Origin", "http://"+host) == "http://"+host
+
+    def do_GET(self):
+        if not self.permitido():
+            return self.send_error(403)
+        if self.path in ("/", "/aula.css", "/aula.js", "/ciencia.svg"):
+            archivo = RAIZ / "interfaz" / ("index.html" if self.path == "/" else self.path[1:])
+            return self.responder(archivo.read_bytes(), tipo=mimetypes.guess_type(archivo)[0])
+        if self.path == "/catalogo":
+            return self.responder(self.server.catalogo)
+        if self.path == "/tareas":
+            with LOCK:
+                resumen = [{k: v for k, v in t.items() if k != "historial"} for t in TAREAS.values()]
+            return self.responder(sorted(resumen, key=lambda t: t["fecha"], reverse=True))
+        m = re.fullmatch(r"/tareas/([0-9a-f]{32})/(informe.json|tema\.(?:qmd|docx|pdf)|editar)", self.path)
+        if not m or m[1] not in TAREAS:
+            return self.send_error(404)
+        t, nombre = TAREAS[m[1]], m[2]
+        if nombre == "editar" and "tema.qmd" in t["archivos"] and t["estado"] not in ACTIVOS:
+            return self.responder(parte_front_matter(leer(directorio(t)/"tema.qmd"))[1])
+        if nombre != "informe.json" and (nombre not in t["archivos"] or t["estado"] in ACTIVOS):
+            return self.send_error(404)
+        prefijo = "aprobado" if t["estado"] == "aprobado" else "borrador"
+        archivo = directorio(t)/nombre
+        titulo = re.sub("[^a-z0-9]+", "-", t["datos"]["titulo"].lower()).strip("-")
+        return self.responder(archivo.read_bytes(), tipo=mimetypes.guess_type(nombre)[0] or
+                              "application/octet-stream", nombre=f"{prefijo}-{titulo}-{nombre}")
+
+    def do_POST(self):
+        if not self.permitido() or self.headers.get("X-Aula") != "1":
+            return self.send_error(403)
+        try:
+            longitud = int(self.headers.get("Content-Length", "0"))
+            if not 0 < longitud <= 500000:
+                raise ValueError("Tamaño de solicitud inválido.")
+            d = json.loads(self.rfile.read(longitud))
+            if not isinstance(d, dict):
+                raise ValueError("Datos inválidos.")
+            with LOCK:
+                if self.path == "/aprobar":
+                    t = TAREAS[d["id"]]
+                elif self.path == "/crear":
+                    if any(j["estado"] in ACTIVOS for j in TAREAS.values()):
+                        raise ValueError("Ya hay un trabajo en curso.")
+                    edicion = None
+                    if "id" in d:
+                        padre = TAREAS[d["id"]]
+                        original = leer(directorio(padre)/"tema.qmd")
+                        fm, cuerpo = parte_front_matter(original)
+                        validar_edicion(d["cuerpo"], cuerpo)
+                        edicion = "---"+fm+"\n---\n\n"+d["cuerpo"].strip()+"\n"
+                        d = padre["datos"]
+                    t = iniciar(configurar(d))
+                    if edicion is not None:
+                        t["anterior"] = padre["id"]
+                    TAREAS[t["id"]] = t
+                    COLA.submit(ejecutar, t, edicion)
+                else:
+                    return self.send_error(404)
+            if self.path == "/aprobar":
+                aprobar(t)
+            self.responder({"id": t["id"]})
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            self.responder({"error": str(exc)}, 400)
+
+
+def servidor(puerto):
+    http = ThreadingHTTPServer(("127.0.0.1", puerto), Servicio)
+    http.catalogo = catalogo()
+    for archivo in SALIDA.glob("*/informe.json"):
+        t = json.loads(leer(archivo))
+        if t["estado"] in ACTIVOS:
+            actualizar(t, estado="error", paso="Sesión interrumpida")
+        TAREAS[t["id"]] = t
+    return http
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--puerto", type=int, default=8741)
+    parser.add_argument("--sin-abrir", action="store_true")
+    args = parser.parse_args()
+    with servidor(args.puerto) as http:
+        url = f"http://127.0.0.1:{http.server_port}"
+        print(f"Aula Clara · {url} · Ctrl+C para terminar", flush=True)
+        if not args.sin_abrir:
+            webbrowser.open(url)
+        try:
+            http.serve_forever()
+        except KeyboardInterrupt:
+            pass

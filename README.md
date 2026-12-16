@@ -5,7 +5,64 @@ cuadernos, 140 solucionarios y 96 figuras de Matemáticas, Física y Química
 y Biología y Geología. Se puede publicar sin centro o con los perfiles
 de San Gabriel e IES La Fortuna.
 
-## Para docentes · Abrir con doble clic
+## Aula Clara · Preparar, revisar y descargar
+
+En este equipo ejecuta **[Abrir Aula Clara.sh](Abrir%20Aula%20Clara.sh)**.
+También puedes iniciar `python3 scripts/aula.py` desde la carpeta del proyecto.
+Se abrirá [Aula Clara](http://127.0.0.1:8741) en el navegador. Mantén abierto
+el proceso mientras trabajas. Ctrl+C cierra el servicio. Para instalarlo en
+otro equipo Linux necesitas Python 3.10+, PyYAML, Quarto con Typst y Poppler.
+La revisión visual completa necesita también LibreOffice Writer y una sesión
+autenticada del cliente de IA seleccionado.
+
+1. **Del catálogo** prepara una copia de un tema. Elige la asignatura, el curso,
+   el tema y el membrete. La opción local funciona sin conexión y permite
+   descargar borradores. Comprueba la estructura y las coincidencias literales
+   con los textos disponibles en `extraccion/crudo/`.
+2. **Nuevo con IA** permite indicar título, sesiones y apoyos. Antes de empezar
+   comprueba qué cuenta vas a usar. Codex o Claude Code reciben el contenido,
+   el currículo, las instrucciones, hasta seis fragmentos de 70 palabras de
+   fuentes afines y las imágenes de las páginas. Usa solo materiales que
+   puedas enviar al proveedor y evita datos personales. Cada consulta puede
+   consumir cuota. El proceso puede durar varios minutos.
+3. **Revisar** muestra los dictámenes por dimensión. Haz clic en cada uno
+   para ver evidencias y propuestas. Los temas nuevos admiten hasta tres
+   rondas de corrección automática. Los temas existentes y las ediciones
+   requieren tus propias correcciones. Al editar se crea otra versión.
+4. **Mis apuntes** permite retomar trabajos, abrir el informe JSON y descargar
+   Word, PDF y QMD. Para ver las figuras del QMD fuera de la aplicación copia
+   también su carpeta `figuras/`. Antes de aprobar, lee las soluciones y
+   abre ambos documentos. Los archivos aprobados permanecen en el equipo.
+
+El servicio escucha únicamente en 127.0.0.1. Usa un equipo de confianza.
+Los trabajos y sus informes persisten en `salida/aula/<id>/`, fuera de Git.
+Los identificadores corresponden a versiones, no a cuentas de usuario.
+Solo se procesa un encargo a la vez. Si se interrumpe, podrás volver a
+configurarlo desde el historial.
+
+### Qué significan los resultados
+
+Seis peticiones independientes al proveedor elegido revisan currículo,
+rigor, pedagogía, originalidad, accesibilidad y evaluación. El séptimo juez
+inspecciona imágenes de las páginas del PDF y de la impresión del Word con
+LibreOffice en lotes de seis. La puntuación visual es la menor de los lotes.
+La visualización de Word puede cambiar según las fuentes del equipo.
+
+Los umbrales de la [especificación](specs/004-aula.md) son provisionales.
+Una incidencia alta o crítica bloquea la aprobación. Una revisión incompleta
+o sin muestras suficientes queda pendiente. La comparación literal busca
+tramos de diez palabras en el corpus local. El juez semántico solo compara
+una selección de fragmentos por vocabulario compartido. Estas comprobaciones
+no certifican originalidad ni sustituyen el criterio docente.
+
+La interfaz adapta con HTML y CSS locales los patrones de formularios y
+seguimiento de [Atlassian Design System](https://atlassian.design/),
+seleccionado en [Design Systems Surf](https://designsystems.surf/design-systems).
+El asistente portátil y los comandos individuales conservan su propio flujo
+simplificado. Solo la aplicación local exige los siete dictámenes para marcar
+una versión como aprobada.
+
+## Asistente portátil · Solo para preparar mensajes
 
 Abre [Crear apuntes.html](Crear%20apuntes.html) en un navegador moderno.
 Puedes llevarte solo ese archivo. Elige asignatura, curso y tema, ajusta las

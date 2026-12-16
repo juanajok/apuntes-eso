@@ -1,0 +1,118 @@
+"""Prueba de aceptación con servidor local, materiales reales y perfil temporal."""
+from pathlib import Path
+import sys
+from unittest.mock import patch
+import tempfile
+from threading import Thread
+from urllib.request import urlopen, Request
+from urllib.error import HTTPError
+
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import aula
+import jueces
+
+
+def probar(browser, url, motor, tmp):
+    page = browser.new_page()
+    errores = []
+    page.on("pageerror", lambda e: errores.append(str(e)))
+    page.on("request", lambda r: errores.append(r.url) if r.url.startswith("http") and not r.url.startswith(url) else None)
+    page.goto(url)
+    expect(page.locator("#nombre")).to_have_text("La célula")
+    for ancho in (320, 390, 768, 1024, 1440):
+        page.set_viewport_size(dict(width=ancho, height=920))
+        page.screenshot(path=f"capturas/aula/{motor}/{ancho}.png", full_page=True)
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), ancho
+    page.locator(".modos label").nth(1).click()
+    page.locator("#titulo").fill("Energía en casa")
+    expect(page.locator("#nombre")).to_have_text("Energía en casa")
+    page.screenshot(path=f"capturas/aula/{motor}/nuevo.png", full_page=True)
+    page.locator(".modos label").first.click()
+    page.select_option("#proveedor", "local")
+    page.locator("#materia").select_option(label="Física y Química")
+    page.locator("#grupo").select_option("fisica-quimica/3eso")
+    page.locator("#tema").select_option(label="El movimiento")
+    expect(page.locator("#nombre")).to_have_text("El movimiento")
+    page.locator("#materia").select_option(label="Biología y Geología")
+    page.locator("#tema").select_option(label="La célula")
+    page.locator("#centro").select_option("sangabriel")
+    page.locator("#empezar").click()
+    expect(page.locator("#estado")).to_have_text("Borrador disponible", timeout=90000)
+    expect(page.locator("#aprobar")).to_be_hidden()
+    page.screenshot(path=f"capturas/aula/{motor}/revision.png", full_page=True)
+    for archivo in ("tema.docx","tema.pdf","tema.qmd","informe.json"):
+        with page.expect_download() as descarga:
+            page.locator(f'a[href$="{archivo}"]').click()
+        destino = tmp / archivo
+        descarga.value.save_as(destino)
+        assert destino.stat().st_size > 100
+    if motor == "chromium":
+        with tempfile.TemporaryDirectory() as carpeta:
+            vistas = jueces.paginas(tmp / "tema.qmd", carpeta)
+            assert all(p.stat().st_size > 100 for p in vistas)
+            print("Páginas de Word y PDF:", len(vistas), flush=True)
+    page.locator("#editar").click()
+    assert "Ficha de la unidad" in page.locator("#editor").input_value()
+    page.locator("#editor").fill(page.locator("#editor").input_value() + "\n\nRepaso para el viernes.")
+    page.get_by_role("button", name="Guardar y volver a revisar").click()
+    expect(page.locator("#modal")).not_to_be_visible()
+    anterior = next(iter(aula.TAREAS))
+    expect(page.locator(f'#enlaces a[href$="tema.pdf"]:not([href*="{anterior}"])')).to_be_visible(timeout=90000)
+    expect(page.locator("#estado")).to_have_text("Borrador disponible")
+    segunda = list(aula.TAREAS)[1]
+    assert "Repaso para el viernes" in (tmp / "trabajos" / segunda / "tema.qmd").read_text()
+    assert "Repaso para el viernes" not in (tmp / "tema.qmd").read_text()
+    page.locator("#historial").click()
+    expect(page.locator(".item")).to_have_count(2)
+    page.locator(".item").first.click()
+    expect(page.locator("#estado")).to_have_text("Borrador disponible")
+    if motor == "chromium":
+        probar_revision(page)
+    assert not errores, errores
+    print(motor, "OK", flush=True)
+
+
+def probar_revision(page):
+    # Sin acceso a cuentas ni servicios de IA. La composición y los clics son reales.
+    respuesta = (ROOT / "tests/fixtures/energia.txt").read_text()
+    dictamen = '{"puntos": 100, "evidencia": "Ejercicio 1 (simulación)", "problemas": []}'
+    with patch.object(aula, "consultar", return_value=respuesta), \
+            patch.object(jueces, "consultar", return_value=dictamen), \
+            patch.object(jueces, "muestras", return_value=(1, ["Ejemplo — Datos de prueba"])):
+        page.locator("#crear").click()
+        page.locator("#materia").select_option(label="Física y Química")
+        page.locator("#grupo").select_option("fisica-quimica/3eso")
+        page.locator(".modos label").nth(1).click()
+        page.locator("#titulo").fill("Energía en casa")
+        page.locator("#empezar").click()
+        expect(page.locator("#estado")).to_have_text("Pendiente de tu aprobación", timeout=120000)
+        expect(page.locator("#resultados .ok")).to_have_count(7)
+        page.locator("#aprobar").click()
+        page.get_by_role("button", name="Confirmar aprobación").click()
+        expect(page.locator("#estado")).to_have_text("Aprobado por el docente")
+        expect(page.locator("#aprobar")).to_be_hidden()
+
+
+if __name__ == "__main__":
+    with tempfile.TemporaryDirectory() as d, sync_playwright() as pw:
+        aula.SALIDA = Path(d) / "trabajos"
+        with aula.servidor(0) as servidor:
+            servidor.catalogo["proveedores"] = ["codex"]
+            url = f"http://127.0.0.1:{servidor.server_port}"
+            Thread(target=servidor.serve_forever, daemon=True).start()
+            try:
+                urlopen(Request(url + "/crear", data=b"{}", headers={"Origin":"http://otro.test","X-Aula":"1"}))
+                raise AssertionError("Origen externo aceptado")
+            except HTTPError as error:
+                assert error.code == 403
+            for motor in sys.argv[1:] or ["chromium"]:
+                aula.TAREAS.clear()
+                b = getattr(pw, motor).launch()
+                try:
+                    probar(b, url, motor, Path(d))
+                finally:
+                    b.close()
+            servidor.shutdown()
