@@ -30,6 +30,18 @@ ni redirecciones. Si no marcas sitios o no hay páginas disponibles para
 esa materia, conserva el currículo como referencia y lo indica en el informe.
 Sin muestras para la revisión de originalidad, puedes descargar un borrador.
 
+La búsqueda se resuelve antes de llamar a la IA. Aula Clara selecciona por
+curso y tema en el registro y en los `MANIFIESTO.csv` de Cedec/Proyecto EDIA,
+FiQuiPedia, FisQuiWeb y Tiende a infinito. Usa primero la copia descargada que identifica el
+manifiesto. Si falta, consulta su URL registrada. Al modelo le llegan hasta
+tres fragmentos breves. En el caso de BioGeosfera y Tiende a infinito, los
+fragmentos se reservan para contrastar la originalidad.
+
+Las fichas antiguas de Recursostic se cubren con los materiales de ED@D
+publicados por Red Descartes. El IES Palomeras-Vallecas y Science Bits
+figuran en **Fuentes para consultar manualmente**. Aula Clara no envía al
+modelo los archivos de terceros del blog ni los fascículos de acceso privado.
+
 El informe incluye las páginas utilizadas. El selector ofrece Cedec / INTEF,
 EducaMadrid, Marea Verde, FisiQuímicamente, Red Descartes, el IGN, el INE, el
 Instituto Cervantes, el Banco de España, NASA Ciencia y el Museo Reina Sofía.

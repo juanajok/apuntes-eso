@@ -63,14 +63,14 @@ class Curriculo(TestCase):
         self.assertEqual(datos["sitios_recomendados"], sitios)
         with patch.object(aula.cuentas, "pedir", return_value="energía "*40) as descarga:
             lista, _ = recomendadas.extractos("fisica-quimica/3eso","Energía",sitios)
-            self.assertEqual(len(lista),1)
-            self.assertTrue(lista[0]["url"].startswith("https://descargas.intef.es/"))
-            self.assertEqual(descarga.call_count,1)
+            self.assertTrue(lista)
+            self.assertTrue(all(f["url"].startswith("https://descargas.intef.es/") for f in lista))
+            descargas = descarga.call_count
             self.assertEqual(recomendadas.extractos("fisica-quimica/3eso","Energía",[]),([],[]))
-            self.assertEqual(descarga.call_count,1)
+            self.assertEqual(descarga.call_count,descargas)
             paginas, _ = recomendadas.extractos("historia-de-espana/2bach","Constitución",sitios)
             self.assertEqual(len(paginas),2)
-            self.assertEqual(descarga.call_count,3)
+            self.assertEqual(descarga.call_count,descargas+2)
 
     def test_fuentes_por_curso(self):
         import recomendadas
@@ -90,7 +90,7 @@ class Curriculo(TestCase):
         datos = recomendadas.registro()
         sitios = set(datos["sitios"])
         destinos = {urlsplit(p["url"]).netloc for p in datos["paginas"]}
-        self.assertEqual(sitios, destinos)
+        self.assertEqual(sitios, destinos | set(recomendadas.manifestos_fuentes.MEDIOS))
         for pagina in datos["paginas"]:
             for grupo in pagina.get("grupos", []):
                 self.assertIn(grupo, curriculos.grupos())
@@ -113,3 +113,30 @@ class Curriculo(TestCase):
             self.assertTrue(any("REA Andalucía" in r["titulo"] for r in recursos))
             self.assertTrue(any("Procomún" in r["titulo"] for r in recursos))
             self.assertTrue(all("/utilidadesbr/banco" not in c.args[0] for c in descarga.call_args_list))
+
+    def test_manifiesto_y_copia_local(self):
+        import recomendadas
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            raiz = Path(carpeta)
+            fuente = raiz / "fuentes/edia"
+            recurso = fuente / "archivos/ciencias/ecosistemas/index.html"
+            recurso.parent.mkdir(parents=True)
+            recurso.write_text("<main>"+"ecosistemas biodiversidad "*40+"</main>", encoding="utf-8")
+            (fuente / "MANIFIESTO.csv").write_text(
+                "url,ruta_local,licencia,materia,rea,curso\n"
+                "https://descargas.intef.es/cedec/proyectoedia/ecosistemas/index.html,"
+                "ciencias/ecosistemas/index.html,CC BY-SA 4.0,Biología y Geología,ecosistemas,1º ESO\n"
+                "https://otro.example/ecosistemas/index.html,"
+                "ciencias/ecosistemas/index.html,CC BY-SA 4.0,Biología y Geología,ecosistemas,1º ESO\n",
+                encoding="utf-8",
+            )
+            with patch.object(recomendadas.manifestos_fuentes, "RAIZ", raiz), \
+                    patch.object(aula.cuentas, "pedir") as descargar:
+                recursos, avisos = recomendadas.extractos(
+                    "biologia-geologia/1eso", "Ecosistemas", ["descargas.intef.es"],
+                )
+                self.assertEqual(len(recursos), 1)
+                self.assertEqual(avisos, [])
+                self.assertIn("ecosistemas", recursos[0]["fragmento"])
+                descargar.assert_not_called()

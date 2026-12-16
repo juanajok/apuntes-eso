@@ -96,6 +96,12 @@ function cargarSitios(){
     enlaces.append(externo(catalogo.sitios_recomendados[sitio],url));
   }
   $("sitiosAprobados").append(enlaces);
+  const manuales=nodo("details","");
+  manuales.append(nodo("summary","Fuentes para consultar manualmente"));
+  for(const ficha of catalogo.referencias_manuales){
+    manuales.append(externo(ficha.nombre,ficha.url),nodo("p",ficha.detalle,"note"));
+  }
+  $("sitiosAprobados").append(manuales);
 }
 function proveedores(reiniciar=false){
   const auto=[...suscripciones,...Object.keys(motores.servicios)].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked)
@@ -282,7 +288,7 @@ function mostrarTarea(t){
   if(d.solo_recomendadas){
     $("fuentes").append(nodo("p","Páginas recomendadas consultadas"));
     if(!t.paginas_consultadas?.length)$("fuentes").append(nodo("span","Solo currículo disponible."));
-    for(const f of t.paginas_consultadas||[])$("fuentes").append(externo(f.titulo,f.url));
+    for(const f of t.paginas_consultadas||[])$("fuentes").append(externo(f.titulo+(f.solo_contraste?" · Solo contraste de originalidad":""),f.url));
   }
   $("avisoDoc").textContent=activo(t)?"Aquí aparecerán los documentos al terminar. Puedes consultar el progreso en Mis apuntes.":
     t.estado==="aprobado"?"Versión aprobada por el docente.":t.estado==="revision"?"Abre los borradores y comprueba el informe antes de aprobar.":

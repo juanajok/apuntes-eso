@@ -57,6 +57,7 @@ def catalogo():
     return dict(grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
                 proveedores=cuentas.AUTO, motores_recomendados=recomendadas.MOTORES,
                 sitios_recomendados=registro["sitios"], bancos_docentes=registro.get("bancos_docentes", {}),
+                referencias_manuales=registro.get("referencias_manuales", []),
                 fuentes=sum(1 for _ in solapamiento.CRUDO.rglob("*.md")))
 
 
@@ -186,7 +187,7 @@ def revisar(t, args, texto, curriculo, ruta, referencias=None):
         if referencias is not None:
             contexto = recomendadas.SIN_BUSQUEDA + "\n" + contexto
             if nombre == "Rigor":
-                contexto += "\n" + curriculo + "\n" + json.dumps(referencias, ensure_ascii=False)
+                contexto += "\n" + curriculo + "\n" + json.dumps([f for f in referencias if not f.get("solo_contraste")], ensure_ascii=False)
         if nombre == "Originalidad":
             if referencias is None:
                 total, fragmentos = jueces.muestras(texto)
@@ -263,10 +264,10 @@ def procesar(t, edicion=None, manual=None):
             avisos_fuentes.append("Consulta limitada al currículo. No se seleccionaron sitios.")
         elif not referencias:
             avisos_fuentes.append("No se encontraron páginas recomendadas para este tema. Usaremos el currículo disponible.")
-        actualizar(t, paginas_consultadas=[{k: f[k] for k in ("titulo", "url")} for f in referencias])
+        actualizar(t, paginas_consultadas=[{k: v for k, v in f.items() if k != "fragmento"} for f in referencias])
         if nuevo:
             encargo += "\n" + recomendadas.SIN_BUSQUEDA + "\nPÁGINAS RECOMENDADAS\n"
-            encargo += json.dumps(referencias, ensure_ascii=False)
+            encargo += json.dumps([f for f in referencias if not f.get("solo_contraste")], ensure_ascii=False)
             prompt = encargo
     # El corpus se comparte dentro de la tarea, nunca entre revisiones de distintos trabajos.
     solapamiento._CACHE.clear()

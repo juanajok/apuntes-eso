@@ -4,17 +4,21 @@
     "www3.gobiernodecanarias.org": "Situaciones de aprendizaje · Canarias",
     "mediateca.educa.madrid.org": "Mediateca · Código Escuela 4.0",
     "procomun.intef.es": "Procomún · INTEF",
-    "descargas.intef.es": "Cedec / INTEF",
+    "descargas.intef.es": "Cedec / INTEF · Proyecto EDIA",
     "www.educa2.madrid.org": "EducaMadrid",
     "www.apuntesmareaverde.org.es": "Marea Verde",
     "www.fisiquimicamente.com": "FisiQuímicamente",
-    "proyectodescartes.org": "Red Descartes · ED@D",
+    "proyectodescartes.org": "Red Descartes · ED@D / Recursostic",
     "educativo.ign.es": "Instituto Geográfico Nacional",
     "www.ine.es": "Instituto Nacional de Estadística",
     "cvc.cervantes.es": "Instituto Cervantes",
     "ciencia.nasa.gov": "NASA Ciencia",
     "museoreinasofia.es": "Museo Reina Sofía",
-    "clientebancario.bde.es": "Banco de España"
+    "clientebancario.bde.es": "Banco de España",
+    "gitlab.com": "FiQuiPedia · Material propio",
+    "fisquiweb.es": "FisQuiWeb",
+    "tiendeainfinito.com": "Tiende a infinito · Contraste",
+    "biogeosfera.com": "BioGeosfera · Contraste"
   },
   "paginas": [
     {
@@ -411,6 +415,64 @@
         "fisica-y-quimica/1bach"
       ],
       "temas": "reacciones químicas estequiometría ajuste ecuaciones"
+    },
+    {
+      "url": "https://proyectodescartes.org/EDAD/materiales_didacticos/EDAD_3eso_el_atomo_y_los_modelos_atomicos-JS/quincena5.pdf",
+      "titulo": "El átomo y los modelos atómicos · ED@D",
+      "grupos": [
+        "fisica-quimica/3eso"
+      ],
+      "temas": "átomo modelos atómicos electrones thomson rutherford"
+    },
+    {
+      "url": "https://proyectodescartes.org/EDAD/materiales_didacticos/EDAD_3eso_polinomios-JS-LOMCE/cuadernos/3eso_cuaderno_2_cas.pdf",
+      "titulo": "Polinomios · ED@D",
+      "grupos": [
+        "matematicas/3eso"
+      ],
+      "temas": "polinomios álgebra monomios"
+    },
+    {
+      "url": "https://tiendeainfinito.com/wp-content/uploads/2026/08/1.1.-potencias-r26.pdf",
+      "titulo": "Potencias · Tiende a infinito",
+      "grupos": [
+        "matematicas/1eso",
+        "matematicas/2eso",
+        "matematicas/3eso"
+      ],
+      "temas": "potencias exponenciación exponente base",
+      "solo_contraste": true
+    },
+    {
+      "url": "https://tiendeainfinito.com/wp-content/uploads/2026/08/2.1.-radicales-r26.pdf",
+      "titulo": "Radicales · Tiende a infinito",
+      "grupos": [
+        "matematicas/3eso",
+        "matematicas/4esoA",
+        "matematicas/4esoB"
+      ],
+      "temas": "radicales raíz potencias exponente racional",
+      "solo_contraste": true
+    },
+    {
+      "url": "https://biogeosfera.com/glosario-biosfera-clasificacion-seres-vivos/",
+      "titulo": "Biosfera y clasificación de los seres vivos · BioGeosfera",
+      "grupos": [
+        "biologia-geologia/1eso"
+      ],
+      "temas": "biosfera taxonomía clasificación seres vivos biodiversidad",
+      "solo_contraste": true
+    },
+    {
+      "url": "https://biogeosfera.com/metodos-estudio-interior-tierra/",
+      "titulo": "Métodos de estudio del interior de la Tierra · BioGeosfera",
+      "grupos": [
+        "biologia-geologia/4eso",
+        "biologia-geologia-y-ciencias-ambientales/1bach",
+        "geologia-y-ciencias-ambientales/2bach"
+      ],
+      "temas": "interior tierra geología ondas sísmicas estructura",
+      "solo_contraste": true
     }
   ],
   "bancos_docentes": {
@@ -422,6 +484,22 @@
     "www.educa2.madrid.org": "https://www.educa2.madrid.org/",
     "www.apuntesmareaverde.org.es": "https://www.apuntesmareaverde.org.es/",
     "www.fisiquimicamente.com": "https://www.fisiquimicamente.com/recursos-fisica-quimica/apuntes/",
-    "proyectodescartes.org": "https://proyectodescartes.org/EDAD/"
-  }
+    "proyectodescartes.org": "https://proyectodescartes.org/EDAD/",
+    "gitlab.com": "https://www.fiquipedia.es/",
+    "fisquiweb.es": "https://fisquiweb.es/Apuntes/",
+    "tiendeainfinito.com": "https://tiendeainfinito.com/mates/",
+    "biogeosfera.com": "https://biogeosfera.com/apuntes-recursos-actividades/"
+  },
+  "referencias_manuales": [
+    {
+      "nombre": "IES Palomeras-Vallecas",
+      "url": "https://site.educa.madrid.org/ies.palomerasvallecas.madrid/index.php/inicio/equipo-docente/biologia-y-geologia/",
+      "detalle": "Portal del departamento. Los archivos de terceros del blog de descargas requieren revisión individual."
+    },
+    {
+      "nombre": "Science Bits",
+      "url": "https://science-bits.com/site/es/demo-virtual-gratuita/",
+      "detalle": "Demostración pública. Las unidades con licencia de centro se consultan desde la plataforma."
+    }
+  ]
 }
