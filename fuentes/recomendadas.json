@@ -1,7 +1,10 @@
 {
   "sitios": {
     "descargas.intef.es": "Cedec / INTEF",
-    "www.educa2.madrid.org": "EducaMadrid"
+    "www.educa2.madrid.org": "EducaMadrid",
+    "www.apuntesmareaverde.org.es": "Marea Verde",
+    "www.fisiquimicamente.com": "FisiQuímicamente",
+    "proyectodescartes.org": "Red Descartes · ED@D"
   },
   "paginas": [
     {
@@ -82,6 +85,71 @@
         "bach"
       ],
       "temas": "cádiz revolución liberal constitución historia españa"
+    },
+    {
+      "url": "https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/1ESO/1%2002%20DIVISIBILIDAD.pdf",
+      "titulo": "Divisibilidad · Marea Verde",
+      "grupos": [
+        "matematicas/1eso"
+      ],
+      "temas": "divisibilidad múltiplos divisores primos compuestos factores"
+    },
+    {
+      "url": "https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/2ESO/2_04_Divisibilidad.pdf",
+      "titulo": "Divisibilidad · Marea Verde",
+      "grupos": [
+        "matematicas/2eso"
+      ],
+      "temas": "divisibilidad múltiplos divisores primos factores"
+    },
+    {
+      "url": "https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/04_Ecuaciones_4B.pdf",
+      "titulo": "Ecuaciones · Marea Verde",
+      "grupos": [
+        "matematicas/4esoB"
+      ],
+      "temas": "ecuaciones polinomios álgebra"
+    },
+    {
+      "url": "https://www.apuntesmareaverde.org.es/grupos/mat/LOMLOE/4B/08_Trigonometria.pdf",
+      "titulo": "Trigonometría · Marea Verde",
+      "grupos": [
+        "matematicas/4esoB"
+      ],
+      "temas": "trigonometría ángulos seno coseno tangente"
+    },
+    {
+      "url": "https://www.apuntesmareaverde.org.es/grupos/cn/Temas_2/T6_2ESO_El_movimiento_v1.pdf",
+      "titulo": "El movimiento · Marea Verde",
+      "grupos": [
+        "fisica-quimica/2eso"
+      ],
+      "temas": "movimiento cinemática velocidad aceleración"
+    },
+    {
+      "url": "https://www.apuntesmareaverde.org.es/grupos/cn/Temas_2/T8_2ESO_Energia_v1.pdf",
+      "titulo": "Energía · Marea Verde",
+      "grupos": [
+        "fisica-quimica/2eso"
+      ],
+      "temas": "energía trabajo potencia"
+    },
+    {
+      "url": "https://www.fisiquimicamente.com/recursos-fisica-quimica/apuntes/2eso-3eso/energia/energia-poster.pdf",
+      "titulo": "Energía · FisiQuímicamente",
+      "grupos": [
+        "fisica-quimica/2eso",
+        "fisica-quimica/3eso"
+      ],
+      "temas": "energía calor trabajo potencia"
+    },
+    {
+      "url": "https://proyectodescartes.org/EDAD/materiales_didacticos/EDAD_1eso_multiplos_y_divisores-JS/cuadernos/1eso_cuaderno_2_cas.pdf",
+      "titulo": "Múltiplos y divisores · Red Descartes",
+      "grupos": [
+        "matematicas/1eso"
+      ],
+      "temas": "divisibilidad múltiplos divisores primos"
     }
   ]
 }

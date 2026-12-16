@@ -1,6 +1,7 @@
 """Recuperación acotada a páginas revisadas, sin seguir enlaces ni redirecciones."""
 from html.parser import HTMLParser
 import json
+import subprocess
 from urllib.parse import urlsplit
 
 import cuentas
@@ -32,7 +33,21 @@ class Texto(HTMLParser):
 
 
 def extraer(respuesta):
-    if respuesta.headers.get_content_type() != "text/html":
+    tipo = respuesta.headers.get_content_type()
+    if tipo == "application/pdf":
+        limite = 10 * 1024 * 1024
+        contenido = respuesta.read(limite + 1)
+        if len(contenido) > limite or not contenido.startswith(b"%PDF-"):
+            return ""
+        try:
+            proceso = subprocess.run(
+                ["pdftotext", "-l", "60", "-", "-"],
+                input=contenido, capture_output=True, check=True, timeout=12,
+            )
+        except (OSError, subprocess.SubprocessError):
+            return ""
+        return proceso.stdout.decode("utf-8", errors="replace")
+    if tipo != "text/html":
         return ""
     parser = Texto()
     parser.feed(respuesta.read(500_000).decode("utf-8", errors="replace"))
@@ -64,13 +79,20 @@ def extractos(grupo, titulo, sitios):
         if (url.scheme != "https" or url.netloc not in elegidos
                 or url.query or url.fragment):
             continue
-        if materia not in pagina["materias"] or etapa not in pagina["etapas"]:
+        cursos = pagina.get("grupos")
+        if cursos is not None:
+            if grupo not in cursos:
+                continue
+        elif materia not in pagina["materias"] or etapa not in pagina["etapas"]:
             continue
         nota = len(claves.intersection(tokeniza(pagina["temas"])))
         candidatas.append((nota, pagina))
+    if any(nota for nota, _ in candidatas):
+        candidatas = [(nota, pagina) for nota, pagina in candidatas if nota]
     for _, pagina in sorted(candidatas, key=lambda par: -par[0])[:3]:
         try:
-            texto = cuentas.pedir(pagina["url"], espera=8, lector=extraer)
+            texto = cuentas.pedir(pagina["url"], headers={"User-Agent": "AulaClara/1.0"},
+                                 espera=8, lector=extraer)
         except ValueError:
             avisos.append("No se pudo consultar "+pagina["titulo"]+".")
             continue

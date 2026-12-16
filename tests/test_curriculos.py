@@ -71,3 +71,14 @@ class Curriculo(TestCase):
             paginas, _ = recomendadas.extractos("historia-de-espana/2bach","Constitución",sitios)
             self.assertEqual(len(paginas),2)
             self.assertEqual(descarga.call_count,3)
+
+    def test_fuentes_por_curso(self):
+        import recomendadas
+        sitios = ["www.apuntesmareaverde.org.es", "proyectodescartes.org"]
+        with patch.object(aula.cuentas, "pedir", return_value="divisibilidad "*40) as descarga:
+            lista, _ = recomendadas.extractos("matematicas/1eso", "Divisibilidad", sitios)
+            self.assertEqual(len(lista), 2)
+            self.assertEqual(descarga.call_count, 2)
+            self.assertTrue(all(f["url"].endswith(".pdf") for f in lista))
+            lista, _ = recomendadas.extractos("matematicas/4esoB", "Trigonometría", sitios)
+            self.assertEqual([f["titulo"] for f in lista], ["Trigonometría · Marea Verde"])
