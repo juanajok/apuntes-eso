@@ -59,21 +59,21 @@ function temas(id){
   opciones("tema",grupo().temas.map(t=>[t.id,t.titulo]),id);
 }
 let cuentas, manual=false;
-const suscripciones=["chatgpt","claude","codex","ollama"];
+const suscripciones=["chatgpt","claude","codex","agy","grok","ollama"];
 function preferida(){
   try{return localStorage.getItem("aula.redactor")||""}catch{return ""}
 }
 function recordar(p){
   try{localStorage.setItem("aula.redactor",p)}catch{}
 }
-const etiquetasIA={claude:"Claude Code · Mi suscripción",codex:"Codex · Mi ChatGPT",
+const etiquetasIA={agy:"Google · Antigravity",grok:"Grok · Grok Build",claude:"Claude Code · Mi suscripción",codex:"Codex · Mi ChatGPT",
   "gemini-web":"Gemini con mi cuenta del centro","claude-web":"Claude con mi cuenta",
   local:"Comprobación básica en mi equipo",chatgpt:"ChatGPT · Mi plan",ollama:"Ollama · En este equipo",
   gemini:"Gemini del centro · Automático",anthropic:"Claude del centro · Automático"};
-const pago=p=>["gemini","anthropic"].includes(p);
+const pago=p=>Object.hasOwn(motores.servicios,p);
 const asistido=p=>p.endsWith("-web");
 function proveedores(reiniciar=false){
-  const auto=[...suscripciones,"gemini","anthropic"].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked));
+  const auto=[...suscripciones,...Object.keys(motores.servicios)].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked));
   const lista=ps=>ps.map(p=>[p,etiquetasIA[p]]);
   const anterior=$("proveedor").value;
   const preferencia=preferida();
@@ -104,80 +104,39 @@ function refrescar(){
   const n=ia?Number($("sesiones").value):tema().sesiones;
   $("ficha").textContent=[grupo().materia,grupo().curso,n+(n===1?" sesión":" sesiones")].join(" · ");
   $("nombreCentro").textContent=catalogo.centros[$("centro").value];
-  $("plan").hidden=![p,r].includes("chatgpt");
+  const anterior=$("visual").dataset.revisor;
+  const visual=anterior===r?$("visual").value:r;
+  const disponibles=Array.from($("revisor").options).filter(o=>!motores.texto.includes(o.value));
+  opciones("visual",disponibles.map(o=>[o.value,o.value==="local"?"Yo revisaré las páginas · Borrador":o.text]),visual);
+  $("visual").dataset.revisor=r;
+  $("campoVisual").hidden=falta||r==="local";
+  const v=$("visual").value;
+  $("plan").hidden=![p,r,v].includes("chatgpt");
   const nombre=p==="gemini-web"?"Gemini":"Claude";
   $("guiaIA").hidden=!ia;
   $("guiaIA").textContent=falta?
-    "Abre Mis cuentas para elegir tu suscripción. Después, Aula Clara podrá escribir, revisar y corregir el apunte sin que tengas que cambiar de pestaña.":
+    "Abre Mis cuentas para elegir tu suscripción o guardar una clave de API. Si ya guardaste una clave, desmarca el bloqueo de pago para usarla. Después, Aula Clara podrá escribir, revisar y corregir el apunte sin que tengas que cambiar de pestaña.":
     asistido(p)?
     "Aula Clara prepara el mensaje. Tú lo envías a "+nombre+" en otra pestaña y traes aquí la respuesta. Te guiaremos paso a paso.":
     "Aula Clara enviará tus indicaciones y el currículo a "+etiquetasIA[p]+" y recibirá el apunte automáticamente. Puede pedir hasta tres correcciones.";
   $("limite").textContent=$("seguro").checked?"Tu cuenta personal mantiene sus propios límites de uso y posibles cargos.":
-    "Si eliges un servicio del centro, cada consulta puede generar un cargo.";
+    "Cada consulta con una clave de API puede generar un cargo. La revisión requiere varias consultas.";
   $("explica").textContent=r==="local"?"Comprobamos la estructura y los criterios del curso. "+
     (catalogo.fuentes?"Buscamos frases repetidas en "+catalogo.fuentes+" documentos. ":"No hay documentos para comparar el texto. ")+
     "Descargarás un borrador. Tendrás que revisar el contenido y las soluciones.":
-    "La IA hará siete comprobaciones. Recibirá el apunte, tus indicaciones, el currículo, fragmentos de otras fuentes e imágenes de las páginas."+
+    "La IA revisará el texto, tus indicaciones, el currículo y fragmentos de otras fuentes. "+
+    (v==="local"?"Sin revisión de páginas obtendrás un borrador.":"Se enviarán imágenes de las páginas a "+etiquetasIA[v]+".")+
     (catalogo.fuentes?"":" Sin fuentes para comparar, el resultado será un borrador.");
   $("pie").textContent=falta?"Tus datos de clase se conservarán mientras conectas tu cuenta.":
-    ia&&!manual&&r!=="local"?"Redacción con "+etiquetasIA[p]+" y siete revisiones con "+etiquetasIA[r]+". Revisa el resultado antes de aprobarlo.":
+    ia&&!manual&&r!=="local"?"Redacción con "+etiquetasIA[p]+". Revisión de texto con "+etiquetasIA[r]+(v==="local"?". Obtendrás un borrador.":". Páginas con "+etiquetasIA[v]+"."):
     asistido(p)?"Primero te mostraremos el mensaje para "+nombre+". Todavía no se enviará nada.":
-    [p,r].every(x=>["local","ollama"].includes(x))?"Todo se procesa en este equipo.":"Evita datos personales. Cada consulta cuenta para el límite de tu cuenta.";
+    [p,r,v].every(x=>["local","ollama"].includes(x))?"Todo se procesa en este equipo.":"Evita datos personales. Cada consulta cuenta para el límite de tu cuenta.";
   $("empezar").disabled=false;
   $("empezar").querySelector("span").textContent=falta?"Configurar mi cuenta":
     asistido(p)?"Empezar con "+nombre:ia?(r==="local"?"Redactar borrador":"Redactar y revisar"):r==="local"?"Preparar apunte":"Revisar apunte";
 }
 function externo(texto,url){
   const a=nodo("a",texto);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
-}
-async function misCuentas(){
-  try{
-    const previa=cuentas.chatgpt;
-    cuentas=await api("cuentas");
-    if(cuentas.chatgpt&&!previa){manual=false;recordar("chatgpt")}
-    if(!cuentas.chatgpt&&previa&&preferida()==="chatgpt")recordar("");
-    proveedores(previa!==cuentas.chatgpt);refrescar();
-    const entrar=nodo("button",cuentas.chatgpt?"Desconectar ChatGPT":"Continuar con ChatGPT","login");
-    entrar.onclick=async()=>{
-      entrar.disabled=true;
-      try{
-        if(cuentas.chatgpt){await api("desconectar",{});await misCuentas()}
-        else{
-          const ventana=window.open("about:blank","_blank");
-          if(ventana)ventana.opener=null;
-          const url=await api("conectar",{});
-          if(ventana)ventana.location.replace(url);
-          else $("contenido").append(externo("Abrir inicio de sesión",url));
-        }
-      }catch(e){$("contenido").append(nodo("p",e.message,"warn"))}
-      finally{entrar.disabled=false}
-    };
-    const disponibles=suscripciones.filter(p=>cuentas[p]);
-    const botones=disponibles.map(p=>{
-      const elegir=nodo("button","Usar "+etiquetasIA[p],"cuenta");
-      elegir.onclick=()=>{
-        recordar(p);manual=false;proveedores(true);
-        $("proveedor").value=p;
-        $("revisor").value=p;
-        $("modal").close();refrescar();
-      };
-      return elegir;
-    });
-    panel("Mis cuentas",nodo("p",disponibles.length?
-      "Elige la cuenta que escribirá y revisará tus apuntes. Recordaremos tu elección en este navegador. Solo se enviará el contenido cuando empieces un trabajo.":
-      "Conecta tu plan de ChatGPT o inicia sesión en Claude Code o Codex en este equipo. Vuelve a abrir Mis cuentas para ver las sesiones disponibles."),
-      ...botones,
-      nodo("p","Claude Code y Codex usan la sesión abierta en su programa oficial. Para cambiar de cuenta o cerrar sesión, hazlo en ese programa."),
-      nodo("h3",cuentas.chatgpt?"ChatGPT conectado":"ChatGPT"),entrar,
-      nodo("p","Se utilizará la cuota de tu plan si lo seleccionas. Al terminar la conexión vuelve a esta pestaña."),
-      externo("Gestionar uso de ChatGPT","https://chatgpt.com/settings/usage"),
-      nodo("h3","¿Y si tengo Gemini en el colegio?"),
-      nodo("p","El acceso al chat de Gemini del colegio por sí solo no permite a Aula Clara trabajar automáticamente. Para eso el centro debe configurar un acceso específico para aplicaciones, que puede tener coste."),
-      nodo("h3","Otras opciones del centro"),
-      nodo("p",cuentas.ollama?"Puedes usar Ollama en este equipo sin enviar el apunte por internet.":"Si el centro instala Ollama podrás trabajar con IA sin conexión."),
-      nodo("p",cuentas.gemini||cuentas.anthropic?"Para usar los servicios automáticos del centro, desmarca el bloqueo de pago solo si tienes autorización.":
-        "No hay servicios de pago del centro configurados en este equipo."));
-  }catch(e){aviso(e)}
 }
 async function asistir(d){
   try{
@@ -230,7 +189,7 @@ async function asistir(d){
 }
 function encargo(){
   return {grupo:grupo().id,tema:nuevo()?"":tema().id,titulo:$("titulo").value,
-    centro:$("centro").value,proveedor:nuevo()?$("proveedor").value:"local",revisor:$("revisor").value,sin_coste:$("seguro").checked,
+    centro:$("centro").value,proveedor:nuevo()?$("proveedor").value:"local",revisor:$("revisor").value,visual:$("visual").value,sin_coste:$("seguro").checked,
     sesiones:nuevo()?Number($("sesiones").value):tema().sesiones,
     contexto:nuevo()?$("apoyo").value+". "+$("contexto").value:""};
 }
@@ -306,9 +265,9 @@ function mostrarTarea(t){
       const guardar=nodo("button","Guardar y volver a revisar","primary");
       const permiso=nodo("label","","seguro"), aceptar=nodo("input","");
       aceptar.type="checkbox";permiso.append(aceptar,"Autorizo el coste de esta revisión");
-      permiso.hidden=!pago(r);
+      permiso.hidden=!pago(r)&&!pago(d.visual);
       guardar.onclick=()=>crear({id:t.id,cuerpo:campo.value,sin_coste:!aceptar.checked});
-      panel("Revisar el contenido",nodo("p","Se creará otra versión con la misma revisión. Conserva los títulos, las imágenes y el formato de los ejercicios."+(["local","ollama"].includes(r)?"":" Se enviará a "+etiquetasIA[r]+" y se consumirá cuota.")),campo,permiso,guardar);
+      panel("Revisar el contenido",nodo("p","Se creará otra versión con la misma revisión. Conserva los títulos, las imágenes y el formato de los ejercicios."+(["local","ollama"].includes(r)?"":" Se enviará a "+etiquetasIA[r]+" y se consumirá cuota.")+(d.visual&&d.visual!==r&&d.visual!=="local"?" Las páginas se enviarán a "+etiquetasIA[d.visual]+".":"")),campo,permiso,guardar);
     }catch(e){aviso(e)}
   };
   $("aprobar").onclick=()=>{
@@ -331,6 +290,9 @@ function configurar(d){
   const [enfoque,...resto]=d.contexto.split(". ");
   $("apoyo").value=enfoque||"Equilibrado";$("contexto").value=resto.join(". ");
   mostrar("inicio");refrescar();
+  if(d.visual&&Array.from($("visual").options).some(o=>o.value===d.visual)){
+    $("visual").value=d.visual;refrescar();
+  }
 }
 function abrir(id){elegido=id;mostrar("trabajo");consultar()}
 async function consultar(){
@@ -356,11 +318,10 @@ async function consultar(){
 }
 async function iniciar(){
   catalogo=await api("catalogo");
-  cuentas=await api("cuentas");proveedores();
+  await datosGuia();proveedores();
   $("cuentas").onclick=misCuentas;
-  window.addEventListener("focus",async()=>{
-    if($("modal").open && $("cabecera").textContent==="Mis cuentas")await misCuentas();
-  });
+  const retorno=Boolean(location.hash);
+  $("modal").addEventListener("close",()=>{$("contenido").replaceChildren()});
   if(["#bienvenida","#fallo","#conectada"].includes(location.hash)){
     const fallo=location.hash==="#fallo";
     panel(fallo?"No se pudo conectar":"ChatGPT conectado",nodo("p",fallo?
@@ -386,11 +347,16 @@ async function iniciar(){
   $("formulario").onsubmit=e=>{e.preventDefault();const d=encargo();if(!d.proveedor)return misCuentas();if(asistido(d.proveedor))asistir(d);else crear(d)};
   $("crear").onclick=()=>mostrar("inicio");
   $("historial").onclick=$("volver").onclick=()=>{mostrar("anteriores");consultar()};
-  $("cerrar").onclick=()=>$("modal").close();
+  $("cerrar").onclick=cerrarGuia;
+  $("modal").addEventListener("cancel",()=>{try{localStorage.setItem("aula.bienvenida","vista")}catch{}});
   $("ayuda").onclick=()=>panel("Cómo preparar un apunte",
     nodo("p","Elige un tema del catálogo para trabajar sobre una copia. Para redactar uno nuevo indica el título, las sesiones y el apoyo que necesita tu grupo."),
-    nodo("p","La comprobación básica permite descargar un borrador. Para que la IA revise también el contenido y las páginas, entra en Mis cuentas y conecta ChatGPT o utiliza un servicio que haya preparado el centro."),
+    nodo("p","En Mis cuentas puedes conectar tu suscripción o guardar una clave de API. La comprobación básica permite descargar un borrador. Si la IA elegida solo lee texto, selecciona otra cuenta para revisar las páginas."),
     nodo("p","En Mis apuntes puedes retomar una revisión, consultar sus evidencias y corregir el texto. Las revisiones automáticas pueden equivocarse. Comprueba las soluciones y la presentación antes de compartir."));
   etapas(0);refrescar();
+  if(!retorno){
+    try{if(!localStorage.getItem("aula.bienvenida"))inicioGuia(true)}
+    catch{inicioGuia(true)}
+  }
 }
 iniciar().catch(aviso);

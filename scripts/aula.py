@@ -18,6 +18,8 @@ import yaml
 
 from urllib.parse import parse_qsl
 
+import clientes
+import motores
 import cuentas
 import jueces
 import solapamiento
@@ -80,7 +82,13 @@ def configurar(datos, *, edicion=False):
         raise ValueError("Revisa el tipo de revisión y el permiso de gasto.")
     if d["tema"] and proveedor in cuentas.MANUAL:
         raise ValueError("El modo asistido solo redacta temas nuevos.")
-    if d["sin_coste"] and ((not edicion and proveedor in cuentas.PAGO) or d["revisor"] in cuentas.PAGO):
+    r = d["revisor"]
+    d["visual"] = datos.get("visual", "local" if r in motores.TEXTO else r)
+    if (d["visual"] not in ("local",) + cuentas.AUTO or d["visual"] in motores.TEXTO
+            or (r == "local" and d["visual"] != "local")):
+        raise ValueError("Elige una cuenta que pueda revisar las páginas.")
+    if d["sin_coste"] and ((not edicion and proveedor in cuentas.PAGO)
+                           or r in cuentas.PAGO or d["visual"] in cuentas.PAGO):
         raise ValueError("Las API de pago están bloqueadas para este trabajo.")
     return d
 
@@ -242,9 +250,11 @@ def procesar(t, edicion=None, manual=None):
                 renderizar(ruta, args.centro, "ambos", carpeta)
                 cantidad = jueces.comprueba_archivos(ruta)
                 actualizar(t, paginas=cantidad, archivos=["tema.qmd", "tema.docx", "tema.pdf"])
-                if revision.proveedor != "local":
+                if args.visual != "local":
                     actualizar(t, paso="Inspeccionando las páginas de Word y PDF")
-                    visual = jueces.visual(revision, ruta)
+                    paginas = SimpleNamespace(**vars(revision))
+                    paginas.proveedor = args.visual
+                    visual = jueces.visual(paginas, ruta)
                     actualizar(t, jueces=t["jueces"]+[visual])
                     if not visual["ok"]:
                         errores.append(json.dumps(visual, ensure_ascii=False))
@@ -313,7 +323,12 @@ class Servicio(BaseHTTPRequestHandler):
             return
         if self.path == "/cuentas":
             return self.responder(cuentas.estado())
-        if self.path in ("/", "/aula.css", "/aula.js", "/ciencia.svg"):
+        if self.path == "/motores":
+            return self.responder(dict(
+                servicios={k:dict(nombre=v[0], enlace=v[2]) for k,v in motores.SERVICIOS.items()},
+                programas={k:dict(nombre=v[0], instalado=bool(shutil.which(k))) for k,v in clientes.PROGRAMAS.items()},
+                guardados=list(motores.leer()), texto=motores.TEXTO))
+        if self.path in ("/", "/aula.css", "/aula.js", "/asistente.js", "/ciencia.svg"):
             archivo = RAIZ / "interfaz" / ("index.html" if self.path == "/" else self.path[1:])
             return self.responder(archivo.read_bytes(), tipo=mimetypes.guess_type(archivo)[0])
         if self.path == "/catalogo":
@@ -346,6 +361,19 @@ class Servicio(BaseHTTPRequestHandler):
             d = json.loads(self.rfile.read(longitud))
             if not isinstance(d, dict):
                 raise ValueError("Datos inválidos.")
+            if self.path in ("/instalar","/entrar","/modelos","/guardar-api","/borrar-api"):
+                p = d.get("proveedor")
+                if self.path == "/modelos":
+                    return self.responder(motores.modelos(p, d.get("clave")))
+                if d.get("confirmar") is not True:
+                    raise ValueError("Confirma la operación para continuar.")
+                if self.path in ("/instalar","/entrar"):
+                    clientes.ejecutar(p, instalar=self.path == "/instalar")
+                elif self.path == "/guardar-api":
+                    motores.configurar(p, d.get("clave"), d.get("modelo"))
+                else:
+                    motores.borrar(p)
+                return self.responder(cuentas.estado())
             if self.path == "/encargo":
                 return self.responder(encargo_manual(configurar(d)))
             if self.path == "/conectar":

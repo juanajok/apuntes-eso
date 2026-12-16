@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aula Clara · Preparar apuntes</title>
 <link rel="stylesheet" href="/aula.css">
+<script src="/asistente.js" defer></script>
 <script src="/aula.js" defer></script>
 </head>
 <body>
@@ -58,7 +59,8 @@
 <button type="button" class="link" id="cambiarModo" hidden></button>
 <label id="revisionIA">¿Cómo quieres revisar el apunte?<select id="revisor" aria-describedby="explica"></select></label>
 <p id="explica" class="note"></p>
-<label class="seguro"><input type="checkbox" id="seguro" checked> Bloquear los servicios de pago del centro</label>
+<label id="campoVisual">¿Quién comprobará las páginas de Word y PDF?<select id="visual"></select></label>
+<label class="seguro"><input type="checkbox" id="seguro" checked> Bloquear los servicios de pago</label>
 <p class="note" id="limite">Tu cuenta personal mantiene sus propios límites de uso.</p>
 <p hidden id="plan">Usando tu plan de ChatGPT · <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/settings/usage">Gestionar uso</a></p>
 </form>

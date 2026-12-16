@@ -49,10 +49,12 @@ configurarlo desde el historial.
 
 ### Mis cuentas y protección de costes
 
-1. Abre **Mis cuentas**. Si ya tienes una sesión de Claude Code o Codex en
-   este ordenador, pulsa **Usar Claude Code** o **Usar Codex**. El navegador
-   recordará tu elección. Para cambiar de cuenta o cerrar sesión utiliza el
-   programa oficial.
+1. La primera vez, elige una cuenta en la bienvenida. Puedes volver desde
+   **Mis cuentas**. Si aparece «Instalar y conectar», pulsa el botón para
+   instalar el programa oficial y después inicia sesión en la página del
+   proveedor. Vuelve a Aula Clara y pulsa **Comprobar mi sesión** si hace
+   falta. Si la sesión ya está abierta, pulsa **Usar**. El navegador recordará
+   tu elección. Para empezar con el catálogo elige **Continuar sin IA**.
 2. En **Nuevo con IA**, indica el tema y el curso. Comprueba qué cuenta
    aparece para redactar y revisar. Puedes elegir una distinta para cada tarea.
 3. Pulsa **Redactar y revisar**. Aula Clara solicita el texto, realiza las
@@ -67,6 +69,13 @@ configurarlo desde el historial.
   esos programas. Si detecta una clave de API o no puede confirmar la sesión,
   detiene el trabajo. En equipos compartidos utiliza un usuario del sistema
   distinto por docente.
+- **Google y Grok**. Se usan Google Antigravity y Grok Build respectivamente.
+  La cuenta debe tener acceso al programa correspondiente. Compruébalo con
+  el responsable del centro si tu cuenta educativa solo da acceso a Gemini.
+  Estos dos conectores y DeepSeek sirven para redactar y hacer seis revisiones
+  de texto. En «¿Quién comprobará las páginas de Word y PDF?» elige otra
+  cuenta que admita imágenes para completar la séptima. Si revisas las
+  páginas tú, los archivos estarán disponibles como borrador.
 - **Gemini Educación o Claude web**. El acceso al chat se ofrece por separado.
   En «Nuevo con IA», elige «Prefiero usar Gemini o Claude manualmente».
   Sigue los tres pasos para enviar el mensaje y traer la respuesta. Esta
@@ -83,11 +92,30 @@ configurarlo desde el historial.
   `AULA_OLLAMA_MODEL` con su nombre exacto antes de abrir la aplicación.
   Para la revisión completa el modelo debe admitir imágenes y suficiente
   contexto para el tema y los lotes de páginas.
-- **API institucional**. El administrador proporciona al proceso
-  `GEMINI_API_KEY` y `AULA_GEMINI_MODEL`, o `ANTHROPIC_API_KEY` y
-  `AULA_ANTHROPIC_MODEL`. Usa un identificador de modelo autorizado con
-  capacidad visual. Reinicia el servicio tras cambiar la configuración.
-  No guardes las claves en el repositorio ni en el formulario.
+- **Claves de API**. En **Mis cuentas → Tengo una clave de acceso (API)**,
+  elige el proveedor, pega la clave y pulsa **Comprobar y ver modelos**.
+  Elige un modelo de conversación disponible y pulsa **Guardar en este equipo**.
+  El catálogo no garantiza saldo ni capacidad de lectura de imágenes.
+  Para usarlo en un apunte, desmarca **Bloquear los servicios de pago**
+  y elige el proveedor. Para retirar la clave, vuelve al mismo proveedor
+  y pulsa **Eliminar la clave guardada**. Revócala además en su web si procede.
+
+La API de OpenAI permite elegir modelos GPT y Codex disponibles para la clave.
+También puedes utilizar Anthropic, Google Gemini, xAI, DeepSeek, Mistral,
+Groq, OpenRouter, Moonshot, Z.ai, Fireworks AI y Together AI. Los destinos
+se definen en `scripts/motores.py`. Las claves quedan en
+`~/.config/aula-clara/motores.json` sin cifrar, con permisos 0600. Se admiten
+también variables como `GEMINI_API_KEY` y `AULA_GEMINI_MODEL`. La configuración
+guardada desde el asistente tiene prioridad sobre las variables del entorno.
+
+La instalación de clientes requiere Linux, Bash, curl y conexión a internet.
+Se ejecuta con el usuario actual y puede modificar su entorno. Se verifica
+la huella SHA-256 de los instaladores oficiales en `scripts/clientes.py`.
+Si un proveedor cambia su instalador, el asistente detiene la descarga antes
+de ejecutarla. El responsable técnico debe revisar el cambio y actualizar
+la huella o instalar el programa oficial por separado. El inicio de sesión,
+cambio de cuenta y cierre de sesión de los programas se realizan con el
+proveedor. El asistente no recibe las contraseñas.
 
 La protección de costes excluye las API institucionales por defecto. Desmárcala
 solo si puedes autorizar cargos. Se reactiva al crear cada trabajo. Las cuotas,

@@ -43,6 +43,7 @@ jobs:
           version: '1.10.18'
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils libreoffice-writer
       - run: python tests/navegador_aula.py ${{ matrix.motor }}
+      - run: python tests/navegador_cuentas.py ${{ matrix.motor }}
       - run: python tests/navegador.py ${{ matrix.motor }}
       - uses: actions/upload-artifact@v4
         if: always()

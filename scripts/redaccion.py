@@ -35,7 +35,11 @@ def criterios(texto, nivel):
 def consultar(args, prompt, imagenes=()):
     if args.proveedor not in ("codex", "claude"):
         import cuentas
-        return cuentas.consultar(args, prompt, imagenes)
+        try:
+            return cuentas.consultar(args, prompt, imagenes)
+        except ValueError as exc:
+            # Una incidencia de acceso no se arregla pidiendo otra redacción.
+            raise RuntimeError(str(exc)) from exc
     aula = hasattr(args, "sin_coste")
     if aula:
         import cuentas

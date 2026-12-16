@@ -22,6 +22,29 @@ def probar(browser, url, motor, tmp):
     page.on("pageerror", lambda e: errores.append(str(e)))
     page.on("request", lambda r: errores.append(r.url) if r.url.startswith("http") and not r.url.startswith(url) else None)
     page.goto(url)
+    expect(page.locator("#cabecera")).to_contain_text("bienvenida")
+    page.set_viewport_size(dict(width=320,height=810))
+    assert page.locator("#modal").evaluate("m => m.scrollWidth <= m.clientWidth")
+    page.set_viewport_size(dict(width=1280,height=960))
+    page.screenshot(path=f"capturas/aula/{motor}/bienvenida.png")
+    with patch.object(aula.cuentas,"pedir",return_value={"data":[{"id":"texto"}]}):
+        page.get_by_text("Tengo una clave de acceso (API)").click()
+        page.select_option("#servicioApi","deepseek")
+        page.fill("#claveApi","secreto-prueba")
+        page.get_by_text("Comprobar y ver modelos").click()
+        expect(page.locator("#modeloApi")).to_have_value("texto")
+        page.get_by_text("Guardar en este equipo", exact=True).click()
+        expect(page.locator("#cabecera")).to_have_text("Servicio guardado")
+        assert "secreto-prueba" not in page.content()
+        page.get_by_text("Volver al apunte",exact=True).click()
+        page.click("#cuentas")
+        page.get_by_text("Tengo una clave de acceso (API)").click()
+        page.select_option("#servicioApi","deepseek")
+        page.get_by_text("Eliminar la clave guardada").click()
+        page.get_by_text("Sí, eliminar de este equipo").click()
+        expect(page.locator("#cabecera")).to_have_text("Mis cuentas")
+        assert not aula.motores.leer()
+        page.click("#cerrar")
     expect(page.locator("#nombre")).to_have_text("La célula")
     for ancho in (320, 390, 768, 1024, 1440):
         page.set_viewport_size(dict(width=ancho, height=920))
@@ -145,6 +168,7 @@ if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as d, sync_playwright() as pw:
         aula.SALIDA = Path(d) / "trabajos"
         with aula.servidor(0) as servidor:
+            patch.object(aula.motores, "RUTA", Path(d)/"motores.json").start()
             patch.object(aula.cuentas, "estado", return_value=dict(chatgpt=True, claude=True, codex=True, ollama="", gemini="prueba", anthropic="")).start()
             url = f"http://127.0.0.1:{servidor.server_port}"
             Thread(target=servidor.serve_forever, daemon=True).start()
@@ -160,6 +184,7 @@ if __name__ == "__main__":
                     with patch.object(aula.cuentas, "estado", return_value={}):
                         sin = b.new_page()
                         sin.goto(url)
+                        sin.get_by_text("Continuar sin IA").click()
                         sin.locator(".modos label").nth(1).click()
                         sin.get_by_role("button", name="Configurar mi cuenta").click()
                         expect(sin.locator("#contenido")).to_contain_text("Continuar con ChatGPT")

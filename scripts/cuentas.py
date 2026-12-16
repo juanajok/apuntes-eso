@@ -1,5 +1,6 @@
-"""Conexiones del servicio local. Las credenciales nunca pasan por el formulario."""
+"""Conexiones del servicio local. Las claves se mantienen fuera del formulario de apuntes."""
 import base64
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import os
@@ -16,14 +17,17 @@ from urllib.parse import urlencode
 from urllib.request import build_opener, HTTPRedirectHandler, ProxyHandler, Request
 import uuid
 
+import clientes
+import motores
+
 AUTH = "https://auth.openai.com"
 OAUTH = AUTH + "/api/accounts/oauth/"
 API = "https://api.openai.com/v1"
 LOCAL = "http://127.0.0.1:11434/api/"
 ARCHIVO = Path.home() / ".config/aula-clara/cuenta.json"
-PAGO = ("gemini", "anthropic")
+PAGO = tuple(motores.SERVICIOS)
 MANUAL = ("gemini-web", "claude-web")
-CLIENTES = ("claude", "codex")
+CLIENTES = tuple(clientes.PROGRAMAS)
 AUTO = ("chatgpt", "ollama") + CLIENTES + PAGO
 CERROJO = threading.RLock()
 pendiente = {}
@@ -190,6 +194,8 @@ def modelo(p):
 
 def sesion(cliente):
     """Pregunta al cliente oficial por su sesión sin leer sus archivos de acceso."""
+    if cliente in ("agy","grok"):
+        return clientes.sesion(cliente)
     if cliente not in CLIENTES or not shutil.which(cliente):
         return False
     variables = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL",
@@ -216,9 +222,14 @@ def sesion(cliente):
 
 
 def estado():
+    modelos = {}
+    for p in PAGO:
+        clave, m = motores.credenciales(p)
+        modelos[p] = m if clave and motores.valido(m) else ""
+    with ThreadPoolExecutor(max_workers=len(CLIENTES)) as pool:
+        sesiones = dict(zip(CLIENTES, pool.map(sesion, CLIENTES)))
     return dict(chatgpt=bool(leer().get("access_token")), ollama=modelo("ollama"),
-                **{p: sesion(p) for p in CLIENTES},
-                **{p: modelo(p) if os.getenv(p.upper()+"_API_KEY") else "" for p in PAGO})
+                **sesiones, **modelos)
 
 
 def consultar(args, prompt, imagenes):
@@ -228,8 +239,12 @@ def consultar(args, prompt, imagenes):
     fotos = [base64.b64encode(Path(f).read_bytes()).decode() for f in imagenes]
     if p == "chatgpt":
         return chatgpt(prompt, fotos)
-    m = modelo(p)
-    if not m or (p in PAGO and not os.getenv(p.upper()+"_API_KEY")):
+    if fotos and p in motores.TEXTO:
+        raise RuntimeError("Elige otro servicio para revisar las páginas.")
+    if p in ("agy","grok"):
+        return clientes.consultar(p, prompt)
+    clave, m = ("", modelo(p)) if p == "ollama" else motores.credenciales(p)
+    if not motores.valido(m) or (p in PAGO and not clave):
         raise ValueError("Falta configurar el modelo o la clave del centro.")
     if p == "ollama":
         if "cloud" in m.lower():
@@ -246,7 +261,7 @@ def consultar(args, prompt, imagenes):
     if p == "gemini":
         partes = [dict(text=prompt)] + [dict(inline_data=dict(mime_type="image/jpeg", data=f)) for f in fotos]
         res = pedir("https://generativelanguage.googleapis.com/v1beta/models/"+m+":generateContent",
-                    dict(contents=[dict(parts=partes)]), {"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+                    dict(contents=[dict(parts=partes)]), {"x-goog-api-key": clave})
         for item in res.get("candidates", []):
             if item.get("finishReason") == "STOP":
                 return "".join(x.get("text", "") for x in item["content"]["parts"] if not x.get("thought"))
@@ -255,7 +270,9 @@ def consultar(args, prompt, imagenes):
         partes.extend(dict(type="image", source=dict(type="base64", media_type="image/jpeg", data=f)) for f in fotos)
         res = pedir("https://api.anthropic.com/v1/messages", dict(model=m, max_tokens=16000,
                     messages=[dict(role="user", content=partes)]),
-                    {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"})
+                    {"x-api-key": clave, "anthropic-version": "2023-06-01"})
         if res.get("stop_reason") == "end_turn":
             return "".join(x["text"] for x in res["content"] if x["type"] == "text")
-    raise ValueError("Respuesta incompleta. Revisa el modelo y sus límites.")
+    if p in PAGO and p not in ("anthropic","gemini"):
+        return motores.consultar(p, clave, m, prompt, fotos)
+    raise RuntimeError("Respuesta incompleta. Revisa el modelo y sus límites.")
