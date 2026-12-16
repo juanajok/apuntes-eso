@@ -30,17 +30,43 @@ def probar(browser, url, motor, tmp):
     page.locator(".modos label").nth(1).click()
     page.locator("#titulo").fill("Energía en casa")
     expect(page.locator("#nombre")).to_have_text("Energía en casa")
+    expect(page.locator("#proveedor")).to_have_value("chatgpt")
+    expect(page.locator("#revisor")).to_have_value("chatgpt")
+    expect(page.locator("#empezar")).to_contain_text("Redactar y revisar")
     page.screenshot(path=f"capturas/aula/{motor}/nuevo.png", full_page=True)
     page.click("#cuentas")
     expect(page.locator("#contenido")).to_contain_text("ChatGPT conectado")
-    page.click("#cerrar")
+    page.get_by_role("button", name="Usar Claude Code", exact=False).click()
+    expect(page.locator("#revisor")).to_have_value("claude")
+    page.reload()
+    page.locator(".modos label").nth(1).click()
+    expect(page.locator("#proveedor")).to_have_value("claude")
+    expect(page.locator("#revisor")).to_have_value("claude")
+    page.select_option("#proveedor","codex")
+    expect(page.locator("#revisor")).to_have_value("codex")
+    page.select_option("#proveedor","chatgpt")
+    page.fill("#titulo","Energía en casa")
     assert not page.locator('#revisor option[value="gemini"]').count()
     page.uncheck("#seguro")
     page.select_option("#revisor", "gemini")
     page.check("#seguro")
     expect(page.locator("#revisor")).to_have_value("local")
-    page.click("#empezar")
+    page.click("#cambiarModo")
+    expect(page.locator("#guiaIA")).to_contain_text("otra pestaña")
+    page.select_option("#proveedor", "claude-web")
+    expect(page.locator("#empezar")).to_contain_text("Empezar con Claude")
+    page.select_option("#proveedor", "gemini-web")
+    page.get_by_role("button", name="Empezar con Gemini").click()
+    expect(page.locator("#contenido")).to_contain_text("Ctrl + V")
+    expect(page.locator("#contenido .abrirChat")).to_have_attribute("href", "https://gemini.google.com/app")
+    page.set_viewport_size(dict(width=320, height=800))
+    assert page.locator("#modal").evaluate("m => m.scrollWidth <= m.clientWidth")
+    page.set_viewport_size(dict(width=1440, height=920))
+    page.screenshot(path=f"capturas/aula/{motor}/gemini.png")
     expect(page.locator("#contenido textarea").first).to_have_value(re.compile("Energía en casa"))
+    page.fill("#respuesta", "incompleto")
+    page.click("#contenido button:last-of-type")
+    expect(page.locator("#contenido .warn")).to_be_visible()
     page.click("#cerrar")
     page.locator(".modos label").first.click()
     page.select_option("#revisor", "local")
@@ -91,22 +117,23 @@ def probar_revision(page):
     # Sin acceso a cuentas ni servicios de IA. La composición y los clics son reales.
     respuesta = (ROOT / "tests/fixtures/energia.txt").read_text()
     dictamen = '{"puntos": 100, "evidencia": "Ejercicio 1 (simulación)", "problemas": []}'
-    with patch.object(aula, "consultar", return_value=respuesta), \
-            patch.object(jueces, "consultar", return_value=dictamen), \
+    llamadas = []
+    def simular(prompt, fotos):
+        llamadas.append((prompt, bool(fotos)))
+        return dictamen if "EVALUADOR INDEPENDIENTE" in prompt else respuesta
+    with patch.object(aula.cuentas, "chatgpt", side_effect=simular), \
             patch.object(jueces, "muestras", return_value=(1, ["Ejemplo — Datos de prueba"])):
         page.locator("#crear").click()
         page.locator("#materia").select_option(label="Física y Química")
         page.locator("#grupo").select_option("fisica-quimica/3eso")
         page.locator(".modos label").nth(1).click()
         page.locator("#titulo").fill("Energía en casa")
-        page.select_option("#revisor", "chatgpt")
+        expect(page.locator("#proveedor")).to_have_value("chatgpt")
+        expect(page.locator("#revisor")).to_have_value("chatgpt")
         page.locator("#empezar").click()
-        page.fill("#respuesta", "incompleto")
-        page.click("#contenido button:last-of-type")
-        expect(page.locator("#contenido .warn")).to_be_visible()
-        page.fill("#respuesta", "```markdown\n"+respuesta+"\n```")
-        page.click("#contenido button:last-of-type")
+        expect(page.locator("#modal")).not_to_be_visible()
         expect(page.locator("#estado")).to_have_text("Pendiente de tu aprobación", timeout=120000)
+        assert len(llamadas) >= 8 and llamadas[-1][1]
         expect(page.locator("#resultados .ok")).to_have_count(7)
         page.locator("#aprobar").click()
         page.get_by_role("button", name="Confirmar aprobación").click()
@@ -118,7 +145,7 @@ if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as d, sync_playwright() as pw:
         aula.SALIDA = Path(d) / "trabajos"
         with aula.servidor(0) as servidor:
-            patch.object(aula.cuentas, "estado", return_value=dict(chatgpt=True, ollama="", gemini="prueba", anthropic="")).start()
+            patch.object(aula.cuentas, "estado", return_value=dict(chatgpt=True, claude=True, codex=True, ollama="", gemini="prueba", anthropic="")).start()
             url = f"http://127.0.0.1:{servidor.server_port}"
             Thread(target=servidor.serve_forever, daemon=True).start()
             try:
@@ -130,6 +157,13 @@ if __name__ == "__main__":
                 aula.TAREAS.clear()
                 b = getattr(pw, motor).launch()
                 try:
+                    with patch.object(aula.cuentas, "estado", return_value={}):
+                        sin = b.new_page()
+                        sin.goto(url)
+                        sin.locator(".modos label").nth(1).click()
+                        sin.get_by_role("button", name="Configurar mi cuenta").click()
+                        expect(sin.locator("#contenido")).to_contain_text("Continuar con ChatGPT")
+                        sin.close()
                     probar(b, url, motor, Path(d))
                 finally:
                     b.close()

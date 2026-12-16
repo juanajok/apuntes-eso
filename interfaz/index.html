@@ -52,12 +52,15 @@
 <label>Centro educativo<select id="centro"></select></label>
 <hr>
 <div class="line"><strong>Inteligencia artificial</strong><button type="button" class="link" id="cuentas">Mis cuentas</button></div>
-<label id="redaccion" hidden>Redactar con<select id="proveedor"></select></label>
-<label>Revisar con<select id="revisor"></select></label>
-<label class="seguro"><input type="checkbox" id="seguro" checked> No generar costes adicionales</label>
-<p class="note" id="limite">Bloquea las API de pago. Tu suscripción puede consumir cuota o créditos.</p>
-<p hidden id="plan">Usando tu plan de ChatGPT · <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/settings/usage">Gestionar uso</a></p>
+<p id="tipoFlujo" hidden></p>
+<label id="redaccion" hidden>¿Quién escribirá el apunte?<select id="proveedor" aria-describedby="guiaIA"></select></label>
+<p id="guiaIA" hidden></p>
+<button type="button" class="link" id="cambiarModo" hidden></button>
+<label id="revisionIA">¿Cómo quieres revisar el apunte?<select id="revisor" aria-describedby="explica"></select></label>
 <p id="explica" class="note"></p>
+<label class="seguro"><input type="checkbox" id="seguro" checked> Bloquear los servicios de pago del centro</label>
+<p class="note" id="limite">Tu cuenta personal mantiene sus propios límites de uso.</p>
+<p hidden id="plan">Usando tu plan de ChatGPT · <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/settings/usage">Gestionar uso</a></p>
 </form>
 <aside class="card resumen">
 <div class="portada"><img src="/ciencia.svg" alt=""></div>

@@ -108,3 +108,36 @@ class Cuentas(unittest.TestCase):
                 cuentas.consultar(args, "texto", [foto])
             self.assertEqual(cuentas.consultar(args, "texto", [foto]), "sí")
             self.assertTrue(pedir.call_args.args[0].startswith(cuentas.LOCAL))
+
+    def test_clientes_del_docente(self):
+        import cuentas
+        import redaccion
+        import tempfile
+        from types import SimpleNamespace
+        with tempfile.TemporaryDirectory() as carpeta, patch.dict(cuentas.os.environ, clear=True):
+            cuentas.os.environ["PATH"] = carpeta
+            for cliente in ("claude", "codex"):
+                args = SimpleNamespace(proveedor=cliente, modelo=None, sin_coste=True)
+                archivo = Path(carpeta)/cliente
+                archivo.write_text(f"""#!{sys.executable}
+import sys,json
+from pathlib import Path
+if sys.argv[1] == "auth":
+    print(json.dumps(dict(loggedIn=True, authMethod="claude.ai", apiProvider="firstParty")))
+elif sys.argv[1] == "login":
+    print("Logged in using ChatGPT",file=sys.stderr)
+elif sys.argv[1] == "exec":
+    assert "--image" in sys.argv and sys.stdin.read()=="revisa"
+    Path(sys.argv[sys.argv.index("--output-last-message")+1]).write_text("ok")
+else:
+    assert "-p" in sys.argv and "--tools" in sys.argv
+    assert json.load(sys.stdin)["message"]["content"][1]["type"]=="image"
+    print("ok")
+""")
+                archivo.chmod(0o755)
+                self.assertTrue(cuentas.sesion(cliente))
+                self.assertEqual(redaccion.consultar(args, "revisa", [Path(__file__)]).strip(), "ok")
+                archivo.write_text(f'#!{sys.executable}\nprint("Logged in using an API key")')
+                self.assertFalse(cuentas.sesion(cliente))
+                with self.assertRaises(RuntimeError):
+                    redaccion.consultar(args, "revisa")

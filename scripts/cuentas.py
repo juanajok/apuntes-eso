@@ -6,6 +6,8 @@ import os
 from pathlib import Path
 import re
 import secrets
+import shutil
+import subprocess
 import tempfile
 import threading
 import time
@@ -21,7 +23,8 @@ LOCAL = "http://127.0.0.1:11434/api/"
 ARCHIVO = Path.home() / ".config/aula-clara/cuenta.json"
 PAGO = ("gemini", "anthropic")
 MANUAL = ("gemini-web", "claude-web")
-AUTO = ("chatgpt", "ollama") + PAGO
+CLIENTES = ("claude", "codex")
+AUTO = ("chatgpt", "ollama") + CLIENTES + PAGO
 CERROJO = threading.RLock()
 pendiente = {}
 
@@ -185,8 +188,36 @@ def modelo(p):
     return valor if re.fullmatch(r"[a-zA-Z0-9._:/-]+", valor) and ".." not in valor else ""
 
 
+def sesion(cliente):
+    """Pregunta al cliente oficial por su sesión sin leer sus archivos de acceso."""
+    if cliente not in CLIENTES or not shutil.which(cliente):
+        return False
+    variables = ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL",
+                 "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX", "CLAUDE_CODE_USE_FOUNDRY",
+                 "CLAUDE_CODE_OAUTH_TOKEN") if cliente == "claude" else (
+                 "CODEX_API_KEY", "OPENAI_API_KEY", "OPENAI_BASE_URL", "CODEX_ACCESS_TOKEN")
+    if any(os.getenv(k) for k in variables):
+        return False
+    comando = ["claude", "auth", "status", "--json"] if cliente == "claude" else ["codex", "login", "status"]
+    try:
+        with tempfile.TemporaryDirectory() as carpeta:
+            r = subprocess.run(comando, cwd=carpeta, capture_output=True, text=True,
+                               stdin=subprocess.DEVNULL, timeout=6)
+        if r.returncode:
+            return False
+        if cliente == "codex":
+            return "Logged in using ChatGPT" in (r.stdout+r.stderr).splitlines()
+        info = json.loads(r.stdout)
+        return (isinstance(info, dict) and info.get("loggedIn") is True
+                and info.get("authMethod") == "claude.ai" and info.get("apiProvider") == "firstParty"
+                and not info.get("apiKeySource"))
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return False
+
+
 def estado():
     return dict(chatgpt=bool(leer().get("access_token")), ollama=modelo("ollama"),
+                **{p: sesion(p) for p in CLIENTES},
                 **{p: modelo(p) if os.getenv(p.upper()+"_API_KEY") else "" for p in PAGO})
 
 
@@ -198,7 +229,7 @@ def consultar(args, prompt, imagenes):
     if p == "chatgpt":
         return chatgpt(prompt, fotos)
     m = modelo(p)
-    if not m or (p in PAGO and not estado()[p]):
+    if not m or (p in PAGO and not os.getenv(p.upper()+"_API_KEY")):
         raise ValueError("Falta configurar el modelo o la clave del centro.")
     if p == "ollama":
         if "cloud" in m.lower():

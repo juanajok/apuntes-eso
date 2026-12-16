@@ -104,3 +104,14 @@ dialog::backdrop{background:#091e4266}
 #contenido .primary{margin-top:12px}
 #contenido p{overflow-wrap:anywhere}
 #contenido .login{background:#121212;color:white;padding:12px 20px;border-radius:24px}
+#guiaIA{margin:-9px 0 20px;background:#edf5ff;border-radius:9px;padding:12px 14px;font-size:15px}
+#contenido h3{margin:22px 0 6px;font-size:18px}
+#contenido p{margin:6px 0 12px}
+#contenido .abrirChat{display:inline-flex;color:#0055cc;border:1px solid #85b8ff;border-radius:9px;padding:10px 14px;margin:0 0 8px;text-align:center}
+#contenido .indicacion{color:#216e4e;font-weight:600}
+#contenido label[for=respuesta]{margin:12px 0 4px}
+#errorRespuesta .warn{padding:12px;background:#fff2d6;color:#754800;border-radius:8px}
+#tipoFlujo{font-weight:650;margin-bottom:16px}
+#cambiarModo{margin:0 0 20px;text-align:left;font-size:14px}
+#contenido .cuenta{width:100%;padding:12px;border:1px solid #85b8ff;border-radius:10px;color:#0055cc;margin:10px 0}
+#contenido .cuenta:hover{background:#edf5ff}

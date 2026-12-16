@@ -58,45 +58,85 @@ function grupos(id){
 function temas(id){
   opciones("tema",grupo().temas.map(t=>[t.id,t.titulo]),id);
 }
-let cuentas;
-const etiquetasIA={"gemini-web":"Gemini Educación · Copiar y pegar","claude-web":"Claude · Copiar y pegar",
-  local:"Local · Sin IA",chatgpt:"ChatGPT · Mi plan",ollama:"Ollama · En este equipo",
-  gemini:"Gemini API · Centro",anthropic:"Claude API · Centro"};
+let cuentas, manual=false;
+const suscripciones=["chatgpt","claude","codex","ollama"];
+function preferida(){
+  try{return localStorage.getItem("aula.redactor")||""}catch{return ""}
+}
+function recordar(p){
+  try{localStorage.setItem("aula.redactor",p)}catch{}
+}
+const etiquetasIA={claude:"Claude Code · Mi suscripción",codex:"Codex · Mi ChatGPT",
+  "gemini-web":"Gemini con mi cuenta del centro","claude-web":"Claude con mi cuenta",
+  local:"Comprobación básica en mi equipo",chatgpt:"ChatGPT · Mi plan",ollama:"Ollama · En este equipo",
+  gemini:"Gemini del centro · Automático",anthropic:"Claude del centro · Automático"};
 const pago=p=>["gemini","anthropic"].includes(p);
 const asistido=p=>p.endsWith("-web");
-function proveedores(){
-  const auto=["chatgpt","ollama","gemini","anthropic"].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked));
+function proveedores(reiniciar=false){
+  const auto=[...suscripciones,"gemini","anthropic"].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked));
   const lista=ps=>ps.map(p=>[p,etiquetasIA[p]]);
-  opciones("proveedor",lista(["gemini-web","claude-web",...auto]),$("proveedor").value);
-  opciones("revisor",lista(["local",...auto]),$("revisor").value);
+  const anterior=$("proveedor").value;
+  const preferencia=preferida();
+  const seleccion=reiniciar||!anterior?preferencia:anterior;
+  const disponibles=manual?["gemini-web","claude-web"]:auto;
+  opciones("proveedor",lista(disponibles),seleccion);
+  if(!manual&&suscripciones.includes(seleccion)&&!auto.includes(seleccion)){
+    $("proveedor").add(new Option("Selecciona otra cuenta","",true,true),0);
+    $("proveedor").value="";
+  }
+  const predeterminado=nuevo()&&!manual?$("proveedor").value:"local";
+  const revisor=reiniciar||!anterior?predeterminado:$("revisor").value;
+  opciones("revisor",lista(["local",...auto]),revisor);
+
 }
 function refrescar(){
   const ia=nuevo(), p=ia?$("proveedor").value:"local", r=$("revisor").value;
-  $("deIA").hidden=$("redaccion").hidden=!ia;$("deLista").hidden=ia;
+  const falta=ia&&!p;
+  $("deIA").hidden=!ia;$("deLista").hidden=ia;
+  $("tipoFlujo").hidden=$("cambiarModo").hidden=!ia;
+  $("tipoFlujo").textContent=manual?"Redacción manual en otra pestaña":"Redacción automática";
+  $("cambiarModo").textContent=manual?"Volver a la redacción automática":"Prefiero usar Gemini o Claude manualmente";
+  $("redaccion").hidden=!ia||!$("proveedor").options.length;
+  $("revisionIA").hidden=$("explica").hidden=falta;
+  $("empezar").formNoValidate=falta;
   $("titulo").required=ia;$("sesiones").disabled=!ia;
   $("nombre").textContent=ia?$("titulo").value.trim()||"Tu nuevo tema":tema().titulo;
   const n=ia?Number($("sesiones").value):tema().sesiones;
   $("ficha").textContent=[grupo().materia,grupo().curso,n+(n===1?" sesión":" sesiones")].join(" · ");
   $("nombreCentro").textContent=catalogo.centros[$("centro").value];
   $("plan").hidden=![p,r].includes("chatgpt");
-  $("limite").textContent=$("seguro").checked?"Bloquea las API de pago. Tu suscripción puede consumir cuota o créditos.":
-    "Las API configuradas por el centro pueden generar cargos por cada consulta.";
-  $("explica").textContent=r==="local"?"Obtendrás un borrador con comprobaciones de estructura y "+
-    (catalogo.fuentes?"coincidencias en "+catalogo.fuentes+" fuentes locales.":"un aviso por falta de fuentes locales."):
-    "Siete revisiones con "+etiquetasIA[r]+". Se comparten el tema, indicaciones, currículo, extractos y páginas."+
-    (catalogo.fuentes?"":" Sin fuentes quedará como borrador.");
-  $("pie").textContent=(asistido(p)?"Copia las instrucciones y vuelve con la respuesta. ":
-    ia?"El redactor recibe el encargo y el currículo. Puede recibir informes para tres correcciones. ":"")+
-    ([p,r].every(x=>["local","ollama"].includes(x))?"Todo se procesa en este equipo.":"Evita datos personales. Cada consulta consume cuota.");
+  const nombre=p==="gemini-web"?"Gemini":"Claude";
+  $("guiaIA").hidden=!ia;
+  $("guiaIA").textContent=falta?
+    "Abre Mis cuentas para elegir tu suscripción. Después, Aula Clara podrá escribir, revisar y corregir el apunte sin que tengas que cambiar de pestaña.":
+    asistido(p)?
+    "Aula Clara prepara el mensaje. Tú lo envías a "+nombre+" en otra pestaña y traes aquí la respuesta. Te guiaremos paso a paso.":
+    "Aula Clara enviará tus indicaciones y el currículo a "+etiquetasIA[p]+" y recibirá el apunte automáticamente. Puede pedir hasta tres correcciones.";
+  $("limite").textContent=$("seguro").checked?"Tu cuenta personal mantiene sus propios límites de uso y posibles cargos.":
+    "Si eliges un servicio del centro, cada consulta puede generar un cargo.";
+  $("explica").textContent=r==="local"?"Comprobamos la estructura y los criterios del curso. "+
+    (catalogo.fuentes?"Buscamos frases repetidas en "+catalogo.fuentes+" documentos. ":"No hay documentos para comparar el texto. ")+
+    "Descargarás un borrador. Tendrás que revisar el contenido y las soluciones.":
+    "La IA hará siete comprobaciones. Recibirá el apunte, tus indicaciones, el currículo, fragmentos de otras fuentes e imágenes de las páginas."+
+    (catalogo.fuentes?"":" Sin fuentes para comparar, el resultado será un borrador.");
+  $("pie").textContent=falta?"Tus datos de clase se conservarán mientras conectas tu cuenta.":
+    ia&&!manual&&r!=="local"?"Redacción con "+etiquetasIA[p]+" y siete revisiones con "+etiquetasIA[r]+". Revisa el resultado antes de aprobarlo.":
+    asistido(p)?"Primero te mostraremos el mensaje para "+nombre+". Todavía no se enviará nada.":
+    [p,r].every(x=>["local","ollama"].includes(x))?"Todo se procesa en este equipo.":"Evita datos personales. Cada consulta cuenta para el límite de tu cuenta.";
   $("empezar").disabled=false;
-  $("empezar").querySelector("span").textContent=asistido(p)?"Ver instrucciones":ia?"Redactar apunte":r==="local"?"Preparar apunte":"Revisar apunte";
+  $("empezar").querySelector("span").textContent=falta?"Configurar mi cuenta":
+    asistido(p)?"Empezar con "+nombre:ia?(r==="local"?"Redactar borrador":"Redactar y revisar"):r==="local"?"Preparar apunte":"Revisar apunte";
 }
 function externo(texto,url){
   const a=nodo("a",texto);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
 }
 async function misCuentas(){
   try{
-    cuentas=await api("cuentas");proveedores();refrescar();
+    const previa=cuentas.chatgpt;
+    cuentas=await api("cuentas");
+    if(cuentas.chatgpt&&!previa){manual=false;recordar("chatgpt")}
+    if(!cuentas.chatgpt&&previa&&preferida()==="chatgpt")recordar("");
+    proveedores(previa!==cuentas.chatgpt);refrescar();
     const entrar=nodo("button",cuentas.chatgpt?"Desconectar ChatGPT":"Continuar con ChatGPT","login");
     entrar.onclick=async()=>{
       entrar.disabled=true;
@@ -112,36 +152,80 @@ async function misCuentas(){
       }catch(e){$("contenido").append(nodo("p",e.message,"warn"))}
       finally{entrar.disabled=false}
     };
-    panel("Mis cuentas",nodo("p","Gemini Educación y Claude se usan en otra pestaña. Selecciona «Nuevo con IA» para copiar el encargo y traer la respuesta."),
+    const disponibles=suscripciones.filter(p=>cuentas[p]);
+    const botones=disponibles.map(p=>{
+      const elegir=nodo("button","Usar "+etiquetasIA[p],"cuenta");
+      elegir.onclick=()=>{
+        recordar(p);manual=false;proveedores(true);
+        $("proveedor").value=p;
+        $("revisor").value=p;
+        $("modal").close();refrescar();
+      };
+      return elegir;
+    });
+    panel("Mis cuentas",nodo("p",disponibles.length?
+      "Elige la cuenta que escribirá y revisará tus apuntes. Recordaremos tu elección en este navegador. Solo se enviará el contenido cuando empieces un trabajo.":
+      "Conecta tu plan de ChatGPT o inicia sesión en Claude Code o Codex en este equipo. Vuelve a abrir Mis cuentas para ver las sesiones disponibles."),
+      ...botones,
+      nodo("p","Claude Code y Codex usan la sesión abierta en su programa oficial. Para cambiar de cuenta o cerrar sesión, hazlo en ese programa."),
       nodo("h3",cuentas.chatgpt?"ChatGPT conectado":"ChatGPT"),entrar,
       nodo("p","Se utilizará la cuota de tu plan si lo seleccionas. Al terminar la conexión vuelve a esta pestaña."),
       externo("Gestionar uso de ChatGPT","https://chatgpt.com/settings/usage"),
-      nodo("h3","En este equipo"),nodo("p",cuentas.ollama?"Ollama · "+cuentas.ollama:"Ollama sin configurar. Para revisar páginas se necesita un modelo con visión."),
-      nodo("h3","API del centro"),...["gemini","anthropic"].map(p=>nodo("p",etiquetasIA[p]+" · "+(cuentas[p]||"Sin configurar"))),
-      nodo("p","El responsable del centro puede configurar los modelos siguiendo la guía de instalación. Para usarlos desmarca la protección de costes."));
+      nodo("h3","¿Y si tengo Gemini en el colegio?"),
+      nodo("p","El acceso al chat de Gemini del colegio por sí solo no permite a Aula Clara trabajar automáticamente. Para eso el centro debe configurar un acceso específico para aplicaciones, que puede tener coste."),
+      nodo("h3","Otras opciones del centro"),
+      nodo("p",cuentas.ollama?"Puedes usar Ollama en este equipo sin enviar el apunte por internet.":"Si el centro instala Ollama podrás trabajar con IA sin conexión."),
+      nodo("p",cuentas.gemini||cuentas.anthropic?"Para usar los servicios automáticos del centro, desmarca el bloqueo de pago solo si tienes autorización.":
+        "No hay servicios de pago del centro configurados en este equipo."));
   }catch(e){aviso(e)}
 }
 async function asistir(d){
   try{
     const prompt=await api("encargo",d), gemini=d.proveedor==="gemini-web";
-    const texto=nodo("textarea","");texto.value=prompt;texto.readOnly=true;texto.rows=3;
-    texto.setAttribute("aria-label","Instrucciones para la IA");
-    const copiar=nodo("button","Copiar instrucciones","primary");
+    const nombre=gemini?"Gemini":"Claude";
+    const texto=nodo("textarea","");texto.value=prompt;texto.readOnly=true;texto.rows=4;
+    texto.setAttribute("aria-label","Mensaje preparado para "+nombre);
+    const ver=nodo("details","");
+    ver.append(nodo("summary","Leer el mensaje antes de copiarlo"),texto);
+    const copiar=nodo("button","Copiar el mensaje para "+nombre,"primary");
+    const estado=nodo("p","","indicacion");estado.setAttribute("role","status");
     copiar.onclick=async()=>{
-      try{await navigator.clipboard.writeText(prompt);copiar.textContent="✓ Instrucciones copiadas"}
-      catch{texto.select();copiar.textContent="Texto seleccionado · Usa Copiar"}
+      try{
+        await navigator.clipboard.writeText(prompt);
+        copiar.textContent="✓ Mensaje copiado";
+        estado.textContent="Ya puedes abrir "+nombre+" en el paso 2.";
+      }catch{
+        ver.open=true;texto.focus();texto.select();
+        estado.textContent="El navegador ha seleccionado el mensaje. Pulsa Ctrl + C (⌘ + C en Mac). En el móvil, toca «Copiar».";
+      }
     };
-    const entrada=nodo("textarea","");entrada.rows=6;entrada.id="respuesta";
-    entrada.placeholder="Pega aquí la respuesta completa";entrada.setAttribute("aria-label",entrada.placeholder);
-    const enviar=nodo("button","Comprobar y preparar apunte","primary");
-    enviar.disabled=true;entrada.oninput=()=>{enviar.disabled=!entrada.value.trim()};
-    enviar.onclick=async()=>{enviar.disabled=true;await crear({...d,respuesta:entrada.value});enviar.disabled=false};
-    panel(gemini?"Redactar con Gemini":"Redactar con Claude",nodo("h3","1. Copia el encargo"),
-      nodo("p","Incluye el currículo y tus indicaciones. Revisa que puedas compartirlos."),texto,copiar,
-      nodo("h3","2. Pégalo en un chat nuevo y envíalo"),
-      externo(gemini?"Abrir Gemini ↗":"Abrir Claude ↗",gemini?"https://gemini.google.com/app":"https://claude.ai/new"),
-      nodo("h3","3. Copia el bloque completo y vuelve aquí"),entrada,
-      nodo("p","Revisión elegida · "+etiquetasIA[d.revisor]),enviar);
+    const abrir=externo("Abrir "+nombre+" en otra pestaña ↗",gemini?"https://gemini.google.com/app":"https://claude.ai/new");
+    abrir.className="abrirChat";
+    const entrada=nodo("textarea","");entrada.rows=4;entrada.id="respuesta";
+    entrada.placeholder="Pega aquí la respuesta de "+nombre;
+    const etiqueta=nodo("label",entrada.placeholder);etiqueta.htmlFor=entrada.id;
+    const enviar=nodo("button","Comprobar el texto y crear Word y PDF","primary");
+    const error=nodo("div","");error.id="errorRespuesta";error.setAttribute("role","alert");
+    enviar.disabled=true;
+    entrada.oninput=()=>{enviar.disabled=!entrada.value.trim();error.replaceChildren()};
+    enviar.onclick=async()=>{
+      enviar.disabled=true;enviar.textContent="Comprobando la respuesta…";
+      await crear({...d,respuesta:entrada.value});
+      enviar.disabled=false;enviar.textContent="Comprobar el texto y crear Word y PDF";
+    };
+    panel("Tu apunte con "+nombre,
+      nodo("h3","1. Copia el mensaje que hemos preparado"),
+      nodo("p","Incluye el tema «"+d.titulo+"», tus indicaciones y el currículo. Puedes copiarlo tal cual. Evita los datos personales del alumnado."),
+      ver,copiar,estado,
+      nodo("h3","2. Pide a "+nombre+" que escriba el apunte"),
+      nodo("p","Deja abierta esta página. Pulsa el enlace y, si te lo pide, inicia sesión con "+(gemini?"la cuenta de Google de tu centro.":"tu cuenta de Claude.")),
+      abrir,
+      nodo("p","En una conversación nueva, pulsa donde escribirías un mensaje. Pega el texto con Ctrl + V (⌘ + V en Mac) y pulsa la flecha de enviar. En el móvil, mantén pulsado el recuadro y elige «Pegar»."),
+      nodo("h3","3. Trae la respuesta a Aula Clara"),
+      nodo("p","Espera a que "+nombre+" termine. Pulsa «Copiar» junto a su respuesta completa. Vuelve a esta pestaña y pega el texto en el recuadro igual que antes."),
+      etiqueta,entrada,error,
+      nodo("p",d.revisor==="local"?"Obtendrás un borrador para revisar antes de compartirlo.":"También enviaremos el apunte a "+etiquetasIA[d.revisor]+" para revisarlo."),enviar);
+    $("modal").scrollTop=0;
   }catch(e){aviso(e)}
 }
 function encargo(){
@@ -156,7 +240,15 @@ async function crear(datos){
     const t=await api("crear",datos);
     if($("modal").open)$("modal").close();
     $("seguro").checked=true;proveedores();abrir(t.id);
-  }catch(e){if($("modal").open)$("contenido").append(nodo("p",e.message,"warn"));else aviso(e)}
+  }catch(e){
+    if($("modal").open && $("errorRespuesta")){
+      const detalle=nodo("details","");
+      detalle.append(nodo("summary","Ver el motivo"),nodo("p",e.message));
+      $("errorRespuesta").replaceChildren(nodo("p","No hemos podido preparar el apunte. Comprueba que has pegado toda la respuesta, desde la primera hasta la última línea. Si sigue fallando, pide a la IA que repita la respuesta completa con el formato solicitado.","warn"),detalle);
+      $("errorRespuesta").scrollIntoView({block:"center"});
+    }else if($("modal").open)$("contenido").append(nodo("p",e.message,"warn"));
+    else aviso(e);
+  }
   finally{refrescar()}
 }
 function enlace(t,archivo,texto){
@@ -234,7 +326,7 @@ function configurar(d){
   document.querySelector('input[value="'+(d.tema?"catalogo":"nuevo")+'"]').checked=true;
   $("titulo").value=d.tema?"":d.titulo;
   $("centro").value=d.centro;$("sesiones").value=d.sesiones;
-  $("seguro").checked=true;proveedores();
+  manual=asistido(d.proveedor);$("seguro").checked=true;proveedores(true);
   $("proveedor").value=d.proveedor;$("revisor").value=d.revisor||"local";proveedores();
   const [enfoque,...resto]=d.contexto.split(". ");
   $("apoyo").value=enfoque||"Equilibrado";$("contexto").value=resto.join(". ");
@@ -281,14 +373,23 @@ async function iniciar(){
   grupos();temas("06-celula");opciones("centro",Object.entries(catalogo.centros));
   $("materia").onchange=()=>{grupos();temas();refrescar()};
   $("grupo").onchange=()=>{temas();refrescar()};
-  $("formulario").oninput=e=>{if(e.target.id==="seguro")proveedores();if(!["materia","grupo"].includes(e.target.id))refrescar()};
-  $("formulario").onsubmit=e=>{e.preventDefault();const d=encargo();if(asistido(d.proveedor))asistir(d);else crear(d)};
+  $("cambiarModo").onclick=()=>{manual=!manual;proveedores(true);refrescar()};
+  $("formulario").oninput=e=>{
+    if(e.target.name==="modo"){manual=false;proveedores(true)}
+    if(e.target.id==="seguro")proveedores();
+    if(e.target.id==="proveedor"&&!manual){
+      $("revisor").value=$("proveedor").value||"local";
+      if(suscripciones.includes($("proveedor").value))recordar($("proveedor").value);
+    }
+    if(!["materia","grupo"].includes(e.target.id))refrescar();
+  };
+  $("formulario").onsubmit=e=>{e.preventDefault();const d=encargo();if(!d.proveedor)return misCuentas();if(asistido(d.proveedor))asistir(d);else crear(d)};
   $("crear").onclick=()=>mostrar("inicio");
   $("historial").onclick=$("volver").onclick=()=>{mostrar("anteriores");consultar()};
   $("cerrar").onclick=()=>$("modal").close();
   $("ayuda").onclick=()=>panel("Cómo preparar un apunte",
     nodo("p","Elige un tema del catálogo para trabajar sobre una copia. Para redactar uno nuevo indica el título, las sesiones y el apoyo que necesita tu grupo."),
-    nodo("p","Con la revisión local puedes descargar borradores sin conexión. Para la revisión completa elige un modelo con visión en Mis cuentas."),
+    nodo("p","La comprobación básica permite descargar un borrador. Para que la IA revise también el contenido y las páginas, entra en Mis cuentas y conecta ChatGPT o utiliza un servicio que haya preparado el centro."),
     nodo("p","En Mis apuntes puedes retomar una revisión, consultar sus evidencias y corregir el texto. Las revisiones automáticas pueden equivocarse. Comprueba las soluciones y la presentación antes de compartir."));
   etapas(0);refrescar();
 }

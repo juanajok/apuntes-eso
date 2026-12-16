@@ -49,11 +49,28 @@ configurarlo desde el historial.
 
 ### Mis cuentas y protección de costes
 
-- **Gemini Educación o Claude web**. Elige «Nuevo con IA», completa el formulario
-  y pulsa «Ver instrucciones». Copia el encargo en un chat nuevo con la cuenta
-  autorizada por el centro. Copia el bloque completo de la respuesta en Aula
-  Clara. Si la ficha falla, pide al asistente que la corrija y vuelve a pegarla.
-  Los jueces automáticos requieren un proveedor adicional.
+1. Abre **Mis cuentas**. Si ya tienes una sesión de Claude Code o Codex en
+   este ordenador, pulsa **Usar Claude Code** o **Usar Codex**. El navegador
+   recordará tu elección. Para cambiar de cuenta o cerrar sesión utiliza el
+   programa oficial.
+2. En **Nuevo con IA**, indica el tema y el curso. Comprueba qué cuenta
+   aparece para redactar y revisar. Puedes elegir una distinta para cada tarea.
+3. Pulsa **Redactar y revisar**. Aula Clara solicita el texto, realiza las
+   siete revisiones, pide correcciones si hacen falta y prepara los archivos.
+   Cuando termine, abre los documentos y revisa el resultado antes de aprobar.
+
+**Configuración de cada opción**
+
+- **Claude Code y Codex**. El equipo debe tener instalado el programa oficial
+  y el docente debe haber iniciado sesión en él con su plan. Aula Clara
+  comprueba el estado antes de cada consulta. No guarda las credenciales de
+  esos programas. Si detecta una clave de API o no puede confirmar la sesión,
+  detiene el trabajo. En equipos compartidos utiliza un usuario del sistema
+  distinto por docente.
+- **Gemini Educación o Claude web**. El acceso al chat se ofrece por separado.
+  En «Nuevo con IA», elige «Prefiero usar Gemini o Claude manualmente».
+  Sigue los tres pasos para enviar el mensaje y traer la respuesta. Esta
+  opción requiere intervención del docente en cada redacción.
 - **ChatGPT**. Pulsa «Mis cuentas» y «Continuar con ChatGPT». Autoriza el uso
   del plan, vuelve a la pestaña original y elige ChatGPT para redactar o revisar.
   Se usa el primer modelo visible del plan. La disponibilidad depende de los
@@ -103,7 +120,8 @@ una versión como aprobada.
 ## Asistente portátil · Solo para preparar mensajes
 
 Abre [Crear apuntes.html](Crear%20apuntes.html) en un navegador moderno.
-Puedes llevarte solo ese archivo. Elige asignatura, curso y tema, ajusta las
+Para crear Word y PDF con la aplicación local, pulsa «Abrir Aula Clara».
+Para preparar solo el mensaje, puedes llevarte el archivo HTML por separado. Elige asignatura, curso y tema, ajusta las
 sesiones y pulsa **Copiar mensaje**. Pégalo en el chat de IA que prefieras.
 El formulario funciona sin internet y los enlaces a los chats necesitan conexión.
 Revisa la respuesta antes de pasarla a Word. En Más opciones puedes solicitar

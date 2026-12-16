@@ -36,6 +36,11 @@ def consultar(args, prompt, imagenes=()):
     if args.proveedor not in ("codex", "claude"):
         import cuentas
         return cuentas.consultar(args, prompt, imagenes)
+    aula = hasattr(args, "sin_coste")
+    if aula:
+        import cuentas
+        if not cuentas.sesion(args.proveedor):
+            raise RuntimeError("No se pudo confirmar la suscripción. Comprueba la sesión en Mis cuentas.")
     with tempfile.TemporaryDirectory() as carpeta:
         salida = Path(carpeta) / "respuesta.txt"
         if args.proveedor == "claude":
@@ -44,6 +49,11 @@ def consultar(args, prompt, imagenes=()):
         else:
             cmd = ["codex", "exec", "--ephemeral", "--skip-git-repo-check",
                    "--sandbox", "read-only", "--output-last-message", str(salida)]
+        if aula:
+            if args.proveedor == "claude":
+                cmd.extend(["--strict-mcp-config", "--disable-slash-commands"])
+            else:
+                cmd.extend(["--ignore-user-config", "-c", 'forced_login_method="chatgpt"'])
         if imagenes and args.proveedor == "claude":
             cmd.extend(["--input-format", "stream-json"])
             partes = [{"type": "text", "text": prompt}]
