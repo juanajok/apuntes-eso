@@ -82,3 +82,20 @@ class Curriculo(TestCase):
             self.assertTrue(all(f["url"].endswith(".pdf") for f in lista))
             lista, _ = recomendadas.extractos("matematicas/4esoB", "Trigonometría", sitios)
             self.assertEqual([f["titulo"] for f in lista], ["Trigonometría · Marea Verde"])
+
+    def test_fuentes_registradas(self):
+        import recomendadas
+        from urllib.parse import urlsplit
+
+        datos = recomendadas.registro()
+        sitios = set(datos["sitios"])
+        destinos = {urlsplit(p["url"]).netloc for p in datos["paginas"]}
+        self.assertEqual(sitios, destinos)
+        for pagina in datos["paginas"]:
+            for grupo in pagina.get("grupos", []):
+                self.assertIn(grupo, curriculos.grupos())
+
+        with patch.object(aula.cuentas, "pedir", return_value="gráficos estadística "*40) as descarga:
+            recursos, _ = recomendadas.extractos("matematicas/1eso", "Gráficos", ["www.ine.es"])
+            self.assertEqual([r["titulo"] for r in recursos], ["Gráficos estadísticos · INE"])
+            self.assertEqual(urlsplit(descarga.call_args.args[0]).query, "cid=1915")

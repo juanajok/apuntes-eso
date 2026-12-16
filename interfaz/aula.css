@@ -133,3 +133,5 @@ dialog::backdrop{background:#091e4266}
 .fuentesForm .seguro{margin-bottom:10px}
 .fuentesForm .note{margin:8px 0 0}
 #fuentes a{justify-content:flex-start;text-decoration:underline}
+#sitiosAprobados{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:4px 12px}
+#sitiosAprobados .seguro{min-height:36px;margin:0}

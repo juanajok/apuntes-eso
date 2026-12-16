@@ -50,7 +50,13 @@ def extraer(respuesta):
     if tipo != "text/html":
         return ""
     parser = Texto()
-    parser.feed(respuesta.read(500_000).decode("utf-8", errors="replace"))
+    contenido = respuesta.read(500_000)
+    charset = respuesta.headers.get_content_charset() or "utf-8"
+    try:
+        texto = contenido.decode(charset)
+    except (UnicodeDecodeError, LookupError):
+        texto = contenido.decode("windows-1252", errors="replace")
+    parser.feed(texto)
     return " ".join(parser.lineas)
 
 
@@ -77,7 +83,7 @@ def extractos(grupo, titulo, sitios):
     for pagina in datos["paginas"]:
         url = urlsplit(pagina["url"])
         if (url.scheme != "https" or url.netloc not in elegidos
-                or url.query or url.fragment):
+                or url.fragment):
             continue
         cursos = pagina.get("grupos")
         if cursos is not None:

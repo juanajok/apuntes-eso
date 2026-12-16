@@ -30,9 +30,12 @@ ni redirecciones. Si no marcas sitios o no hay páginas disponibles para
 esa materia, conserva el currículo como referencia y lo indica en el informe.
 Sin muestras para la revisión de originalidad, puedes descargar un borrador.
 
-El informe incluye las páginas utilizadas. El registro incluye Cedec / INTEF, EducaMadrid, Marea Verde,
-FisiQuímicamente y Red Descartes. Para ampliar la cobertura, añade al registro páginas que
-hayas revisado y clasifícalas por etapa y materia. Los motores con herramientas
+El informe incluye las páginas utilizadas. El selector ofrece Cedec / INTEF,
+EducaMadrid, Marea Verde, FisiQuímicamente, Red Descartes, el IGN, el INE, el
+Instituto Cervantes, el Banco de España, NASA Ciencia y el Museo Reina Sofía.
+Cada sitio aporta páginas concretas de apoyo. Para ampliar la cobertura,
+añade al registro páginas que hayas revisado y clasifícalas por etapa y materia.
+Los motores con herramientas
 de navegación propias o los chats abiertos en otra pestaña quedan fuera de
 este modo.
 

@@ -4,7 +4,13 @@
     "www.educa2.madrid.org": "EducaMadrid",
     "www.apuntesmareaverde.org.es": "Marea Verde",
     "www.fisiquimicamente.com": "FisiQuímicamente",
-    "proyectodescartes.org": "Red Descartes · ED@D"
+    "proyectodescartes.org": "Red Descartes · ED@D",
+    "educativo.ign.es": "Instituto Geográfico Nacional",
+    "www.ine.es": "Instituto Nacional de Estadística",
+    "cvc.cervantes.es": "Instituto Cervantes",
+    "ciencia.nasa.gov": "NASA Ciencia",
+    "museoreinasofia.es": "Museo Reina Sofía",
+    "clientebancario.bde.es": "Banco de España"
   },
   "paginas": [
     {
@@ -150,6 +156,168 @@
         "matematicas/1eso"
       ],
       "temas": "divisibilidad múltiplos divisores primos"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/02_Primaria/5/P_5_004_2025_0302/ecosistemas.html",
+      "titulo": "Ecosistemas · INTEF",
+      "grupos": [
+        "ciencias-de-la-naturaleza/5primaria"
+      ],
+      "temas": "ecosistemas cadenas redes tróficas equilibrio ecológico"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/02_Primaria/4/P_4_004_2025_0278/reinos_de_la_naturaleza_y_ecosistemas.html",
+      "titulo": "Reinos de la naturaleza · INTEF",
+      "grupos": [
+        "ciencias-de-la-naturaleza/4primaria"
+      ],
+      "temas": "reinos ecosistemas seres vivos biodiversidad"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/02_Primaria/6/P_6_004_2025_0324/as_funciona_nuestro_cuerpo.html",
+      "titulo": "Así funciona nuestro cuerpo · INTEF",
+      "grupos": [
+        "ciencias-de-la-naturaleza/6primaria"
+      ],
+      "temas": "cuerpo humano nutrición sistemas aparatos"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/02_Primaria/4/P_4_004_2025_0275/metodologa.html",
+      "titulo": "Programamos con Scratch · INTEF",
+      "grupos": [
+        "tecnologia-y-robotica/4primaria"
+      ],
+      "temas": "scratch programación bloques algoritmos pensamiento computacional"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/geogebra/Primaria/P53089/propuestas_de_uso.html",
+      "titulo": "Operaciones con fracciones · INTEF",
+      "grupos": [
+        "matematicas/5primaria",
+        "matematicas/6primaria"
+      ],
+      "temas": "fracciones operaciones suma resta denominador"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/04_Bachillerato/1/B_1_037_2025_0989/concrecin_curricular.html",
+      "titulo": "Empresa y emprendimiento · INTEF",
+      "grupos": [
+        "economia-emprendimiento-y-actividad-empresarial/1bach"
+      ],
+      "temas": "empresa emprendimiento negocio proyecto empresarial"
+    },
+    {
+      "url": "https://www.educa2.madrid.org/web/departamento-de-filosofia-del-ies-jaime-ferran/historia-de-la-filosofia-2-bachillerato-",
+      "titulo": "Historia de la Filosofía · IES Jaime Ferrán",
+      "grupos": [
+        "historia-de-la-filosofia/2bach"
+      ],
+      "temas": "filosofía historia platón aristóteles descartes kant"
+    },
+    {
+      "url": "https://educativo.ign.es/atlas-didactico/relieve-eso/caractersticas_del_relieve_espaol.html",
+      "titulo": "El relieve · Atlas Didáctico del IGN",
+      "grupos": [
+        "geografia-e-historia/1eso",
+        "geografia-e-historia/3eso"
+      ],
+      "temas": "relieve costas península cordilleras geología meseta"
+    },
+    {
+      "url": "https://educativo.ign.es/atlas-didactico/catalogo-mapas/index.html",
+      "titulo": "Mapas del Atlas Didáctico del IGN",
+      "grupos": [
+        "ciencias-sociales/4primaria",
+        "ciencias-sociales/5primaria",
+        "geografia-e-historia/1eso",
+        "geografia/2bach"
+      ],
+      "temas": "cartografía mapas orientación escala relieve"
+    },
+    {
+      "url": "https://cvc.cervantes.es/literatura/clasicos/quijote/edicion/parte1/cap01/default.htm",
+      "titulo": "Don Quijote, capítulo primero · Instituto Cervantes",
+      "grupos": [
+        "lengua-castellana-y-literatura/3eso",
+        "lengua-castellana-y-literatura-i/1bach"
+      ],
+      "temas": "quijote cervantes novela narrador renacimiento barroco"
+    },
+    {
+      "url": "https://ciencia.nasa.gov/sistema-solar/",
+      "titulo": "El sistema solar · NASA Ciencia",
+      "grupos": [
+        "ciencias-sociales/4primaria",
+        "ciencias-de-la-naturaleza/5primaria",
+        "biologia-geologia/1eso"
+      ],
+      "temas": "sistema solar planetas sol satélites órbitas"
+    },
+    {
+      "url": "https://www.ine.es/dyngs/explica/es/index.htm?cid=1915",
+      "titulo": "Gráficos estadísticos · INE",
+      "grupos": [
+        "matematicas/1eso",
+        "matematicas/2eso",
+        "matematicas/3eso",
+        "matematicas-aplicadas-a-las-ciencias-sociales-i/1bach"
+      ],
+      "temas": "gráficos estadística datos barras sectores histogramas"
+    },
+    {
+      "url": "https://www.ine.es/aplicaciones/piramides/piramides.htm",
+      "titulo": "Pirámide de población en España · INE",
+      "grupos": [
+        "geografia-e-historia/2eso",
+        "geografia-e-historia/3eso",
+        "geografia/2bach"
+      ],
+      "temas": "pirámide población demografía edades envejecimiento"
+    },
+    {
+      "url": "https://clientebancario.bde.es/pcb/es/blog/que-es-la-inflacion--como-nos-afecta-.html",
+      "titulo": "Inflación y sus efectos · Banco de España",
+      "grupos": [
+        "economia-y-emprendimiento/4eso",
+        "economia/1bach"
+      ],
+      "temas": "inflación precios poder adquisitivo ipc"
+    },
+    {
+      "url": "https://museoreinasofia.es/colecciones/obra/guernica/",
+      "titulo": "Guernica · Museo Reina Sofía",
+      "grupos": [
+        "historia-del-arte/2bach",
+        "historia-de-espana/2bach",
+        "geografia-e-historia/4eso"
+      ],
+      "temas": "guernica picasso cubismo pintura guerra civil"
+    },
+    {
+      "url": "https://educativo.ign.es/atlas-didactico/relieve-bach/las_unidades_interiores_de_la_meseta.html",
+      "titulo": "Unidades interiores de la Meseta · IGN",
+      "grupos": [
+        "geografia/2bach"
+      ],
+      "temas": "relieve meseta cordilleras sistema central península"
+    },
+    {
+      "url": "https://www.educa2.madrid.org/web/materiales-y-recursos-para-alumnado-con-discapacidad-auditiva/literatura",
+      "titulo": "Literatura accesible · EducaMadrid",
+      "grupos": [
+        "lengua-castellana-y-literatura/2eso",
+        "lengua-castellana-y-literatura/3eso",
+        "lengua-castellana-y-literatura/4eso"
+      ],
+      "temas": "literatura textos lengua signos lectura accesibilidad"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/04_Bachillerato/1/B_1_052_2025_0953/la_lgica_de_las_reacciones_qumicas.html",
+      "titulo": "La lógica de las reacciones químicas · INTEF",
+      "grupos": [
+        "fisica-y-quimica/1bach"
+      ],
+      "temas": "reacciones químicas estequiometría ajuste ecuaciones"
     }
   ]
 }
