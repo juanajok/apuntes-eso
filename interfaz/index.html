@@ -63,6 +63,14 @@
 <label id="revisionIA">¿Cómo quieres revisar el apunte?<select id="revisor" aria-describedby="explica"></select></label>
 <p id="explica" class="note"></p>
 <label id="campoVisual">¿Quién comprobará las páginas de Word y PDF?<select id="visual"></select></label>
+<details id="reparto" hidden>
+<summary>Repartir la revisión entre varias cuentas</summary>
+<p>Elige quién comprobará cada aspecto. Puedes dejar las opciones tal como están.</p>
+<div id="dimensiones"></div>
+<label>¿Quieres una segunda opinión sobre todo el texto?<select id="segundo"></select></label>
+<p class="note">Una segunda lectura añade hasta seis consultas por ronda. Si hay discrepancias, puedes pedir otra opinión. Un error grave siempre bloquea la aprobación.</p>
+<label id="elegirArbitro" hidden>¿Quién resolverá los desacuerdos?<select id="arbitro"></select></label>
+</details><p id="destinos" class="note" hidden></p>
 <label class="seguro"><input type="checkbox" id="seguro" checked> Bloquear los servicios de pago</label>
 <p class="note" id="limite">Tu cuenta personal mantiene sus propios límites de uso.</p>
 <fieldset class="fuentesForm">
@@ -91,15 +99,16 @@
 <h1 id="tituloTrabajo"></h1><p class="intro" id="detalle"></p>
 <div class="grid">
 <section class="card"><div class="line"><h2 id="estado" role="status"></h2><span class="spinner" id="spinner"></span></div>
-<div id="avisos"></div><div id="resultados"></div>
+<div id="avisos"></div><div id="calidadTrabajo"></div><div id="resultados"></div>
 <div id="fuentes"></div></section>
 <aside class="card acciones">
 <h2>Documentos</h2><p id="avisoDoc"></p><div id="enlaces"></div>
 <button id="editar"><svg><use href="#pen"/></svg>Revisar y editar texto</button>
+<button id="auditar" hidden>Registrar revisión docente</button>
 <button id="aprobar" class="primary">Aprobar esta versión</button>
 <button id="reintentar">Volver a configurar</button></aside>
 </div></div>
-<div id="anteriores" hidden><h1>Mis apuntes</h1><p class="intro">Cada revisión se guarda como una versión en este equipo.</p><div id="lista" class="card"></div></div>
+<div id="anteriores" hidden><h1>Mis apuntes</h1><p class="intro">Cada revisión se guarda como una versión en este equipo.</p><section class="card" id="medicion"></section><div id="lista" class="card"></div></div>
 <footer>Comunidad de Madrid <span>Guardado en este equipo</span></footer>
 </main>
 <dialog id="modal"><div class="line"><h2 id="cabecera"></h2><button id="cerrar" aria-label="Cerrar">×</button></div><div id="contenido"></div></dialog>

@@ -10,7 +10,7 @@ import re
 import secrets
 import shutil
 import subprocess
-from threading import Lock
+from threading import RLock
 from types import SimpleNamespace
 import webbrowser
 
@@ -23,6 +23,8 @@ import motores
 import recomendadas
 import cuentas
 import curriculos
+import calidad
+import controles
 import jueces
 import solapamiento
 from apunte import GRUPOS, preparar, renderizar
@@ -36,7 +38,7 @@ CENTROS = {"neutro": "Sin membrete", "sangabriel": "Colegio San Gabriel",
            "ieslafortuna": "IES La Fortuna"}
 TAREAS = {}
 COLA = ThreadPoolExecutor(max_workers=1)
-LOCK = Lock()
+LOCK = RLock()
 ACTIVOS = ("cola", "trabajando")
 
 
@@ -110,6 +112,21 @@ def configurar(datos, *, edicion=False):
     if d["sin_coste"] and ((not edicion and proveedor in cuentas.PAGO)
                            or r in cuentas.PAGO or d["visual"] in cuentas.PAGO):
         raise ValueError("Las API de pago están bloqueadas para este trabajo.")
+    panel = datos.get("panel", {})
+    segundo, arbitro = datos.get("segundo",""), datos.get("arbitro","")
+    if not isinstance(panel,dict) or not set(panel) <= set(jueces.UMBRALES)-{"Presentación"}:
+        raise ValueError("Revisa el reparto de las revisiones.")
+    adicionales = [*panel.values(), segundo, arbitro]
+    if (any(p not in ("",)+cuentas.AUTO for p in adicionales) or "" in panel.values()
+            or (r=="local" and any(adicionales))
+            or (arbitro and (not segundo or arbitro in [segundo,r,*panel.values()]))
+            or (segundo and segundo in [r,*panel.values()])):
+        raise ValueError("Usa cuentas distintas para la segunda lectura y el desempate.")
+    if d["sin_coste"] and any(p in cuentas.PAGO for p in adicionales):
+        raise ValueError("Las API de pago están bloqueadas para este trabajo.")
+    if d["solo_recomendadas"] and any(p and p not in recomendadas.MOTORES for p in adicionales):
+        raise ValueError("Elige revisores compatibles con las fuentes recomendadas.")
+    d.update(panel=panel,segundo=segundo,arbitro=arbitro)
     return d
 
 
@@ -143,7 +160,7 @@ def actualizar(t, **cambios):
 
 def iniciar(datos):
     t = dict(id=secrets.token_hex(16), datos=datos, fecha=datetime.now().isoformat(timespec="seconds"),
-             estado="cola", paso="En espera", jueces=[], avisos=[], vuelta=0, historial=[], archivos=[])
+             version=calidad.version(), consumo=[], estado="cola", paso="En espera", jueces=[], avisos=[], vuelta=0, historial=[], archivos=[])
     guardar(t)
     return t
 
@@ -151,6 +168,17 @@ def iniciar(datos):
 def huella(t):
     return {f: hashlib.sha256((directorio(t) / f).read_bytes()).hexdigest()
             for f in ("tema.qmd", "tema.docx", "tema.pdf")}
+
+
+def auditar(t,datos):
+    with LOCK:
+        ficha = calidad.auditar(t,datos)
+        if huella(t) != t["huella"]:
+            raise ValueError("Los documentos han cambiado. Revisa otra versión.")
+        cambios = dict(auditoria=ficha)
+        if ficha["resultado"]=="grave":
+            cambios.update(estado="corregir",paso="Corrección docente necesaria")
+        actualizar(t,**cambios)
 
 
 def aprobar(t):
@@ -168,12 +196,23 @@ def revisar(t, args, texto, curriculo, ruta, referencias=None):
     for aviso in informe.avisos:
         if "preguntas de autoevaluación" in aviso:
             informe.error(aviso)
-    actualizar(t, avisos=informe.avisos, fuentes=len(solapamiento.corpus()),
-               comprobado=informe.ok)
     if informe.errores:
+        actualizar(t,avisos=informe.avisos,comprobado=False)
         return informe.errores
-    if args.proveedor == "local":
-        return []
+    total = len(solapamiento.corpus())
+    fragmentos = []
+    if referencias is not None:
+        fragmentos = [f'{f["titulo"]} — {f["fragmento"]}' for f in referencias]
+    elif args.proveedor != "local":
+        _, fragmentos = jueces.muestras(texto)
+    control = controles.analizar(texto, [f.partition(" — ")[2] for f in fragmentos])
+    avisos = informe.avisos+control["avisos"]
+    if any(v>=.8 for v in control["similitud"]):
+        avisos.append("Hay vocabulario muy parecido en una muestra. Revisa si corresponde citarla.")
+    actualizar(t, avisos=avisos, fuentes=total, controles=control, comprobado=not control["errores"],
+               muestras=[f.split(" — ")[0] for f in fragmentos])
+    if control["errores"] or args.proveedor=="local":
+        return control["errores"]
     errores = []
     for nombre in jueces.UMBRALES:
         if nombre == "Presentación":
@@ -182,27 +221,23 @@ def revisar(t, args, texto, curriculo, ruta, referencias=None):
         contexto = ""
         if nombre == "Currículo":
             contexto = curriculo
-        if nombre == "Pedagogía":
+        if nombre in ("Pedagogía","Accesibilidad"):
             contexto = args.contexto
+        if nombre in ("Currículo","Pedagogía","Accesibilidad"):
+            contexto += f"\nTema solicitado: {args.titulo}. Grupo: {args.grupo}. Sesiones: {args.sesiones}."
         if referencias is not None:
             contexto = recomendadas.SIN_BUSQUEDA + "\n" + contexto
             if nombre == "Rigor":
                 contexto += "\n" + curriculo + "\n" + json.dumps([f for f in referencias if not f.get("solo_contraste")], ensure_ascii=False)
         if nombre == "Originalidad":
-            if referencias is None:
-                total, fragmentos = jueces.muestras(texto)
-            else:
-                total = len(referencias)
-                fragmentos = [f'{f["titulo"]} — {f["fragmento"]}' for f in referencias]
-            actualizar(t, fuentes=total, muestras=[f.split(" — ")[0] for f in fragmentos])
             if not fragmentos:
                 actualizar(t, avisos=t["avisos"]+["Sin muestras afines para revisar la originalidad."])
                 continue
-            contexto = "\n".join(fragmentos)
-        juicio = jueces.evaluar(args, nombre, texto, contexto)
+            contexto += "\n" + "\n".join(fragmentos)
+        juicio = jueces.cruzar(args, nombre, texto, contexto)
         actualizar(t, jueces=t["jueces"]+[juicio])
         if not juicio["ok"]:
-            errores.append(json.dumps(juicio, ensure_ascii=False))
+            errores.append(json.dumps({k:v for k,v in juicio.items() if k!="lecturas"}, ensure_ascii=False))
     return errores
 
 
@@ -234,7 +269,7 @@ def importar(datos, respuesta):
 
 
 def procesar(t, edicion=None, manual=None):
-    args = SimpleNamespace(**t["datos"], modelo=None)
+    args = SimpleNamespace(**t["datos"], modelo=None, consumo=t["consumo"])
     revision = SimpleNamespace(**vars(args))
     revision.proveedor = args.revisor
     carpeta = directorio(t)
@@ -272,18 +307,18 @@ def procesar(t, edicion=None, manual=None):
     # El corpus se comparte dentro de la tarea, nunca entre revisiones de distintos trabajos.
     solapamiento._CACHE.clear()
     for vuelta in range(4 if nuevo else 1):
-        actualizar(t, vuelta=vuelta, jueces=[], archivos=[], avisos=[], muestras=[], comprobado=False)
+        args.vuelta = revision.vuelta = vuelta
+        actualizar(t, controles={}, vuelta=vuelta, jueces=[], archivos=[], avisos=[], muestras=[], comprobado=False)
         if nuevo:
             actualizar(t, paso="Corrigiendo el borrador" if vuelta else "Redactando el tema")
-            respuesta = manual if manual is not None else consultar(args, prompt)
+            respuesta = manual if manual is not None else calidad.llamar(consultar,args,"Redacción",prompt)
         errores = []
         try:
             if nuevo:
                 texto = componer(respuesta, ficha, oficiales, fuente)
             fm, cuerpo = parte_front_matter(texto)
             meta = yaml.safe_load(fm)
-            if not isinstance(meta, dict) or not meta.get("criterios_evaluacion") or any(
-                    str(c["codigo"]) not in permitidos for c in meta["criterios_evaluacion"]):
+            if not isinstance(meta, dict) or not controles.criterios_validos(meta.get("criterios_evaluacion"),permitidos):
                 raise ValueError("Hay criterios que no pertenecen a este curso.")
             ruta.write_text(texto, encoding="utf-8")
             actualizar(t, archivos=["tema.qmd"])
@@ -294,6 +329,11 @@ def procesar(t, edicion=None, manual=None):
                 actualizar(t, paso="Componiendo Word y PDF")
                 renderizar(ruta, args.centro, "ambos", carpeta)
                 cantidad = jueces.comprueba_archivos(ruta)
+                with ruta.with_suffix(".pdf").open("rb") as pdf:
+                    es_pdf = pdf.read(5) == b"%PDF-"
+                if es_pdf:
+                    margenes = controles.geometria(ruta.with_suffix(".pdf"))
+                    actualizar(t,avisos=t["avisos"]+margenes,controles=dict(t["controles"],paginas=cantidad,margenes=margenes))
                 actualizar(t, paginas=cantidad, archivos=["tema.qmd", "tema.docx", "tema.pdf"])
                 if args.visual != "local":
                     actualizar(t, paso="Inspeccionando las páginas de Word y PDF")
@@ -302,7 +342,7 @@ def procesar(t, edicion=None, manual=None):
                     visual = jueces.visual(paginas, ruta)
                     actualizar(t, jueces=t["jueces"]+[visual])
                     if not visual["ok"]:
-                        errores.append(json.dumps(visual, ensure_ascii=False))
+                        errores.append(json.dumps({k:v for k,v in visual.items() if k!="lecturas"}, ensure_ascii=False))
         except (ValueError, yaml.YAMLError) as exc:
             errores = [str(exc)]
         if not errores:
@@ -310,7 +350,7 @@ def procesar(t, edicion=None, manual=None):
             actualizar(t, estado="revision" if completo else "borrador", huella=huella(t),
                        paso="Pendiente de tu aprobación" if completo else "Borrador disponible")
             return
-        registro = dict(vuelta=vuelta, errores=errores, jueces=t["jueces"])
+        registro = dict(vuelta=vuelta, errores=errores, jueces=t["jueces"], controles=t["controles"])
         actualizar(t, historial=t["historial"]+[registro])
         if not nuevo or manual is not None or vuelta == 3:
             actualizar(t, estado="bloqueado", paso="Necesita correcciones", errores=errores)
@@ -327,6 +367,8 @@ def ejecutar(t, edicion=None, manual=None):
         if isinstance(exc, subprocess.CalledProcessError):
             mensaje = f"No se pudo completar la operación con {exc.cmd[0]}. Comprueba su instalación."
         actualizar(t, estado="error", paso="Proceso interrumpido", errores=[mensaje[:800]])
+    finally:
+        actualizar(t,gasto=calidad.gasto(t))
 
 
 class Servicio(BaseHTTPRequestHandler):
@@ -378,6 +420,11 @@ class Servicio(BaseHTTPRequestHandler):
             return self.responder(archivo.read_bytes(), tipo=mimetypes.guess_type(archivo)[0])
         if self.path == "/catalogo":
             return self.responder(self.server.catalogo)
+        if self.path == "/calidad":
+            with LOCK:
+                estadisticas = calidad.panel(list(TAREAS.values()))
+            estadisticas["ensayo"] = calidad.ultimo_ensayo(SALIDA.parent/"calibracion.json")
+            return self.responder(estadisticas)
         if self.path == "/tareas":
             with LOCK:
                 resumen = [{k: v for k, v in t.items() if k != "historial"} for t in TAREAS.values()]
@@ -433,8 +480,12 @@ class Servicio(BaseHTTPRequestHandler):
                     raise ValueError("Sesión local eliminada. Revisa la revocación en ChatGPT.") from None
                 return self.responder(cuentas.estado())
             with LOCK:
-                if self.path == "/aprobar":
+                if self.path in ("/aprobar","/auditar"):
                     t = TAREAS[d["id"]]
+                    if self.path == "/auditar":
+                        auditar(t,d)
+                    else:
+                        aprobar(t)
                 elif self.path == "/crear":
                     if any(j["estado"] in ACTIVOS for j in TAREAS.values()):
                         raise ValueError("Ya hay un trabajo en curso.")
@@ -459,8 +510,6 @@ class Servicio(BaseHTTPRequestHandler):
                     COLA.submit(ejecutar, t, edicion, manual)
                 else:
                     return self.send_error(404)
-            if self.path == "/aprobar":
-                aprobar(t)
             self.responder({"id": t["id"]})
         except (ValueError, KeyError, TypeError, OSError) as exc:
             self.responder({"error": str(exc)}, 400)

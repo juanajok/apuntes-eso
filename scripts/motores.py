@@ -1,4 +1,5 @@
 """Registro de destinos fijos y configuración de API por usuario de Linux."""
+import calidad
 import json
 import os
 from pathlib import Path
@@ -123,6 +124,7 @@ def consultar(p, clave, modelo, prompt, fotos):
         contenido.extend(dict(type="input_image", image_url="data:image/jpeg;base64,"+f) for f in fotos)
         res = cuentas.pedir(base+"/responses", dict(model=modelo, store=False,
                             input=[dict(role="user",content=contenido)]), cab)
+        calidad.registrar(res)
         if res.get("status") == "completed":
             texto = "".join(c["text"] for item in res["output"] if item.get("type") == "message"
                             for c in item.get("content",[]) if c.get("type") == "output_text")
@@ -135,6 +137,7 @@ def consultar(p, clave, modelo, prompt, fotos):
             contenido.extend(dict(type="image_url",image_url=dict(url="data:image/jpeg;base64,"+f)) for f in fotos)
         res = cuentas.pedir(base+"/chat/completions", dict(model=modelo,
                             messages=[dict(role="user",content=contenido)]), cab)
+        calidad.registrar(res)
         for opcion in res.get("choices", []):
             texto = opcion.get("message",{}).get("content")
             if opcion.get("finish_reason") == "stop" and isinstance(texto,str) and texto.strip():

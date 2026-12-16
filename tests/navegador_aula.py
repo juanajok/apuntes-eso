@@ -82,7 +82,19 @@ def probar(browser, url, motor, tmp):
     expect(page.locator("#revisor")).to_have_value("codex")
     page.select_option("#proveedor","chatgpt")
     page.fill("#titulo","Energía en casa")
+    page.locator("#reparto summary").click()
+    page.select_option("#segundo","claude")
+    page.select_option("#arbitro","codex")
+    expect(page.locator("#destinos")).to_contain_text("Claude")
+    assert page.evaluate("encargo().arbitro") == "codex"
+    page.select_option("#juez1","claude")
+    assert page.evaluate("encargo().panel.Rigor") == "claude"
+    expect(page.locator("#segundo")).to_have_value("")
+    page.set_viewport_size(dict(width=320,height=810))
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.set_viewport_size(dict(width=1440,height=920))
     page.check("#soloRecomendadas")
+    assert page.evaluate("revisoresExtra(encargo()).length") == 0
     expect(page.locator("#sitiosAprobados input:checked")).to_have_count(len(aula.recomendadas.registro()["sitios"]))
     page.uncheck("#sitiosAprobados input[value='www.educa2.madrid.org']")
     page.check("#sitiosAprobados input[value='www.educa2.madrid.org']")
@@ -150,8 +162,7 @@ def probar(browser, url, motor, tmp):
     expect(page.locator(".item")).to_have_count(2)
     page.locator(".item").first.click()
     expect(page.locator("#estado")).to_have_text("Borrador disponible")
-    if motor == "chromium":
-        probar_revision(page)
+    probar_revision(page)
     assert not errores, errores
     print(motor, "OK", flush=True)
 
@@ -182,6 +193,19 @@ def probar_revision(page):
         page.get_by_role("button", name="Confirmar aprobación").click()
         expect(page.locator("#estado")).to_have_text("Aprobado por el docente")
         expect(page.locator("#aprobar")).to_be_hidden()
+        page.locator("#calidadTrabajo summary").click()
+        expect(page.locator("#calidadTrabajo")).to_contain_text("consultas de IA")
+        page.click("#auditar")
+        page.select_option("#resultadoDocente","menor")
+        page.locator("#contenido textarea").fill("Revisar el título de la tabla")
+        page.check("#independiente")
+        page.get_by_role("button",name="Guardar revisión").click()
+        expect(page.locator("#calidadTrabajo")).to_contain_text("Cambios menores")
+        page.click("#historial")
+        expect(page.locator("#medicion")).to_contain_text("1 de 1")
+        page.locator("#medicion > details > summary").click()
+        page.set_viewport_size(dict(width=320,height=810))
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
 
 if __name__ == "__main__":

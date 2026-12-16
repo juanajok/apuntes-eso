@@ -178,10 +178,14 @@ hallazgos de la revisión. Si un servicio falla, el proceso se detiene.
 
 ### Qué significan los resultados
 
-Seis peticiones independientes al proveedor elegido revisan currículo,
+En **Mis apuntes** puedes consultar la calidad observada y las pruebas técnicas.
+La [guía de calidad](CALIDAD.md) explica cómo registrar correcciones docentes,
+repartir la revisión entre varias cuentas, calibrar los jueces y medir el consumo.
+
+Seis revisiones de texto comprueban currículo,
 rigor, pedagogía, originalidad, accesibilidad y evaluación. El séptimo juez
 inspecciona imágenes de las páginas del PDF y de la impresión del Word con
-LibreOffice en lotes de seis. La puntuación visual es la menor de los lotes.
+LibreOffice en lotes de seis. La puntuación visual queda limitada por el peor lote y los defectos acumulados.
 La visualización de Word puede cambiar según las fuentes del equipo.
 
 Los umbrales de la [especificación](specs/004-aula.md) son provisionales.

@@ -17,6 +17,7 @@ from urllib.parse import urlencode
 from urllib.request import build_opener, HTTPRedirectHandler, ProxyHandler, Request
 import uuid
 
+import calidad
 import clientes
 import motores
 
@@ -48,6 +49,7 @@ def stream(res):
         if tipo == "response.output_text.delta":
             partes.append(evento["delta"])
         if tipo == "response.completed" and partes:
+            calidad.registrar(evento.get("response"))
             return "".join(partes)
         if tipo in ("error", "response.failed", "response.incomplete"):
             break
@@ -181,6 +183,7 @@ def chatgpt(prompt, fotos, solo_recomendadas=False):
                 raise ValueError("Tu plan no ofrece modelos disponibles.")
             cuenta["modelo"] = modelo["slug"]
             guardar(cuenta)
+    calidad.registrar({"model":cuenta["modelo"]})
     if solo_recomendadas:
         sin_busqueda(cuenta["modelo"])
     partes = [dict(type="input_text", text=prompt)]
@@ -256,6 +259,7 @@ def consultar(args, prompt, imagenes):
         sin_busqueda(m)
     if not motores.valido(m) or (p in PAGO and not clave):
         raise ValueError("Falta configurar el modelo o la clave del centro.")
+    calidad.registrar({"model":m})
     if p == "ollama":
         if "cloud" in m.lower():
             raise ValueError("Selecciona un modelo local de Ollama.")
@@ -266,12 +270,14 @@ def consultar(args, prompt, imagenes):
             raise ValueError("La revisión de páginas requiere un modelo con visión.")
         msg = dict(role="user", content=prompt, images=fotos)
         res = pedir(LOCAL+"chat", dict(model=m, stream=False, messages=[msg]))
+        calidad.registrar(res)
         if res.get("done") and res.get("done_reason") != "length":
             return res["message"]["content"]
     if p == "gemini":
         partes = [dict(text=prompt)] + [dict(inline_data=dict(mime_type="image/jpeg", data=f)) for f in fotos]
         res = pedir("https://generativelanguage.googleapis.com/v1beta/models/"+m+":generateContent",
                     dict(contents=[dict(parts=partes)]), {"x-goog-api-key": clave})
+        calidad.registrar(res)
         for item in res.get("candidates", []):
             if item.get("finishReason") == "STOP":
                 return "".join(x.get("text", "") for x in item["content"]["parts"] if not x.get("thought"))
@@ -281,6 +287,7 @@ def consultar(args, prompt, imagenes):
         res = pedir("https://api.anthropic.com/v1/messages", dict(model=m, max_tokens=16000,
                     messages=[dict(role="user", content=partes)]),
                     {"x-api-key": clave, "anthropic-version": "2023-06-01"})
+        calidad.registrar(res)
         if res.get("stop_reason") == "end_turn":
             return "".join(x["text"] for x in res["content"] if x["type"] == "text")
     if p in PAGO and p not in ("anthropic","gemini"):

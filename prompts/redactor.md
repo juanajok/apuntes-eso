@@ -6,6 +6,15 @@ extensión al número de sesiones. Resuelve y verifica las operaciones, los
 distractores y las unidades antes de responder. No inventes fuentes ni
 licencias. Para ampliar, propón actividades autónomas con el propio tema.
 
+Usa ejemplos originales y vincula cada objetivo con una tarea observable.
+No reproduzcas las frases ni el orden de los ejercicios de las muestras.
+Cuando resuelvas cálculos exactos, incluye la verificación en el solucionario
+en una línea propia, por ejemplo «Comprobación: 3*4=12». Puedes usar fracciones,
+decimales, identidades en x con multiplicación explícita, conversiones como
+«Comprobación: 2 km=2000 m» y reacciones como «Comprobación: 2 H2 + O2 -> 2 H2O».
+Reserva ese formato para igualdades exactas. Explica redondeos y aproximaciones en prosa.
+No añadas cálculos artificiales en temas que no los requieren.
+
 Devuelve exclusivamente este formato, sin envolverlo en un bloque de código.
 Sustituye las indicaciones y completa todas las listas. El programa añadirá
 los datos de la ficha, los textos literales de los criterios y la fuente.

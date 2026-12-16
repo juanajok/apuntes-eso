@@ -138,3 +138,11 @@ dialog::backdrop{background:#091e4266}
 #sitiosAprobados .tipoSitio legend{padding:0;margin:0 0 4px;color:var(--gris)}
 #sitiosAprobados details a{justify-content:flex-start;text-decoration:underline;margin:8px 0}
 #sitiosAprobados .seguro{min-height:36px;margin:0}
+#reparto,#medicion,#calidadTrabajo details{margin:0 0 16px;overflow-wrap:anywhere}
+#reparto,#calidadTrabajo details{padding:14px;background:#f5f8fc;border-radius:10px}
+#medicion .dato{font-weight:600;color:var(--ink)}
+#medicion small{display:block;color:var(--gris)}
+#reparto summary,#medicion summary,#calidadTrabajo summary{color:#0747a6;cursor:pointer;font-weight:600}
+#medicion details details{padding:12px 0;border-top:1px solid var(--line)}
+#reparto select{max-width:100%}
+#destinos{color:#0747a6}

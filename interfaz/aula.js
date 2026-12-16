@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const nombres={cola:"En espera",trabajando:"En proceso",error:"Interrumpido",bloqueado:"Corregir",
-  revision:"Por aprobar",borrador:"Borrador",aprobado:"Aprobado"};
+  corregir:"Corrección docente",revision:"Por aprobar",borrador:"Borrador",aprobado:"Aprobado"};
 let catalogo, tareas=[], elegido="", reloj, vista="inicio";
 const activo=t=>["trabajando","cola"].includes(t.estado);
 const grupo=()=>catalogo.grupos.find(g=>g.id===$("grupo").value);
@@ -121,7 +121,131 @@ function proveedores(reiniciar=false){
   opciones("revisor",lista(["local",...auto]),revisor);
 
 }
+const dimensiones=()=>Object.keys(catalogo.jueces).filter(n=>n!=="Presentación");
+function reparto(){
+  const r=$("revisor").value;
+  if(!r||r==="local"||$("revisionIA").hidden)return {panel:{},segundo:"",arbitro:""};
+  const panel={};
+  dimensiones().forEach((n,i)=>{if($("juez"+i)?.value)panel[n]=$("juez"+i).value});
+  return {panel,segundo:$("segundo").value,arbitro:$("arbitro").value};
+}
+function revisoresExtra(d){
+  return [...new Set([...Object.values(d.panel||{}),d.segundo,d.arbitro].filter(Boolean))];
+}
+function mostrarReparto(r,falta){
+  const cuentas=Array.from($("revisor").options).filter(o=>o.value!=="local"&&o.value!==r);
+  const zona=$("reparto");
+  zona.hidden=falta||r==="local"||!cuentas.length;
+  const clave=JSON.stringify([r,cuentas.map(o=>o.value),zona.hidden]);
+  if(zona.dataset.clave!==clave){
+    zona.dataset.clave=clave;
+    $("dimensiones").replaceChildren();
+    dimensiones().forEach((n,i)=>{
+      const label=nodo("label",n),select=nodo("select","");
+      select.id="juez"+i;
+      label.append(select);$("dimensiones").append(label);
+      opciones(select.id,[["","Usar "+etiquetasIA[r]],...cuentas.map(o=>[o.value,o.text])],"");
+    });
+    $("segundo").replaceChildren();$("arbitro").replaceChildren();
+  }
+  const otras=cuentas.filter(o=>!Object.values(reparto().panel).includes(o.value));
+  opciones("segundo",[["","Sin segunda lectura"],...otras.map(o=>[o.value,o.text])],$("segundo").value);
+  const arbitros=otras.filter(o=>o.value!==$("segundo").value);
+  $("elegirArbitro").hidden=!$("segundo").value||!arbitros.length;
+  opciones("arbitro",[["","Conservar la revisión más exigente"],...arbitros.map(o=>[o.value,o.text])],
+           $("elegirArbitro").hidden?"":$("arbitro").value);
+  const extra=revisoresExtra(reparto());
+  $("destinos").textContent=extra.length?"También enviaremos material a "+extra.map(p=>etiquetasIA[p]).join(", ")+".":"";
+  $("destinos").hidden=!extra.length;
+}
+function registrarRevision(t){
+  const resultado=nodo("select","");resultado.id="resultadoDocente";
+  resultado.append(new Option("Selecciona una opción",""),new Option("Lo usaría tal cual","bien"),
+    new Option("Solo haría cambios menores","menor"),new Option("Hay que corregir un error importante","grave"));
+  const eleccion=nodo("label","¿Qué cambiarías antes de llevarlo a clase?");eleccion.append(resultado);
+  const nota=nodo("textarea","");nota.maxLength=800;nota.rows=4;
+  const detalle=nodo("label","Indica el apartado y la corrección. Evita datos personales.");detalle.append(nota);
+  const check=nodo("input","");check.type="checkbox";check.id="independiente";
+  const declaracion=nodo("label","","seguro");declaracion.append(check,"He evaluado la versión completa sin participar en su creación y sin consultar los dictámenes.");
+  const guardar=nodo("button","Guardar revisión","primary"),mensaje=nodo("p","","warn");
+  mensaje.setAttribute("role","alert");
+  guardar.onclick=async()=>{
+    if(!resultado.value){mensaje.textContent="Elige una opción.";return}
+    guardar.disabled=true;
+    try{
+      await api("auditar",{id:t.id,resultado:resultado.value,nota:nota.value,independiente:check.checked});
+      $("modal").close();abrir(t.id);
+    }catch(e){mensaje.textContent=e.message;guardar.disabled=false}
+  };
+  panel("Revisión docente",nodo("p","Se guarda una sola vez por versión. Un error importante impide aprobarla. Podrás corregirla creando otra versión."),eleccion,detalle,declaracion,mensaje,guardar);
+}
+function calidadTrabajo(t){
+  const c=t.controles,g=t.gasto,d=t.datos;
+  $("auditar").hidden=!!t.auditoria||!["revision","aprobado"].includes(t.estado);
+  $("auditar").onclick=()=>registrarRevision(t);
+  const zona=$("calidadTrabajo");zona.replaceChildren();
+  if(t.auditoria){
+    const ficha=t.auditoria;
+    zona.append(nodo("p","Revisión docente · "+({bien:"Sin cambios",menor:"Cambios menores",grave:"Necesita corrección"})[ficha.resultado]+" "+ficha.nota,
+      ficha.resultado==="grave"?"warn":"control"));
+  }
+  if(!g||activo(t))return;
+  const info=nodo("details","");
+  info.append(nodo("summary","Comprobaciones y consumo"));
+  if(c?.legibilidad){
+    info.append(nodo("p",c.calculos?"Expresiones revisadas automáticamente: "+c.calculos+".":"No se han identificado cálculos compatibles con la revisión automática."));
+    if(c.omitidas)info.append(nodo("p","Igualdades que requieren revisión manual por su formato: "+c.omitidas+"."));
+    if(c.legibilidad.palabras)info.append(nodo("p","Legibilidad orientativa · Fernández-Huerta "+c.legibilidad.fernandez_huerta+" · Szigriszt "+c.legibilidad.szigriszt+". Una puntuación mayor indica una lectura más sencilla."));
+    if(c.similitud.length)info.append(nodo("p","Mayor similitud de vocabulario con las muestras: "+Math.max(...c.similitud).toLocaleString("es-ES")+" en una escala de 0 a 1. Por sí sola no demuestra copia."));
+  }
+  info.append(nodo("p",g.consultas+" consultas de IA · "+t.vuelta+" rondas de corrección · "+g.hallazgos+" observaciones acumuladas."));
+  if(g.consultas){
+    const euros=n=>n.toLocaleString("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:6});
+    info.append(nodo("p",g.tokens+" unidades de texto (tokens) comunicadas en "+g.medidas+" de "+g.consultas+" consultas. "+
+      (g.euros===null?"Coste desconocido. Faltan tarifas o datos de uso.":"Coste estimado "+euros(g.euros)+(g.por_hallazgo===null?"":" · "+euros(g.por_hallazgo)+" por observación")+".")));
+    if(t.consumo.some(f=>f.rol==="Redacción")&&t.consumo.some(f=>f.rol!=="Redacción"&&f.proveedor===d.proveedor))
+      info.append(nodo("p","La redacción y parte de la revisión comparten proveedor. Pueden cometer errores similares."));
+    info.append(nodo("p","Las notas expresan el cumplimiento de los criterios. La fiabilidad histórica se consulta en Mis apuntes."));
+  }
+  zona.append(info);
+}
+function mostrarCalidad(datos){
+  const zona=$("medicion"),r=datos.total;
+  zona.replaceChildren(nodo("h2","Calidad de los apuntes"));
+  const tasa=x=>x.toLocaleString("es-ES",{maximumFractionDigits:2})+" %";
+  function resumen(x){
+    return x.auditados+" de "+x.candidatos+" con revisión independiente · "+x.graves+" con errores importantes"+
+      (x.auditados?". Límite inferior orientativo al 95 % de confianza: "+tasa(x.inferior)+".":"");
+  }
+  zona.append(nodo("p",r.auditados?tasa(r.aceptacion)+" sin errores importantes en la muestra revisada.":"Aún no hay revisiones independientes para estimar la fiabilidad.","dato"));
+  zona.append(nodo("p",resumen(r)));
+  const detalle=nodo("details","");
+  detalle.append(nodo("summary","Cómo se mide y resultados por curso"),
+    nodo("p","Se cuenta la primera versión de cada trabajo que supera las siete revisiones. Solo las evaluaciones marcadas como independientes determinan el porcentaje. Una muestra pequeña o elegida a mano puede dar una impresión equivocada. El objetivo es alcanzar un 99 % sin errores importantes."),
+    nodo("p","Para aportar una revisión, abre un apunte que haya superado los controles y pulsa «Registrar revisión docente»."));
+  for(const [k,v] of Object.entries(datos.grupos)){
+    if(!v.candidatos)continue;
+    const [id,...config]=k.split(" · "),grupo=catalogo.grupos.find(g=>g.id===id);
+    const fila=nodo("details","");
+    fila.append(nodo("summary",(grupo?grupo.materia+" · "+grupo.curso:id)+(v.auditados?" · "+tasa(v.aceptacion):" · Sin datos")),
+      nodo("p",resumen(v)),nodo("small","Versión y motores · "+config.join(" · ")));
+    detalle.append(fila);
+  }
+  zona.append(detalle);
+  const ensayo=datos.ensayo;
+  if(ensayo){
+    const pruebas=nodo("details","");
+    const [medidos,total]=ensayo.cobertura,m=ensayo.total;
+    pruebas.append(nodo("summary","Pruebas técnicas del sistema"),
+      nodo("p",(ensayo.origen==="sintético"?"Casos de prueba generados":"Casos con etiquetas de especialistas")+" · "+(ensayo.proveedor==="local"?"Comprobaciones en este equipo":etiquetasIA[ensayo.proveedor]||ensayo.proveedor)),
+      nodo("p","Se evaluaron "+medidos+" de "+total+" casos. Se detectaron "+m.tp+" de "+(m.tp+m.fn)+" errores. Se rechazaron "+m.fp+" de "+(m.fp+m.tn)+" ejemplos válidos."),
+      nodo("p","Estas pruebas se mantienen separadas de los resultados de revisión docente."));
+    zona.append(pruebas);
+  }
+}
+
 function refrescar(){
+
   const ia=nuevo(), p=ia?$("proveedor").value:"local", r=$("revisor").value;
   const falta=ia&&!p, sinTema=!ia&&!tema();
   $("sinTemas").hidden=!sinTema;
@@ -149,7 +273,8 @@ function refrescar(){
   $("visual").dataset.revisor=r;
   $("campoVisual").hidden=falta||r==="local";
   const v=$("visual").value;
-  $("plan").hidden=![p,r,v].includes("chatgpt");
+  mostrarReparto(r,falta);
+  $("plan").hidden=![p,r,v,...revisoresExtra(reparto())].includes("chatgpt");
   const nombre=p==="gemini-web"?"Gemini":"Claude";
   $("guiaIA").hidden=!ia;
   $("guiaIA").textContent=falta?
@@ -169,6 +294,7 @@ function refrescar(){
     ia&&!manual&&r!=="local"?"Redacción con "+etiquetasIA[p]+". Revisión de texto con "+etiquetasIA[r]+(v==="local"?". Obtendrás un borrador.":". Páginas con "+etiquetasIA[v]+"."):
     asistido(p)?"Primero te mostraremos el mensaje para "+nombre+". Todavía no se enviará nada.":
     [p,r,v].every(x=>["local","ollama"].includes(x))?"Todo se procesa en este equipo.":"Evita datos personales. Cada consulta cuenta para el límite de tu cuenta.";
+  if(!$("destinos").hidden)$("pie").textContent+=" "+$("destinos").textContent;
   $("empezar").disabled=false;
   $("empezar").querySelector("span").textContent=sinTema?"Crear un apunte nuevo":falta?"Configurar mi cuenta":
     asistido(p)?"Empezar con "+nombre:ia?(r==="local"?"Redactar borrador":"Redactar y revisar"):r==="local"?"Preparar apunte":"Revisar apunte";
@@ -226,7 +352,7 @@ async function asistir(d){
   }catch(e){aviso(e)}
 }
 function encargo(){
-  return {grupo:grupo().id,tema:nuevo()?"":tema().id,titulo:$("titulo").value,
+  return {...reparto(),grupo:grupo().id,tema:nuevo()?"":tema().id,titulo:$("titulo").value,
     centro:$("centro").value,proveedor:nuevo()?$("proveedor").value:"local",revisor:$("revisor").value,visual:$("visual").value,sin_coste:$("seguro").checked,
     sesiones:nuevo()?Number($("sesiones").value):tema().sesiones,
     solo_recomendadas:soloRecomendadas(),sitios_recomendados:sitiosMarcados(),
@@ -266,6 +392,7 @@ function mostrarTarea(t){
   $("avisos").replaceChildren();
   if(t.vuelta)$("avisos").append(nodo("p","Corrección "+t.vuelta+" de 3"));
   for(const msg of [...t.avisos,...(t.errores||[]).filter(s=>!s.startsWith("{"))])$("avisos").append(nodo("p",msg));
+  calidadTrabajo(t);
   $("resultados").replaceChildren();
   if(t.comprobado){
     const estado=nodo("p","✓ Estructura y códigos curriculares comprobados.","control");
@@ -279,12 +406,18 @@ function mostrarTarea(t){
     sum.append(nodo("span",estado,"badge "+(j?j.ok?"ok":"warn":"")));
     fila.append(sum,nodo("p","Mínimo "+min+"/100. "+(j?j.evidencia:r==="local"?"Selecciona una revisión completa para evaluar esta dimensión.":"Sin dictamen disponible.")));
     if(j){
+      if(j.lecturas?.length){
+        fila.append(nodo("p","Revisado por "+[...new Set(j.lecturas.map(x=>etiquetasIA[x.proveedor]||x.proveedor))].join(", ")+"."));
+        if(j.desacuerdo)fila.append(nodo("p",j.lecturas.length===3?"Se pidió una tercera valoración.":"Hubo discrepancias. Se conserva el dictamen más exigente.","warn"));
+        if(j.lecturas.length>1)for(const l of j.lecturas)fila.append(nodo("p",(etiquetasIA[l.proveedor]||l.proveedor)+" · "+l.puntos+"/100 · "+l.evidencia));
+      }
       for(const p of j.problemas)fila.append(nodo("p",p.apartado+" · "+p.gravedad+" · "+p.evidencia+" "+p.correccion));
       if(!j.ok)fila.open=true;
     }
     $("resultados").append(fila);
   }
-  $("fuentes").textContent=t.fuentes? "Comparación literal con "+t.fuentes+" fuentes. "+(t.muestras?.length?"Muestras para el juez de originalidad: "+t.muestras.join(", "):""):"Sin comparación disponible.";
+  $("fuentes").textContent=(t.fuentes?"Comparación literal con "+t.fuentes+" fuentes locales. ":"Sin corpus local. ")+
+    (t.muestras?.length?"Muestras para el juez de originalidad: "+t.muestras.join(", "):"Sin muestras para la revisión semántica.");
   if(d.solo_recomendadas){
     $("fuentes").append(nodo("p","Páginas recomendadas consultadas"));
     if(!t.paginas_consultadas?.length)$("fuentes").append(nodo("span","Solo currículo disponible."));
@@ -310,9 +443,9 @@ function mostrarTarea(t){
       const guardar=nodo("button","Guardar y volver a revisar","primary");
       const permiso=nodo("label","","seguro"), aceptar=nodo("input","");
       aceptar.type="checkbox";permiso.append(aceptar,"Autorizo el coste de esta revisión");
-      permiso.hidden=!pago(r)&&!pago(d.visual);
+      permiso.hidden=![r,d.visual,...revisoresExtra(d)].some(pago);
       guardar.onclick=()=>crear({id:t.id,cuerpo:campo.value,sin_coste:!aceptar.checked});
-      panel("Revisar el contenido",nodo("p","Se creará otra versión con la misma revisión. Conserva los títulos, las imágenes y el formato de los ejercicios."+(["local","ollama"].includes(r)?"":" Se enviará a "+etiquetasIA[r]+" y se consumirá cuota.")+(d.visual&&d.visual!==r&&d.visual!=="local"?" Las páginas se enviarán a "+etiquetasIA[d.visual]+".":"")),campo,permiso,guardar);
+      panel("Revisar el contenido",nodo("p","Se creará otra versión con la misma revisión. Conserva los títulos, las imágenes y el formato de los ejercicios."+(revisoresExtra(d).length?" También se enviará a "+revisoresExtra(d).map(p=>etiquetasIA[p]).join(", ")+".":"")+(["local","ollama"].includes(r)?"":" Se enviará a "+etiquetasIA[r]+" y se consumirá cuota.")+(d.visual&&d.visual!==r&&d.visual!=="local"?" Las páginas se enviarán a "+etiquetasIA[d.visual]+".":"")),campo,permiso,guardar);
     }catch(e){aviso(e)}
   };
   $("aprobar").onclick=()=>{
@@ -343,6 +476,14 @@ function configurar(d){
   const [enfoque,...resto]=d.contexto.split(". ");
   $("apoyo").value=enfoque||"Equilibrado";$("contexto").value=resto.join(". ");
   mostrar("inicio");refrescar();
+  dimensiones().forEach((n,i)=>{
+    const sel=$("juez"+i),p=d.panel?.[n];
+    if(sel&&p&&Array.from(sel.options).some(o=>o.value===p))sel.value=p;
+  });
+  refrescar();
+  for(const id of ["segundo","arbitro"]){
+    if(d[id]&&Array.from($(id).options).some(o=>o.value===d[id])){$(id).value=d[id];refrescar()}
+  }
   if(d.visual&&Array.from($("visual").options).some(o=>o.value===d.visual)){
     $("visual").value=d.visual;refrescar();
   }
@@ -357,6 +498,7 @@ async function consultar(){
       mostrarTarea(t);
       if(activo(t))reloj=setTimeout(consultar,1500);
     }else if(vista==="anteriores"){
+      mostrarCalidad(await api("calidad"));
       $("lista").replaceChildren();
       for(const t of tareas){
         const b=nodo("button","","item");
