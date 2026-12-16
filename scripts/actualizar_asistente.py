@@ -5,26 +5,30 @@ import sys
 
 import yaml
 
+import curriculos
+
 from redaccion import criterios, leer
 from validar import DIR_APUNTES, RAIZ, parte_front_matter
 
 
 def catalogo():
     grupos = []
-    for carpeta in sorted(DIR_APUNTES.glob("*/*eso*")):
-        materia, nivel = carpeta.parts[-2:]
-        fuentes = leer(f"curriculo/{materia}-{nivel[:4]}.md")
-        oficiales = criterios(fuentes, nivel)
+    for grupo, meta in sorted(curriculos.grupos().items()):
+        if curriculos.necesita_programacion(grupo):
+            oficiales = {}
+        else:
+            texto, _, oficiales = curriculos.ficha(grupo)
+            if oficiales is None:
+                oficiales = criterios(texto, grupo.split("/")[1])
         temas = []
-        for ruta in sorted(carpeta.glob("[0-9][0-9]-*.qmd")):
+        for ruta in sorted((DIR_APUNTES / grupo).glob("[0-9][0-9]-*.qmd")):
             ficha = yaml.safe_load(parte_front_matter(leer(ruta))[0])
             temas.append(dict(titulo=ficha["title"], saberes=ficha["saberes_basicos"].strip(),
                               codigos=[str(c["codigo"]) for c in ficha["criterios_evaluacion"]
                                        if str(c["codigo"]) in oficiales]))
-        if temas:
-            nombre = "Matemáticas" if materia == "matematicas" else ficha["asignatura"]
-            curso = ficha["curso"] + (" " + nivel[-1] if nivel[-1] in "AB" else "")
-            grupos.append(dict(materia=nombre, curso=curso, temas=temas, criterios=oficiales))
+        grupos.append(dict(materia=meta["materia"], curso=curriculos.curso_de(grupo),
+                           etapa=curriculos.nivel_de(grupo)[1], referencia=meta["ley"]+" · "+meta["url"],
+                           temas=temas, criterios=oficiales))
     return dict(grupos=grupos, contrato=leer("prompts/redactor.md"))
 
 

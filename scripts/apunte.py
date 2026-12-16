@@ -12,20 +12,16 @@ import yaml
 
 from validar import RAIZ, DIR_APUNTES, parte_front_matter, valida
 
-MATERIAS = {
-    "fisica-quimica": "Física y Química",
-    "biologia-geologia": "Biología y Geología",
-    "matematicas": "Matemáticas",
-}
-GRUPOS = [f"{m}/{d.name}" for m in MATERIAS
-          for d in sorted((DIR_APUNTES / m).glob("[1-4]eso*")) if d.is_dir()]
+import curriculos
+
+GRUPOS = tuple(curriculos.grupos())
 CENTROS = RAIZ / "colegios"
 
 
 def preparar(grupo, numero, titulo):
     materia, nivel = grupo.split("/")
-    curso = f"{nivel[0]}º ESO"
-    nombre = MATERIAS[materia]
+    curso = curriculos.curso_de(grupo, opcion=False)
+    nombre = curriculos.grupos()[grupo]["materia"]
     if nivel in ("4esoA", "4esoB"):
         rama = "aplicadas" if nivel.endswith("A") else "académicas"
         nombre += f" orientadas a las enseñanzas {rama} (4º ESO, opción {nivel[-1]})"
@@ -36,24 +32,29 @@ def preparar(grupo, numero, titulo):
         raise ValueError("Indica un título descriptivo y un número entre 1 y 99.")
     if any(carpeta.glob(f"{numero:02}-*.qmd")):
         raise ValueError(f"El tema {numero} ya existe en {grupo}.")
-    ficha = f"curriculo/{materia}-{nivel[:4]}.md"
-    if not (RAIZ / ficha).is_file():
-        raise ValueError(f"Falta {ficha}")
+    norma = curriculos.grupos()[grupo]
+    referencia = (f"curriculo/{materia}-{nivel[:4]}.md"
+                  if norma["documento"] is None else norma["url"])
     fm, cuerpo = parte_front_matter((RAIZ / "_plantilla_apunte.qmd").read_text(encoding="utf-8"))
     datos = dict(title=titulo, asignatura=nombre, curso=curso, tema=numero,
-                 curriculo=f"Decreto 65/2022, anexo II. {nombre}, {curso}. Ver {ficha}")
+                 curriculo=f"{norma['ley']}. {nombre}, {curso}. {referencia}")
     # Mantener el YAML en bloques que lee el validador didáctico.
+    legado = norma["documento"] is None
     if materia != "matematicas":
-        datos["sentido_matematico"] = "[Bloque científico del currículo]"
+        datos["sentido_matematico"] = "[Bloque del currículo]"
     for clave, valor in datos.items():
         linea = f"{clave}: {json.dumps(valor, ensure_ascii=False)}"
         fm = re.sub(f"^{clave}: .*", lambda _: linea, fm, flags=re.M)
-    fm = fm.replace("sentido_matematico:", "sentido_cientifico:") if materia != "matematicas" else fm
+    if not legado:
+        fm = fm.replace("sentido_matematico:", "bloque_curricular:")
+    elif materia != "matematicas":
+        fm = fm.replace("sentido_matematico:", "sentido_cientifico:")
     ruta = carpeta / f"{numero:02}-{slug}.qmd"
     return ruta, f"---{fm}\n---" + cuerpo.replace("{{curso}}", curso)
 
 
 def guardar(ruta, texto):
+    ruta.parent.mkdir(parents=True, exist_ok=True)
     with ruta.open("x", encoding="utf-8") as salida:
         salida.write(texto)
     print(ruta.relative_to(RAIZ))
@@ -124,6 +125,7 @@ def main():
         comando.add_argument("titulo")
     ia.add_argument("--proveedor", choices=["claude", "codex", "prompt", "entrada"], required=True)
     ia.add_argument("--modelo")
+    ia.add_argument("--programacion", default="", help="criterios de la programación para optativas de centro")
     ia.add_argument("--contexto", default="", help="indicaciones pedagógicas sin datos personales")
     ia.add_argument("--sesiones", type=int, default=3)
     ia.add_argument("--exportar", action="store_true", help="generar documentos tras validar")

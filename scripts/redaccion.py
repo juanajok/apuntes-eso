@@ -9,6 +9,8 @@ import tempfile
 
 import yaml
 
+import curriculos
+
 from validar import RAIZ, parte_front_matter, valida
 
 
@@ -116,7 +118,7 @@ def componer(respuesta, ficha, oficiales, fuente):
     if not isinstance(datos.get("objetivos"), list) or not isinstance(datos.get("dua"), dict):
         raise ValueError("Revisa objetivos y DUA.")
     meta = dict(ficha)
-    bloque = "sentido_matematico" if "sentido_matematico" in ficha else "sentido_cientifico"
+    bloque = next(k for k in ("sentido_matematico", "sentido_cientifico", "bloque_curricular") if k in ficha)
     meta[bloque] = cadena(datos.get("bloque"))
     meta["saberes_basicos"] = cadena(datos.get("saberes_basicos"))
     meta["criterios_evaluacion"] = registros(datos, "criterios_evaluacion", ("codigo", "donde"))
@@ -131,7 +133,7 @@ def componer(respuesta, ficha, oficiales, fuente):
         raise ValueError("Se necesita una entrada de trazabilidad por objetivo.")
     meta["dua"] = {k: cadena(datos["dua"].get(k))
                    for k in ("representacion", "accion_expresion", "implicacion")}
-    meta["fuentes"] = [dict(id="decreto65-2022", documento=fuente, autoria="Comunidad de Madrid",
+    meta["fuentes"] = [dict(id="decreto65-2022" if fuente.startswith("curriculo/") else "curriculo-oficial", documento=fuente,
                             uso="Selección de contenidos y criterios de evaluación del curso.")]
     cabecera = yaml.dump(meta, Dumper=Ficha, allow_unicode=True, sort_keys=False, width=100000)
     return "---\n" + cabecera + "---\n\n" + cuerpo.strip() + "\n"
@@ -155,9 +157,9 @@ def preparar_encargo(args, plantilla):
     if args.sesiones < 1:
         raise ValueError("Indica al menos una sesión.")
     materia, nivel = args.grupo.split("/")
-    fuente = f"curriculo/{materia}-{nivel[:4]}.md"
-    curriculo = leer(fuente)
-    oficiales = criterios(curriculo, nivel)
+    curriculo, fuente, oficiales = curriculos.ficha(args.grupo, getattr(args, "programacion", ""))
+    if oficiales is None:
+        oficiales = criterios(curriculo, nivel)
     ficha = yaml.safe_load(parte_front_matter(plantilla)[0])
     ficha["sesiones_estimadas"] = args.sesiones
     datos = {k: ficha[k] for k in ("title", "asignatura", "curso", "tema", "sesiones_estimadas")}
@@ -165,7 +167,7 @@ def preparar_encargo(args, plantilla):
     guia = leer("APUNTES.md").split("## Uso de fuentes")[0]
     guia = guia.replace("2-4 recursos fiables (con autoría y licencia)",
                         "dos propuestas originales de ampliación sin recursos externos")
-    encargo = (leer("prompts/redactor.md") + "\nENCARGO\n" + json.dumps(datos, ensure_ascii=False)
+    encargo = (leer("prompts/redactor.md") + "\nAdapta exigencia, lenguaje y autonomía a la etapa, curso y materia de la ficha." + "\nENCARGO\n" + json.dumps(datos, ensure_ascii=False)
                + "\nGUÍA\n" + guia + "\nCURRÍCULO\n" + curriculo
                + "\nCódigos permitidos: " + ", ".join(oficiales))
     return encargo, ficha, oficiales, fuente

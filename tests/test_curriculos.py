@@ -1,0 +1,73 @@
+import sys
+import tempfile
+from pathlib import Path
+from unittest import TestCase
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import aula
+import curriculos
+from apunte import preparar
+from redaccion import preparar_encargo
+from types import SimpleNamespace
+
+
+class Curriculo(TestCase):
+    def test_coverage(self):
+        grupos = aula.catalogo()["grupos"]
+        self.assertEqual(sum(len(g["temas"]) for g in grupos), 140)
+        for etapa, cursos in {"primaria": 6, "eso": 4, "bach": 2}.items():
+            self.assertEqual({g["numero"] for g in grupos if g["etapa"] == etapa}, set(range(1, cursos+1)))
+        for g in grupos:
+            if not g["programacion"]:
+                texto, _, criterios = curriculos.ficha(g["id"])
+                self.assertTrue(texto)
+                if criterios is not None:
+                    self.assertTrue(criterios, g["id"])
+
+    def test_nuevas_etapas(self):
+        for grupo, tema in [("matematicas/1primaria", "Energía en casa"),
+                            ("historia-de-espana/2bach", "Energía en casa")]:
+            with self.subTest(grupo=grupo), tempfile.TemporaryDirectory() as carpeta, \
+                    patch.object(aula,"SALIDA",Path(carpeta)):
+                datos = aula.configurar(dict(grupo=grupo, tema="", titulo=tema, proveedor="gemini-web"))
+                _, plantilla = preparar(grupo, 1, tema)
+                encargo, _, criterios, referencia = preparar_encargo(SimpleNamespace(**datos), plantilla)
+                self.assertIn(curriculos.curso_de(grupo), encargo)
+                self.assertIn("bocm.es", referencia)
+                respuesta = (Path(__file__).parent/"fixtures/energia.txt").read_text()
+                import re
+                codigo = next(iter(criterios))
+                respuesta = re.sub(r'"\d+\.\d+"', f'"{codigo}"', respuesta)
+                tarea = aula.iniciar(datos)
+                aula.ejecutar(tarea, manual=respuesta)
+                self.assertEqual(tarea["estado"], "borrador", tarea.get("errores"))
+                self.assertEqual(set(tarea["archivos"]), {"tema.qmd","tema.docx","tema.pdf"})
+
+    def test_programacion_propia(self):
+        datos = dict(grupo="proyecto/3eso", tema="", titulo="Mi proyecto", proveedor="gemini-web")
+        with self.assertRaises(ValueError):
+            aula.configurar(datos)
+        datos["programacion"] = "1.1 Elaborar un proyecto en equipo."
+        self.assertIn(datos["programacion"], aula.encargo_manual(aula.configurar(datos)))
+
+
+    def test_sitios_recomendados(self):
+        import recomendadas
+        sitios = ["descargas.intef.es", "www.educa2.madrid.org"]
+        with self.assertRaises(ValueError):
+            aula.configurar(dict(solo_recomendadas=True,sitios_recomendados=["otro.example"]))
+        with self.assertRaises(ValueError):
+            aula.configurar(dict(solo_recomendadas=True, revisor="codex"))
+        datos = aula.configurar(dict(solo_recomendadas=True,sitios_recomendados=sitios))
+        self.assertEqual(datos["sitios_recomendados"], sitios)
+        with patch.object(aula.cuentas, "pedir", return_value="energía "*40) as descarga:
+            lista, _ = recomendadas.extractos("fisica-quimica/3eso","Energía",sitios)
+            self.assertEqual(len(lista),1)
+            self.assertTrue(lista[0]["url"].startswith("https://descargas.intef.es/"))
+            self.assertEqual(descarga.call_count,1)
+            self.assertEqual(recomendadas.extractos("fisica-quimica/3eso","Energía",[]),([],[]))
+            self.assertEqual(descarga.call_count,1)
+            paginas, _ = recomendadas.extractos("historia-de-espana/2bach","Constitución",sitios)
+            self.assertEqual(len(paginas),2)
+            self.assertEqual(descarga.call_count,3)

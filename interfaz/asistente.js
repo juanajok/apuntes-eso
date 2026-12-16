@@ -50,6 +50,7 @@ async function misCuentas(){
 function inicioGuia(primera){
   const lista=nodo("div","","planes");
   for(const p of suscripciones){
+    if(soloRecomendadas()&&!catalogo.motores_recomendados.includes(p))continue;
     if(p==="ollama"&&!cuentas[p])continue;
     const b=accion((cuentas[p]?"Usar ":"Conectar ")+etiquetasIA[p],
       ()=>cuentas[p]?usarPlan(p):conectarPlan(p),"planIA");

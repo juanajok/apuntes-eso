@@ -20,16 +20,18 @@ from urllib.parse import parse_qsl
 
 import clientes
 import motores
+import recomendadas
 import cuentas
+import curriculos
 import jueces
 import solapamiento
-from apunte import GRUPOS, MATERIAS, preparar, renderizar
+from apunte import GRUPOS, preparar, renderizar
 from redaccion import componer, consultar, criterios, leer, preparar_encargo
 from validar import DIR_APUNTES, RAIZ, parte_front_matter, valida
 
 SALIDA = RAIZ / "salida/aula"
 EJEMPLO = dict(grupo="biologia-geologia/1eso", tema="06-celula", centro="neutro",
-               proveedor="local", sesiones=3, titulo="", contexto="")
+               proveedor="local", sesiones=3, titulo="", contexto="", programacion="")
 CENTROS = {"neutro": "Sin membrete", "sangabriel": "Colegio San Gabriel",
            "ieslafortuna": "IES La Fortuna"}
 TAREAS = {}
@@ -46,10 +48,13 @@ def catalogo():
         for ruta in sorted((DIR_APUNTES / grupo).glob("[0-9][0-9]-*.qmd")):
             ficha = yaml.safe_load(parte_front_matter(leer(ruta))[0])
             temas.append(dict(id=ruta.stem, titulo=ficha["title"], sesiones=ficha["sesiones_estimadas"]))
-        grupos.append(dict(id=grupo, materia=MATERIAS[materia], curso=nivel[0]+"º ESO"+
-                           (" "+nivel[-1] if nivel[-1] in "AB" else ""), temas=temas))
+        numero, etapa, _ = curriculos.nivel_de(grupo)
+        grupos.append(dict(id=grupo, materia=curriculos.grupos()[grupo]["materia"],
+                           curso=curriculos.curso_de(grupo), numero=int(numero),
+                           etapa=etapa, temas=temas,
+                           programacion=curriculos.necesita_programacion(grupo)))
     return dict(grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
-                proveedores=cuentas.AUTO,
+                proveedores=cuentas.AUTO, motores_recomendados=recomendadas.MOTORES, sitios_recomendados=recomendadas.registro()["sitios"],
                 fuentes=sum(1 for _ in solapamiento.CRUDO.rglob("*.md")))
 
 
@@ -75,6 +80,12 @@ def configurar(datos, *, edicion=False):
         d.update(titulo=meta["title"], sesiones=meta["sesiones_estimadas"], contexto="")
     elif d["proveedor"] == "local" or not d["titulo"]:
         raise ValueError("Escribe un título y elige una IA para crear un tema.")
+    if len(d["programacion"]) > 16000:
+        raise ValueError("La programación supera los 16 000 caracteres.")
+    if curriculos.necesita_programacion(d["grupo"]):
+        curriculos.ficha(d["grupo"], d["programacion"])
+    else:
+        d["programacion"] = ""
     proveedor = d["proveedor"]
     d["revisor"] = datos.get("revisor", proveedor if proveedor in cuentas.AUTO else "local")
     d["sin_coste"] = datos.get("sin_coste", True)
@@ -82,11 +93,17 @@ def configurar(datos, *, edicion=False):
         raise ValueError("Revisa el tipo de revisión y el permiso de gasto.")
     if d["tema"] and proveedor in cuentas.MANUAL:
         raise ValueError("El modo asistido solo redacta temas nuevos.")
+    d["solo_recomendadas"] = datos.get("solo_recomendadas", False)
     r = d["revisor"]
     d["visual"] = datos.get("visual", "local" if r in motores.TEXTO else r)
     if (d["visual"] not in ("local",) + cuentas.AUTO or d["visual"] in motores.TEXTO
             or (r == "local" and d["visual"] != "local")):
         raise ValueError("Elige una cuenta que pueda revisar las páginas.")
+    if type(d["solo_recomendadas"]) is not bool:
+        raise ValueError("Revisa la opción de fuentes.")
+    d["sitios_recomendados"] = recomendadas.seleccionar(datos.get("sitios_recomendados", [])) if d["solo_recomendadas"] else []
+    if d["solo_recomendadas"] and any(p not in recomendadas.MOTORES for p in (r, d["visual"], "local" if edicion else proveedor)):
+        raise ValueError("Elige motores compatibles con las fuentes recomendadas para todo el trabajo.")
     if d["sin_coste"] and ((not edicion and proveedor in cuentas.PAGO)
                            or r in cuentas.PAGO or d["visual"] in cuentas.PAGO):
         raise ValueError("Las API de pago están bloqueadas para este trabajo.")
@@ -142,7 +159,7 @@ def aprobar(t):
                aprobado=datetime.now().isoformat(timespec="seconds"))
 
 
-def revisar(t, args, texto, curriculo, ruta):
+def revisar(t, args, texto, curriculo, ruta, referencias=None):
     actualizar(t, paso="Comprobando estructura y coincidencias literales")
     informe = valida(ruta)
     for aviso in informe.avisos:
@@ -164,8 +181,16 @@ def revisar(t, args, texto, curriculo, ruta):
             contexto = curriculo
         if nombre == "Pedagogía":
             contexto = args.contexto
+        if referencias is not None:
+            contexto = recomendadas.SIN_BUSQUEDA + "\n" + contexto
+            if nombre == "Rigor":
+                contexto += "\n" + curriculo + "\n" + json.dumps(referencias, ensure_ascii=False)
         if nombre == "Originalidad":
-            total, fragmentos = jueces.muestras(texto)
+            if referencias is None:
+                total, fragmentos = jueces.muestras(texto)
+            else:
+                total = len(referencias)
+                fragmentos = [f'{f["titulo"]} — {f["fragmento"]}' for f in referencias]
             actualizar(t, fuentes=total, muestras=[f.split(" — ")[0] for f in fragmentos])
             if not fragmentos:
                 actualizar(t, avisos=t["avisos"]+["Sin muestras afines para revisar la originalidad."])
@@ -213,8 +238,9 @@ def procesar(t, edicion=None, manual=None):
     ruta = carpeta / "tema.qmd"
     actualizar(t, estado="trabajando", paso="Preparando la unidad")
     materia, nivel = args.grupo.split("/")
-    curriculo = leer(f"curriculo/{materia}-{nivel[:4]}.md")
-    permitidos = criterios(curriculo, nivel)
+    curriculo, _, permitidos = curriculos.ficha(args.grupo, getattr(args, "programacion", ""))
+    if permitidos is None:
+        permitidos = criterios(curriculo, nivel)
     nuevo = not args.tema and edicion is None
     if args.tema:
         origen = DIR_APUNTES / args.grupo / (args.tema + ".qmd")
@@ -226,6 +252,20 @@ def procesar(t, edicion=None, manual=None):
     if nuevo:
         encargo, ficha, oficiales, fuente = preparar_nuevo(args)
         prompt = encargo
+    referencias = None
+    avisos_fuentes = []
+    if getattr(args, "solo_recomendadas", False):
+        actualizar(t, paso="Consultando páginas recomendadas")
+        referencias, avisos_fuentes = recomendadas.extractos(args.grupo, args.titulo, args.sitios_recomendados)
+        if not args.sitios_recomendados:
+            avisos_fuentes.append("Consulta limitada al currículo. No se seleccionaron sitios.")
+        elif not referencias:
+            avisos_fuentes.append("No se encontraron páginas recomendadas para este tema. Usaremos el currículo disponible.")
+        actualizar(t, paginas_consultadas=[{k: f[k] for k in ("titulo", "url")} for f in referencias])
+        if nuevo:
+            encargo += "\n" + recomendadas.SIN_BUSQUEDA + "\nPÁGINAS RECOMENDADAS\n"
+            encargo += json.dumps(referencias, ensure_ascii=False)
+            prompt = encargo
     # El corpus se comparte dentro de la tarea, nunca entre revisiones de distintos trabajos.
     solapamiento._CACHE.clear()
     for vuelta in range(4 if nuevo else 1):
@@ -244,7 +284,9 @@ def procesar(t, edicion=None, manual=None):
                 raise ValueError("Hay criterios que no pertenecen a este curso.")
             ruta.write_text(texto, encoding="utf-8")
             actualizar(t, archivos=["tema.qmd"])
-            errores = revisar(t, revision, texto, curriculo, ruta)
+            errores = revisar(t, revision, texto, curriculo, ruta, referencias)
+            if avisos_fuentes:
+                actualizar(t, avisos=t["avisos"]+avisos_fuentes)
             if not errores:
                 actualizar(t, paso="Componiendo Word y PDF")
                 renderizar(ruta, args.centro, "ambos", carpeta)

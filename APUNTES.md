@@ -1,6 +1,6 @@
 # APUNTES.md — Guía para generar apuntes didácticos
 
-Instrucciones para un LLM que redacta apuntes de ESO y Bachillerato.
+Instrucciones para un LLM que redacta apuntes de Primaria, ESO y Bachillerato.
 Léelas completas antes de escribir. Son normas operativas, no sugerencias.
 
 ## Contexto y rol

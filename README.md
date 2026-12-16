@@ -1,9 +1,40 @@
-# Apuntes de Ciencias · ESO · Comunidad de Madrid
+# Aula Clara · Primaria, ESO y Bachillerato
 
 Una fuente QMD por documento. El catálogo inicial reúne 140 temas, 140
 cuadernos, 140 solucionarios y 96 figuras de Matemáticas, Física y Química
 y Biología y Geología. Se puede publicar sin centro o con los perfiles
 de San Gabriel e IES La Fortuna.
+
+## Catálogo curricular de Madrid
+
+Elige una etapa, una asignatura y un curso. «Del catálogo» muestra los apuntes
+ya preparados y «Nuevo con IA» permite crear apuntes para las nuevas materias.
+Los 140 temas de ciencias y matemáticas siguen disponibles. Las combinaciones
+añadidas parten de los extractos curriculares del BOCM o del BOE. Primaria usa
+el ciclo correspondiente. Para las optativas que concreta el centro, pega
+los criterios de su programación antes de redactar.
+
+Las referencias se registran por materia y curso en
+[`curriculo/catalogo-cam.json`](curriculo/catalogo-cam.json). El fichero
+[`curriculo/curriculos-cam.json`](curriculo/curriculos-cam.json) contiene
+extractos de criterios y contenidos. Estas fichas apoyan la redacción.
+Consulta la disposición enlazada para comprobar la oferta de tu centro y
+la redacción oficial de los anexos.
+
+## Búsqueda en sitios recomendados
+
+Activa **Limitar la búsqueda a sitios recomendados** y marca los sitios que
+quieras combinar. Aula Clara selecciona páginas por materia, etapa y tema
+de [`fuentes/recomendadas.json`](fuentes/recomendadas.json). No sigue enlaces
+ni redirecciones. Si no marcas sitios o no hay páginas disponibles para
+esa materia, conserva el currículo como referencia y lo indica en el informe.
+Sin muestras para la revisión de originalidad, puedes descargar un borrador.
+
+El informe incluye las páginas utilizadas. El registro inicial incluye Cedec /
+INTEF y EducaMadrid. Para ampliar la cobertura, añade al registro páginas que
+hayas revisado y clasifícalas por etapa y materia. Los motores con herramientas
+de navegación propias o los chats abiertos en otra pestaña quedan fuera de
+este modo.
 
 ## Aula Clara · Preparar, revisar y descargar
 

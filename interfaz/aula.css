@@ -127,3 +127,9 @@ dialog::backdrop{background:#091e4266}
 #contenido select{max-width:100%}
 #cabecera:focus{outline:none}
 @media(max-width:540px){#contenido .planes{grid-template-columns:1fr;gap:6px}#contenido .planIA{min-height:0;padding:9px 12px}}
+
+.fuentesForm{border:1px solid var(--line);border-radius:8px;margin:12px 0 20px;padding:12px 14px;min-width:0}
+.fuentesForm legend{padding:0 6px;font-weight:650;font-size:14px}
+.fuentesForm .seguro{margin-bottom:10px}
+.fuentesForm .note{margin:8px 0 0}
+#fuentes a{justify-content:flex-start;text-decoration:underline}

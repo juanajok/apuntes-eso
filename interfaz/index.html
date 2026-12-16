@@ -39,17 +39,20 @@
 <label><input name="modo" value="catalogo" type="radio" checked><span><svg><use href="#book"/></svg>Del catálogo</span></label>
 <label><input name="modo" value="nuevo" type="radio"><span><svg><use href="#spark"/></svg>Nuevo con IA</span></label>
 </div>
+<label>Etapa educativa<select id="etapa"><option value="primaria">Primaria</option><option value="eso" selected>ESO</option><option value="bach">Bachillerato</option></select></label>
 <div class="dos">
 <label>Asignatura<select required id="materia"></select></label>
 <label>Curso<select required id="grupo"></select></label>
 </div>
 <label id="deLista">Tema<select id="tema"></select></label>
+<p id="sinTemas" class="note" hidden>Todavía no hay apuntes preparados para esta asignatura y curso. Puedes crear el primero con IA.</p>
 <div id="deIA" hidden>
 <label>Título del tema<input type="text" id="titulo" placeholder="Por ejemplo, Energía en casa" maxlength="120"></label>
 <div class="dos"><label>Enfoque<select id="apoyo"><option>Equilibrado</option><option>Más apoyo y ejemplos guiados</option><option>Retos de ampliación</option></select></label>
 <label>Sesiones<input type="number" id="sesiones" min="1" max="30" value="3"></label></div>
 <label>Indicaciones para la IA <small>Opcional</small><textarea rows="3" maxlength="700" id="contexto" placeholder="Por ejemplo, incluye un glosario y situaciones cotidianas."></textarea></label>
 </div>
+<label id="campoProgramacion" hidden>Criterios de tu programación<textarea id="programacion" rows="5" maxlength="16000" aria-describedby="ayudaProgramacion"></textarea><small id="ayudaProgramacion">Esta optativa se concreta en cada centro. Pega un criterio por línea, con su código y texto. Por ejemplo, 1.1 seguido del criterio.</small></label>
 <label>Centro educativo<select id="centro"></select></label>
 <hr>
 <div class="line"><strong>Inteligencia artificial</strong><button type="button" class="link" id="cuentas">Mis cuentas</button></div>
@@ -62,6 +65,12 @@
 <label id="campoVisual">¿Quién comprobará las páginas de Word y PDF?<select id="visual"></select></label>
 <label class="seguro"><input type="checkbox" id="seguro" checked> Bloquear los servicios de pago</label>
 <p class="note" id="limite">Tu cuenta personal mantiene sus propios límites de uso.</p>
+<fieldset class="fuentesForm">
+<legend>Fuentes de consulta</legend>
+<label class="seguro"><input type="checkbox" id="soloRecomendadas"> Limitar la búsqueda a sitios recomendados</label>
+<div id="sitiosAprobados" hidden></div>
+<p id="ayudaSitios" class="note" hidden>Marca los sitios que quieras combinar. Si no marcas ninguno, usaremos el currículo. Solo se ofrecen motores que admiten este modo.</p>
+</fieldset>
 <p hidden id="plan">Usando tu plan de ChatGPT · <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/settings/usage">Gestionar uso</a></p>
 </form>
 <aside class="card resumen">
@@ -91,7 +100,7 @@
 <button id="reintentar">Volver a configurar</button></aside>
 </div></div>
 <div id="anteriores" hidden><h1>Mis apuntes</h1><p class="intro">Cada revisión se guarda como una versión en este equipo.</p><div id="lista" class="card"></div></div>
-<footer>ESO · Comunidad de Madrid <span>Guardado en este equipo</span></footer>
+<footer>Comunidad de Madrid <span>Guardado en este equipo</span></footer>
 </main>
 <dialog id="modal"><div class="line"><h2 id="cabecera"></h2><button id="cerrar" aria-label="Cerrar">×</button></div><div id="contenido"></div></dialog>
 </body></html>

@@ -164,7 +164,7 @@ def desconectar():
                 guardar(dict(host=cuenta["host"]))
 
 
-def chatgpt(prompt, fotos):
+def chatgpt(prompt, fotos, solo_recomendadas=False):
     with CERROJO:
         cuenta = leer()
         if not cuenta.get("access_token"):
@@ -181,6 +181,8 @@ def chatgpt(prompt, fotos):
                 raise ValueError("Tu plan no ofrece modelos disponibles.")
             cuenta["modelo"] = modelo["slug"]
             guardar(cuenta)
+    if solo_recomendadas:
+        sin_busqueda(cuenta["modelo"])
     partes = [dict(type="input_text", text=prompt)]
     partes.extend(dict(type="input_image", image_url="data:image/jpeg;base64,"+f) for f in fotos)
     return pedir(API+"/responses", dict(model=cuenta["modelo"], store=False, stream=True,
@@ -232,18 +234,26 @@ def estado():
                 **sesiones, **modelos)
 
 
+def sin_busqueda(modelo):
+    if re.search(r"search|grounding|deep-research|:online", modelo, re.I):
+        raise RuntimeError("Elige un modelo sin búsqueda integrada.")
+
+
 def consultar(args, prompt, imagenes):
     p = args.proveedor
     if p in PAGO and getattr(args, "sin_coste", True) is not False:
         raise ValueError("Las API de pago están bloqueadas.")
     fotos = [base64.b64encode(Path(f).read_bytes()).decode() for f in imagenes]
+    solo_recomendadas = getattr(args, "solo_recomendadas", False)
     if p == "chatgpt":
-        return chatgpt(prompt, fotos)
+        return chatgpt(prompt, fotos, True) if solo_recomendadas else chatgpt(prompt, fotos)
     if fotos and p in motores.TEXTO:
         raise RuntimeError("Elige otro servicio para revisar las páginas.")
     if p in ("agy","grok"):
         return clientes.consultar(p, prompt)
     clave, m = ("", modelo(p)) if p == "ollama" else motores.credenciales(p)
+    if solo_recomendadas:
+        sin_busqueda(m)
     if not motores.valido(m) or (p in PAGO and not clave):
         raise ValueError("Falta configurar el modelo o la clave del centro.")
     if p == "ollama":

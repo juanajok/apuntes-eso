@@ -1,0 +1,87 @@
+{
+  "sitios": {
+    "descargas.intef.es": "Cedec / INTEF",
+    "www.educa2.madrid.org": "EducaMadrid"
+  },
+  "paginas": [
+    {
+      "url": "https://descargas.intef.es/cedec/proyectoedia/reaprimaria/Todo_se_mueve/contenidos/_gua_didctica_.html",
+      "titulo": "¡Todo se mueve! · Cedec/INTEF",
+      "materias": [
+        "ciencias-de-la-naturaleza"
+      ],
+      "etapas": [
+        "primaria"
+      ],
+      "temas": "movimiento fuerza máquina energía"
+    },
+    {
+      "url": "https://descargas.intef.es/cedec/proyectoedia/fisica_quimica/contenidos/investigando_energia/index.html",
+      "titulo": "Investigando la energía · Cedec/INTEF",
+      "materias": [
+        "fisica-quimica"
+      ],
+      "etapas": [
+        "eso"
+      ],
+      "temas": "energía calor electricidad trabajo"
+    },
+    {
+      "url": "https://descargas.intef.es/cedec/proyectoedia/matematicas/contenidos/essis/_gua_didctica_.html",
+      "titulo": "Evento's Solutions · Cedec/INTEF",
+      "materias": [
+        "matematicas"
+      ],
+      "etapas": [
+        "eso"
+      ],
+      "temas": "geometría superficie medida volumen"
+    },
+    {
+      "url": "https://descargas.intef.es/cedec/proyectoedia/realengua/contenidos/radioexploradores/_gua_didctica_.html",
+      "titulo": "Radio Exploradores · Cedec/INTEF",
+      "materias": [
+        "lengua-castellana-y-literatura"
+      ],
+      "etapas": [
+        "eso"
+      ],
+      "temas": "radio oral guion comunicación entrevista"
+    },
+    {
+      "url": "https://descargas.intef.es/cedec/proyectoedia/geografiaehistoria/contenidos/historia_contemporanea_en_mi_movil/index.html",
+      "titulo": "Historia Contemporánea en mi móvil · Cedec/INTEF",
+      "materias": [
+        "geografia-e-historia",
+        "historia-del-mundo-contemporaneo"
+      ],
+      "etapas": [
+        "eso",
+        "bach"
+      ],
+      "temas": "historia contemporánea revolución industrial guerra"
+    },
+    {
+      "url": "https://www.educa2.madrid.org/web/jlorentemartos/h-de-espana",
+      "titulo": "Historia de España · EducaMadrid",
+      "materias": [
+        "historia-de-espana"
+      ],
+      "etapas": [
+        "bach"
+      ],
+      "temas": "historia españa constitución restauración transición"
+    },
+    {
+      "url": "https://descargas.intef.es/recursos_educativos/RED_ES/04_Bachillerato/2/B_2_063_2025_1165/",
+      "titulo": "De Cádiz a la revolución liberal · INTEF",
+      "materias": [
+        "historia-de-espana"
+      ],
+      "etapas": [
+        "bach"
+      ],
+      "temas": "cádiz revolución liberal constitución historia españa"
+    }
+  ]
+}

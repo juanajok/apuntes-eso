@@ -239,7 +239,7 @@ def valida_front_matter(fm: str, inf: Informe) -> None:
         # (valida_solapamiento, más abajo), no esta lista. Ver APUNTES.md,
         # "Uso de fuentes: enseñan, no se copian".
         for id_fuente in ids_de_fuentes(texto_fuentes):
-            if modo == "original" and id_fuente == "decreto65-2022":
+            if modo == "original" and id_fuente in ("decreto65-2022", "curriculo-oficial"):
                 # Referencia al currículo local, sin autorizar adaptaciones.
                 continue
             if id_fuente in IDS_APROBADOS:

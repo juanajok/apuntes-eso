@@ -52,8 +52,12 @@ function panel(titulo,...contenido){
   $("contenido").replaceChildren(...contenido);
   $("modal").showModal();
 }
+function materias(valor){
+  const lista=catalogo.grupos.filter(g=>g.etapa===$("etapa").value).map(g=>g.materia);
+  opciones("materia",[...new Set(lista)].sort((a,b)=>a.localeCompare(b,"es")).map(m=>[m,m]),valor);
+}
 function grupos(id){
-  opciones("grupo",catalogo.grupos.filter(g=>g.materia===$("materia").value).map(g=>[g.id,g.curso]),id);
+  opciones("grupo",catalogo.grupos.filter(g=>g.etapa===$("etapa").value&&g.materia===$("materia").value).map(g=>[g.id,g.curso]),id);
 }
 function temas(id){
   opciones("tema",grupo().temas.map(t=>[t.id,t.titulo]),id);
@@ -72,8 +76,18 @@ const etiquetasIA={agy:"Google · Antigravity",grok:"Grok · Grok Build",claude:
   gemini:"Gemini del centro · Automático",anthropic:"Claude del centro · Automático"};
 const pago=p=>Object.hasOwn(motores.servicios,p);
 const asistido=p=>p.endsWith("-web");
+const soloRecomendadas=()=>$("soloRecomendadas").checked;
+const sitiosMarcados=()=>Array.from($("sitiosAprobados").querySelectorAll(":checked"),c=>c.value);
+function cargarSitios(){
+  for(const [sitio,nombre] of Object.entries(catalogo.sitios_recomendados)){
+    const etiqueta=nodo("label","","seguro"), casilla=nodo("input","");
+    casilla.type="checkbox";casilla.value=sitio;casilla.checked=true;
+    etiqueta.append(casilla,nombre);$("sitiosAprobados").append(etiqueta);
+  }
+}
 function proveedores(reiniciar=false){
-  const auto=[...suscripciones,...Object.keys(motores.servicios)].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked));
+  const auto=[...suscripciones,...Object.keys(motores.servicios)].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked)
+    &&(!soloRecomendadas()||catalogo.motores_recomendados.includes(p)));
   const lista=ps=>ps.map(p=>[p,etiquetasIA[p]]);
   const anterior=$("proveedor").value;
   const preferencia=preferida();
@@ -91,17 +105,23 @@ function proveedores(reiniciar=false){
 }
 function refrescar(){
   const ia=nuevo(), p=ia?$("proveedor").value:"local", r=$("revisor").value;
-  const falta=ia&&!p;
-  $("deIA").hidden=!ia;$("deLista").hidden=ia;
+  const falta=ia&&!p, sinTema=!ia&&!tema();
+  $("sinTemas").hidden=!sinTema;
+  $("deLista").hidden=ia||sinTema;
+  $("campoProgramacion").hidden=!ia||!grupo().programacion;
+  $("programacion").required=!$("campoProgramacion").hidden;
+  $("deIA").hidden=!ia;
+  $("sitiosAprobados").hidden=$("ayudaSitios").hidden=!soloRecomendadas();
   $("tipoFlujo").hidden=$("cambiarModo").hidden=!ia;
   $("tipoFlujo").textContent=manual?"Redacción manual en otra pestaña":"Redacción automática";
+  $("cambiarModo").hidden=!ia||soloRecomendadas();
   $("cambiarModo").textContent=manual?"Volver a la redacción automática":"Prefiero usar Gemini o Claude manualmente";
   $("redaccion").hidden=!ia||!$("proveedor").options.length;
   $("revisionIA").hidden=$("explica").hidden=falta;
-  $("empezar").formNoValidate=falta;
+  $("empezar").formNoValidate=falta||sinTema;
   $("titulo").required=ia;$("sesiones").disabled=!ia;
-  $("nombre").textContent=ia?$("titulo").value.trim()||"Tu nuevo tema":tema().titulo;
-  const n=ia?Number($("sesiones").value):tema().sesiones;
+  $("nombre").textContent=ia?$("titulo").value.trim()||"Tu nuevo tema":tema()?.titulo||"Tu nuevo tema";
+  const n=ia?Number($("sesiones").value):tema()?.sesiones||3;
   $("ficha").textContent=[grupo().materia,grupo().curso,n+(n===1?" sesión":" sesiones")].join(" · ");
   $("nombreCentro").textContent=catalogo.centros[$("centro").value];
   const anterior=$("visual").dataset.revisor;
@@ -132,7 +152,7 @@ function refrescar(){
     asistido(p)?"Primero te mostraremos el mensaje para "+nombre+". Todavía no se enviará nada.":
     [p,r,v].every(x=>["local","ollama"].includes(x))?"Todo se procesa en este equipo.":"Evita datos personales. Cada consulta cuenta para el límite de tu cuenta.";
   $("empezar").disabled=false;
-  $("empezar").querySelector("span").textContent=falta?"Configurar mi cuenta":
+  $("empezar").querySelector("span").textContent=sinTema?"Crear un apunte nuevo":falta?"Configurar mi cuenta":
     asistido(p)?"Empezar con "+nombre:ia?(r==="local"?"Redactar borrador":"Redactar y revisar"):r==="local"?"Preparar apunte":"Revisar apunte";
 }
 function externo(texto,url){
@@ -191,6 +211,8 @@ function encargo(){
   return {grupo:grupo().id,tema:nuevo()?"":tema().id,titulo:$("titulo").value,
     centro:$("centro").value,proveedor:nuevo()?$("proveedor").value:"local",revisor:$("revisor").value,visual:$("visual").value,sin_coste:$("seguro").checked,
     sesiones:nuevo()?Number($("sesiones").value):tema().sesiones,
+    solo_recomendadas:soloRecomendadas(),sitios_recomendados:sitiosMarcados(),
+    programacion:nuevo()&&grupo().programacion?$("programacion").value:"",
     contexto:nuevo()?$("apoyo").value+". "+$("contexto").value:""};
 }
 async function crear(datos){
@@ -245,6 +267,11 @@ function mostrarTarea(t){
     $("resultados").append(fila);
   }
   $("fuentes").textContent=t.fuentes? "Comparación literal con "+t.fuentes+" fuentes. "+(t.muestras?.length?"Muestras para el juez de originalidad: "+t.muestras.join(", "):""):"Sin comparación disponible.";
+  if(d.solo_recomendadas){
+    $("fuentes").append(nodo("p","Páginas recomendadas consultadas"));
+    if(!t.paginas_consultadas?.length)$("fuentes").append(nodo("span","Solo currículo disponible."));
+    for(const f of t.paginas_consultadas||[])$("fuentes").append(externo(f.titulo,f.url));
+  }
   $("avisoDoc").textContent=activo(t)?"Aquí aparecerán los documentos al terminar. Puedes consultar el progreso en Mis apuntes.":
     t.estado==="aprobado"?"Versión aprobada por el docente.":t.estado==="revision"?"Abre los borradores y comprueba el informe antes de aprobar.":
     t.estado==="borrador"?"Puedes descargar el borrador. La aprobación requiere completar las siete revisiones.":"Corrige el contenido o revisa la configuración para continuar.";
@@ -280,11 +307,19 @@ function mostrarTarea(t){
   };
 }
 function configurar(d){
-  $("materia").value=catalogo.grupos.find(g=>g.id===d.grupo).materia;
+  const seleccion=catalogo.grupos.find(g=>g.id===d.grupo);
+  $("etapa").value=seleccion.etapa;materias(seleccion.materia);
+  $("programacion").value=d.programacion||"";
   grupos(d.grupo);temas(d.tema);
   document.querySelector('input[value="'+(d.tema?"catalogo":"nuevo")+'"]').checked=true;
   $("titulo").value=d.tema?"":d.titulo;
   $("centro").value=d.centro;$("sesiones").value=d.sesiones;
+  $("soloRecomendadas").checked=d.solo_recomendadas===true;
+  if(d.solo_recomendadas){
+    for(const c of $("sitiosAprobados").querySelectorAll("input")){
+      c.checked=d.sitios_recomendados.includes(c.value);
+    }
+  }
   manual=asistido(d.proveedor);$("seguro").checked=true;proveedores(true);
   $("proveedor").value=d.proveedor;$("revisor").value=d.revisor||"local";proveedores();
   const [enfoque,...resto]=d.contexto.split(". ");
@@ -318,7 +353,7 @@ async function consultar(){
 }
 async function iniciar(){
   catalogo=await api("catalogo");
-  await datosGuia();proveedores();
+  cargarSitios();await datosGuia();proveedores();
   $("cuentas").onclick=misCuentas;
   const retorno=Boolean(location.hash);
   $("modal").addEventListener("close",()=>{$("contenido").replaceChildren()});
@@ -330,7 +365,8 @@ async function iniciar(){
       externo("Gestionar uso","https://chatgpt.com/settings/usage"));
     history.replaceState(null,"","/");
   }
-  opciones("materia",[...new Set(catalogo.grupos.map(g=>g.materia))].map(m=>[m,m]));
+  materias("Biología y Geología");
+  $("etapa").onchange=()=>{materias();grupos();temas();refrescar()};
   grupos();temas("06-celula");opciones("centro",Object.entries(catalogo.centros));
   $("materia").onchange=()=>{grupos();temas();refrescar()};
   $("grupo").onchange=()=>{temas();refrescar()};
@@ -338,13 +374,19 @@ async function iniciar(){
   $("formulario").oninput=e=>{
     if(e.target.name==="modo"){manual=false;proveedores(true)}
     if(e.target.id==="seguro")proveedores();
+    if(e.target.id==="soloRecomendadas"){manual=false;proveedores(true)}
     if(e.target.id==="proveedor"&&!manual){
       $("revisor").value=$("proveedor").value||"local";
       if(suscripciones.includes($("proveedor").value))recordar($("proveedor").value);
     }
-    if(!["materia","grupo"].includes(e.target.id))refrescar();
+    if(!["etapa","materia","grupo"].includes(e.target.id))refrescar();
   };
-  $("formulario").onsubmit=e=>{e.preventDefault();const d=encargo();if(!d.proveedor)return misCuentas();if(asistido(d.proveedor))asistir(d);else crear(d)};
+  $("formulario").onsubmit=e=>{e.preventDefault();
+    if(!nuevo()&&!tema()){
+      document.querySelector('input[value="nuevo"]').checked=true;
+      proveedores(true);refrescar();$("titulo").focus();return;
+    }
+    const d=encargo();if(!d.proveedor)return misCuentas();if(asistido(d.proveedor))asistir(d);else crear(d)};
   $("crear").onclick=()=>mostrar("inicio");
   $("historial").onclick=$("volver").onclick=()=>{mostrar("anteriores");consultar()};
   $("cerrar").onclick=cerrarGuia;
