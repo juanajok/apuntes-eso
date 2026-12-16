@@ -99,3 +99,17 @@ class Curriculo(TestCase):
             recursos, _ = recomendadas.extractos("matematicas/1eso", "Gráficos", ["www.ine.es"])
             self.assertEqual([r["titulo"] for r in recursos], ["Gráficos estadísticos · INE"])
             self.assertEqual(urlsplit(descarga.call_args.args[0]).query, "cid=1915")
+
+    def test_bancos_docentes_combinados(self):
+        import recomendadas
+
+        datos = recomendadas.registro()
+        andalucia = "edea.juntadeandalucia.es"
+        procomun = "procomun.intef.es"
+        self.assertIn("from_gateway=true", datos["bancos_docentes"][andalucia])
+        with patch.object(aula.cuentas, "pedir", return_value="fracciones "*40) as descarga:
+            recursos, _ = recomendadas.extractos("matematicas/6primaria", "Fracciones", [andalucia, procomun])
+            self.assertEqual(len(recursos), 3)
+            self.assertTrue(any("REA Andalucía" in r["titulo"] for r in recursos))
+            self.assertTrue(any("Procomún" in r["titulo"] for r in recursos))
+            self.assertTrue(all("/utilidadesbr/banco" not in c.args[0] for c in descarga.call_args_list))

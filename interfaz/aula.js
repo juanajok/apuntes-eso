@@ -79,11 +79,23 @@ const asistido=p=>p.endsWith("-web");
 const soloRecomendadas=()=>$("soloRecomendadas").checked;
 const sitiosMarcados=()=>Array.from($("sitiosAprobados").querySelectorAll(":checked"),c=>c.value);
 function cargarSitios(){
+  const bancos=catalogo.bancos_docentes;
+  const docentes=nodo("fieldset","","tipoSitio"), apoyo=nodo("fieldset","","tipoSitio");
+  docentes.append(nodo("legend","Bancos y materiales docentes"));
+  apoyo.append(nodo("legend","Fuentes especializadas de apoyo"));
   for(const [sitio,nombre] of Object.entries(catalogo.sitios_recomendados)){
     const etiqueta=nodo("label","","seguro"), casilla=nodo("input","");
     casilla.type="checkbox";casilla.value=sitio;casilla.checked=true;
-    etiqueta.append(casilla,nombre);$("sitiosAprobados").append(etiqueta);
+    etiqueta.append(casilla,nombre);
+    (bancos[sitio]?docentes:apoyo).append(etiqueta);
   }
+  $("sitiosAprobados").append(docentes,apoyo);
+  const enlaces=nodo("details","");
+  enlaces.append(nodo("summary","Abrir los bancos de recursos"));
+  for(const [sitio,url] of Object.entries(bancos)){
+    enlaces.append(externo(catalogo.sitios_recomendados[sitio],url));
+  }
+  $("sitiosAprobados").append(enlaces);
 }
 function proveedores(reiniciar=false){
   const auto=[...suscripciones,...Object.keys(motores.servicios)].filter(p=>cuentas[p]&&(!pago(p)||!$("seguro").checked)

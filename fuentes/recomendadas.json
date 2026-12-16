@@ -1,5 +1,9 @@
 {
   "sitios": {
+    "edea.juntadeandalucia.es": "Banco de recursos · Junta de Andalucía",
+    "www3.gobiernodecanarias.org": "Situaciones de aprendizaje · Canarias",
+    "mediateca.educa.madrid.org": "Mediateca · Código Escuela 4.0",
+    "procomun.intef.es": "Procomún · INTEF",
     "descargas.intef.es": "Cedec / INTEF",
     "www.educa2.madrid.org": "EducaMadrid",
     "www.apuntesmareaverde.org.es": "Marea Verde",
@@ -13,6 +17,95 @@
     "clientebancario.bde.es": "Banco de España"
   },
   "paginas": [
+    {
+      "url": "https://edea.juntadeandalucia.es/bancorecursos/file/cde0ed63-2fc9-4512-8256-e12721f8b065/1/MAT_6PRI_REA_02_V01ZIP.zip/41_reducir_a_comn_denominador_y_simplificar_fracciones.html",
+      "titulo": "La fábrica de las fracciones · REA Andalucía",
+      "grupos": [
+        "matematicas/6primaria"
+      ],
+      "temas": "fracciones simplificar denominador común equivalentes"
+    },
+    {
+      "url": "https://edea.juntadeandalucia.es/bancorecursos/file/cde0ed63-2fc9-4512-8256-e12721f8b065/1/MAT_6PRI_GUIA_02_V01ZIP.zip/04_gua_de_uso_para_el_aula.html",
+      "titulo": "La fábrica de las fracciones · Guía docente de REA Andalucía",
+      "grupos": [
+        "matematicas/6primaria"
+      ],
+      "temas": "fracciones secuencia actividades metodología evaluación"
+    },
+    {
+      "url": "https://edea.juntadeandalucia.es/bancorecursos/file/b3022023-d17d-4700-8136-216878610386/2/LEN_3ESO_REA_04_V02.zip/41_exponer_y_argumentar_antes_que_tirar_piedras.html",
+      "titulo": "Pido la paz y la palabra · REA Andalucía",
+      "grupos": [
+        "lengua-castellana-y-literatura/3eso"
+      ],
+      "temas": "argumentación argumentar exposición debate exponer"
+    },
+    {
+      "url": "https://edea.juntadeandalucia.es/bancorecursos/file/2d0a277c-bf28-4e49-a224-93f4be2611e0/1/GD_MAT4ESO_REA04_v01-web.zip/4_gua_de_uso_para_el_aula.html",
+      "titulo": "Maestros de la incógnita · Guía docente de REA Andalucía",
+      "grupos": [
+        "matematicas/4esoA",
+        "matematicas/4esoB"
+      ],
+      "temas": "ecuaciones sistemas incógnita álgebra"
+    },
+    {
+      "url": "https://edea.juntadeandalucia.es/bancorecursos/file/9eaaccaa-81d3-4a07-9766-3e4a10462e57/2/COM_2ESO_GUIA_REA_01_v01.zip/4_gua_de_uso_para_el_aula.html",
+      "titulo": "Dame una app · Guía docente de REA Andalucía",
+      "grupos": [
+        "ciencias-de-la-computacion/2eso",
+        "tecnologia-y-digitalizacion/2eso"
+      ],
+      "temas": "app aplicaciones programación diseño algoritmos"
+    },
+    {
+      "url": "https://edea.juntadeandalucia.es/bancorecursos/file/897e7221-9b47-4cb6-9bc7-ec4ff04b3af8/1/PRO_2BAC_GUIA_REA_04_v01.zip/4_gua_de_uso_para_el_aula.html",
+      "titulo": "La solución: una base de datos · Guía docente de REA Andalucía",
+      "grupos": [
+        "ciencias-de-la-computacion-ii/2bach"
+      ],
+      "temas": "bases base datos sql consultas programación"
+    },
+    {
+      "url": "https://www3.gobiernodecanarias.org/medusa/ecoescuela/sa/2019/09/18/aprendemos-recorriendo-el-sendero/",
+      "titulo": "Aprendemos recorriendo el sendero · Gobierno de Canarias",
+      "grupos": [
+        "ciencias-de-la-naturaleza/4primaria",
+        "ciencias-de-la-naturaleza/5primaria"
+      ],
+      "temas": "sendero naturaleza ecosistemas biodiversidad observación"
+    },
+    {
+      "url": "https://mediateca.educa.madrid.org/documentos/64b82p7kks3bvny4",
+      "titulo": "Camino numérico con True True · Código Escuela 4.0",
+      "grupos": [
+        "matematicas/1primaria",
+        "matematicas/2primaria",
+        "tecnologia-y-robotica/1primaria",
+        "tecnologia-y-robotica/2primaria"
+      ],
+      "temas": "números camino robótica secuencia programación"
+    },
+    {
+      "url": "https://mediateca.educa.madrid.org/documentos/hrtpnyfl8heyaoao",
+      "titulo": "Inteligencia artificial con True True · Código Escuela 4.0",
+      "grupos": [
+        "tecnologia-y-robotica/4primaria",
+        "tecnologia-y-robotica/5primaria",
+        "tecnologia-y-robotica/6primaria"
+      ],
+      "temas": "robótica inteligencia artificial programación secuencias"
+    },
+    {
+      "url": "https://procomun.intef.es/ode/agrega_bp?url=aHR0cHM6Ly9vZGUuZWR1Y2FjaW9uLmVzL0lOVEVGL2VzXzIwMjUwNTA2MTJfOTA4NTExMy9FbCBDcmltZW4gTWF0ZW10aWNvLnBkZg%3D%3D",
+      "titulo": "El robo de las fracciones · Procomún",
+      "grupos": [
+        "matematicas/5primaria",
+        "matematicas/6primaria"
+      ],
+      "temas": "fracciones decimales investigación retos"
+    },
     {
       "url": "https://descargas.intef.es/cedec/proyectoedia/reaprimaria/Todo_se_mueve/contenidos/_gua_didctica_.html",
       "titulo": "¡Todo se mueve! · Cedec/INTEF",
@@ -319,5 +412,16 @@
       ],
       "temas": "reacciones químicas estequiometría ajuste ecuaciones"
     }
-  ]
+  ],
+  "bancos_docentes": {
+    "edea.juntadeandalucia.es": "https://edea.juntadeandalucia.es/utilidadesbr/banco?from_gateway=true",
+    "www3.gobiernodecanarias.org": "https://www3.gobiernodecanarias.org/medusa/ecoescuela/sa/",
+    "mediateca.educa.madrid.org": "https://mediateca.educa.madrid.org/centro/ce40.madrid",
+    "procomun.intef.es": "https://procomun.intef.es/",
+    "descargas.intef.es": "https://cedec.intef.es/recursos/",
+    "www.educa2.madrid.org": "https://www.educa2.madrid.org/",
+    "www.apuntesmareaverde.org.es": "https://www.apuntesmareaverde.org.es/",
+    "www.fisiquimicamente.com": "https://www.fisiquimicamente.com/recursos-fisica-quimica/apuntes/",
+    "proyectodescartes.org": "https://proyectodescartes.org/EDAD/"
+  }
 }

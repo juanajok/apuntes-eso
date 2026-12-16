@@ -33,6 +33,13 @@ Sin muestras para la revisión de originalidad, puedes descargar un borrador.
 El informe incluye las páginas utilizadas. El selector ofrece Cedec / INTEF,
 EducaMadrid, Marea Verde, FisiQuímicamente, Red Descartes, el IGN, el INE, el
 Instituto Cervantes, el Banco de España, NASA Ciencia y el Museo Reina Sofía.
+El selector agrupa los bancos y materiales docentes. Incluye
+[REA Andalucía](https://edea.juntadeandalucia.es/utilidadesbr/banco?from_gateway=true),
+[Procomún](https://procomun.intef.es/), el banco de
+[situaciones de aprendizaje de Canarias](https://www3.gobiernodecanarias.org/medusa/ecoescuela/sa/)
+y [Código Escuela 4.0 de EducaMadrid](https://mediateca.educa.madrid.org/centro/ce40.madrid).
+El enlace de un banco sirve para explorarlo en el navegador. La consulta
+automática usa únicamente los recursos concretos registrados.
 Cada sitio aporta páginas concretas de apoyo. Para ampliar la cobertura,
 añade al registro páginas que hayas revisado y clasifícalas por etapa y materia.
 Los motores con herramientas

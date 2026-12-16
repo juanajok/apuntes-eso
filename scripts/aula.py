@@ -53,8 +53,10 @@ def catalogo():
                            curso=curriculos.curso_de(grupo), numero=int(numero),
                            etapa=etapa, temas=temas,
                            programacion=curriculos.necesita_programacion(grupo)))
+    registro = recomendadas.registro()
     return dict(grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
-                proveedores=cuentas.AUTO, motores_recomendados=recomendadas.MOTORES, sitios_recomendados=recomendadas.registro()["sitios"],
+                proveedores=cuentas.AUTO, motores_recomendados=recomendadas.MOTORES,
+                sitios_recomendados=registro["sitios"], bancos_docentes=registro.get("bancos_docentes", {}),
                 fuentes=sum(1 for _ in solapamiento.CRUDO.rglob("*.md")))
 
 
