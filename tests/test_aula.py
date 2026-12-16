@@ -46,6 +46,7 @@ class Controles(unittest.TestCase):
         respuesta = (ROOT / 'tests/fixtures/energia.txt').read_text()
         llamadas = []
         def modelo(args, prompt, imagenes=()):
+            self.assertEqual(args.proveedor, "ollama" if "EVALUADOR INDEPENDIENTE" in prompt else "chatgpt")
             llamadas.append(prompt)
             if 'EVALUADOR INDEPENDIENTE' in prompt:
                 nota = 45 if sum('EVALUADOR INDEPENDIENTE' in p for p in llamadas) == 1 else 100
@@ -56,7 +57,7 @@ class Controles(unittest.TestCase):
                 patch.object(jueces, "muestras", return_value=(2, ["muestra"])), \
                 patch.object(jueces, "paginas", return_value=[Path("vista.jpg")]):
             datos = aula.configurar(dict(aula.EJEMPLO, grupo='fisica-quimica/3eso', tema='',
-                                        titulo='Energía en casa', proveedor="codex"))
+                                        titulo='Energía en casa', proveedor="chatgpt", revisor="ollama"))
             tarea = aula.iniciar(datos)
             aula.ejecutar(tarea)
             self.assertEqual(tarea["estado"], "revision", tarea)
@@ -74,7 +75,7 @@ class Controles(unittest.TestCase):
     def test_tres_correcciones_como_maximo(self):
         with tempfile.TemporaryDirectory() as d, patch.object(aula, "SALIDA", Path(d)), \
                 patch.object(aula, "consultar", return_value="incompleto") as proveedor:
-            tarea = aula.iniciar(aula.configurar(dict(aula.EJEMPLO, tema="", titulo="Prueba", proveedor="codex")))
+            tarea = aula.iniciar(aula.configurar(dict(aula.EJEMPLO, tema="", titulo="Prueba", proveedor="chatgpt")))
             aula.ejecutar(tarea)
             self.assertEqual(tarea["estado"], "bloqueado")
             self.assertEqual(proveedor.call_count, 4)
@@ -92,7 +93,7 @@ class Controles(unittest.TestCase):
                 for ext in (".pdf", ".docx"):
                     ruta.with_suffix(ext).write_text("prueba")
             render.side_effect = archivos
-            tarea = aula.iniciar(aula.configurar(dict(aula.EJEMPLO, proveedor="codex")))
+            tarea = aula.iniciar(aula.configurar(dict(aula.EJEMPLO, proveedor="chatgpt")))
             aula.ejecutar(tarea)
             self.assertEqual(tarea["estado"], "borrador")
             self.assertEqual(len(tarea["jueces"]), 6)

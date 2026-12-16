@@ -33,6 +33,9 @@ def criterios(texto, nivel):
 
 
 def consultar(args, prompt, imagenes=()):
+    if args.proveedor not in ("codex", "claude"):
+        import cuentas
+        return cuentas.consultar(args, prompt, imagenes)
     with tempfile.TemporaryDirectory() as carpeta:
         salida = Path(carpeta) / "respuesta.txt"
         if args.proveedor == "claude":

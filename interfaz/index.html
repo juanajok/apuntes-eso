@@ -51,7 +51,12 @@
 </div>
 <label>Centro educativo<select id="centro"></select></label>
 <hr>
-<label>Tipo de revisión<select id="proveedor"><option value="local">Local · Sin IA</option><option value="codex">Completa · Codex</option><option value="claude">Completa · Claude Code</option></select></label>
+<div class="line"><strong>Inteligencia artificial</strong><button type="button" class="link" id="cuentas">Mis cuentas</button></div>
+<label id="redaccion" hidden>Redactar con<select id="proveedor"></select></label>
+<label>Revisar con<select id="revisor"></select></label>
+<label class="seguro"><input type="checkbox" id="seguro" checked> No generar costes adicionales</label>
+<p class="note" id="limite">Bloquea las API de pago. Tu suscripción puede consumir cuota o créditos.</p>
+<p hidden id="plan">Usando tu plan de ChatGPT · <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/settings/usage">Gestionar uso</a></p>
 <p id="explica" class="note"></p>
 </form>
 <aside class="card resumen">

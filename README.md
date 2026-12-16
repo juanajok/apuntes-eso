@@ -12,21 +12,28 @@ También puedes iniciar `python3 scripts/aula.py` desde la carpeta del proyecto.
 Se abrirá [Aula Clara](http://127.0.0.1:8741) en el navegador. Mantén abierto
 el proceso mientras trabajas. Ctrl+C cierra el servicio. Para instalarlo en
 otro equipo Linux necesitas Python 3.10+, PyYAML, Quarto con Typst y Poppler.
-La revisión visual completa necesita también LibreOffice Writer y una sesión
-autenticada del cliente de IA seleccionado.
+La revisión visual completa necesita también LibreOffice Writer. Para instalar
+las dependencias de Python, incluida la verificación de identidad de ChatGPT,
+ejecuta desde el repositorio en Linux
+
+```sh
+python3 -m venv .venv/asistente
+.venv/asistente/bin/python -m pip install -r requirements.txt
+bash "Abrir Aula Clara.sh"
+```
 
 1. **Del catálogo** prepara una copia de un tema. Elige la asignatura, el curso,
    el tema y el membrete. La opción local funciona sin conexión y permite
    descargar borradores. Comprueba la estructura y las coincidencias literales
    con los textos disponibles en `extraccion/crudo/`.
 2. **Nuevo con IA** permite indicar título, sesiones y apoyos. Antes de empezar
-   comprueba qué cuenta vas a usar. Codex o Claude Code reciben el contenido,
+   comprueba qué cuenta vas a usar. Los proveedores elegidos pueden recibir el contenido,
    el currículo, las instrucciones, hasta seis fragmentos de 70 palabras de
    fuentes afines y las imágenes de las páginas. Usa solo materiales que
    puedas enviar al proveedor y evita datos personales. Cada consulta puede
    consumir cuota. El proceso puede durar varios minutos.
 3. **Revisar** muestra los dictámenes por dimensión. Haz clic en cada uno
-   para ver evidencias y propuestas. Los temas nuevos admiten hasta tres
+   para ver evidencias y propuestas. Los redactores automáticos admiten hasta tres
    rondas de corrección automática. Los temas existentes y las ediciones
    requieren tus propias correcciones. Al editar se crea otra versión.
 4. **Mis apuntes** permite retomar trabajos, abrir el informe JSON y descargar
@@ -39,6 +46,37 @@ Los trabajos y sus informes persisten en `salida/aula/<id>/`, fuera de Git.
 Los identificadores corresponden a versiones, no a cuentas de usuario.
 Solo se procesa un encargo a la vez. Si se interrumpe, podrás volver a
 configurarlo desde el historial.
+
+### Mis cuentas y protección de costes
+
+- **Gemini Educación o Claude web**. Elige «Nuevo con IA», completa el formulario
+  y pulsa «Ver instrucciones». Copia el encargo en un chat nuevo con la cuenta
+  autorizada por el centro. Copia el bloque completo de la respuesta en Aula
+  Clara. Si la ficha falla, pide al asistente que la corrija y vuelve a pegarla.
+  Los jueces automáticos requieren un proveedor adicional.
+- **ChatGPT**. Pulsa «Mis cuentas» y «Continuar con ChatGPT». Autoriza el uso
+  del plan, vuelve a la pestaña original y elige ChatGPT para redactar o revisar.
+  Se usa el primer modelo visible del plan. La disponibilidad depende de los
+  permisos de la cuenta. La sesión se guarda en
+  `~/.config/aula-clara/cuenta.json` con permisos 0600. Usa «Desconectar
+  ChatGPT» al terminar en un ordenador compartido. Si la revocación remota
+  falla, revisa las conexiones desde tu cuenta. Solo hay una sesión a la vez.
+- **Ollama**. El responsable del equipo debe instalar y arrancar Ollama en
+  127.0.0.1, puerto 11434, descargar un modelo local y definir
+  `AULA_OLLAMA_MODEL` con su nombre exacto antes de abrir la aplicación.
+  Para la revisión completa el modelo debe admitir imágenes y suficiente
+  contexto para el tema y los lotes de páginas.
+- **API institucional**. El administrador proporciona al proceso
+  `GEMINI_API_KEY` y `AULA_GEMINI_MODEL`, o `ANTHROPIC_API_KEY` y
+  `AULA_ANTHROPIC_MODEL`. Usa un identificador de modelo autorizado con
+  capacidad visual. Reinicia el servicio tras cambiar la configuración.
+  No guardes las claves en el repositorio ni en el formulario.
+
+La protección de costes excluye las API institucionales por defecto. Desmárcala
+solo si puedes autorizar cargos. Se reactiva al crear cada trabajo. Las cuotas,
+créditos y posibles recargas de tu plan se gestionan en el proveedor. En un flujo
+mixto, el revisor recibe el documento y el redactor automático puede recibir
+hallazgos de la revisión. Si un servicio falla, el proceso se detiene.
 
 ### Qué significan los resultados
 

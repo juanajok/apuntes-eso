@@ -94,3 +94,13 @@ dialog::backdrop{background:#091e4266}
 @media(max-width:760px){.wrap{width:min(92%,560px)}.grid{grid-template-columns:1fr}nav{height:auto;flex-wrap:wrap;column-gap:23px;row-gap:0;padding-top:12px}.brand{order:-2;font-size:21px}#ayuda{order:-1}nav button{height:46px}nav:before{content:"";width:100%}ol{margin:24px auto}li{flex-direction:column;gap:6px;font-size:12px;text-align:center}li:last-child{flex:1}li:not(:last-child):after{display:none}h1{font-size:29px}.intro{font-size:15px;margin-bottom:20px}.portada{height:126px}.item{align-items:flex-start;flex-direction:column}.dos{gap:12px}dialog{padding:19px}footer{font-size:12px;flex-wrap:wrap}}
 @media(max-width:490px){.dos{display:block}.modos span{font-size:13px;gap:5px}.card:not(.resumen),.interior{padding:18px}.modos svg{width:16px}nav{column-gap:18px}nav button{font-size:14px}li{font-size:11px}.archivos{gap:7px}.pdf{margin-left:3px}summary .badge{font-size:11px}}
 .control{color:var(--green);font-size:14px;font-weight:600;margin-bottom:16px}
+#formulario .line{justify-content:space-between;margin-bottom:16px;flex-wrap:wrap}
+.link,#plan a,#contenido a{color:#0055cc;display:inline-flex;text-decoration:underline;text-underline-offset:3px}
+.seguro{display:flex;align-items:center;gap:10px;cursor:pointer}
+.seguro input[type=checkbox]{width:19px;height:19px;min-height:0;margin:0;accent-color:#0055cc;flex:none}
+#limite,#plan{margin-bottom:20px;font-size:14px}
+#contenido .link{margin:8px 0 15px}
+#contenido textarea{resize:vertical;margin-bottom:15px}
+#contenido .primary{margin-top:12px}
+#contenido p{overflow-wrap:anywhere}
+#contenido .login{background:#121212;color:white;padding:12px 20px;border-radius:24px}

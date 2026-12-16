@@ -2,7 +2,7 @@
 set -eu
 cd "$(dirname "$0")"
 python_local=python3
-for entorno in .venv .venv/asistente; do
+for entorno in .venv/asistente .venv; do
     if [ -x "$entorno/bin/python" ] && "$entorno/bin/python" -c 'import yaml' 2>/dev/null; then
         python_local="$entorno/bin/python"
         break

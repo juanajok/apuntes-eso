@@ -16,6 +16,9 @@ import webbrowser
 
 import yaml
 
+from urllib.parse import parse_qsl
+
+import cuentas
 import jueces
 import solapamiento
 from apunte import GRUPOS, MATERIAS, preparar, renderizar
@@ -44,11 +47,11 @@ def catalogo():
         grupos.append(dict(id=grupo, materia=MATERIAS[materia], curso=nivel[0]+"º ESO"+
                            (" "+nivel[-1] if nivel[-1] in "AB" else ""), temas=temas))
     return dict(grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
-                proveedores=[p for p in ("codex", "claude") if shutil.which(p)],
+                proveedores=cuentas.AUTO,
                 fuentes=sum(1 for _ in solapamiento.CRUDO.rglob("*.md")))
 
 
-def configurar(datos):
+def configurar(datos, *, edicion=False):
     if not isinstance(datos, dict):
         raise ValueError("Configuración inválida.")
     d = {k: datos.get(k, v) for k, v in EJEMPLO.items()}
@@ -57,7 +60,7 @@ def configurar(datos):
     if not all(isinstance(v, str) for k, v in d.items() if k != "sesiones"):
         raise ValueError("Revisa los campos del formulario.")
     if (d["grupo"] not in GRUPOS or d["centro"] not in CENTROS
-            or d["proveedor"] not in ("codex", "claude", "local")):
+            or d["proveedor"] not in ("local",) + cuentas.AUTO + cuentas.MANUAL):
         raise ValueError("Grupo, centro o proveedor incorrecto.")
     d["titulo"] = d["titulo"].strip()
     if len(d["contexto"]) > 800 or len(d["titulo"]) > 120 or re.search(r'[{}<>\n\r]', d["titulo"]):
@@ -70,6 +73,15 @@ def configurar(datos):
         d.update(titulo=meta["title"], sesiones=meta["sesiones_estimadas"], contexto="")
     elif d["proveedor"] == "local" or not d["titulo"]:
         raise ValueError("Escribe un título y elige una IA para crear un tema.")
+    proveedor = d["proveedor"]
+    d["revisor"] = datos.get("revisor", proveedor if proveedor in cuentas.AUTO else "local")
+    d["sin_coste"] = datos.get("sin_coste", True)
+    if d["revisor"] not in ("local",) + cuentas.AUTO or type(d["sin_coste"]) is not bool:
+        raise ValueError("Revisa el tipo de revisión y el permiso de gasto.")
+    if d["tema"] and proveedor in cuentas.MANUAL:
+        raise ValueError("El modo asistido solo redacta temas nuevos.")
+    if d["sin_coste"] and ((not edicion and proveedor in cuentas.PAGO) or d["revisor"] in cuentas.PAGO):
+        raise ValueError("Las API de pago están bloqueadas para este trabajo.")
     return d
 
 
@@ -158,8 +170,37 @@ def revisar(t, args, texto, curriculo, ruta):
     return errores
 
 
-def procesar(t, edicion=None):
+def preparar_nuevo(args):
+    numero = next(i for i in range(1, 100) if not any((DIR_APUNTES/args.grupo).glob(f"{i:02}-*.qmd")))
+    _, plantilla = preparar(args.grupo, numero, args.titulo)
+    return preparar_encargo(args, plantilla)
+
+
+def encargo_manual(datos):
+    if datos["proveedor"] not in cuentas.MANUAL:
+        raise ValueError("Elige redacción asistida.")
+    prompt = preparar_nuevo(SimpleNamespace(**datos))[0]
+    return prompt.replace(", sin envolverlo en un bloque de código", "") + (
+        "\nEntrega la respuesta completa en un único bloque de código markdown. "
+        "Empieza el contenido con --- y conserva la ficha YAML y todo el cuerpo.")
+
+
+def importar(datos, respuesta):
+    if not isinstance(respuesta, str) or not 0 < len(respuesta) <= 160000:
+        raise ValueError("Pega la respuesta completa del asistente.")
+    respuesta = re.sub(r"^```\w*\s*\n(.*?)\n```$", r"\1", respuesta.strip(), flags=re.S)
+    _, ficha, oficiales, fuente = preparar_nuevo(SimpleNamespace(**datos))
+    try:
+        componer(respuesta, ficha, oficiales, fuente)
+    except yaml.YAMLError:
+        raise ValueError("La ficha inicial tiene un formato incorrecto. Pide a la IA que corrija el YAML.") from None
+    return respuesta
+
+
+def procesar(t, edicion=None, manual=None):
     args = SimpleNamespace(**t["datos"], modelo=None)
+    revision = SimpleNamespace(**vars(args))
+    revision.proveedor = args.revisor
     carpeta = directorio(t)
     ruta = carpeta / "tema.qmd"
     actualizar(t, estado="trabajando", paso="Preparando la unidad")
@@ -175,9 +216,7 @@ def procesar(t, edicion=None):
     if edicion is not None:
         texto = edicion
     if nuevo:
-        numero = next(i for i in range(1, 100) if not any((DIR_APUNTES/args.grupo).glob(f"{i:02}-*.qmd")))
-        _, plantilla = preparar(args.grupo, numero, args.titulo)
-        encargo, ficha, oficiales, fuente = preparar_encargo(args, plantilla)
+        encargo, ficha, oficiales, fuente = preparar_nuevo(args)
         prompt = encargo
     # El corpus se comparte dentro de la tarea, nunca entre revisiones de distintos trabajos.
     solapamiento._CACHE.clear()
@@ -185,7 +224,7 @@ def procesar(t, edicion=None):
         actualizar(t, vuelta=vuelta, jueces=[], archivos=[], avisos=[], muestras=[], comprobado=False)
         if nuevo:
             actualizar(t, paso="Corrigiendo el borrador" if vuelta else "Redactando el tema")
-            respuesta = consultar(args, prompt)
+            respuesta = manual if manual is not None else consultar(args, prompt)
         errores = []
         try:
             if nuevo:
@@ -197,15 +236,15 @@ def procesar(t, edicion=None):
                 raise ValueError("Hay criterios que no pertenecen a este curso.")
             ruta.write_text(texto, encoding="utf-8")
             actualizar(t, archivos=["tema.qmd"])
-            errores = revisar(t, args, texto, curriculo, ruta)
+            errores = revisar(t, revision, texto, curriculo, ruta)
             if not errores:
                 actualizar(t, paso="Componiendo Word y PDF")
                 renderizar(ruta, args.centro, "ambos", carpeta)
                 cantidad = jueces.comprueba_archivos(ruta)
                 actualizar(t, paginas=cantidad, archivos=["tema.qmd", "tema.docx", "tema.pdf"])
-                if args.proveedor != "local":
+                if revision.proveedor != "local":
                     actualizar(t, paso="Inspeccionando las páginas de Word y PDF")
-                    visual = jueces.visual(args, ruta)
+                    visual = jueces.visual(revision, ruta)
                     actualizar(t, jueces=t["jueces"]+[visual])
                     if not visual["ok"]:
                         errores.append(json.dumps(visual, ensure_ascii=False))
@@ -218,16 +257,16 @@ def procesar(t, edicion=None):
             return
         registro = dict(vuelta=vuelta, errores=errores, jueces=t["jueces"])
         actualizar(t, historial=t["historial"]+[registro])
-        if not nuevo or vuelta == 3:
+        if not nuevo or manual is not None or vuelta == 3:
             actualizar(t, estado="bloqueado", paso="Necesita correcciones", errores=errores)
             return
         prompt = (encargo + "\nCORRECCIÓN. Devuelve el tema completo. Modifica solo las partes "
                   "afectadas por estos hallazgos:\n" + "\n".join(errores) + "\nBORRADOR\n" + respuesta)
 
 
-def ejecutar(t, edicion=None):
+def ejecutar(t, edicion=None, manual=None):
     try:
-        procesar(t, edicion)
+        procesar(t, edicion, manual)
     except Exception as exc:
         mensaje = str(exc)
         if isinstance(exc, subprocess.CalledProcessError):
@@ -236,6 +275,10 @@ def ejecutar(t, edicion=None):
 
 
 class Servicio(BaseHTTPRequestHandler):
+    def log_request(self, *args, **kwargs):
+        # El callback contiene un código OAuth de un solo uso.
+        pass
+
     def responder(self, datos, codigo=200, tipo="application/json", nombre=None):
         contenido = datos if isinstance(datos, bytes) else json.dumps(datos, ensure_ascii=False).encode()
         self.send_response(codigo)
@@ -256,6 +299,20 @@ class Servicio(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.permitido():
             return self.send_error(403)
+        if self.path.startswith("/auth/callback?"):
+            try:
+                primera = cuentas.completar(dict(parse_qsl(self.path.split("?", 1)[1])))
+                destino = "bienvenida" if primera else "conectada"
+            except Exception:
+                destino = "fallo"
+            self.send_response(303)
+            self.send_header("Location", "/#"+destino)
+            self.send_header("Referrer-Policy", "no-referrer")
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            return
+        if self.path == "/cuentas":
+            return self.responder(cuentas.estado())
         if self.path in ("/", "/aula.css", "/aula.js", "/ciencia.svg"):
             archivo = RAIZ / "interfaz" / ("index.html" if self.path == "/" else self.path[1:])
             return self.responder(archivo.read_bytes(), tipo=mimetypes.guess_type(archivo)[0])
@@ -289,6 +346,19 @@ class Servicio(BaseHTTPRequestHandler):
             d = json.loads(self.rfile.read(longitud))
             if not isinstance(d, dict):
                 raise ValueError("Datos inválidos.")
+            if self.path == "/encargo":
+                return self.responder(encargo_manual(configurar(d)))
+            if self.path == "/conectar":
+                try:
+                    return self.responder(cuentas.iniciar(self.server.server_port))
+                except ImportError:
+                    raise ValueError("Instala las dependencias de Aula Clara para conectar ChatGPT.") from None
+            if self.path == "/desconectar":
+                try:
+                    cuentas.desconectar()
+                except ValueError:
+                    raise ValueError("Sesión local eliminada. Revisa la revocación en ChatGPT.") from None
+                return self.responder(cuentas.estado())
             with LOCK:
                 if self.path == "/aprobar":
                     t = TAREAS[d["id"]]
@@ -302,12 +372,18 @@ class Servicio(BaseHTTPRequestHandler):
                         fm, cuerpo = parte_front_matter(original)
                         validar_edicion(d["cuerpo"], cuerpo)
                         edicion = "---"+fm+"\n---\n\n"+d["cuerpo"].strip()+"\n"
-                        d = padre["datos"]
-                    t = iniciar(configurar(d))
+                        anterior = padre["datos"]
+                        d = dict(anterior, proveedor="local" if anterior["tema"] else anterior["proveedor"],
+                                 revisor=anterior.get("revisor", "local"), sin_coste=d.get("sin_coste", True))
+                    datos = configurar(d, edicion=edicion is not None)
+                    manual = None
+                    if edicion is None and datos["proveedor"] in cuentas.MANUAL:
+                        manual = importar(datos, d.get("respuesta"))
+                    t = iniciar(datos)
                     if edicion is not None:
                         t["anterior"] = padre["id"]
                     TAREAS[t["id"]] = t
-                    COLA.submit(ejecutar, t, edicion)
+                    COLA.submit(ejecutar, t, edicion, manual)
                 else:
                     return self.send_error(404)
             if self.path == "/aprobar":

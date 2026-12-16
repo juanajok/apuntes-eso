@@ -1,5 +1,6 @@
 """Prueba de aceptación con servidor local, materiales reales y perfil temporal."""
 from pathlib import Path
+import re
 import sys
 from unittest.mock import patch
 import tempfile
@@ -30,8 +31,19 @@ def probar(browser, url, motor, tmp):
     page.locator("#titulo").fill("Energía en casa")
     expect(page.locator("#nombre")).to_have_text("Energía en casa")
     page.screenshot(path=f"capturas/aula/{motor}/nuevo.png", full_page=True)
+    page.click("#cuentas")
+    expect(page.locator("#contenido")).to_contain_text("ChatGPT conectado")
+    page.click("#cerrar")
+    assert not page.locator('#revisor option[value="gemini"]').count()
+    page.uncheck("#seguro")
+    page.select_option("#revisor", "gemini")
+    page.check("#seguro")
+    expect(page.locator("#revisor")).to_have_value("local")
+    page.click("#empezar")
+    expect(page.locator("#contenido textarea").first).to_have_value(re.compile("Energía en casa"))
+    page.click("#cerrar")
     page.locator(".modos label").first.click()
-    page.select_option("#proveedor", "local")
+    page.select_option("#revisor", "local")
     page.locator("#materia").select_option(label="Física y Química")
     page.locator("#grupo").select_option("fisica-quimica/3eso")
     page.locator("#tema").select_option(label="El movimiento")
@@ -87,7 +99,13 @@ def probar_revision(page):
         page.locator("#grupo").select_option("fisica-quimica/3eso")
         page.locator(".modos label").nth(1).click()
         page.locator("#titulo").fill("Energía en casa")
+        page.select_option("#revisor", "chatgpt")
         page.locator("#empezar").click()
+        page.fill("#respuesta", "incompleto")
+        page.click("#contenido button:last-of-type")
+        expect(page.locator("#contenido .warn")).to_be_visible()
+        page.fill("#respuesta", "```markdown\n"+respuesta+"\n```")
+        page.click("#contenido button:last-of-type")
         expect(page.locator("#estado")).to_have_text("Pendiente de tu aprobación", timeout=120000)
         expect(page.locator("#resultados .ok")).to_have_count(7)
         page.locator("#aprobar").click()
@@ -100,7 +118,7 @@ if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as d, sync_playwright() as pw:
         aula.SALIDA = Path(d) / "trabajos"
         with aula.servidor(0) as servidor:
-            servidor.catalogo["proveedores"] = ["codex"]
+            patch.object(aula.cuentas, "estado", return_value=dict(chatgpt=True, ollama="", gemini="prueba", anthropic="")).start()
             url = f"http://127.0.0.1:{servidor.server_port}"
             Thread(target=servidor.serve_forever, daemon=True).start()
             try:
