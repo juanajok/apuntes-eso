@@ -51,6 +51,8 @@ Para calibrar un juez configurado, el siguiente ejemplo envía cinco casos de ri
 python scripts/calibrar.py --proveedor ollama --dimension Rigor --limite 5 --repeticiones 2 --autorizar-envio --salida salida/rigor.json
 ```
 
+Con `--pares 1` en lugar de `--limite` se selecciona una actividad válida y una alterada de cada familia. Las nueve familias dan 18 casos en los siete jueces. Con `--pares 2` se añaden otras nueve parejas. El informe sintético guarda las evidencias del dictamen. Para comparar formalmente con `--comparar` usa bancos del mismo tamaño y con los mismos casos.
+
 Al cambiar un prompt, un juez o un modelo, repite el mismo banco con los mismos filtros y número de repeticiones. Compara con el resultado archivado mediante `--comparar`. La primera lectura determina la matriz de confusión y todas las repeticiones determinan la estabilidad. La etiqueta de referencia no se incluye en el mensaje al juez. La detección se calcula sobre casos defectuosos, el rechazo incorrecto sobre controles válidos y los falsos aprobados sobre los casos aceptados. Un denominador vacío se indica con `null`. La detección por gravedad puede tener cobertura parcial. Consulta siempre los tamaños de las muestras.
 
 ### Crear un banco de referencia con especialistas
@@ -78,3 +80,19 @@ Para estimar importes, crea `~/.config/aula-clara/tarifas.json` con las claves `
 ```
 
 Se suma el coste de todas las consultas. Se divide entre las observaciones de los dictámenes finales de cada ronda, incluidas las repetidas. Si faltan tokens o tarifas para alguna consulta se muestra coste desconocido. Las cuotas de suscripción, descuentos, caché y precios especiales de imágenes pueden cambiar el coste real.
+
+## Piloto con suscripciones del 17 de diciembre de 2026
+
+Se probaron los siete jueces sobre pares de fragmentos sintéticos del banco v1. Se mantuvieron los siete umbrales y los vetos graves. En el primer intento ChatGPT interrumpió la respuesta y Claude Code terminó con error. No se asignó una nota a esas ejecuciones.
+
+| Fase | Casos | Errores detectados | Controles válidos aceptados |
+|---|---:|---:|---:|
+| Codex inicial | 18 | 9/9 | 7/9 |
+| Codex tras precisar el alcance de las tareas parciales | 36 | 18/18 | 17/18 |
+| ChatGPT tras precisar el alcance | 18 | 9/9 | 8/9 |
+| Codex tras ajustar accesibilidad | 4 | 2/2 | 2/2 |
+| ChatGPT tras ajustar presentación | 4 | 2/2 | 2/2 |
+
+El piloto inicial rechazó una consigna de fracciones y otra de clasificación de tarjetas. Se aclaró la diferencia entre una actividad introductoria y una unidad completa. En la segunda fase Codex aún exigía ver las tarjetas físicas y ChatGPT interpretó el espacio libre de una página legible como una omisión. Se acotaron los criterios de accesibilidad y presentación y se repitieron esas dimensiones con dos pares cada una.
+
+Las dos ejecuciones generales de la segunda fase quedaron por debajo del objetivo del 95 % de especificidad. El último ajuste solo se comprobó en las dimensiones afectadas de cada motor. Las muestras se solapan y comparten plantillas. No deben sumarse como observaciones independientes ni usarse para estimar la calidad de apuntes completos. El historial de revisión docente sigue siendo la medida de producción.

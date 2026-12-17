@@ -24,7 +24,7 @@
 <header><nav class="wrap">
 <div class="brand"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#0c66e4"/><path fill="#fff" d="M7 10q6-1 11 3v16q-5-4-11-3Zm24 0q-6-1-11 3v16q5-4 11-3Z"/><path d="M19 11 15 6l4 1 4-1Z" fill="#a4ebff"/></svg>Aula Clara</div>
 <button id="crear" aria-current="page"><svg><use href="#pen"/></svg>Crear apunte</button>
-<button id="historial"><svg><use href="#clock"/></svg>Mis apuntes</button>
+<button id="historial" disabled><svg><use href="#clock"/></svg>Mis apuntes</button>
 <button id="ayuda"><svg><use href="#help"/></svg>Ayuda</button>
 </nav></header>
 <main class="wrap">
@@ -45,8 +45,11 @@
 <label>Curso<select required id="grupo"></select></label>
 </div>
 <label id="deLista">Tema<select id="tema"></select></label>
+<button type="button" class="link" id="crearDesdeTema">Crear un apunte nuevo con IA sobre este tema</button>
 <p id="sinTemas" class="note" hidden>Todavía no hay apuntes preparados para esta asignatura y curso. Puedes crear el primero con IA.</p>
 <div id="deIA" hidden>
+<label>Elegir del temario<select id="temario" aria-describedby="ayudaTema"></select></label>
+<p id="ayudaTema" class="note">Elige una propuesta o escribe tu propio título. La IA creará un apunte nuevo.</p>
 <label>Título del tema<input type="text" id="titulo" placeholder="Por ejemplo, Energía en casa" maxlength="120"></label>
 <div class="dos"><label>Enfoque<select id="apoyo"><option>Equilibrado</option><option>Más apoyo y ejemplos guiados</option><option>Retos de ampliación</option></select></label>
 <label>Sesiones<input type="number" id="sesiones" min="1" max="30" value="3"></label></div>
@@ -62,6 +65,7 @@
 <button type="button" class="link" id="cambiarModo" hidden></button>
 <label id="revisionIA">¿Cómo quieres revisar el apunte?<select id="revisor" aria-describedby="explica"></select></label>
 <p id="explica" class="note"></p>
+<button type="button" class="link" id="activarRevision" hidden>Activar los siete controles con IA</button>
 <label id="campoVisual">¿Quién comprobará las páginas de Word y PDF?<select id="visual"></select></label>
 <details id="reparto" hidden>
 <summary>Repartir la revisión entre varias cuentas</summary>
@@ -90,6 +94,7 @@
 <p class="centro"><svg><use href="#school"/></svg><span id="nombreCentro"></span></p>
 <hr>
 <div class="archivos"><span class="doc">W</span>Word editable <span class="pdf">PDF</span>PDF A4</div>
+<div id="rutaIA" class="note" role="status"></div>
 <button class="primary" id="empezar" type="submit" form="formulario"><span>Preparar apunte</span><svg><use href="#arrow"/></svg></button>
 <small id="pie">Podrás revisarlo antes de descargarlo.</small>
 </div></aside>
@@ -103,6 +108,7 @@
 <div id="fuentes"></div></section>
 <aside class="card acciones">
 <h2>Documentos</h2><p id="avisoDoc"></p><div id="enlaces"></div>
+<button id="revisarGuardado" hidden>Pasar los siete controles con IA</button>
 <button id="editar"><svg><use href="#pen"/></svg>Revisar y editar texto</button>
 <button id="auditar" hidden>Registrar revisión docente</button>
 <button id="aprobar" class="primary">Aprobar esta versión</button>

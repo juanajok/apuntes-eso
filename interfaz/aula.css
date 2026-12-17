@@ -146,3 +146,8 @@ dialog::backdrop{background:#091e4266}
 #medicion details details{padding:12px 0;border-top:1px solid var(--line)}
 #reparto select{max-width:100%}
 #destinos{color:#0747a6}
+#rutaIA{padding:12px;border-radius:8px;background:var(--soft);margin:12px 0;color:var(--ink)}
+#temario{width:100%;min-width:0;text-overflow:ellipsis}
+#revisarGuardado{color:#0747a6;background:var(--soft);white-space:normal}
+#crearDesdeTema,#activarRevision{display:block;text-align:left;margin:0 0 18px;font-size:14px}
+#ayudaTema{margin-bottom:16px}

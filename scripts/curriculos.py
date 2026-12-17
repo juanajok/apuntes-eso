@@ -62,3 +62,30 @@ def ficha(grupo, programacion=""):
              + "\n".join(f"{codigo}. {texto}" for codigo, texto in criterios.items())
              + "\n\nContenidos\n" + doc["contenidos"])
     return texto, referencia, criterios
+
+
+@lru_cache
+def temario(grupo):
+    """Propuestas extraídas de títulos y viñetas del currículo local del curso."""
+    documento = grupos()[grupo]["documento"]
+    if documento == "":
+        return []
+    if documento is None:
+        texto = ficha(grupo)[0].split("## Contenidos", 1)[-1].split("\n## ", 1)[0]
+    else:
+        texto = leer_json("curriculos-cam.json")[documento]["contenidos"]
+    temas = []
+    actual = ""
+    for linea in texto.splitlines()+["– Fin"]:
+        linea = re.sub(r"^.*?\s{3,}(?=[–-] )", "", linea).strip()
+        marca = re.match(r"^(?:### +)?(?:[A-Z]\.\s+|[–•x-]\s+|\d+\.\s+)(.+)", linea)
+        if marca:
+            limpio = " ".join(actual.split()).strip(" .:;–-")
+            if len(limpio)>120:
+                limpio = re.split(r"[:.;]", limpio)[0].strip()
+            if 3 <= len(limpio) <= 120 and not re.search(r"[{}<>|*]", limpio):
+                temas.append(limpio)
+            actual = marca[1]
+        elif actual and linea and not actual.endswith((".",":")) and linea[0].islower():
+            actual += " "+linea
+    return list(dict.fromkeys(temas))

@@ -28,7 +28,7 @@ def catalogo():
                                        if str(c["codigo"]) in oficiales]))
         grupos.append(dict(materia=meta["materia"], curso=curriculos.curso_de(grupo),
                            etapa=curriculos.nivel_de(grupo)[1], referencia=meta["ley"]+" · "+meta["url"],
-                           temas=temas, criterios=oficiales))
+                           temas=temas, temario=curriculos.temario(grupo), criterios=oficiales))
     return dict(grupos=grupos, contrato=leer("prompts/redactor.md"))
 
 

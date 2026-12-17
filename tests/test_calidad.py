@@ -197,3 +197,39 @@ class Calidad(unittest.TestCase):
         self.assertEqual(datos["total"]["candidatos"], 1)
         self.assertEqual(len(datos["grupos"]), 1)
         self.assertEqual(datos["total"]["auditados"], 0)
+
+    def test_pares_por_familia(self):
+        casos = calibrar.muestra_equilibrada(calibrar.banco(),1)
+        self.assertEqual(len(casos),18)
+        self.assertEqual({c["juez"] for c in casos},set(jueces.UMBRALES))
+        for a,b in zip(casos[::2],casos[1::2]):
+            self.assertEqual((a["numero"],a["tipo"],a["fallo"]),(b["numero"],b["tipo"],False))
+            self.assertTrue(b["fallo"])
+
+    def test_temario(self):
+        for grupo in aula.catalogo()["grupos"]:
+            if not grupo["programacion"]:
+                self.assertTrue(grupo["temario"], grupo["id"])
+            self.assertTrue(all(0<len(x)<=120 for x in grupo["temario"]))
+        self.assertIn("La Hispania romana", aula.curriculos.temario("historia-de-espana/2bach"))
+
+    def test_revision_guardada(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp, patch.object(aula,"SALIDA",Path(tmp)):
+            d=aula.configurar(dict(aula.EJEMPLO,solo_recomendadas=True,sitios_recomendados=["biogeosfera.com"]))
+            t=aula.iniciar(d)
+            ruta=aula.directorio(t)/"tema.qmd"
+            ruta.write_text("Contenido original")
+            t.update(archivos=["tema.qmd"],estado="borrador")
+            datos,texto=aula.revision_guardada(t,dict(revisor="chatgpt",solo_recomendadas=False))
+            self.assertEqual(texto,"Contenido original")
+            self.assertEqual(datos["visual"],"chatgpt")
+            self.assertTrue(datos["solo_recomendadas"])
+            self.assertEqual(datos["sitios_recomendados"],["biogeosfera.com"])
+            self.assertEqual(t["datos"]["revisor"],"local")
+            for motor in ("codex","local","gemini","deepseek"):
+                with self.assertRaises(ValueError):
+                    aula.revision_guardada(t,dict(revisor=motor))
+            t["huella"]={"tema.qmd":"modificado"}
+            with self.assertRaises(ValueError):
+                aula.revision_guardada(t,dict(revisor="chatgpt"))

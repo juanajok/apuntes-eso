@@ -60,8 +60,64 @@ function grupos(id){
   opciones("grupo",catalogo.grupos.filter(g=>g.etapa===$("etapa").value&&g.materia===$("materia").value).map(g=>[g.id,g.curso]),id);
 }
 function temas(id){
+  if($("temario").value)$("titulo").value="";
+  temario();
   opciones("tema",grupo().temas.map(t=>[t.id,t.titulo]),id);
 }
+function temario(){
+  const s=$("temario"),g=grupo();
+  const unidades=g.temas.map(t=>t.titulo);
+  const programa=g.programacion?$("programacion").value.split("\n").filter(t=>/^\s*\d+\.\d+/.test(t))
+    .map(t=>t.replace(/^\s*\d+\.\d+\.?\s*/,"").trim().slice(0,120)).filter(Boolean):g.temario;
+  const titulos=new Set();
+  s.replaceChildren(new Option("Escribir un tema propio o elegir de la lista",""));
+  for(const [etiqueta,lista] of [["Unidades de este curso",unidades],[g.programacion?"Tu programación":"Contenidos del currículo",programa]]){
+    const bloque=document.createElement("optgroup");bloque.label=etiqueta;
+    for(const titulo of lista){
+      if(titulos.has(titulo)||titulo.length>120)continue;
+      bloque.append(new Option(titulo,titulo));titulos.add(titulo);
+    }
+    if(bloque.childElementCount)s.append(bloque);
+  }
+  s.disabled=!titulos.size;
+  if(s.disabled)s.options[0].text="Introduce primero los criterios de tu centro";
+  s.value=titulos.has($("titulo").value)?$("titulo").value:"";
+  $("ayudaTema").textContent=s.disabled?"Escribe el título o añade más abajo los criterios de tu programación para elegir uno.":
+    "Puedes modificar el título. La IA creará un apunte nuevo para tu clase.";
+}
+function revisarGuardado(t){
+  const cuenta=nodo("select","");cuenta.id="cuentaRevision";
+  const campo=nodo("label","Cuenta para revisar el texto y las páginas");campo.append(cuenta);
+  const permiso=nodo("label","","seguro"),aceptar=nodo("input","");
+  aceptar.type="checkbox";
+  permiso.append(aceptar,"Permitir servicios de pago para esta revisión");
+  const disponibles=catalogo.proveedores.filter(p=>cuentas[p]&&!motores.texto.includes(p)
+    &&(!t.datos.solo_recomendadas||catalogo.motores_recomendados.includes(p)));
+  permiso.hidden=!disponibles.some(pago);
+  const enviar=nodo("button","Iniciar los siete controles","primary"),nota=nodo("p","","note");
+  const conectar=nodo("button","Configurar otra cuenta","link");
+  conectar.onclick=()=>{$("modal").close();misCuentas()};
+  const alerta=nodo("p","","warn");alerta.setAttribute("role","alert");
+  function actualizar(){
+    const lista=disponibles.filter(p=>aceptar.checked||!pago(p));
+    opciones("cuentaRevision",lista.map(p=>[p,etiquetasIA[p]]),cuenta.value||t.datos.revisor);
+    enviar.disabled=campo.hidden=!lista.length;
+    nota.textContent=lista.length?"Se enviarán el texto, el currículo, muestras de las fuentes e imágenes de Word y PDF a la cuenta que elijas. Se consumirá cuota.":
+      "Necesitas una cuenta que pueda leer texto e imágenes y respete la selección de fuentes de este apunte.";
+  }
+  aceptar.onchange=actualizar;
+  enviar.onclick=async()=>{
+    enviar.disabled=true;
+    try{
+      const nueva=await api("revisar",{id:t.id,revisor:cuenta.value,sin_coste:!aceptar.checked});
+      $("modal").close();abrir(nueva.id);
+    }catch(e){alerta.textContent=e.message;enviar.disabled=false}
+  };
+  panel("Revisar el apunte guardado",nodo("p","Se conservará el original. Revisaremos una copia con el mismo texto y las mismas fuentes permitidas, sin redactar de nuevo."),
+    nodo("p",Object.keys(catalogo.jueces).join(" · "),"note"),campo,permiso,nota,alerta,enviar,conectar);
+  actualizar();
+}
+
 let cuentas, manual=false;
 const suscripciones=["chatgpt","claude","codex","agy","grok","ollama"];
 function preferida(){
@@ -218,7 +274,7 @@ function mostrarCalidad(datos){
       (x.auditados?". Límite inferior orientativo al 95 % de confianza: "+tasa(x.inferior)+".":"");
   }
   zona.append(nodo("p",r.auditados?tasa(r.aceptacion)+" sin errores importantes en la muestra revisada.":"Aún no hay revisiones independientes para estimar la fiabilidad.","dato"));
-  zona.append(nodo("p",resumen(r)));
+  if(r.candidatos)zona.append(nodo("p",resumen(r)));
   const detalle=nodo("details","");
   detalle.append(nodo("summary","Cómo se mide y resultados por curso"),
     nodo("p","Se cuenta la primera versión de cada trabajo que supera las siete revisiones. Solo las evaluaciones marcadas como independientes determinan el porcentaje. Una muestra pequeña o elegida a mano puede dar una impresión equivocada. El objetivo es alcanzar un 99 % sin errores importantes."),
@@ -249,7 +305,7 @@ function refrescar(){
   const ia=nuevo(), p=ia?$("proveedor").value:"local", r=$("revisor").value;
   const falta=ia&&!p, sinTema=!ia&&!tema();
   $("sinTemas").hidden=!sinTema;
-  $("deLista").hidden=ia||sinTema;
+  $("crearDesdeTema").hidden=$("deLista").hidden=ia||sinTema;
   $("campoProgramacion").hidden=!ia||!grupo().programacion;
   $("programacion").required=!$("campoProgramacion").hidden;
   $("deIA").hidden=!ia;
@@ -274,6 +330,13 @@ function refrescar(){
   $("campoVisual").hidden=falta||r==="local";
   const v=$("visual").value;
   mostrarReparto(r,falta);
+  $("activarRevision").hidden=falta||sinTema||v!=="local";
+  $("activarRevision").textContent=disponibles.length>1?"Activar los siete controles con IA":"Conectar una cuenta para la revisión completa";
+  $("rutaIA").hidden=falta||sinTema;
+  $("rutaIA").textContent=r==="local"?"Solo borrador. Puedes pasar los siete controles después desde Mis apuntes.":
+    (v==="local"?"Revisión de texto. Falta elegir una cuenta para las páginas.":"Revisión automática de texto y páginas. ")+
+    (v==="local"?"":Object.keys(catalogo.jueces).join(" · "))+
+    (soloRecomendadas()&&!sitiosMarcados().length?" Sin fuentes no se podrá comprobar la originalidad.":"");
   $("plan").hidden=![p,r,v,...revisoresExtra(reparto())].includes("chatgpt");
   const nombre=p==="gemini-web"?"Gemini":"Claude";
   $("guiaIA").hidden=!ia;
@@ -432,6 +495,8 @@ function mostrarTarea(t){
     for(const f of ["tema.docx","tema.pdf","tema.qmd"])if(t.archivos.includes(f))$("enlaces").append(enlace(t,f,etiquetas[f]));
     $("enlaces").append(enlace(t,"informe.json","Descargar informe"));
   }
+  $("revisarGuardado").hidden=activo(t)||!t.archivos.includes("tema.qmd");
+  $("revisarGuardado").onclick=()=>revisarGuardado(t);
   $("editar").hidden=activo(t)||!t.archivos.includes("tema.qmd");
   $("aprobar").hidden=t.estado!=="revision";
   $("reintentar").hidden=activo(t);
@@ -463,7 +528,7 @@ function configurar(d){
   $("programacion").value=d.programacion||"";
   grupos(d.grupo);temas(d.tema);
   document.querySelector('input[value="'+(d.tema?"catalogo":"nuevo")+'"]').checked=true;
-  $("titulo").value=d.tema?"":d.titulo;
+  $("titulo").value=d.tema?"":d.titulo;temario();
   $("centro").value=d.centro;$("sesiones").value=d.sesiones;
   $("soloRecomendadas").checked=d.solo_recomendadas===true;
   if(d.solo_recomendadas){
@@ -531,7 +596,31 @@ async function iniciar(){
   $("materia").onchange=()=>{grupos();temas();refrescar()};
   $("grupo").onchange=()=>{temas();refrescar()};
   $("cambiarModo").onclick=()=>{manual=!manual;proveedores(true);refrescar()};
+  $("crearDesdeTema").onclick=()=>{
+    const unidad=tema();
+    document.querySelector('input[value="nuevo"]').checked=true;
+    manual=false;proveedores(true);
+    $("titulo").value=unidad.titulo;$("temario").value=unidad.titulo;
+    $("sesiones").value=Math.min(30,unidad.sesiones);
+    refrescar();$("titulo").focus();
+  };
+  $("activarRevision").onclick=()=>{
+    const candidatos=Array.from($("visual").options).map(o=>o.value).filter(p=>p!=="local");
+    if(!candidatos.length)return misCuentas();
+    const motor=[$("proveedor").value,preferida()].find(p=>candidatos.includes(p))||candidatos[0];
+    if($("revisor").value==="local")$("revisor").value=motor;
+    $("visual").dataset.revisor=$("revisor").value;
+    $("visual").value=motor;
+    refrescar();$("revisor").focus();
+  };
+  $("temario").onchange=()=>{
+    $("titulo").value=$("temario").value;
+    if(!$("titulo").value)$("titulo").focus();
+    refrescar();
+  };
   $("formulario").oninput=e=>{
+    if(e.target.id==="programacion")temario();
+    if(e.target.id==="titulo"&&$("titulo").value!==$("temario").value)$("temario").value="";
     if(e.target.name==="modo"){manual=false;proveedores(true)}
     if(e.target.id==="seguro")proveedores();
     if(e.target.id==="soloRecomendadas"){manual=false;proveedores(true)}
@@ -548,11 +637,12 @@ async function iniciar(){
     }
     const d=encargo();if(!d.proveedor)return misCuentas();if(asistido(d.proveedor))asistir(d);else crear(d)};
   $("crear").onclick=()=>mostrar("inicio");
+  $("historial").disabled=false;
   $("historial").onclick=$("volver").onclick=()=>{mostrar("anteriores");consultar()};
   $("cerrar").onclick=cerrarGuia;
   $("modal").addEventListener("cancel",()=>{try{localStorage.setItem("aula.bienvenida","vista")}catch{}});
   $("ayuda").onclick=()=>panel("Cómo preparar un apunte",
-    nodo("p","Elige un tema del catálogo para trabajar sobre una copia. Para redactar uno nuevo indica el título, las sesiones y el apoyo que necesita tu grupo."),
+    nodo("p","Elige un tema del catálogo para trabajar sobre una copia. En Nuevo con IA elige un tema del temario o escribe tu título. Elige la cuenta de revisión y comprueba el resumen antes de empezar."),
     nodo("p","En Mis cuentas puedes conectar tu suscripción o guardar una clave de API. La comprobación básica permite descargar un borrador. Si la IA elegida solo lee texto, selecciona otra cuenta para revisar las páginas."),
     nodo("p","En Mis apuntes puedes retomar una revisión, consultar sus evidencias y corregir el texto. Las revisiones automáticas pueden equivocarse. Comprueba las soluciones y la presentación antes de compartir."));
   etapas(0);refrescar();

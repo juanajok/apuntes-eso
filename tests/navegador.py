@@ -57,6 +57,11 @@ def probar(page):
     page.locator("#reiniciar").click()
     expect(page.locator("#contexto")).to_have_value("")
     expect(page.locator("#tema")).to_have_value("")
+    page.select_option("#etapa","bach")
+    page.select_option("#materia",label="Historia de España")
+    page.click("#ejemplos")
+    page.get_by_role("button",name="La Hispania romana",exact=True).click()
+    expect(page.locator("#tema")).to_have_value("La Hispania romana")
     assert not errores, errores
     assert not externas, externas
 

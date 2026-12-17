@@ -53,7 +53,7 @@ def catalogo():
         numero, etapa, _ = curriculos.nivel_de(grupo)
         grupos.append(dict(id=grupo, materia=curriculos.grupos()[grupo]["materia"],
                            curso=curriculos.curso_de(grupo), numero=int(numero),
-                           etapa=etapa, temas=temas,
+                           etapa=etapa, temas=temas, temario=curriculos.temario(grupo),
                            programacion=curriculos.necesita_programacion(grupo)))
     registro = recomendadas.registro()
     return dict(grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
@@ -128,6 +128,22 @@ def configurar(datos, *, edicion=False):
         raise ValueError("Elige revisores compatibles con las fuentes recomendadas.")
     d.update(panel=panel,segundo=segundo,arbitro=arbitro)
     return d
+
+
+def revision_guardada(padre, solicitud):
+    """Recupera el QMD exacto. No se aceptan cambios de contenido ni de alcance."""
+    if padre["estado"] in ACTIVOS or "tema.qmd" not in padre["archivos"]:
+        raise ValueError("Aún no hay un texto guardado para revisar.")
+    ruta = directorio(padre)/"tema.qmd"
+    contenido = ruta.read_bytes()
+    if padre.get("huella", {}).get("tema.qmd") not in (None, hashlib.sha256(contenido).hexdigest()):
+        raise ValueError("El texto ha cambiado en el disco. Guarda una versión nueva antes de revisarlo.")
+    motor = solicitud.get("revisor")
+    if motor not in cuentas.AUTO or motor in motores.TEXTO:
+        raise ValueError("Elige una cuenta que pueda leer el texto y las páginas.")
+    datos = dict(padre["datos"], revisor=motor, visual=motor, panel={}, segundo="", arbitro="",
+                 sin_coste=solicitud.get("sin_coste", True))
+    return configurar(datos, edicion=True), contenido.decode("utf-8")
 
 
 def validar_edicion(cuerpo, original):
@@ -486,11 +502,14 @@ class Servicio(BaseHTTPRequestHandler):
                         auditar(t,d)
                     else:
                         aprobar(t)
-                elif self.path == "/crear":
+                elif self.path in ("/crear", "/revisar"):
                     if any(j["estado"] in ACTIVOS for j in TAREAS.values()):
                         raise ValueError("Ya hay un trabajo en curso.")
                     edicion = None
-                    if "id" in d:
+                    if self.path == "/revisar":
+                        padre = TAREAS[d["id"]]
+                        d, edicion = revision_guardada(padre, d)
+                    elif "id" in d:
                         padre = TAREAS[d["id"]]
                         original = leer(directorio(padre)/"tema.qmd")
                         fm, cuerpo = parte_front_matter(original)
@@ -499,7 +518,7 @@ class Servicio(BaseHTTPRequestHandler):
                         anterior = padre["datos"]
                         d = dict(anterior, proveedor="local" if anterior["tema"] else anterior["proveedor"],
                                  revisor=anterior.get("revisor", "local"), sin_coste=d.get("sin_coste", True))
-                    datos = configurar(d, edicion=edicion is not None)
+                    datos = d if self.path == "/revisar" else configurar(d, edicion=edicion is not None)
                     manual = None
                     if edicion is None and datos["proveedor"] in cuentas.MANUAL:
                         manual = importar(datos, d.get("respuesta"))

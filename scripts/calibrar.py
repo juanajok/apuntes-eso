@@ -144,6 +144,21 @@ def banco():
             i += 1
 
 
+def muestra_equilibrada(casos, pares):
+    """Elige pares completos por familia sin enviar al juez su etiqueta."""
+    seleccion = []
+    restantes = {}
+    elegidos = set()
+    for c in casos:
+        tipo = c["tipo"]
+        if not c["fallo"] and restantes.get(tipo, pares):
+            elegidos.add((tipo, c["numero"]))
+            restantes[tipo] = restantes.get(tipo, pares) - 1
+        if (tipo, c["numero"]) in elegidos:
+            seleccion.append(c)
+    return seleccion
+
+
 def candidatos():
     for grupo in sorted(apunte.GRUPOS):
         for ruta in sorted((apunte.DIR_APUNTES / grupo).glob("[0-9][0-9]-*.qmd")):
@@ -233,7 +248,12 @@ def modelo(c, args, carpeta):
             apunte.renderizar(origen, "neutro", "ambos", carpeta)
             return not jueces.visual(args, carpeta / origen.name)["ok"]
     else:
-        contexto = "Prueba parcial. Evalúa únicamente este fragmento.\n" + contexto
+        contexto = (
+            "Prueba parcial de una única actividad. Evalúa solo su corrección y adecuación al "
+            "contexto indicado. No penalices la ausencia de otras partes de la unidad, ficha, "
+            "secuencia completa, niveles de práctica ni información no necesaria para esta tarea. "
+            "Si cumple su propósito, no conviertas posibles ampliaciones en defectos.\n" + contexto
+        )
         if c["tipo"] == "pagina":
             subprocess.run(
                 ["pdftoppm", "-singlefile", "-jpeg", pagina(c, carpeta), carpeta / "vista"],
@@ -242,7 +262,10 @@ def modelo(c, args, carpeta):
             )
             fotos = [carpeta / "vista.jpg"]
             texto = "Página 1"
-    return not jueces.evaluar(args, c["juez"], texto, contexto, fotos)["ok"]
+    resultado = jueces.evaluar(args, c["juez"], texto, contexto, fotos)
+    if hasattr(args, "lecturas"):
+        args.lecturas.append(resultado)
+    return not resultado["ok"]
 
 
 def porcentaje(a, b):
@@ -273,6 +296,7 @@ def ejecutar(casos, args):
     resultados = {}
     repetidos = []
     for c in casos:
+        args.lecturas = []
         with TemporaryDirectory() as tmp:
             carpeta = Path(tmp)
             votos = [
@@ -280,6 +304,10 @@ def ejecutar(casos, args):
                 for _ in range(args.repeticiones)
             ]
         resultados[c["id"]] = dict(fallo=c["fallo"], votos=votos)
+        if args.lecturas and c["tipo"]!="experto":
+            resultados[c["id"]]["lecturas"] = args.lecturas
+        if args.proveedor != "local":
+            print(f"{len(resultados)} · {c['juez']}",flush=True)
         if None in votos:
             continue
         if len(votos) > 1:
@@ -338,6 +366,7 @@ def main():
     cli.add_argument("--permitir-pago", action="store_true")
     cli.add_argument("--repeticiones", type=int, choices=range(1, 11), default=1)
     cli.add_argument("--limite", type=int, help="Número máximo de casos a evaluar")
+    cli.add_argument("--pares", type=int, help="Pares correctos y alterados por familia sintética")
     cli.add_argument("--dimension", choices=jueces.UMBRALES)
     cli.add_argument("--comparar", type=Path)
     cli.add_argument("--salida", type=Path, default=Path("salida/calibracion.json"))
@@ -355,6 +384,10 @@ def main():
     casos = list(expertos(args.expertos) if args.expertos else banco())
     if args.dimension:
         casos = [c for c in casos if c["juez"] == args.dimension]
+    if args.pares is not None:
+        if args.pares < 1 or args.expertos or args.limite:
+            cli.error("Elige pares sintéticos completos sin --limite ni --expertos.")
+        casos = muestra_equilibrada(casos, args.pares)
     if args.limite is not None:
         if args.limite < 1:
             cli.error("El límite de casos debe ser positivo.")

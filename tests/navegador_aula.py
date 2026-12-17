@@ -52,6 +52,11 @@ def probar(browser, url, motor, tmp):
     expect(page.locator("#sinTemas")).to_be_visible()
     page.get_by_role("button", name="Crear un apunte nuevo").click()
     expect(page.locator("#titulo")).to_be_focused()
+    page.select_option("#temario",index=1)
+    assert page.input_value("#titulo")==page.input_value("#temario")!=""
+    assert page.evaluate('encargo().tema')==""
+    page.select_option("#temario",value="")
+    expect(page.locator("#titulo")).to_have_value("")
     page.select_option("#etapa","bach")
     page.select_option("#materia",label="Historia de España")
     expect(page.locator("#grupo")).to_have_value("historia-de-espana/2bach")
@@ -181,7 +186,12 @@ def probar_revision(page):
         page.locator("#materia").select_option(label="Física y Química")
         page.locator("#grupo").select_option("fisica-quimica/3eso")
         page.locator(".modos label").nth(1).click()
+        page.select_option("#temario",label="El movimiento")
+        expect(page.locator("#titulo")).to_have_value("El movimiento")
+        assert page.evaluate('encargo().tema')==""
         page.locator("#titulo").fill("Energía en casa")
+        expect(page.locator("#temario")).to_have_value("")
+        expect(page.locator("#rutaIA")).to_contain_text("Originalidad")
         expect(page.locator("#proveedor")).to_have_value("chatgpt")
         expect(page.locator("#revisor")).to_have_value("chatgpt")
         page.locator("#empezar").click()
@@ -189,6 +199,22 @@ def probar_revision(page):
         expect(page.locator("#estado")).to_have_text("Pendiente de tu aprobación", timeout=120000)
         assert len(llamadas) >= 8 and llamadas[-1][1]
         expect(page.locator("#resultados .ok")).to_have_count(7)
+        inicial = list(aula.TAREAS.values())[-1]
+        anterior = (aula.directorio(inicial)/"tema.qmd").read_bytes()
+        llamadas.clear()
+        page.click("#revisarGuardado")
+        page.select_option("#cuentaRevision","chatgpt")
+        page.get_by_role("button", name="Iniciar los siete controles").click()
+        expect(page.locator("#modal")).not_to_be_visible()
+        expect(page.locator("#enlaces a[href$='tema.pdf']:not([href*='"+inicial["id"]+"'])")).to_be_visible(timeout=120000)
+        expect(page.locator("#estado")).to_have_text("Pendiente de tu aprobación",timeout=120000)
+        final=list(aula.TAREAS.values())[-1]
+        assert final["anterior"]==inicial["id"]
+        assert (aula.directorio(final)/"tema.qmd").read_bytes()==anterior
+        assert len(final["jueces"])==7 and llamadas and all("EVALUADOR INDEPENDIENTE" in p for p,_ in llamadas)
+        page.get_by_role("button",name="← Mis apuntes").click()
+        page.locator("#lista .item").nth(1).click()
+        expect(page.locator("#aprobar")).to_be_visible()
         page.locator("#aprobar").click()
         page.get_by_role("button", name="Confirmar aprobación").click()
         expect(page.locator("#estado")).to_have_text("Aprobado por el docente")

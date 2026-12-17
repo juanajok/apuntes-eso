@@ -8,7 +8,11 @@ de San Gabriel e IES La Fortuna.
 ## Catálogo curricular de Madrid
 
 Elige una etapa, una asignatura y un curso. «Del catálogo» muestra los apuntes
-ya preparados y «Nuevo con IA» permite crear apuntes para las nuevas materias.
+ya preparados. En «Nuevo con IA», abre **Elegir del temario** para elegir una
+unidad o un contenido del currículo local. Puedes adaptar el título o escribir
+uno propio. El listado extrae propuestas de los encabezados y viñetas del currículo,
+sin consultas a la IA. La lista es orientativa y el encargo incluye el currículo
+del grupo completo.
 Los 140 temas de ciencias y matemáticas siguen disponibles. Las combinaciones
 añadidas parten de los extractos curriculares del BOCM o del BOE. Primaria usa
 el ciclo correspondiente. Para las optativas que concreta el centro, pega
@@ -78,7 +82,9 @@ bash "Abrir Aula Clara.sh"
 1. **Del catálogo** prepara una copia de un tema. Elige la asignatura, el curso,
    el tema y el membrete. La opción local funciona sin conexión y permite
    descargar borradores. Comprueba la estructura y las coincidencias literales
-   con los textos disponibles en `extraccion/crudo/`.
+   con los textos disponibles en `extraccion/crudo/`. Para revisar la copia con IA,
+   pulsa **Activar los siete controles con IA**. Para una redacción nueva sobre la
+   misma unidad, pulsa **Crear un apunte nuevo con IA sobre este tema**.
 2. **Nuevo con IA** permite indicar título, sesiones y apoyos. Antes de empezar
    comprueba qué cuenta vas a usar. Los proveedores elegidos pueden recibir el contenido,
    el currículo, las instrucciones, hasta seis fragmentos de 70 palabras de
@@ -90,7 +96,11 @@ bash "Abrir Aula Clara.sh"
    rondas de corrección automática. Los temas existentes y las ediciones
    requieren tus propias correcciones. Al editar se crea otra versión.
 4. **Mis apuntes** permite retomar trabajos, abrir el informe JSON y descargar
-   Word, PDF y QMD. Para ver las figuras del QMD fuera de la aplicación copia
+   Word, PDF y QMD. Abre un trabajo con texto guardado y pulsa **Pasar los siete
+   controles con IA**. Elige la cuenta y confirma con **Iniciar los siete controles**.
+   Se revisa una copia del texto exacto, conservando las fuentes permitidas. Se
+   vuelven a generar Word y PDF si el texto supera los controles previos.
+   Para ver las figuras del QMD fuera de la aplicación copia
    también su carpeta `figuras/`. Antes de aprobar, lee las soluciones y
    abre ambos documentos. Los archivos aprobados permanecen en el equipo.
 
