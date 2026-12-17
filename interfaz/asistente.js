@@ -39,6 +39,25 @@ function usarPlan(p){
   $("proveedor").value=p;$("revisor").value=p;
   cerrarGuia();refrescar();
 }
+function usarApi(p){
+  $("seguro").checked=false;
+  if(soloRecomendadas()&&!catalogo.motores_recomendados.includes(p)){
+    pasoGuia("Esta cuenta no admite las fuentes seleccionadas","Mis cuentas",
+      nodo("p","Para mantener la búsqueda limitada a sitios recomendados, elige otra cuenta compatible. Puedes cambiar las fuentes en el formulario."),atras());
+    $("seguro").checked=true;
+    return;
+  }
+  manual=false;
+  document.querySelector('input[value="nuevo"]').checked=true;
+  proveedores();
+  $("proveedor").value=p;
+  $("revisor").value=p;
+  refrescar();
+  cerrarGuia();
+  if(motores.texto.includes(p)){
+    $("explica").textContent+=" Este servicio solo revisa texto. Elige otra cuenta para comprobar las páginas de Word y PDF.";
+  }
+}
 async function datosGuia(){
   [cuentas,motores]=await Promise.all([api("cuentas"),api("motores")]);
   for(const [p,s] of Object.entries(motores.servicios))etiquetasIA[p]=s.nombre+" · API";
@@ -125,7 +144,8 @@ function formularioApi(actual="openai"){
   const campo=(titulo,input)=>{const l=nodo("label",titulo);l.append(input);return l};
   const grupo=[nodo("p","Una clave de API permite que Aula Clara use un servicio que puede cobrar por consulta. Si tienes una suscripción de chat, vuelve al paso anterior."),
     campo("¿Quién te ha dado la clave?",servicio)];
-  if(cuentas[actual])grupo.push(nodo("p","Modelo actual · "+cuentas[actual],"indicacion"));
+  if(cuentas[actual])grupo.push(nodo("p","Modelo actual · "+cuentas[actual],"indicacion"),
+    accion("Usar "+nombre+" para redactar y revisar",()=>usarApi(actual),"primary"));
   const ver=operacion("Comprobar y ver modelos","Consultando los modelos disponibles…",async salida=>{
     const secreto=clave.value.trim();
     if(!secreto)throw Error("Pega la clave en el recuadro.");
@@ -142,7 +162,8 @@ function formularioApi(actual="openai"){
       await datosGuia();proveedores();refrescar();
       if(resultado.isConnected)pasoGuia("Servicio guardado","3 de 3 · "+nombre,
         nodo("p","El bloqueo de pago sigue activo de forma predeterminada. Para usar esta clave, desmarca «Bloquear los servicios de pago» en el formulario y elige "+nombre+". Cada trabajo puede hacer varias consultas."),
-        accion("Volver al apunte",cerrarGuia,"primary"),atras());
+        accion("Usar "+nombre+" para redactar y revisar",()=>usarApi(actual),"primary"),
+        accion("Volver al apunte",cerrarGuia,"link"),atras());
     });
     pasoGuia("Elige el modelo","3 de 3 · "+nombre,
       nodo("p","Hemos recibido la lista del proveedor. La consulta del catálogo no comprueba saldo ni genera texto. Elige un modelo de conversación. Para revisar las páginas debe admitir imágenes."),

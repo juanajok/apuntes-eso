@@ -10,7 +10,7 @@ import re
 import secrets
 import shutil
 import subprocess
-from threading import RLock
+from threading import BoundedSemaphore, RLock
 from types import SimpleNamespace
 import webbrowser
 
@@ -18,6 +18,7 @@ import yaml
 
 from urllib.parse import parse_qsl
 
+import brain
 import clientes
 import motores
 import recomendadas
@@ -126,6 +127,16 @@ def configurar(datos, *, edicion=False):
         raise ValueError("Las API de pago están bloqueadas para este trabajo.")
     if d["solo_recomendadas"] and any(p and p not in recomendadas.MOTORES for p in adicionales):
         raise ValueError("Elige revisores compatibles con las fuentes recomendadas.")
+    simultaneas = datos.get("simultaneas", brain.JUECES_SIMULTANEOS)
+    por_proveedor = datos.get("simultaneas_por_proveedor", {})
+    contraste = datos.get("contrastar_originalidad", False)
+    if (type(simultaneas) is not int or not 1 <= simultaneas <= brain.JUECES_SIMULTANEOS
+            or not isinstance(por_proveedor, dict)
+            or any(p not in cuentas.AUTO or type(n) is not int or not 1 <= n <= brain.JUECES_SIMULTANEOS
+                   for p, n in por_proveedor.items()) or type(contraste) is not bool):
+        raise ValueError("Revisa las opciones de rendimiento.")
+    d.update(simultaneas=simultaneas, simultaneas_por_proveedor=por_proveedor,
+             contrastar_originalidad=contraste)
     d.update(panel=panel,segundo=segundo,arbitro=arbitro)
     return d
 
@@ -208,7 +219,7 @@ def aprobar(t):
 
 def revisar(t, args, texto, curriculo, ruta, referencias=None):
     actualizar(t, paso="Comprobando estructura y coincidencias literales")
-    informe = valida(ruta)
+    informe = calidad.etapa(t, "Validación del QMD", valida, ruta)
     for aviso in informe.avisos:
         if "preguntas de autoevaluación" in aviso:
             informe.error(aviso)
@@ -221,7 +232,8 @@ def revisar(t, args, texto, curriculo, ruta, referencias=None):
         fragmentos = [f'{f["titulo"]} — {f["fragmento"]}' for f in referencias]
     elif args.proveedor != "local":
         _, fragmentos = jueces.muestras(texto)
-    control = controles.analizar(texto, [f.partition(" — ")[2] for f in fragmentos])
+    control = calidad.etapa(t, "Controles locales", controles.analizar, texto,
+                            [f.partition(" — ")[2] for f in fragmentos])
     avisos = informe.avisos+control["avisos"]
     if any(v>=.8 for v in control["similitud"]):
         avisos.append("Hay vocabulario muy parecido en una muestra. Revisa si corresponde citarla.")
@@ -229,11 +241,10 @@ def revisar(t, args, texto, curriculo, ruta, referencias=None):
                muestras=[f.split(" — ")[0] for f in fragmentos])
     if control["errores"] or args.proveedor=="local":
         return control["errores"]
-    errores = []
+    encargos = []
     for nombre in jueces.UMBRALES:
         if nombre == "Presentación":
             continue
-        actualizar(t, paso="Revisión de " + nombre.lower())
         contexto = ""
         if nombre == "Currículo":
             contexto = curriculo
@@ -250,11 +261,12 @@ def revisar(t, args, texto, curriculo, ruta, referencias=None):
                 actualizar(t, avisos=t["avisos"]+["Sin muestras afines para revisar la originalidad."])
                 continue
             contexto += "\n" + "\n".join(fragmentos)
-        juicio = jueces.cruzar(args, nombre, texto, contexto)
-        actualizar(t, jueces=t["jueces"]+[juicio])
-        if not juicio["ok"]:
-            errores.append(json.dumps({k:v for k,v in juicio.items() if k!="lecturas"}, ensure_ascii=False))
-    return errores
+        encargos.append((nombre, contexto))
+    actualizar(t, paso="Revisando el contenido en paralelo")
+    dictamenes = calidad.etapa(t, "Jueces de contenido", brain.revisar_contenido, args, texto, encargos)
+    actualizar(t, jueces=dictamenes)
+    return [json.dumps({k: v for k, v in juicio.items() if k != "lecturas"}, ensure_ascii=False)
+            for juicio in dictamenes if not juicio["ok"]]
 
 
 def preparar_nuevo(args):
@@ -284,15 +296,20 @@ def importar(datos, respuesta):
     return respuesta
 
 
-def procesar(t, edicion=None, manual=None):
+def procesar(t, edicion=None, manual=None, continuar=None):
     args = SimpleNamespace(**t["datos"], modelo=None, consumo=t["consumo"])
     revision = SimpleNamespace(**vars(args))
     revision.proveedor = args.revisor
+    revision.dictamenes_previos = {}
+    revision.lotes_visuales = {}
+    limites = getattr(args, "simultaneas_por_proveedor", {})
+    revision.limites_proveedor = {p: BoundedSemaphore(limites.get(p, getattr(args, "simultaneas", 3)))
+                                  for p in cuentas.AUTO}
     carpeta = directorio(t)
     ruta = carpeta / "tema.qmd"
     actualizar(t, estado="trabajando", paso="Preparando la unidad")
-    materia, nivel = args.grupo.split("/")
-    curriculo, _, permitidos = curriculos.ficha(args.grupo, getattr(args, "programacion", ""))
+    _, nivel = args.grupo.split("/")
+    curriculo, referencia_curricular, permitidos = curriculos.ficha(args.grupo, getattr(args, "programacion", ""))
     if permitidos is None:
         permitidos = criterios(curriculo, nivel)
     nuevo = not args.tema and edicion is None
@@ -305,46 +322,82 @@ def procesar(t, edicion=None, manual=None):
         texto = edicion
     if nuevo:
         encargo, ficha, oficiales, fuente = preparar_nuevo(args)
-        prompt = encargo
-    referencias = None
-    avisos_fuentes = []
-    if getattr(args, "solo_recomendadas", False):
-        actualizar(t, paso="Consultando páginas recomendadas")
-        referencias, avisos_fuentes = recomendadas.extractos(args.grupo, args.titulo, args.sitios_recomendados)
-        if not args.sitios_recomendados:
-            avisos_fuentes.append("Consulta limitada al currículo. No se seleccionaron sitios.")
-        elif not referencias:
-            avisos_fuentes.append("No se encontraron páginas recomendadas para este tema. Usaremos el currículo disponible.")
-        actualizar(t, paginas_consultadas=[{k: v for k, v in f.items() if k != "fragmento"} for f in referencias])
-        if nuevo:
-            encargo += "\n" + recomendadas.SIN_BUSQUEDA + "\nPÁGINAS RECOMENDADAS\n"
-            encargo += json.dumps([f for f in referencias if not f.get("solo_contraste")], ensure_ascii=False)
-            prompt = encargo
-    # El corpus se comparte dentro de la tarea, nunca entre revisiones de distintos trabajos.
+    automatico = nuevo and manual is None
+    if automatico:
+        brain.guardar(carpeta, "encargo.json", dict(titulo=args.titulo, grupo=args.grupo,
+                      sesiones=args.sesiones, contexto=args.contexto, centro=args.centro))
+    actualizar(t, paso="Preparando el dossier de fuentes")
+    dossier = calidad.etapa(t, "Fuentes", brain.recopilar, args, curriculo, referencia_curricular, permitidos)
+    plan, tareas, respuesta = None, [], None
+    borrador_apto = continuar is not None
+    if continuar is not None:
+        respuesta = continuar["texto"]
+        tareas = brain.correcciones(continuar["errores"], continuar["jueces"])
+        plan = continuar.get("plan")
+    # El corpus se comparte dentro de la tarea, nunca entre trabajos.
     solapamiento._CACHE.clear()
-    for vuelta in range(4 if nuevo else 1):
+    for vuelta in range(1 + brain.MAX_CORRECCIONES if automatico else 1):
         args.vuelta = revision.vuelta = vuelta
         actualizar(t, controles={}, vuelta=vuelta, jueces=[], archivos=[], avisos=[], muestras=[], comprobado=False)
-        if nuevo:
-            actualizar(t, paso="Corrigiendo el borrador" if vuelta else "Redactando el tema")
-            respuesta = manual if manual is not None else calidad.llamar(consultar,args,"Redacción",prompt)
+        revisa_fuentes = [p for p in tareas if p["responsable"] == "Collector"]
+        if revisa_fuentes:
+            actualizar(t, paso="Contrastando las fuentes de los hallazgos de rigor")
+            dossier = calidad.etapa(t, "Fuentes", brain.ampliar_dossier, args, dossier, revisa_fuentes)
+        referencias = dossier["referencias"]
+        if referencias is not None:
+            actualizar(t, paginas_consultadas=[{k: v for k, v in f.items() if k != "fragmento"} for f in referencias])
+        if automatico:
+            if vuelta == 0 or revisa_fuentes:
+                brain.guardar(carpeta, f"dossier-{vuelta}.json", dossier)
+            cambios_plan = [p for p in tareas if p["responsable"] in ("Architect", "Collector")]
+            if (plan is None and continuar is None) or cambios_plan:
+                actualizar(t, paso="Diseñando la secuencia didáctica")
+                plan = calidad.etapa(t, "Diseño didáctico", brain.disenar, consultar, args, dossier, plan, cambios_plan)
+                brain.guardar(carpeta, f"plan-{vuelta}.json", plan)
+            base = encargo
+            if referencias is not None:
+                base += "\n" + recomendadas.SIN_BUSQUEDA + "\nPÁGINAS RECOMENDADAS\n"
+                base += json.dumps(brain.fuentes_redaccion(dossier), ensure_ascii=False)
+            actualizar(t, paso="Corrigiendo el borrador" if vuelta or continuar else "Redactando el tema")
+            borrador = respuesta
+            if borrador_apto and tareas and not cambios_plan:
+                prompt = brain.prompt_redaccion(base, plan, tareas, borrador, fragmentos=True)
+                cambios = calidad.etapa(t, "Redacción", calidad.llamar, consultar, args, "Corrección por fragmentos", prompt)
+                try:
+                    respuesta = brain.aplicar_fragmentos(borrador, cambios)
+                except ValueError:
+                    actualizar(t, paso="Solicitando una corrección completa")
+                    prompt = brain.prompt_redaccion(base, plan, tareas, borrador)
+                    respuesta = calidad.etapa(t, "Redacción", calidad.llamar, consultar, args, "Redacción", prompt)
+            else:
+                prompt = brain.prompt_redaccion(base, plan, tareas, borrador)
+                respuesta = calidad.etapa(t, "Redacción", calidad.llamar, consultar, args, "Redacción", prompt)
+            borrador_apto = False
+        elif nuevo:
+            respuesta = manual
         errores = []
         try:
             if nuevo:
                 texto = componer(respuesta, ficha, oficiales, fuente)
+                borrador_apto = True
             fm, cuerpo = parte_front_matter(texto)
             meta = yaml.safe_load(fm)
             if not isinstance(meta, dict) or not controles.criterios_validos(meta.get("criterios_evaluacion"),permitidos):
                 raise ValueError("Hay criterios que no pertenecen a este curso.")
             ruta.write_text(texto, encoding="utf-8")
             actualizar(t, archivos=["tema.qmd"])
-            errores = revisar(t, revision, texto, curriculo, ruta, referencias)
-            if avisos_fuentes:
-                actualizar(t, avisos=t["avisos"]+avisos_fuentes)
+            fallo = controles.numeracion_autoevaluacion(cuerpo) if automatico else None
+            errores = controles.referencias_didacticas(meta, cuerpo, plan)
+            if fallo:
+                errores.append(fallo)
+            if not errores:
+                errores = revisar(t, revision, texto, curriculo, ruta, referencias)
+            if dossier["avisos"]:
+                actualizar(t, avisos=t["avisos"] + dossier["avisos"])
             if not errores:
                 actualizar(t, paso="Componiendo Word y PDF")
-                renderizar(ruta, args.centro, "ambos", carpeta)
-                cantidad = jueces.comprueba_archivos(ruta)
+                calidad.etapa(t, "Maquetación", renderizar, ruta, args.centro, "ambos", carpeta)
+                cantidad = calidad.etapa(t, "Integridad de archivos", jueces.comprueba_archivos, ruta)
                 with ruta.with_suffix(".pdf").open("rb") as pdf:
                     es_pdf = pdf.read(5) == b"%PDF-"
                 if es_pdf:
@@ -355,7 +408,7 @@ def procesar(t, edicion=None, manual=None):
                     actualizar(t, paso="Inspeccionando las páginas de Word y PDF")
                     paginas = SimpleNamespace(**vars(revision))
                     paginas.proveedor = args.visual
-                    visual = jueces.visual(paginas, ruta)
+                    visual = calidad.etapa(t, "Presentación", jueces.visual, paginas, ruta)
                     actualizar(t, jueces=t["jueces"]+[visual])
                     if not visual["ok"]:
                         errores.append(json.dumps({k:v for k,v in visual.items() if k!="lecturas"}, ensure_ascii=False))
@@ -366,18 +419,24 @@ def procesar(t, edicion=None, manual=None):
             actualizar(t, estado="revision" if completo else "borrador", huella=huella(t),
                        paso="Pendiente de tu aprobación" if completo else "Borrador disponible")
             return
-        registro = dict(vuelta=vuelta, errores=errores, jueces=t["jueces"], controles=t["controles"])
-        actualizar(t, historial=t["historial"]+[registro])
-        if not nuevo or manual is not None or vuelta == 3:
-            actualizar(t, estado="bloqueado", paso="Necesita correcciones", errores=errores)
+        nuevas = brain.correcciones(errores, t["jueces"])
+        # Un hallazgo concreto repetido exige cambiar el diagnóstico. Los errores
+        # de estructura sin dictamen conservan el presupuesto de reintentos.
+        repetidos = [p for p in nuevas if "juez" in p and p in tareas]
+        persistente = bool(repetidos and vuelta >= 2)
+        registro = dict(vuelta=vuelta, errores=errores, jueces=t["jueces"],
+                        controles=t["controles"], correcciones=nuevas)
+        actualizar(t, historial=t["historial"] + [registro])
+        if not automatico or vuelta == brain.MAX_CORRECCIONES or persistente:
+            paso = "Hallazgos persistentes. Revisión docente necesaria" if persistente else "Necesita correcciones"
+            actualizar(t, estado="bloqueado", paso=paso, errores=errores)
             return
-        prompt = (encargo + "\nCORRECCIÓN. Devuelve el tema completo. Modifica solo las partes "
-                  "afectadas por estos hallazgos:\n" + "\n".join(errores) + "\nBORRADOR\n" + respuesta)
+        tareas = nuevas
 
 
-def ejecutar(t, edicion=None, manual=None):
+def ejecutar(t, edicion=None, manual=None, continuar=None):
     try:
-        procesar(t, edicion, manual)
+        calidad.etapa(t, "Total", procesar, t, edicion, manual, continuar)
     except Exception as exc:
         mensaje = str(exc)
         if isinstance(exc, subprocess.CalledProcessError):
@@ -385,6 +444,18 @@ def ejecutar(t, edicion=None, manual=None):
         actualizar(t, estado="error", paso="Proceso interrumpido", errores=[mensaje[:800]])
     finally:
         actualizar(t,gasto=calidad.gasto(t))
+
+
+def preparar_borrador(t):
+    try:
+        actualizar(t, estado="trabajando", paso="Preparando documentos del borrador")
+        ruta = directorio(t)/"tema.qmd"
+        renderizar(ruta, t["datos"]["centro"], "ambos", directorio(t))
+        jueces.comprueba_archivos(ruta)
+        actualizar(t, archivos=["tema.qmd", "tema.docx", "tema.pdf"],
+                   estado="bloqueado", paso="Borrador disponible con revisiones pendientes")
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        actualizar(t, estado="bloqueado", paso="No se pudo preparar el borrador", avisos=t.get("avisos", [])+[str(exc)[:300]])
 
 
 class Servicio(BaseHTTPRequestHandler):
@@ -502,11 +573,33 @@ class Servicio(BaseHTTPRequestHandler):
                         auditar(t,d)
                     else:
                         aprobar(t)
-                elif self.path in ("/crear", "/revisar"):
+                elif self.path == "/borrador":
+                    if any(j["estado"] in ACTIVOS for j in TAREAS.values()):
+                        raise ValueError("Ya hay un trabajo en curso.")
+                    t = TAREAS[d["id"]]
+                    if t["estado"] != "bloqueado" or "tema.qmd" not in t["archivos"]:
+                        raise ValueError("No hay un borrador disponible para preparar.")
+                    actualizar(t, estado="cola", paso="En espera")
+                    COLA.submit(preparar_borrador, t)
+                elif self.path in ("/crear", "/revisar", "/continuar"):
+
                     if any(j["estado"] in ACTIVOS for j in TAREAS.values()):
                         raise ValueError("Ya hay un trabajo en curso.")
                     edicion = None
-                    if self.path == "/revisar":
+                    continuar = None
+                    if self.path == "/continuar":
+                        padre = TAREAS[d["id"]]
+                        if padre["estado"] != "bloqueado" or "tema.qmd" not in padre["archivos"]:
+                            raise ValueError("No hay un borrador bloqueado para corregir.")
+                        datos = configurar(dict(padre["datos"], sin_coste=d.get("sin_coste", True)))
+                        if datos["tema"] or datos["proveedor"] not in cuentas.AUTO:
+                            raise ValueError("Este apunte necesita edición manual para continuar.")
+                        continuar = dict(texto=leer(directorio(padre)/"tema.qmd"),
+                                         errores=padre.get("errores", []), jueces=padre["jueces"])
+                        planes = sorted(directorio(padre).glob("plan-*.json"))
+                        if planes:
+                            continuar["plan"] = json.loads(planes[-1].read_text(encoding="utf-8"))
+                    elif self.path == "/revisar":
                         padre = TAREAS[d["id"]]
                         d, edicion = revision_guardada(padre, d)
                     elif "id" in d:
@@ -518,15 +611,16 @@ class Servicio(BaseHTTPRequestHandler):
                         anterior = padre["datos"]
                         d = dict(anterior, proveedor="local" if anterior["tema"] else anterior["proveedor"],
                                  revisor=anterior.get("revisor", "local"), sin_coste=d.get("sin_coste", True))
-                    datos = d if self.path == "/revisar" else configurar(d, edicion=edicion is not None)
+                    if self.path != "/continuar":
+                        datos = d if self.path == "/revisar" else configurar(d, edicion=edicion is not None)
                     manual = None
                     if edicion is None and datos["proveedor"] in cuentas.MANUAL:
                         manual = importar(datos, d.get("respuesta"))
                     t = iniciar(datos)
-                    if edicion is not None:
+                    if edicion is not None or continuar is not None:
                         t["anterior"] = padre["id"]
                     TAREAS[t["id"]] = t
-                    COLA.submit(ejecutar, t, edicion, manual)
+                    COLA.submit(ejecutar, t, edicion, manual, continuar)
                 else:
                     return self.send_error(404)
             self.responder({"id": t["id"]})

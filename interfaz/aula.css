@@ -151,3 +151,12 @@ dialog::backdrop{background:#091e4266}
 #revisarGuardado{color:#0747a6;background:var(--soft);white-space:normal}
 #crearDesdeTema,#activarRevision{display:block;text-align:left;margin:0 0 18px;font-size:14px}
 #ayudaTema{margin-bottom:16px}
+
+#progresoTrabajo{margin:18px 0;padding:16px;background:#f4f8ff;border-radius:10px}
+#progresoTrabajo p{margin:12px 0 0}
+#progresoTrabajo .note{margin-top:8px}
+#progresoTrabajo .fasesTrabajo{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+#progresoTrabajo .fasesTrabajo li{display:block;flex:none;padding:5px 9px;border-radius:6px;background:#e6ecf5;color:#526581;font-size:13px;text-align:left}
+#progresoTrabajo .fasesTrabajo li:after{display:none}
+#progresoTrabajo .fasesTrabajo .actual{background:#0c66e4;color:white;font-weight:650}
+#progresoTrabajo .fasesTrabajo .completada{background:#e2f3ec;color:#146c53}

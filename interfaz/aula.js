@@ -188,6 +188,28 @@ function reparto(){
 function revisoresExtra(d){
   return [...new Set([...Object.values(d.panel||{}),d.segundo,d.arbitro].filter(Boolean))];
 }
+function limitesPorProveedor(){
+  return Object.fromEntries([...$("limitesProveedor").querySelectorAll("select")]
+    .filter(s=>s.value).map(s=>[s.dataset.proveedor,Number(s.value)]));
+}
+function mostrarLimites(proveedores){
+  const zona=$("limitesProveedor"),clave=JSON.stringify(proveedores);
+  if(zona.dataset.clave===clave)return;
+  zona.dataset.clave=clave;
+  const anteriores=limitesPorProveedor();
+  zona.replaceChildren();
+  for(const proveedor of proveedores){
+    const label=nodo("label","Límite para "+etiquetasIA[proveedor]),select=nodo("select","");
+    select.dataset.proveedor=proveedor;
+    for(const valor of ["",1,2,3]){
+      const opcion=nodo("option",valor||"Usar límite general");
+      opcion.value=valor;
+      select.append(opcion);
+    }
+    select.value=anteriores[proveedor]||"";
+    label.append(select);zona.append(label);
+  }
+}
 function mostrarReparto(r,falta){
   const cuentas=Array.from($("revisor").options).filter(o=>o.value!=="local"&&o.value!==r);
   const zona=$("reparto");
@@ -211,6 +233,7 @@ function mostrarReparto(r,falta){
   opciones("arbitro",[["","Conservar la revisión más exigente"],...arbitros.map(o=>[o.value,o.text])],
            $("elegirArbitro").hidden?"":$("arbitro").value);
   const extra=revisoresExtra(reparto());
+  mostrarLimites(r&&r!=="local"&&!falta?[r,...extra]:[]);
   $("destinos").textContent=extra.length?"También enviaremos material a "+extra.map(p=>etiquetasIA[p]).join(", ")+".":"";
   $("destinos").hidden=!extra.length;
 }
@@ -259,9 +282,24 @@ function calidadTrabajo(t){
     const euros=n=>n.toLocaleString("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:6});
     info.append(nodo("p",g.tokens+" unidades de texto (tokens) comunicadas en "+g.medidas+" de "+g.consultas+" consultas. "+
       (g.euros===null?"Coste desconocido. Faltan tarifas o datos de uso.":"Coste estimado "+euros(g.euros)+(g.por_hallazgo===null?"":" · "+euros(g.por_hallazgo)+" por observación")+".")));
-    if(t.consumo.some(f=>f.rol==="Redacción")&&t.consumo.some(f=>f.rol!=="Redacción"&&f.proveedor===d.proveedor))
+    if(t.consumo.some(f=>f.rol==="Redacción")&&t.consumo.some(f=>Object.hasOwn(catalogo.jueces,f.rol)&&f.proveedor===d.proveedor))
       info.append(nodo("p","La redacción y parte de la revisión comparten proveedor. Pueden cometer errores similares."));
     info.append(nodo("p","Las notas expresan el cumplimiento de los criterios. La fiabilidad histórica se consulta en Mis apuntes."));
+  }
+  if(t.tiempos?.Total){
+    const segundos=n=>n.toLocaleString("es-ES",{maximumFractionDigits:2})+" s";
+    info.append(nodo("p","Tiempo total "+segundos(t.tiempos.Total)+
+      (g.primera_ronda?" · Superó la revisión en la primera ronda.":"")));
+    for(const [etapa,duracion] of Object.entries(t.tiempos)){
+      if(etapa!=="Total")info.append(nodo("p",etapa+" · "+segundos(duracion)));
+    }
+    for(const [rol,uso] of Object.entries(g.roles||{})){
+      const medicion=uso.medidas?" · "+uso.tokens+" tokens en "+uso.medidas+" consultas medidas":" · Sin medición de tokens";
+      info.append(nodo("p",rol+" · "+uso.consultas+" consultas"+medicion));
+    }
+    for(const [juez,bloqueos] of Object.entries(g.bloqueos||{})){
+      info.append(nodo("p",juez+" · "+bloqueos+" rondas bloqueadas"));
+    }
   }
   zona.append(info);
 }
@@ -328,6 +366,7 @@ function refrescar(){
   opciones("visual",disponibles.map(o=>[o.value,o.value==="local"?"Yo revisaré las páginas · Borrador":o.text]),visual);
   $("visual").dataset.revisor=r;
   $("campoVisual").hidden=falta||r==="local";
+  $("rendimiento").hidden=falta||r==="local";
   const v=$("visual").value;
   mostrarReparto(r,falta);
   $("activarRevision").hidden=falta||sinTema||v!=="local";
@@ -344,7 +383,7 @@ function refrescar(){
     "Abre Mis cuentas para elegir tu suscripción o guardar una clave de API. Si ya guardaste una clave, desmarca el bloqueo de pago para usarla. Después, Aula Clara podrá escribir, revisar y corregir el apunte sin que tengas que cambiar de pestaña.":
     asistido(p)?
     "Aula Clara prepara el mensaje. Tú lo envías a "+nombre+" en otra pestaña y traes aquí la respuesta. Te guiaremos paso a paso.":
-    "Aula Clara enviará tus indicaciones y el currículo a "+etiquetasIA[p]+" y recibirá el apunte automáticamente. Puede pedir hasta tres correcciones.";
+    "Aula Clara usará "+etiquetasIA[p]+" para diseñar la secuencia didáctica y redactar el apunte. Puede pedir hasta tres correcciones.";
   $("limite").textContent=$("seguro").checked?"Tu cuenta personal mantiene sus propios límites de uso y posibles cargos.":
     "Cada consulta con una clave de API puede generar un cargo. La revisión requiere varias consultas.";
   $("explica").textContent=r==="local"?"Comprobamos la estructura y los criterios del curso. "+
@@ -418,6 +457,8 @@ function encargo(){
   return {...reparto(),grupo:grupo().id,tema:nuevo()?"":tema().id,titulo:$("titulo").value,
     centro:$("centro").value,proveedor:nuevo()?$("proveedor").value:"local",revisor:$("revisor").value,visual:$("visual").value,sin_coste:$("seguro").checked,
     sesiones:nuevo()?Number($("sesiones").value):tema().sesiones,
+    simultaneas:Number($("simultaneas").value),simultaneas_por_proveedor:limitesPorProveedor(),
+    contrastar_originalidad:$("contrastarOriginalidad").checked,
     solo_recomendadas:soloRecomendadas(),sitios_recomendados:sitiosMarcados(),
     programacion:nuevo()&&grupo().programacion?$("programacion").value:"",
     contexto:nuevo()?$("apoyo").value+". "+$("contexto").value:""};
@@ -444,6 +485,35 @@ function enlace(t,archivo,texto){
   a.href="/tareas/"+t.id+"/"+archivo;
   a.download="";return a;
 }
+const fasesTrabajo=["Preparar fuentes","Diseñar la unidad","Redactar","Revisar contenido","Preparar documentos","Revisar páginas"];
+function progresoTrabajo(t){
+  const zona=$("progresoTrabajo");zona.hidden=!activo(t);
+  if(!activo(t))return;
+  const paso=t.paso||"";
+  const fase=paso.includes("páginas")?5:paso.includes("Word")?4:
+    paso.includes("Comprobando")||paso.includes("Revisando el contenido")?3:
+    paso.includes("Redactando")||paso.includes("Corrigiendo")?2:
+    paso.includes("secuencia")?1:0;
+  const mensajes=[
+    "Estamos reuniendo el currículo y las fuentes disponibles para este tema.",
+    "Estamos organizando los objetivos, las explicaciones y las actividades para tu grupo.",
+    t.vuelta?"Estamos incorporando las correcciones propuestas antes de volver a revisar.":"Estamos preparando las explicaciones, los ejemplos y los ejercicios. Esta fase puede tardar varios minutos.",
+    "Estamos comprobando el temario, el rigor, la pedagogía, la originalidad, la accesibilidad y las actividades.",
+    "Estamos preparando los archivos que podrás abrir, editar y compartir.",
+    "Estamos comprobando la presentación de las páginas de Word y PDF."
+  ];
+  const lista=nodo("ol","","fasesTrabajo");
+  fasesTrabajo.forEach((nombre,i)=>{
+    const li=nodo("li",nombre,i===fase?"actual":"pendiente");
+    if(i===fase)li.setAttribute("aria-current","step");
+    lista.append(li);
+  });
+  const inicio=Date.parse(t.fecha);
+  const minutos=Number.isFinite(inicio)?Math.max(0,Math.floor((Date.now()-inicio)/60000)):null;
+  const tiempo=minutos===null?"":minutos===0?"Ha pasado menos de un minuto.":"Tiempo transcurrido: "+minutos+(minutos===1?" minuto.":" minutos.");
+  zona.replaceChildren(lista,nodo("p",mensajes[fase]),
+    nodo("p",(t.vuelta?"Ronda de corrección "+t.vuelta+". ":"")+tiempo+" Puedes dejar esta página abierta y consultar el trabajo más tarde en Mis apuntes.","note"));
+}
 function mostrarTarea(t){
   const d=t.datos, r=d.revisor||d.proveedor;
   $("tituloTrabajo").textContent=d.titulo;
@@ -452,6 +522,7 @@ function mostrarTarea(t){
   etapas(t.estado==="aprobado"?3:activo(t)&&!t.jueces.length?1:2);
   $("estado").textContent=t.paso;
   $("spinner").hidden=!activo(t);
+  progresoTrabajo(t);
   $("avisos").replaceChildren();
   if(t.vuelta)$("avisos").append(nodo("p","Corrección "+t.vuelta+" de 3"));
   for(const msg of [...t.avisos,...(t.errores||[]).filter(s=>!s.startsWith("{"))])$("avisos").append(nodo("p",msg));
@@ -488,13 +559,31 @@ function mostrarTarea(t){
   }
   $("avisoDoc").textContent=activo(t)?"Aquí aparecerán los documentos al terminar. Puedes consultar el progreso en Mis apuntes.":
     t.estado==="aprobado"?"Versión aprobada por el docente.":t.estado==="revision"?"Abre los borradores y comprueba el informe antes de aprobar.":
-    t.estado==="borrador"?"Puedes descargar el borrador. La aprobación requiere completar las siete revisiones.":"Corrige el contenido o revisa la configuración para continuar.";
+    t.estado==="borrador"?"Puedes descargar el borrador. La aprobación requiere completar las siete revisiones.":t.estado==="bloqueado"?"Hay observaciones pendientes. Puedes continuar corrigiendo o preparar los documentos como borrador para revisarlos tú.":"Corrige el contenido o revisa la configuración para continuar.";
   $("enlaces").replaceChildren();
-  const etiquetas={"tema.docx":"Descargar Word","tema.pdf":"Descargar PDF","tema.qmd":"Descargar fuente QMD"};
+  const etiquetas={"tema.docx":t.estado==="bloqueado"?"Descargar borrador Word":"Descargar Word","tema.pdf":t.estado==="bloqueado"?"Descargar borrador PDF":"Descargar PDF","tema.qmd":"Descargar fuente QMD"};
   if(!activo(t)){
     for(const f of ["tema.docx","tema.pdf","tema.qmd"])if(t.archivos.includes(f))$("enlaces").append(enlace(t,f,etiquetas[f]));
     $("enlaces").append(enlace(t,"informe.json","Descargar informe"));
   }
+  $("generarBorrador").hidden=t.estado!=="bloqueado"||!t.archivos.includes("tema.qmd")||(t.archivos.includes("tema.docx")&&t.archivos.includes("tema.pdf"));
+  $("generarBorrador").onclick=async()=>{
+    try{await api("borrador",{id:t.id});abrir(t.id)}catch(e){aviso(e)}
+  };
+  $("continuarCorrecciones").hidden=t.estado!=="bloqueado"||!t.archivos.includes("tema.qmd")||!!d.tema||asistido(d.proveedor)||d.proveedor==="local";
+  $("continuarCorrecciones").onclick=()=>{
+    const aceptar=nodo("button","Iniciar más correcciones","primary");
+    const permiso=nodo("label","","seguro"),check=nodo("input","");check.type="checkbox";
+    permiso.append(check,"Autorizo el uso de servicios de pago para esta revisión");
+    permiso.hidden=![d.proveedor,r,d.visual,...revisoresExtra(d)].some(pago);
+    const error=nodo("p","","warn");
+    aceptar.onclick=async()=>{
+      aceptar.disabled=true;
+      try{const nueva=await api("continuar",{id:t.id,sin_coste:!check.checked});$("modal").close();abrir(nueva.id)}
+      catch(e){error.textContent=e.message;aceptar.disabled=false}
+    };
+    panel("Continuar corrigiendo",nodo("p","Se creará otra versión a partir del borrador y de las observaciones pendientes. Se harán hasta tres correcciones adicionales y se volverán a revisar. El uso de IA puede consumir cuota."),permiso,error,aceptar);
+  };
   $("revisarGuardado").hidden=activo(t)||!t.archivos.includes("tema.qmd");
   $("revisarGuardado").onclick=()=>revisarGuardado(t);
   $("editar").hidden=activo(t)||!t.archivos.includes("tema.qmd");
@@ -548,6 +637,11 @@ function configurar(d){
   refrescar();
   for(const id of ["segundo","arbitro"]){
     if(d[id]&&Array.from($(id).options).some(o=>o.value===d[id])){$(id).value=d[id];refrescar()}
+  }
+  $("simultaneas").value=d.simultaneas||3;
+  $("contrastarOriginalidad").checked=!!d.contrastar_originalidad;
+  for(const s of $("limitesProveedor").querySelectorAll("select")){
+    s.value=d.simultaneas_por_proveedor?.[s.dataset.proveedor]||"";
   }
   if(d.visual&&Array.from($("visual").options).some(o=>o.value===d.visual)){
     $("visual").value=d.visual;refrescar();

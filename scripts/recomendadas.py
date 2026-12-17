@@ -130,7 +130,7 @@ def extractos(grupo, titulo, sitios):
         elif materia not in pagina["materias"] or etapa not in pagina["etapas"]:
             continue
         nota = len(claves.intersection(palabras_clave(pagina["temas"])))
-        if not nota and pagina["url"] not in registradas:
+        if not nota and (pagina["url"] not in registradas or pagina.get("exigir_coincidencia")):
             continue
         candidatas.append((nota, pagina))
     if any(nota for nota, _ in candidatas):
@@ -155,6 +155,8 @@ def extractos(grupo, titulo, sitios):
         bloques = [palabras[i:i+70] for i in range(0, len(palabras), 55)]
         if len(palabras) >= 25:
             mejor = max(bloques, key=lambda p: len(claves.intersection(palabras_clave(" ".join(p)))))
+            if pagina.get("exigir_coincidencia") and claves.isdisjoint(palabras_clave(" ".join(mejor))):
+                continue
             referencia = dict(titulo=pagina["titulo"], url=pagina["url"], fragmento=" ".join(mejor))
             if pagina.get("solo_contraste"):
                 referencia["solo_contraste"] = True

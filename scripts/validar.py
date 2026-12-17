@@ -388,7 +388,7 @@ def valida_autoevaluacion(cuerpo: str, inf: Informe) -> None:
     if s.start() < m.start():
         inf.error("las soluciones aparecen antes que la autoevaluación")
     bloque = cuerpo[m.end():s.start()]
-    preguntas = len(re.findall(r"^\s*\d+[\.\)]\s+", bloque, re.MULTILINE))
+    preguntas = len(re.findall(r"^ {0,2}\d+[.)][ \t]+", bloque, re.MULTILINE))
     if preguntas == 0:
         inf.error("la autoevaluación no tiene preguntas numeradas")
     elif not 8 <= preguntas <= 12:
@@ -396,7 +396,11 @@ def valida_autoevaluacion(cuerpo: str, inf: Informe) -> None:
                   f"(APUNTES.md pide entre 8 y 12)")
 
     soluciones = cuerpo[s.end():]
-    resueltas = len(re.findall(r"^\s*\d+[\.\)]\s+", soluciones, re.MULTILINE))
+    nivel = len(s.group()) - len(s.group().lstrip("#"))
+    siguiente = re.search(r"^#{1," + str(nivel) + r"}[ \t]+", soluciones, re.M)
+    if siguiente:
+        soluciones = soluciones[:siguiente.start()]
+    resueltas = len(re.findall(r"^ {0,2}\d+[.)][ \t]+", soluciones, re.MULTILINE))
     if preguntas and resueltas < preguntas:
         inf.error(f"{preguntas} preguntas pero solo {resueltas} soluciones")
 

@@ -267,6 +267,11 @@ resuelve automáticamente. Revísalo a mano y decide caso a caso.
 
 ## Cuarentena: Palomeras-Vallecas (blog)
 
+Aula Clara consulta únicamente las cinco páginas HTML de curso del blog indicadas en
+`recomendadas.json` para detectar coincidencias literales. No sigue enlaces.
+La cuarentena se aplica a los archivos del manifiesto de descargas.
+
+
 `fuentes/palomeras-vallecas/descargar.py` baja la página de descargas de
 [Recursos Palomeras-Vallecas](https://palomeras-vallecas.blogspot.com/p/descargas.html)
 (Abel Carenas, IES Palomeras-Vallecas, Madrid).

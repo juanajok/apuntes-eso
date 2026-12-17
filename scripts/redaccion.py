@@ -105,12 +105,54 @@ def registros(datos, clave, campos):
     return [{k: cadena(v.get(k)) for k in campos} for v in valores]
 
 
+MARCADO_NO_ADMITIDO = re.compile(
+    r"\{\{<|^\s*(?:```|~~~|---\s*$)|!\[|<[/!a-zA-Z]|\{=(?:typst|latex|openxml)", re.M
+)
+
+
+def montar_autoevaluacion(cuerpo, pares):
+    """Genera ambas listas con el mismo orden y conserva el Markdown de los ítems."""
+    if not isinstance(pares, list) or not 8 <= len(pares) <= 12:
+        raise ValueError("Incluye entre 8 y 12 pares de pregunta y solución en autoevaluacion.")
+    ampliar = re.search(r"^##[ \t]+Para ampliar\b", cuerpo, re.M | re.I)
+    if ampliar is None:
+        raise ValueError("Incluye el apartado Para ampliar después de la autoevaluación.")
+    if re.search(r"^##[ \t]+(?:\d+[.)][ \t]+)?(?:Autoevaluaci[oó]n|Soluciones)\b", cuerpo, re.M | re.I):
+        raise ValueError("Entrega la autoevaluación en pares YAML. El programa monta Autoevaluación y Soluciones.")
+
+    identificadores = set()
+    preguntas, soluciones = [], []
+    for numero, par in enumerate(pares, start=1):
+        if not isinstance(par, dict) or set(par) != {"id", "pregunta", "solucion"}:
+            raise ValueError(f"El par {numero} de autoevaluacion necesita id, pregunta y solucion.")
+        id_item = par["id"]
+        if (not isinstance(id_item, str) or not re.fullmatch(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*", id_item)
+                or id_item in identificadores):
+            raise ValueError(f"El par {numero} necesita un identificador de autoevaluación válido y único.")
+        identificadores.add(id_item)
+        for campo, destino in (("pregunta", preguntas), ("solucion", soluciones)):
+            valor = par[campo]
+            if not isinstance(valor, str) or not valor.strip():
+                raise ValueError(f"Falta {campo} en el ítem de autoevaluación {id_item}.")
+            if MARCADO_NO_ADMITIDO.search(valor):
+                raise ValueError(f"Hay marcado no admitido en {campo} de {id_item}.")
+            lineas = valor.strip().splitlines()
+            if re.match(r"\d+[.)][ \t]+", lineas[0]) or any(re.match(r"^\s*#{1,6}[ \t]", l) for l in lineas):
+                raise ValueError(f"Escribe {campo} de {id_item} sin número ni encabezados.")
+            destino.append("\n".join([f"{numero}. {lineas[0]}", *("    " + l if l else "" for l in lineas[1:])]))
+
+    bloques = ["## Autoevaluación", "\n\n".join(preguntas), "## Soluciones", "\n\n".join(soluciones)]
+    return cuerpo[:ampliar.start()].rstrip() + "\n\n" + "\n\n".join(bloques) + "\n\n" + cuerpo[ampliar.start():]
+
+
 def componer(respuesta, ficha, oficiales, fuente):
     fm, cuerpo = parte_front_matter(respuesta.strip())
     datos = yaml.safe_load(fm)
     if not isinstance(datos, dict) or not cuerpo.strip():
         raise ValueError("Se esperaba una ficha YAML delimitada por --- y un cuerpo Markdown.")
-    if re.search(r"\{\{<|^\s*(?:```|~~~|---\s*$)|!\[|<[/!a-zA-Z]|\{=(?:typst|latex|openxml)", cuerpo, re.M):
+    if "autoevaluacion" in datos:
+        cuerpo = montar_autoevaluacion(cuerpo, datos["autoevaluacion"])
+    if MARCADO_NO_ADMITIDO.search(cuerpo):
         raise ValueError("El cuerpo contiene inclusiones, imágenes, código o marcado no admitido.")
     if not re.search(r"^## Ficha de la unidad", cuerpo, re.M) or not re.search(
             r"^## Para ampliar", cuerpo, re.M):
@@ -169,7 +211,9 @@ def preparar_encargo(args, plantilla):
                         "dos propuestas originales de ampliación sin recursos externos")
     encargo = (leer("prompts/redactor.md") + "\nAdapta exigencia, lenguaje y autonomía a la etapa, curso y materia de la ficha." + "\nENCARGO\n" + json.dumps(datos, ensure_ascii=False)
                + "\nGUÍA\n" + guia + "\nCURRÍCULO\n" + curriculo
-               + "\nCódigos permitidos: " + ", ".join(oficiales))
+               + "\nCódigos permitidos: " + ", ".join(oficiales)
+               + "\nLa guía describe el apunte publicado. Usa los pares YAML de autoevaluacion "
+                 "para entregar al programa las preguntas y soluciones.")
     return encargo, ficha, oficiales, fuente
 
 

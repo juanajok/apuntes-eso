@@ -218,6 +218,56 @@ def literal(texto, muestra, n=10):
     return any(tuple(a[i : i + n]) in indice for i in range(len(a) - n + 1))
 
 
+def referencias_didacticas(meta, cuerpo, plan):
+    """Comprueba identificadores explícitos y la cobertura declarada del plan."""
+    errores = []
+    declarados = {str(fila["codigo"]) for fila in meta["criterios_evaluacion"]}
+    if plan:
+        previstos = {codigo for paso in plan["secuencia"] for codigo in paso["criterios"]}
+        faltan = sorted(previstos - declarados)
+        if faltan:
+            errores.append("Faltan criterios del plan didáctico en el QMD: " + ", ".join(faltan))
+    anclas = re.findall(r"^#{1,6}[ \t]+.*?\{#(act-[a-z0-9-]+)\}[ \t]*$", cuerpo, re.M)
+    refs = []
+    for campo, clave in (("criterios_evaluacion", "donde"), ("trazabilidad", "actividades")):
+        for fila in meta.get(campo) or []:
+            if isinstance(fila, dict):
+                refs.extend(re.findall(r"#(act-[a-z0-9-]+)\b", str(fila.get(clave, ""))))
+    ausentes = sorted(set(refs) - set(anclas))
+    ambiguas = sorted(ref for ref in set(refs) if anclas.count(ref) > 1)
+    if ausentes:
+        errores.append("Referencias a actividades sin encabezado: " + ", ".join(ausentes))
+    if ambiguas:
+        errores.append("Identificadores de actividad duplicados: " + ", ".join(ambiguas))
+    return errores
+
+
+def numeracion_autoevaluacion(cuerpo):
+    """Comprueba la correspondencia de las listas principales antes de los jueces."""
+    encabezados = list(re.finditer(r"^(#{1,6})[ \t]+(.+)$", cuerpo, re.M))
+
+    def indices(titulo, desde=0):
+        for i, encabezado in enumerate(encabezados):
+            patron = r"(?:\d+[.)][ \t]+)?" + titulo + r"(?:[ \t].*|:.*)?"
+            if encabezado.start() < desde or not re.fullmatch(patron, encabezado[2], re.I):
+                continue
+            fin = next((otro.start() for otro in encabezados[i + 1:]
+                        if len(otro[1]) <= len(encabezado[1])), len(cuerpo))
+            bloque = cuerpo[encabezado.end():fin]
+            return re.findall(r"^ {0,2}(\d+)[.)][ \t]+", bloque, re.M), fin
+        return [], len(cuerpo)
+
+    preguntas, fin = indices(r"Autoevaluaci[oó]n")
+    soluciones, _ = indices("Soluciones", fin)
+    if preguntas and preguntas != [str(i) for i in range(1, len(preguntas) + 1)]:
+        return "Numera las preguntas de Autoevaluación consecutivamente desde 1."
+    if preguntas and preguntas != soluciones:
+        return ("Soluciones debe tener una entrada por pregunta de Autoevaluación, "
+                f"con la misma numeración. Preguntas: {', '.join(preguntas)}. "
+                f"Soluciones: {', '.join(soluciones) or 'ninguna'}.")
+    return None
+
+
 def criterios_validos(fichas, permitidos):
     return bool(fichas) and all(
         isinstance(c, dict) and str(c.get("codigo")) in permitidos for c in fichas

@@ -5,6 +5,15 @@ cuadernos, 140 solucionarios y 96 figuras de Matemáticas, Física y Química
 y Biología y Geología. Se puede publicar sin centro o con los perfiles
 de San Gabriel e IES La Fortuna.
 
+## Generación y revisión de temas
+
+Al generar un tema nuevo, Aula Clara reúne el currículo y las fuentes elegidas,
+planifica la secuencia didáctica y redacta el QMD. Seis jueces revisan el
+contenido en paralelo. Presentación revisa Word y PDF después de generarlos.
+El docente decide la aprobación final. Consulta el
+[diseño del pipeline editorial](specs/009-pipeline-editorial.md) y cómo
+[interpretar los controles](CALIDAD.md).
+
 ## Catálogo curricular de Madrid
 
 Elige una etapa, una asignatura y un curso. «Del catálogo» muestra los apuntes

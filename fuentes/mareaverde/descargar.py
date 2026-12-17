@@ -90,12 +90,22 @@ SEMILLAS = ["/", "/grupos/"]
 # algun dia hace falta el espejo completo.
 # --------------------------------------------------------------------------
 
-# Carpetas de /grupos/ que entran: Matematicas, Fisica y Quimica, y
-# Biologia y Geologia / Ciencias de la Naturaleza.
+# Por defecto se descargan todas las asignaturas en castellano de ESO y
+# Bachillerato (incluidos los enlaces de Lengua en Google Drive).
+# Con --todo se incluyen también idiomas cooficiales, FP, adultos y Selectividad.
+# Con --solo-eso-ciencias se recupera el recorte original (mat/fyq/cn de ESO).
 ASIGNATURAS_CIENCIAS = ["mat", "fyq", "cn"]
 
-# Dentro de esas carpetas, lo que NO es ESO en castellano. Se compara contra
-# la ruta completa, en minusculas.
+# Niveles/secciones excluidos en modo por defecto (para evitar duplicar
+# idiomas cooficiales o descargar FP/adultos/Selectividad salvo con --todo).
+FUERA_DE_CASTELLANO = [
+    r"/gallego/", r"/galego/", r"/valenciano/",
+    r"/personas adultas/", r"/fp/", r"/otros niveles/",
+    r"/selectividad/", r"/neuronas/", r"/materiales/",
+]
+RE_FUERA_CASTELLANO = re.compile("|".join(FUERA_DE_CASTELLANO), re.IGNORECASE)
+
+# Carpetas y patrones extra que solo excluye --solo-eso-ciencias.
 FUERA_DE_ALCANCE = [
     r"/bachillerato/", r"/selectividad/", r"/personas adultas/", r"/fp/",
     r"/otros niveles/", r"/neuronas/", r"/materiales/",
@@ -456,7 +466,8 @@ def descarga_drive(file_id: str) -> bytes:
 # --------------------------------------------------------------------------
 
 def explora(filtro: list[str] | None,
-            solo_eso: bool = True) -> tuple[dict[str, dict], list[tuple]]:
+            solo_eso_ciencias: bool = False,
+            solo_castellano: bool = True) -> tuple[dict[str, dict], list[tuple]]:
     """Recorre el sitio. Devuelve ({url_fichero: info}, errores).
 
     Mezcla dos formas de descubrir contenido, y esa mezcla es justo lo que
@@ -479,13 +490,21 @@ def explora(filtro: list[str] | None,
         ruta = texto_ruta(url)
         # El filtro de nivel/idioma se aplica aunque no haya filtro de
         # asignatura: si no, --asignaturas mat traería toda la Selectividad.
-        if solo_eso:
+        if solo_eso_ciencias:
             if RE_FUERA_DE_ALCANCE.search(ruta):
                 return False
             nombre = ruta.rsplit("/", 1)[-1]
             if RE_FUERA_POR_NOMBRE.search(nombre):
                 return False
             if "/grupos/mat/" in ruta and RE_IDIOMA.search(nombre):
+                return False
+        elif solo_castellano:
+            if RE_FUERA_CASTELLANO.search(ruta):
+                return False
+            nombre = ruta.rsplit("/", 1)[-1]
+            if "/grupos/mat/" in ruta and RE_IDIOMA.search(nombre):
+                return False
+            if "/grupos/adultos/" in ruta:
                 return False
         if filtro:
             return any(f in ruta for f in filtro)
@@ -778,8 +797,9 @@ def main() -> int:
     ap.add_argument("--listar", action="store_true",
                     help="mapear el sitio sin descargar nada")
     ap.add_argument("--asignaturas", nargs="+", metavar="ID",
-                    help="limitar a estas carpetas de /grupos/ (p. ej. mat fyq). "
-                         f"Por defecto: {' '.join(ASIGNATURAS_CIENCIAS)}")
+                    help="limitar a estas carpetas de /grupos/ (p. ej. mat fyq lg)")
+    ap.add_argument("--solo-eso-ciencias", action="store_true",
+                    help="limitar al alcance original: mat, fyq y cn de ESO")
     ap.add_argument("--todo", action="store_true",
                     help="espejo completo del sitio: todas las materias, "
                          "todos los niveles y todos los idiomas (~3 GB)")
@@ -797,13 +817,17 @@ def main() -> int:
 
     raiz = args.destino
 
-    # Alcance por defecto: ciencias de ESO en castellano. --asignaturas lo
-    # sustituye, --todo lo desactiva del todo.
+    # Alcance por defecto: todas las asignaturas en castellano de ESO y Bachillerato.
+    # --asignaturas lo filtra, --solo-eso-ciencias aplica el recorte antiguo y
+    # --todo desactiva todos los filtros.
     if args.todo:
-        asignaturas, solo_eso = None, False
-    else:
+        asignaturas, solo_eso_ciencias, solo_castellano = None, False, False
+    elif args.solo_eso_ciencias:
         asignaturas = args.asignaturas or ASIGNATURAS_CIENCIAS
-        solo_eso = True
+        solo_eso_ciencias, solo_castellano = True, True
+    else:
+        asignaturas = args.asignaturas
+        solo_eso_ciencias, solo_castellano = False, True
     filtro = [f"/grupos/{a}/" for a in asignaturas] if asignaturas else None
 
     if args.comparar and not args.zip:
@@ -813,10 +837,14 @@ def main() -> int:
     log("Recorriendo el sitio (listados de directorio + enlaces)...")
     if args.todo:
         log("Espejo COMPLETO: todas las materias, niveles e idiomas.")
-    else:
+    elif args.solo_eso_ciencias:
         log(f"Alcance: {', '.join(asignaturas)} — solo ESO, solo castellano.")
-        log("(usa --todo si alguna vez quieres el sitio entero)")
-    ficheros, errores_exp = explora(filtro, solo_eso)
+    elif asignaturas:
+        log(f"Alcance: {', '.join(asignaturas)} — ESO y Bachillerato, castellano.")
+    else:
+        log("Alcance: todas las asignaturas de ESO y Bachillerato en castellano.")
+        log("(usa --todo si quieres también idiomas cooficiales, FP y adultos)")
+    ficheros, errores_exp = explora(filtro, solo_eso_ciencias, solo_castellano)
 
     por_asig: dict[str, int] = defaultdict(int)
     for info in ficheros.values():

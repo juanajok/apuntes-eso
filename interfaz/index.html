@@ -75,6 +75,15 @@
 <p class="note">Una segunda lectura añade hasta seis consultas por ronda. Si hay discrepancias, puedes pedir otra opinión. Un error grave siempre bloquea la aprobación.</p>
 <label id="elegirArbitro" hidden>¿Quién resolverá los desacuerdos?<select id="arbitro"></select></label>
 </details><p id="destinos" class="note" hidden></p>
+<details id="rendimiento">
+<summary>Rendimiento de la revisión</summary>
+<label>Jueces de contenido simultáneos
+<select id="simultaneas"><option>1</option><option>2</option><option selected>3</option></select>
+</label>
+<div id="limitesProveedor"></div>
+<label class="seguro"><input type="checkbox" id="contrastarOriginalidad"> Comparar el contexto reducido de Originalidad</label>
+<p class="note">La comparación añade una consulta por versión revisada. Se mantiene el dictamen con el contexto completo para decidir la aprobación.</p>
+</details>
 <label class="seguro"><input type="checkbox" id="seguro" checked> Bloquear los servicios de pago</label>
 <p class="note" id="limite">Tu cuenta personal mantiene sus propios límites de uso.</p>
 <fieldset class="fuentesForm">
@@ -104,10 +113,12 @@
 <h1 id="tituloTrabajo"></h1><p class="intro" id="detalle"></p>
 <div class="grid">
 <section class="card"><div class="line"><h2 id="estado" role="status"></h2><span class="spinner" id="spinner"></span></div>
-<div id="avisos"></div><div id="calidadTrabajo"></div><div id="resultados"></div>
+<div id="progresoTrabajo" hidden aria-live="polite"></div><div id="avisos"></div><div id="calidadTrabajo"></div><div id="resultados"></div>
 <div id="fuentes"></div></section>
 <aside class="card acciones">
 <h2>Documentos</h2><p id="avisoDoc"></p><div id="enlaces"></div>
+<button id="continuarCorrecciones" hidden>Continuar corrigiendo con IA</button>
+<button id="generarBorrador" hidden>Preparar borrador Word y PDF</button>
 <button id="revisarGuardado" hidden>Pasar los siete controles con IA</button>
 <button id="editar"><svg><use href="#pen"/></svg>Revisar y editar texto</button>
 <button id="auditar" hidden>Registrar revisión docente</button>

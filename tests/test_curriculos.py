@@ -13,6 +13,12 @@ from types import SimpleNamespace
 
 
 class Curriculo(TestCase):
+    def test_studocu_solo_consulta_manual(self):
+        catalogo = aula.catalogo()
+        enlaces = {f["nombre"]: f["url"] for f in catalogo["referencias_manuales"]}
+        self.assertEqual(enlaces.get("Studocu"), "https://www.studocu.com/es")
+        self.assertFalse(any(host.endswith("studocu.com") for host in catalogo["sitios_recomendados"]))
+
     def test_coverage(self):
         grupos = aula.catalogo()["grupos"]
         self.assertEqual(sum(len(g["temas"]) for g in grupos), 140)
@@ -140,3 +146,13 @@ class Curriculo(TestCase):
                 self.assertEqual(avisos, [])
                 self.assertIn("ecosistemas", recursos[0]["fragmento"])
                 descargar.assert_not_called()
+
+    def test_palomeras_por_curso(self):
+        sitio = "palomeras-vallecas.blogspot.com"
+        with patch.object(aula.cuentas, "pedir", return_value="átomo "*40) as descarga:
+            recursos, _ = aula.recomendadas.extractos("fisica-quimica/3eso", "Átomo", [sitio])
+            descarga.assert_called_once()
+            self.assertEqual(descarga.call_args.args[0], f"https://{sitio}/p/fyq-3-eso.html")
+            self.assertTrue(recursos[0]["solo_contraste"])
+            self.assertEqual(aula.recomendadas.extractos("matematicas/3eso", "Átomo", [sitio]), ([], []))
+            self.assertEqual(aula.recomendadas.extractos("fisica-quimica/3eso", "Sintaxis", [sitio]), ([], []))

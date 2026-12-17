@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from zipfile import ZipFile
 
 import yaml
 
@@ -41,6 +42,60 @@ class Redaccion(unittest.TestCase):
                       "Carga cognitiva", "Uso racional de la energía"):
             self.assertIn(parte, texto)
         self.assertFalse(self.destino.exists())
+
+    def test_monta_autoevaluacion_desde_pares_y_exporta(self):
+        _, yaml_original, cuerpo = RESPUESTA.read_text().split("---", 2)
+        datos = yaml.safe_load(yaml_original)
+        datos["autoevaluacion"] = [
+            dict(id=f"item-{i}", pregunta=f"Enunciado {i} del ejemplo" + (
+                "\n\n1. Primera opción\n2. Segunda opción" if i == 1 else ""),
+                solucion=f"Respuesta {i} razonada" + (
+                    "\n\nComprobación: 2+2=4" if i == 1 else ""))
+            for i in range(1, 13)
+        ]
+        antes, resto = cuerpo.split("## Autoevaluación", 1)
+        _, despues = resto.split("## Para ampliar", 1)
+        nuevo_cuerpo = antes + "## Para ampliar" + despues
+        entrega = "---\n" + yaml.safe_dump(datos, allow_unicode=True) + "---\n" + nuevo_cuerpo
+        self.cli("--proveedor", "entrada", "--exportar", entrada=entrega)
+        resultado = self.destino.read_text()
+        preguntas, soluciones = resultado.split("## Autoevaluación\n", 1)[1].split("## Soluciones\n", 1)
+        for i in range(1, 13):
+            self.assertIn(f"\n{i}. Enunciado {i} del ejemplo", preguntas)
+            self.assertIn(f"\n{i}. Respuesta {i} razonada", soluciones)
+        self.assertIn("    2. Segunda opción", preguntas)
+        self.assertIn("    Comprobación: 2+2=4", soluciones)
+        self.assertNotIn("autoevaluacion:", resultado)
+        pdf = list((self.repo / "salida").rglob("*.pdf"))[0]
+        texto_pdf = subprocess.check_output(["pdftotext", pdf, "-"], text=True)
+        self.assertIn("Segunda opción", texto_pdf)
+        self.assertIn("Respuesta 12 razonada", texto_pdf)
+        docx = next((self.repo / "salida").rglob("*.docx"))
+        with ZipFile(docx) as archivo:
+            documento = archivo.read("word/document.xml").decode()
+        self.assertIn("Segunda opción", documento)
+        self.assertIn("Respuesta 12 razonada", documento)
+
+    def test_rechaza_pares_incompletos_duplicados_y_secciones_dobles(self):
+        _, yaml_original, cuerpo = RESPUESTA.read_text().split("---", 2)
+        datos = yaml.safe_load(yaml_original)
+        pares = [dict(id=f"item-{i}", pregunta="Pregunta", solucion="Respuesta") for i in range(8)]
+        antes, resto = cuerpo.split("## Autoevaluación", 1)
+        _, despues = resto.split("## Para ampliar", 1)
+        nuevo_cuerpo = antes + "## Para ampliar" + despues
+        casos = [
+            (pares, cuerpo, "El programa monta"),
+            ([dict(pares[0], solucion=""), *pares[1:]], nuevo_cuerpo, "Falta solucion"),
+            ([pares[1], *pares[1:]], nuevo_cuerpo, "válido y único"),
+            (pares[:7], nuevo_cuerpo, "entre 8 y 12"),
+            ([dict(pares[0], pregunta="```{python}\n1+1\n```"), *pares[1:]],
+             nuevo_cuerpo, "marcado no admitido"),
+        ]
+        for lista, texto, motivo in casos:
+            with self.subTest(motivo=motivo):
+                datos["autoevaluacion"] = lista
+                entrega = "---\n" + yaml.safe_dump(datos, allow_unicode=True) + "---\n" + texto
+                self.assertIn(motivo, self.cli("--proveedor", "entrada", entrada=entrega, error=True))
 
     def test_errores(self):
         correcto = RESPUESTA.read_text()

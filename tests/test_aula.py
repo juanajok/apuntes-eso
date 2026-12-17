@@ -8,7 +8,31 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import aula
+import brain
+from threading import Barrier, Lock
+from types import SimpleNamespace
 import jueces
+
+
+def plan_prueba(dossier, sesiones):
+    return json.dumps(dict(
+        conocimientos_previos="Operaciones básicas", objetivos=["Explicar la energía"],
+        limites="Se trabaja con modelos sencillos",
+        secuencia=[dict(sesion=i, actividad="Resolver una actividad", apoyo="Ejemplo resuelto",
+                        evidencia="Explica el resultado", criterios=["1.2"] if "1.2" in dossier["criterios"] else dossier["criterios"][:1])
+                   for i in range(1, sesiones + 1)],
+    ))
+
+
+def respuesta_architect(args, prompt):
+    datos = json.loads(prompt.split("\n", 1)[1])
+    return plan_prueba(datos, args.sesiones)
+
+
+def imagen_simulada(ruta, carpeta):
+    imagen = Path(carpeta) / "PDF-1.jpg"
+    imagen.write_bytes(b"pagina simulada")
+    return [imagen]
 
 
 class Controles(unittest.TestCase):
@@ -45,17 +69,28 @@ class Controles(unittest.TestCase):
     def test_ciclo(self):
         respuesta = (ROOT / 'tests/fixtures/energia.txt').read_text()
         llamadas = []
+        consultas = Lock()
         def modelo(args, prompt, imagenes=()):
             self.assertEqual(args.proveedor, "ollama" if "EVALUADOR INDEPENDIENTE" in prompt else "chatgpt")
-            llamadas.append(prompt)
-            if 'EVALUADOR INDEPENDIENTE' in prompt:
-                nota = 45 if sum('EVALUADOR INDEPENDIENTE' in p for p in llamadas) == 1 else 100
-                return json.dumps(dict(puntos=nota, evidencia='Apartado 1', problemas=[]))
+            with consultas:
+                llamadas.append(prompt)
+                ronda = sum("ARCHITECT" in p for p in llamadas)
+            if prompt.startswith("ARCHITECT"):
+                return respuesta_architect(args, prompt)
+            if "EVALUADOR INDEPENDIENTE" in prompt:
+                falla = ronda == 1 and "\nPedagogía." in prompt
+                problemas = [dict(gravedad="alta", apartado="Práctica",
+                                  evidencia="Falta una actividad guiada",
+                                  correccion="Añadir práctica guiada")] if falla else []
+                return json.dumps(dict(puntos=100, evidencia="Apartado 1", problemas=problemas))
+            if "CORRECCIÓN" in prompt:
+                return respuesta.replace(
+                    "¿Qué aparato gana la carrera?", "¿Qué aparato consume más energía?", 1)
             return respuesta
         with tempfile.TemporaryDirectory() as d, patch.object(aula, "SALIDA", Path(d)), \
                 patch.object(aula, "consultar", modelo), patch.object(jueces, "consultar", modelo), \
                 patch.object(jueces, "muestras", return_value=(2, ["muestra"])), \
-                patch.object(jueces, "paginas", return_value=[Path("vista.jpg")]):
+                patch.object(jueces, "paginas", side_effect=imagen_simulada):
             datos = aula.configurar(dict(aula.EJEMPLO, grupo='fisica-quimica/3eso', tema='',
                                         titulo='Energía en casa', proveedor="chatgpt", revisor="ollama"))
             tarea = aula.iniciar(datos)
@@ -64,8 +99,166 @@ class Controles(unittest.TestCase):
             self.assertEqual(len(tarea["jueces"]), 7)
             self.assertEqual(tarea["vuelta"], 1)
             self.assertIn("CORRECCIÓN", "\n".join(llamadas))
+            self.assertEqual(sum(p.startswith("ARCHITECT") for p in llamadas), 2)
+            self.assertEqual(tarea["historial"][0]["correcciones"][0]["responsable"], "Architect")
+            carpeta = aula.directorio(tarea)
+            for artefacto in ("encargo.json", "dossier-0.json", "plan-0.json", "plan-1.json"):
+                self.assertTrue((carpeta / artefacto).is_file())
             aula.aprobar(tarea)
             self.assertEqual(tarea["estado"], "aprobado")
+
+    def test_numeracion_se_corrige_antes_de_los_jueces(self):
+        respuesta = (ROOT / "tests/fixtures/energia.txt").read_text()
+        viejo = "7. La primera opción evita"
+        nuevo = "8. La primera opción evita"
+        incorrecta = respuesta.replace(nuevo, viejo)
+        parches = []
+
+        def modelo(args, prompt):
+            if prompt.startswith("ARCHITECT"):
+                return respuesta_architect(args, prompt)
+            if "CORRECCIÓN" in prompt:
+                self.assertIn('{"anterior":', prompt)
+                parches.append(json.dumps([dict(anterior=viejo, nuevo=nuevo)]))
+                return parches[-1]
+            return incorrecta
+
+        with tempfile.TemporaryDirectory() as d, patch.object(aula, "SALIDA", Path(d)), \
+                patch.object(aula, "consultar", side_effect=modelo), \
+                patch.object(aula, "revisar", side_effect=RuntimeError("Llegó a los jueces")) as revisar:
+            tarea = aula.iniciar(aula.configurar(dict(aula.EJEMPLO, tema="", titulo="Energía en casa",
+                                        grupo="fisica-quimica/3eso", proveedor="chatgpt")))
+            aula.ejecutar(tarea)
+            revisar.assert_called_once()
+            self.assertEqual(tarea["vuelta"], 1)
+            self.assertEqual(tarea["historial"][0]["jueces"], [])
+            self.assertIn("misma numeración", tarea["historial"][0]["errores"][0])
+            self.assertEqual(len(parches), 1)
+            self.assertLess(len(parches[0]), len(respuesta))
+            self.assertEqual([f["rol"] for f in tarea["consumo"]],
+                             ["Diseño didáctico", "Redacción", "Corrección por fragmentos"])
+            args = aula.SimpleNamespace(**tarea["datos"])
+            _, ficha, oficiales, fuente = aula.preparar_nuevo(args)
+            self.assertEqual(revisar.call_args.args[2], aula.componer(respuesta, ficha, oficiales, fuente))
+
+    def test_fragmentos_disjuntos_se_aplican_sobre_el_original(self):
+        borrador = "antes EQ uno | EQ dos después"
+        cambios = [dict(anterior="EQ dos", nuevo="fin"), dict(anterior="EQ uno", nuevo="EQ dos")]
+        self.assertEqual(brain.aplicar_fragmentos(borrador, json.dumps(cambios)), "antes EQ dos | fin después")
+
+    def test_rechaza_fragmentos_ambiguos_solapados_o_inexistentes(self):
+        borrador = "antes EQ uno | EQ dos después"
+        for cambios in (
+            [dict(anterior="EQ", nuevo="x")],
+            [dict(anterior="EQ uno", nuevo="x"), dict(anterior="uno |", nuevo="y")],
+            [dict(anterior="equivocado", nuevo="x")],
+            [dict(anterior=borrador, nuevo="x")],
+            [dict(anterior="EQ dos", nuevo="EQ dos")],
+        ):
+            with self.subTest(cambios=cambios), self.assertRaises(ValueError):
+                brain.aplicar_fragmentos(borrador, json.dumps(cambios))
+
+    def test_reutiliza_solo_dictamenes_de_la_misma_entrada(self):
+        revision = SimpleNamespace(consumo=[], dictamenes_previos={}, vuelta=0)
+        encargos = [("Rigor", "Fuente A"), ("Evaluación", "")]
+
+        def juzgar(args, nombre, texto, contexto):
+            args.consumo.append(nombre)
+            return dict(nombre=nombre, ok=nombre != "Rigor")
+
+        with patch.object(jueces, "cruzar", side_effect=juzgar) as consultar:
+            brain.revisar_contenido(revision, "QMD", encargos)
+            revision.vuelta = 1
+            repetidos = brain.revisar_contenido(revision, "QMD", encargos)
+            self.assertEqual(consultar.call_count, 2)
+            self.assertFalse(repetidos[0]["ok"])
+            self.assertEqual([j["reutilizado_de"] for j in repetidos], [0, 0])
+            actualizados = brain.revisar_contenido(revision, "QMD", [("Rigor", "Fuente B"), encargos[1]])
+            self.assertEqual(consultar.call_count, 3)
+            self.assertNotIn("reutilizado_de", actualizados[0])
+            self.assertEqual(actualizados[1]["reutilizado_de"], 0)
+            brain.revisar_contenido(revision, "QMD corregido", encargos)
+            self.assertEqual(consultar.call_count, 5)
+            self.assertEqual(len(revision.consumo), 5)
+
+    def test_preparacion_visual_simultanea_conserva_el_orden(self):
+        barrera = Barrier(2, timeout=5)
+
+        def ejecutar(cmd, **opciones):
+            if cmd[0] == "libreoffice":
+                barrera.wait()
+                return
+            prefijo = cmd[-1]
+            if prefijo.name == "PDF":
+                barrera.wait()
+            prefijo.with_name(prefijo.name + "-2.jpg").touch()
+            prefijo.with_name(prefijo.name + "-1.jpg").touch()
+
+        with tempfile.TemporaryDirectory() as d, patch.object(jueces.subprocess, "run", side_effect=ejecutar):
+            vistas = Path(d) / "vistas"
+            vistas.mkdir()
+            paginas = jueces.paginas(Path(d) / "tema.qmd", vistas)
+        self.assertEqual([p.name for p in paginas], ["PDF-1.jpg", "PDF-2.jpg", "Word-1.jpg", "Word-2.jpg"])
+
+    def test_referencias_didacticas_y_cobertura_del_plan(self):
+        meta = dict(criterios_evaluacion=[dict(codigo="1.2", donde="#act-consumo")],
+                    trazabilidad=[dict(actividades="#act-ausente")])
+        plan = dict(secuencia=[dict(criterios=["1.2", "1.3"])])
+        fallos = aula.controles.referencias_didacticas(meta, "## Consumo {#act-consumo}", plan)
+        self.assertEqual(len(fallos), 2)
+        self.assertIn("1.3", fallos[0])
+        self.assertIn("act-ausente", fallos[1])
+        meta["criterios_evaluacion"].append(dict(codigo="1.3", donde="#act-consumo"))
+        meta["trazabilidad"][0]["actividades"] = "#act-consumo"
+        self.assertEqual(aula.controles.referencias_didacticas(meta, "## Consumo {#act-consumo}", plan), [])
+
+    def test_lotes_visuales_reutiliza_solo_imagenes_identicas(self):
+        args = SimpleNamespace(proveedor="ollama", lotes_visuales={}, vuelta=0)
+        contenidos = [b"original"] * 7
+
+        def paginas(ruta, carpeta):
+            archivos = [Path(carpeta) / f"PDF-{n}.jpg" for n in range(7)]
+            for archivo, contenido in zip(archivos, contenidos):
+                archivo.write_bytes(contenido)
+            return archivos
+
+        ok = dict(puntos=100, evidencia="Páginas completas", problemas=[])
+        with patch.object(jueces, "paginas", side_effect=paginas), patch.object(jueces, "evaluar", return_value=ok) as evaluar:
+            jueces.visual(args, None)
+            self.assertEqual(evaluar.call_count, 2)
+            contenidos[-1] = b"cambio"
+            args.vuelta = 1
+            resultado = jueces.visual(args, None)
+            self.assertEqual(evaluar.call_count, 3)
+            self.assertEqual(resultado["lecturas"][0]["reutilizado_de"], 0)
+            self.assertNotIn("reutilizado_de", resultado["lecturas"][1])
+
+    def test_contexto_reducido_no_cambia_decision_de_originalidad(self):
+        args = SimpleNamespace(proveedor="ollama", contrastar_originalidad=True)
+        completo = dict(ok=True, puntos=100)
+        reducido = dict(ok=False, puntos=70)
+        texto = "---\nfuentes: [Referencia]\nobjetivos: [Metadato prescindible]\n---\nContenido"
+        with patch.object(jueces, "evaluar", side_effect=[completo, reducido]) as evaluar:
+            informe = jueces.cruzar(args, "Originalidad", texto, "Muestras")
+        self.assertTrue(informe["ok"])
+        self.assertFalse(informe["contraste_contexto"]["coincide"])
+        segundo = evaluar.call_args.args[2]
+        self.assertIn("Referencia", segundo)
+        self.assertIn("Contenido", segundo)
+        self.assertNotIn("Metadato prescindible", segundo)
+        self.assertEqual(evaluar.call_args.args[3], "Muestras")
+
+    def test_limite_del_proveedor_se_aplica_al_dictamen(self):
+        from threading import BoundedSemaphore
+        args = SimpleNamespace(proveedor="ollama", limites_proveedor={"ollama": BoundedSemaphore(1)})
+
+        def comprobar(motor, nombre, texto, contexto):
+            self.assertFalse(args.limites_proveedor["ollama"].acquire(blocking=False))
+            return dict(ok=True, puntos=100)
+
+        with patch.object(jueces, "evaluar", side_effect=comprobar):
+            jueces.cruzar(args, "Rigor", "texto")
+            jueces.cruzar(args, "Rigor", "texto")
 
     def test_juez_incompleto(self):
         with patch.object(jueces, "consultar", return_value='{"puntos": 100}'):
@@ -74,19 +267,51 @@ class Controles(unittest.TestCase):
 
     def test_tres_correcciones_como_maximo(self):
         with tempfile.TemporaryDirectory() as d, patch.object(aula, "SALIDA", Path(d)), \
-                patch.object(aula, "consultar", return_value="incompleto") as proveedor:
+                patch.object(aula, "consultar", side_effect=lambda a, p: respuesta_architect(a, p)
+                             if p.startswith("ARCHITECT") else "incompleto") as proveedor:
             tarea = aula.iniciar(aula.configurar(dict(aula.EJEMPLO, tema="", titulo="Prueba", proveedor="chatgpt")))
             aula.ejecutar(tarea)
             self.assertEqual(tarea["estado"], "bloqueado")
-            self.assertEqual(proveedor.call_count, 4)
+            self.assertEqual(proveedor.call_count, 1 + 4)
             self.assertEqual(tarea["archivos"], [])
+
+    def test_jueces_concurrentes_y_consumo_ordenado(self):
+        barrera = Barrier(3, timeout=5)
+
+        def juzgar(args, nombre, texto, contexto):
+            barrera.wait()
+            args.consumo.append(nombre)
+            return nombre
+
+        revision = SimpleNamespace(consumo=[])
+        nombres = ("Rigor", "Pedagogía", "Evaluación")
+        with patch.object(jueces, "cruzar", side_effect=juzgar):
+            informe = brain.revisar_contenido(revision, "QMD", [(n, "") for n in nombres])
+        self.assertEqual(informe, list(nombres))
+        self.assertEqual(revision.consumo, list(nombres))
+
+    def test_plan_rechaza_criterios_ajenos(self):
+        plan = json.loads(plan_prueba({"criterios": ["9.9"]}, 2))
+        with self.assertRaises(ValueError):
+            brain.validar_plan(plan, 2, ["1.1"])
+
+    def test_ampliacion_mantiene_muestras_fuera_de_la_redaccion(self):
+        muestra = dict(url="muestra", solo_contraste=True)
+        args = SimpleNamespace(grupo="fisica-quimica/3eso", titulo="Energía", sitios_recomendados=["sitio"])
+        hallazgo = dict(evidencia="Falta una fuente sobre potencia", origen="fuentes")
+        fuente = dict(url="fuente")
+        with patch.object(brain.recomendadas, "extractos", return_value=([fuente], [])) as extraer:
+            dossier = brain.ampliar_dossier(args, dict(referencias=[muestra], avisos=[]), [hallazgo])
+        self.assertIn("potencia", extraer.call_args.args[1])
+        self.assertEqual(dossier["referencias"], [muestra, fuente])
+        self.assertEqual(brain.fuentes_redaccion(dossier), [fuente])
 
     def test_sin_fuentes_no_se_aprueba(self):
         with tempfile.TemporaryDirectory() as d, patch.object(aula, "SALIDA", Path(d)), \
                 patch.object(jueces, "muestras", return_value=(0, [])), \
                 patch.object(jueces, "consultar", return_value=json.dumps(
                     dict(puntos=100, evidencia="Ejemplo de prueba", problemas=[]))), \
-                patch.object(jueces, "paginas", return_value=[Path("pagina.jpg")]), \
+                patch.object(jueces, "paginas", side_effect=imagen_simulada), \
                 patch.object(aula, "renderizar") as render, \
                 patch.object(jueces, "comprueba_archivos", return_value=2):
             def archivos(ruta, centro, formato, destino):
@@ -99,3 +324,30 @@ class Controles(unittest.TestCase):
             self.assertEqual(len(tarea["jueces"]), 6)
             with self.assertRaises(ValueError):
                 aula.aprobar(tarea)
+
+    def test_continuar_parte_del_borrador_y_hallazgos(self):
+        respuesta = (ROOT / 'tests/fixtures/energia.txt').read_text()
+        mensajes = []
+        def modelo(args, prompt, imagenes=()):
+            mensajes.append(prompt)
+            if 'EVALUADOR INDEPENDIENTE' in prompt:
+                return json.dumps(dict(puntos=100, evidencia='Apartado 1', problemas=[]))
+            if '{"anterior":' in prompt:
+                return json.dumps([dict(anterior="fragmento inexistente", nuevo="x")])
+            return respuesta
+        anterior = dict(texto='TEXTO DEL BORRADOR ANTERIOR', errores=['error anterior'], jueces=[])
+        with tempfile.TemporaryDirectory() as d, patch.object(aula, 'SALIDA', Path(d)), \
+                patch.object(aula, 'consultar', modelo), patch.object(jueces, 'consultar', modelo), \
+                patch.object(jueces, 'muestras', return_value=(2, ['muestra'])), \
+                patch.object(jueces, "paginas", side_effect=imagen_simulada):
+            datos = aula.configurar(dict(aula.EJEMPLO, grupo='fisica-quimica/3eso', tema='',
+                                        titulo='Energía en casa', proveedor='chatgpt', revisor='ollama'))
+            tarea = aula.iniciar(datos)
+            aula.ejecutar(tarea, continuar=anterior)
+            self.assertEqual(tarea['estado'], 'revision', tarea.get('errores'))
+            self.assertIn('TEXTO DEL BORRADOR ANTERIOR', mensajes[0])
+            self.assertIn('error anterior', mensajes[0])
+            self.assertIn('{"anterior":', mensajes[0])
+            self.assertIn('Devuelve el tema completo.', mensajes[1])
+            self.assertIn('TEXTO DEL BORRADOR ANTERIOR', mensajes[1])
+            self.assertEqual(len(tarea['jueces']), 7)

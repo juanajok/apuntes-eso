@@ -18,7 +18,8 @@
     "gitlab.com": "FiQuiPedia · Material propio",
     "fisquiweb.es": "FisQuiWeb",
     "tiendeainfinito.com": "Tiende a infinito · Contraste",
-    "biogeosfera.com": "BioGeosfera · Contraste"
+    "biogeosfera.com": "BioGeosfera · Contraste",
+    "palomeras-vallecas.blogspot.com": "IES Palomeras-Vallecas · Solo para comprobar coincidencias"
   },
   "paginas": [
     {
@@ -473,6 +474,56 @@
       ],
       "temas": "interior tierra geología ondas sísmicas estructura",
       "solo_contraste": true
+    },
+    {
+      "url": "https://palomeras-vallecas.blogspot.com/p/fyq-2-eso.html",
+      "titulo": "Física y Química 2.º ESO · Palomeras-Vallecas",
+      "grupos": [
+        "fisica-quimica/2eso"
+      ],
+      "temas": "materia mezclas calor temperatura movimiento energía fuerzas reacciones química física",
+      "solo_contraste": true,
+      "exigir_coincidencia": true
+    },
+    {
+      "url": "https://palomeras-vallecas.blogspot.com/p/fyq-3-eso.html",
+      "titulo": "Física y Química 3.º ESO · Palomeras-Vallecas",
+      "grupos": [
+        "fisica-quimica/3eso"
+      ],
+      "temas": "átomo átomos elementos tabla periódica electricidad magnetismo laboratorio medida materia gases mezclas disoluciones enlace compuestos estequiometría fuerza movimiento reacciones química física",
+      "solo_contraste": true,
+      "exigir_coincidencia": true
+    },
+    {
+      "url": "https://palomeras-vallecas.blogspot.com/p/fyq-4eso.html",
+      "titulo": "Física y Química 4.º ESO · Palomeras-Vallecas",
+      "grupos": [
+        "fisica-quimica/4eso"
+      ],
+      "temas": "cinemática dinámica fuerzas energía presión enlace reacciones química física",
+      "solo_contraste": true,
+      "exigir_coincidencia": true
+    },
+    {
+      "url": "https://palomeras-vallecas.blogspot.com/p/fyq-1-bachillerato.html",
+      "titulo": "Física y Química 1.º Bachillerato · Palomeras-Vallecas",
+      "grupos": [
+        "fisica-y-quimica/1bach"
+      ],
+      "temas": "cinemática dinámica energía gases estequiometría orgánica reacciones química física",
+      "solo_contraste": true,
+      "exigir_coincidencia": true
+    },
+    {
+      "url": "https://palomeras-vallecas.blogspot.com/p/quimica-2-bachillerato.html",
+      "titulo": "Química 2.º Bachillerato · Palomeras-Vallecas",
+      "grupos": [
+        "quimica/2bach"
+      ],
+      "temas": "equilibrio cinética redox ácido base enlace orgánica reacciones química física",
+      "solo_contraste": true,
+      "exigir_coincidencia": true
     }
   ],
   "bancos_docentes": {
@@ -488,18 +539,19 @@
     "gitlab.com": "https://www.fiquipedia.es/",
     "fisquiweb.es": "https://fisquiweb.es/Apuntes/",
     "tiendeainfinito.com": "https://tiendeainfinito.com/mates/",
-    "biogeosfera.com": "https://biogeosfera.com/apuntes-recursos-actividades/"
+    "biogeosfera.com": "https://biogeosfera.com/apuntes-recursos-actividades/",
+    "palomeras-vallecas.blogspot.com": "https://palomeras-vallecas.blogspot.com/"
   },
   "referencias_manuales": [
-    {
-      "nombre": "IES Palomeras-Vallecas",
-      "url": "https://site.educa.madrid.org/ies.palomerasvallecas.madrid/index.php/inicio/equipo-docente/biologia-y-geologia/",
-      "detalle": "Portal del departamento. Los archivos de terceros del blog de descargas requieren revisión individual."
-    },
     {
       "nombre": "Science Bits",
       "url": "https://science-bits.com/site/es/demo-virtual-gratuita/",
       "detalle": "Demostración pública. Las unidades con licencia de centro se consultan desde la plataforma."
+    },
+    {
+      "nombre": "Studocu",
+      "url": "https://www.studocu.com/es",
+      "detalle": "Apuntes compartidos por usuarios. Comprueba quién los ha escrito y si se ajustan a tu temario. Algunos documentos requieren una suscripción."
     }
   ]
 }

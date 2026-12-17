@@ -68,14 +68,30 @@ AUTOR = "Ministerio de Educación, Cultura y Deporte (proyecto ED@D, con CIDEAD)
 LICENCIA = "CC BY-NC-SA 3.0 España"
 SITIO = "http://recursostic.educacion.es/secundaria/edad/"
 
-# (fichero_zip, materia, curso). Solo ciencias de ESO: Matematicas y Fisica
-# y Quimica ya vienen de descartes-edad, que es la version mantenida y
-# adaptada a HTML5, asi que no se duplican aqui.
+# (fichero_zip, materia, curso). Incluye todas las materias de ESO publicadas
+# en recursostic.educacion.es/secundaria/edad/. Con --solo-biologia se limita
+# al recorte original (CCNN 1º-2º y Biología y Geología 3º-4º ESO).
 CURSOS = [
     ("1esobiologia", "Ciencias de la Naturaleza", "1º ESO"),
     ("2esobiologia", "Ciencias de la Naturaleza", "2º ESO"),
     ("3esobiologia", "Biología y Geología", "3º ESO"),
     ("4esobiologia", "Biología y Geología", "4º ESO"),
+    ("1esomatematicas", "Matemáticas", "1º ESO"),
+    ("2esomatematicas", "Matemáticas", "2º ESO"),
+    ("3esomatematicas", "Matemáticas", "3º ESO"),
+    ("4esomatematicasA", "Matemáticas A", "4º ESO"),
+    ("4esomatematicasB", "Matemáticas B", "4º ESO"),
+    ("3esofisicaquimica", "Física y Química", "3º ESO"),
+    ("4esofisicaquimica", "Física y Química", "4º ESO"),
+    ("2esolengualiteratura", "Lengua Castellana y Literatura", "2º ESO"),
+    ("3esolengualiteratura", "Lengua Castellana y Literatura", "3º ESO"),
+    ("4esolengualiteratura", "Lengua Castellana y Literatura", "4º ESO"),
+    ("3esohistoria", "Geografía e Historia", "3º ESO"),
+    ("4esohistoria", "Geografía e Historia", "4º ESO"),
+    ("3esoingles", "Inglés", "3º ESO"),
+    ("4esoingles", "Inglés", "4º ESO"),
+    ("4esoetica", "Ética / Valores", "4º ESO"),
+    ("4esotecnologia", "Tecnología", "4º ESO"),
 ]
 
 USER_AGENT = ("Mozilla/5.0 (compatible; apuntes-ciencias-eso/1.0; "
@@ -156,11 +172,15 @@ def main() -> int:
     ap.add_argument("--curso", action="append",
                     choices=[c[0] for c in CURSOS],
                     help="limitar a un curso (repetible)")
+    ap.add_argument("--solo-biologia", action="store_true",
+                    help="limitar a Ciencias Naturales / Biología y Geología")
     ap.add_argument("--force", action="store_true",
                     help="re-descargar lo ya existente")
     args = ap.parse_args()
 
     cursos = [c for c in CURSOS if not args.curso or c[0] in args.curso]
+    if args.solo_biologia:
+        cursos = [c for c in cursos if c[0].endswith("biologia")]
 
     log("Libros ED@D del Ministerio de Educación (proyecto con CIDEAD).")
     log(f"Licencia: {LICENCIA}\n")

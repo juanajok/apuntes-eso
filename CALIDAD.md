@@ -6,7 +6,13 @@ Al preparar un tema, elige la cuenta que revisará el apunte. Si tienes más de 
 
 La segunda opinión es opcional. Envía el mismo material de las seis dimensiones de texto al segundo motor sin revelar el primer dictamen. Si discrepan en la aprobación o hay al menos diez puntos de diferencia, se conserva la valoración más exigente o se consulta al árbitro elegido. Un hallazgo grave o crítico impide aprobar aunque otro motor discrepe. Dos servicios pueden utilizar el mismo modelo. No se presupone independencia estadística.
 
-En **Comprobaciones y consumo** verás los cálculos que se han podido revisar, las rondas, las consultas y el coste cuando hay datos. Puedes abrir cada criterio para leer las evidencias. La revisión de presentación se hace por lotes de seis imágenes. Cada ronda puede implicar hasta seis consultas de texto, seis segundas lecturas y seis arbitrajes, además de la redacción y los lotes visuales. Se permiten hasta tres correcciones automáticas después de la redacción inicial. El bloqueo de pago se aplica a todos los participantes.
+En **Comprobaciones y consumo** verás los cálculos que se han podido revisar, las rondas, las consultas y el coste cuando hay datos. Puedes abrir cada criterio para leer las evidencias. La revisión de presentación se hace por lotes de seis imágenes. Cada ronda puede implicar hasta seis consultas de texto, seis segundas lecturas y seis arbitrajes, además del diseño didáctico, la redacción y los lotes visuales. Se permiten hasta tres correcciones automáticas después de la redacción inicial. El bloqueo de pago se aplica a todos los participantes.
+
+En **Rendimiento de la revisión** puedes limitar cuántos jueces trabajan a la
+vez y probar un contexto reducido para Originalidad. La prueba conserva el
+dictamen completo como referencia para la aprobación. **Comprobaciones y
+consumo** desglosa tiempos por etapa, tokens por rol y rondas bloqueadas.
+Consulta el [procedimiento para comparar lotes](specs/009-pipeline-editorial.md#opciones-de-rendimiento-y-comparación).
 
 ## Cómo registrar una revisión
 

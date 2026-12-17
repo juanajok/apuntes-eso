@@ -7,6 +7,7 @@ import json
 import math
 from pathlib import Path
 from statistics import NormalDist
+from time import perf_counter
 
 RAIZ = Path(__file__).resolve().parents[1]
 TARIFAS = Path.home() / ".config/aula-clara/tarifas.json"
@@ -58,6 +59,15 @@ def precio(f):
     return None
 
 
+def etapa(t, nombre, funcion, *args):
+    inicio = perf_counter()
+    try:
+        return funcion(*args)
+    finally:
+        etapas = t.setdefault("tiempos", {})
+        etapas[nombre] = etapas.get(nombre, 0) + round(perf_counter() - inicio, 4)
+
+
 def llamar(funcion, args, rol, prompt, *adjuntos):
     if not hasattr(args, "consumo"):
         return funcion(args, prompt, *adjuntos)
@@ -69,6 +79,7 @@ def llamar(funcion, args, rol, prompt, *adjuntos):
         vuelta=getattr(args, "vuelta", 0),
         completada=False,
     )
+    inicio = perf_counter()
     token = ACTUAL.set(f)
     try:
         resultado = funcion(args, prompt, *adjuntos)
@@ -76,6 +87,7 @@ def llamar(funcion, args, rol, prompt, *adjuntos):
         return resultado
     finally:
         ACTUAL.reset(token)
+        f["segundos"] = round(perf_counter() - inicio, 4)
         f["euros"] = precio(f)
         args.consumo.append(f)
 
@@ -87,8 +99,26 @@ def gasto(t):
     if not informes or informes[-1]["vuelta"] != t["vuelta"]:
         informes.append(t)
     hallazgos = sum(len(j["problemas"]) for informe in informes for j in informe["jueces"])
+    roles = {}
+    for fila in filas:
+        rol = roles.setdefault(fila["rol"], {"consultas": 0, "tokens": 0, "medidas": 0, "segundos": 0})
+        rol["consultas"] += 1
+        rol["tokens"] += fila.get("entrada", 0) + fila.get("salida", 0)
+        rol["medidas"] += int("entrada" in fila)
+        rol["segundos"] += fila.get("segundos", 0)
+    bloqueos = {}
+    for informe in informes:
+        for juez in informe["jueces"]:
+            if not juez.get("ok", True):
+                nombre = juez["nombre"]
+                bloqueos[nombre] = bloqueos.get(nombre, 0) + 1
+        if informe.get("errores") and not any(not j.get("ok", True) for j in informe["jueces"]):
+            bloqueos["Controles y archivos"] = bloqueos.get("Controles y archivos", 0) + 1
     return dict(
         consultas=len(filas),
+        roles=roles,
+        bloqueos=bloqueos,
+        primera_ronda=t["vuelta"] == 0 and t.get("estado") == "revision",
         medidas=sum("entrada" in f for f in filas),
         tokens=sum(f.get("entrada", 0) + f.get("salida", 0) for f in filas),
         euros=coste,

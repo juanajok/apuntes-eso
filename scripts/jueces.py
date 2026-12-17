@@ -1,9 +1,14 @@
 """Rúbricas independientes, selección de evidencia y comprobación de entregables."""
 
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import nullcontext
+import hashlib
 import json
 from pathlib import Path
 import subprocess
+
+import yaml
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from xml.etree import ElementTree
@@ -12,6 +17,7 @@ from types import SimpleNamespace
 import calidad
 import solapamiento
 from redaccion import consultar
+from validar import parte_front_matter
 
 UMBRALES = {
     "Currículo": 95,
@@ -58,6 +64,8 @@ Contrasta cada afirmación con el material. Cita el ejercicio, página o frase c
 Expón un resultado verificable, sin narrar razonamientos internos. No te fíes de la ficha
 ni del solucionario. Distingue un ejemplo intencionalmente falso de un error real.
 Si falta evidencia necesaria para tu dimensión, indícalo como problema alto.
+En Rigor, añade "origen":"fuentes" a un problema solo si requiere una fuente adicional
+o corregir la referencia para poder comprobar la afirmación.
 No inventes comprobaciones. En una prueba parcial, evalúa solo el fragmento incluido.
 """
 
@@ -99,7 +107,7 @@ def dictamen(nombre, datos):
 
 def evaluar(args, nombre, texto, contexto="", imagenes=()):
     prompt = f"{CONTRATO}\n{nombre}. {RUBRICAS[nombre]}\n{contexto}\nDOCUMENTO\n{texto}"
-    respuesta = calidad.llamar(consultar, args, nombre, prompt, imagenes)
+    respuesta = calidad.llamar(consultar, args, getattr(args, "rol_consulta", nombre), prompt, imagenes)
     try:
         return dictamen(nombre, json.loads(respuesta))
     except ValueError as exc:
@@ -118,7 +126,9 @@ def cruzar(args, nombre, texto, contexto=""):
 
     def leer(proveedor, extra=""):
         motor = SimpleNamespace(**{**vars(args), "proveedor": proveedor})
-        juicio = evaluar(motor, nombre, texto, contexto + extra)
+        limite = getattr(args, "limites_proveedor", {}).get(proveedor)
+        with limite if limite is not None else nullcontext():
+            juicio = evaluar(motor, nombre, texto, contexto + extra)
         lecturas.append(dict(juicio, proveedor=proveedor))
         return juicio
 
@@ -138,7 +148,28 @@ def cruzar(args, nombre, texto, contexto=""):
                 if any(p["gravedad"] in ("alta", "critica") for p in lectura["problemas"]):
                     final = lectura
                     break
-    return dict(final, lecturas=lecturas, desacuerdo=desacuerdo)
+    resultado = dict(final, lecturas=lecturas, desacuerdo=desacuerdo)
+    if nombre == "Originalidad" and getattr(args, "contrastar_originalidad", False):
+        fm, cuerpo = parte_front_matter(texto)
+        meta = yaml.safe_load(fm)
+        atribucion = {k: meta[k] for k in ("fuentes", "licencia", "modo", "autor") if k in meta}
+        reducido = yaml.safe_dump(atribucion, allow_unicode=True) + "\n" + cuerpo
+        if len(reducido) < len(texto):
+            motor = SimpleNamespace(**{**vars(args), "proveedor": principal,
+                                       "rol_consulta": "Originalidad con contexto reducido"})
+            limite = getattr(args, "limites_proveedor", {}).get(principal)
+            prueba = dict(caracteres_completo=len(texto), caracteres_reducido=len(reducido),
+                          principal_ok=lecturas[0]["ok"], principal_puntos=lecturas[0]["puntos"])
+            try:
+                with limite if limite is not None else nullcontext():
+                    observacion = evaluar(motor, nombre, reducido, contexto)
+            except RuntimeError as exc:
+                prueba["error"] = str(exc)
+            else:
+                prueba["dictamen"] = observacion
+                prueba["coincide"] = lecturas[0]["ok"] == observacion["ok"]
+            resultado["contraste_contexto"] = prueba
+    return resultado
 
 
 def muestras(texto):
@@ -178,23 +209,8 @@ def paginas(ruta, destino):
     """Rasteriza el PDF nativo y una impresión del DOCX con perfil temporal."""
     destino = Path(destino)
     pdf = ruta.with_suffix(".pdf")
-    subprocess.run(
-        [
-            "libreoffice",
-            "-env:UserInstallation=" + (destino / "perfil").as_uri(),
-            "--headless",
-            "--convert-to",
-            "pdf",
-            "--outdir",
-            destino,
-            ruta.with_suffix(".docx"),
-        ],
-        check=True,
-        timeout=100,
-        capture_output=True,
-    )
-    imagenes = []
-    for nombre, archivo in (("PDF", pdf), ("Word", destino / pdf.name)):
+
+    def rasterizar(nombre, archivo):
         subprocess.run(
             ["pdftoppm", "-scale-to", "1100", "-jpeg", archivo, destino / nombre],
             check=True,
@@ -204,8 +220,27 @@ def paginas(ruta, destino):
         hojas = sorted(destino.glob(nombre + "-*.jpg"))
         if not hojas:
             raise ValueError(f"No se pudo visualizar {nombre}.")
-        imagenes.extend(hojas)
-    return imagenes
+        return hojas
+
+    with ThreadPoolExecutor(max_workers=1) as taller:
+        paginas_pdf = taller.submit(rasterizar, "PDF", pdf)
+        subprocess.run(
+            [
+                "libreoffice",
+                "-env:UserInstallation=" + (destino / "perfil").as_uri(),
+                "--headless",
+                "--convert-to",
+                "pdf",
+                "--outdir",
+                destino,
+                ruta.with_suffix(".docx"),
+            ],
+            check=True,
+            timeout=100,
+            capture_output=True,
+        )
+        paginas_word = rasterizar("Word", destino / pdf.name)
+        return paginas_pdf.result() + paginas_word
 
 
 def visual(args, ruta):
@@ -215,7 +250,19 @@ def visual(args, ruta):
         for i in range(0, len(imagenes), 6):
             lote = imagenes[i : i + 6]
             nombres = ", ".join(p.name for p in lote)
-            informes.append(evaluar(args, "Presentación", nombres, "Imágenes en este orden", lote))
+            cache = getattr(args, "lotes_visuales", None)
+            clave = None
+            if cache is not None:
+                huellas = tuple((p.name, hashlib.sha256(p.read_bytes()).digest()) for p in lote)
+                clave = (args.proveedor, i, huellas)
+            if cache is not None and clave in cache:
+                dictamen_anterior, vuelta = cache[clave]
+                informes.append(dict(dictamen_anterior, reutilizado_de=vuelta))
+                continue
+            informe = evaluar(args, "Presentación", nombres, "Imágenes en este orden", lote)
+            informes.append(informe)
+            if cache is not None:
+                cache[clave] = (informe, getattr(args, "vuelta", 0))
         resultado = dictamen(
             "Presentación",
             dict(

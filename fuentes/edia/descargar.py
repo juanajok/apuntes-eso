@@ -67,23 +67,52 @@ AUTOR = "Cedec (Centro Nacional de Desarrollo Curricular en Sistemas no Propieta
 LICENCIA = "CC BY-SA 4.0"
 SITIO = "https://cedec.intef.es/proyecto-edia/"
 
-# Materias de ciencias que interesan. "reanaturales" es la carpeta antigua
-# donde viven algunos REA de Biología y Geología (p. ej. Geoaventura).
 MATERIAS = {
+    "aicle": "AICLE (bilingüe)",
     "biologia_geologia": "Biología y Geología",
+    "ciencias": "Ciencias",
+    "educacion_fisica": "Educación Física",
+    "filosofia": "Filosofía",
     "fisica_quimica": "Física y Química",
+    "geografiaehistoria": "Geografía e Historia",
+    "guias": "Guías didácticas",
+    "infantil": "Educación Infantil",
+    "ingles": "Inglés",
     "matematicas": "Matemáticas",
+    "musica": "Música",
+    "pmar": "PMAR / Ámbitos",
+    "realengua": "Lengua Castellana y Literatura",
     "reanaturales": "Ciencias de la Naturaleza",
+    "reaprimariaciencias": "Ciencias (Primaria)",
+    "reasociales": "Ciencias Sociales",
+    "tecnologia": "Tecnología",
 }
+MATERIAS_CIENCIAS_ESO = {"biologia_geologia", "fisica_quimica", "matematicas", "reanaturales"}
 
 # URL de un REA: .../proyectoedia/<materia>/contenidos/<rea>/index.html
 RE_REA = re.compile(
     r"https://" + re.escape(HOST_REA) +
-    r"/cedec/proyectoedia/([a-z_]+)/contenidos/([a-z0-9_\-]+)/",
+    r"/cedec/proyectoedia/([a-z0-9_]+)/contenidos/([a-z0-9_\-]+)/",
     re.IGNORECASE)
 
-# Cursos que se mencionan en el título del artículo, para anotar el manifiesto.
-RE_CURSO = re.compile(r"(\d)\s*º?\s*(?:de\s+)?ESO", re.IGNORECASE)
+# Cursos o etapas mencionados en el título del artículo, para anotar el manifiesto.
+RE_CURSO = re.compile(
+    r"(?:(\d)\s*º?\s*(?:de\s+)?(Primaria|ESO|Bachillerato)|"
+    r"\b(Primaria|ESO|Bachillerato)\b)",
+    re.IGNORECASE,
+)
+
+
+def extrae_curso(titulo: str) -> str:
+    m = RE_CURSO.search(titulo)
+    if not m:
+        return ""
+    if m.group(1):
+        etapa = m.group(2).capitalize()
+        etapa = "ESO" if etapa.upper() == "ESO" else etapa
+        return f"{m.group(1)}º {etapa}"
+    etapa = m.group(3)
+    return "ESO" if etapa.upper() == "ESO" else etapa.capitalize()
 
 USER_AGENT = ("Mozilla/5.0 (compatible; apuntes-ciencias-eso/1.0; "
               "uso educativo)")
@@ -188,18 +217,17 @@ def articulos_edia() -> list[dict]:
     return todo
 
 
-def catalogo(materias: set[str]) -> list[dict]:
+def catalogo(materias: set[str] | None) -> list[dict]:
     """Devuelve [{materia, rea, base, titulo_articulo, curso}] sin repetir."""
     vistos: set[tuple[str, str]] = set()
     encontrados: list[dict] = []
     for art in articulos_edia():
         titulo = re.sub(r"<[^>]+>", "", art.get("title", {}).get("rendered", ""))
         contenido = art.get("content", {}).get("rendered", "")
-        m_curso = RE_CURSO.search(titulo)
-        curso = f"{m_curso.group(1)}º ESO" if m_curso else ""
+        curso = extrae_curso(titulo)
         for m in RE_REA.finditer(contenido):
             materia, rea = m.group(1).lower(), m.group(2).lower()
-            if materia not in materias:
+            if materias is not None and materia not in materias:
                 continue
             if (materia, rea) in vistos:
                 continue
@@ -275,25 +303,32 @@ def guarda(url: str, destino: Path, force: bool) -> tuple[bool, int]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(
-        description="REA de ciencias ESO del Proyecto EDIA (CC BY-SA 4.0)")
+        description="REA de Primaria, ESO y Bachillerato del Proyecto EDIA (CC BY-SA 4.0)")
     ap.add_argument("--listar", action="store_true",
                     help="no descargar, solo listar el catálogo")
     ap.add_argument("--materia", action="append", choices=sorted(MATERIAS),
                     help="limitar a una materia (repetible)")
+    ap.add_argument("--solo-ciencias-eso", action="store_true",
+                    help="limitar a Ciencias y Matemáticas")
     ap.add_argument("--force", action="store_true",
                     help="re-descargar lo ya existente")
     args = ap.parse_args()
 
-    materias = set(args.materia) if args.materia else set(MATERIAS)
+    if args.materia:
+        materias: set[str] | None = set(args.materia)
+    elif args.solo_ciencias_eso:
+        materias = set(MATERIAS_CIENCIAS_ESO)
+    else:
+        materias = None
 
     log("Construyendo el catálogo desde la API de cedec.intef.es...")
     reas = catalogo(materias)
-    log(f"\n{len(reas)} REA de ciencias encontrados:")
+    log(f"\n{len(reas)} REA encontrados:")
     por_materia: dict[str, int] = {}
     for r in reas:
         por_materia[r["materia"]] = por_materia.get(r["materia"], 0) + 1
     for mat, n in sorted(por_materia.items()):
-        log(f"  {n:3d}  {MATERIAS[mat]}")
+        log(f"  {n:3d}  {MATERIAS.get(mat, mat)}")
 
     if args.listar:
         log("")
@@ -309,7 +344,7 @@ def main() -> int:
 
     filas, errores = [], []
     for i, r in enumerate(reas, 1):
-        log(f"\n[{i}/{len(reas)}] {MATERIAS[r['materia']]} — {r['rea']}")
+        log(f"\n[{i}/{len(reas)}] {MATERIAS.get(r['materia'], r['materia'])} — {r['rea']}")
         carpeta = DESTINO / r["materia"] / r["rea"]
         try:
             paginas, elps = paginas_del_rea(r["base"])
@@ -328,7 +363,7 @@ def main() -> int:
                 n_nuevos += 1 if nuevo else 0
                 filas.append({
                     "ruta_local": str(destino.relative_to(DESTINO)),
-                    "url": url, "materia": MATERIAS[r["materia"]],
+                    "url": url, "materia": MATERIAS.get(r["materia"], r["materia"]),
                     "rea": r["rea"], "curso": r["curso"],
                     "tipo": "fuente elp" if nombre.lower().endswith(".elp")
                             else "página publicada",

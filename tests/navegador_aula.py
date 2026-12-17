@@ -1,5 +1,6 @@
 """Prueba de aceptación con servidor local, materiales reales y perfil temporal."""
 from pathlib import Path
+import json
 import re
 import sys
 from unittest.mock import patch
@@ -14,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import aula
 import jueces
+from test_aula import plan_prueba
 
 
 def probar(browser, url, motor, tmp):
@@ -179,6 +181,9 @@ def probar_revision(page):
     llamadas = []
     def simular(prompt, fotos):
         llamadas.append((prompt, bool(fotos)))
+        if prompt.startswith("ARCHITECT"):
+            datos = json.loads(prompt.split("\n", 1)[1])
+            return plan_prueba(datos, datos["sesiones"])
         return dictamen if "EVALUADOR INDEPENDIENTE" in prompt else respuesta
     with patch.object(aula.cuentas, "chatgpt", side_effect=simular), \
             patch.object(jueces, "muestras", return_value=(1, ["Ejemplo — Datos de prueba"])):
@@ -197,7 +202,8 @@ def probar_revision(page):
         page.locator("#empezar").click()
         expect(page.locator("#modal")).not_to_be_visible()
         expect(page.locator("#estado")).to_have_text("Pendiente de tu aprobación", timeout=120000)
-        assert len(llamadas) >= 8 and llamadas[-1][1]
+        assert len(llamadas) >= 9 and llamadas[-1][1]
+        assert llamadas[0][0].startswith("ARCHITECT")
         expect(page.locator("#resultados .ok")).to_have_count(7)
         inicial = list(aula.TAREAS.values())[-1]
         anterior = (aula.directorio(inicial)/"tema.qmd").read_bytes()
