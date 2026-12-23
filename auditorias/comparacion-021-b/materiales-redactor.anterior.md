@@ -1,0 +1,1 @@
+No se han aportado materiales audiovisuales ni fotográficos. No pidas observar imágenes, vídeos o sonidos ni detalles que no consten; trabaja con fuentes textuales verificables o declara la limitación.
