@@ -19,7 +19,8 @@ pendientes está en `auditorias/pruebas-usuario-masivas.md`.
    distinguir mayúsculas ni tildes, y sin confundir «Evaluación» con
    «Autoevaluación»). Si no encuentra una coincidencia, avisa y abre el texto
    completo en lugar de preseleccionar la primera sección en silencio. El
-   botón incluye el apartado en su nombre accesible.
+   botón incluye el apartado en su nombre accesible, que empieza por el texto
+   visible.
 5. El selector de apartados se reconstruye al editar encabezados `##` en el
    texto completo, conserva la selección por título y no muestra secciones
    desincronizadas.
@@ -86,6 +87,13 @@ pendientes está en `auditorias/pruebas-usuario-masivas.md`.
    cuando N es 0 y abre el trabajo cuando hay uno activo.
 4. Los estados de la biblioteca distinguen con texto y color los casos que
    requieren acción. Las versiones anteriores llevan su etiqueta.
+5. «Archivar este apunte» oculta de la lista un trabajo con todas sus versiones,
+   sin borrar archivos ni cambiar su estado ni la medición de calidad. No pide
+   confirmación porque se puede deshacer. No se ofrece mientras hay una versión
+   en curso.
+6. El filtro «Archivados (N)» los muestra y «Recuperar este apunte» los devuelve
+   a la lista. Si una búsqueda coincide con apuntes archivados, se indica. Crear
+   una versión nueva a partir de un apunte archivado también lo recupera.
 
 ## Formulario, fuentes y costes
 
@@ -128,9 +136,24 @@ pendientes está en `auditorias/pruebas-usuario-masivas.md`.
     Los bordes de los campos tienen contraste suficiente y los controles
     táctiles principales alcanzan al menos 44 px.
 
+### Imprevistos (23 de diciembre de 2026)
+
+1. Recargar o cerrar la pestaña con texto escrito en el formulario, el editor o
+   el recuadro de la respuesta pide confirmación. Cerrar la ventana de Gemini o
+   Claude con una respuesta pegada también.
+2. Las sesiones no válidas se explican junto al campo, que recibe el foco, y no
+   se envían.
+3. Tras un corte de conexión, la consulta se reintenta cada cinco segundos. El
+   aviso desaparece al recuperarla y no se repite ni mueve la página.
+4. Si la versión ya se aprobó en otra pestaña, se muestra ese estado.
+5. Si no se creó el apunte, el primer paso de «Qué hacer ahora» depende del
+   motivo: cuota, sesión u otro.
+6. Los nombres de los archivos descargados conservan las letras con tilde, sin
+   la tilde («la-celula»).
+
 ### Ayuda, biblioteca vacía y editor (23 de diciembre de 2026)
 
-1. «Ayuda» muestra siete preguntas plegadas con respuestas breves. Las que
+1. «Ayuda» muestra ocho preguntas plegadas con respuestas breves. Las que
    remiten a otra pantalla incluyen un acceso directo, que cierra la ayuda y
    lleva el foco al título de destino.
 2. «Mis apuntes» sin apuntes ofrece «Crear mi primer apunte» y oculta los

@@ -1,4 +1,5 @@
 """Reglas de edición, versiones y calidad para la experiencia docente."""
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -70,6 +71,35 @@ class Versiones(unittest.TestCase):
             numero=1, total=1, ultima=True, ultima_id=v1["id"], representa_calidad=True))
         aula.aprobar(v1)
         self.assertEqual(v1["estado"], "aprobado")
+
+
+class Archivo(unittest.TestCase):
+    setUp = Versiones.setUp
+    nueva = Versiones.nueva
+
+    def test_archiva_todas_las_versiones_sin_borrar_y_recupera(self):
+        v1 = preparar_version(self.nueva("2026-12-18T10:00:00"))
+        v2 = preparar_version(self.nueva("2026-12-18T10:05:00"), anterior=v1["id"])
+        otro = preparar_version(self.nueva("2026-12-18T10:06:00"))
+        estado = v2["estado"]
+        aula.archivar(v1, True)
+        self.assertTrue(v1["archivado"] and v2["archivado"])
+        self.assertFalse(otro.get("archivado"))
+        self.assertEqual(v2["estado"], estado)
+        self.assertEqual(aula.huella(v2), v2["huella"])
+        guardado = json.loads((aula.directorio(v2) / "informe.json").read_text(encoding="utf-8"))
+        self.assertTrue(guardado["archivado"])
+        aula.archivar(v2, False)
+        self.assertFalse(v1["archivado"] or v2["archivado"])
+
+    def test_no_se_archiva_en_curso_ni_con_datos_invalidos(self):
+        v1 = preparar_version(self.nueva("2026-12-18T10:00:00"))
+        with self.assertRaises(ValueError):
+            aula.archivar(v1, "sí")
+        activa = preparar_version(self.nueva("2026-12-18T10:05:00"), estado="trabajando", anterior=v1["id"])
+        with self.assertRaisesRegex(ValueError, "Espera"):
+            aula.archivar(v1, True)
+        self.assertFalse(activa.get("archivado"))
 
 
 class Edicion(unittest.TestCase):

@@ -5,6 +5,9 @@ const nombres={cola:"En espera",trabajando:"En proceso",error:"Interrumpido",blo
 let enviando=false, solicitud=0;
 let catalogo, tareas=[], elegido="", reloj, vista="inicio";
 let origenReintento=null, alCerrarModal=null, ultimoDisparador=null, avisoSinTemas="";
+// Texto escrito por el docente que se perdería al recargar o cerrar la pestaña.
+let formularioEscrito=false, textoSinGuardar=null;
+const camposEscritos=["titulo","contexto","materiales","criteriosUnidad","programacion"];
 const activo=t=>["trabajando","cola"].includes(t.estado);
 const grupo=()=>catalogo.grupos.find(g=>g.id===$("grupo").value);
 const tema=()=>grupo().temas.find(t=>t.id===$("tema").value);
@@ -53,6 +56,7 @@ function mostrar(id,registrar=true){
   if(vista!==id)ultimoDisparador=null;
   clearTimeout(reloj);reloj=null;solicitud++;vista=id;
   for(const v of ["inicio","anteriores","trabajo"])$(v).hidden=id!==v;
+  $("avisoLista").replaceChildren();
   $("avance").hidden=id==="anteriores";
   document.title=(id==="anteriores"?"Mis apuntes":"Preparar apuntes")+" · Aula Clara";
   $("error").hidden=true;
@@ -67,7 +71,7 @@ function mostrar(id,registrar=true){
 function panel(titulo,...contenido){
   const activo=document.activeElement;
   ultimoDisparador=activo&&activo!==document.body&&!activo.closest("dialog")?activo:null;
-  alCerrarModal=null;
+  alCerrarModal=null;textoSinGuardar=null;
   $("cabecera").textContent=titulo;
   $("contenido").replaceChildren(...contenido.filter(Boolean));
   $("modal").showModal();
@@ -482,9 +486,12 @@ function revisarProgramacion(){
   const muestra=malas.slice(0,3).map(x=>"línea "+x.n+" («"+x.t.slice(0,60)+(x.t.length>60?"…":"")+"»)").join(", ");
   mostrarError("errorProgramacion","Revisa "+malas.length+(malas.length===1?" línea":" líneas")+": cada criterio debe empezar por su código y un espacio, por ejemplo «1.1 Describe…». "+muestra+".");
 }
+function limpiarErrores(){
+  ocultarError("errorTitulo");ocultarError("errorProgramacion");ocultarError("errorSesiones");
+  for(const id of ["titulo","programacion","sesiones"])$(id).removeAttribute("aria-invalid");
+}
 function validarFormulario(){
-  ocultarError("errorTitulo");ocultarError("errorProgramacion");
-  $("titulo").removeAttribute("aria-invalid");$("programacion").removeAttribute("aria-invalid");
+  limpiarErrores();$("error").hidden=true;
   let primero=null;
   if(nuevo()){
     const titulo=$("titulo").value.trim();
@@ -498,6 +505,12 @@ function validarFormulario(){
         revisarProgramacion();
         if(!$("errorProgramacion").hidden&&!primero)primero=$("programacion");
       }
+    }
+    const sesiones=Number($("sesiones").value);
+    if(!Number.isInteger(sesiones)||sesiones<1||sesiones>30){
+      mostrarError("errorSesiones","Escribe un número entero de sesiones, entre 1 y 30.");
+      $("sesiones").setAttribute("aria-invalid","true");
+      if(!primero)primero=$("sesiones");
     }
   }
   if(primero){primero.setAttribute("aria-invalid","true");primero.focus();return false}
@@ -513,8 +526,7 @@ function aplicarGrupo(){
 }
 function cambiarGrupo(){
   $("buscarTema").value="";
-  ocultarError("errorTitulo");ocultarError("errorProgramacion");
-  $("titulo").removeAttribute("aria-invalid");$("programacion").removeAttribute("aria-invalid");
+  limpiarErrores();
   aplicarGrupo();refrescar();
 }
 function refrescar(){
@@ -586,7 +598,7 @@ function refrescar(){
   const nombre=p==="gemini-web"?"Gemini":"Claude";
   $("guiaIA").hidden=!ia;
   const guardadas=falta&&apisBloqueadas().length>0;
-  $("guiaIA").textContent=guardadas?"Puedes usar tu API configurada o elegir otra cuenta.":falta?
+  $("guiaIA").textContent=guardadas?"Puedes permitir el uso de tu clave guardada o elegir otra cuenta.":falta?
     (soloRecomendadas()?"Elige en Mis cuentas un servicio compatible con los sitios recomendados.":"Conecta una cuenta en Mis cuentas o usa Gemini o Claude en otra pestaña.")+
     (motores.guardados.length&&$("seguro").checked?" Para usar una clave guardada, permite los servicios de pago.":""):
     asistido(p)?
@@ -615,7 +627,7 @@ function refrescar(){
   }
   if(!$("destinos").hidden)$("pie").textContent+=" "+$("destinos").textContent;
   $("empezar").disabled=$("empezarMovil").disabled=enviando;
-  $("empezar").querySelector("span").textContent=enviando?"Preparando…":sinTema?"Crear un apunte nuevo":guardadas?"Elegir API configurada":falta?"Abrir Mis cuentas":
+  $("empezar").querySelector("span").textContent=enviando?"Preparando…":sinTema?"Crear un apunte nuevo":guardadas?"Ver mi clave guardada":falta?"Abrir Mis cuentas":
     asistido(p)?"Empezar con "+nombre:
     ia?(r==="local"?"Redactar borrador":v==="local"?"Redactar y revisar texto":"Redactar y revisar"):
     r==="local"?"Preparar apunte":v==="local"?"Revisar el texto":"Revisar apunte";
@@ -671,6 +683,8 @@ async function asistir(d){
       etiqueta,entrada,error,
       nodo("p",d.revisor==="local"?"Obtendrás un borrador para revisar antes de compartirlo.":"También enviaremos el apunte a "+etiquetasIA[d.revisor]+" para revisarlo."),enviar);
     $("modal").scrollTop=0;
+    textoSinGuardar=()=>Boolean(entrada.value.trim());
+    alCerrarModal=()=>!entrada.value.trim()||window.confirm("Has pegado una respuesta que todavía no se ha guardado. ¿Quieres descartarla?");
   }catch(e){aviso(e)}
 }
 function encargo(){
@@ -695,6 +709,7 @@ async function crear(datos){
   try{
     const t=await api("crear",datos);
     origenReintento=null;
+    if(!datos.cuerpo)formularioEscrito=false;
     if($("modal").open)$("modal").close();
     $("seguro").checked=true;proveedores();abrir(t.id);
   }catch(e){
@@ -838,7 +853,10 @@ function queHacer(t,{sinDocumento,recuperable,puedePaginas,puedeContinuar}){
   if(sinDocumento){
     if(recuperable&&puedeContinuar)return ["No se llegó a crear el apunte, pero se guardó parte del trabajo.",
       ["Pulsa «"+$("continuarCorrecciones").textContent+"» para aprovecharlo.","Si vuelve a fallar, pulsa «Reintentar con esta configuración» y prueba con otra cuenta."]];
-    return ["No se llegó a crear el apunte.",["Lee el motivo en el aviso.","Pulsa «Reintentar con esta configuración». Podrás cambiar la cuenta o las indicaciones antes de empezar."]];
+    const motivo=(t.errores||[]).join(" ");
+    const primero=/revisa la cuenta, el modelo|cuota|límites de tu plan/i.test(motivo)?"Comprueba si has agotado la cuota de tu cuenta. Si es así, espera a que se renueve o elige otra.":
+      /sesión|suscripción|clave no es válida/i.test(motivo)?"Comprueba la cuenta en Mis cuentas y vuelve a conectarla si hace falta.":"Lee el motivo en el aviso.";
+    return ["No se llegó a crear el apunte.",[primero,"Pulsa «Reintentar con esta configuración». Podrás cambiar la cuenta o las indicaciones antes de empezar."]];
   }
   if(t.estado==="aprobado")return ["Tu apunte está listo para clase.",["Descarga el Word o el PDF.","Si más adelante quieres cambiar algo, edítalo aquí: se creará otra versión y esta se conservará."]];
   if(t.estado==="revision")return ["Ha superado las revisiones. Falta tu visto bueno.",
@@ -896,6 +914,7 @@ function mostrarTarea(t){
   $("avisos").replaceChildren();
   $("resultados").hidden=sinDocumento;
   $("fuentes").hidden=sinDocumento||activo(t);
+  if(t.archivado)$("avisos").append(nodo("p","Este apunte está archivado. Para verlo de nuevo en la lista, pulsa «Recuperar este apunte».","indicacion"));
   if(version&&!version.ultima){
     const aviso=nodo("p","Esta es una versión anterior. Solo la última puede aprobarse.","warn");
     if(version.ultima_id){const b=nodo("button","Abrir la última versión","link");b.type="button";b.onclick=()=>abrir(version.ultima_id);aviso.append(" ",b)}
@@ -954,7 +973,7 @@ function mostrarTarea(t){
           if(p.correccion)fila.append(nodo("p","Propuesta: "+p.correccion));
           if(!activo(t)&&t.archivos.includes("tema.qmd")){
             const ir=nodo("button","Corregir este apartado","link");ir.type="button";
-            ir.setAttribute("aria-label","Corregir el apartado «"+p.apartado+"»");
+            ir.setAttribute("aria-label","Corregir este apartado: «"+p.apartado+"»");
             ir.onclick=()=>abrirEditor(p.apartado);
             fila.append(ir);
           }
@@ -1043,6 +1062,10 @@ function mostrarTarea(t){
   $("registrarPaginas").hidden=!puedePaginas;
   $("ayudaPaginas").textContent="Comprueba en Word y PDF que no haya recortes, textos solapados, tablas o fórmulas ilegibles ni páginas vacías. Al registrarlo se completa el control de Presentación.";
   $("registrarPaginas").onclick=()=>registrarPaginas(t);
+  $("archivar").hidden=!catalogo.archivo||activo(t);
+  $("archivar").textContent=t.archivado?"Recuperar este apunte":"Archivar este apunte";
+  $("ayudaArchivar").textContent=t.archivado?"Volverá a la lista con todas sus versiones.":"Deja de aparecer en la lista, con todas sus versiones. No se borra nada y puedes recuperarlo.";
+  $("archivar").onclick=async()=>{$("archivar").disabled=true;await archivar(t,!t.archivado);$("archivar").disabled=false};
   document.querySelectorAll(".opcionesTrabajo").forEach(grupo=>{
     grupo.hidden=[...grupo.querySelectorAll("button")].every(b=>b.hidden);
   });
@@ -1129,6 +1152,7 @@ function mostrarTarea(t){
       panel(titulo,
         nodo("p","Elige un apartado y cambia las palabras que necesites. Se creará otra versión y se conservará la actual."+(revisoresExtra(d).length?" También se enviará a "+revisoresExtra(d).map(p=>etiquetasIA[p]).join(", ")+".":"")+(["local","ollama"].includes(r)?"":" Se enviará a "+etiquetasIA[r]+" y se consumirá cuota.")+(d.visual&&d.visual!==r&&d.visual!=="local"?" Las páginas se enviarán a "+etiquetasIA[d.visual]+".":"")),
         notaApartado,etiqueta,textoEtiqueta,guia,avanzado,permiso,estadoEditor,error,guardar,cancelar);
+      textoSinGuardar=()=>!sinCambios();
       alCerrarModal=()=>sinCambios()?true:window.confirm("Tienes cambios sin guardar en el editor. ¿Quieres descartarlos?");
       if(termino&&!encontrado)campo.focus();else if(termino)seccion.focus();else seccion.focus();
     }catch(e){aviso(e)}
@@ -1178,7 +1202,13 @@ function mostrarTarea(t){
     aceptar.onclick=async()=>{
       aceptar.disabled=true;
       try{await api("aprobar",{id:t.id});$("modal").close();abrir(t.id)}
-      catch(e){$("modal").close();aviso(e)}
+      catch(e){
+        $("modal").close();
+        // Puede haberse aprobado o cambiado en otra pestaña: se muestra el estado real.
+        const ahora=await api("tareas/"+t.id).catch(()=>null);
+        if(ahora?.estado==="aprobado")return abrir(t.id,false);
+        aviso(e);
+      }
     };
     panel("Aprobación docente",nodo("p","Antes de aprobar, abre Word y PDF y comprueba las explicaciones, los ejercicios y sus soluciones, las fuentes y las observaciones de los revisores. Una nota favorable no garantiza que el contenido esté libre de errores."),nodo("p","Controles superados: "+superados+" de "+total+". "+revision,"note"),avisoOriginalidad,enlaces,etiqueta,aceptar,cancelar);
   };
@@ -1256,6 +1286,7 @@ function abrirAyuda(){
     pregunta("¿Puedo fiarme de lo que escribe la IA?",["No sin revisarlo. Los siete controles ayudan a encontrar fallos, pero también pueden equivocarse. Comprueba las explicaciones, las soluciones y las páginas antes de llevarlo a clase."]),
     pregunta("¿Qué diferencia hay entre borrador y aprobado?",["Un borrador se puede descargar, pero le falta alguna revisión. Está aprobado cuando ha pasado las revisiones y tú das el visto bueno."]),
     pregunta("¿Cómo corrijo un apunte?",["Ábrelo desde Mis apuntes y pulsa «Revisar y editar texto». Se guarda una versión nueva y se conserva la anterior."],guardados()),
+    pregunta("¿Puedo quitar apuntes de la lista?",["Sí. Abre el apunte y pulsa «Archivar este apunte». No se borra: para recuperarlo, elige «Archivados» en el filtro de Mis apuntes."],guardados()),
     pregunta("¿Dónde se guardan mis apuntes y qué se envía?",["Los apuntes se guardan en este equipo.","Si usas IA, el servicio elegido puede recibir el texto, tus indicaciones, el currículo, fragmentos breves de otras fuentes e imágenes de las páginas. No escribas datos personales del alumnado."])
   );
   panel("Ayuda",nodo("p","Pulsa una pregunta para ver la respuesta."),preguntas);
@@ -1281,6 +1312,22 @@ function guiaSimbolos(texto){
   }
   return usados.length?[nodo("p","Estos son los que aparecen en el texto que estás viendo:"),lista]:[nodo("p","Este texto no contiene símbolos especiales.")];
 }
+async function archivar(t,archivado){
+  try{
+    await api("archivar",{id:t.id,archivado});
+    if(!archivado){
+      if(vista==="trabajo")return abrir(t.id,false);
+      $("avisoLista").replaceChildren(nodo("p","«"+t.datos.titulo+"» vuelve a estar en la lista.","indicacion"));
+      return consultar();
+    }
+    $("buscar").value=$("filtroEstado").value="";
+    mostrar("anteriores");
+    const nota=nodo("p","«"+t.datos.titulo+"» se ha archivado. ","indicacion");
+    nota.append(accion("Deshacer",()=>archivar(t,false),"link"));
+    $("avisoLista").replaceChildren(nota);
+    consultar();
+  }catch(e){aviso(e)}
+}
 function filtrarLista(){
   const sinApuntes=!tareas.length;
   $("filtrosLista").hidden=$("totalLista").hidden=$("medicion").hidden=sinApuntes;
@@ -1298,12 +1345,16 @@ function filtrarLista(){
   const raiz=t=>{const vistos=new Set();while(t.anterior&&porId.has(t.anterior)&&!vistos.has(t.id)){vistos.add(t.id);t=porId.get(t.anterior)}return t.id};
   const familias=new Map();
   for(const t of tareas){const id=raiz(t);if(!familias.has(id))familias.set(id,[]);familias.get(id).push(t)}
+  const guardados=tareas.filter(t=>t.archivado).length,verArchivo=estado==="archivados";
+  let enArchivo=0;
+  $("filtroEstado").querySelector("[value=archivados]").textContent="Archivados ("+guardados+")";
   for(const t of [...familias.values()].flat()){
     const g=catalogo.grupos.find(x=>x.id===t.datos.grupo);
     const curso=g?g.materia+" · "+g.curso:t.datos.grupo;
-    if(estado==="activos"?!activo(t):estado&&t.estado!==estado)continue;
     const texto=normalizar(t.datos.titulo+" "+curso);
     if(consulta.some(termino=>!texto.includes(termino)))continue;
+    if(!verArchivo&&t.archivado){enArchivo++;continue}
+    if(verArchivo?!t.archivado:estado==="activos"?!activo(t):estado&&t.estado!==estado)continue;
     const b=nodo("button","","item");
     b.dataset.tarea=t.id;
     const nombre=nodo("span",t.datos.titulo);
@@ -1315,10 +1366,20 @@ function filtrarLista(){
     b.append(nombre,nodo("span",nombres[t.estado],claseBadge));
     b.onclick=()=>abrir(t.id);filas.push(b);
   }
-  $("totalLista").textContent=filas.length+" de "+tareas.length+" versiones";
-  if(!filas.length&&(tareas.length||estado))filas.push(accion(estado==="activos"?"No hay trabajos en curso. Ver todos los apuntes":"Sin resultados. Quitar filtros",()=>{
-    $("buscar").value=$("filtroEstado").value="";filtrarLista();$("buscar").focus();
-  },"link"));
+  const total=verArchivo?guardados:tareas.length-guardados;
+  $("totalLista").textContent=filas.length+" de "+total+" versiones"+(verArchivo?" archivadas":"");
+  if(!filas.length){
+    const todoArchivado=!verArchivo&&!estado&&!consulta.length;
+    if(todoArchivado)filas.push(nodo("p","Todos tus apuntes están archivados."));
+    else filas.push(accion(estado==="activos"?"No hay trabajos en curso. Ver todos los apuntes":verArchivo&&!guardados?"No hay apuntes archivados. Ver todos los apuntes":"Sin resultados. Quitar filtros",()=>{
+      $("buscar").value=$("filtroEstado").value="";filtrarLista();$("buscar").focus();
+    },"link"));
+  }
+  // Una búsqueda no debe dar por perdido un apunte que está archivado.
+  if(enArchivo&&!estado&&(consulta.length||total===0))filas.push(accion(
+    consulta.length?"Ver también en Archivados ("+enArchivo+")":"Ver los archivados",()=>{
+      $("filtroEstado").value="archivados";filtrarLista();$("filtroEstado").focus();
+    },"link"));
   $("lista").replaceChildren(...filas);
   if(foco)filas.find(b=>b.dataset.tarea===foco)?.focus({preventScroll:true});
 }
@@ -1328,7 +1389,8 @@ function indicarActividad(ids){
   activos=ids;
   const texto="En curso · "+ids.length;
   if($("actividad").textContent!==texto)$("actividad").textContent=texto;
-  const etiqueta=ids.length===0?"Sin trabajos en curso":ids.length===1?"Ver el trabajo en curso":"Ver trabajos en curso: "+ids.length;
+  // El nombre accesible empieza por el texto visible para que funcione el control por voz.
+  const etiqueta=texto+(ids.length===0?". Sin trabajos en curso":ids.length===1?". Ver el trabajo en curso":". Ver los trabajos en curso");
   $("enCurso").setAttribute("aria-label",etiqueta);
   $("enCurso").classList.toggle("conActividad",ids.length>0);
   $("enCurso").disabled=ids.length===0;
@@ -1341,7 +1403,7 @@ async function comprobarActividad(){
   }catch{
     if(revision!==revisionActividad)return;
     $("actividad").textContent="En curso · ?";
-    $("enCurso").setAttribute("aria-label","Comprobar trabajos en curso");
+    $("enCurso").setAttribute("aria-label","En curso · ?. Comprobar trabajos en curso");
     $("enCurso").disabled=false;
   }
 }
@@ -1379,8 +1441,13 @@ async function consultar(){
     }
   }catch(e){
     if(turno!==solicitud)return;
-    aviso(e);
-    $("error").append(accion("Volver a consultar",consultar,"link"));
+    const sinConexion=e.message.startsWith("Se perdió la conexión");
+    // Al reintentar no se repite el aviso ni se mueve la página.
+    if($("error").hidden||!$("error").textContent.startsWith(e.message)){
+      aviso(e);
+      $("error").append(accion("Volver a consultar",consultar,"link"));
+    }
+    if(sinConexion)reloj=setTimeout(consultar,5000);
   }
 }
 async function iniciar(){
@@ -1394,6 +1461,7 @@ async function iniciar(){
   $("accesoIA").disabled=false;$("accesoIA").onclick=misCuentas;
   $("buscar").oninput=$("filtroEstado").onchange=filtrarLista;
   $("filtroEstado").add(new Option("En curso y en espera","activos"));
+  $("filtroEstado").add(new Option("Archivados","archivados"));
   $("enCurso").onclick=verActivos;
   comprobarActividad();
   setInterval(()=>{
@@ -1408,7 +1476,11 @@ async function iniciar(){
   },true);
   $("modal").addEventListener("close",()=>{
     if(!$("modal").open)$("contenido").replaceChildren();
-    alCerrarModal=null;restaurarFoco();
+    alCerrarModal=null;textoSinGuardar=null;restaurarFoco();
+  });
+  $("formulario").addEventListener("input",e=>{if(camposEscritos.includes(e.target.id))formularioEscrito=true});
+  window.addEventListener("beforeunload",e=>{
+    if(textoSinGuardar?.()||(formularioEscrito&&nuevo()&&camposEscritos.some(id=>$(id).value.trim())))e.preventDefault();
   });
   $("modal").addEventListener("cancel",e=>{
     try{localStorage.setItem("aula.bienvenida","vista")}catch{}

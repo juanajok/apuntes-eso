@@ -134,7 +134,12 @@ def probar(browser, url, motor, tmp):
     page.fill("#respuesta", "incompleto")
     page.click("#contenido button:last-of-type")
     expect(page.locator("#contenido .warn")).to_be_visible()
+    # Cerrar con una respuesta pegada pide confirmación una sola vez.
+    preguntas = []
+    page.once("dialog", lambda d: (preguntas.append(d.message), d.accept()))
     page.click("#cerrar")
+    expect(page.locator("#modal")).to_be_hidden()
+    assert len(preguntas) == 1 and "respuesta" in preguntas[0], preguntas
     page.locator(".modos label").first.click()
     page.select_option("#revisor", "local")
     page.locator("#materia").select_option(label="Física y Química")

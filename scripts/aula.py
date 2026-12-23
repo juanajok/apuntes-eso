@@ -11,6 +11,7 @@ import re
 import secrets
 import shutil
 import subprocess
+import unicodedata
 from threading import BoundedSemaphore, RLock
 from types import SimpleNamespace
 import webbrowser
@@ -60,7 +61,7 @@ def catalogo():
                            etapa=etapa, temas=temas, temario=curriculos.temario(grupo),
                            programacion=curriculos.necesita_programacion(grupo)))
     registro = recomendadas.registro()
-    return dict(actividad=True, recuperacion=True, grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
+    return dict(actividad=True, recuperacion=True, archivo=True, grupos=grupos, centros=CENTROS, jueces=jueces.UMBRALES,
                 proveedores=cuentas.AUTO, motores_recomendados=recomendadas.MOTORES,
                 sitios_recomendados=registro["sitios"], bancos_docentes=registro.get("bancos_docentes", {}),
                 referencias_manuales=registro.get("referencias_manuales", []),
@@ -295,6 +296,22 @@ def version_de(t):
     representantes = {v["id"] for v in calidad.primeras(list(TAREAS.values()))}
     return dict(numero=posicion + 1, total=len(familia), ultima=posicion == len(familia) - 1,
                 ultima_id=ids[-1], representa_calidad=t["id"] in representantes)
+
+
+def _marcar_archivo(t, archivado):
+    fecha = datetime.now().isoformat(timespec="seconds") if archivado else None
+    for v in _familia(t):
+        if bool(v.get("archivado")) != archivado:
+            actualizar(v, archivado=fecha)
+
+
+def archivar(t, archivado):
+    """Oculta o recupera un trabajo con todas sus versiones. No borra archivos."""
+    if type(archivado) is not bool:
+        raise ValueError("Indica si quieres archivar o recuperar el apunte.")
+    if any(v["estado"] in ACTIVOS for v in _familia(t)):
+        raise ValueError("Espera a que termine el trabajo antes de archivarlo.")
+    _marcar_archivo(t, archivado)
 
 
 def _contenido_jueces(t):
@@ -1528,7 +1545,9 @@ class Servicio(BaseHTTPRequestHandler):
             return self.send_error(404)
         prefijo = "aprobado" if t["estado"] == "aprobado" else "borrador"
         archivo = directorio(t)/nombre
-        titulo = re.sub("[^a-z0-9]+", "-", t["datos"]["titulo"].lower()).strip("-")[:60].strip("-")
+        # Sin tildes en la cabecera, pero con la letra: «La célula» es la-celula, no la-c-lula.
+        titulo = unicodedata.normalize("NFKD", t["datos"]["titulo"].lower()).encode("ascii", "ignore").decode()
+        titulo = re.sub("[^a-z0-9]+", "-", titulo).strip("-")[:60].strip("-") or "apunte"
         return self.responder(archivo.read_bytes(), tipo=mimetypes.guess_type(nombre)[0] or
                               "application/octet-stream", nombre=f"{prefijo}-{titulo}-{nombre}")
 
@@ -1578,6 +1597,9 @@ class Servicio(BaseHTTPRequestHandler):
                 if self.path == "/paginas":
                     t = TAREAS[d["id"]]
                     registrar_paginas(t, d)
+                elif self.path == "/archivar":
+                    t = TAREAS[d["id"]]
+                    archivar(t, d.get("archivado"))
                 elif self.path in ("/aprobar","/auditar"):
                     t = TAREAS[d["id"]]
                     if self.path == "/auditar":
@@ -1628,6 +1650,8 @@ class Servicio(BaseHTTPRequestHandler):
                         if previo and previo["estado"] not in ACTIVOS:
                             t["anterior"] = previo["id"]
                     TAREAS[t["id"]] = t
+                    # Seguir trabajando en un apunte archivado lo devuelve a la lista.
+                    _marcar_archivo(t, False)
                     COLA.submit(ejecutar, t, edicion, manual, continuar)
                 else:
                     return self.send_error(404)

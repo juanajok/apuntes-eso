@@ -183,7 +183,7 @@ def probar_editor(pw):
         page.locator(f'#lista .item[data-tarea="{t["id"]}"]').click()
         expect(page.locator("#estado")).to_contain_text("Hallazgos persistentes")
         # El botón tiene nombre accesible con el apartado.
-        page.get_by_role("button", name="Corregir el apartado «2. Comparar en el mismo periodo»").click()
+        page.get_by_role("button", name="Corregir este apartado: «2. Comparar en el mismo periodo»").click()
         expect(page.locator("#seccionEditor")).to_be_visible()
         expect(page.locator("#seccionEditor option:checked")).to_have_text("2. Comparar en el mismo periodo")
         expect(page.locator("#estadoEditor")).to_contain_text("No has modificado")
@@ -202,7 +202,7 @@ def probar_editor(pw):
         # Un hallazgo sin título coincidente no cae en silencio en la primera sección.
         page.click("#historial")
         page.locator(f'#lista .item[data-tarea="{t["id"]}"]').click()
-        page.get_by_role("button", name="Corregir el apartado «Evaluación»").click()
+        page.get_by_role("button", name="Corregir este apartado: «Evaluación»").click()
         expect(page.locator("#notaApartado")).to_contain_text("No se ha encontrado el apartado")
         expect(page.locator("#editor")).to_be_visible()
         expect(page.locator("#seccionEditor option:checked")).to_have_text("Ficha de la unidad")
@@ -339,13 +339,13 @@ def probar_versiones(pw):
         # Actividad: deshabilitado con 0, accesible y abre la tarea activa.
         page.click("#historial")
         expect(page.locator("#enCurso")).to_be_disabled()
-        expect(page.locator("#enCurso")).to_have_attribute("aria-label", "Sin trabajos en curso")
+        expect(page.locator("#enCurso")).to_have_attribute("aria-label", "En curso · 0. Sin trabajos en curso")
         activa = ctx.sembrar(estado="trabajando", titulo="En marcha", documento=False,
                              paso="Redactando el tema")
         page.evaluate("comprobarActividad()")
         expect(page.locator("#actividad")).to_have_text("En curso · 1")
         expect(page.locator("#enCurso")).to_be_enabled()
-        expect(page.locator("#enCurso")).to_have_attribute("aria-label", "Ver el trabajo en curso")
+        expect(page.locator("#enCurso")).to_have_attribute("aria-label", "En curso · 1. Ver el trabajo en curso")
         page.click("#enCurso")
         expect(page.locator("#estado")).to_have_text("Redactando el tema")
         # En móvil, estado y evidencias van antes que las acciones.

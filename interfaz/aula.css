@@ -287,7 +287,7 @@ h1:focus{outline:none}
 /* Separación entre ayudas, avisos y el campo siguiente */
 #formulario>.note,#deIA>.note{margin-bottom:18px}
 p.warn{padding:10px 12px;border-radius:8px}
-#errorTitulo,#errorProgramacion{margin:-6px 0 18px}
+#errorTitulo,#errorProgramacion,#errorSesiones{margin:-6px 0 18px}
 
 /* Mis cuentas */
 #modal>.line{top:-30px;margin-top:-29px;padding-top:29px}
@@ -349,3 +349,7 @@ p.warn{padding:10px 12px;border-radius:8px}
 @media(max-width:490px){#guiaSimbolos dl div{grid-template-columns:1fr;gap:2px}}
 /* La cabecera fija tapa también el borde de foco de los campos que pasan por debajo. */
 #modal>.line{margin-left:-8px;margin-right:-8px;padding-left:8px;padding-right:8px}
+#plan a{display:inline-block;min-height:24px;line-height:24px}
+#avisoLista p{margin:0 0 16px}
+#avisoLista .link{min-height:24px;padding:0;margin:0}
+#lista>.link{display:block;margin:8px 0}

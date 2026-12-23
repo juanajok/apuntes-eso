@@ -61,7 +61,8 @@
 <label id="campoProgramacion" hidden>Criterios de tu programación<textarea id="programacion" rows="5" maxlength="16000" aria-describedby="ayudaProgramacion"></textarea><small id="ayudaProgramacion">Esta optativa se concreta en cada centro. Pega un criterio por línea, con su código y texto. Por ejemplo, 1.1 seguido del criterio.</small></label>
 <p id="errorProgramacion" class="warn" role="alert" hidden></p>
 <div class="dos"><label>Enfoque<select id="apoyo"><option>Equilibrado</option><option>Más apoyo y ejemplos guiados</option><option>Retos de ampliación</option></select></label>
-<label>Sesiones<input type="number" id="sesiones" required min="1" max="30" value="3"></label></div>
+<label>Sesiones<input type="number" id="sesiones" required min="1" max="30" value="3" aria-describedby="errorSesiones"></label></div>
+<p id="errorSesiones" class="warn" role="alert" hidden></p>
 <details id="opcionales">
 <summary>Personalizar el apunte (opcional) <span id="cuentaOpcionales" class="chip" hidden></span></summary>
 <p class="note">Puedes dejarlo todo vacío.</p>
@@ -164,9 +165,13 @@
 <div class="opcionesTrabajo"><h3>Revisión docente</h3>
 <p>Opcional. Se guarda una vez por versión y ayuda a medir la fiabilidad.</p>
 <button id="auditar" hidden>Registrar revisión docente</button></div>
-<button id="reintentar">Volver a configurar</button></aside>
+<button id="reintentar">Volver a configurar</button>
+<div class="opcionesTrabajo"><h3>Ordenar Mis apuntes</h3>
+<p id="ayudaArchivar"></p>
+<button id="archivar" aria-describedby="ayudaArchivar" hidden>Archivar este apunte</button></div></aside>
 </div></div>
 <div id="anteriores" hidden><h1>Mis apuntes</h1><p class="intro">Cada revisión se guarda como una versión en este equipo.</p><div class="card biblioteca">
+<div id="avisoLista" role="status"></div>
 <div class="dos" id="filtrosLista"><label>Buscar por título, asignatura o curso<input id="buscar" type="search" placeholder="Por ejemplo, energía"></label>
 <label>Estado<select id="filtroEstado"><option value="">Todos los estados</option></select></label></div>
 <p id="totalLista" role="status" class="note"></p>

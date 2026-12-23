@@ -333,7 +333,9 @@ a los jueces: delimitan lo que estos deben valorar.
 
 Solo puede aprobarse la última versión de cada trabajo. La ficha indica
 «Versión N de M»; las versiones anteriores se conservan, se marcan como tales
-en **Mis apuntes** y no ofrecen el botón de aprobación. Editar el texto o
+en **Mis apuntes** y no ofrecen el botón de aprobación. **Archivar este
+apunte** lo quita de la lista con todas sus versiones, sin borrar nada; se
+recupera desde el filtro **Archivados**. Editar el texto o
 cambiar la configuración crea una versión nueva enlazada; guardar sin cambios
 no se permite y cerrar el editor con cambios sin guardar pide confirmación.
 En el editor, **¿Qué significan los símbolos del texto?** explica los que
