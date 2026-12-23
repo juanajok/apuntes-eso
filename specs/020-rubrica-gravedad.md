@@ -8,8 +8,8 @@ ninguna revisión ni aprobación. Calibración pendiente de referencia docente.
 
 ## Problema
 
-El [análisis de las 45 lecturas](../auditorias/estabilidad-45-lecturas-2026-12-22.md)
-muestra que 17 de 37 defectos repetidos cambian de gravedad y que solo 4 de 14
+El análisis de las 45 lecturas (22 de diciembre de 2026, no publicado mientras haya hojas
+ciegas por valorar) muestra que 17 de 37 defectos repetidos cambian de gravedad y que solo 4 de 14
 calificados alguna vez como altos lo son siempre. Una sola gravedad alta suspende.
 
 El encargo (`CONTRATO` en `scripts/jueces.py`) fija el descuento de cada gravedad, pero no
@@ -124,8 +124,8 @@ dimensiones no evaluables, y tratarlas en segundas lecturas, arbitraje y correcc
 
 ## Validación antes de activarla
 
-Primer contraste, [parcial y de una sola persona](../auditorias/referencia-humana-complemento-15-2026-12-22.md):
-no basta para activarla. Quien vaya a rellenar una hoja no debe leerlo antes.
+Primer contraste (22 de diciembre de 2026, no publicado), parcial y de una sola persona: no
+basta para activarla. Quien vaya a rellenar una hoja no debe leerlo antes.
 
 1. **Referencia docente** de las observaciones ciegas, incluidas las discrepancias de impacto
    entre evaluadores de IA junto con algunos acuerdos: revisar solo discrepancias no

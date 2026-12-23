@@ -17,7 +17,7 @@ La mejora de accesibilidad debe validarse con docentes y con tecnologías de apo
 Nueve perfiles simulados recorrieron la aplicación con el banco aislado y
 proveedores simulados. El listado consolidado, las capturas y el estado de cada
 hallazgo están en [pruebas-usuario-masivas.md](pruebas-usuario-masivas.md) y
-los informes por perfil en [simulaciones-2026-12-18/](simulaciones-2026-12-18/).
+los informes por perfil en `simulaciones-2026-12-18/` (no publicados).
 Se corrigieron, entre otros, la edición por secciones y el guardado sin
 cambios, la aprobación de versiones anteriores, el recuento de calidad, el
 aviso de repetición de controles, la búsqueda en la biblioteca y buena parte de
