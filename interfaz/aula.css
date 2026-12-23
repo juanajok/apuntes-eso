@@ -1,4 +1,5 @@
 *{box-sizing:border-box}
+html{scroll-padding-bottom:96px;scroll-padding-top:12px}
 :root{--ink:#172b4d;--gris:#526581;--blue:#0c66e4;--line:#dce3ed;--soft:#ecf4ff;--green:#146c53}
 body{margin:0;background:#f6f8fc;color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
 .wrap{width:min(1090px,91%);margin:auto}
@@ -37,12 +38,12 @@ h2{font-size:21px;letter-spacing:-.5px;line-height:1.3}
 .modos span{justify-content:center;font-size:15px;font-weight:600;min-height:43px;border-radius:7px;color:var(--gris)}
 .modos input{position:absolute;width:1px;height:1px;opacity:0}
 .modos input:checked+span{color:#0055cc;background:white;box-shadow:0 1px 4px #0e32692e}
-.modos input:focus-visible+span,:focus-visible{outline:3px solid #65a2ff;outline-offset:3px}
+.modos input:focus-visible+span,:focus-visible{outline:3px solid #2f6fd6;outline-offset:3px}
 .dos{grid-template-columns:1.65fr 1fr;gap:18px}
 label{display:block;font-weight:630;font-size:14px;margin-bottom:20px;min-width:0}
-select,input:not([type=radio]),textarea{display:block;font-size:16px;font-weight:400;background:white;width:100%;min-height:46px;border:1px solid #b8c5d6;border-radius:8px;padding:10px 13px;margin-top:7px;line-height:1.45}
+select,input:not([type=radio]),textarea{display:block;font-size:16px;font-weight:400;background:white;width:100%;min-height:46px;border:1px solid #7184a1;border-radius:8px;padding:10px 13px;margin-top:7px;line-height:1.45}
 select{appearance:none;cursor:pointer;padding-right:38px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%2344546f' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 13px center no-repeat;text-overflow:ellipsis}
-select:hover,input:hover,textarea:hover{border-color:#7184a1}
+select:hover,input:hover,textarea:hover{border-color:#4f5f78}
 hr{border:none;border-top:1px solid var(--line);margin:23px 0}
 .note,small,footer,.acciones p,details p,#fuentes{font-size:14px;color:var(--gris);font-weight:400}
 .note{margin-top:-10px}
@@ -64,7 +65,6 @@ button:disabled{opacity:.55;cursor:default}
 footer,.line,.item{justify-content:space-between}
 footer{padding:22px 0 35px;font-size:13px}
 #anteriores{margin-top:44px}
-#lista:empty:after{content:"Todavía no hay apuntes. Elige Crear apunte para empezar."}
 .item{border-bottom:1px solid var(--line);text-align:left;padding:17px 0;width:100%}
 .item:last-child{border:0}
 .item span:first-child{min-width:0;overflow-wrap:anywhere}
@@ -78,6 +78,11 @@ summary{font-size:15px;font-weight:600;cursor:pointer}
 summary .badge{float:right}
 details p{margin:10px 0;overflow-wrap:anywhere}
 #fuentes,#resultados,.acciones p,#contenido p{margin-top:18px}
+#preRevision,#comprobaciones{margin:18px 0;padding:14px 18px;border-radius:10px;background:#f5f8fc;overflow-wrap:anywhere}
+#preRevision h3,#comprobaciones h3{margin:0 0 8px;font-size:16px}
+#preRevision ul,#comprobaciones ul{margin:6px 0 10px;padding-left:20px}
+#preRevision li,#comprobaciones li{margin:4px 0}
+#comprobaciones .dato{font-weight:600;color:var(--ink)}
 .acciones a,.acciones button:not(.primary){width:100%;padding:11px 8px;border:1px solid #bfcee4;color:#0055cc;border-radius:8px;margin-top:12px}
 .acciones a:hover,.acciones button:not(.primary):hover{background:var(--soft)}
 #enlaces{margin-top:20px}
@@ -87,7 +92,7 @@ details p{margin:10px 0;overflow-wrap:anywhere}
 @keyframes giro{to{transform:rotate(360deg)}}
 dialog{color:inherit;width:min(680px,95vw);max-height:90vh}
 dialog::backdrop{background:#091e4266}
-#cerrar{height:34px;width:34px;font-size:24px}
+#cerrar{height:44px;width:44px;min-height:44px;font-size:24px}
 #editor{height:49vh;font-size:15px}
 @media(prefers-reduced-motion:reduce){.spinner{animation:none}}
 @media(max-width:900px){.grid{grid-template-columns:1.35fr 1fr;gap:18px}.card:not(.resumen),.interior{padding:22px}.dos{grid-template-columns:1.4fr 1fr}.modos span{font-size:14px}.portada{height:150px}nav{gap:20px}.brand{margin-right:0}}
@@ -160,3 +165,187 @@ dialog::backdrop{background:#091e4266}
 #progresoTrabajo .fasesTrabajo li:after{display:none}
 #progresoTrabajo .fasesTrabajo .actual{background:#0c66e4;color:white;font-weight:650}
 #progresoTrabajo .fasesTrabajo .completada{background:#e2f3ec;color:#146c53}
+
+/* Configuración y biblioteca */
+#accesoIA{margin-left:auto}
+#ayuda{margin-left:0}
+#cargando{padding:42px 0;text-align:center;color:var(--gris)}
+.cursoFila{display:grid;grid-template-columns:1fr 1.65fr 1fr;gap:12px}
+#privacidad,#explica{margin-bottom:18px}
+#privacidad{font-size:13px}
+#coste,.mensajeGuia:not(:empty){padding:12px;border-radius:8px;font-size:14px;overflow-wrap:anywhere}
+#coste{margin-top:14px}
+#coste:not([hidden])~.primary{background:#0747a6}
+#contenido button,.acciones button,.seguro,.note,small,.link,summary{overflow-wrap:anywhere}
+#contenido .link,.link,summary{min-height:32px}
+#contenido .cuenta{min-height:44px}
+#contenido .mensajeGuia:empty{margin:0}
+#cerrar{min-width:42px;height:42px;border-radius:9px}
+#cerrar:hover{background:var(--soft)}
+#modal>.line{position:sticky;top:-1px;background:white;z-index:2;padding:4px 0}
+#modal{scroll-padding-top:80px}
+#modal label{overflow-wrap:anywhere}
+#contenido label+button,#contenido label+.note{margin-top:0}
+#contenido .planIA{background:white}
+#contenido .planIA:has(.listo){background:#effaf6;border-color:#94d4c0}
+#medicion{margin-top:24px}
+#totalLista{margin-bottom:10px}
+#lista .item:hover{background:#f6f9ff}
+#lista .item{gap:12px}
+h1:focus{outline:none}
+#formulario :user-invalid{border-color:#b33226}
+#formulario select,#contenido select{min-width:0}
+#formulario textarea{resize:vertical}
+#formulario #crearDesdeTema{margin-top:-12px}
+#formulario .seguro{min-height:36px}
+#formulario summary{padding:3px 0}
+#formulario details[open] summary{margin-bottom:12px}
+#formulario .line{margin-bottom:12px}
+#rutaIA{font-size:14px}
+.portada{height:124px}
+.resumen .primary{margin-top:16px}
+#enlaces a[href$=".pdf"],#enlaces a[href$=".docx"]{background:var(--soft);border-color:#aacbff}
+#enlaces a:hover{border-color:#0055cc}
+@media(min-width:761px){
+  nav{height:64px}
+  #pasos{margin:25px auto 28px}
+  .resumen,.acciones{position:sticky;top:14px}
+  .resumen:has(#coste:not([hidden])){position:static}
+  .interior{padding:20px 24px}
+  .interior hr{margin:16px 0}
+  .centro{margin-top:8px}
+}
+@media(max-width:980px){
+  .cursoFila{grid-template-columns:1.55fr 1fr}
+  .cursoFila label:first-child{grid-column:1/-1}
+}
+@media(max-width:760px){
+  #accesoIA{order:-1}
+  #ayuda{margin-left:auto}
+  .portada{display:none}
+  .resumen{border-top:4px solid var(--blue)}
+    nav{gap:0 16px}
+  nav .brand{margin-right:auto}
+  #accesoIA svg{display:none}
+}
+@media(max-width:490px){
+  .cursoFila{display:block}
+  #accesoIA{order:0;margin:0}
+  nav{justify-content:space-between;gap:0 6px}
+  nav button{gap:4px;font-size:13px}
+  nav button:not(#ayuda) svg{display:none}
+  #ayuda{margin-left:auto}
+  .modos span{font-size:13px}
+  #contenido .planes{grid-template-columns:minmax(0,1fr)}
+  .modos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .modos span{text-align:center}
+}
+.salto.link{display:none}
+@media(max-width:760px){
+  .salto.link{display:flex;min-height:44px;width:100%;margin-top:8px}
+  .resumen{scroll-margin:12px}
+  #nombre:focus{outline:none}
+}
+#actividad{padding:6px 10px;border-radius:20px;background:#eef2f8;white-space:nowrap;font-size:14px}
+.conActividad #actividad{background:#d9f6e8;color:#10563f}
+#apisGuardadas{padding:14px;margin-bottom:16px;border:1px solid #bfcee4;background:#f5f9ff;border-radius:10px;font-size:14px;overflow-wrap:anywhere}
+#apisGuardadas p{margin:5px 0;color:var(--gris)}
+#apisGuardadas button{display:block;text-align:left;min-height:44px}
+@media(min-width:761px) and (max-width:980px){
+  nav{gap:12px}
+  nav button svg{display:none}
+}
+@media(max-width:760px){
+  #enCurso{order:-1}
+}
+@media(max-width:490px){
+  #actividad{font-size:12px;padding:5px 7px}
+  #ayuda{font-size:0;gap:0;min-width:32px}
+}
+
+.opcionesTrabajo{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+#contenido .volver{min-height:44px}
+#avisoUsoCuenta{margin:0 0 12px;padding:10px 12px;background:var(--soft);border-radius:8px}
+#volver{min-height:44px}
+#ayuda{min-height:44px}
+.barraSitios{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:10px}
+.descargasAprobar{display:flex;flex-wrap:wrap;gap:10px 14px;margin:12px 0}
+.descargasAprobar a{color:#0055cc;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+#versionTrabajo{margin:-2px 0 8px;font-weight:600}
+#notaApartado,#errorEditor{margin:8px 0}
+#errorEditor{padding:12px;border-radius:8px}
+#estadoEditor{margin:8px 0 0}
+@media(max-width:760px){html{scroll-padding-bottom:110px}.accionMovil{bottom:env(safe-area-inset-bottom,0)}}
+
+.opcionesTrabajo h3{font-size:15px;margin:0 0 4px}
+.opcionesTrabajo p{margin:0 0 8px}
+
+.accionMovil{display:none}
+@media(max-width:760px){.accionMovil{display:flex;position:sticky;bottom:0;z-index:5;gap:8px;align-items:center;padding:10px;background:white;border:1px solid var(--line);border-radius:10px;box-shadow:0 -3px 12px #172b4d18}.accionMovil span{flex:1;min-width:0;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.accionMovil button{background:var(--blue);color:white;border:0;border-radius:8px;padding:10px;min-height:44px;font-weight:650}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.accionMovil{min-width:0;max-width:100%}.accionMovil button{min-width:0;white-space:normal;overflow-wrap:anywhere}}
+
+/* Separación entre ayudas, avisos y el campo siguiente */
+#formulario>.note,#deIA>.note{margin-bottom:18px}
+p.warn{padding:10px 12px;border-radius:8px}
+#errorTitulo,#errorProgramacion{margin:-6px 0 18px}
+
+/* Mis cuentas */
+#modal>.line{top:-30px;margin-top:-29px;padding-top:29px}
+@media(max-width:760px){#modal>.line{top:-20px;margin-top:-19px;padding-top:19px}}
+#contenido .estadoCuentas{margin-bottom:14px}
+.grupoCuentas{margin:22px 0}
+#contenido .grupoCuentas h3{margin:0 0 10px;font-size:17px}
+#contenido .grupoCuentas .note{margin:0 0 12px}
+#contenido .planIA{width:100%;min-height:0;margin:0 0 10px;gap:6px}
+#contenido .planIA:focus-visible{outline-offset:2px}
+.tituloTarjeta{font-weight:650}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;background:#eef2f8;color:#405675}
+.chip.activo{background:var(--blue);color:white}
+.cuentaConectada{border:1px solid #94d4c0;background:#f5fcf9;border-radius:12px;padding:14px 16px;margin-bottom:10px;overflow-wrap:anywhere}
+.cabeceraCuenta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+#contenido .cuentaConectada p{margin:4px 0}
+.botonesCuenta{display:flex;flex-wrap:wrap;gap:10px}
+#contenido .botonesCuenta .cuenta{width:auto;flex:1 1 200px;margin:8px 0 0;background:white}
+#contenido .botonesCuenta .cuenta:hover{background:#edf5ff}
+#contenido .masCuentas[open] summary{margin-bottom:12px}
+#avisoUsoCuenta{margin:0 0 18px;padding:12px 16px;border-left:4px solid var(--blue);color:var(--ink)}
+#contenido .ayudaCuentas:not([open]),#contenido .masCuentas:not([open]){margin-bottom:0;padding-bottom:0}
+#contenido .ayudaCuentas:not([open]) summary,#contenido .masCuentas:not([open]) summary{margin-bottom:0}
+
+/* Formulario por secciones */
+.seccion{font-size:18px;margin:0 0 14px}
+#formulario .line .seccion{margin:0}
+#opcionales{margin:0 0 20px;padding:14px;border:1px solid var(--line);border-radius:10px}
+#opcionales .note:last-child{margin-bottom:0}
+#cuentaOpcionales{margin-left:6px;white-space:nowrap}
+#usarManual{margin-top:12px}
+
+/* Página del apunte */
+#siguiente{background:var(--soft);border:1px solid #aacbff;border-radius:14px;padding:18px 24px;margin:0 0 22px}
+#siguiente p{margin:6px 0 10px;font-weight:600}
+#siguiente ol{display:block;list-style:decimal;margin:0;padding-left:22px;max-width:none}
+#siguiente li{display:list-item;font-size:15px;font-weight:400;color:var(--ink);margin:5px 0;text-align:left}
+#siguiente li:after{display:none}
+#documentos:focus{outline:none}
+#documentos{scroll-margin-top:14px}
+#resultados h3{margin:0 0 8px;font-size:17px}
+#resultados summary small{display:block;margin:3px 0 0 17px}
+#resultados .dato{font-weight:600;color:var(--ink)}
+#enlaces details{margin-top:14px;padding-bottom:0}
+#enlaces details p{margin-top:8px}
+.acciones #aprobar{margin-top:16px}
+#resultados details .note{margin-top:12px}
+
+/* Ayuda, biblioteca vacía y símbolos del editor */
+.dos[hidden]{display:none}
+.vacio{text-align:center;padding:28px 0}
+.vacio p{margin:8px 0 18px;color:var(--gris)}
+.vacio .primary{width:auto;margin:0 auto;padding-left:24px;padding-right:24px}
+#guiaSimbolos dl{margin:0}
+#guiaSimbolos dl div{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+#guiaSimbolos dd{margin:0}
+#guiaSimbolos code{overflow-wrap:anywhere;color:var(--ink);font-weight:600}
+@media(max-width:490px){#guiaSimbolos dl div{grid-template-columns:1fr;gap:2px}}
+/* La cabecera fija tapa también el borde de foco de los campos que pasan por debajo. */
+#modal>.line{margin-left:-8px;margin-right:-8px;padding-left:8px;padding-right:8px}
