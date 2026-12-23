@@ -1,0 +1,27 @@
+{
+  "por_defecto": {
+    "actividades": 7,
+    "palabras_min": 5000,
+    "palabras": 6000,
+    "minutos_sesion": 55
+  },
+  "por_etapa": {
+    "primaria": {
+      "actividades": 6,
+      "palabras_min": 4000,
+      "palabras": 5000
+    },
+    "eso": {
+      "actividades": 7,
+      "palabras_min": 5000,
+      "palabras": 6000
+    },
+    "bach": {
+      "actividades": 7,
+      "palabras_min": 5000,
+      "palabras": 6000
+    }
+  },
+  "por_asignatura": {},
+  "por_grupo": {}
+}

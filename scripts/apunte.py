@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import tempfile
 import unicodedata
+from zipfile import ZipFile
 
 import yaml
 
@@ -87,6 +88,118 @@ def generar(ruta, centro, formato):
     destino = RAIZ / "salida" / centro / ruta.relative_to(DIR_APUNTES).parent
     renderizar(ruta, centro, formato, destino)
 
+SALTO_PAGINA = """~~~{=typst}
+#pagebreak()
+~~~
+
+~~~{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+~~~
+
+"""
+
+
+def _negrita(texto):
+    return texto if re.fullmatch(r"\*\*[^*]+\*\*", texto) else f"**{texto}**"
+
+
+def _con_pie(previas, siguientes):
+    """Un pie o un identificador necesitan que la tabla siga siendo una tabla."""
+    antes = next((l for l in reversed(previas) if l.strip()), "")
+    despues = next((l for l in siguientes if l.strip()), "")
+    return (any(re.match(r" {0,3}(?::(?!:)|Table:)", l) for l in (antes, despues))
+            or bool(re.match(r" {0,3}:{3,}.*#tbl-", antes)))
+
+
+def _fichas(lineas):
+    """Convierte únicamente tablas de texto cuya estructura es inequívoca."""
+    if len(lineas) < 3 or any(not l.rstrip().endswith("|") or "\\|" in l for l in lineas):
+        return None
+    cabecera, separadores, *filas = [
+        [v.strip() for v in l.rstrip()[1:-1].split("|")] for l in lineas
+    ]
+    n = len(cabecera)
+    if n < 5 or len(separadores) != n or any(len(f) != n for f in filas):
+        return None
+    if not all(re.fullmatch(r":?-{3,}:?", s) for s in separadores):
+        return None
+    if not any(len(c) >= 60 for fila in filas for c in fila):
+        return None
+    for fila in [cabecera, *filas]:
+        for c in fila:
+            if (not c or re.search(r"___|[☐☑☒□]|\[[ xX]\]", c)
+                    or re.fullmatch(r"[-+−€$\d.,%/\s:()]+", c)):
+                return None
+    return "\n\n".join(
+        f"{_negrita(fila[0])}  \n" + " · ".join(
+            f"{_negrita(titulo)} · {valor}" for titulo, valor in zip(cabecera[1:], fila[1:]))
+        for fila in filas)
+
+
+def _maquetar_texto(cuerpo, avisos):
+    cuerpo = re.sub(r"^(\|(?:[ \t]*:?-{3,}:?[ \t]*\|)+)\n\n(?=\|[^\n]+\|[ \t]*$)",
+                    r"\1\n", cuerpo, flags=re.M)
+    lineas = cuerpo.splitlines(keepends=True)
+    salida = []
+    i = 0
+    while i < len(lineas):
+        if not lineas[i].startswith("|"):
+            salida.append(lineas[i])
+            i += 1
+            continue
+        inicio = i
+        while i < len(lineas) and lineas[i].startswith("|"):
+            i += 1
+        fichas = None if _con_pie(salida, lineas[i:]) else _fichas(lineas[inicio:i])
+        if fichas is None:
+            salida.extend(lineas[inicio:i])
+            continue
+        titulo = len(salida) - 1
+        while titulo >= 0 and not salida[titulo].strip():
+            titulo -= 1
+        if titulo >= 0 and salida[titulo].strip().casefold() == "## resumen visual":
+            salida.insert(titulo, SALTO_PAGINA)
+        salida.append(fichas + ("\n" if lineas[i-1].endswith("\n") else ""))
+        avisos.append(f"Una tabla ancha se presenta como {i - inicio - 2} fichas para facilitar la lectura.")
+    cuerpo = "".join(salida)
+    return re.sub(r"(?<![\w`])___(?![\w`])", "`___`", cuerpo)
+
+
+def preparar_maquetacion(cuerpo, avisos=None):
+    """Preserva las cercas Markdown, incluidos los bloques sin cierre."""
+    avisos = [] if avisos is None else avisos
+    salida, texto = [], []
+    cierre = None
+    for linea in cuerpo.splitlines(keepends=True):
+        if cierre:
+            salida.append(linea)
+            if cierre.fullmatch(linea.rstrip()):
+                cierre = None
+        elif marca := re.match(r"^ {0,3}(`{3,}|~{3,})", linea):
+            salida.append(_maquetar_texto("".join(texto), avisos))
+            texto.clear()
+            salida.append(linea)
+            cerca = marca[1]
+            cierre = re.compile(r" {0,3}" + cerca[0] + "{%d,}" % len(cerca))
+        else:
+            texto.append(linea)
+    salida.append(_maquetar_texto("".join(texto), avisos))
+    return "".join(salida)
+
+
+def word_a4(archivo):
+    copia = archivo.with_suffix(".tmp")
+    with ZipFile(archivo) as origen, ZipFile(copia, "w") as destino:
+        for info in origen.infolist():
+            datos = origen.read(info)
+            if info.filename == "word/document.xml" and b"<w:pgSz" not in datos:
+                datos = datos.replace(b"</w:sectPr>",
+                    b'<w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:bottom="1134" '
+                    b'w:left="1134" w:right="1134" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr>')
+            destino.writestr(info, datos)
+    copia.replace(archivo)
+
+
 def renderizar(ruta, centro, formato, destino):
     formatos = ("docx", "pdf") if formato == "ambos" else (formato,)
     with tempfile.TemporaryDirectory() as directorio:
@@ -95,7 +208,8 @@ def renderizar(ruta, centro, formato, destino):
         fm, cuerpo = parte_front_matter(ruta.read_text(encoding="utf-8"))
         meta = yaml.safe_load(fm)
         meta.update(lang="es", format=opciones)
-        documento = "---\n" + yaml.safe_dump(meta, allow_unicode=True) + "---" + cuerpo
+        avisos = []
+        documento = "---\n" + yaml.safe_dump(meta, allow_unicode=True) + "---" + preparar_maquetacion(cuerpo, avisos)
         (tmp / ruta.name).write_text(documento, encoding="utf-8")
         figuras = ruta.parent / "figuras"
         if figuras.exists():
@@ -105,6 +219,8 @@ def renderizar(ruta, centro, formato, destino):
             subprocess.run(["quarto", "render", ruta.name, "--to", motor,
                             "--no-execute", "--quiet"], cwd=tmp, check=True)
             archivo = tmp / f"{ruta.stem}.{ext}"
+            if ext == "docx" and centro == "neutro":
+                word_a4(archivo)
             if not archivo.stat().st_size:
                 raise ValueError(f"Documento vacío: {archivo.name}")
         destino.mkdir(parents=True, exist_ok=True)
@@ -112,6 +228,9 @@ def renderizar(ruta, centro, formato, destino):
             archivo = tmp / f"{ruta.stem}.{ext}"
             shutil.copyfile(archivo, destino / archivo.name)
             print(destino / archivo.name)
+    for aviso in avisos:
+        print("Aviso:", aviso)
+    return avisos
 
 
 def main():

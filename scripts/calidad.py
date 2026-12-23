@@ -5,6 +5,7 @@ from datetime import datetime
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 from statistics import NormalDist
 from time import perf_counter
@@ -14,9 +15,23 @@ TARIFAS = Path.home() / ".config/aula-clara/tarifas.json"
 ACTUAL = ContextVar("consulta", default=None)
 
 
+def json_prompt(datos):
+    return json.dumps(datos, ensure_ascii=False, separators=(",", ":"))
+
+
+def leer_json(respuesta):
+    """Admite un único bloque JSON delimitado y conserva la validación estricta."""
+    texto = respuesta.strip()
+    bloque = re.fullmatch(r"```(?:json)?[ \t]*\r?\n(.*)\n```", texto, re.S | re.I)
+    return json.loads(bloque[1] if bloque else texto)
+
+
 def version():
     h = hashlib.sha256()
-    for ruta in sorted([*RAIZ.glob("prompts/*.md"), RAIZ / "APUNTES.md", *RAIZ.glob("scripts/*.py")]):
+    rutas = [*RAIZ.glob("prompts/*.md"), RAIZ / "APUNTES.md", *RAIZ.glob("scripts/*.py")]
+    if (RAIZ / "config/limites.json").is_file():
+        rutas.append(RAIZ / "config/limites.json")
+    for ruta in sorted(rutas):
         h.update(ruta.name.encode())
         h.update(ruta.read_bytes())
     return h.hexdigest()[:16]
@@ -148,16 +163,31 @@ def auditar(t, d):
 
 
 def primeras(tareas):
+    """Versión que representa a cada trabajo en la tasa de calidad.
+
+    Se elige la primera versión aprobada o auditada de la familia. Si todavía
+    no hay ninguna, se conserva la primera que superó los siete controles para
+    poder contarla como candidata sin revisión. Las revisiones posteriores a la
+    primera aprobada o auditada no se cuentan.
+    """
     indice = {t["id"]: t for t in tareas}
     familias = {}
     for t in sorted(tareas, key=lambda t: t.get("fecha", "")):
         if t["estado"] not in ("revision", "aprobado", "corregir"):
             continue
         padre = t
-        while padre.get("anterior") in indice:
+        vistos = set()
+        while padre.get("anterior") in indice and padre["id"] not in vistos:
+            vistos.add(padre["id"])
             padre = indice[padre["anterior"]]
-        familias.setdefault(padre["id"], t)
-    return list(familias.values())
+        familias.setdefault(padre["id"], []).append(t)
+    elegidas = []
+    for versiones in familias.values():
+        consolidadas = [v for v in versiones
+                        if v.get("auditoria") or v["estado"] in ("aprobado", "corregir")
+                        or v.get("aprobado")]
+        elegidas.append(consolidadas[0] if consolidadas else versiones[0])
+    return elegidas
 
 
 def resumen(tareas):

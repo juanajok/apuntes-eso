@@ -9,8 +9,8 @@ de San Gabriel e IES La Fortuna.
 
 Al generar un tema nuevo, Aula Clara reúne el currículo y las fuentes elegidas,
 planifica la secuencia didáctica y redacta el QMD. Seis jueces revisan el
-contenido en paralelo. Presentación revisa Word y PDF después de generarlos.
-El docente decide la aprobación final. Consulta el
+contenido en paralelo y Presentación inspecciona Word y PDF después de
+generarlos. El docente decide la aprobación final. Consulta el
 [diseño del pipeline editorial](specs/009-pipeline-editorial.md) y cómo
 [interpretar los controles](CALIDAD.md).
 
@@ -41,7 +41,10 @@ quieras combinar. Aula Clara selecciona páginas por materia, etapa y tema
 de [`fuentes/recomendadas.json`](fuentes/recomendadas.json). No sigue enlaces
 ni redirecciones. Si no marcas sitios o no hay páginas disponibles para
 esa materia, conserva el currículo como referencia y lo indica en el informe.
-Sin muestras para la revisión de originalidad, puedes descargar un borrador.
+Si no hay fuentes adecuadas para comparar, Originalidad queda como **«No
+comprobada · No había fuentes adecuadas para comparar»**: no se le asigna nota
+ni se marca como superada, el resto de jueces continúa y la versión puede
+revisarse y aprobarse con ese aviso si los demás controles están superados.
 
 La búsqueda se resuelve antes de llamar a la IA. Aula Clara selecciona por
 curso y tema en el registro y en los `MANIFIESTO.csv` de Cedec/Proyecto EDIA,
@@ -100,18 +103,34 @@ bash "Abrir Aula Clara.sh"
    fuentes afines y las imágenes de las páginas. Usa solo materiales que
    puedas enviar al proveedor y evita datos personales. Cada consulta puede
    consumir cuota. El proceso puede durar varios minutos.
-3. **Revisar** muestra los dictámenes por dimensión. Haz clic en cada uno
+3. **Revisar** empieza con **Qué hacer ahora**, que indica el siguiente paso.
+   Debajo están los siete controles. Haz clic en cada uno
    para ver evidencias y propuestas. Los redactores automáticos admiten hasta tres
    rondas de corrección automática. Los temas existentes y las ediciones
    requieren tus propias correcciones. Al editar se crea otra versión.
-4. **Mis apuntes** permite retomar trabajos, abrir el informe JSON y descargar
-   Word, PDF y QMD. Abre un trabajo con texto guardado y pulsa **Pasar los siete
-   controles con IA**. Elige la cuenta y confirma con **Iniciar los siete controles**.
-   Se revisa una copia del texto exacto, conservando las fuentes permitidas. Se
-   vuelven a generar Word y PDF si el texto supera los controles previos.
+4. **En curso** indica cuántos trabajos se están preparando o esperan turno.
+   Si hay uno, pulsa el indicador para abrirlo. También puedes elegir
+   **En curso y en espera** en el filtro de **Mis apuntes**.
+5. **Mis apuntes** permite buscar por título, asignatura o curso y filtrar por
+   estado. Puedes volver a un trabajo con los botones del navegador o recargar
+   su página sin iniciar otra generación. Desde cada versión puedes abrir el
+   informe JSON y descargar Word, PDF y QMD. Abre un trabajo con texto guardado
+   y pulsa **Pasar los siete controles con IA** (o **Repetir los siete controles**
+   si ya los tiene). Elige la cuenta de texto y la de páginas —o **Yo revisaré
+   las páginas**— y confirma con **Iniciar los siete controles**. Se revisa una
+   copia del texto exacto, conservando las fuentes permitidas. Se vuelven a
+   generar Word y PDF si el texto supera los controles previos.
    Para ver las figuras del QMD fuera de la aplicación copia
    también su carpeta `figuras/`. Antes de aprobar, lee las soluciones y
    abre ambos documentos. Los archivos aprobados permanecen en el equipo.
+6. Si eliges **Yo revisaré las páginas**, la versión queda en «Borrador
+   disponible» con las seis revisiones de texto. Abre Word y PDF, revisa las
+   páginas y pulsa **Registrar mi revisión de páginas** en la ficha: tu
+   revisión cuenta como control de Presentación (el séptimo). Si indicas que
+   la presentación está correcta, la versión pasa a «Pendiente de tu
+   aprobación» y puedes aprobarla; si indicas defectos, queda bloqueada para
+   que los corrijas en una versión nueva. La revisión docente de páginas se
+   guarda con fecha y no es una valoración de IA.
 
 El servicio escucha únicamente en 127.0.0.1. Usa un equipo de confianza.
 Los trabajos y sus informes persisten en `salida/aula/<id>/`, fuera de Git.
@@ -122,10 +141,11 @@ configurarlo desde el historial.
 ### Mis cuentas y protección de costes
 
 1. La primera vez, elige una cuenta en la bienvenida. Puedes volver desde
-   **Mis cuentas**. Si aparece «Instalar y conectar», pulsa el botón para
-   instalar el programa oficial y después inicia sesión en la página del
-   proveedor. Vuelve a Aula Clara y pulsa **Comprobar mi sesión** si hace
-   falta. Si la sesión ya está abierta, pulsa **Usar**. El navegador recordará
+   **Mis cuentas**, que muestra primero lo que ya tienes conectado. ChatGPT no
+   requiere instalar nada. Claude y las cuentas de **Ver más opciones** necesitan
+   su programa oficial: Aula Clara lo instala si lo confirmas. Inicia sesión en la
+   página del proveedor, vuelve a Aula Clara y pulsa **Comprobar mi sesión** si
+   hace falta. Si la cuenta ya está conectada, pulsa **Usar**. El navegador recordará
    tu elección. Para empezar con el catálogo elige **Continuar sin IA**.
 2. En **Nuevo con IA**, indica el tema y el curso. Comprueba qué cuenta
    aparece para redactar y revisar. Puedes elegir una distinta para cada tarea.
@@ -147,7 +167,16 @@ configurarlo desde el historial.
   Estos dos conectores y DeepSeek sirven para redactar y hacer seis revisiones
   de texto. En «¿Quién comprobará las páginas de Word y PDF?» elige otra
   cuenta que admita imágenes para completar la séptima. Si revisas las
-  páginas tú, los archivos estarán disponibles como borrador.
+  páginas tú, registra tu revisión de páginas en la ficha para completar el
+  séptimo control y poder aprobar.
+- **Pagos bloqueados y API configurada**. Mientras **Bloquear los servicios de
+  pago** esté marcado, las claves de API de pago configuradas no aparecen en
+  los selectores. El bloque «Tienes una clave de pago guardada, pero bloqueada» explica
+  cuáles son y permite autorizarlas y seleccionarlas con un clic; también puedes
+  desmarcar la casilla. Al iniciar cada trabajo el bloqueo se reactiva. Los
+  servicios de solo texto, como DeepSeek, no se ofrecen para comprobar las
+  páginas: el selector de páginas solo muestra cuentas que pueden leer
+  imágenes.
 - **Gemini Educación o Claude web**. El acceso al chat se ofrece por separado.
   En «Nuevo con IA», elige «Prefiero usar Gemini o Claude manualmente».
   Sigue los tres pasos para enviar el mensaje y traer la respuesta. Esta
@@ -165,12 +194,17 @@ configurarlo desde el historial.
   Para la revisión completa el modelo debe admitir imágenes y suficiente
   contexto para el tema y los lotes de páginas.
 - **Claves de API**. En **Mis cuentas → Tengo una clave de acceso (API)**,
-  elige el proveedor, pega la clave y pulsa **Comprobar y ver modelos**.
-  Elige un modelo de conversación disponible y pulsa **Guardar en este equipo**.
+  elige el proveedor, pega la clave y pulsa **Comprobar la clave**.
+  Filtra los modelos por nombre, elige uno de conversación y pulsa
+  **Guardar en este equipo**. Para cambiarlo, abre el servicio en **Mis cuentas**
+  y pulsa **Cambiar modelo con la clave guardada**. El servidor local consulta
+  el catálogo del proveedor sin devolver la clave al navegador.
   El catálogo no garantiza saldo ni capacidad de lectura de imágenes.
-  Para usarlo en un apunte, desmarca **Bloquear los servicios de pago**
-  y elige el proveedor. Para retirar la clave, vuelve al mismo proveedor
-  y pulsa **Eliminar la clave guardada**. Revócala además en su web si procede.
+  Tras cada envío se bloquean los pagos de nuevo. La clave permanece guardada.
+  Para usarla en otro apunte, pulsa **Permitir cargos y usar…** o desmarca
+  **Bloquear los servicios de pago** y elige el proveedor. Antes de empezar,
+  comprueba en el resumen qué modelos de pago has seleccionado. Para retirar
+  la clave, vuelve al mismo proveedor y pulsa **Eliminar la clave guardada**. Revócala además en su web si procede.
 
 La API de OpenAI permite elegir modelos GPT y Codex disponibles para la clave.
 También puedes utilizar Anthropic, Google Gemini, xAI, DeepSeek, Mistral,
@@ -207,12 +241,129 @@ inspecciona imágenes de las páginas del PDF y de la impresión del Word con
 LibreOffice en lotes de seis. La puntuación visual queda limitada por el peor lote y los defectos acumulados.
 La visualización de Word puede cambiar según las fuentes del equipo.
 
+El séptimo control (Presentación) puede ser automático, con una cuenta que lea
+imágenes, o una revisión docente de páginas registrada desde la ficha. En este
+segundo caso la ficha muestra «Revisión docente» en Presentación, sin nota de
+IA; esa revisión se guarda una vez por versión, con su fecha y observaciones.
+Si indicas defectos, la versión queda bloqueada y no se puede aprobar; corregir
+el texto crea una versión nueva que necesita otra revisión de páginas o la
+revisión automática.
+
+### Antes de los jueces: alcance, pre-revisión y comprobaciones
+
+El diseño y la redacción reciben un **presupuesto de alcance** configurable en
+[`config/limites.json`](config/limites.json): por defecto 7 actividades y entre
+5.000 y 6.000 palabras (6 actividades y entre 4.000 y 5.000 en Primaria),
+además de 55 minutos por sesión. Se puede ajustar por etapa, asignatura y
+grupo; el orden es por defecto → etapa → asignatura → grupo. Los valores
+iniciales están en el rango de 6-7 actividades y 5.000-6.000 palabras y se
+irán ajustando con pruebas por etapa y asignatura. El máximo es un techo; el
+mínimo de palabras es una **hipótesis y un aviso**, no una barrera: la longitud
+debe depender del contenido, la edad y el uso previsto, y no se fuerza a
+alcanzar una cifra a costa de claridad o carga de lectura. Si un borrador queda
+por debajo, se avisa y se observa. Las claves de
+`por_asignatura` usan el identificador de la materia (por ejemplo,
+`fisica-quimica`) y las de `por_grupo`, el grupo completo (`fisica-quimica/3eso`).
+El plan debe declarar `minutos` por actividad y no superar el tiempo de la
+sesión. La carga se mide sobre el cuerpo del QMD (sin la ficha YAML), sus
+anclas `#act-...` y los pasos del plan.
+
+La unidad puede indicar en **Personalizar el apunte → Criterios de evaluación** (o en `criterios` de la
+petición) qué códigos va a trabajar y evaluar; el plan y la ficha deben usar
+exactamente esos. El resto no se pierde: la ficha y `programacion-criterios.json`
+muestran los criterios de la unidad y los que quedan para otras unidades de la
+programación ([014](specs/014-criterios-unidad.md)).
+
+En una redacción automática, antes de los jueces se hace una **pre-revisión**
+separada con [prompts/control.md](prompts/control.md) y las rúbricas de
+contenido. No asigna notas: devuelve hallazgos concretos. Sus hallazgos y su
+estado quedan registrados en el informe y en la ficha; si hay alguno, el
+redactor corrige una vez y después los jueces evalúan la versión corregida de
+forma independiente. La pre-revisión no se ejecuta al revisar un guardado (no
+hay redactor) ni en el comando individual `redactar`, que mantiene su revisor
+propio.
+
+Las correcciones pueden aumentar hasta un 3 % de palabras sin superar el máximo
+(UX-55 revisada); actividades y pasos del plan no crecen. Si se incumple, se
+reintenta una vez con un objetivo explícito de recorte o fusión; si vuelve a
+incumplirse, no se aplica y se conserva la versión previa con el motivo. El
+mínimo de palabras no bloquea una reducción ni obliga a crecer: queda como
+aviso. Las propuestas rechazadas se guardan con su motivo en
+`versiones/rechazos/` para poder revisarlas.
+
+Los presupuestos de formato, extensión y calidad son independientes; las
+correcciones de presupuesto no consumen rondas de jueces. Los jueces pueden
+pedir correcciones localizadas por fragmentos (`operacion`, `objetivo`,
+`preservar`): Python aplica solo ese fragmento, protege criterios, actividades y
+autoevaluación, y reevalúa únicamente las dimensiones afectadas; las demás
+reutilizan su dictamen. El pipeline guarda la
+mejor versión evaluada y, si una corrección empeora el resultado, la conserva
+como principal. Antes del redactor, un agente de viabilidad construye la matriz
+criterio → contenido → fuente → actividad → producto → instrumento → tiempo y
+declara qué criterios se evalúan, cuáles se trabajan parcialmente y cuáles
+quedan pendientes. Véase [016-arquitectura-pipeline.md](specs/016-arquitectura-pipeline.md).
+
+Cada creación guarda además `versiones/inicial.qmd` (primera versión completa,
+antes de la pre-revisión), las versiones aceptadas y un
+`versiones/registro.jsonl`, de modo que el recorte y las propuestas rechazadas
+se puedan auditar aunque no lleguen a los jueces.
+
+La unidad puede declarar **Materiales que usarás en clase** (enlaces, fragmentos,
+descripciones, procedencia y alternativas accesibles). Si no se aportan, el
+prompt no permite pedir observar imágenes o sonidos ni describirlos como vistos:
+se trabaja con fuentes textuales verificables o se declara la limitación. Los
+prompts incluyen también reglas sobre términos definidos antes de usarlos,
+ampliaciones de tiempo fuera de una sesión ya completa y afirmaciones sobre
+citas, licencias y derechos de autor. Si una corrección pierde una sección obligatoria
+(por ejemplo, «Para ampliar»), no compone o no conserva los criterios del plan
+vigente, se reintenta una corrección completa que conserve «Ficha de la
+unidad», «¿Qué vas a aprender?», «¿Qué necesitas recordar?», «Resumen visual»,
+«Autoevaluación», «Soluciones» y «Para ampliar», y que actualice
+`criterios_evaluacion` y `trazabilidad` conforme al plan. Así no se satisface a
+un juez empeorando la carga que verá otro. El presupuesto excedido en una
+redacción automática se devuelve al redactor antes de los jueces; en una
+revisión de un guardado se señala como aviso.
+
+La ficha muestra las **comprobaciones deterministas**: qué se ha verificado
+(estructura, criterios y referencias internas, autoevaluación, cálculos, carga,
+tiempos si el plan los declara, fuentes disponibles) y qué queda pendiente de
+valoración (evidencia curricular, rigor y solucionario, carga cognitiva,
+accesibilidad, evaluación, originalidad y presentación visual). No sustituyen
+a los jueces: delimitan lo que estos deben valorar.
+
+Solo puede aprobarse la última versión de cada trabajo. La ficha indica
+«Versión N de M»; las versiones anteriores se conservan, se marcan como tales
+en **Mis apuntes** y no ofrecen el botón de aprobación. Editar el texto o
+cambiar la configuración crea una versión nueva enlazada; guardar sin cambios
+no se permite y cerrar el editor con cambios sin guardar pide confirmación.
+En el editor, **¿Qué significan los símbolos del texto?** explica los que
+aparecen en el apartado abierto.
+«Reintentar» o «Volver a configurar» también crea una versión nueva, no un
+trabajo suelto. En **Calidad de los apuntes** se cuenta la primera versión de
+cada trabajo que se aprueba o recibe una revisión docente; las revisiones
+posteriores no se suman. El diálogo de revisión indica si la versión cuenta,
+si la evaluación es independiente y, en una versión ya aprobada, que un error
+importante retira la aprobación.
+
 Los umbrales de la [especificación](specs/004-aula.md) son provisionales.
-Una incidencia alta o crítica bloquea la aprobación. Una revisión incompleta
-o sin muestras suficientes queda pendiente. La comparación literal busca
-tramos de diez palabras en el corpus local. El juez semántico solo compara
-una selección de fragmentos por vocabulario compartido. Estas comprobaciones
-no certifican originalidad ni sustituyen el criterio docente.
+Una incidencia alta o crítica bloquea la aprobación. Si falta algún control
+distinto de Originalidad, la versión queda pendiente. La comparación literal
+busca tramos de diez palabras en el corpus local. El juez semántico solo
+compara una selección de fragmentos por vocabulario compartido. Estas
+comprobaciones no certifican originalidad ni sustituyen el criterio docente.
+
+Cuando no hay fuentes adecuadas para comparar (por ejemplo, una búsqueda
+limitada a sitios recomendados sin páginas para ese curso), Originalidad no se
+envía a ningún juez: la ficha y la biblioteca muestran **«No comprobada · No
+había fuentes adecuadas para comparar»**, sin nota y sin «Superado». El aviso
+se conserva en el informe y en la versión. El resto de jueces continúa y la
+versión puede llegar a «Pendiente de tu aprobación» si los demás controles se
+superan; el diálogo de aprobación muestra el aviso, exige marcar que se ha
+leído y deja claro que la aprobación no certifica la originalidad. No se
+recurre a muestras del corpus local poco relacionadas para simular esa
+comprobación: las muestras locales solo se usan en el modo sin limitación de
+sitios. Si se repite la revisión con fuentes adecuadas, Originalidad se vuelve
+a evaluar con normalidad.
 
 La interfaz adapta con HTML y CSS locales los patrones de formularios y
 seguimiento de [Atlassian Design System](https://atlassian.design/),
@@ -271,12 +422,14 @@ Sin `--exportar` se guarda únicamente el QMD validado. Si la exportación falla
 usa `generar` sobre el QMD guardado.
 
 El [redactor](prompts/redactor.md) recibe la ficha, el contexto, las pautas
-didácticas y el currículo local. Evita introducir datos personales. El programa
-completa el texto literal de los criterios, valida el tema y encarga a un
-[revisor](prompts/revisor.md) una segunda lectura sin historial. Si hay errores
-se admite una corrección y se repiten los controles. Se realizan hasta cuatro
-llamadas con la cuenta del cliente elegido. La revisión docente final sigue
-siendo necesaria. Consulta la [especificación](specs/002-redaccion.md).
+didácticas, el currículo local y el presupuesto de alcance (`config/limites.json`).
+Evita introducir datos personales. El programa completa el texto literal de los
+criterios, valida el tema y encarga a un [revisor](prompts/revisor.md) una
+segunda lectura sin historial. Si hay errores se admite una corrección y se
+repiten los controles. Se realizan hasta cuatro llamadas con la cuenta del
+cliente elegido. La revisión docente final sigue siendo necesaria. Consulta la
+[especificación](specs/002-redaccion.md) y, para el flujo de la app, la
+[013](specs/013-control-previo-y-alcance.md).
 
 Para inspeccionar el encargo sin hacer llamadas, selecciona `--proveedor prompt`.
 Para importar una respuesta obtenida por otro medio, usa `--proveedor entrada`.
@@ -336,7 +489,17 @@ controles que [la integración continua](.github/workflows/verificar.yml).
 .venv/bin/python scripts/prueba_solapamiento.py
 .venv/bin/python scripts/validar.py
 .venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python tests/navegador_ux.py chromium
 ```
+
+`tests/navegador_ux.py` recorre la experiencia docente, incluidas la
+pre-revisión y las comprobaciones deterministas, la revisión docente de páginas
+y la revisión de un guardado sin cuenta con visión, con servidor temporal,
+cuentas e IA simuladas; `tests/navegador_cuentas.py`, `tests/navegador_aula.py`
+y `tests/navegador.py` cubren cuentas, creación/revisión y el asistente
+portátil. El detalle de las pruebas de usuario de diciembre de 2026 y los
+hallazgos pendientes está en
+[auditorias/pruebas-usuario-masivas.md](auditorias/pruebas-usuario-masivas.md).
 
 Los avisos se convierten en errores con `scripts/validar.py --estricto`.
 Para cada cambio de comportamiento, actualiza la [especificación](specs/001-apuntes.md),

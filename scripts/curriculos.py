@@ -52,6 +52,15 @@ def ficha(grupo, programacion=""):
         ruta = f"curriculo/{materia}-{nivel[:4]}.md"
         return (RAIZ / ruta).read_text(encoding="utf-8"), ruta, None
     if not meta["documento"]:
+        malas = [(numero, linea.strip()) for numero, linea in enumerate(programacion.splitlines(), 1)
+                 if linea.strip() and not re.match(r"^\s*\d+\.\d+\.?\s+\S", linea)]
+        if malas:
+            numero, linea = malas[0]
+            raise ValueError(
+                "Revisa la línea " + str(numero) + " de tu programación: cada criterio debe empezar "
+                "por su código y un espacio, por ejemplo «1.1 Describe…». "
+                f"Línea: «{linea[:80]}»"
+            )
         criterios = dict(re.findall(r"^\s*(\d+\.\d+)\.?\s+([^\n]+)", programacion, re.M))
         if not criterios:
             raise ValueError("Añade al menos un criterio de tu programación, con su código y texto en una línea.")

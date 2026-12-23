@@ -8,7 +8,11 @@ import re
 import subprocess
 from xml.etree import ElementTree
 
+import yaml
+
+import limites
 from solapamiento import tokeniza, limpia_markdown
+from validar import parte_front_matter
 
 # Factores respecto de la unidad base de cada magnitud.
 UNIDADES = {
@@ -129,9 +133,14 @@ def legibilidad(texto):
 
 def similitud(texto, muestras):
     """Máximo coseno TF-IDF por ventana. Indicio léxico, sin inferir autoría."""
-    tokens = tokeniza(texto)
+    return _similitud(tokeniza(texto), [tokeniza(m) for m in muestras])
+
+
+def _similitud(tokens, muestras):
+    if not muestras:
+        return []
     ventanas = [Counter(tokens[i : i + 70]) for i in range(0, len(tokens), 35)]
-    docs = [Counter(tokeniza(m)) for m in muestras]
+    docs = [Counter(m) for m in muestras]
     df = Counter(t for d in ventanas + docs for t in d)
     pesos = {t: (1 + math.log((1 + len(ventanas) + len(docs)) / (1 + n))) ** 2 for t, n in df.items()}
 
@@ -179,7 +188,9 @@ def analizar(texto, muestras):
                 (errores if explicita else avisos).append(
                     f"Línea {i}. Revisa la igualdad «{formula[:140]}»."
                 )
-    if any(literal(texto, m) for m in muestras):
+    tokens = tokeniza(texto) if muestras else []
+    documentos = [tokeniza(m) for m in muestras]
+    if documentos and _literal(tokens, documentos, 10):
         errores.append(
             "Se repiten diez palabras consecutivas de una muestra. Revisa la atribución y redacta con tus palabras."
         )
@@ -189,7 +200,7 @@ def analizar(texto, muestras):
         errores=errores,
         avisos=avisos[:10],
         legibilidad=legibilidad(limpia_markdown(texto)),
-        similitud=similitud(texto, muestras),
+        similitud=_similitud(tokens, documentos),
     )
 
 
@@ -213,8 +224,11 @@ def geometria(pdf):
 
 
 def literal(texto, muestra, n=10):
-    a, b = tokeniza(texto), tokeniza(muestra)
-    indice = {tuple(b[i : i + n]) for i in range(len(b) - n + 1)}
+    return _literal(tokeniza(texto), [tokeniza(muestra)], n)
+
+
+def _literal(a, documentos, n):
+    indice = {tuple(b[i : i + n]) for b in documentos for i in range(len(b) - n + 1)}
     return any(tuple(a[i : i + n]) in indice for i in range(len(a) - n + 1))
 
 
@@ -242,8 +256,7 @@ def referencias_didacticas(meta, cuerpo, plan):
     return errores
 
 
-def numeracion_autoevaluacion(cuerpo):
-    """Comprueba la correspondencia de las listas principales antes de los jueces."""
+def _listas_autoevaluacion(cuerpo):
     encabezados = list(re.finditer(r"^(#{1,6})[ \t]+(.+)$", cuerpo, re.M))
 
     def indices(titulo, desde=0):
@@ -253,12 +266,56 @@ def numeracion_autoevaluacion(cuerpo):
                 continue
             fin = next((otro.start() for otro in encabezados[i + 1:]
                         if len(otro[1]) <= len(encabezado[1])), len(cuerpo))
-            bloque = cuerpo[encabezado.end():fin]
-            return re.findall(r"^ {0,2}(\d+)[.)][ \t]+", bloque, re.M), fin
+            patron_item = re.compile(r"^ {0,2}(\d+)[.)][ \t]+", re.M)
+            return list(patron_item.finditer(cuerpo, encabezado.end(), fin)), fin
         return [], len(cuerpo)
 
     preguntas, fin = indices(r"Autoevaluaci[oó]n")
     soluciones, _ = indices("Soluciones", fin)
+    return preguntas, soluciones
+
+
+def practica(cuerpo):
+    """Huecos y ejercicios (●) de cada actividad, o de cada apartado si no lleva identificador."""
+    unidades, actual = {}, None
+    for linea in cuerpo.splitlines():
+        encabezado = re.match(r"(#{1,6})[ \t]+(.+?)[ \t]*$", linea)
+        if encabezado:
+            titulo = re.sub(r"[ \t]*\{[^}]*\}$", "", encabezado[2])
+            ancla = re.search(r"\{#(act-[a-z0-9-]+)\}$", encabezado[2])
+            if ancla or len(encabezado[1]) <= 2:
+                actual = unidades.setdefault(ancla[1] if ancla else titulo, dict(
+                    titulo=titulo, niveles=[], huecos=False, practica=bool(ancla)))
+            elif actual and re.match(r"Ejercicios|Ejemplo a medias", titulo):
+                actual["practica"] = True
+        elif actual:
+            nivel = re.match(r"\s*(?:[-*+]|\d+[.)])?\s*\**(●+)", linea)
+            if nivel:
+                actual["niveles"].append(nivel[1])
+            actual["huecos"] |= bool(re.search(r"(?:\\?_){3,}|\\underline\{\\phantom", linea))
+    return {k: u for k, u in unidades.items() if u["practica"] and (u["niveles"] or u["huecos"])}
+
+
+def reparar_numeracion(borrador):
+    """Solo una etiqueta duplicada contigua, con la otra lista completa y en orden."""
+    preguntas, soluciones = _listas_autoevaluacion(borrador)
+    if not 8 <= len(preguntas) == len(soluciones) <= 12:
+        return borrador
+    fallos = [(lista, i) for lista in (preguntas, soluciones)
+              for i, item in enumerate(lista) if item[1] != str(i + 1)]
+    if len(fallos) != 1:
+        return borrador
+    lista, i = fallos[0]
+    item = lista[i]
+    if not any(abs(i - j) == 1 and otro[1] == item[1] for j, otro in enumerate(lista)):
+        return borrador
+    return borrador[:item.start(1)] + str(i + 1) + borrador[item.end(1):]
+
+
+def numeracion_autoevaluacion(cuerpo):
+    preguntas, soluciones = _listas_autoevaluacion(cuerpo)
+    preguntas = [item[1] for item in preguntas]
+    soluciones = [item[1] for item in soluciones]
     if preguntas and preguntas != [str(i) for i in range(1, len(preguntas) + 1)]:
         return "Numera las preguntas de Autoevaluación consecutivamente desde 1."
     if preguntas and preguntas != soluciones:
@@ -272,3 +329,160 @@ def criterios_validos(fichas, permitidos):
     return bool(fichas) and all(
         isinstance(c, dict) and str(c.get("codigo")) in permitidos for c in fichas
     )
+
+
+def carga(texto, plan=None):
+    """Medición de carga acordada: cuerpo sin ficha, anclas de actividad y pasos del plan."""
+    _, cuerpo = parte_front_matter(texto)
+    leg = legibilidad(limpia_markdown(cuerpo))
+    anclas = sorted(set(re.findall(r"^#{1,6}[ \t]+.*?\{#(act-[a-z0-9-]+)\}[ \t]*$", cuerpo, re.M)))
+    pasos = (len(plan.get("secuencia") or [])
+             if isinstance(plan, dict) and isinstance(plan.get("secuencia"), list) else None)
+    return dict(palabras=leg.get("palabras", 0), actividades=len(anclas), actividades_plan=pasos,
+                anclas=anclas, legibilidad=leg)
+
+
+def minutos_plan(plan):
+    """Devuelve las sumas por sesión si todos los pasos declaran minutos; si no, None."""
+    pasos = plan.get("secuencia") if isinstance(plan, dict) else None
+    if not isinstance(pasos, list) or not pasos:
+        return None
+    if not all(isinstance(p, dict) and type(p.get("minutos")) is int for p in pasos):
+        return None
+    sumas = {}
+    for p in pasos:
+        sumas[p.get("sesion")] = sumas.get(p.get("sesion"), 0) + p["minutos"]
+    return dict(sorted((str(k), v) for k, v in sumas.items()))
+
+
+def minutos_documento(cuerpo, sesiones):
+    if type(sesiones) is not int or not 1 <= sesiones <= 100:
+        return None
+    partes = re.split(r"^#{1,6}[ \t]+[^\n]*\{#(act-[a-z0-9-]+)\}[ \t]*$", cuerpo, flags=re.M)
+    if len(set(partes[1::2])) != len(partes[1::2]):
+        return None
+    sumas = {}
+    for bloque in partes[2::2]:
+        tiempos = re.findall(r"^\*\*Sesión (\d{1,3}) · (\d{1,3}) min\.\*\*", bloque, re.M)
+        if len(tiempos) != 1:
+            return None
+        sesion, minutos = tiempos[0]
+        if not int(minutos):
+            return None
+        sumas[sesion] = sumas.get(sesion, 0) + int(minutos)
+    return sumas if set(sumas) == {str(i + 1) for i in range(sesiones)} else None
+
+
+def comprobaciones(texto, plan=None, tope=None, *, control=None, informe=None,
+                   referencias=None, originalidad=None):
+    """Separa lo que las comprobaciones deterministas verifican de lo que queda para los jueces.
+
+    ``referencias``: None sin limitación de fuentes; [] búsqueda recomendada sin páginas;
+    lista de páginas recomendadas. ``originalidad``: ``no_comprobada`` o ``pendiente``.
+    """
+    _, cuerpo = parte_front_matter(texto)
+    try:
+        meta = yaml.safe_load(parte_front_matter(texto)[0])
+    except yaml.YAMLError:
+        meta = None
+    med = carga(texto, plan)
+    excedido = limites.excede(med, tope) if tope else []
+    bajo_minimo = limites.bajo_minimo(med, tope) if tope else []
+    incidencias, verificadas, pendientes = [], [], []
+
+    if informe is not None:
+        if informe.errores:
+            incidencias.extend(informe.errores)
+        else:
+            verificadas.append(dict(nombre="Estructura y ficha",
+                                    detalle="YAML, secciones, criterios, trazabilidad, DUA y estructura comprobados."))
+
+    if isinstance(meta, dict) and meta.get("criterios_evaluacion"):
+        fallos = referencias_didacticas(meta, cuerpo, plan)
+        if fallos:
+            incidencias.extend(fallos)
+        else:
+            verificadas.append(dict(nombre="Criterios y actividades",
+                                    detalle=f"{len(meta.get('criterios_evaluacion') or [])} criterios declarados; "
+                                            f"{med['actividades']} anclas de actividad; referencias internas existentes "
+                                            "y cobertura del plan comprobada."))
+    else:
+        incidencias.append("No se pudo leer la ficha YAML para comprobar criterios y actividades.")
+
+    preguntas, soluciones = _listas_autoevaluacion(cuerpo)
+    if 8 <= len(preguntas) == len(soluciones) <= 12 and numeracion_autoevaluacion(cuerpo) is None:
+        verificadas.append(dict(nombre="Autoevaluación",
+                                detalle=f"{len(preguntas)} preguntas y {len(soluciones)} soluciones emparejadas."))
+    else:
+        incidencias.append("La autoevaluación no tiene entre 8 y 12 preguntas emparejadas con soluciones.")
+
+    sin_resolver = practica(cuerpo)
+    if re.search(r"^## Soluciones de la práctica[ \t]*$", cuerpo, re.M):
+        verificadas.append(dict(nombre="Soluciones de la práctica",
+                                detalle=f"{len(sin_resolver)} apartados con huecos o ejercicios; soluciones incluidas."))
+    elif sin_resolver:
+        pendientes.append(dict(nombre="Soluciones de la práctica",
+                               detalle="Los huecos y ejercicios de las actividades no llevan un apartado de soluciones."))
+
+    if control is not None:
+        if control.get("calculos"):
+            verificadas.append(dict(nombre="Cálculos",
+                                    detalle=f"{control['calculos']} igualdades comprobadas automáticamente."))
+        if control.get("omitidas"):
+            pendientes.append(dict(nombre="Fórmulas no verificables",
+                                   detalle=f"{control['omitidas']} fórmulas quedan para revisión humana o de los jueces."))
+        if control.get("errores"):
+            incidencias.extend(control["errores"])
+    else:
+        pendientes.append(dict(nombre="Cálculos", detalle="No se ejecutó el control local de igualdades."))
+
+    if tope:
+        rango = (f"{tope.get('palabras_min', 0)}-{tope['palabras']}" if tope.get("palabras_min")
+                 else f"máximo {tope['palabras']}")
+        detalle = (f"{med['palabras']} palabras (rango {rango}); "
+                   f"{med['actividades']} actividades (máximo {tope['actividades']}); "
+                   f"{med['actividades_plan'] if med['actividades_plan'] is not None else 'sin plan'} pasos de plan.")
+        verificadas.append(dict(nombre="Carga", detalle=detalle))
+
+    sumas = minutos_plan(plan)
+    if not plan and isinstance(meta, dict):
+        sumas = minutos_documento(cuerpo, meta.get("sesiones_estimadas"))
+    if sumas is None:
+        pendientes.append(dict(nombre="Tiempos por sesión",
+                               detalle="Faltan tiempos inequívocos en el plan o en las actividades del apunte."))
+    elif tope:
+        fuera = [f"sesión {s}: {m} min" for s, m in sumas.items() if int(m) > tope["minutos_sesion"]]
+        if fuera:
+            incidencias.append("Tiempo por sesión superado: " + ", ".join(fuera) + ".")
+        else:
+            verificadas.append(dict(nombre="Tiempos por sesión",
+                                    detalle=("Según las actividades del apunte, " if not plan else "")
+                                            + "; ".join(f"sesión {s}: {m} min" for s, m in sumas.items())
+                                            + f" (máximo {tope['minutos_sesion']} min)."))
+
+    if referencias is None:
+        verificadas.append(dict(nombre="Fuentes", detalle="Búsqueda sin limitar; se usó el currículo y las muestras locales disponibles."))
+    elif not referencias:
+        verificadas.append(dict(nombre="Fuentes", detalle="No hay páginas recomendadas para este tema; las referencias deben remitir al currículo o al listado oficial."))
+    else:
+        verificadas.append(dict(nombre="Fuentes", detalle=f"{len(referencias)} páginas recomendadas disponibles para el contraste."))
+
+    pendientes.extend([
+        dict(nombre="Evidencia curricular", detalle="Valoración de los jueces de Currículo."),
+        dict(nombre="Rigor y solucionario", detalle="Valoración del juez de Rigor; incluye la atribución y exactitud de fuentes."),
+        dict(nombre="Carga cognitiva y adecuación al grupo", detalle="Valoración del juez de Pedagogía; el conteo no decide la calidad."),
+        dict(nombre="Accesibilidad y DUA", detalle="Valoración del juez de Accesibilidad."),
+        dict(nombre="Evaluación", detalle="Valoración del juez de Evaluación."),
+    ])
+    if originalidad == "no_comprobada":
+        pendientes.append(dict(nombre="Originalidad",
+                               detalle="No comprobada: no había fuentes adecuadas para comparar."))
+    else:
+        pendientes.append(dict(nombre="Originalidad", detalle="Valoración del juez de Originalidad."))
+    pendientes.append(dict(nombre="Presentación visual",
+                           detalle="Requiere inspección de páginas (IA con visión o revisión docente)."))
+
+    return dict(limites=tope, carga={k: v for k, v in med.items() if k != "legibilidad"},
+                excedido=excedido, bajo_minimo=bajo_minimo,
+                incidencias=list(dict.fromkeys(incidencias)),
+                verificadas=verificadas, pendientes=pendientes)

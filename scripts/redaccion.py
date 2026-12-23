@@ -9,7 +9,11 @@ import tempfile
 
 import yaml
 
+import calidad
+import controles
 import curriculos
+import limites
+import recomendadas
 
 from validar import RAIZ, parte_front_matter, valida
 
@@ -145,23 +149,141 @@ def montar_autoevaluacion(cuerpo, pares):
     return cuerpo[:ampliar.start()].rstrip() + "\n\n" + "\n\n".join(bloques) + "\n\n" + cuerpo[ampliar.start():]
 
 
-def componer(respuesta, ficha, oficiales, fuente):
+def recolocar_identificadores(cuerpo):
+    """Quarto y los controles solo reconocen {#act-...} al final del encabezado."""
+    def mover(m):
+        antes, ancla, despues = m[2], m[3], m[4]
+        espacio = " " if antes and despues[0] not in ".,:;" else ""
+        return f"{m[1]}{antes}{espacio}{despues} {ancla}"
+    return re.sub(r"^(#{1,6}[ \t]+)([^{}\n]*?)[ \t]*(\{#act-[a-z0-9-]+\})[ \t]*([^{}\s][^{}\n]*?)[ \t]*$",
+                  mover, cuerpo, flags=re.M)
+
+
+def montar_practica(cuerpo, entradas, exigir=True):
+    """Soluciones de los huecos y ejercicios de cada actividad, comprobadas contra el cuerpo."""
+    unidades = controles.practica(cuerpo)
+    if entradas is None and (not exigir or not unidades):
+        return ""
+    if entradas is not None and not isinstance(entradas, list):
+        raise ValueError("Escribe soluciones_actividades como una lista.")
+
+    def texto(valor, lugar):
+        if not isinstance(valor, str) or not valor.strip():
+            raise ValueError(f"Falta en soluciones_actividades el texto de {lugar}. Escríbelo entre comillas o con |-.")
+        if MARCADO_NO_ADMITIDO.search(valor) or re.search(r"^\s*#{1,6}[ \t]", valor, re.M):
+            raise ValueError(f"Hay marcado o encabezados no admitidos en {lugar}, en soluciones_actividades.")
+        return valor.strip()
+
+    claves = {**{u["titulo"].casefold(): k for k, u in unidades.items()}, **{k.casefold(): k for k in unidades}}
+    resueltas = {}
+    for entrada in entradas or []:
+        if not isinstance(entrada, dict) or not set(entrada) <= {"actividad", "huecos", "ejercicios"}:
+            raise ValueError("Cada entrada de soluciones_actividades lleva solo actividad, huecos y ejercicios.")
+        nombre = re.sub(r"[ \t]*\{[^}]*\}$", "", str(entrada.get("actividad") or "")).strip().lstrip("#").strip()
+        clave = claves.get(nombre.casefold())
+        if clave is None:
+            raise ValueError(f"soluciones_actividades cita «{nombre}», que no es una actividad con huecos o ejercicios. "
+                             "Disponibles: " + ", ".join(unidades) + ".")
+        if clave in resueltas:
+            raise ValueError(f"Hay una entrada repetida para «{nombre}» en soluciones_actividades.")
+        unidad, partes = unidades[clave], ["### " + unidades[clave]["titulo"]]
+        if unidad["huecos"] or entrada.get("huecos"):
+            partes.append("**Huecos.** " + texto(entrada.get("huecos"), f"los huecos de «{nombre}»"))
+        ejercicios, niveles = entrada.get("ejercicios") or [], unidad["niveles"]
+        if not isinstance(ejercicios, list) or niveles and len(ejercicios) != len(niveles):
+            cantidad = len(ejercicios) if isinstance(ejercicios, list) else 0
+            raise ValueError(f"«{nombre}» tiene {len(niveles)} ejercicios y {cantidad} soluciones en "
+                             "soluciones_actividades. Escribe una por ejercicio, en el mismo orden.")
+        for i, solucion in enumerate(ejercicios):
+            lineas = texto(solucion, f"el ejercicio {i + 1} de «{nombre}»").splitlines()
+            lineas[0] = (niveles[i] + " " if niveles else "") + re.sub(r"^(?:[-*+][ \t]+)?●*[ \t]*", "", lineas[0])
+            partes.append("- " + "\n".join([lineas[0], *("  " + l if l else "" for l in lineas[1:])]))
+        resueltas[clave] = "\n\n".join(partes)
+    faltan = [u["titulo"] for k, u in unidades.items() if k not in resueltas]
+    if faltan:
+        raise ValueError("Añade en soluciones_actividades la solución de los huecos y ejercicios de: "
+                         + "; ".join(faltan) + ".")
+    return "\n\n".join(["## Soluciones de la práctica", *(resueltas[k] for k in unidades)])
+
+
+def insertar_pares_autoevaluacion(borrador, respuesta):
+    """Incorpora pares al borrador editable, sin cambiar el cuerpo redactado."""
+    pares = calidad.leer_json(respuesta)
+    fm, cuerpo = parte_front_matter(borrador)
+    meta = yaml.safe_load(fm)
+    if not isinstance(meta, dict):
+        raise ValueError("El borrador no tiene una ficha YAML utilizable.")
+    montar_autoevaluacion(cuerpo, pares)
+    meta["autoevaluacion"] = pares
+    cabecera = yaml.dump(meta, Dumper=Ficha, allow_unicode=True, sort_keys=False, width=100000)
+    return "---\n" + cabecera + "---\n" + cuerpo
+
+
+class ApoyosIncompletos(ValueError):
+    """El cuerpo es utilizable pero falta describir sus apoyos."""
+
+
+def insertar_apoyos(borrador, respuesta):
+    fm, cuerpo = parte_front_matter(borrador)
+    meta = yaml.safe_load(fm)
+    apoyos = calidad.leer_json(respuesta)
+    if not isinstance(apoyos, dict) or set(apoyos) != {"representacion", "accion_expresion", "implicacion"}:
+        raise ValueError("La respuesta debe contener solo los tres apoyos de la ficha.")
+    meta["dua"] = {k: cadena(v) for k, v in apoyos.items()}
+    meta.pop("DUA", None)
+    return "---\n" + yaml.dump(meta, Dumper=Ficha, allow_unicode=True, sort_keys=False, width=100000) + "---" + cuerpo
+
+
+def componer(respuesta, ficha, oficiales, fuente, *, exigir_practica=True):
     fm, cuerpo = parte_front_matter(respuesta.strip())
     datos = yaml.safe_load(fm)
     if not isinstance(datos, dict) or not cuerpo.strip():
         raise ValueError("Se esperaba una ficha YAML delimitada por --- y un cuerpo Markdown.")
-    if "autoevaluacion" in datos:
-        cuerpo = montar_autoevaluacion(cuerpo, datos["autoevaluacion"])
+    cuerpo = recolocar_identificadores(cuerpo)
+    # Solo se exigen con el formato de pares: un apunte ya montado lleva sus soluciones en el cuerpo.
+    # Los fallos de ambos campos se comunican juntos para corregirlos en un solo intento.
+    original, practica, fallos = cuerpo, "", []
+    try:
+        if "autoevaluacion" in datos:
+            cuerpo = montar_autoevaluacion(original, datos["autoevaluacion"])
+    except ValueError as exc:
+        fallos.append(str(exc))
+    try:
+        practica = montar_practica(original, datos.get("soluciones_actividades"),
+                                   exigir_practica and "autoevaluacion" in datos)
+        if practica and re.search(r"^##[ \t]+Soluciones de la práctica", original, re.M):
+            raise ValueError("Entrega las soluciones de la práctica solo en soluciones_actividades.")
+    except ValueError as exc:
+        fallos.append(str(exc))
+    if fallos:
+        raise ValueError("\n".join(fallos))
+    if practica:
+        cuerpo = re.sub(r"^(?=##[ \t]+Para ampliar\b)", lambda _: practica + "\n\n", cuerpo,
+                        count=1, flags=re.M | re.I)
     if MARCADO_NO_ADMITIDO.search(cuerpo):
         raise ValueError("El cuerpo contiene inclusiones, imágenes, código o marcado no admitido.")
     if not re.search(r"^## Ficha de la unidad", cuerpo, re.M) or not re.search(
             r"^## Para ampliar", cuerpo, re.M):
         raise ValueError("Incluye Ficha de la unidad y Para ampliar.")
-    if not isinstance(datos.get("objetivos"), list) or not isinstance(datos.get("dua"), dict):
-        raise ValueError("Revisa objetivos y DUA.")
+    if datos.get("objetivos") is None:
+        datos.pop("objetivos", None)
+    if not isinstance(datos.get("objetivos", []), list):
+        raise ValueError("Elimina el campo objetivos de la ficha y conserva cada objetivo en trazabilidad.")
+    dua = datos.get("dua", datos.get("DUA"))
+    # Algunos redactores devuelven un campo por elemento de una lista YAML.
+    if isinstance(dua, list) and all(isinstance(item, dict) for item in dua):
+        campos = {k: v for item in dua for k, v in item.items()}
+        if len(campos) == sum(map(len, dua)):
+            dua = campos
+    claves_dua = ("representacion", "accion_expresion", "implicacion")
+    if not isinstance(dua, dict) or any(
+        not isinstance(dua.get(k), str) or not dua[k].strip() for k in claves_dua
+    ):
+        raise ApoyosIncompletos("En la ficha, escribe dua como un mapa con tres campos de texto "
+                         "representacion, accion_expresion e implicacion. Describe los apoyos reales del tema.")
     meta = dict(ficha)
     bloque = next(k for k in ("sentido_matematico", "sentido_cientifico", "bloque_curricular") if k in ficha)
-    meta[bloque] = cadena(datos.get("bloque"))
+    meta[bloque] = cadena(datos.get("bloque", datos.get(bloque)))
     meta["saberes_basicos"] = cadena(datos.get("saberes_basicos"))
     meta["criterios_evaluacion"] = registros(datos, "criterios_evaluacion", ("codigo", "donde"))
     for criterio in meta["criterios_evaluacion"]:
@@ -169,12 +291,13 @@ def componer(respuesta, ficha, oficiales, fuente):
         if codigo not in oficiales:
             raise ValueError(f"Criterio inexistente para este curso: {codigo}")
         criterio["texto"] = oficiales[codigo]
-    meta["objetivos"] = [cadena(o) for o in datos["objetivos"]]
-    meta["trazabilidad"] = registros(datos, "trazabilidad", ("objetivo", "actividades", "criterio"))
-    if sorted(meta["objetivos"]) != sorted(t["objetivo"] for t in meta["trazabilidad"]):
+    trazas = registros(datos, "trazabilidad", ("objetivo", "actividades", "criterio"))
+    objetivos = [t["objetivo"] for t in trazas]
+    meta["objetivos"] = [cadena(o) for o in datos["objetivos"]] if "objetivos" in datos else objetivos
+    meta["trazabilidad"] = trazas
+    if sorted(meta["objetivos"]) != sorted(objetivos):
         raise ValueError("Se necesita una entrada de trazabilidad por objetivo.")
-    meta["dua"] = {k: cadena(datos["dua"].get(k))
-                   for k in ("representacion", "accion_expresion", "implicacion")}
+    meta["dua"] = {k: cadena(dua[k]) for k in claves_dua}
     meta["fuentes"] = [dict(id="decreto65-2022" if fuente.startswith("curriculo/") else "curriculo-oficial", documento=fuente,
                             uso="Selección de contenidos y criterios de evaluación del curso.")]
     cabecera = yaml.dump(meta, Dumper=Ficha, allow_unicode=True, sort_keys=False, width=100000)
@@ -195,6 +318,20 @@ def comprobar(texto, ruta):
         raise ValueError("\n".join(informe.errores))
 
 
+SIN_MATERIALES = (
+    "No se han aportado materiales audiovisuales ni fotográficos. No pidas observar imágenes, vídeos o sonidos; "
+    "trabaja con texto, tablas y casos conocidos, o declara la limitación.")
+
+
+def _texto_materiales(args):
+    materiales = (getattr(args, "materiales", "") or "").strip()
+    if materiales:
+        return (materiales + "\nUsa solo estos materiales para los detalles observables; cita su "
+                "procedencia y ofrece alternativas accesibles (subtítulos, transcripción, "
+                "audiodescripción) para la información visual o sonora.")
+    return SIN_MATERIALES
+
+
 def preparar_encargo(args, plantilla):
     if args.sesiones < 1:
         raise ValueError("Indica al menos una sesión.")
@@ -206,14 +343,21 @@ def preparar_encargo(args, plantilla):
     ficha["sesiones_estimadas"] = args.sesiones
     datos = {k: ficha[k] for k in ("title", "asignatura", "curso", "tema", "sesiones_estimadas")}
     datos["contexto"] = args.contexto
+    datos["materiales"] = getattr(args, "materiales", "")
     guia = leer("APUNTES.md").split("## Uso de fuentes")[0]
     guia = guia.replace("2-4 recursos fiables (con autoría y licencia)",
                         "dos propuestas originales de ampliación sin recursos externos")
-    encargo = (leer("prompts/redactor.md") + "\nAdapta exigencia, lenguaje y autonomía a la etapa, curso y materia de la ficha." + "\nENCARGO\n" + json.dumps(datos, ensure_ascii=False)
+    seleccionados = getattr(args, "criterios", []) or list(oficiales)
+    guia_seleccion = ("Códigos permitidos: " + ", ".join(seleccionados)
+                      + "\nTrabaja y evalúa solo estos criterios; el resto queda para otras unidades de la programación.")
+    encargo = (leer("prompts/redactor.md") + "\nAdapta exigencia, lenguaje y autonomía a la etapa, curso y materia de la ficha." + "\nENCARGO\n" + calidad.json_prompt(datos)
                + "\nGUÍA\n" + guia + "\nCURRÍCULO\n" + curriculo
-               + "\nCódigos permitidos: " + ", ".join(oficiales)
+               + "\n" + guia_seleccion
+               + "\nFUENTES\n" + recomendadas.REGLA_FUENTES
+               + "\nMATERIALES\n" + _texto_materiales(args)
+               + "\n\n" + limites.texto_presupuesto(limites.para(args.grupo), args.sesiones)
                + "\nLa guía describe el apunte publicado. Usa los pares YAML de autoevaluacion "
-                 "para entregar al programa las preguntas y soluciones.")
+                 "para entregar al programa las preguntas y soluciones, y soluciones_actividades para las de la práctica.")
     return encargo, ficha, oficiales, fuente
 
 
@@ -232,7 +376,7 @@ def redactar(args, ruta, plantilla):
             if not local:
                 revision = consultar(args, leer("prompts/revisor.md") + "\n" + texto)
                 try:
-                    resultado = json.loads(revision)
+                    resultado = calidad.leer_json(revision)
                 except json.JSONDecodeError as exc:
                     raise RuntimeError("El revisor no devolvió JSON válido.") from exc
                 errores = resultado.get("errores") if isinstance(resultado, dict) else None
