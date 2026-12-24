@@ -19,7 +19,7 @@ class Pipeline(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.repo = Path(tmp.name)
-        for carpeta in ("scripts", "colegios", "curriculo"):
+        for carpeta in ("scripts", "colegios", "curriculo", "config"):
             shutil.copytree(ROOT / carpeta, self.repo / carpeta)
         shutil.copy(ROOT / "_plantilla_apunte.qmd", self.repo)
         shutil.copytree(ROOT / TEMA.parent, self.repo / TEMA.parent)

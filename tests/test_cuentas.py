@@ -109,6 +109,35 @@ class Cuentas(unittest.TestCase):
             self.assertEqual(cuentas.consultar(args, "texto", [foto]), "sí")
             self.assertTrue(pedir.call_args.args[0].startswith(cuentas.LOCAL))
 
+    def test_errores_http(self):
+        import cuentas
+        from urllib.error import HTTPError
+
+        class Abridor:
+            def __init__(self, codigo):
+                self.codigo = codigo
+
+            def open(self, *args, **kwargs):
+                raise HTTPError("https://ejemplo.invalid/modelos", self.codigo, "error", {}, None)
+
+        with patch.object(cuentas, "build_opener", return_value=Abridor(401)), \
+                self.assertRaises(ValueError) as error:
+            cuentas.pedir("https://ejemplo.invalid/modelos", headers={"Authorization": "Bearer secreto"})
+        self.assertEqual(str(error.exception),
+                         "La clave no es válida o ha caducado. Vuelve a copiarla desde la web del proveedor.")
+        self.assertNotIn("cuota", str(error.exception).lower())
+        with patch.object(cuentas, "build_opener", return_value=Abridor(403)), \
+                self.assertRaises(ValueError) as error:
+            cuentas.pedir("https://ejemplo.invalid/modelos", headers={"Authorization": "Bearer secreto"})
+        self.assertEqual(str(error.exception),
+                         "La clave no es válida o ha caducado. Vuelve a copiarla desde la web del proveedor.")
+        with patch.object(cuentas, "build_opener", return_value=Abridor(429)), \
+                self.assertRaises(ValueError) as error:
+            cuentas.pedir("https://ejemplo.invalid/modelos", headers={"Authorization": "Bearer secreto"})
+        self.assertIn("429", str(error.exception))
+        self.assertIn("cuota", str(error.exception).lower())
+        self.assertNotIn("no es válida", str(error.exception))
+
     def test_clientes_del_docente(self):
         import cuentas
         import redaccion

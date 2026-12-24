@@ -18,7 +18,7 @@ class Redaccion(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.repo = Path(tmp.name)
-        for carpeta in ("scripts", "curriculo", "colegios", "prompts"):
+        for carpeta in ("scripts", "curriculo", "colegios", "prompts", "config"):
             shutil.copytree(ROOT / carpeta, self.repo / carpeta)
         for archivo in ("APUNTES.md", "_plantilla_apunte.qmd"):
             shutil.copy(ROOT / archivo, self.repo)
@@ -53,6 +53,10 @@ class Redaccion(unittest.TestCase):
                     "\n\nComprobación: 2+2=4" if i == 1 else ""))
             for i in range(1, 13)
         ]
+        datos["soluciones_actividades"] = [
+            dict(actividad=a, huecos="Palabra que falta", ejercicios=["Primera", "Segunda", f"Pauta {i} de la práctica"])
+            for i, a in enumerate(("1. De la potencia al consumo", "2. Comparar en el mismo periodo",
+                                   "3. ¿Qué cambio merece la pena?"), 1)]
         antes, resto = cuerpo.split("## Autoevaluación", 1)
         _, despues = resto.split("## Para ampliar", 1)
         nuevo_cuerpo = antes + "## Para ampliar" + despues
@@ -70,11 +74,13 @@ class Redaccion(unittest.TestCase):
         texto_pdf = subprocess.check_output(["pdftotext", pdf, "-"], text=True)
         self.assertIn("Segunda opción", texto_pdf)
         self.assertIn("Respuesta 12 razonada", texto_pdf)
+        self.assertIn("Pauta 3 de la práctica", texto_pdf)
         docx = next((self.repo / "salida").rglob("*.docx"))
         with ZipFile(docx) as archivo:
             documento = archivo.read("word/document.xml").decode()
         self.assertIn("Segunda opción", documento)
         self.assertIn("Respuesta 12 razonada", documento)
+        self.assertIn("Pauta 3 de la práctica", documento)
 
     def test_rechaza_pares_incompletos_duplicados_y_secciones_dobles(self):
         _, yaml_original, cuerpo = RESPUESTA.read_text().split("---", 2)

@@ -25,7 +25,7 @@ licencia: "CC BY-SA 4.0"
 
 6. Las tres funciones vitales son: **nutrición, relación y reproducción**.
 
-7. **No está viva.** La llama consume «combustible» (la cera o el gas) y produce luz y calor, lo que podría parecerse a la nutrición, pero no realiza una verdadera transformación de materia con estructuras propias; no responde a estímulos del entorno de forma coordinada (función de relación); y no produce nuevas llamas parecidas a sí misma (función de reproducción). Al no cumplir las tres funciones vitales, no se considera un ser vivo.
+7. **No está viva.** La llama consume «combustible» (la cera o el gas) y produce luz y calor, lo que podría parecerse a la nutrición, pero no realiza una verdadera transformación de materia con estructuras propias; no responde a estímulos del entorno de forma coordinada (función de relación); y, aunque puede propagarse y encender otra vela, eso no es reproducirse: no tiene células ni material genético que transmitir a unos descendientes (función de reproducción). Al no cumplir ninguna de las tres funciones vitales, no se considera un ser vivo.
 
 8. De menor a mayor complejidad: **átomo, célula, tejido, órgano, organismo**.
 

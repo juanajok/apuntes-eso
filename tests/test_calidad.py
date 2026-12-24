@@ -14,6 +14,30 @@ import calibrar
 
 
 class Calidad(unittest.TestCase):
+    def test_tiempo_sin_plan_exige_todas_las_actividades(self):
+        cuerpo = "## Uno {#act-01}\n\n**Sesión 1 · 25 min.**\n## Dos {#act-02}\n**Sesión 1 · 30 min.**"
+        self.assertEqual(controles.minutos_documento(cuerpo, 1), {"1": 55})
+        self.assertIsNone(controles.minutos_documento(cuerpo, 2))
+        self.assertIsNone(controles.minutos_documento(cuerpo.split("30 min")[0], 1))
+
+    def test_segunda_lectura_ciega_y_arbitraje(self):
+        args = SimpleNamespace(proveedor="chatgpt", repetir_cerca=True)
+        respuestas = [json.dumps(dict(puntos=n, evidencia="prueba", problemas=[]))
+                      for n in (90, 88, 89)]
+        with patch.object(jueces, "consultar", side_effect=respuestas) as mock:
+            j = jueces.cruzar(args, "Pedagogía", "ejemplo")
+        self.assertEqual(mock.call_args_list[0].args[1], mock.call_args_list[1].args[1])
+        self.assertEqual(len(j["lecturas"]), 3)
+        self.assertFalse(j["ok"])
+        self.assertEqual(j["estabilidad"]["rango"], 2)
+
+    def test_no_repite_nota_holgada(self):
+        args = SimpleNamespace(proveedor="chatgpt", repetir_cerca=True)
+        with patch.object(jueces, "consultar", return_value=json.dumps(
+                dict(puntos=100, evidencia="prueba", problemas=[]))) as mock:
+            jueces.cruzar(args, "Pedagogía", "ejemplo")
+        self.assertEqual(mock.call_count, 1)
+
     def test_comprobaciones(self):
         for buena, mala in [
             ("3*4=12", "3*4=15"),
@@ -122,6 +146,7 @@ class Calidad(unittest.TestCase):
             self.assertEqual(mock.call_args_list[0].args[1], mock.call_args_list[1].args[1])
             self.assertFalse(j["ok"])
             self.assertEqual(j["puntos"], 85)
+            self.assertEqual(mock.call_count, 2)
 
     def test_consumo(self):
         from tempfile import TemporaryDirectory
@@ -196,7 +221,8 @@ class Calidad(unittest.TestCase):
         datos = calidad.panel([t, t2])
         self.assertEqual(datos["total"]["candidatos"], 1)
         self.assertEqual(len(datos["grupos"]), 1)
-        self.assertEqual(datos["total"]["auditados"], 0)
+        # La primera versión auditada representa al trabajo; no se duplica.
+        self.assertEqual(datos["total"]["auditados"], 1)
 
     def test_pares_por_familia(self):
         casos = calibrar.muestra_equilibrada(calibrar.banco(),1)
@@ -230,6 +256,10 @@ class Calidad(unittest.TestCase):
             for motor in ("codex","local","gemini","deepseek"):
                 with self.assertRaises(ValueError):
                     aula.revision_guardada(t,dict(revisor=motor))
+            datos, _ = aula.revision_guardada(t, dict(revisor="deepseek", visual="chatgpt", sin_coste=False))
+            self.assertEqual((datos["revisor"], datos["visual"]), ("deepseek", "chatgpt"))
+            with self.assertRaises(ValueError):
+                aula.revision_guardada(t, dict(revisor="deepseek", visual="chatgpt", sin_coste=True))
             t["huella"]={"tema.qmd":"modificado"}
             with self.assertRaises(ValueError):
                 aula.revision_guardada(t,dict(revisor="chatgpt"))

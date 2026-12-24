@@ -33,7 +33,7 @@ def probar(browser, url, motor, tmp):
         page.get_by_text("Tengo una clave de acceso (API)").click()
         page.select_option("#servicioApi","deepseek")
         page.fill("#claveApi","secreto-prueba")
-        page.get_by_text("Comprobar y ver modelos").click()
+        page.get_by_text("Comprobar la clave").click()
         expect(page.locator("#modeloApi")).to_have_value("texto")
         page.get_by_text("Guardar en este equipo", exact=True).click()
         expect(page.locator("#cabecera")).to_have_text("Servicio guardado")
@@ -51,9 +51,14 @@ def probar(browser, url, motor, tmp):
     page.select_option("#etapa","primaria")
     page.select_option("#materia",label="Matemáticas")
     page.select_option("#grupo","matematicas/6primaria")
-    expect(page.locator("#sinTemas")).to_be_visible()
-    page.get_by_role("button", name="Crear un apunte nuevo").click()
-    expect(page.locator("#titulo")).to_be_focused()
+    expect(page.locator('input[name=modo][value=nuevo]')).to_be_checked()
+    expect(page.locator("#deIA")).to_be_visible()
+    expect(page.locator("#explicaModo")).to_contain_text("No hay apuntes preparados")
+    expect(page.locator("#sinTemas")).to_be_hidden()
+    page.fill("#buscarTema","fracciones")
+    expect(page.locator("#ayudaTema")).to_contain_text("propuestas encontradas")
+    assert page.locator("#temario option").count()>1
+    page.fill("#buscarTema","")
     page.select_option("#temario",index=1)
     assert page.input_value("#titulo")==page.input_value("#temario")!=""
     assert page.evaluate('encargo().tema')==""
@@ -129,7 +134,12 @@ def probar(browser, url, motor, tmp):
     page.fill("#respuesta", "incompleto")
     page.click("#contenido button:last-of-type")
     expect(page.locator("#contenido .warn")).to_be_visible()
+    # Cerrar con una respuesta pegada pide confirmación una sola vez.
+    preguntas = []
+    page.once("dialog", lambda d: (preguntas.append(d.message), d.accept()))
     page.click("#cerrar")
+    expect(page.locator("#modal")).to_be_hidden()
+    assert len(preguntas) == 1 and "respuesta" in preguntas[0], preguntas
     page.locator(".modos label").first.click()
     page.select_option("#revisor", "local")
     page.locator("#materia").select_option(label="Física y Química")
@@ -143,6 +153,7 @@ def probar(browser, url, motor, tmp):
     expect(page.locator("#estado")).to_have_text("Borrador disponible", timeout=90000)
     expect(page.locator("#aprobar")).to_be_hidden()
     page.screenshot(path=f"capturas/aula/{motor}/revision.png", full_page=True)
+    page.locator("#enlaces details summary").click()
     for archivo in ("tema.docx","tema.pdf","tema.qmd","informe.json"):
         with page.expect_download() as descarga:
             page.locator(f'a[href$="{archivo}"]').click()
@@ -155,6 +166,8 @@ def probar(browser, url, motor, tmp):
             assert all(p.stat().st_size > 100 for p in vistas)
             print("Páginas de Word y PDF:", len(vistas), flush=True)
     page.locator("#editar").click()
+    assert "Ficha de la unidad" in page.locator("#textoSeccion").input_value()
+    page.get_by_text("Ver y editar el texto completo").click()
     assert "Ficha de la unidad" in page.locator("#editor").input_value()
     page.locator("#editor").fill(page.locator("#editor").input_value() + "\n\nRepaso para el viernes.")
     page.get_by_role("button", name="Guardar y volver a revisar").click()
@@ -167,8 +180,21 @@ def probar(browser, url, motor, tmp):
     assert "Repaso para el viernes" not in (tmp / "tema.qmd").read_text()
     page.locator("#historial").click()
     expect(page.locator(".item")).to_have_count(2)
+    page.fill("#buscar","celula")
+    expect(page.locator(".item")).to_have_count(2)
+    page.select_option("#filtroEstado","aprobado")
+    expect(page.locator(".item")).to_have_count(0)
+    page.get_by_text("Sin resultados. Quitar filtros").click()
+    expect(page.locator("#buscar")).to_be_focused()
     page.locator(".item").first.click()
     expect(page.locator("#estado")).to_have_text("Borrador disponible")
+    page.go_back()
+    expect(page.locator("#lista")).to_be_visible()
+    page.go_forward()
+    expect(page.locator("#enlaces a").first).to_be_visible()
+    page.reload()
+    expect(page.locator("#enlaces a").first).to_be_visible()
+    assert len(aula.TAREAS)==2
     probar_revision(page)
     assert not errores, errores
     print(motor, "OK", flush=True)
@@ -182,8 +208,10 @@ def probar_revision(page):
     def simular(prompt, fotos):
         llamadas.append((prompt, bool(fotos)))
         if prompt.startswith("ARCHITECT"):
-            datos = json.loads(prompt.split("\n", 1)[1])
+            datos = json.loads(prompt.split("DATOS\n", 1)[1])
             return plan_prueba(datos, datos["sesiones"])
+        if prompt.startswith("CONTROL PREVIO"):
+            return '{"hallazgos":[]}'
         return dictamen if "EVALUADOR INDEPENDIENTE" in prompt else respuesta
     with patch.object(aula.cuentas, "chatgpt", side_effect=simular), \
             patch.object(jueces, "muestras", return_value=(1, ["Ejemplo — Datos de prueba"])):
@@ -210,6 +238,9 @@ def probar_revision(page):
         llamadas.clear()
         page.click("#revisarGuardado")
         page.select_option("#cuentaRevision","chatgpt")
+        page.select_option("#cuentaVisual","claude")
+        expect(page.locator("#cuentaVisual")).to_have_value("claude")
+        page.select_option("#cuentaVisual","chatgpt")
         page.get_by_role("button", name="Iniciar los siete controles").click()
         expect(page.locator("#modal")).not_to_be_visible()
         expect(page.locator("#enlaces a[href$='tema.pdf']:not([href*='"+inicial["id"]+"'])")).to_be_visible(timeout=120000)
@@ -219,9 +250,10 @@ def probar_revision(page):
         assert (aula.directorio(final)/"tema.qmd").read_bytes()==anterior
         assert len(final["jueces"])==7 and llamadas and all("EVALUADOR INDEPENDIENTE" in p for p,_ in llamadas)
         page.get_by_role("button",name="← Mis apuntes").click()
-        page.locator("#lista .item").nth(1).click()
+        page.locator("#lista .item").first.click()
         expect(page.locator("#aprobar")).to_be_visible()
         page.locator("#aprobar").click()
+        page.check("#heComprobado")
         page.get_by_role("button", name="Confirmar aprobación").click()
         expect(page.locator("#estado")).to_have_text("Aprobado por el docente")
         expect(page.locator("#aprobar")).to_be_hidden()
@@ -261,9 +293,15 @@ if __name__ == "__main__":
                         sin = b.new_page()
                         sin.goto(url)
                         sin.get_by_text("Continuar sin IA").click()
+                        sin.set_viewport_size(dict(width=320, height=750))
+                        sin.select_option("#etapa", "bach")
+                        sin.select_option("#materia", label="Historia de España")
                         sin.locator(".modos label").nth(1).click()
-                        sin.get_by_role("button", name="Configurar mi cuenta").click()
-                        expect(sin.locator("#contenido")).to_contain_text("Continuar con ChatGPT")
+                        sin.fill("#buscarTema", "hispania")
+                        sin.select_option("#temario", label="La Hispania romana")
+                        assert sin.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                        sin.locator("#empezarMovil").click()
+                        expect(sin.locator("#contenido")).to_contain_text("Conectar ChatGPT")
                         sin.close()
                     probar(b, url, motor, Path(d))
                 finally:

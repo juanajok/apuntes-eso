@@ -67,6 +67,8 @@ def pedir(url, datos=None, headers=None, *, formulario=False, espera=180, lector
         with cliente.open(Request(url, cuerpo, cab), timeout=espera) as res:
             return lector(res)
     except HTTPError as exc:
+        if exc.code in (401, 403):
+            raise ValueError("La clave no es válida o ha caducado. Vuelve a copiarla desde la web del proveedor.") from None
         raise ValueError(f"El servicio rechazó la petición ({exc.code}). Revisa la cuenta, el modelo y la cuota.") from None
     except (OSError, json.JSONDecodeError):
         raise ValueError("No se pudo leer la respuesta. Comprueba la conexión y el servicio seleccionado.") from None

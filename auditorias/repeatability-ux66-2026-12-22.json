@@ -1,0 +1,639 @@
+{
+  "documento": "salida/aula/1e5290a20fde2485eada9ac82ec4a485/tema.qmd",
+  "repetencias": [
+    {
+      "Currículo": {
+        "nombre": "Currículo",
+        "puntos": 100,
+        "minimo": 95,
+        "ok": true,
+        "evidencia": "Contraste con el listado curricular facilitado (Decreto 64/2022): Cultura Audiovisual de 1.º de Bachillerato coincide con el bloque A —Expresionismo y Neorrealismo, Caligari, Roma ciudad abierta y Ladrón de bicicletas—, con apoyo formal del bloque B y de derechos del bloque D. Hay evidencia verificable de todo criterio parcial declarado: 1.1 en actividades 2 (matriz A-C), 3 (línea temporal D-F) y 7.1 (cambio A-B); 1.2 en actividades 2 (forma, género, estilo y matices), 3 (F frente a D/E), 5 (análisis) y 7.2 (rasgo formal y sentido); 1.3 en actividad 5 (criterio estético, tesis, evidencia y objeción), 6 y 7.3; 2.2 en actividades 1 y 3 (fiabilidad y cautela), 4 (auditoría, pose, retoque, propaganda y límites de licencia, cita y permiso), 5 y 7.4. La restricción a fuentes escritas, la indicación de trabajo parcial y la ausencia de producción audiovisual son coherentes con los criterios seleccionados y con el tema solicitado; no se halla exigencia curricular ajena ni contenido obligatorio declarado sin respaldo en las actividades.",
+        "problemas": [],
+        "lecturas": [
+          {
+            "nombre": "Currículo",
+            "puntos": 100,
+            "minimo": 95,
+            "ok": true,
+            "evidencia": "Contraste con el listado curricular facilitado (Decreto 64/2022): Cultura Audiovisual de 1.º de Bachillerato coincide con el bloque A —Expresionismo y Neorrealismo, Caligari, Roma ciudad abierta y Ladrón de bicicletas—, con apoyo formal del bloque B y de derechos del bloque D. Hay evidencia verificable de todo criterio parcial declarado: 1.1 en actividades 2 (matriz A-C), 3 (línea temporal D-F) y 7.1 (cambio A-B); 1.2 en actividades 2 (forma, género, estilo y matices), 3 (F frente a D/E), 5 (análisis) y 7.2 (rasgo formal y sentido); 1.3 en actividad 5 (criterio estético, tesis, evidencia y objeción), 6 y 7.3; 2.2 en actividades 1 y 3 (fiabilidad y cautela), 4 (auditoría, pose, retoque, propaganda y límites de licencia, cita y permiso), 5 y 7.4. La restricción a fuentes escritas, la indicación de trabajo parcial y la ausencia de producción audiovisual son coherentes con los criterios seleccionados y con el tema solicitado; no se halla exigencia curricular ajena ni contenido obligatorio declarado sin respaldo en las actividades.",
+            "problemas": [],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 66.2,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Currículo",
+            "caracteres": 54664,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 14996,
+            "salida": 9421,
+            "segundos": 66.1928,
+            "euros": null
+          }
+        ]
+      },
+      "Rigor": {
+        "nombre": "Rigor",
+        "puntos": 100,
+        "minimo": 98,
+        "ok": true,
+        "evidencia": "Contraste de Actividades 1-7, resumen, autoevaluación y soluciones con los fragmentos A-F y el currículo: coinciden fechas (1907/1911/1913/1936), atribuciones, formatos, matices del Neorrealismo, cautelas sobre D/E y límites de derechos; las sumas horarias de las tres sesiones (55+55+55) y sus subpartes cuadran. Los enunciados falsos de los ejercicios y errores frecuentes son ejemplos didácticos deliberados, no afirmaciones del material.",
+        "problemas": [],
+        "lecturas": [
+          {
+            "nombre": "Rigor",
+            "puntos": 100,
+            "minimo": 98,
+            "ok": true,
+            "evidencia": "Contraste de Actividades 1-7, resumen, autoevaluación y soluciones con los fragmentos A-F y el currículo: coinciden fechas (1907/1911/1913/1936), atribuciones, formatos, matices del Neorrealismo, cautelas sobre D/E y límites de derechos; las sumas horarias de las tres sesiones (55+55+55) y sus subpartes cuadran. Los enunciados falsos de los ejercicios y errores frecuentes son ejemplos didácticos deliberados, no afirmaciones del material.",
+            "problemas": [],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 201.0,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Rigor",
+            "caracteres": 54503,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 14951,
+            "salida": 29593,
+            "segundos": 200.982,
+            "euros": null
+          }
+        ]
+      },
+      "Pedagogía": {
+        "nombre": "Pedagogía",
+        "puntos": 94,
+        "minimo": 90,
+        "ok": true,
+        "evidencia": "La secuencia comprueba conocimientos previos con cinco preguntas y clave, gradúa ●/●●/●●●, concentra la evaluación en el núcleo y deja la ampliación fuera del aula; programa recuperación tras las actividades 2, 4 y 6 y transfiere la guía de la actividad 6 a la tarea individual de la 7. Los defectos comprobables están en la evidencia solicitada por la ficha de la actividad 5 y en el reparto temporal de la actividad 3.",
+        "problemas": [
+          {
+            "gravedad": "media",
+            "apartado": "Actividad 5 (#act-05), tabla «Ficha individual»",
+            "evidencia": "La tabla evaluable tiene seis filas —película, fotografía, qué comparo, tesis, objeción y decisión ética— y ninguna pide formular el criterio estético propio, aunque el ejemplo resuelto, el ejemplo con huecos y la trazabilidad del criterio 1.3 sí lo exigen. «Qué comparo y por qué me importa» no equivale necesariamente a ese criterio.",
+            "correccion": "Insertar antes de «Mi tesis» una fila obligatoria: «Mi criterio estético propio: atiendo a ___ porque ___» y exigir que la tesis se justifique desde ella.",
+            "operacion": "insertar",
+            "objetivo": "hacer que el núcleo de la actividad 5 produzca la evidencia explícita que el criterio 1.3 y su trazabilidad atribuyen a esa actividad.",
+            "preservar": [
+              "criterio 1.3",
+              "ejemplo resuelto y ejemplo con huecos de la actividad 5",
+              "demás filas de la ficha",
+              "revisión entre pares",
+              "resto_autoevaluacion"
+            ]
+          },
+          {
+            "gravedad": "baja",
+            "apartado": "Actividad 3 (#act-03), encabezado de sesión y glosario",
+            "evidencia": "Los 15 minutos se reparten en «tres minutos a las fechas, ocho a la comparación y cuatro a contrastar», suma exacta de 15, pero el mismo bloque incluye un glosario con FSA, LoC, fotografía documental, retrato, pictorialismo, modernismo, retoque y dominio público, además de ejemplo resuelto, error frecuente y ejemplo con huecos; solo consta preparación previa a la sesión 1, no a la sesión 2.",
+            "correccion": "Insertar tres minutos de preparación previa a la sesión 2 para leer el glosario y el ejemplo resuelto, o trasladar esos apoyos al dossier de consulta; dejar los 15 minutos de aula para las tareas cronometradas.",
+            "operacion": "insertar",
+            "objetivo": "evitar que la lectura de apoyos desplace la comparación o el contraste entre pares, sin retirar el modelado inicial.",
+            "preservar": [
+              "criterios 1.1, 1.2 y 2.2",
+              "actividad 3 y actividad 4",
+              "ejercicios ● y ●● de la actividad 3",
+              "resto_autoevaluacion"
+            ]
+          }
+        ],
+        "lecturas": [
+          {
+            "nombre": "Pedagogía",
+            "puntos": 94,
+            "minimo": 90,
+            "ok": true,
+            "evidencia": "La secuencia comprueba conocimientos previos con cinco preguntas y clave, gradúa ●/●●/●●●, concentra la evaluación en el núcleo y deja la ampliación fuera del aula; programa recuperación tras las actividades 2, 4 y 6 y transfiere la guía de la actividad 6 a la tarea individual de la 7. Los defectos comprobables están en la evidencia solicitada por la ficha de la actividad 5 y en el reparto temporal de la actividad 3.",
+            "problemas": [
+              {
+                "gravedad": "media",
+                "apartado": "Actividad 5 (#act-05), tabla «Ficha individual»",
+                "evidencia": "La tabla evaluable tiene seis filas —película, fotografía, qué comparo, tesis, objeción y decisión ética— y ninguna pide formular el criterio estético propio, aunque el ejemplo resuelto, el ejemplo con huecos y la trazabilidad del criterio 1.3 sí lo exigen. «Qué comparo y por qué me importa» no equivale necesariamente a ese criterio.",
+                "correccion": "Insertar antes de «Mi tesis» una fila obligatoria: «Mi criterio estético propio: atiendo a ___ porque ___» y exigir que la tesis se justifique desde ella.",
+                "operacion": "insertar",
+                "objetivo": "hacer que el núcleo de la actividad 5 produzca la evidencia explícita que el criterio 1.3 y su trazabilidad atribuyen a esa actividad.",
+                "preservar": [
+                  "criterio 1.3",
+                  "ejemplo resuelto y ejemplo con huecos de la actividad 5",
+                  "demás filas de la ficha",
+                  "revisión entre pares",
+                  "resto_autoevaluacion"
+                ]
+              },
+              {
+                "gravedad": "baja",
+                "apartado": "Actividad 3 (#act-03), encabezado de sesión y glosario",
+                "evidencia": "Los 15 minutos se reparten en «tres minutos a las fechas, ocho a la comparación y cuatro a contrastar», suma exacta de 15, pero el mismo bloque incluye un glosario con FSA, LoC, fotografía documental, retrato, pictorialismo, modernismo, retoque y dominio público, además de ejemplo resuelto, error frecuente y ejemplo con huecos; solo consta preparación previa a la sesión 1, no a la sesión 2.",
+                "correccion": "Insertar tres minutos de preparación previa a la sesión 2 para leer el glosario y el ejemplo resuelto, o trasladar esos apoyos al dossier de consulta; dejar los 15 minutos de aula para las tareas cronometradas.",
+                "operacion": "insertar",
+                "objetivo": "evitar que la lectura de apoyos desplace la comparación o el contraste entre pares, sin retirar el modelado inicial.",
+                "preservar": [
+                  "criterios 1.1, 1.2 y 2.2",
+                  "actividad 3 y actividad 4",
+                  "ejercicios ● y ●● de la actividad 3",
+                  "resto_autoevaluacion"
+                ]
+              }
+            ],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 128.0,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Pedagogía",
+            "caracteres": 42408,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 11739,
+            "salida": 17229,
+            "segundos": 128.0412,
+            "euros": null
+          }
+        ]
+      },
+      "Accesibilidad": {
+        "nombre": "Accesibilidad",
+        "puntos": 94,
+        "minimo": 85,
+        "ok": true,
+        "evidencia": "Ficha DUA, gestión del tiempo y actividades 1-7: se comprueban apoyos efectivos —ejemplos resueltos y con huecos, plantillas de tabla, glosario integrado, línea temporal textual, ejercicios graduados, revisión entre pares, autorrevisión y lectura sin imágenes ni sonido—; persisten dos barreras locales: no se define «presentación informativa» en una tarea nuclear y los niveles de práctica dependen del conteo visual de círculos.",
+        "problemas": [
+          {
+            "gravedad": "media",
+            "apartado": "Actividad 4 (#act-04), glosario y ejercicio ●",
+            "evidencia": "El texto pide «Distingue producción, presentación informativa y derechos» y el ejercicio ● exige «Separa en B una decisión de producción y una de presentación informativa», pero no define presentación informativa; en el ejemplo resuelto, la fila de B agrupa «profesionales; calles y decorados; melodrama, símbolos y omisión de fascistas italianos» sin etiquetar qué corresponde a presentación informativa.",
+            "correccion": "Insertar en el glosario de la actividad 4 una definición operativa —por ejemplo, «presentación informativa: selección, omisión, jerarquía y encuadre con que se comunican los datos, distinta del modo de producción»— y señalar en la fila B que la omisión de fascistas italianos es presentación informativa, mientras la electricidad robada y los restos de 35 mm son decisiones de producción.",
+            "operacion": "insertar",
+            "objetivo": "Permitir que el ejercicio nuclear ● se resuelva identificando con claridad ambas categorías.",
+            "preservar": [
+              "criterios",
+              "actividades",
+              "resto_autoevaluación"
+            ]
+          },
+          {
+            "gravedad": "baja",
+            "apartado": "Gestión del tiempo y ejercicios ●, ●● y ●●● de actividades 1-7",
+            "evidencia": "La nivelación se explica como «● y ●● constituyen el núcleo evaluable en clase; ●●● es ampliación opcional», pero en las listas la categoría se identifica únicamente por el número de círculos, sin etiqueta textual contigua.",
+            "correccion": "Añadir junto a cada marca una etiqueta textual equivalente («nivel 1», «nivel 2», «ampliación») o mantener una leyenda textual en cada actividad.",
+            "operacion": "insertar",
+            "objetivo": "Reconocer el carácter nuclear o de ampliación sin depender del conteo visual de un glifo.",
+            "preservar": [
+              "criterios",
+              "actividades",
+              "resto_autoevaluación"
+            ]
+          }
+        ],
+        "lecturas": [
+          {
+            "nombre": "Accesibilidad",
+            "puntos": 94,
+            "minimo": 85,
+            "ok": true,
+            "evidencia": "Ficha DUA, gestión del tiempo y actividades 1-7: se comprueban apoyos efectivos —ejemplos resueltos y con huecos, plantillas de tabla, glosario integrado, línea temporal textual, ejercicios graduados, revisión entre pares, autorrevisión y lectura sin imágenes ni sonido—; persisten dos barreras locales: no se define «presentación informativa» en una tarea nuclear y los niveles de práctica dependen del conteo visual de círculos.",
+            "problemas": [
+              {
+                "gravedad": "media",
+                "apartado": "Actividad 4 (#act-04), glosario y ejercicio ●",
+                "evidencia": "El texto pide «Distingue producción, presentación informativa y derechos» y el ejercicio ● exige «Separa en B una decisión de producción y una de presentación informativa», pero no define presentación informativa; en el ejemplo resuelto, la fila de B agrupa «profesionales; calles y decorados; melodrama, símbolos y omisión de fascistas italianos» sin etiquetar qué corresponde a presentación informativa.",
+                "correccion": "Insertar en el glosario de la actividad 4 una definición operativa —por ejemplo, «presentación informativa: selección, omisión, jerarquía y encuadre con que se comunican los datos, distinta del modo de producción»— y señalar en la fila B que la omisión de fascistas italianos es presentación informativa, mientras la electricidad robada y los restos de 35 mm son decisiones de producción.",
+                "operacion": "insertar",
+                "objetivo": "Permitir que el ejercicio nuclear ● se resuelva identificando con claridad ambas categorías.",
+                "preservar": [
+                  "criterios",
+                  "actividades",
+                  "resto_autoevaluación"
+                ]
+              },
+              {
+                "gravedad": "baja",
+                "apartado": "Gestión del tiempo y ejercicios ●, ●● y ●●● de actividades 1-7",
+                "evidencia": "La nivelación se explica como «● y ●● constituyen el núcleo evaluable en clase; ●●● es ampliación opcional», pero en las listas la categoría se identifica únicamente por el número de círculos, sin etiqueta textual contigua.",
+                "correccion": "Añadir junto a cada marca una etiqueta textual equivalente («nivel 1», «nivel 2», «ampliación») o mantener una leyenda textual en cada actividad.",
+                "operacion": "insertar",
+                "objetivo": "Reconocer el carácter nuclear o de ampliación sin depender del conteo visual de un glifo.",
+                "preservar": [
+                  "criterios",
+                  "actividades",
+                  "resto_autoevaluación"
+                ]
+              }
+            ],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 107.6,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Accesibilidad",
+            "caracteres": 42600,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 11784,
+            "salida": 14501,
+            "segundos": 107.6421,
+            "euros": null
+          }
+        ]
+      },
+      "Evaluación": {
+        "nombre": "Evaluación",
+        "puntos": 99,
+        "minimo": 95,
+        "ok": true,
+        "evidencia": "Contrastados los pasajes A-F con las actividades 1-7, el resumen y las soluciones, las atribuciones centrales son conformes: Caligari y Kracauer en A; profesionales, decorados y omisión política en B; Bartolini, calles y no profesionales en C; FSA, marzo de 1936, cautela sobre la recolección y lectura propagandística general en D; encuadre, pose, retoque e icono en E; 1907/1911/1913 y coexistencia de lecturas formal y social en F. También son prudentes las cautelas sobre recepción, dominio público, cita, licencia y permiso. Los enunciados deliberadamente incorrectos se identifican como tales. Solo se comprueba una discordancia formal en el criterio 2.2.",
+        "problemas": [
+          {
+            "gravedad": "baja",
+            "apartado": "Criterios de evaluación, 2.2",
+            "evidencia": "La frase «con el que se usas las herramientas de creación fotográfica y audiovisual» contiene una discordancia gramatical: «el que» remite a «rigor» y la forma correcta es «se usan».",
+            "correccion": "Sustituir «se usas» por «se usan».",
+            "operacion": "sustituir",
+            "objetivo": "Corregir la concordancia sin alterar el contenido ni la trazabilidad del criterio 2.2.",
+            "preservar": [
+              "sentido del criterio 2.2",
+              "resto de criterios de evaluación",
+              "actividades",
+              "resto de la autoevaluación"
+            ]
+          }
+        ],
+        "lecturas": [
+          {
+            "nombre": "Evaluación",
+            "puntos": 99,
+            "minimo": 95,
+            "ok": true,
+            "evidencia": "Contrastados los pasajes A-F con las actividades 1-7, el resumen y las soluciones, las atribuciones centrales son conformes: Caligari y Kracauer en A; profesionales, decorados y omisión política en B; Bartolini, calles y no profesionales en C; FSA, marzo de 1936, cautela sobre la recolección y lectura propagandística general en D; encuadre, pose, retoque e icono en E; 1907/1911/1913 y coexistencia de lecturas formal y social en F. También son prudentes las cautelas sobre recepción, dominio público, cita, licencia y permiso. Los enunciados deliberadamente incorrectos se identifican como tales. Solo se comprueba una discordancia formal en el criterio 2.2.",
+            "problemas": [
+              {
+                "gravedad": "baja",
+                "apartado": "Criterios de evaluación, 2.2",
+                "evidencia": "La frase «con el que se usas las herramientas de creación fotográfica y audiovisual» contiene una discordancia gramatical: «el que» remite a «rigor» y la forma correcta es «se usan».",
+                "correccion": "Sustituir «se usas» por «se usan».",
+                "operacion": "sustituir",
+                "objetivo": "Corregir la concordancia sin alterar el contenido ni la trazabilidad del criterio 2.2.",
+                "preservar": [
+                  "sentido del criterio 2.2",
+                  "resto de criterios de evaluación",
+                  "actividades",
+                  "resto de la autoevaluación"
+                ]
+              }
+            ],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 236.3,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Evaluación",
+            "caracteres": 41891,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 11604,
+            "salida": 33127,
+            "segundos": 236.309,
+            "euros": null
+          }
+        ]
+      }
+    },
+    {
+      "Currículo": {
+        "nombre": "Currículo",
+        "puntos": 100,
+        "minimo": 95,
+        "ok": true,
+        "evidencia": "Ficha de unidad y trazas verificables: Cultura Audiovisual de 1.º de Bachillerato, Bloque A del Decreto 64/2022 con apoyo de B y D; incluye Caligari, Roma, ciudad abierta, Ladrón de bicicletas y fotografías documentales. Los criterios 1.1, 1.2, 1.3 y 2.2 se trabajan de forma comprobable: 1.1 en actividades 1-3, 6 y 7.1; 1.2 en 2-7 y 7.2; 1.3 en 5, 6 y 7.3; 2.2 en 1, 3-7 y 7.4. La condición de trabajo parcial está declarada y los 165 minutos se distribuyen en tres sesiones de 55.",
+        "problemas": [],
+        "lecturas": [
+          {
+            "nombre": "Currículo",
+            "puntos": 100,
+            "minimo": 95,
+            "ok": true,
+            "evidencia": "Ficha de unidad y trazas verificables: Cultura Audiovisual de 1.º de Bachillerato, Bloque A del Decreto 64/2022 con apoyo de B y D; incluye Caligari, Roma, ciudad abierta, Ladrón de bicicletas y fotografías documentales. Los criterios 1.1, 1.2, 1.3 y 2.2 se trabajan de forma comprobable: 1.1 en actividades 1-3, 6 y 7.1; 1.2 en 2-7 y 7.2; 1.3 en 5, 6 y 7.3; 2.2 en 1, 3-7 y 7.4. La condición de trabajo parcial está declarada y los 165 minutos se distribuyen en tres sesiones de 55.",
+            "problemas": [],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 66.9,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Currículo",
+            "caracteres": 54664,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 14996,
+            "salida": 9781,
+            "segundos": 66.9272,
+            "euros": null
+          }
+        ]
+      },
+      "Rigor": {
+        "nombre": "Rigor",
+        "puntos": 100,
+        "minimo": 98,
+        "ok": true,
+        "evidencia": "Contrasté las afirmaciones factuales de las actividades y del solucionario con A-F: fechas y rasgos de Caligari (A); matices de producción y omisión política de Roma, ciudad abierta (B); adaptación, calles y actores no profesionales de Ladrón de bicicletas (C); leyenda, cautelas, retoque y condición de dominio público de D/E; y datos de 1907, 1911, 1913 y lecturas social/abstracta de The Steerage (F). Las respuestas de las preguntas 1-7 se sostienen y las preguntas abiertas no exigen datos ausentes. Los enunciados marcados como «Error frecuente» son hipótesis incorrectas presentadas como tales, no afirmaciones del material. No hallé errores comprobables de definición, dato, atribución o generalización.",
+        "problemas": [],
+        "lecturas": [
+          {
+            "nombre": "Rigor",
+            "puntos": 100,
+            "minimo": 98,
+            "ok": true,
+            "evidencia": "Contrasté las afirmaciones factuales de las actividades y del solucionario con A-F: fechas y rasgos de Caligari (A); matices de producción y omisión política de Roma, ciudad abierta (B); adaptación, calles y actores no profesionales de Ladrón de bicicletas (C); leyenda, cautelas, retoque y condición de dominio público de D/E; y datos de 1907, 1911, 1913 y lecturas social/abstracta de The Steerage (F). Las respuestas de las preguntas 1-7 se sostienen y las preguntas abiertas no exigen datos ausentes. Los enunciados marcados como «Error frecuente» son hipótesis incorrectas presentadas como tales, no afirmaciones del material. No hallé errores comprobables de definición, dato, atribución o generalización.",
+            "problemas": [],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 239.0,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Rigor",
+            "caracteres": 54503,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 14951,
+            "salida": 35832,
+            "segundos": 238.9809,
+            "euros": null
+          }
+        ]
+      },
+      "Pedagogía": {
+        "nombre": "Pedagogía",
+        "puntos": 90,
+        "minimo": 90,
+        "ok": true,
+        "evidencia": "La unidad ofrece activación inicial, ejemplos resueltos y semirresueltos, práctica guiada, revisión entre pares, recuperación intercalada y transferencia a una guía de mediateca; los tiempos de las tres sesiones suman 55 minutos. Sin embargo, la Actividad 3 consume sus 15 minutos declarados sin reservar tiempo para los apoyos y fuentes nuevas, y el núcleo evaluable de la Actividad 6 no exige producir el protocolo que después se afirma utilizar en la Actividad 7.",
+        "problemas": [
+          {
+            "gravedad": "media",
+            "apartado": "Actividad 3",
+            "evidencia": "«Sesión 2 · 15 min» y «Dedica tres minutos a las fechas, ocho a la comparación y cuatro a contrastar una inferencia con tu pareja»: 3+8+4 ya agota los 15 minutos. Antes figuran un glosario con seis términos, un ejemplo resuelto, un error frecuente y un ejemplo a medias, y D, E y F se manejan por primera vez; no queda tiempo asignado a esos apoyos ni a leer las fuentes nuevas.",
+            "correccion": "Añadir una preparación autónoma previa de unos 4 minutos para leer el glosario y el ejemplo resuelto, y redistribuir los 15 minutos de aula entre fechas, lectura provechosa de D/E/F, tabla comparativa e intercambio con la pareja.",
+            "operacion": "insertar",
+            "objetivo": "Hacer compatible el encargo con el tiempo disponible y con la progresión de apoyos, sin eliminar la comparación ni la revisión entre pares.",
+            "preservar": [
+              "criterios 1.1, 1.2 y 2.2 trabajados en la Actividad 3",
+              "ejercicios ● y ●● y ●●● opcional",
+              "glosario",
+              "revisión entre pares",
+              "resto de actividades",
+              "resto de la autoevaluación"
+            ]
+          },
+          {
+            "gravedad": "media",
+            "apartado": "Actividad 6",
+            "evidencia": "El encargo exige una guía con «protocolo de interpretación con criterio estético, tesis, prueba y objeción», pero el núcleo evaluable solo pide títulos para las cinco secciones (●) y «cinco recomendaciones justificadas» (●●); ninguna tarea central exige redactar ese protocolo. Además, el ejemplo resuelto ya ofrece cuatro recomendaciones válidas con A, B, D y E, de modo que casi todo el ●● puede reproducirse. Después la Actividad 7 pide «Utiliza la guía de la actividad 6», aunque su parte interpretativa no tiene evidencia obligatoria de producción.",
+            "correccion": "Sustituir parte de las cinco recomendaciones por un borrador obligatorio y breve de la sección de interpretación con los cuatro pasos —criterio, tesis, prueba y objeción—, reducir el ejemplo a dos recomendaciones y rebajar a tres las recomendaciones exigidas si es necesario para mantener los 30 minutos.",
+            "operacion": "sustituir",
+            "objetivo": "Alinear el producto núcleo con las cinco secciones prometidas y garantizar que la guía sea realmente utilizable en la transferencia individual de la Actividad 7.",
+            "preservar": [
+              "criterios 1.1, 1.2, 1.3 y 2.2",
+              "enfoque de mediateca sin visionado",
+              "casos A-F y cautelas de derechos",
+              "revisión cruzada",
+              "Actividad 7",
+              "resto de actividades",
+              "resto de la autoevaluación"
+            ]
+          }
+        ],
+        "lecturas": [
+          {
+            "nombre": "Pedagogía",
+            "puntos": 90,
+            "minimo": 90,
+            "ok": true,
+            "evidencia": "La unidad ofrece activación inicial, ejemplos resueltos y semirresueltos, práctica guiada, revisión entre pares, recuperación intercalada y transferencia a una guía de mediateca; los tiempos de las tres sesiones suman 55 minutos. Sin embargo, la Actividad 3 consume sus 15 minutos declarados sin reservar tiempo para los apoyos y fuentes nuevas, y el núcleo evaluable de la Actividad 6 no exige producir el protocolo que después se afirma utilizar en la Actividad 7.",
+            "problemas": [
+              {
+                "gravedad": "media",
+                "apartado": "Actividad 3",
+                "evidencia": "«Sesión 2 · 15 min» y «Dedica tres minutos a las fechas, ocho a la comparación y cuatro a contrastar una inferencia con tu pareja»: 3+8+4 ya agota los 15 minutos. Antes figuran un glosario con seis términos, un ejemplo resuelto, un error frecuente y un ejemplo a medias, y D, E y F se manejan por primera vez; no queda tiempo asignado a esos apoyos ni a leer las fuentes nuevas.",
+                "correccion": "Añadir una preparación autónoma previa de unos 4 minutos para leer el glosario y el ejemplo resuelto, y redistribuir los 15 minutos de aula entre fechas, lectura provechosa de D/E/F, tabla comparativa e intercambio con la pareja.",
+                "operacion": "insertar",
+                "objetivo": "Hacer compatible el encargo con el tiempo disponible y con la progresión de apoyos, sin eliminar la comparación ni la revisión entre pares.",
+                "preservar": [
+                  "criterios 1.1, 1.2 y 2.2 trabajados en la Actividad 3",
+                  "ejercicios ● y ●● y ●●● opcional",
+                  "glosario",
+                  "revisión entre pares",
+                  "resto de actividades",
+                  "resto de la autoevaluación"
+                ]
+              },
+              {
+                "gravedad": "media",
+                "apartado": "Actividad 6",
+                "evidencia": "El encargo exige una guía con «protocolo de interpretación con criterio estético, tesis, prueba y objeción», pero el núcleo evaluable solo pide títulos para las cinco secciones (●) y «cinco recomendaciones justificadas» (●●); ninguna tarea central exige redactar ese protocolo. Además, el ejemplo resuelto ya ofrece cuatro recomendaciones válidas con A, B, D y E, de modo que casi todo el ●● puede reproducirse. Después la Actividad 7 pide «Utiliza la guía de la actividad 6», aunque su parte interpretativa no tiene evidencia obligatoria de producción.",
+                "correccion": "Sustituir parte de las cinco recomendaciones por un borrador obligatorio y breve de la sección de interpretación con los cuatro pasos —criterio, tesis, prueba y objeción—, reducir el ejemplo a dos recomendaciones y rebajar a tres las recomendaciones exigidas si es necesario para mantener los 30 minutos.",
+                "operacion": "sustituir",
+                "objetivo": "Alinear el producto núcleo con las cinco secciones prometidas y garantizar que la guía sea realmente utilizable en la transferencia individual de la Actividad 7.",
+                "preservar": [
+                  "criterios 1.1, 1.2, 1.3 y 2.2",
+                  "enfoque de mediateca sin visionado",
+                  "casos A-F y cautelas de derechos",
+                  "revisión cruzada",
+                  "Actividad 7",
+                  "resto de actividades",
+                  "resto de la autoevaluación"
+                ]
+              }
+            ],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 143.5,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Pedagogía",
+            "caracteres": 42408,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 11739,
+            "salida": 20334,
+            "segundos": 143.4609,
+            "euros": null
+          }
+        ]
+      },
+      "Accesibilidad": {
+        "nombre": "Accesibilidad",
+        "puntos": 94,
+        "minimo": 85,
+        "ok": true,
+        "evidencia": "Dimensión Accesibilidad. La sección DUA y las actividades aportan representación y expresión suficientes: A-F se leen sin imágenes ni sonido; hay tablas, glosario integrado, modelos resueltos, huecos guiados, tres niveles ●/●●/●●● en todas las actividades, revisión entre pares y lista de autochequeo. Sin embargo, la Actividad 3 (#act-03) declara «Sesión 2 · 15 min. Dedica tres minutos a las fechas, ocho a la comparación y cuatro a contrastar una inferencia con tu pareja», agotando los 15 min en los ejercicios e dejando sin tiempo explícito el glosario, el ejemplo resuelto y el ejemplo con huecos que la preceden. Además, la Actividad 2 (#act-02), ejercicio ●, pide «Clasifica según A-C estos términos» sin explicitar los ejes formato/género/estilo ni el formato de respuesta.",
+        "problemas": [
+          {
+            "gravedad": "media",
+            "apartado": "Actividad 3 (#act-03), encabezado temporal y apoyos previos",
+            "evidencia": "El encabezado fija «Sesión 2 · 15 min» y reparte «tres minutos a las fechas, ocho a la comparación y cuatro a contrastar una inferencia con tu pareja»; en el mismo bloque hay que leer el glosario de FSA/LoC, seis definiciones, el «Ejemplo resuelto», el «Error frecuente» y el «Ejemplo a medias con huecos» antes de los ejercicios ● y ●●.",
+            "correccion": "Sustituir el desglose por otro que reserve dentro de los 15 min un tiempo explícito de consulta del modelo, el glosario y el hueco guiado —por ejemplo, 2-3 min—, compactando el glosario y reajustando de forma proporcional fechas, comparación y contraste sin suprimir los ejercicios.",
+            "operacion": "sustituir",
+            "objetivo": "Garantizar que el alumnado que necesita los apoyos prometidos pueda consultarlos y completar ● y ●● dentro del tiempo asignado.",
+            "preservar": [
+              "criterios 1.1 y 2.2 vinculados a la actividad 3",
+              "ejercicios ● y ●●",
+              "contenidos de F y D/E",
+              "resto de la sesión 2 y de la autoevaluación"
+            ]
+          },
+          {
+            "gravedad": "baja",
+            "apartado": "Actividad 2 (#act-02), ejercicio ●",
+            "evidencia": "La consigna dice «Clasifica según A-C estos términos: terror, dramas sociales, Neorrealismo, Expresionismo y largometraje», pero no nombra los ejes formato, género y estilo introducidos previamente ni indica el formato de salida.",
+            "correccion": "Insertar tras «Clasifica» la precisión «en una lista, indicando formato, género o estilo».",
+            "operacion": "insertar",
+            "objetivo": "Hacer explícita la tarea para lectura literal y evitar clasificaciones ambiguas.",
+            "preservar": [
+              "los cinco términos",
+              "referencia a A-C",
+              "criterios 1.1 y 1.2",
+              "resto de la actividad 2 y de la autoevaluación"
+            ]
+          }
+        ],
+        "lecturas": [
+          {
+            "nombre": "Accesibilidad",
+            "puntos": 94,
+            "minimo": 85,
+            "ok": true,
+            "evidencia": "Dimensión Accesibilidad. La sección DUA y las actividades aportan representación y expresión suficientes: A-F se leen sin imágenes ni sonido; hay tablas, glosario integrado, modelos resueltos, huecos guiados, tres niveles ●/●●/●●● en todas las actividades, revisión entre pares y lista de autochequeo. Sin embargo, la Actividad 3 (#act-03) declara «Sesión 2 · 15 min. Dedica tres minutos a las fechas, ocho a la comparación y cuatro a contrastar una inferencia con tu pareja», agotando los 15 min en los ejercicios e dejando sin tiempo explícito el glosario, el ejemplo resuelto y el ejemplo con huecos que la preceden. Además, la Actividad 2 (#act-02), ejercicio ●, pide «Clasifica según A-C estos términos» sin explicitar los ejes formato/género/estilo ni el formato de respuesta.",
+            "problemas": [
+              {
+                "gravedad": "media",
+                "apartado": "Actividad 3 (#act-03), encabezado temporal y apoyos previos",
+                "evidencia": "El encabezado fija «Sesión 2 · 15 min» y reparte «tres minutos a las fechas, ocho a la comparación y cuatro a contrastar una inferencia con tu pareja»; en el mismo bloque hay que leer el glosario de FSA/LoC, seis definiciones, el «Ejemplo resuelto», el «Error frecuente» y el «Ejemplo a medias con huecos» antes de los ejercicios ● y ●●.",
+                "correccion": "Sustituir el desglose por otro que reserve dentro de los 15 min un tiempo explícito de consulta del modelo, el glosario y el hueco guiado —por ejemplo, 2-3 min—, compactando el glosario y reajustando de forma proporcional fechas, comparación y contraste sin suprimir los ejercicios.",
+                "operacion": "sustituir",
+                "objetivo": "Garantizar que el alumnado que necesita los apoyos prometidos pueda consultarlos y completar ● y ●● dentro del tiempo asignado.",
+                "preservar": [
+                  "criterios 1.1 y 2.2 vinculados a la actividad 3",
+                  "ejercicios ● y ●●",
+                  "contenidos de F y D/E",
+                  "resto de la sesión 2 y de la autoevaluación"
+                ]
+              },
+              {
+                "gravedad": "baja",
+                "apartado": "Actividad 2 (#act-02), ejercicio ●",
+                "evidencia": "La consigna dice «Clasifica según A-C estos términos: terror, dramas sociales, Neorrealismo, Expresionismo y largometraje», pero no nombra los ejes formato, género y estilo introducidos previamente ni indica el formato de salida.",
+                "correccion": "Insertar tras «Clasifica» la precisión «en una lista, indicando formato, género o estilo».",
+                "operacion": "insertar",
+                "objetivo": "Hacer explícita la tarea para lectura literal y evitar clasificaciones ambiguas.",
+                "preservar": [
+                  "los cinco términos",
+                  "referencia a A-C",
+                  "criterios 1.1 y 1.2",
+                  "resto de la actividad 2 y de la autoevaluación"
+                ]
+              }
+            ],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 152.4,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Accesibilidad",
+            "caracteres": 42600,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 11784,
+            "salida": 21767,
+            "segundos": 152.4225,
+            "euros": null
+          }
+        ]
+      },
+      "Evaluación": {
+        "nombre": "Evaluación",
+        "puntos": 100,
+        "minimo": 95,
+        "ok": true,
+        "evidencia": "Contrastados A-F con actividades, resúmenes y solucionario: A (Caligari, 1920, decorado de estudio, Franzis/Kracauer), B (Roma, 1945, profesionales, decorados y omisión), C (Ladrón de bicicletas, 1948, Bartolini, no profesionales y calles), D (Migrant Mother, 1936, FSA y cautela sobre los guisantes), E (pose/retoque, aviso y petición de 1958) y F (The Steerage, 1907/1911/1913 y lecturas social/abstracta) se reproducen sin extrapolaciones. Actividad 4 y soluciones 5-7 distinguen dominio público, cita, licencia y permiso; Actividad 3 y Actividad 6 impiden presentar como observación lo que solo afirman fuentes secundarias. Los criterios 1.1, 1.2, 1.3 y 2.2 tienen tareas y evidencias coherentes. No se detectan defectos verificables de rigor.",
+        "problemas": [],
+        "lecturas": [
+          {
+            "nombre": "Evaluación",
+            "puntos": 100,
+            "minimo": 95,
+            "ok": true,
+            "evidencia": "Contrastados A-F con actividades, resúmenes y solucionario: A (Caligari, 1920, decorado de estudio, Franzis/Kracauer), B (Roma, 1945, profesionales, decorados y omisión), C (Ladrón de bicicletas, 1948, Bartolini, no profesionales y calles), D (Migrant Mother, 1936, FSA y cautela sobre los guisantes), E (pose/retoque, aviso y petición de 1958) y F (The Steerage, 1907/1911/1913 y lecturas social/abstracta) se reproducen sin extrapolaciones. Actividad 4 y soluciones 5-7 distinguen dominio público, cita, licencia y permiso; Actividad 3 y Actividad 6 impiden presentar como observación lo que solo afirman fuentes secundarias. Los criterios 1.1, 1.2, 1.3 y 2.2 tienen tareas y evidencias coherentes. No se detectan defectos verificables de rigor.",
+            "problemas": [],
+            "proveedor": "deepseek"
+          }
+        ],
+        "desacuerdo": false,
+        "segundos": 154.3,
+        "consumo": [
+          {
+            "proveedor": "deepseek",
+            "rol": "Evaluación",
+            "caracteres": 41891,
+            "imagenes": 0,
+            "vuelta": 0,
+            "completada": true,
+            "modelo": "deepseek-flash",
+            "entrada": 11604,
+            "salida": 23013,
+            "segundos": 154.3118,
+            "euros": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -152,14 +152,18 @@ punto 3 lo niega: la vida solo procede de vida.
 ## 2. Vivo o no vivo
 
 ¿Cómo se decide si algo está vivo? No por moverse —un río se mueve— ni por
-crecer —un cristal crece—. Se decide por las **tres funciones vitales**, y hay
-que cumplir las tres:
+crecer —un cristal crece—. Se decide por las **tres funciones vitales**, que son
+propias de los seres vivos:
 
 | Función | En qué consiste |
 |---|---|
 | **Nutrición** | Tomar materia y energía del exterior y transformarlas |
 | **Relación** | Captar lo que ocurre alrededor y responder |
 | **Reproducción** | Originar nuevos individuos parecidos |
+
+La reproducción no se exige a cada individuo. Un cachorro todavía no puede tener
+crías y una mula casi nunca puede, y los dos están vivos. Es propia de los seres
+vivos en conjunto: todos proceden de otros seres vivos.
 
 Un cristal de sal crece, pero no se nutre ni responde a estímulos ni se
 reproduce: es materia inerte. Un coche se mueve y consume combustible, pero no
@@ -425,8 +429,8 @@ crece bajo tierra, sin luz, así que no los necesita.
 
 **Vivo o inerte**
 
-Las tres funciones vitales, y hay que cumplir las tres: **nutrición**,
-**relación** y **reproducción**.
+Las tres funciones vitales: **nutrición**, **relación** y **reproducción**. Un
+individuo puede estar vivo aunque no se reproduzca.
 
 **Los dos grandes cortes**
 
@@ -450,7 +454,7 @@ Y siempre de menor a mayor objetivo.
 
 ::: {.callout-tip title="Lo esencial en 5 líneas"}
 1. Todo ser vivo está formado por células, y toda célula procede de otra célula.
-2. Está vivo lo que cumple las tres funciones vitales, no lo que se mueve.
+2. Los seres vivos se reconocen por las tres funciones vitales, no porque se muevan.
 3. Toda célula tiene membrana, citoplasma y material genético.
 4. La procariota no tiene núcleo; la eucariota sí. La vegetal tiene lo mismo que la animal más pared, cloroplastos y una vacuola grande.
 5. Los aumentos se multiplican, y el microscopio se enfoca siempre empezando por el objetivo pequeño.

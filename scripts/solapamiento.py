@@ -33,10 +33,12 @@ que cambiar: llama a `analiza()` igual que antes.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import re
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
+from threading import Lock
 
 RAIZ = Path(__file__).resolve().parent.parent
 CRUDO = RAIZ / "extraccion" / "crudo"
@@ -121,6 +123,8 @@ class Corpus:
     #    casos.
     indice: dict[int, int | list[int]] = field(default_factory=dict)
 
+    huellas: dict[Path, bytes] = field(default_factory=dict)
+
     def __len__(self) -> int:
         return len(self.nombres)
 
@@ -143,7 +147,9 @@ def construye_corpus(dir_fuentes: Path = CRUDO) -> Corpus:
         return c
 
     for ruta in sorted(dir_fuentes.rglob("*.md")):
-        toks = tokeniza(ruta.read_text(encoding="utf-8", errors="replace"))
+        datos = ruta.read_bytes()
+        c.huellas[ruta] = hashlib.sha256(datos).digest()
+        toks = tokeniza(datos.decode("utf-8", errors="replace"))
         if len(toks) > MASCARA_POS:
             # No debería pasar nunca con material de secundaria, pero un
             # truncado silencioso sería un agujero en la red de seguridad.
@@ -174,11 +180,30 @@ def construye_corpus(dir_fuentes: Path = CRUDO) -> Corpus:
 _CACHE: dict[Path, Corpus] = {}
 
 
+_CERROJO = Lock()
+
+
+def invalidar_si_cambia(dir_fuentes: Path = CRUDO) -> None:
+    """Comprueba el contenido al iniciar cada trabajo y mantiene la construcción diferida."""
+    clave = dir_fuentes.resolve()
+    with _CERROJO:
+        anterior = _CACHE.get(clave)
+        if anterior is None:
+            return
+        rutas = set(clave.rglob("*.md"))
+        if rutas != anterior.huellas.keys() or any(
+            hashlib.sha256(ruta.read_bytes()).digest() != huella
+            for ruta, huella in anterior.huellas.items()
+        ):
+            del _CACHE[clave]
+
+
 def corpus(dir_fuentes: Path = CRUDO) -> Corpus:
     clave = dir_fuentes.resolve()
-    if clave not in _CACHE:
-        _CACHE[clave] = construye_corpus(clave)
-    return _CACHE[clave]
+    with _CERROJO:
+        if clave not in _CACHE:
+            _CACHE[clave] = construye_corpus(clave)
+        return _CACHE[clave]
 
 
 # ---------------------------------------------------------------------------
