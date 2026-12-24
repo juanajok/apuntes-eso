@@ -438,6 +438,11 @@ def probar(page):
     expect(page.locator("#ayuda")).to_contain_text("QMD")
     assert page.locator("#cuerpoPanel").evaluate("e=>e.scrollHeight - e.clientHeight <= 1"), \
         "La ayuda debe caber completa a 320×750"
+    # También con una letra ancha: la del sistema cambia de un equipo a otro.
+    page.evaluate("document.body.style.fontFamily = 'Verdana, \"DejaVu Sans\", sans-serif'")
+    assert page.locator("#cuerpoPanel").evaluate("e=>e.scrollHeight - e.clientHeight <= 1"), \
+        "La ayuda debe caber completa a 320×750 con una letra ancha"
+    page.evaluate("document.body.style.fontFamily = ''")
     ultimo = page.locator("#ayuda p").last.bounding_box()
     caja_cuerpo = page.locator("#cuerpoPanel").bounding_box()
     assert ultimo and caja_cuerpo
