@@ -39,6 +39,11 @@ SOBRA = re.compile(
 CODIFICADO = re.compile(r"\S*(?:%[0-9A-Fa-f]{2}){3,}\S*")
 
 
+# Coincidir solo en estas palabras asigna páginas de otro tema.
+GENERICAS = {"concepto", "conceptos", "forma", "formas", "analisis", "personal", "sentido", "mundo",
+             "datos", "funciones", "sistemas", "caracteristicas"}
+
+
 class Texto(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -178,7 +183,10 @@ def extractos(grupo, titulo, sitios):
                 continue
         elif materia not in pagina["materias"] or etapa not in pagina["etapas"]:
             continue
-        nota = len(claves.intersection(palabras_clave(pagina["temas"])))
+        comunes = claves.intersection(palabras_clave(pagina["temas"]))
+        if pagina.get("exigir_coincidencia"):
+            comunes -= GENERICAS
+        nota = len(comunes)
         if not nota and (pagina["url"] not in registradas or pagina.get("exigir_coincidencia")):
             continue
         candidatas.append((nota, pagina))
