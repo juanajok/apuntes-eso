@@ -1,6 +1,7 @@
 """Recuperación acotada a páginas revisadas, sin seguir enlaces ni redirecciones."""
 from html.parser import HTMLParser
 import json
+import re
 import subprocess
 from unicodedata import combining, normalize
 from urllib.parse import urlsplit
@@ -29,23 +30,47 @@ SIN_BUSQUEDA = (
 )
 
 
+VACIAS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+# Lo que no es contenido en las páginas de eXeLearning: juegos codificados, ocultos, licencias y menús.
+SOBRA = re.compile(
+    r"js-hidden|DataGame|-instructions$|-bns$|-version$|activity-form|^question$|feedback|^license|^cc$|"
+    r"custom-license|^author$|made-with-eXe|skipNav|^sep$|page-counter|exe-dialog-text|exe-tooltip-text|"
+    r"siteFooter|nav-buttons")
+CODIFICADO = re.compile(r"\S*(?:%[0-9A-Fa-f]{2}){3,}\S*")
+
+
 class Texto(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.bloque = []
+        self.pila = []
         self.lineas = []
+        self.principales = []
 
     def handle_starttag(self, tag, attrs):
-        if tag in {"head", "script", "style", "nav", "footer", "noscript"}:
-            self.bloque.append(tag)
+        if tag in VACIAS:
+            return
+        atributos = dict(attrs)
+        oculto = (tag in {"head", "script", "style", "nav", "footer", "noscript", "button", "select"}
+                  or any(SOBRA.search(c) for c in (atributos.get("class") or "").split()))
+        principal = tag == "main" or atributos.get("id") == "main"
+        self.pila.append((tag, oculto, principal))
 
     def handle_endtag(self, tag):
-        if self.bloque and self.bloque[-1] == tag:
-            self.bloque.pop()
+        for i in range(len(self.pila) - 1, -1, -1):
+            if self.pila[i][0] == tag:
+                del self.pila[i:]
+                return
 
     def handle_data(self, datos):
-        if not self.bloque and datos.strip():
-            self.lineas.append(datos.strip())
+        datos = CODIFICADO.sub(" ", datos).strip()
+        if datos and not any(oculto for _, oculto, _ in self.pila):
+            self.lineas.append(datos)
+            if any(principal for _, _, principal in self.pila):
+                self.principales.append(datos)
+
+    def texto(self):
+        principal = " ".join(self.principales)
+        return principal if len(principal.split()) >= 25 else " ".join(self.lineas)
 
 
 def extraer(respuesta):
@@ -62,7 +87,7 @@ def extraer(respuesta):
     except (UnicodeDecodeError, LookupError):
         texto = contenido.decode("windows-1252", errors="replace")
     parser.feed(texto)
-    return " ".join(parser.lineas)
+    return parser.texto()
 
 
 def extraer_pdf(contenido):
@@ -78,9 +103,19 @@ def extraer_pdf(contenido):
     return proceso.stdout.decode("utf-8", errors="replace")
 
 
+def sin_acentos(texto):
+    return "".join(c for c in normalize("NFD", texto) if not combining(c)).replace("_", " ")
+
+
 def palabras_clave(texto):
-    normal = "".join(c for c in normalize("NFD", texto) if not combining(c))
-    return set(tokeniza(normal.replace("_", " ")))
+    return set(tokeniza(sin_acentos(texto)))
+
+
+def coincidencias(claves, texto):
+    """Palabras del tema presentes (por su raíz) y veces que aparecen."""
+    raices = {c[:6] for c in claves}
+    halladas = [p[:6] for p in tokeniza(sin_acentos(texto)) if p[:6] in raices]
+    return len(set(halladas)), len(halladas)
 
 
 def leer_pagina(pagina):
@@ -94,7 +129,7 @@ def leer_pagina(pagina):
             else:
                 parser = Texto()
                 parser.feed(contenido[:500_000].decode("utf-8", errors="replace"))
-                texto = " ".join(parser.lineas)
+                texto = parser.texto()
             if len(texto.split()) >= 25:
                 return texto
         except OSError:
@@ -168,8 +203,9 @@ def extractos(grupo, titulo, sitios):
         palabras = texto.split()
         bloques = [palabras[i:i+70] for i in range(0, len(palabras), 55)]
         if len(palabras) >= 25:
-            mejor = max(bloques, key=lambda p: len(claves.intersection(palabras_clave(" ".join(p)))))
-            if pagina.get("exigir_coincidencia") and claves.isdisjoint(palabras_clave(" ".join(mejor))):
+            mejor = max(bloques, key=lambda p: coincidencias(claves, " ".join(p)))
+            # Una sola palabra en común trae actividades de otro tema.
+            if pagina.get("exigir_coincidencia") and coincidencias(claves, " ".join(mejor))[0] < min(2, len(claves)):
                 continue
             referencia = dict(titulo=pagina["titulo"], url=pagina["url"], fragmento=" ".join(mejor))
             if pagina.get("solo_contraste"):
