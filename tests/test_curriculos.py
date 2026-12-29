@@ -106,6 +106,13 @@ class Curriculo(TestCase):
             self.assertEqual([r["titulo"] for r in recursos], ["Gráficos estadísticos · INE"])
             self.assertEqual(urlsplit(descarga.call_args.args[0]).query, "cid=1915")
 
+    def test_sin_palabra_comun_no_se_adjunta(self):
+        import recomendadas
+
+        with patch.object(aula.cuentas, "pedir") as descarga:
+            self.assertEqual(recomendadas.extractos("matematicas/1eso", "Zzzz inexistente", ["www.ine.es"]), ([], []))
+            descarga.assert_not_called()
+
     def test_bancos_docentes_combinados(self):
         import recomendadas
 

@@ -163,7 +163,6 @@ def extractos(grupo, titulo, sitios):
     resultados = []
     avisos = []
     candidatas = []
-    registradas = {p["url"] for p in datos["paginas"]}
     fichas = {}
     for sitio in elegidos:
         if sitio in manifestos_fuentes.MEDIOS:
@@ -187,11 +186,10 @@ def extractos(grupo, titulo, sitios):
         if pagina.get("exigir_coincidencia"):
             comunes -= GENERICAS
         nota = len(comunes)
-        if not nota and (pagina["url"] not in registradas or pagina.get("exigir_coincidencia")):
+        # Sin palabra en común con el tema, la página solo sería relleno.
+        if not nota:
             continue
         candidatas.append((nota, pagina))
-    if any(nota for nota, _ in candidatas):
-        candidatas = [(nota, pagina) for nota, pagina in candidatas if nota]
     orden = sorted(candidatas, key=lambda par: -par[0])
     principales = {}
     restantes = []
